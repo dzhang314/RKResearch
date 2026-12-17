@@ -5684,3 +5684,127 @@ at first proper10 remains open.
 
 
 **Exact check.** Run the [first-ten replay](erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py) with the final first-nine helper as its first argument, followed by its six existing provider arguments. The independent run reproduces all previous stdout unchanged. The complete output SHA-256 is `443e4af32ea74bbe6589bc2ab955f380d8673f869003cce9b41e28588fab4061`. This is a written argument with exact arithmetic, not a Lean theorem.
+
+
+## First proper ten, distinct checkpoint: no second late q-star raw
+
+**Exact scope.** Real strict aligned width-19 ordinary ERK12,
+proper nonlocal/no-local-\(L_6\), original active mixed 15/16
+inlet, wholly raw \(F_5\), full raw rank-seven \(F_6\),
+\(U=F_2=\mathbb R d_0\), true \(\sigma=h\odot v,\ v=Ad_0\),
+zero numerical \(h\)-pools and some nonzero numerical
+\(\sigma\)-pool. Assume first proper living10 and distinct
+actual mixed 13/14. Then neither 11 nor 12 is at the real
+reflected off-grid checkpoint clock \(d=q_*\). This excludes
+all first-ten distinct checkpoints with **two** off-grid
+exterior labels. The only remaining case is exceptional
+\(e=0\) with no exterior raw at zero (three off-grid labels);
+then 11/12 are either the remaining unknown off-grid pair,
+or that off-grid clock and one proper singleton. No
+exclusion of this last case, of first living later than 10,
+or of another order/rank/core is claimed.
+
+### The literal K cutoff before the checkpoint
+
+Keep the known real \(U_A=VA,\ K=VAA,\ H=VYD,\ F=U_AD\)
+and \(K=\beta M+hR_3+s_*\sigma,\ s_*\ne0\).
+Write \(a,c,u,t,b\) for the proper reflected inlet,
+the living checkpoint, the two later lives, and actual
+living10, respectively. From distinct \(VD=0\) one has
+literal \(A_{14,13}=0\); hence \(U_A,K\) stop through
+12 and 11. The actual raw at clock \(d\) among 13/14
+already has \(K=0\).
+
+No raw at 11 or 12 is at \(a\): if \(a\) is a singleton
+its sole raw is 15; if \(a\) is the exceptional proper
+double it has a genuine donor before first living10 by
+the true \(g\)-read, and 15 fills the other raw slot.
+Both 11/12 are exterior and \(h\)-active. Apply the
+already paid distinct-tail \(F=0\) argument of the omitted-origin reduction above
+to actual raw12, with no supposition yet about a second
+\(d\). If its clock is not \(c,d\), the nonzero literal
+\(H_{12}\) separates the two cost-six rows. At \(d\) the
+two real raw \(v\)-reads differ. At the living stage at \(c\), \(K=0\) and \(\beta_c M(c)\ne0\) force \(h_c\ne0\). Thus at \(c\) the raw and
+living \(\sigma/h\) reads differ because the real two
+zero \(K\)-reads force the raw \(v\ne0\). In both cases
+the shared affine accessory is removed on the actual
+zero \(F\)-reads, so the five roots give \(F=0\).
+
+If 12 is at \(d\), its \(K\)-read is zero by support.
+If 11 is at \(d\), actual 12 has a different label
+(no third same-clock exterior raw) which also differs
+from \(a\). The genuine \(U_A\) raw formula makes
+\((U_A)_{12}\ne0\): \(R_1\) has only the root \(d\).
+Then the real \(F_{11}=0\) cuts \(A_{12,11}=0\), hence
+\(K_{11}=0\). Either placement would give two distinct
+active raws at \(d\) with \(K=0\). Dividing each by its
+nonzero \(h\)-read would give the same
+\(R_3(d)+s_*v=0\), contrary to their unequal actual
+\(v\)-values. This is the original normalized-accessory
+local contrast, not a scalar pool assumption. It does
+not matter whether the other raw is at \(b\), \(1\), or
+a different proper label.
+
+### The two-off-grid actual inventory
+
+Whenever 11/12 are distinct, their real clock difference,
+\(F=0\) and \((U_A)_{12}\ne0\) give actual \(A_{12,11}=0\);
+hence both have \(K=0\) and the true \(H/h=J\) reads.
+The five-node compensated interpolation of the omitted-origin reduction above
+thus gives the usual two actual equations \(J(y)=\lambda G(y)\).
+If both labels belong to \(1,b,c,u,t\), the existing
+1200-role 239 check contradicts them.
+
+* **Proper \(e\), off-grid critical \(z=2q\).** There are
+  just two off-grid labels \(z,1-d\) in forward notation.
+  The \(z\)-pair is completed at 4/5, and \(d\) has
+  just been excluded at 11/12. Only proper singletons,
+  the at-most-one remaining exceptional proper raw,
+  and the numerical-zero singleton are eligible there.
+  The labels are necessarily distinct, and the earlier
+  proper/zero gate applies. This includes \(r=b\) and
+  \(r=1\) without a new cardinal or valuation test.
+
+* **Proper critical \(z=e\).** Its earlier \(q=e/2\)
+  is one of the two off-grid labels, and is not \(1-d\):
+  it reduces to \(4\) forward at 5, while \(1-d\)
+  reduces to \(3\). Here use that a proper forward
+  label reduces to \(3\) and the calibrated formula for
+  \(d\) has unit denominator and reduces to \(3\)
+  in reflection. The \(e\)-pair is complete, and the
+  \(q\)-pair already has its actual raw3. The two late
+  labels are again distinct. The only new comparisons
+  use \(1-q=(1+E)/2\), where \(E=1-e\) belongs to
+  \(\{b,c,u,t\}\) (it cannot be the inlet \(a\)).
+  The other actual raw is from \(1\) or a proper
+  \(r\in\{b,c,u,t\}\setminus\{E\}\). The unchanged
+  \(J,G\) evaluator in degree four, with the true
+  grid \((a,c,d,u,t)\), gives the fixed p283
+  products below. No alignment or first-nine argument
+  is silently moved to first10.
+
+* **Represented \(e=0\).** The off-grid labels are
+  \(z,1-d\), so in the distinct 11/12 case only the
+  earlier proper/zero check is needed. A repeated
+  11/12 must instead be the two actual forward-zero
+  raws. Here the true same-clock-zero \(J,G\) calculation
+  of the omitted-origin reduction above applies at 11/12 alone: \(K_{12}=0\)
+  but \(K_{11}\ne0\) by the unequal true \(v\)-reads.
+  Thus \(g=A_{12,11}\ne0\), and (1) of that proof,
+  keeping this real tap, gives
+  \[
+   \lambda G(1)=J(1),\qquad
+   \lambda(1-a)=c+d-2-(1-c)(1-d)\theta/R_1(1).
+  \]
+  The fixed p239 check is \(120/45\), already tracked.
+  No purported raw10 or vanished tap into living10
+  is used.
+
+For omitted \(e=0\), the zero label is not exterior.
+At 11/12 the completed critical label and \(d\) are
+unavailable. If two proper singleton labels occurred
+they would be distinct and give the old contradiction.
+Thus these two actual slots include the third off-grid
+label as asserted.
+
+**Exact check.** Run the [distinct-checkpoint replay](erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py) with the first-ten repeated helper as its first argument followed by the same seven providers. The p283 results are `[240, 720]` comparisons and `[187, 3]` products. Prior stdout is byte-identical. Independent stdout SHA-256: `8f8272e25a04283d22f7a9f508872fc6acfec9e8705f2a8bbc70f3646d5627b2`.

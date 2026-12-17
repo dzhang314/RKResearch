@@ -1857,3 +1857,141 @@ The exact deficient first-eight construction through its genuine fifth identity 
 * **Equal 9/10:** the deficient-same-clock §1 deals with either shared-half actual order by \(\Phi\) and the double full fibre, ending at actual11. The reverse genuinely distinct-from-half \(d\) case retains its actual tap, uses the exact \(Q_d\) identity before evaluation, and reads only §2 through the already checked different-clock pair. Here \(\Gamma_{11}=(X_{11}-d)\psi_{11}\ne0\) by raw freshness and \(W_4\); the different \(\Gamma\)-read cuts actual \(B_{12,11}\), and the actual ratios \(\alpha_R,\alpha_L\) give the same fixed impossible mixed comparison. The possibility of zero living \(G\) at 12 is excluded by \(\Phi_L\)'s roots and the nonzero scalar \(G_{\rm pred}\) at the still allowable half; no head guard there is needed. Stop before the modified same-clock §3.
 
 The two exterior-zero-prefix statuses and both actual mixed 9/10 orientations/equalities are exhausted. Thus with the earlier living-stage-12 chronology proof, **this actual repeated quiet checkpoint cannot have a living12**, including the case of an \(h\)-active living12 that invalidates the old later nonzero-head hypotheses. This is a dependency transfer only; the original affine/cubic tests and their replay bytes and options are unchanged. The raw12 arm and distinct quiet checkpoint remain separate.
+
+
+## Excluding the repeated quiet checkpoint
+
+In the exact maximal-nine quiet-inlet case, the preceding stage-count argument leaves living11 followed by raw12. The three arguments below first restrict that relay to a common clock, then exclude it for each of the two literal-origin statuses. Together they exclude the repeated 13/14 checkpoint in this chart. They do not exclude a distinct checkpoint.
+
+### Quiet repeated checkpoint: corrected active11 exclusion and a first-nine veto
+
+**Exact scope.** Real strict aligned ordinary-order-12 width19 ERK, proper nonlocal/full-fourth length three, maximal-nine anchors and wholly raw fifth, quiet living15/active raw16 at reflected \(a\), repeated quiet living13/active raw14 at \(x=q_*\). Use the actual \(P,\sigma\), clocks and \(De_{13}=De_{15}=0\) of \(\texttt{7a68dc37}\) and \(\texttt{2800439a}\). Assume actual12 is raw. Part 1 excludes actual11 \(h\)-active living (a replacement for withdrawn \(\texttt{11632a65}\), not a repair by guessing \(K_{11}=0\)). Part 2 applies to the remaining actual quiet living11/raw12 same-clock nonzero relay and rules out first9 or later. It does not close that relay. No quiet distinct checkpoint is covered.
+
+## 1. Active living11 before raw12
+
+From \(\texttt{2800439a}\) there are two pre-11 nonliteral lives. Both and literal origin are quiet now: the three \(h\)-active preterminal anchors are actual11,17,18. Thus their \(P\)-reads are nonzero. The initial chronology in \(\texttt{9fa1d9a6}\) transfers up to first8 with zero \(\tau\) or first9 with nonzero \(\tau\); every required earlier nonzero \(P\)-read is at one of those two quiet lives or literal origin. In first9 both 9 and10 genuinely live. In first8 the pair 9/10 is mixed. Active living11 cannot share a raw clock, so actual11/12 differ.
+
+**First9.** Use the true forward fourth \(u=X(P-w)+u_0,\ X=C\), corrected on the two literal cores. The nonzero \(\tau_9\) detects \(F_6\), giving \(D u=0\) and the actual \(A_{10,9}=0\) between the two distinct first quiet lives. Thus \(\phi=Au=0\) through10, \(\Omega=A\phi=0\) through11. In the exact tracked first-nine scalar comparison, use the genuine raw fits \(\kappa H_5,H_5 L_{\rm raw}\) with \(L_{\rm raw}\ne0\) (the old degree-six/seven check), and the living scalar fit
+\[
+ g=J f+\lambda F_0=\rho f+\mu (X-c_9)(X-c_{10}) f',\qquad
+ f=J(XP),\quad \rho=L_{\rm raw}/\kappa .
+\]
+The only nonzero \(P\)-guards for this comparison are \(0,c_9,c_{10}\). At the active living11, \(f'=0\) and \(g=0\). Its \(f\)-read cannot vanish: that would be a double root in addition to actual \(c_9,c_{10}\) and the double origin, impossible for degree five. Hence \(c_{11}\) is the unique root of the genuine affine \(\rho\). The actual raw12, which differs from it and all five earlier raws, must have \(\Omega_{12}=H_5(c_{12}) L_{\rm raw}(c_{12})\ne0\). But the true repeated quiet tail supplier \(\chi D=0\), \(\chi=V(Y-x)\), has nonzero literal \(\chi_{12}\) and gives actual \(A_{12,11}=0\) at the distinct clocks. Hence \(\Omega_{12}=0\), contradiction. No claim on \(K_{11}\) entered.
+
+**First8.** Apply only the four distinct-11/12 mixed comparisons precisely located in \(\texttt{05c3282e}\), this time living11 / raw12. Neither comparison required a nonzero \(P\)-value on the later participating living read; here that read is 11, not 12. For clarity on each original seventh supplier in \(\texttt{ERK12-MAXIMAL-ANCHORED-FIRST-TAU-ZERO.md}\):
+* Earlier zero + distinct 9/10: the actual living11 calculation in “an actual seventh detector” gives \((Dv_g)_{11}=(1-X_{11})X_{11}^3(X_{11}-1)^2/\delta\ne0\). Its three excluded early living labels \(0,1,h_0\) come from actual anchors, not \(P\). The genuine \(D\phi=0\) then cuts actual \(B_{12,11}\).
+* No earlier zero + distinct 9/10: active living11 cannot equal the earlier raw \(d\), so the generic genuine \(D\psi^\#_{11}=-(X_{11}-h_0)(X_{11}-d)\Phi_{11}\ne0\) is available with the exact living primitive. The different adjacent \(D\Phi\)-read cuts the tap to raw12.
+* Either prefix + equal 9/10: the same-half cut still stops at actual11 with a scalar living primitive. In reverse same-\(d\), the true \(\Gamma_{11}\ne0\) is supplied by the original scalar living \(q_f,\phi\) (earlier zero) or the genuine \(G\)-read and its \(C_L\) guard (deficient), not \(P(X_{11})\). Thus actual different \(B_{12,11}=0\) and the original mixed \(C_L,H_R\) two-read veto. Stop before any same-clock 11/12 bracket.
+
+This closes active living11 before a raw12. Combined with \(\texttt{2800439a}\), raw12 must have quiet living11 at the very same clock and a real nonzero retap.
+
+## 2. No first-nine or later in the remaining relay: the same fourth primitive
+
+The remaining chronology has exactly two pre-11 nonliteral living stages, so first9 means both 9 and10 live. The three distinct roots of the actual cubic \(P\) are the \(h\)-active preterminal anchors, one of which is before11 (possibly literal origin).
+
+**Literal origin is active, \(P(0)=0\).** The true fourths \(q=P(X)-w+u_0\) and \(Xq\) clear all predecessor stages of the first nonliteral living (including literal origin); both are genuine \(E_4\) since \(Xw\in F_4\). If the first is at least9, both actual fifth advances clear at least five distinct exterior raw clocks. Their actual raw polynomials have degree at most five, hence are linearly dependent. Therefore for some nonzero pair \((\lambda,\mu)\),
+\[
+       J[(\lambda+\mu X)P]+P M_2=0
+\]
+as a polynomial: the head corrections of the two true fifths have degree at most two and the raw fit combination itself is zero. Write \(P=\nu X(X-r)(X-s)\) at its actual other two distinct active anchors, \(r,s\ne0\). Evaluating the identity at \(r,s\) forces \(\lambda=\mu=0\), since the two primitive values \(J P,J(XP)\) there have determinant
+\[
+                 -\nu^2 r^3 s^3(s-r)^3/120\ne0.
+\]
+This identity uses integration from literal zero and has no tableau-weight or sign hypothesis. Thus the first is at most8 in this origin-active status.
+
+**Literal origin is quiet, \(P(0)\ne0\).** Use \(u=X(P-w)+u_0,\ f=J(XP)\). The genuine raw \(\phi=Au\) polynomial \(f+PM_2\) is not identically zero even if the first living is \(h\)-active. Indeed if it were zero, at the three actual nonzero active anchors \(P=0\) would make each a double root of \(f\), since \(f'=XP\); this contradicts its degree five. Hence there cannot be six exterior raw predecessors, so the first is at most9.
+
+If first9, let \(r=c_8\) be the last exterior raw, \(H_4\) the hull of the other four, and \(H_5=(X-r)H_4\). Put \(m=H_4(0)/P(0)\). The **true** fourth \(v=H_4-mP+mw+v_0^{\rm core}\) and \(u\) clear through7/8 respectively. Their actual fifth raw fits are multiples of \(H_5\) with nonzero \(\kappa\) for \(\phi\). Subtracting the matching multiple \(c\phi\) from \(Av\) gives zero raw fit, so its scalar is \(P\) times a quadratic or less. The double scalar origin makes the multiplier \(kX^2\). Necessarily \(k\ne0\), as otherwise differentiation would give \(H_4=(m+cX)P\), impossible at its four distinct actual nonzero-head roots. Literal core correction was already made on \(u,v\); the raw zeros of the difference include the cores, since the fifth correction \(U\) cancels their true raw reads when the inputs vanish through7, and all its other reads agree with the exact fifth scalar. This is the same tracked actual first-ninth fourth comparison up to scalar equality, with the nonvanishing of \(\phi\) now paid by the three active roots, not by \(P(c_9)\). In particular the genuine \(v_*=(v-cu)/k\) has scalar \(f'+Xf''\), true raw fit \(H_4/k\), and comparison of its raw fit with the actual \(\phi_R\) gives
+\[
+        f=\kappa k(X-r)(f'+Xf'')+P B_2
+\]
+for a polynomial \(B_2\). At any nonzero active anchor \(e\) with \(f(e)=0\), this is impossible: \(P(e)=f'(e)=0,\ f''(e)=eP'(e)\ne0\), and \(e\ne r\) by the active/ exterior raw separation.
+
+If first9 is active, \(f(c_9)=0\) by strictness and we are done. Otherwise quiet9 has \(P(c_9)\ne0\) and **the second living10 must be active** (exactly one active anchor before11 besides 17/18; origin here quiet). At quiet9 the tracked first-ninth calculation supplies the genuine \(F_6\) detector: directly from \(\tau_9\ne0\) or, if its marker is zero, from alignment and the two scalar integrals that rule out a sixth kernel through8. Keep that proof only through \(D u=0\); do not use its last comparison prescribing \(P(c_{10})\ne0\). The actual \(u_9=c_9P(c_9)\ne0\) and distinct clock at living10 then pay \(A_{10,9}=0\), so \(f(c_{10})=0\), again the contradiction at an active anchor.
+
+This completes the first-nine veto for the same-clock quiet relay without assuming a quiet literal origin. Parts 1 and 2 use only the existing forward exact checks; the determinant in Part 2 is a rational identity. First at most8 in that relay and the distinct quiet tail remain separate research cases.
+
+### Quiet repeated checkpoint: the same-clock raw12 relay needs active literal origin
+
+**Exact scope.** Keep the real strict aligned ordinary-order-12 width19, proper nonlocal/full-fourth length-three maximal-nine chart with wholly raw fifth, quiet living15 / active raw16, repeated quiet living13 / active raw14 and the actual quiet living11 / raw12 same-clock nonzero relay. Use \(\texttt{7a68dc37}\), \(\texttt{2800439a}\), and the relay first-nine veto of \(\texttt{e67ca17b}\). This excludes **quiet literal origin** \(h_1=0\), equivalently \(P(0)\ne0\) in this chart. The actual active literal origin and any distinct quiet checkpoint remain open. No new arithmetic.
+
+There are exactly two nonliteral lives through10. With quiet literal origin exactly one of those two is \(h\)-active, the other quiet; the two remaining active anchors are 17/18. Exterior raw clocks are distinct and never equal an active living clock. The first living is at most8 by \(\texttt{e67ca17b}\).
+
+## The through-seven floor still holds when the first life is a head root
+
+Use the actual first-through-seven proofs of \(\texttt{ERK12-MAXIMAL-ANCHORED-FIRST-TAU-ZERO.md}\), including the later section without a literal third-grade hypothesis. The two paid marked head moments with at most two earlier exterior raws, or three at a zero-marker first7, do not test its \(P\)-value. For first7/nonzero marker, the numerical-zero earlier-raw proof uses the actual earlier raw zero as a factor in the two fifth fits and the genuine \(\tau_7\)-detector; it never divides by \(P(c_7)\). With no earlier numerical zero and full true \(E_3\) through6, a first7 that is active is immediately impossible by the paid inner alignment \(c_6=c_7\); if quiet, use the existing two-probe veto. In the deficient no-zero case use the tracked actual \(g=q-w+\delta d,\ q=X(X^2-6X/5+3/10)\) and its two commutators (only the case of a first clock repeat at raw8 in that proof uses \(P(c_7)\ne0\), and that repeat here requires a quiet first7). To spell out the active case: raw8 is distinct from the living clock (normalized \(1\)); \(Dg=0\) cuts \(B_{8,7}\), and true \(\Omega=B^2g=0\) through9 excludes any living9 by its exact \(J^2q=X^3(X-1)^2/20\). If 9 is raw, it is distinct from raw8; the true \(D\psi=0\) for \(\psi=(X-1)g\) cuts \(B_{9,8}\), using its nonzero raw8 read. The nonzero affine raw \(\chi=Bg\) fit has its root at raw8. Thus \(B\psi_9=(X_9-1)\chi_9=0\) forces raw9 at \(1\), impossible for an active first clock. These transfers need no nonzero \(P\) at the later active life.
+
+## First eight and a zero marker
+
+The original inner order-six alignment pays actual raw7 at the first living clock, whether or not numerical zero appeared earlier, using the four marked heads and the full \(E_4\) crop. Thus first8 cannot be the active living: it is quiet and the other live among 9/10 is active. The pair is automatically distinct, since one is raw.
+
+With an earlier exterior numerical zero, take the original true two calibrated fifth fits up to the distinct mixed 9/10 result. The actual earlier shared clock 1 and zero factor, nonzero first head and two inner roots supply exactly that result (no later \(P\)-value used). The living is at \(h=1/2\), and the actual raw \(d\) is a root of the genuine affine \(\ell\) in
+\[
+     P=(10/\delta)X(X-1)(X-h)+Q_2\ell,\qquad Q_2=X^2-X+1/5 .
+\]
+This is the displayed old \((XP-W_*)/(XQ_2)\). Its constant is nonzero because \(P(0)\ne0\); \(\ell(h)=0\) follows from the actual active \(P(h)=0\), as \(Q_2(h)\ne0\). The other root \(d\ne h\) is impossible.
+
+Without an earlier exterior zero, use the true deficient first-eight \(g=q-w+\delta d_0,\ q=XQ_2,\ \psi=(X-1)g,\ \chi=Bg,\ \Phi=B\psi\). The actual derived \(Dg=0\) and the strict \(D(Xg)=0\) through9 give \(D\psi=0\) through9. The genuine fifth identity and complete head comparison
+\[
+ \Phi=\tfrac65(X-1)\chi-\tfrac1{10}X\psi,\quad
+ B\chi=(X-1)\chi-\Phi,\quad
+ \chi=H\psi+ku,\quad u=X(P-w)+u_0
+\]
+do **not** use the full sixth detector: the first difference is true \(F_5\) clearing through7; the second is \(Dg=0\); the third uses \(\chi_R=H W_4\) with \(W_4=(X-1)(q-P)\), the true raw fits and the literal origin. The living \(\Phi\)-fit is \(X^2(X-1)^2(X-h)/5\), and the raw fit is \(L W_4\) with \(L=\frac65 H(X-1)-X/10\).
+
+Here is the needed \(F_6\) detector at actual9 with an active later living. If 9 is raw, the original two independent first-eight affine fits force \(B_{9,8}\ne0\) since a zero tap gives their simultaneous raw root. If 9 is living, strict \(\Phi_9=0\) gives \(X_9=h\); the actual \(B\chi_9=(h-1)\chi_L(h)\ne0\) since \(\chi_L(h)=-1/960\). Its only possible \(\chi\)-donor is physical8, with \(\chi_8=1/60\), as \(\chi\) clears7. Hence again \(B_{9,8}\ne0\), without using \(P(h)\). The actual \(Du_9\ne0\) detects the only possible \(F_6\)-kernel through8. Therefore \(D\psi=0\) globally. Its adjacent distinct read kills \(B_{10,9}\) (the raw \(\psi\)-read is \(W_4\ne0\), or the living \(h\)-read is \(1/80\)). Thus \(\Phi\) vanishes at both reads, the active one is \(h\), and the actual raw clock \(d\) kills \(L\). At the active \(h\), \(u_h=0\), so \(\chi=H\psi+ku\) gives \(H=(-1/960)/(1/80)=-1/12\). Now \(L=(1-2X)/10\) has only root \(h\), again impossible for actual raw \(d\ne h\).
+
+## First eight and a nonzero marker: the real affine and active-root test
+
+In original \(X=C\), let \(a_0=c_8\ne0\), let \(H_4\) be the four earlier exterior raw hull and \(m=H_4(0)/P(0)\). Use the actual fourths \(u=X(P-w)+u_0,\ v=H_4-mP+mw+v_0^{\rm core}\), both clearing through7. Their scalar primitives \(J_1=J(XP)\) and \(J_2=J(H_4-mP)\) have a double origin and zero at \(a_0\); their two exterior raw fits are \(H_4\ell_i\), \(\deg\ell_i\le1\). Thus \(J_i=H_4\ell_i-P M_i\) with \(\deg M_i\le2\). The two scalar inputs are independent, by the four raw roots and \(P\ne0\) at each. The genuine \(\tau_8\) and four raw heads plus cores detect \(F_6\), hence \(Du=Dv=0\). In particular if actual9 is distinct from \(a_0\), its tap from8 is zero whenever either actual \(u_8\) or \(v_8\) is nonzero (one always is). Put \(N=\ell_1M_2-\ell_2M_1\), of degree at most three.
+
+Two elementary facts about these **actual** fits will be useful. If \(\ell_1,\ell_2\) are independent and \(N=0\), their common-primitive proof in the tracked first8/nonzero section gives the monomial contradiction: \(J_i=\ell_i K,\ H_4=K+P M\), \(\deg M\le1\), \(M(0)=m\); integration yields \(JK=K(\ell_2-\mu\ell_1)\) for a real \(\mu\), hence \(K\) is a monomial despite its zero at \(a_0\). Only \(P(0)\ne0\) and genuine primitive zeros are used here. Secondly, at any actual quiet living clock \(b\) where both \(J_i\) are zero, \(N(b)=0\). If its actual exterior raw mate compares the two advances from that living donor alone, then \(\ell_1(b)q_2(b)-\ell_2(b)q_1(b)=0\), with \(q_i=J_i'\); differentiating the polynomial cross shows \(N'(b)=0\). This holds even with a zero retap and uses \(P(b)\ne0\).
+
+**Quiet first8; active second.** The two affines are independent as in the tracked proof: a dependent combination would be a scalar primitive divisible by \(P\) with multiplier a multiple of \(X^2\), then zero by the quiet \(a_0\)-read. If 9 is raw, the old distinct/raw or same-clock/raw 9 alternatives give a shared affine zero or \(N=0\), independently of anything later. Otherwise 9 is the active living with \(u_9=0\); its distinct tap from8 was killed, so both advances clear through9. Actual10 is raw. If its clock differs from quiet \(a_0\), \(Du\) pays \(A_{10,8}=0\) (the other possible \(u\)-donor is zero), and \(Dv\) pays \(A_{10,9}=0\) since \(v_9=H_4(c_9)\ne0\) and active \(c_9\) cannot equal raw \(c_{10}\). Both fits vanish at the fresh raw10, contradiction. If raw10 repeats \(a_0\), \(Dv\) still pays \(A_{10,9}=0\); both advance pairs are then actual same-clock reads from8. The double \(N\)-roots at 0 and \(a_0\) force \(N=0\), also impossible.
+
+**Active first8; quiet second.** Here \(u_8=0,\ v_8=H_4(a_0)\ne0\). If 9 is raw, its clock differs from active \(a_0\), the actual tap from8 is zero, and both affinities vanish at raw9. If 9 is quiet living at \(b\), the actual \(9\leftarrow8\) tap was again cut. A raw10 at a clock different from \(b\) first loses tap \(10\leftarrow9\) by \(Du=0\), then \(10\leftarrow8\) by \(Dv=0\); both affines vanish at raw10. For raw10 repeating \(b\), \(Dv=0\) cuts \(10\leftarrow8\) since \(v_8\ne0\) and \(a_0\ne b\); the actual same-clock comparison at \(b\) gives the double root of \(N\), hence \(N=0\). The independent-affine alternative again has the common monomial contradiction. In every branch the two affines are therefore dependent.
+
+The first affine is nonzero: if the raw fit of \(J_1=f\) were identically zero, the three nonzero active \(P\)-roots would all be double \(f\)-roots, beyond degree five. Thus dependence gives a true \(v_*= (v-cu)/k\) with \(Av_*=Xu\), exactly as in \(\texttt{e67ca17b}\): the zero raw advance has primitive \(k X^2P,\ k\ne0\) by differentiation and the four raw roots. The input \(v_*\) has actual scalar \(f'+Xf''\) and raw fit \(H_4/k\). Comparing its fit with the actual fifth raw \(H_4\ell_1\) shows \(f=k\ell_1(f'+Xf'')+P B_2\) for a quadratic \(B_2\). Evaluate at active \(a_0\): \(f(a_0)=f'(a_0)=0,\ f''(a_0)\ne0\), so \(\ell_1(a_0)=0\). This contradicts either fresh raw root above. In the remaining actual raw10 repeat of quiet \(b\), \(\ell_1(b)\ne0\), hence the actual sole \(A_{10,9}\) is nonzero by the nonzero \(\phi_{10}\). As \(Av_*=Xu=0\) on raw10 and \(A_{10,8}=0\), one obtains \(f'(b)+b f''(b)=0\).
+
+Now \(f\) has exact shape \(c_*X^2(X-a_0)^2(X-b)\) with \(c_*\ne0\) by its genuine double origin, the active double root, and the quiet \(b\)-root. The just-earned derivative condition gives \(5+4b/(b-a_0)=0\), so \(b=5a_0/9\). On the other hand, writing \(k\ell_1=\epsilon(X-a_0)\) and comparing the linear and top coefficients in the preceding exact primitive identity gives the tracked
+\[
+ f=\epsilon X(X-a_0)f''+[\epsilon a_0+(1/5-4\epsilon)X]f'.
+\]
+Its derivative at the double \(a_0\) gives \(\epsilon=1/10\); evaluation at \(b\) with \(b f''(b)=-f'(b)\) gives \(b=2a_0/3\). The contradiction retains the real nonzero \(10\leftarrow9\) tap.
+
+Thus no actual first-through-eight order can realize this same-clock raw12 relay with **quiet literal origin**. In the complementary literal-origin-active relay \(P(0)=0\), the same primitive-origin compensation is not valid; that branch is not claimed.
+
+### The complementary active-origin quiet raw12 relay is impossible
+
+**Scope.** Exact real strict aligned ordinary-order-12 width19 ERK, proper nonlocal/full-fourth length three and maximal-nine anchors, wholly raw fifth; quiet living15 / active raw16 and repeated quiet living13 / active raw14. Actual quiet living11 / raw12 repeat one clock with the nonzero literal retap from \(\texttt{2800439a}\). Assume literal origin is \(h\)-active, so \(P(0)=0\), and use the true stationary bank of \(\texttt{7a68dc37}\) and the first-nine veto in \(\texttt{e67ca17b}\). The latter leaves first nonliteral living at most8. This packet excludes only this complementary literal-origin-active relay. It makes no claim about a distinct quiet checkpoint.
+
+## The actual two primitive fits are Radau and the marker is nonzero
+
+Normalize \(X=C/z,\ B=A/z\) at the actual first nonliteral living clock \(z\ne0\), now clock 1; write \(D=BX-XB+B^2\). The actual \(h\)-active anchors are literal origin and living17/18. Hence \(P=XQ_2\) up to simple nonzero scale, with the other two distinct nonzero active roots; all earlier lives are quiet, and every exterior raw clock is nonzero. The true fourth \(g=P(X)-w+u_0\) is corrected on the actual two literal cores, so that it reads zero on all raws **including literal origin**. Both \(g,Xg\) are true \(E_4\) by \(w,Xw\in F_4\). Their actual first living advances vanish by strictness, and their exact fifth scalar reads give \(\int_0^1 P=\int_0^1 XP=0\). Thus after one common nonzero scale the scalar and its exact primitive are
+\[
+ Q_2=X^2-6X/5+3/10,\qquad P=XQ_2,\qquad
+ J P=X^2(X-1)(5X-3)/20 .
+\]
+If \(\tau\) were zero at that first living, the entire true \(F_6\) would vanish there. Since \(X^2g\in E_5\) (genuine \(X^2w\in F_5\)), a third paid exact advance before any nonzero donor would give \(\int_0^1 X^2 P=0\). Together the three true integrals would give \(\int_0^1 X Q_2^2=0\), impossible over the reals. Thus the actual first \(\tau\)-read is nonzero.
+
+Put \(\psi=(X-1)g\in E_4,\ \chi=Bg,\ \Phi=B\psi\). The genuine fifth model at every living is
+\[
+                  \Phi_L=J[(X-1)P]=X^2(X-1)^2(4X-3)/20 .
+\]
+The first possible nonzero \(\psi\)-read is the second nonliteral living: all raws and first living are zero. Hence its literal \(\Phi\)-read is zero, so its clock is necessarily \(b=3/4\), distinct from the old \(0,1\). There are exactly two nonliteral living stages before actual11. At \(b\), \(P(b)=-9/320\) and \(JP(b)=-27/5120\), both nonzero. The actual nonzero \(\psi\)-read at the second living can therefore be used in a real adjacent \(D\)-comparison.
+
+## First8 is impossible
+
+Actual \(F_6\) is detected through8: its genuine \(\tau\)-coefficient is detected at first living8 and the four earlier exterior nonzero raw heads and two literal core axes detect \(U+wP_3\). Both \(Dg,D\psi\in F_6\) genuinely clear through8, so both vanish. If the second nonliteral living is actual9, its distinct adjacent \(Dg\)-read cuts \(B_{9,8}\), since \(g_8=P(1)=1/10\) and \(\chi\) clears8. This gives \(\chi_9=0\), contrary to \(JP(b)\ne0\). If the second is actual10, the third is actual11 at a distinct living clock. The true \(D\psi_{11}\) cuts \(B_{11,10}\), since the sole earlier \(\psi\)-donor is the nonzero \(\psi_{10}\) and \(B\psi\) clears10. Then \(\Phi_{11}=0\) would require one of the already used \(0,1,b\), a contradiction.
+
+## First7 uses the actual third-grade deficit
+
+There cannot be first6 or earlier: actual \(U,w,Xw\) give the two marked head tests at that first fifth-exact living, and at most two exterior raws distinct by the real bank; their weights vanish, leaving only literal origin and contradicting the scalar first moment. If first7 has a full actual \(E_3\) crop through6, all three exterior earlier raw labels are nonzero (the active literal zero cannot match one). Apply the tracked “Physical7 with no raw-zero predecessor” proof of \(\texttt{ERK12-MAXIMAL-ANCHORED-FIRST-TAU-ZERO.md}\): its actual alignment, real \(r,s,1\) heads, strict two fourth advances through8 and polynomial cross use only the true \(E_3\) crop and the actual nonzero predecessor labels, not \(P(0)\ne0\). The alleged new raw8 at zero is already unavailable, and the other local scalar/raw comparisons are unchanged. This rules out the full crop without a literal \(F_3=U\) assumption.
+
+Otherwise genuine \(F_3\subset U+\mathbb Rw\) and the deficient crop imply \(U\nsubseteq F_3\) (the distinct exterior/origin scalar labels already fill \(P_3\)). Use the actual structural argument in “The deficient prefix yields a true cubic probe”: \(d=BX\mathbf1-X^2\mathbf1/2\in U,\ d_2\ne0,\ Bd\notin U\); a nonzero \(Bd\in U\) would span \(U\) with \(d\), and \(Bd=0\) forces the nonzero dirty literal3 and \(d,Xd\) to span \(U\). Thus after an allowed common scale and core correction, \(F_3=\operatorname{span}(d,w)\). An actual nonzero \(E_3\) vector clearing through6 must have nonzero head multiplier, since a zero head would leave four distinct scalar zero labels and the literal \(d_2\)-read. Normalize it as \(q-w+\eta d\). Here \(q(0)=0\) and it agrees with \(P\) at the three earlier exterior raw clocks. **Since \(P(0)=0\)** as well, \(q=P\) as cubics. This is the genuine third-grade \(g=P-w+u_0\) itself (the core correction is forced by the two reads). No projection of \(Ag\) to a fictitious lower grade is made.
+
+Now \(Dg\in F_5\) genuinely clears through7. The three earlier widely distinct raw head clocks and cores already detect \(F_5\), so \(Dg=0\). If the second living were 8, the actual distinct adjacent \(Dg\)-read would give \(B_{8,7}=0\), contrary to its genuine \(\chi_8=JP(b)\ne0\). Thus 8 is raw. The nonzero actual \(\tau_7\) and the four exterior heads through8 give true \(F_6\) detection there. Since \(\chi=Bg\) is now a genuine \(E_4\) column and clears through7, \(D\chi\in F_6\) clears through8 and is zero. Likewise \(D\psi\in F_6\) clears through8 and is zero.
+
+If the second is living9, its exact \(B\chi\)-read is \(J^2P(b)=b^3(b-1)^2/20\ne0\) in genuine \(E_5\). The only possible \(\chi\)-donor is actual raw8, so \(B_{9,8}\chi_8\ne0\). The true \(D\chi_9=0\) then forces \(X_8=b\). At raw8 this differs from the first living clock 1; true \(Dg_8=0\) kills \(B_{8,7}\), making \(\chi_8=0\), contradiction. If the second is actual10, the third living11 is ruled out by \(D\psi\) and \(\Phi_L\) exactly as in the first8 case. These exhaust the actual pre-11 living chronology.
+
+The complementary active-origin relay is therefore excluded, subject to its stated dependencies. The earlier quiet-origin proof and the active-living11 replacement are different packets. No distinction on the still-open actual **distinct** 13/14 quiet checkpoint follows from this note.

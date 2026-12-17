@@ -1,5 +1,7 @@
 # Quiet eight-anchor ERK12 reductions
 
+For the current same-clock exclusion, see [the one-mask proof](#quiet-eight-anchors-one-paid-mask-excludes-every-equal-clock-1112-pair). The earlier exact mixed-orientation proofs are retained for comparison.
+
 ## Quiet proper full-fourth length three: eleven active labels and the quiet-anchor trace
 
 **Scope.** Real strict aligned order-12 width19 ERK in the exact proper nonlocal/two-escape, full-fourth length-three bank, wholly raw fifth, with true terminal spill and the original proper mixed inlet quiet living15 / active raw16. Keep \(W=hP_3+\mathbb R\sigma,\ L_6=W+WY=hP_4+\sigma P_1=\operatorname{Ann}(E_5+\mathbb RT)\) with no nonzero local row, and the genuine stationary decompositions \(F_4=U+wP_1,\ F_5=U+wP_2,\ E_6=P_6\mathbf1+U+wP_3+\mathbb RT,\ \dim U=2,\ YU\subset U\). No literal core, maximal anchored census, or assumption on \(F_3\) is imposed. This is a structural lemma and an actual tail cutoff, not exclusion of a lower-anchor chart.
@@ -292,6 +294,49 @@ up to nonzero scale, with \(F_{72}\) irreducible over the rationals. The four di
 Let \(Q(Y)\) have the coefficients of the cross product of rows 0 and 1 of \(B\). At the actual point either \(Q=0\) or it is proportional to \((Y-b)(Y-c)\). The real \(p(1-Y)\) is divisible by \((1-Y)(Y-b)(Y-c)\). Therefore the four true equations (1) require a **zero determinant** of the \(4\)-by-\(4\) matrix with three columns \(\int_0^1 Y^{3+i+j}(1-Y)Q(Y)\,dY\) (\(i=0,\ldots,3,\ j=0,1,2\), with the same factor 27720) and last column \((i+2)(i+3)a^i\): when \(Q\ne0\), the nonzero \(\alpha\beta_a\) puts that last column in the image; when \(Q=0\), the determinant is zero anyway. No actual \(b,c\) or unknown tableau entry is reduced. At the single chosen residue \((a,m)=(-20,42)\) the cross product is nonzero and the determinant is a unit, as reproduced by the attached exact SymPy code (literal stdin, no arguments). Exact output: `quiet eight/three distinct checkpoint two different raws 113 72 42 -20 [22, 111, 29] 26`. This excludes the stated two different raw clocks only.
 
 Run the [exact replay](erk12-quiet-eight-anchor-distinct-checkpoint-two-different-raws.py) with `python -B` and no arguments. An independent run reproduced `quiet eight/three distinct checkpoint two different raws 113 72 42 -20 [22, 111, 29] 26`.
+
+## Quiet eight anchors: one paid mask excludes every equal-clock 11/12 pair
+
+**Scope and result.** Real strict aligned width-19 ordinary ERK12, the tracked quiet proper nonlocal/two-escape full-fourth length-three bank with wholly raw fifth, true terminal spill, original quiet living15 / active raw16, eight anchors and three active preterminal anchors. The actual checkpoint 13/14 is **distinct**, one active living clock \(g\) and one active raw \(x=q_*\), either order. Then **actual 11 and 12 cannot have the same numerical clock**. Two living sites were already distinct. The same proof now handles both the old equal-clock mixed orientations and the new both-raw equal-clock case. Nothing about different-clock 11/12, repeated 13/14, or unrestricted width is asserted. No arithmetic runner is needed.
+
+Use reflected \(Y=1-C\), \(\beta=b_{\mathrm{out}}Y\), \(a=Y_{15}=Y_{16}\), \(u=Y_{17}\), \(t=Y_{18}\). The published true tail pays \(A_{14,13}=0\), \(S=VA\) supported through12, \(K=SA\) through11, and
+\[
+ S=\beta L+h(Y-a)\kappa_R(Y-x),\quad L(Y)=Y(Y-a)^2/4,\quad
+ K=\beta M+hR_3+s_*\sigma,\quad M(a)=a^4/120 .
+\]
+Here \(\kappa_R,s_*,\beta_a,a\) are nonzero; \(K-\beta M\) kills \(E_6\). All of \(a,x,g,u,t\) are distinct. At \(16,17,18\) the three actual \(h\)-reads at \(a,u,t\) are active; 15 and terminal are \(h\)-quiet and the terminal has \(\beta=0\).
+
+### Actual pair and nonzero supported fifth pools
+
+Suppose \(Y_{11}=Y_{12}=e\). In a mixed pair the raw is active by the equal-mixed bridge below: a quiet raw at the clock of a quiet anchor would have zero \(\sigma\)-read (quotient-label disjointness), so its literal axis would be in the actual \(U\). Its true advance in \(F_5=U+wP_2\) has the earlier active head zeros, then no later quiet raw, and hence would be zero, giving the forbidden unused-stage deletion.
+
+In the both-raw case the same unused-axis test forces actual12 active: if \(h_{12}=0\), the strict \(K_{12}=0\) and its raw weight give \(\sigma_{12}=0\), so \(e_{12}\in U\). There are at least six earlier distinct nonzero active raw heads in that putative quiet case, and no later quiet raw. Since two active raws at one clock are forbidden, actual11 is quiet. If \(\sigma_{11}=0\), its literal axis is again in \(U\), with five earlier nonzero head reads and no later quiet raw, giving the same deletion. Thus the **true** \(K_{11}=s_*\sigma_{11}\ne0\). Strict support gives \(K_{11}=S_{12}A_{12,11}\), so the adjacent tap is genuinely nonzero. There is no claim that this tap could be cut. These arguments use the actual \(r=8\) active raw count and its eight nonzero heads; no literal core assumption.
+
+In either case there is one active raw at \(e\), so \(e\notin\{a,x,g,u,t\}\) by active-raw distinctness and active-anchor separation. Take actual nonzero \(f\in E_5\) zero through10. Its six possible \(hf\)-pools are \(e,x,a,g,u,t\), one active physical read each. The true \(hP_4\)-moments make them barycentric with common numerator \(\rho\). If \(\rho=0\), all six active reads clear; the real \(K(Y-e)f=0\) and its \(\beta M\) compensation on this true sixth then make the quiet ordinary \(f_{15}=0\), since \(\beta_a M(a)(a-e)\ne0\). In a mixed pair the actual degree-five scalar has six zero living/anchored values at \(1,b,a,g,u,t\), with \(b\) the other earlier quiet living clock, so its remaining quiet living read at \(e\) also vanishes. In the both-raw case the actual \(Kf=\beta M f=0\) now gives \(f_{11}=0\), by the true \(K_{11}\ne0\). In either case only the forbidden terminal direction in \(E_5\) would remain. Therefore \(\rho\ne0\).
+
+### A single true advance and two incompatible reads
+
+Set \(z=(Y-e)f\in E_6\). This is a clock mask on the actual columns, not a change of tableau. It clears through12 **even with the nonzero actual \(12\leftarrow11\) tap**. Hence \(Az\in E_7\) clears through14, using the already paid \(A_{14,13}=0\). Its three true \(hP_2\) moments (cost \(2+7+2\le11\)) kill the only possible later \(h\)-active reads, the literal 16,17,18, by their distinct clocks. Thus \(Az=\alpha e_{15}+\gamma T\).
+
+For \(1\le j\le4\) ordinary scalar Fubini gives the exact equations
+\[
+          \beta Y^j z=(j+1)\beta Y^{j-1}Az=(j+1)\alpha\beta_a a^{j-1}.
+\]
+Indeed in reflection the model of \(Az\) is \(\int_Y^1 p_z(s)\,ds\), and the genuine ordinary tests on both sides cost \(7+j\le11\). This does not require the numerical living reads of a pure sixth or seventh to be raw. The terminal contribution vanishes by \(\beta_T=0\).
+
+Let \(P(Y)=(Y-g)(Y-u)(Y-t)\), and for any \(i\in\{g,u,t\}\) let \(\ell_i\) be the degree-three cardinal of \(i\) on \(a,g,u,t\). The actual \(\beta\)-reads of \(z\) are supported only on these four sites: the equal pair is masked and both earlier quiet anchors clear (in a mixed pair the other quiet living site is among the masked pair). Testing the last ordinary equation by the coefficients of \(Y\ell_i(Y)\) gives
+\[
+ i\beta_i(i-e)f_i
+  =\alpha\beta_a a\ell_i'(a)
+  =-\frac{\alpha\beta_a aP(a)}{(i-a)^2P'(i)} .
+\]
+Here \(f_i\) is the **physical living** read at \(i\). Its true \(hf\)-pool is \(\rho/[(i-e)(i-a)P'(i)]\); the actual \(S_i=0\) gives \(\beta_i/h_i=-\kappa_R(i-a)(i-x)/L(i)\). Thus the same left side is
+\[
+                  -\frac{4\kappa_R\rho(i-x)}{(i-a)^2P'(i)} .
+\]
+It follows that \(4\kappa_R\rho(i-x)=\alpha\beta_a aP(a)\) for all three distinct \(i=g,u,t\), already impossible for any two since \(\kappa_R\rho\ne0\). No assumption on \(\alpha\) or the sign of a stage read, no division by the adjacent tap, and no pole/endpoint guard on \(e\) beyond its earned clock distinctness is needed.
+
+The earlier mixed-orientation eliminations below remain reproducible, but the one-mask proof is the direct route to the exclusion. It also covers the equal-clock both-raw case, not covered by those eliminations.
 
 ## Quiet eight anchors: the common ordinary row for equal-clock mixed 11/12
 

@@ -1897,3 +1897,60 @@ This equation does not require a slope or any unknown tableau read to be inverte
 Use the already established degree-75 reverse \(\Xi\) parameter algebra over \(\mathbb Z_{(1013)}\), with its exact elected unordered pair and tagged third, and adjoin \(r\) by the same monic quadratic; \(r'=r_1+r_2-r\). This is the entire rank-150 algebra for the second case. The norm to the pair base of \(a_0+a_1r\) is \(a_0^2+(r_1+r_2)a_0a_1+r_1r_2a_1^2\), valid also when the residue pair splits. The shared exact \(\Xi\) provider computes the five complete residue factors, the simple monic moving polynomial and the elected pair/tag. The norms of the displayed homogeneous evaluation, by residue base degrees \([5,8,8,18,36]\), are \([986,432,565,92,993]\). They are all nonzero, so the multiplication determinant of the homogeneous evaluation is a unit over the localized exact base. Its evaluation at a real tableau role cannot vanish. No fourth-root, fourth-read or extra ordered-knot algebra is needed, and nothing here excludes different early triples or another forward placement.
 
 The same seventh-refund checker has an optional `--coincident-early-triple` mode, followed by the path to `dirk14-unpinned-phi-residual-fourth-passive-replay.py` (pinned source). It retains the byte-identical default symbolic receipts and appends only the rank-150 receipt.
+
+## The whole clock hull pays an unmasked fourth-square interpolation
+
+**Result.** In the actual active two-exterior-copy, reverse rank-three \(\Xi\) carrier, the original fourth-square block profile, normalized by the mixed fourth cofactor, has one polynomial of degree at most five on all eight numerical blocks. In the forward nonalias slot-five chart, this gives one common-clock interpolation system for all four actual forward passive reads, including the determinant-forced fourth clock. It uses the genuine five reverse passives and no new role scan. No unequal-triple class is claimed excluded.
+
+Use reflected clock \(Y=1-C\) throughout. Let \(V=U\cup\{1\}\) be the seven proper labels and the exterior, \(P_V=\prod_{\lambda\in V}(Y-\lambda)\). Write \(z_+,z_-\) for the original forward and unnormalized reverse fourths in the chosen carried read scales. The active two-copy census and its genuine cyclic/pole alternative give
+\[
+ C_\lambda=\langle z_{+,\lambda},z_{-,\lambda}\rangle
+              =\kappa\ell(\lambda)/P_V'(\lambda),\qquad \kappa\ne0,
+\]
+where \(\ell=1\) in the cyclic case and \(\ell(Y)=Y-\beta\) in the pole case. The original reverse cubic has just its live head and its one original dead same-clock mate \(r\). All original forward sixths are zero at \(r\) and at live sites.
+
+### A genuine product with an invariant fifth pays the missing block
+
+Let \(B_\lambda\) be the full original dead-coordinate block at \(\lambda\), omitting \(r\) if present and omitting the literal forward origin at the exterior. At a proper label the exact dead count is \(1+\dim K_{+,\lambda}+\mathbf1_{\lambda=c_Y(r)}\), where \(c_Y(r)\) denotes the reflected clock of \(r\). The true sixths vanish at this reserved \(r\). At the exterior exactly one eligible physical coordinate remains, namely the second exterior; both \(K_+\) axes are proper. Clock invariance of the actual \(K_+\) makes each \(K_{+,\lambda}\) its actual spectral component inside the same \(F_5^+\), so choosing a vector supported on one block costs no extra grade. The saturated local mixed pairing against the fourth (cyclic) or the genuine pole sixth (even at the pole) certifies independence of the remaining fourth direction. Thus on **every** actual block, not just the five measured ones,
+\[
+ B_\lambda=K_{+,\lambda}+\mathbb R z_{+,\lambda},
+ \qquad \dim B_\lambda=1+\dim K_{+,\lambda}.
+\]
+Put \(L_\lambda(f)=\langle f,z_{-,\lambda}\rangle\) on this actual block. It annihilates \(K_{+,\lambda}\) by the true \(5+4\) test, since that invariant component is supported at a single clock.
+
+For every \(k\in K_{+,\lambda}\), the ORIGINAL product \(k\odot z_+\) is a genuine pure of grade at most nine, and is supported on \(B_\lambda\). Its pairing with the genuine reverse fourth is paid at \(5+4+4=13\), giving \(L_\lambda(k\odot z_+)=0\). No transported coordinate product or reflected rooted product is needed.
+
+If \(C_\lambda\ne0\), \(\ker L_\lambda=K_{+,\lambda}\), so multiplication by the local \(z_+\) preserves that kernel. On the one-dimensional quotient it acts by a scalar \(\theta_\lambda\). Apply it to the original local all-ones vector and to \(z_{+,\lambda}\):
+\[
+ z_{+,\lambda}-\theta_\lambda\mathbf1_{B_\lambda}\in K_{+,\lambda},
+ \qquad
+ z_{+,\lambda}^{\odot 2}-\theta_\lambda z_{+,\lambda}\in K_{+,\lambda}.
+\]
+The first equality in the quotient also gives \(C_\lambda=\theta_\lambda L_\lambda(\mathbf1_{B_\lambda})\), so both factors are nonzero. In particular the conclusion holds at the fifth-only clock, even if both axes lie there. If \(C_\lambda=0\), \(L_\lambda\) kills the entire \(B_\lambda\), and therefore also the local square. This uses the actual basis above, not a nondegenerate fourth pairing at a pole; no multiplicative invariance or reciprocal is required there. A nonzero \(z_-\)-read on another physical coordinate of that same block would not matter, since the square is zero off \(B_\lambda\). The exterior is not such a pole: its actual two opposite fourth reads and its nonzero forward fourth at the second exterior make \(C_1\ne0\).
+
+The actual rooted grade-eight square pairs to zero with the genuine reverse \(z_-\) and \(Yz_-\) (total grades twelve and thirteen). There is no contribution at the literal reflected origin since it is originally live. Dividing the cofactor-scaled profile by the one common nonzero \(\kappa\), these are two zero Lagrange moments on \(V\). Thus its interpolant \(\phi\) has degree at most five (successively its coefficients of degrees seven and six vanish), and
+\[
+ \phi(\lambda)=
+ \begin{cases}
+   \ell(\lambda)\theta_\lambda,& C_\lambda\ne0,\\
+   0,& C_\lambda=0 .
+ \end{cases}
+\]
+This replaces the former one-mask condition by an unmasked condition, even when an actual unmeasured proper label is the pole. In that latter case \(\phi\) has the actual factor \(Y-\beta\), and \(\theta\) off the pole is represented by its degree-at-most-four quotient.
+
+### The actual five-clock and forward-four comparisons
+
+Let \(W\subset U\) be the genuine reverse five-passive bank, and \(P_W=\prod_{s\in W}(Y-s)\). At \(s\in W\), \(\gamma_s\ne0\) is the ORIGINAL suffix fourth pool at its clock (\(b_s\) times the carried normalized reverse fourth, including the actual same-clock head-mate sum). The entire true suffix is forward-sixth-clean; since the full eligible block \(B_s\) is spanned by the restricted forward fifth axes and fourth, no coordinate of \(B_s\) is in that suffix. At a measured \(s\), the sole original live copy is in the suffix, and if \(s\) is the head alias its one excluded dead mate is there too. The original reverse fourth total over the whole proper block is zero. Thus \(L_s(\mathbf1_{B_s})=-\gamma_s\); in particular these labels are not poles, consistently with the genuine nonzero five passive reads. It follows that
+\[
+ \phi(s)=-\kappa\,\frac{\ell(s)^2}{\gamma_sP_V'(s)}
+ \qquad (s\in W).
+\]
+Define \(T_4\) by these five values without the common \(\kappa\). Then \(\phi=\kappa T_4+\mu P_W\) for one scalar \(\mu\).
+
+For an actual early forward passive clock \(a\in\{v,w,x,y\}\), put \(\bar a=1-a\). Use the original fourth \(z_+\) corresponding to the paid carried fourth normalization. In the causal same-clock echelon concentration of \(K_+\), the row \(r\) already has zero reads of both axes, so leave it unchanged. Its complete sixth silence then keeps it out of the first seven: the two named axis rows and the four nonliteral passive rows all detect a genuine forward sixth, and physical one is exterior. The first seven are all originally dead. Therefore the carried read at the passive in question only uses original inputs at eligible coordinates \(B_{\bar a}\) (at the same clock and not later). Under this actual row map the local all-ones input gives the true carried seed; the local \(K_+\) part gives zero at the passive, since only the two actual axis rows carry it. Thus at a non-pole the actual seed-divided fourth \(z_a\) is exactly \(\theta_{\bar a}\). This argument permits the fourth passive \(y\) to have the actual fifth-axis clock, without conflating the two physical rows. At a pole both scaled sides are zero. In all cases,
+\[
+             \boxed{\quad \ell(\bar a)z_a
+                    =\kappa T_4(\bar a)+\mu P_W(\bar a),
+                              \qquad a\in\{v,w,x,y\}.\quad}
+\]
+Here \(y\) and the two later early fourth reads are those fixed by the genuine augmented seventh-cut determinant/rank result. At least two of the four labels are measured in \(W\); any one gives the common \(\kappa\) by a nonzero ratio, and the others give actual measured comparisons. If both omitted proper labels occur among the four, eliminating \(\mu\) from their two real rows gives an additional single cross-equation, with nonzero \(P_W\) at those labels. If only one occurs, it determines \(\mu\) and yields no second omitted comparison. The geometry alone does not force an omission into these four.

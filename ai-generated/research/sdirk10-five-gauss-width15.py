@@ -1857,7 +1857,7 @@ def three_distinct_three_early_binary_two_dirty_carriers():
     print("AP unequal-h / invisible zero-Kj / visible fifth / visible fourth; STAR visible three phases:",receipts)
 
 
-def three_distinct_three_early_binary_two_dirty_high_kj():
+def three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=False):
     from itertools import combinations, permutations
     place(1579,(403,772,790,808,1177))
     K=sqrt2_exact_coefficients()
@@ -1890,6 +1890,7 @@ def three_distinct_three_early_binary_two_dirty_high_kj():
             val=ap(val,neg(entry) if odd else entry)
         return val
     receipts=[]
+    invisible=[]
     for is_ap in (True,False):
         if is_ap:
             y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
@@ -1897,10 +1898,11 @@ def three_distinct_three_early_binary_two_dirty_high_kj():
         else:
             y,z,hy,hz=(2,1),(2,q(-1)),(half,half),(half,q(-half))
             Q=[s(2),s(-4),one]; U=ps(Q,s(-half)); m0=strict(U); bh=s(4*inv(3))
-        rows=[]
+        rows,low_rows=[],[]
         for ga in nodes:
             gs=[q(x*inv(ga)) for x in nodes]
             heads,dirty_sixth,clean_sixth,clean_fresh=[],[],[],[]
+            low=[]
             for w in gs:
                 if not is_ap and w==1:
                     continue
@@ -1943,6 +1945,8 @@ def three_distinct_three_early_binary_two_dirty_high_kj():
                         continue
                     x=s(t)
                     T0=[poly_eval(p,x) for p in prim]
+                    if one_dirty:
+                        low.append(check(T0[1]))
                     dirty_rows=(W,c,T0)
                     mr=[determinant([[row[i] for i in ix] for row in dirty_rows])
                         for ix in combinations(range(4),3)]
@@ -1963,9 +1967,18 @@ def three_distinct_three_early_binary_two_dirty_high_kj():
             nr=5 if is_ap else 4
             rows.append(tuple(prod_nonzero(v,count) for v,count in
                               ((heads,2*nr),(dirty_sixth,4*nr),(clean_sixth,8*nr),(clean_fresh,12*nr))))
+            if one_dirty:
+                low_rows.append(prod_nonzero(low,4*nr))
         receipts.append(rows)
-    print("Binary equal-h two dirty and no h-visible Gauss, nonzero Kj: p1579")
-    print("AP / STAR actual head, dirty-sixth, clean-sixth, fresh seventh:",receipts)
+        invisible.append(low_rows)
+    if one_dirty:
+        print("Binary one dirty and no h-visible Gaussian: p1579")
+        print("AP / STAR shared head, clean-sixth, fresh seventh, high-Kj:",
+              [[(r[0],r[2],r[3]) for r in rows] for rows in receipts])
+        print("AP / STAR low-Kj fresh strict fits:",invisible)
+    else:
+        print("Binary equal-h two dirty and no h-visible Gauss, nonzero Kj: p1579")
+        print("AP / STAR actual head, dirty-sixth, clean-sixth, fresh seventh:",receipts)
 
 
 def three_distinct_three_early_binary_two_dirty():
@@ -3808,6 +3821,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-invisible" in argv[1:]:
+    three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=True)
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-two-dirty" in argv[1:]:
     three_distinct_three_early_binary_two_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-many-dirty" in argv[1:]:

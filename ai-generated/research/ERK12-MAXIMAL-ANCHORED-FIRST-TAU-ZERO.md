@@ -1373,3 +1373,70 @@ These follow by dividing \(Jq+qL_1\) by \(X\) and \(J^2q+qM_2\) by \(X(X-1)\); n
 \(X(X-1)[C X-C_2(5X-3)]\). Coprimality with \(X(X-1)\) kills the affine factor, hence \(C=C_2=0\). The first identity would then require \(Q_2\) to divide \(X(X-1)(5X-3)\), impossible. No repeated-clock tap was assumed zero.
 
 Thus the genuinely missing first7 case is excluded without arithmetic. Together with the paid old cases this gives the claimed floor. In particular it does not assume inner alignment in the deficient case.
+
+
+## Without a literal third-grade hypothesis: one stage-eight case remains
+
+**Result and scope.** In the real strictly explicit width-19 ordinary order-12 aligned proper nonlocal/full-fourth length-three chart with nine anchored sites, wholly raw fifth, and the original active proper mixed 15/16 inlet (both members \(h\)-active), the only remaining first-living inventory is actual8 with zero \(\tau\)-read and no earlier exterior numerical zero. In that residual \(U\not\subset F_3\), and \(AU\) has a nonzero quadratic head coefficient. Use the exact stationary transpose and wholly raw rank-six spread
+\[
+ F_4=U+wP_1,\quad F_5=U+wP_2,\quad V=U+wP_3,\quad
+ F_6=V+\mathbb R\tau,\qquad
+ \tau=F_0(C)\mathbf 1-T/(42b_{19}),\quad F_0(X)=XD_5(X).
+\]
+There is **no** assumption on \(F_3\). The [stationary transpose](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md) supplies the two literal \(U\) axes (physical2 and another through5), the actual row bank, and its clock preimages. The maximal-nine argument above, “True complete cubic head and an early cutoff” and “First living is at least eight without a literal third flag,” supplies the first nonliteral living in \(\{8,9\}\), the eight distinct exterior raw clocks and \(w_i=P(c_i)\ne0\) on them, and the eight distinct preterminal anchor clocks (including literal origin, whether weighted or not) with \(P\ne0\) there. The terminal is the ninth anchor. Here \(P\) is the genuine degree-at-most-three head and \(w\) vanishes on anchors. No new runner or change to the old arithmetic is needed.
+
+### A zero first marker: true inner alignment and two literal core reads
+
+Let \(a\ne0\) be the clock of the first nonliteral living row \(j\), with \(\tau_j=0\). Set \(X=C/a,\ B=A/a,\ \widehat b=e_j^*B\); thus the actual inner row has clock \(1\). All actual \(F_6\)-reads vanish there, not necessarily at any other living row. Its true inner output has scalar quadrature through degree five and kills \(F_5\), by applying \(B\) and reading row \(j\). The row
+\[
+ R=\widehat b B-\widehat b(1-X)
+\]
+kills \(E_4\): on scalar \(p\in P_4\) this is the exact \(\int Jp=\int(1-X)p\) identity after its real \(F_5\) correction is killed, and on \(F_4\) the true \(BF_4,XF_4\subset F_5\) suffice. It is supported through \(j-1\). Hence a full \(E_4\) crop there gives \(R=0\), so a nonzero last donor has clock \(1\).
+
+If \(j=8\), the four earlier exterior weighted heads \(\widehat b_i w_i\) have three vanishing moments \(1,X,X^2\), so form a nonzero barycentric measure and all four weights are nonzero. The measure is nonzero because otherwise only literal origin could carry a weight, against the first scalar moment; \(\widehat bU=0\). The \(E_4\) crop through7 is full: \(P_4\) fills the exterior/origin evaluations if distinct, and an exterior zero is separated from literal origin by the nonzero head. Add the two literal core coordinates. Thus raw7 has clock \(1\).
+
+Now put \(\widehat\beta=\widehat b(1-X)\), \(\widehat h=2\widehat\beta B-\widehat\beta(1-X)\). The scalar \(P_3\) moments of \(\widehat h\) vanish by exact inner integration by parts, since on that degree the advance and its first mark are valid modulo \(F_5\). Its actual seventh read is zero because \(\widehat\beta_7=0\), and \(\widehat h\ne0\) at the last nonzero \(\widehat\beta\)-coordinate. One must not assume \(\widehat h U=0\): the stationary transpose gives \(BU\subset F_5\), not \(BU\subset F_4\). Exactly
+\[
+ \widehat h u=-2\widehat b XBu=-2\lambda_2(u)\,\widehat b X^3w,\qquad u\in U ,
+\]
+where \(\lambda_2\) is the genuine quadratic head coefficient in \(Bu\). This follows from \(\widehat b F_5=0\), \(XU\subset U\), and the true \(F_5\) form of \(Bu\). Here \(\widehat b X^3w\ne0\) by the actual fourth barycentric moment. If the other three exterior clocks were nonzero and \(\lambda_2=0\), the core reads and the seventh read would all be zero, and the four distinct remaining exterior/origin clocks would give \(\widehat h=0\) by \(P_3\), a contradiction. Thus with no earlier exterior numerical zero, \(\lambda_2\ne0\) and \(U\not\subset F_3\). This branch remains open.
+
+If an earlier exterior raw is numerical zero, the three other exterior clocks are \(r,s,1\), with \(1\) at actual7. The true scalar hull \(X(X-1)(X-r)(X-s)\) and its first mark give \(r+s=1,\ rs=1/5\). The actual quadrature gives weights \(5/12,5/12,1/12\) at \(r,s,1\). Scale \(w_r=1\); the two marked head moments give \(w_s=-1,\ w_7=5(s-r)\), using \(r(r-1)=s(s-1)=-1/5\). The earlier raw-zero head is nonzero. This fully supplies the old Lobatto fits with the difference \(s-r\) in its actual signed order; the raw zero need not be literal physical6. Indeed in “Paid two probes and the two possible orders at 9/10,” only the first strict zero of their two advances at the numerical-zero raw is used to divide their fifth head corrections by \(X\), and their fits at \(r,s\) are likewise only actual zero reads. In “The same-half raw at 10 is impossible” its sole use is to force the \(X\)-factor of the sixth read. Both later detectors use the four earlier head labels \(0,r,s,1\), their distinctness, and core correction, with every individually used entry of \(B\) at physical8 or later. The four audited continuations (same-half, same-\(d\), and both distinct mixed orders) are therefore excluded by those unchanged providers and replays.
+
+### A first ninth read: one actual fourth, for either marker status
+
+Use original forward \(X=C,\ Jq(x)=\int_0^x q\) and \(D=AX-XA+A^2\). Let \(a=c_9\), \(r=c_8\) (actual exterior raw8), \(H_5=(X-r)H_4\) the monic hull of all five earlier exterior raw clocks, and \(m=H_4(0)/P(0)\). Set
+\[
+ u=X(P-w)+u_0,\quad v=H_4-mP+mw+v_0^{\rm core},\quad
+ \phi=Au,\quad f=J(XP),
+\]
+with actual corrections on the two literal cores. The true fourth \(u\) clears through8 and on every exterior raw; \(v\) clears through7 and has raw8 read \(H_4(r)\ne0\). Both fourth scalar inputs vanish at zero. The actual fifth raw fit \(f+PM_2=\kappa H_5\) is nonzero: if zero, the double scalar origin and \(P(0)\ne0\) make \(M_2\) a multiple of \(X^2\), then \(f(a)=0,\ P(a)\ne0\) kill it. In particular \(\deg P=3,\ \deg f=5\). The actual raw fit of \(Av\) is proportional to \(H_5\), allowing coefficient zero. Subtract the corresponding \(c\phi\). The resulting scalar is a multiple of \(P\) times a degree-two polynomial (the equality on all eight exterior raws is a polynomial equality). The double origin makes this multiplier a multiple of \(X^2\). With the true \(F_5\) wholly raw, we have the actual identity
+\[
+                      Av-c\phi=kXu.
+\]
+Both sides vanish on all raws and agree by the exact scalar fit on every anchor, including terminal. Importantly \(k\ne0\) **without any swap**: zero would make the scalar difference identically zero, so differentiating gives \(H_4=(m+cX)P\), impossible at its four distinct actual nonzero-head roots. Thus \(A_{9,8}\ne0\) and \(v_*=(v-cu)/k\) is a true fourth with \(Av_*=Xu\). Its scalar is \(f'+Xf''\); its raw fit is \(H_4/k\). Comparing to \(\phi\)'s fit yields \(f=\epsilon(X-r)(f'+Xf'')+PB_2\) where \(\epsilon=\kappa k\ne0\). At zero \(B_2(0)=0\). Compare the linear and quintic coefficients to obtain the actual common equation
+\[
+ f=\epsilon X(X-r) f''+[\epsilon r+(1/5-4\epsilon)X]f'.            \tag{1}
+\]
+
+Suppose \(\tau_9=0\). The earlier inner \(E_4\) crop is full: if an exterior numerical zero occurs, \(P_4\) fills the five scalar labels and \(w\) supplies the raw-zero contrast. Otherwise there are six distinct exterior/origin labels. If both \(w,Xw\) were represented on those six by quartics, with first representative \(R_4\), then \(XR_4\) equals the second quartic as a polynomial (difference of degree at most five with six roots). Thus \(R_4\) is cubic, equals \(P\) by the five exterior roots, and gives the wrong read at literal zero. This proves full rank after adding the cores. The true inner alignment above and the nonzero actual 9-from-8 tap give \(r=a\ne0\).
+
+Normalize \(Z=X/a\) and scale \(f\)'s nonzero quadratic coefficient away. Substituting in (1) gives \(Z^2F(Z)\) with
+\[
+ F=1-(t+2)Z+(t+2)(t+3)Z^2/4-(t+2)(t+3)(t+4)Z^3/60,\qquad t=1/(5\epsilon).
+\]
+Here \(F(1)=-(t-1)(t-2)(t-3)/60\). At \(t=1,2\) this root is multiple, impossible because \(f'(a)=aP(a)\ne0\). At \(t=3\) direct integration of \(Z^2-5Z^3+15Z^4/2-7Z^5/2\) and its \(Z\)-mark gives zero. Thus \(\int_0^a f=\int_0^a X f=0\) in the original clocks.
+
+The whole \(F_6\) is now detected through8. Indeed, a nonzero pure sixth clearing there must have a nonzero \(\tau\)-coefficient because \(V\) is detected by the five earlier raw heads and the two literal cores. Normalize this coefficient to one. Its raw polynomial \(F_0+P R_3\) is divisible by \(H_5\). Comparing with the true fifth fit gives \(F_0=L_1 f+P M_3\) for an affine \(L_1\) and a polynomial \(M_3\) of degree at most three. The origin forces \(M_3(0)=0\), so \(F_0=L_1 f+M_2^\# f'\) with \(\deg M_2^\#\le2\). Integrating over \(0,a\) makes the right side zero, by the two just-proved moments and the literal endpoint zeros of \(f\). But \(JF_0(a)\ne0\) at the proper \(D_5\)-root: the exact shifted Legendre identity \(JF_0(X)=X[L_6(X)+(1-X)D_5(X)]/42\) and coprimality of \(L_6,D_5\) apply. This is a contradiction to the nonzero sixth kernel, not an assumption of wholly raw \(F_6\).
+
+Consequently \(Du=Dv_*=0\) by true grade six and strict support. At physical10 its clock differs from \(a\): as a raw it cannot repeat raw8, and as a living site it cannot repeat living9. The adjacent \(Du\)-read kills the actual \(A_{10,9}\) since \(u_9=aP(a)\ne0\). A raw10 would have \(\phi_{10}=0\) but a fresh exterior clock, impossible by \(\kappa H_5\). A living10 has \((Av_*)_{10}=c_{10}^2P(c_{10})\ne0\). Its only possible \(v_*\)-donors are actual8/9, both at \(a\), and its \(A^2v_*\)-read is zero because \(Av_*\) clears through8 and \(A_{10,9}=0\). Thus its actual \(Dv_*\)-read is \((a-c_{10})(Av_*)_{10}\ne0\), also impossible. This eliminates a zero first marker at nine without a clock scan.
+
+### Nonzero first marker: the exact previous continuations apply
+
+At first8 with \(\tau_8\ne0\), the tracked “First nonzero-\(\tau\) living cannot be physical eight” proof is already position-independent in its raw prefix. Its \(H_4\) is the hull of the four earlier exterior raws, its two true \(E_4\) inputs use only \(U,w,Xw\), and \(\tau_8\) and the four distinct earlier exterior heads detect \(F_6\) after the literal cores. All selected input and advance reads through7/8 are zeros by those fits and strictness. The only individually used tap is \(9\leftarrow8\) (including when clocks agree); neither the two independent affines nor the common primitive uses \(F_3\). Thus first8 with a nonzero marker is excluded with the core at any of the supplied early positions.
+
+For first9 with \(\tau_9\ne0\), keep the tracked sections from “A fresh raw11 and raw12 cannot follow living10” to “The last two nonzero-marker maximal-nine continuations.” Their five early raw reads mean the five **exterior** raws through8, not a required consecutive block \(4,\ldots,8\). Their \(H_5\) interpolation, rank-six and higher detection, and exterior raw counts use exactly these five and two literal core corrections; the individual forward taps start at \(10\leftarrow9\), except for the common fourth just re-earned above. Their reverse calibration uses only the same actual inlet and the unchanged late \(W,L_6,\operatorname{Ann}(E_4+\mathbb RT)\) and support. In particular “core at \(2,3\)” in the late active-read census is used only to place the cores outside physical14–18. All exact polynomial and arithmetic parameters therefore stay the same.
+
+For clarity about the permutation suppliers in “the actual \(12\leftarrow11\) tap must vanish”: a moved living11 crosses only9/10, or a moved living12 crosses only9/10/11, each after the true crossed input taps to that living row are zero. Such a permutation preserves actual strictness, conjugates \(A,C\) and all grades and transpose spaces, permutes \(b,h,w,\tau\) on the same indices, and fixes literal origin, both cores (through5), and the whole inlet/tail 13–19. It therefore has the same exact chart. A newly first zero marker at actual9 was just excluded; a newly first nonzero marker has actual10 living and is contradicted by the already proved actual10-raw theorem (which itself uses neither permutation). An adjacent 8/9 move with zero crossed tap is likewise legitimate, contradicting the first8 nonzero-marker veto; alternatively its required nonzero tap is now the direct \(Av_*=Xu\) consequence. No individual equal-clock retap elsewhere was reset. This supplies the old mixed-repeat cut and the final two checked pencils literally.
+
+Thus the independently tracked first-through-seven exclusion, these first-eight/first-nine suppliers, and the existing suffix exclusions leave exactly the first-eight, zero-marker, all-nonzero exterior prefix with nonzero quadratic core advance described above. This is not another anchored census, a thin fourth, a quiet inlet, another forward flag, or unrestricted real width nineteen.

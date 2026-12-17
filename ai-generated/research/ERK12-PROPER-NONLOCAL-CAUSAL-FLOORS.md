@@ -468,3 +468,112 @@ This physical raw eighth has \(w_8\ne0\), by its local contrast with living9 if 
 In fact \(m\ge4\). If \(m=3\) with no exterior raw zero, the three head moments separate its three nonzero head pools; the one at \(z\) is the singleton raw8, with nonzero \(b'_8 w_8\), impossible. If \(m=3\) with one raw zero, the actual scalar grid of the inner method is \(0,r,s,1\) in \(X=C/z\), where the exact moments give the four-node Lobatto grid. Among the remaining exterior raws a label \(r\) or \(s\) must repeat: \(z\) can have no other raw exterior beside stage8 and the genuine living9. The true scalar fourth \(q_f=X(X-1)(X-r)(X-s)\), corrected on the literal core, clears every predecessor through8, so its genuine fifth advance is zero there. Its modeled primitive is nonzero at both \(r,s\). On the two raw reads repeating either of those clocks the true fifth correction is \(wL_2(C)\) (the original length-three head). A nonzero same scalar primitive value on both forces the same \(w\)-read, contradicting the local test. Thus exactly three is impossible.
 
 Consequently at physical9 the five exterior raw donor positions either have five distinct nonzero clocks, or have four distinct nonzero clocks and one raw zero or one repeated nonzero clock (different from \(z\)). The inner method is aligned and the actual last raw tap is nonzero in either case. There is no new arithmetic, no asserted order for a discarded-coordinate system, and no conclusion eliminating these remaining physical-nine inventories.
+
+### Physical nine: nonzero repeated donor abscissae are impossible
+
+**Scope.** Use the actual proper nonlocal full-fourth length-three flag, wholly raw \(F_6\), active mixed proper inlet, and \(F_3=U\) literal at physical 2,3, as in the tracked §§ “Full-fourth length three with literal third core” and “The remaining physical-nine configuration” of `ai-generated/research/ERK12-PROPER-NONLOCAL-CAUSAL-FLOORS.md` (the latter at `cd47494105711366a54327ab32b2f36553604289`). Assume the first nonorigin living stage is physical9 of proper clock \(z\). The normalized true first-eight order-six method is aligned, with \(X=C/z\), \(b'_i=A_{9i}/z\), \(\beta'=b'(I-X)\); actual raw8 has clock 1 and \(b'_8w_8\ne0\). The first two exterior raw heads at 4,5 have distinct nonzero clocks and nonzero \(w\). These are the already paid hypotheses, not a new restriction on the full-fourth chart. The conclusion below narrows stage9, not excludes it.
+
+Let \(m\) be the number of distinct nonzero exterior donor clocks. The earlier cutoff gives \(m=4\) or 5; among exterior positions 1,4–8, \(m=4\) means exactly one repeated clock, allowing literal zero. Neither two actual exterior raws nor a further exterior living read can join an existing two-read fibre: the genuine \(E_5+\mathbb RT\) restriction has only the local features \(1,w\) outside the literal core at a preterminal clock and must fill the fibre (no local \(L_6\)). In particular the repeat cannot be at \(X=1\), since raw8 and genuine live9 already fill it. At any two exterior reads with the same clock the \(w\)-values differ. At a raw numerical zero the head is nonzero, because the other read is the literal origin with \(w_1=0\).
+
+## A nonzero repeat contradicts three genuinely paid primitives
+
+Suppose \(m=4\) and the repeated donor clock is \(e\ne0,1\). At the five distinct exterior labels (including 0 and 1), interpolate the scalar \(P\), degree at most four, with values
+\[
+                         P(X_i)=-(X_i-e)w_i .
+\]
+This is consistent at both reads of \(e\). Correct the two literal core reads by \(u\in U\) to form a genuine fourth column \(v=P(X)\mathbf1+(X-e)w+u\) that clears all physical 1–8. Its genuine scalar model is \(P\) because both \(w,Xw\in F_4\). In particular \(P(0)=P(e)=0\), and \(P(1)=-(1-e)w_8\ne0\).
+
+Use \(A'=A/z\) for the normalized advance on genuine profiles, not a projection or a new outer tableau. At live9 strictness gives \(A'v=A'Xv=0\) on that read; the scalar primitives are exact there since both are in \(E_6\) with \(F_6\) wholly raw. Thus \(\int_0^1 P=\int_0^1 XP=0\). Also \(A'v-JP(X)\mathbf1\) is the actual fifth defect in \(U+wP_2(X)\), with \(JP(x)=\int_0^xP\). Both actual duplicate reads of \(A'v\) are zero by strictness, their \(U\)-reads vanish, and their \(w\)-values differ: their equations force \(JP(e)=0\). No factor of \(w_i\) needs division at either repeated read.
+
+Write \(P=X(X-e)G_2\). On the three coefficients of \(G_2\) the three integrals \(\int_0^1P,\int_0^eP,\int_0^1XP\) have determinant
+\[
+ \det\begin{pmatrix}
+ 1/3-e/2&1/4-e/3&1/5-e/4\\
+ -e^3/6&-e^4/12&-e^5/20\\
+ 1/4-e/3&1/5-e/4&1/6-e/5
+ \end{pmatrix}
+ =\frac{e^3(e-1)^2(5e^2-6e+2)}{7200}.
+\]
+The last quadratic has discriminant \(-4\), so the determinant is nonzero for every real \(e\notin\{0,1\}\), with no assumption that the normalized repeated clock is internal. Thus \(P=0\) contradicts its actual unit read. This veto uses no head-weight positivity, scalar model interpolation at physical9, or cancellation of terminal grade-seven data.
+
+## Zero donor: the earlier placement is impossible, and the later is weighted before it
+
+If the sole duplicate is zero, its raw member is 6 or 7; write its index \(j_0\), and \(k\) for the other member of \(\{6,7\}\). The actual inner adjoint \(h'=2\beta'A'-\beta'(I-X)\) annihilates the true \(E_3\) prefix by order-six integration by parts; its core reads and raw8 read are zero. There are four distinct scalar labels on its remaining exterior positions \(1,4,5,6,7\). The four scalar moments imply that \(h'\) is supported on the zero pair and has opposite reads there. It is nonzero: \(\beta'\mathbf1=1/2\), and at the latest nonzero \(\beta'\) read \(i\), strictness gives \(h'_i=-\beta'_i(1-X_i)\ne0\) (necessarily \(X_i\ne1\)). Thus the latest nonzero \(\beta'\) is the raw zero at \(j_0\), not literal1.
+
+For \(j_0=6\), \(\beta'_7=0\) and \(b'_7=0\) since \(X_7\ne1\) by the full fibre at 1. For \(j_0=7\), suppose \(b'_6=0\). Then \(h'_6=0,\beta'_8=0,\beta'_7\ne0\) give the actual tap \(A'_{76}=0\). We show the same fifth test excludes both cases. In either case \(b'_k=0\), and the inner scalar quadrature really has just the four labels \(0,r,s,1\), where \(r=X_4,\ s=X_5\) are distinct nonzero and not 1. The core weights are zero (true \(AU\subset F_4\) wholly raw at live9), and the zero weights can be pooled at zero for these scalar tests. Exact inner moments through degree five force \(r+s=1,\ rs=1/5\) (test the proper monic quadratic against \(X(1-X)P_1\)), and \(b'_4=b'_5=5/12,\ b'_8=1/12\). The three genuine head moments on \(w,Xw,X^2w\), with the literal origin's head zero, give one barycentric head vector on the four labels, with nonzero scale from raw4. Normalize \(w_4=1\). Then \(w_5=-1,\ w_8=5(s-r)\), and \(w_{j_0}\ne0\) (also true locally). This is the published inner Lobatto comparison, now supported on the actual raw8 output rather than assuming the other donor is absent from original stage operations.
+
+Put \(\delta=s-r,\ \widetilde w=Xw\), and choose the genuine fourth probes
+\[
+ q_f=\tfrac15X(X-1)(5X^2-5X+1),\qquad q_g=X(10X^2-12X+3)/\delta,\qquad
+ v_f=q_f(X)\mathbf1+u_f,\quad v_g=q_g(X)\mathbf1-\widetilde w+u_g .
+\]
+The literal core corrections make them zero on 1–5, and they are zero at \(j_0\). The actual two advances are zero at both \(j_0,k\): if \(j_0=6\) this is strictness; if \(j_0=7\) use the actual \(A'_{76}=0\) earned above. At raw-zero \(j_0\) the scalar primitives have value zero and \(w_{j_0}\ne0\), so each true fifth residual in \(U+wP_2\) has its head multiplier divisible by \(X\). Thus outside the core the advances take the exact forms
+\[
+  A'v_f=Jq_f-\widetilde w\,\delta(X-1)/50,\qquad
+  A'v_g=Jq_g-\widetilde w\,(1-X)/2.
+\]
+Indeed the two remaining affine multipliers are determined by the genuine zero advances at \(r,s\), where \(\widetilde w=r,-s\); substitution using \(r+s=1,rs=1/5\) gives the displayed coefficients. At the other raw \(d=X_k\notin\{0,r,s,1\}\), the first zero advance fixes \(\widetilde w_k=(10/\delta)d^2(d-1)(d-\tfrac12)\). Substituting in the second gives the nonzero value \(5d\,q_f(d)/\delta\), contradiction. This uses the actual tap when the zero is after the quiet donor; one cannot simply discard that donor in the original method.
+
+**Remaining exact inventories.** At physical9 either all the exterior raw clocks at 4–8 are distinct and nonzero, or the sole raw zero is physical7, with actual physical4,5,6 distinct nonzero (and distinct from raw8 at 1) and \(b'_6\ne0\). No numerical scan is used, and neither inventory is excluded here. No implication for other \(F_3\) subtypes, thin fourth, higher first-living stages, or unrestricted ERK12 follows.
+
+### Physical nine: the final zero-abscissa case is impossible
+
+**Exact scope.** Keep the actual real proper nonlocal full-fourth length-three flag, the wholly raw \(F_6\), active proper mixed 15/16 inlet and \(F_3=U\) literal at 2,3. Use the established physical-nine inner alignment and same-clock theorem in `ai-generated/research/ERK12-PROPER-NONLOCAL-CAUSAL-FLOORS.md` (`cd4749410571\)). Physical9 is the first nonorigin living stage, at proper \(z\ne0\); normalized raw8 has \(X_8=1\) in \(X=C/z\) and \(w_8\ne0\). Here take specifically the remaining zero-donor inventory: raw7 is at numerical zero, and the genuine raw4,5,6 clocks \(r,s,t\) are distinct and outside \(\{0,1\}\). The local no-contrast argument gives \(w_7\ne0\). No lower bound on the actual raw6 head or weight is used. This excludes that inventory. Together with the separate repeat/early-zero veto, the five-distinct-nonzero donor inventory is still open.
+
+Use the genuine normalized advance \(B=A/z\), \(JQ(x)=\int_0^x Q\), and denote polynomials evaluated on the true clock by their scalar names. The true flags are \(F_4=U+wP_1\), \(F_5=U+wP_2\). A fourth input corrected by \(U\) has an actual fifth residual \(Bv-JP\in U+wP_2\), where \(P\) is its scalar model. Core corrections here only clear literal physical2,3. There is no multiplication in a projected tableau.
+
+## Two fourth probes force a specific two-moment primitive
+
+Interpolate \(P\) of degree at most four at the five distinct exterior labels \(0,r,s,t,1\) by
+\[
+                         P(x_i)=-x_i w_i .
+\]
+The two zero reads cause no conflict: the marked head \(Xw\) is zero at each. This is a genuinely fourth input \(v=P+Xw+u\), with \(u\in U\) correcting the core, because \(Xw\in F_4\). It clears all physical1–8, with \(P(0)=0\) and \(P(1)=-w_8\ne0\). At live9 the actual strict advances \(Bv,BXv\) vanish. They have grades at most five and six, so their scalar models are exact there by whole raw \(F_6\). Thus for \(G=JP\),
+\[
+       G(1)=0,\qquad \int_0^1 G(x)\,dx=0
+\]
+(the second follows from \(\int_0^1 xP(x)\,dx=0\)). Set \(H=G/(X-1)\), of degree at most four, with zero of order at least two at 0.
+
+Both raw7 at zero and raw8 at one have zero actual advance of \(v\); their two scalar primitive values are zero, but both heads are nonzero. Thus \(Bv-G=w\kappa X(X-1)\) outside the literal core, with \(\kappa\) not yet assumed nonzero. At \(r,s,t\), \(w=-P/X\); the zero advance implies \(H-\kappa P=0\) there. This polynomial also vanishes at zero, and is nonzero: \(H\) and \(P=G'\) have different orders at zero (an order at least two for \(H\), one less for \(P\)), including the case \(\kappa=0\). Hence
+\[
+          H-\kappa P=\gamma R,\quad
+          R=X(X-r)(X-s)(X-t),\quad \gamma\ne0.
+\]
+The simple zero of \(R\) at zero explicitly forces \(\kappa\ne0\) and \(H\) to have **exactly** a double zero there; its fourth degree follows because \(H,P\) have equal degree and \(R\) has degree four. These guards precede any division.
+
+Now use the genuine scalar fourth \(R+u_R\), corrected on the literal core. It clears through raw7, so its strict advance clears through raw8. At the zero raw7 the head correction is divisible by \(X\) by the same paid fifth comparison, and at \(r,s,t,1\) use \(w=-P/X\). Thus \(JR-\ell P\) vanishes at each of \(0,r,s,t,1\) for an affine \(\ell\) (the head correction is \(w X\ell\) outside core). As its degree is at most five,
+\[
+                    JR-\ell P=\mu(X-1)R .
+\]
+Substitution of \(\gamma R=H-\kappa P\) yields
+\(JH=K G+M P\), where \(K=\kappa+\mu\) and \(M=\gamma\ell-\mu\kappa(X-1)\) is affine. At zero, \(JH,G,P\) have orders three, two, one, so \(M(0)=0\) and \(M=\nu X\). Comparing the lowest order and then top degree gives \(K+2\nu=0,\ K+5\nu=1/5\). In particular
+\[
+                    JH=-2G/15+XP/15 .
+\]
+Integrate with weight \(1-X\). On the left, integrating once by parts gives \(\frac12\int (1-X)^2H=\frac12\int XG\), since \(G=(X-1)H\) and \(\int G=0\). On the right, \(\int(1-X)G=-\int XG\) and \(\int X(1-X)P=2\int XG\). The resulting coefficient \(1/2-4/15\ne0\) proves \(\int_0^1 XG=0\) as well.
+
+## A third genuine fourth probe gives the incompatible integral
+
+Define the anchored genuine scalar quartic
+\[
+                    Q=P-G/(\kappa X).
+\]
+It is polynomial and zero at literal zero by the earned double root; at \(r,s,t\) the identity \(H=\kappa P\) gives \(Q=P/X\), and the same is true at 1 because \(G(1)=0\). Thus the genuine fourth input \(Q+w+u_Q\), correcting the literal core, clears through physical6 and at raw8, with sole raw7 read \(w_7\ne0\) on the first eight. Its actual advance vanishes through raw7 by strictness. At raw7 its scalar primitive value is zero and its true fifth head correction must again be divisible by \(X\). Therefore at \(r,s,t\), using \(w=-P/X\), \(JQ-\ell_* P=0\) for an affine \(\ell_*\). It also vanishes at zero, so it is an affine multiple of \(R\) (degree at most five). We have obtained the actual span implication
+\[
+                JQ\in\operatorname{span}(P,XP,H,XH).
+\]
+Here the equivalence of the spans with \(R,XR\) in place of \(H,XH\) follows from \(\gamma R=H-\kappa P\). Since \(JQ=G-\kappa^{-1}J(G/X)\) and \(G=(X-1)H\) belongs to the same span, the latter primitive must belong to it also.
+
+Every generator of this span integrates to zero against \(1-X\): for \(H,XH\) this is \(\int G=\int XG=0\), and for \(P,XP\) use \(P=G'\) and the same moments by integration by parts with zero endpoint \(G\). But with the real nonzero quadratic \(S=H/X^2\), whose constant \(S(0)\) is nonzero, integration by parts gives
+\[
+ \int_0^1(1-X)J(G/X)\,dX
+ =-\tfrac12\int_0^1 X(1-X)^3 S\,dX
+ =-\tfrac12\int_0^1 X(1-X)S\,dX\ne0.
+\]
+For the second equality, the two already paid orthogonal moments are \(\int X^2(1-X)S=\int X^3(1-X)S=0\); expand \((1-X)^2/X=1/X-2+X\). For the inequality use these moments on the affine polynomial \((S-S(0))/X\): they give
+\[
+ S(0)\int_0^1 X(1-X)S\,dX=\int_0^1 X(1-X)S^2\,dX>0.
+\]
+This last strict positive-square step is where real coefficients are needed. The contradictory span is entirely from three actual fourth inputs and their actual fifth residuals. No arithmetic scan, grade-seven model or assumption about the output weight on raw6 is used.
+
+Thus if the first nonorigin living stage in this scoped case is physical nine, all five exterior raw donor abscissae at physical stages 4–8 must be distinct and nonzero. This does not exclude physical nine.

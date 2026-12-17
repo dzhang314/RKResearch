@@ -1726,6 +1726,64 @@ def three_distinct_binary_one_visible():
     print("Low-Kj 20, high-Kj zero 5 / unit repeat 5 / each exterior border 20 / Gaussian 40,60:",receipts)
 
 
+def three_distinct_three_early_zero_kappa_nonbinary_ap():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,_=binary_distinct_polynomials(K)
+    y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
+    one=s(1)
+    X3=[s(-3),one]
+    hw=ap(pm(X3,m0),neg(U))
+    f5=strip(ap(ps(pm(X3,m2),bh),neg(pm(B,hw))),(y,z))
+    assert len(trim(f5))==4 and nm(trim(f5)[-1])
+    R0=interp((y,z,one),(hy,hz,times(pe(m0,one),iv(bh))))
+    mb,mT=strict(R0),strict(T)
+    den=ps(pm(X3,T),bh)
+    N0=ap(hw,neg(ps(pm(X3,R0),bh)))
+    receipt=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+        Py,Pz=times(pe(Pg,y),iv(hy)),times(pe(Pg,z),iv(hz))
+        cuts,rank=[],[]
+        for t in gs:
+            b=s(t)
+            d2=interp((y,z,b),(Py,Pz,[]))
+            A=ap(ps(den,pe(mb,b)),ps(N0,pe(mT,b)))
+            C=ap(ps(pm(X3,Pg),bh),neg(pm(hw,d2)))
+            cuts.append(ideal(f5,3,A))
+            rank.append(ideal(f5,3,C))
+        receipt.append((prod_nonzero(cuts,5),prod_nonzero(rank,5)))
+    print("Width15 three distinct non-Gauss labels early, zero-kappa nonbinary AP: p211")
+    print("25 first clean Gaussian and 25 invariant-carrier tests:",receipt)
+
+
+def three_distinct_three_early_zero_kappa_binary_many_dirty():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,_=binary_distinct_polynomials(K)
+    y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
+    one=s(1)
+    F=strip(ap(ps(U,pe(B,one)),pm([one,one],ap(pm(B,m0),neg(ps(m2,bh))))),(y,z))
+    assert len(trim(F))==4 and nm(trim(F)[-1])
+    Ustar=[s(-1),s(2),s(-half)]
+    Mstar=strict(Ustar)
+    receipt=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+        D2=interp((y,z,one),(times(pe(Pg,y),iv(hy)),times(pe(Pg,z),iv(hz)),[]))
+        H=strip(ap(ps(Pg,bh),neg(pm(m0,D2))),(y,z,one))
+        assert len(trim(H))==3
+        clean_ap=[nm(pe(m2,s(w))) for w in gs]
+        clean_star=[nm(plus(sc(pe(Mstar,s(w)),w-7),sc(pe(Ustar,s(w)),-3))) for w in gs]
+        receipt.append((prod_nonzero(clean_star,5),prod_nonzero(clean_ap,5),ideal(F,3,H)))
+    print("Width15 three distinct outsiders early, zero-kappa binary with three dirty: p211")
+    print("25 STAR Gaussian fifth, 25 AP Gaussian fifth, 5 AP dirty fifth ideals:",receipt)
+
+
 def three_distinct_binary_one_dirty():
     three_distinct_binary_two_visible()
     three_distinct_binary_one_visible()
@@ -3559,6 +3617,10 @@ elif "--ap-both-early-regular-fresh" in argv[1:]:
     ap_both_early_regular_fresh()
 elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
+elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
+    three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-zero-kappa-binary-many-dirty" in argv[1:]:
+    three_distinct_three_early_zero_kappa_binary_many_dirty()
 elif "--three-distinct-outsiders-zero-kappa-binary-one-dirty" in argv[1:]:
     three_distinct_binary_one_dirty()
 elif "--three-distinct-outsiders-zero-kappa-nonbinary-star" in argv[1:]:

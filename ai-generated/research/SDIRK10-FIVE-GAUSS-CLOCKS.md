@@ -237,3 +237,5 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
 - [A single extra numerical node needs at least three rows](SDIRK10-FIVE-GAUSS-CLEAN-SAME-OUTSIDER.md#consequence-without-a-weighted-defect-assumption)
   when there are exactly five pooled nodes and six distinct abscissae.
 - [With two distinct outside abscissae appearing once each, both rows must be among the first five](SDIRK10-FIVE-GAUSS-TWICE-STRICT.md#why-it-applies-to-two-distinct-outsiders-one-early).
+- [Two distinct outsiders at rows 2 and 3 with zero mutual tap](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-STAR.md)
+  are excluded when the first-three parameter is nonzero.

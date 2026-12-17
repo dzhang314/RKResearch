@@ -609,7 +609,78 @@ def twice_strict_clean_window():
     assert counts=={3:12,4:8,6:8}
     print("Width15 twice-strict clean window: 140 monic Gaussian probes at p2617",products)
 
-if "--twice-strict-clean-window" in argv[1:]:
+def star_fifth_identities():
+    # Exact interpolation of the numerator identities: after multiplying by k,
+    # their degree is at most three in k and at most five in y.
+    def exact_mu(poly,y):
+        return sum(Fraction(c)*(Fraction(y**(j+1),j+1)-y**j)
+                   for j,c in enumerate(poly))
+
+    for k in range(1,5):
+        T=[-k-2,k+6,-5,1]
+        Sf=[Fraction(-k-2,2),Fraction(k+4,2),Fraction(-1,2)]
+        e2,f2=Fraction(1-2*k,2),Fraction(k,2)
+        for y in range(6):
+            B=Fraction(4*(y-1)+k*(y-5),3*k)
+            D=Fraction(2,3)*(y+1+Fraction(y-1,k))
+            m=exact_mu([-1,2,Fraction(-1,2)],y)
+            e0,f0=-exact_mu(T,y),exact_mu(Sf,y)
+            Pe=1-Fraction(2*y,k)+(Fraction(1,2)+Fraction(2,k))*y*y
+            Pf=y+Fraction(y-1,k)
+            Ce=-k-6+5*D-Pe
+            Cf=y+Fraction(k+4,2)-D/2-Pf
+            scaleT=Fraction(2,3*k)*ev(T,y)
+            assert B*e0+m*Ce==scaleT*e2 and B*f0+m*Cf==scaleT*f2
+            beta=Fraction(2+k-3*k*y,4)
+            assert f2*e0-e2*f0==-beta*m and f2*Ce-e2*Cf==beta*B
+
+def star_two_early_outsiders():
+    star_fifth_identities()
+    place(211,(55,82,106,130,157))
+    U=[q(-1),2,q(-half)]
+    m=mu(U)
+    def cubic(y):
+        return y**3-9*y**2+18*y-6
+    counts=0
+    receipt=[]
+    for ga in nodes:
+        gauss=[q(z*inv(ga)) for z in nodes]
+        unit_leads,unit_graph,first,second=[],[],[],[]
+        for v in gauss:
+            if v==1:
+                continue
+            for w in gauss:
+                if w in (1,v):
+                    continue
+                R=q(3*v-2*w-1)
+                A=q(cubic(v)*(w-5)-cubic(w)*(v-5))
+                B0=q(4*(cubic(v)*(w-1)-cubic(w)*(v-1)))
+                assert R and A
+                k=q(-B0*inv(A))
+                bv=q(4*(v-1)+k*(v-5))
+                bw=q(4*(w-1)+k*(w-5))
+                T=[q(-k-2),q(k+6),q(-5),1]
+                mv,mw=q(ev(m,v)),q(ev(m,w))
+                units=q(k*bv*bw*ev(T,v)*mv*mw)
+                assert units
+                gv,gw=q(3*k*mv*inv(bv)),q(3*k*mw*inv(bw))
+                p3=[ev(c,0) for c in null_model(
+                    (None,None,U,T,[v],[w],[q(gv-ev(U,v))],[1],[gw],[1],[]))]
+                F=mu(p3)
+                G=mu(F)
+                unit_leads.append(q(R*A))
+                unit_graph.append(units)
+                first.extend(q(ev(F,t)) for t in gauss)
+                second.extend(q(ev(G,t)) for t in gauss)
+                counts+=1
+        receipt.append(tuple(prod_nonzero(a,n) for a,n in
+                            ((unit_leads,12),(unit_graph,12),(first,60),(second,60))))
+    assert counts==60 and len(receipt)==5
+    print("Width15 two early distinct outsiders, star: 60 Gauss roles, 300/300 probes",receipt)
+
+if "--star-two-early-outsiders" in argv[1:]:
+    star_two_early_outsiders()
+elif "--twice-strict-clean-window" in argv[1:]:
     twice_strict_clean_window()
 elif "--clean-same-outsider" in argv[1:]:
     clean_same_outsider()

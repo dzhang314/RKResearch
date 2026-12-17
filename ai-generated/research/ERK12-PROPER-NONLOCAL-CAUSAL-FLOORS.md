@@ -4888,3 +4888,234 @@ This argument uses the actual strict quadrature and the actual
 \(v\)-observables of the original first living. It does not
 replace a physical raw donor by an earlier equivalent stage,
 or impose that \(p\) differ from every donor clock.
+
+
+## First proper nine: a proper critical double is impossible
+
+**Exact scope.** Real strict aligned width-19 ordinary ERK12,
+proper nonlocal/no-local-\(L_6\), the active mixed 15/16 inlet,
+wholly raw \(F_5\), full raw rank-seven \(F_6\), \(U=F_2=\mathbb R d_0\),
+and genuine \(\sigma=h\odot v,\ v=Ad_0\). All numerical \(h\)-pools
+are zero and some numerical \(\sigma\)-pool is nonzero. Suppose the
+first proper living is actual9, there is no exterior numerical
+zero through8, and the genuine critical completed double
+\(c_4=c_5=2q\), \(q=c_3\), is **proper**. This excludes this
+scope in both actual 13/14 orientations. The off-grid critical
+double, zero-prefix and other first-living ordinals are not
+included. The two tail tests below use the existing weighted
+providers, not a new tableau scan.
+
+By the eight-label gauge and the verified one-completion census,
+\(e=2q\) is the unique on-grid double label; there are exactly
+two off-grid labels, one of them \(q\). Indeed proper forward
+roots reduce to \(3\) over 5, whereas \(q=e/2\) reduces to \(4\).
+The other is called \(s\). The late proper reflected labels are
+\(a\) (inlet), \(u,t\) at 17/18, and \(c\) for the living member
+of 13/14. Exactly one of 13/14 lives, by the original adjacent
+tail gate and the actual first proper9. Raw15 at \(a\) cannot
+complete a third exterior member at \(e\).
+
+Throughout use \(Y=1-C,\ D=AY-YA-A^2,\ U_A=VA,\ K=VAA\)
+and the established proper calibration
+\[
+ U_A=\beta L+h(Y-a)R_1,\quad K=\beta M+hR_3+s_*\sigma,
+ \quad VD=0,\quad
+ L(y)=y(y-a)^2/4,\quad M(y)=y^2(6y^2-15ay+10a^2)/120 .
+\]
+Here \(s_*\ne0\), \(V\) stops through14, and the inlet carrier
+\(v_0\) has \(h v_0=0,\ Dv_0=0,\ \beta v_0\,\sigma v_0\ne0\).
+The known root \(d=q_*\) of \(R_1\) is off-grid, with
+\(d=aut/[(a-u)(a-t)+ut]\). The cost-six rows \(VYD,U_AD\)
+are in \(L_6=hP_4+\sigma P_1\).
+All uses of \(h\) and \(\sigma\) below are real individual
+reads or explicit h-neutral carriers.
+
+### Repeated raw13/living14: two true sixth rows with four shared roots
+
+In this repeat, \(a,c\) are both singleton labels: their exterior
+raws are 15 and 13, and \(e\) has already completed both members
+through5. Among the five nonzero exterior labels represented
+through8, at most two are proper singleton labels other than
+\(a,c,e\). Consequently both off-grid labels \(q,s\) are
+represented there once each. Actual raw10,11,12 are exactly
+their remaining mates and the zero singleton, in some order.
+In particular their clocks are distinct and outside
+\(\{a,c,u,t\}\) in reflected coordinates.
+
+Here is the actual repeat carrier also usable without total
+pooling. Take the clock-local \(h\)-neutral column
+\(v_c=h_{14}\mathbf e_{13}-h_{13}\mathbf e_{14}\in E_7\)
+by \(E_7=(hP_2)^\perp\). Its \(\beta\)-read is nonzero
+(\(h_{13}\ne0,\ \beta_{14}\ne0\)); \(K=0\) on the pair
+forces \(\sigma v_c\ne0\) since \(M(c)\ne0\).
+The actual \(Dv_c\) clears through14 by strictness and the
+equal adjacent clocks. The first three \(bY^jD\) moments
+against it are paid by \(j+2+7\le11\). For the fourth,
+\(bY^3D\in W=hP_3+\mathbb R\sigma\), and its actual test on
+\(v_0\) strips the accessory because \(Dv_0=0,\ h v_0=0\).
+It therefore also kills \(v_c\). The four distinct living
+sites 16–19 are killed by these moments, and \(hD v_c=0\)
+kills the remaining active raw15. Thus \(Dv_c=0\).
+
+The two carriers at \(a,c\) remove the entire affine
+accessory of \(VYD\). This \(hP_4\)-row clears active
+\(a,c,u,t\), and clears actual raw12 too because both
+strictly later \(V\)-inputs there have clock \(c\), so its
+12-read is \(c(VD)_{12}=0\). Those five different roots
+give \(VYD=0\). Put \(S=V(Y-c)\); then \(SD=0\), and
+\(S\) stops through12. At raw12, \(S_{12}\ne0\):
+\(\beta_{12}=0\) and the actual \(V\)-read is
+\(h_{12}(Y_{12}-a)(1-a/(2t))\). The real adjacent
+\(SD\)-entry at raw11, whose clock differs, pays
+\(A_{12,11}=0\).
+
+Let \(Z=SA=U_A(Y-c)-K=\beta Q+hP_3-s_*\sigma\), where
+\(Q=(Y-c)L-M\). The actual \(Z\) now stops through10.
+The two true sixth rows \(ZA\) and \([U_A(Y-c)]A\)
+also stop through10: \(U_A\) stops through13, its mask clears
+raw13, and the actual \(A_{12,11}=0\) cuts the remaining tap. Use their genuine scalar densities
+\(\phi_1=\mathcal I Q,\ \phi_2=\mathcal I[(Y-c)L]\), with
+\(\mathcal I f(y)=y^{-1}\int_0^y t f(t)\,dt\), and
+corrections \(hP_4+\sigma\Omega_1(Y)\), exactly the tracked
+zero-total repeat provider. Testing the real rows and \(Z\)
+on \(v_0,v_c\) determines the affine
+\(\Lambda_i=-\Omega_i/s_*\) as the interpolant of
+\(\phi_i/Q\) at \(a,c\), with \(Q(a),Q(c)\ne0\).
+In particular \(R_i-\Lambda_i(Y)Z=\beta B_i+hN_i\) with
+\(B_i=\phi_i-\Lambda_i Q,\ \deg N_i\le4\).
+
+Both \(N_i\) vanish at the four **actual raw** labels
+\(a,c,Y_{11},Y_{12}\). Thus these two polynomials are
+dependent. Their genuine proper reads at \(u,t\) are
+\(-\beta_r B_i(r)/h_r\), with \(\beta_r,h_r\ne0\).
+The resulting determinant of \(B_1,B_2\) on \(u,t\)
+would vanish. The existing density helper, rebound at the
+proper split \(239\), gives 120 unit choices, product 120.
+The rank argument in this paragraph needs only the actual
+repeat carrier, a distinct active raw12 outside
+\(\{a,c,u,t\}\), and a distinct active raw11 not at \(a,c\);
+it does not require pooled equality at either pair.
+
+### Distinct checkpoint: two actually paid off-pole raw reads
+
+The genuine raw member of 13/14 is at \(d=q_*\), so \(s=1-d\):
+it reduces to \(3\) forward over 5, unlike \(q\). First the
+actual \(E_4\) crop through8 is full. Otherwise a nonzero
+fourth clearing it, in \(P_4+d_0+v'P_1\) with
+\(X=C/q,\ v'=v/(\gamma q^2)\), has the form
+\((X-2)(v'-R(X))\) with a literal2 correction. Indeed the
+unequal 4/5 values force the linear coefficient's root 2;
+if that coefficient vanishes identically the scalar fourth
+would have six distinct numerical zeros. Here
+\(R=X^2(X-2)/4+\lambda X(X-1)(X-x)\), \(x=c_6/q\), since
+its actual matched values at \(0,1,x\) are fixed. At proper9
+both this fourth and its first clock mark have zero literal
+advance. Their real scalar primitives are therefore zero.
+With \(k=c_9/q\), eliminating \(\lambda\) gives
+\[
+ (3k^4-30k^3+120k^2-240k+200)x=k^2(3k^2-20k+30).
+\]
+For transparency the two-integral cross determinant is
+\(k^6/7200\) times left minus right. Now \(k\) is a unit
+reducing to \(2\), and the coefficient reduces to \(3k^4\).
+The difference of numerator and coefficient is
+\(10(k-2)^2(k-5)\); hence \(qx\) reduces to \(4\).
+It cannot be proper, \(q\), or \(s\), a contradiction.
+
+Full \(E_4\) pays strict inner alignment at living9, as in
+the old two-double proof. Its actual last tap is nonzero
+by the legal 8/9 swap otherwise. Thus raw8 is at \(p=c_9\).
+The proper double \(e\) cannot be \(p\) (no second completed
+double or third member at 8) or \(1-a\). Its reflected
+value \(e_*=1-e\) is one of \(c,u,t\). Raw10/11/12 have
+three distinct clocks: the remaining \(q\)-mate, numerical
+zero, and either the other \(d\)-raw (if \(s\) was not early)
+or a proper singleton \(r\in\{c,u,t\}\setminus\{e_*\}\).
+This is a count of the actual remaining raws, not a fitted
+extra \(d\)-read. Put \(b=1-q=(1+e_*)/2\).
+
+The true \(A_{14,13}=0\) is already paid by distinct \(VD\),
+so \(U_A\) stops through12, \(K\) through11, and both
+\(H=VYD\) and \(F=U_AD\) clear the active five labels
+\(a,c,u,t,d\). Their affine accessories vanish at \(a\).
+Write \(x=Y_{12}\). If \(x\notin\{c,d\}\), its true
+\[
+ H_{12}=(x-c)(x-d)(U_A)_{12}
+\]
+is nonzero, since \(x\ne a,d\). Eliminate the one remaining
+accessory between \(H,F\): their difference lies in \(hP_4\)
+with five roots, and \(F_{12}=0\) makes \(F=0\).
+If \(x=d\), the two actual \(d\)-raws with unequal \(v\)
+give two zero \(F/h\) equations at \(d\), killing its
+affine coefficient there. If \(x=c\), the actual raw12
+at \(c\) is its singleton (the exceptional \(e\)-double
+has finished), with nonzero \(v\) versus its living mate.
+The same comparison kills the coefficient at \(c\).
+In either case the five roots then give \(F=0\).
+
+We need the two latest actual non-\(d\) raws among 10–12.
+At each, \(K=0\) and
+\(H_j=(Y_j-c)(Y_j-d)(U_A)_j\), as follows.
+If \(x\ne d\), \(F=0\) pays \(A_{12,11}=0\) using
+\((U_A)_{12}\ne0\) and distinct 11/12, giving the ordinary
+11/12 comparisons. If 11 is \(d\), then \((U_A)_{11}=0\)
+and \(F_{10}=0\) pays \(A_{12,10}=0\) (raw10 differs from
+12); it is 10 and 12 that are used. If \(x=d\), then
+\((U_A)_{12}=0\), \((U_A)_{11}\ne0\) and \(F_{10}=0\)
+pays \(A_{11,10}=0\); use 10 and 11 instead. These are real
+\(K=0\) tests by the same actual \(U_A\) support and taps.
+
+For clarity, when the \(d\)-raw between a tested column
+of clock \(y\) and the checkpoints has literal tap \(g\),
+it is **retained**. With its clock \(X_*\), the two later
+clock sums at \(c,d\), and \(VD=0\) at the intermediate
+and the tested column, expansion gives
+\[
+ H_j=(y-c)(y-d)(U_A)_j
+   -(X_*-c)(X_*-d)V_*g-(X_*+y-c-d)(U_A)_*g.
+\]
+This follows by substituting the two direct sums
+\(S_*=(U_A)_j-V_*g\) and
+\(T_*=yS_*+(y-X_*)V_*g-(U_A)_*g\) into
+\((y-c-d)T_*+cdS_*+X_*(y-X_*)V_*g-X_*(U_A)_*g\).
+Here \(X_*=d,\ (U_A)_*=0\), so both corrections vanish.
+The other intermediate raw has already had both relevant
+taps cleared in the above actual cases, not by same-clock
+division.
+
+Finally cancel the actual affine accessory by using
+\(H-\lambda(Y-a)K\) where the accessory in \(H\) is
+\(\lambda s_*(Y-a)\sigma\). For
+\(\Pi(Y)=(Y-c)(Y-d)(Y-u)(Y-t)\), the very same
+five-node scalar interpolation as the tracked distinct
+provider gives
+\[
+ G(y)=-4R_1(y)M(y)/y+
+       \frac{4R_1(a)M(a)}{a\Pi(a)}\Pi(y),\qquad
+ J(y)=(y-c)(y-d)(y-a)R_1(y).
+\]
+At \(c,u,t\) use \(U_A=0\); the actual raw \(d\)
+instead gives a zero of the interpolant, exactly the same
+formula since \(R_1(d)=0\). Thus each of the two actual
+cleaned raw reads requires \(J(y)=\lambda G(y)\).
+Their labels are either \(1,b\) or a pair from \(1,b,r\).
+The old \(J,G\) evaluator accepts the same formula with
+grid \((a,c,d,u,t)\), and a common scaling of \(R_1\)
+changes nothing. At the proper split
+\(283:\{69,106,142,178,215\}\), all 360 \(1,b\) comparisons
+and all 1440 comparisons of \(r\) with \(1\) or \(b\)
+are units, with products 100 and 116. All divisions and
+the \(q_*\) evaluations are checked on these fixed roles.
+
+
+**Reproduction.** From the repository root, run:
+
+```sh
+python -B ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+  ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+  ai-generated/research/erk12-zero-total-two-living-omissions.py \
+  ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+  ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+The helper pins and preserves all four earlier providers. Independent replay exited zero with empty stderr and stdout SHA-256 `345dc6dfd5413a100c99132ea98d1941e8c43068fa73cf722286f9197f92adb3`.

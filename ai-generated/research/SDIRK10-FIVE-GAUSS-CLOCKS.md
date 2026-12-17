@@ -250,4 +250,4 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   are excluded when the first-three parameter is nonzero, whether either quadratic defect is zero or nonzero. Both outsiders in rows 2 and 3 remain separate.
 
 - [Zero-parameter progression at rows 2 and 3](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-AP.md) is excluded in both the binary and nonbinary cases.
-- [Nonzero-parameter progression at rows 2 and 3](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP-REGULAR-FRESH.md) is excluded when the fourth and fifth Gaussian abscissae are fresh and the stated defects and projection coefficient are nonzero. Repeats and the degenerate coefficients remain separate.
+- [Nonzero-parameter progression at rows 2 and 3](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP.md) is excluded in every fresh, repeated, zero-defect, and lost-degree case.

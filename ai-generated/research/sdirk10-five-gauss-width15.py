@@ -1642,7 +1642,297 @@ def zero_kappa_ap_binary():
           tuple(prod_nonzero(v,c) for v,c in
                 zip((rows,clean,six,quartic,third),(125,125,500,150,300))))
 
-if "--zero-kappa-ap-binary" in argv[1:]:
+
+def q3_drop_ring(P):
+    assert len(P)==4 and P[-1]
+    def val(A):return divrem(A,P)[1]
+    def s(x):return [q(x)] if q(x) else []
+    def a(*L):
+        out=[]
+        for x in L:out=add(out,x)
+        return out
+    def d(x,y):return sub(x,y)
+    def m(*L):
+        z=s(1)
+        for x in L:z=val(mul(z,x))
+        return z
+    def ii(x):
+        out=solve(trans([(val([0]*j+x)+[0]*3)[:3] for j in range(3)]),[1,0,0])
+        assert m(x,out)==[1]
+        return out
+    def evalx(C,x):
+        y=[]
+        for c in reversed(C):y=a(m(y,x),c)
+        return y
+    def val_u(c):return val(c)
+    def lag(X):
+        basis=[]
+        for i,x in enumerate(X):
+            b=[s(1)]
+            f=s(1)
+            for j,y in enumerate(X):
+                if j==i:continue
+                b=[a(c,m(s(-1),y,z)) for c,z in zip([[]]+b,b+[[]])]
+                f=m(f,d(x,y))
+            fact=ii(f)
+            basis.append([m(c,fact) for c in b])
+        return basis
+    def interp(V,Y):
+        return [a(*(m(r[i],b) for r,b in zip(V,Y))) for i in range(3)]
+    def dotq(x,y):return a(*(m(a0,b0) for a0,b0 in zip(x,y)))
+    return s,a,d,m,ii,evalx,val_u,lag,interp,dotq
+
+def drop_q3_one_frame(dat,ga,v,kind):
+    H,k,D,W,e,Un,Tn,mn,Bn,*_=dat
+    if kind==3:Q=D
+    else:Q=u_eval(mn,[v])
+    s,a,d,m,ii,evx,vl,lag,itp,dot=q3_drop_ring(Q)
+    u=[0,1]
+    H0,kk=vl(H),vl(k)
+    kin=ii(kk)
+    ih=ii(H0)
+    U=[m(vl(x),ih) for x in Un]
+    def h(x):return a(s(1),m(d(x,s(1)),kin))
+    def d1(x):return m(s(2*inv(3)),a(x,h(x)))
+    X=[s(1),a(s(1),u),a(s(1),m(s(2),u))]
+    G=[evx(U,x) for x in X]
+    if kind==3 and v==1:
+        assert not G[2]
+        b=norm(u_eval(Bn,[1]),Q)
+        assert b
+        return b,[]
+    assert (not G[2])==(kind==3)
+    t=m(s(2),u,d(m(s(3),u),s(2)),ih)
+    N=[ [[],[],[]], [u,[],[]], [d(m(s(2),u),t),t,[]] ]
+    Vlag=lag(X)
+    v=s(v)
+    if kind==3:
+        g4=m(vl(u_eval(mn,v)),m(s(3),kk),ii(vl(u_eval(Bn,v))))
+        assert norm(g4,Q)
+        drop=2
+        dirty=[0,1,3]
+    else:
+        g4=[]
+        drop=3
+        dirty=[0,1,2]
+    vv=v
+    X=X+[vv];G=G+[g4]
+    DD=d(g4,evx(U,vv))
+    inv_delta=ii(DD)
+    def targets(w,g):
+        return [d(w,s(1)),a(d(m(s(half),w,w),w),g),
+                a(d(m(s(inv(3)),w,w,w),m(w,w)),m(d1(w),g))]
+    t4=targets(vv,g4)
+    r4=[dot(row,t4) for row in Vlag]
+    Nd=[row+[[]] for row in N]+[r4+[[]]]
+    P=itp(lag([X[i] for i in dirty]),[G[i] for i in dirty])
+    GL=lag([X[i] for i in dirty])
+    def cols(N,X,G):
+        L=[[a(c,s(1)) if i==j else c for j,c in enumerate(r)] for i,r in enumerate(N)]
+        xx=[m(x,x,x) for x in X]
+        xg=[m(x,g) for x,g in zip(X,G)]
+        f=[d(g,evx(P,x)) for x,g in zip(X,G)]
+        Lf=[dot(r,f) for r in L]
+        xf=[m(x,b) for x,b in zip(X,f)]
+        E=[d(dot(r,xx),m(s(inv(4)),x,xxi)) for r,x,xxi in zip(L,X,xx)]
+        F=[dot(r,xg) for r in L]
+        J=[d(m(x,lf),a(dot(r,xf),dot(r,Lf))) for x,lf,r in zip(X,Lf,L)]
+        return E,F,J
+    E,F,J=cols(Nd,X,G)
+    j0=ii(J[drop])
+    def read(E):
+        j=m(E[drop],j0)
+        poly=itp(GL,[m(d(E[i],m(j,J[i])),ii(G[i])) for i in dirty])
+        return j,poly
+    jE,pE=read(E);jF,pF=read(F)
+    gs=[q(z*inv(ga)) for z in nodes]
+    cuts=[]
+    for w in gs:
+        wc=s(w)
+        vint=vv[0]
+        for isdirty in (False,True):
+            if (isdirty and (w==1 or (kind==3 and w==vint))) or (not isdirty and kind==4 and w==vint):
+                continue
+            z=evx(P,wc) if isdirty else []
+            t5=targets(wc,z)
+            lh=m(d(m(d(h(wc),s(1)),z),dot(U,t5)),inv_delta)
+            tprev=[d(b,m(lh,pow0)) for b,pow0 in zip(t5,[s(1),vv,m(vv,vv)])]
+            r5=[dot(row,tprev) for row in Vlag]+[lh]
+            E,F,J=cols([r+[[]] for r in Nd]+[r5+[[]]],X+[wc],G+[z])
+            q0=d(E[-1],a(m(J[-1],jE),m(z,evx(pE,wc))))
+            q1=d(F[-1],a(m(J[-1],jF),m(z,evx(pF,wc))))
+            h1=gcd_poly(gcd_poly(Q,q0),q1)
+            assert len(h1)==1,(kind,ga,vint,w,isdirty,h1)
+            cuts.append(h1[0])
+    return None,cuts
+
+def ap_both_early_drop_guards():
+    place(1000033,(264181,457184,500017,542850,735853))
+    data=ap_early_u_frame()
+    g3,g4,b,clean5=[],[],[],[]
+    m=data[7]
+    U=data[5]
+    mm,Xm=u_mu(m),u_mu([[]]+U)
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        for v in gs:
+            for k,bank in ((3,g3),(4,g4)):
+                b0,cuts=drop_q3_one_frame(data,ga,v,k)
+                if b0 is not None:
+                    b.append(b0)
+                bank.extend(cuts)
+            for w in gs:
+                A=u_eval(mm,[w])
+                B=u_eval(m,[1]) if v==w==1 else sub(scale(u_eval(m,[w]),v),u_eval(Xm,[w]))
+                assert len(A)==len(B)==4
+                h=gcd_poly(A,B)
+                assert len(h)==1
+                clean5.append(h[0])
+    print("Width15 both-early AP drop guards: 5 repeated-fourth, 160/200/125 exact cuts at p1000033")
+    print("Exact repeated-fourth/clean-third/clean-fourth/clean-fifth products:",
+          tuple(prod_nonzero(a,n) for a,n in ((b,5),(g3,160),(g4,200),(clean5,125))))
+
+
+def ap_both_early_lost_degree():
+    place(10079,(613,2326,5040,7754,9467))
+    T=[-15,23,-9,1]
+    grid,defect,clean,lead,first,second=[],[],[],[],[],[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        for w in gs:
+            grid.append(q(w-7))
+            defect.append(q(ev([2,-4,1],w)))
+            if w==1:
+                continue
+            clean.append(q(ev([-10,42,-15,1],w)))
+            lead.append(q(29*w-95))
+            P0=sub(scale([-1,1],q(29*w-95)),scale(T,q(w-7)))
+            F=mu(P0)
+            G=mu(F)
+            first.extend(q(ev(F,t)) for t in gs)
+            second.extend(q(ev(G,t)) for t in gs)
+    receipt=tuple(prod_nonzero(a,n) for a,n in zip(
+        (grid,defect,clean,lead,first,second),(25,25,20,20,100,100)))
+    print("Width15 both-early nonzero-kappa AP, lost degree u=2: p10079")
+    print("25/25 first-change, 20/20 fifth, 100/100 true paid probes:",receipt)
+
+
+def ap_early_repeat_raw(data,v,old):
+    H,k,D,W,e,U,T,m,B,Ce,Cf,Ze,Zf,e2,f2=data
+    bn=u_eval(B,[v])
+    beta=add(scale(e,v),mul(U[2],bn))
+    evv,fvv=u_eval(e2,[v]),u_eval(f2,[v])
+    if old:
+        z1=mul(D,u_eval(B,[1]))
+        er=add(mul(e,u_eval(Ce,[1])),mul(z1,bn))
+        fr=add(mul(e,u_eval(Cf,[1])),mul(z1,beta))
+    else:
+        er=sub(mul(D,bn),u_eval(Ze,[v]))
+        fr=sub(mul(D,beta),u_eval(Zf,[v]))
+    return sub(mul(fvv,er),mul(evv,fr))
+
+def ap_early_repeat_other(data,v,phi,old):
+    H,k,D,W,e,U,T,m,B,*_=data
+    r0,r1,hh=phi(U),phi([[]]+U),phi(T)
+    if old:
+        bn=u_eval(B,[v])
+        return add(scale(mul(e,hh),1-v),mul(bn,sub(r0,r1)))
+    return sub(r1,scale(r0,v))
+
+def ap_repeat_clear(data,v,phi,old):
+    H,k,D,W,*_=data
+    clear=mul([0,0,0]+W,mul(H,mul(D,k)))
+    L=ap_early_repeat_raw(data,v,old)
+    G=ap_early_repeat_other(data,v,phi,old)
+    if old:
+        clear=mul(clear,k)
+        G,rem=divrem(G,k)
+        assert not rem
+    Q,rem=divrem(L,clear)
+    assert not rem
+    return Q,G
+
+def ap_repeat_exact_degrees():
+    global q,inv
+    qr,ir=q,inv
+    q=lambda a:a
+    inv=lambda a:Fraction(1,a)
+    try:
+        data=ap_early_u_frame()
+        assert scale(u_eval(data[7],[1]),6)==mul([-2,1],[-2,1,4])
+        for v in range(2,6):
+            for i in range(4):
+                def phi(a):return a[i] if i<len(a) else []
+                for old in (False,True):
+                    L,G=ap_repeat_clear(data,v,phi,old)
+                    cap=6 if old else 3
+                    assert len(L)<=cap+1 and len(G)<=cap+1
+    finally:
+        q,inv=qr,ir
+
+def ap_both_early_regular_repeats():
+    ap_repeat_exact_degrees()
+    place(1000033,(264181,457184,500017,542850,735853))
+    data=ap_early_u_frame()
+    H,k,D,_,_,U,T,m,B,Ce,Cf,*_=data
+    Q=[-2,1,4]
+    E0=u_scale(u_mu(T),[-1])
+    F0=u_mu(u_sub([[]]+U,u_scale(T,U[2])))
+    ce1,cf1=u_eval(Ce,[1]),u_eval(Cf,[1])
+    fixed=[norm(ce1,Q),norm(cf1,Q)]
+    assert all(fixed) and all(norm(a,Q) for a in (H,k,D))
+    oldcuts,repeatcuts,guards,fresh=[],[],[],[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        for v in gs:
+            if v==1:
+                continue
+            for s in gs:
+                for r in (1,2):
+                    def phi(a):
+                        for _ in range(r):
+                            a=u_mu(a)
+                        return u_eval(a,[s])
+                    for old,bank in ((False,repeatcuts),(True,oldcuts)):
+                        L,G=ap_repeat_clear(data,v,phi,old)
+                        size=7 if old else 4
+                        assert len(L)==len(G)==size
+                        g=gcd_poly(L,G)
+                        assert len(g)==1
+                        bank.append(g[0])
+        for w in gs:
+            if w==1:
+                continue
+            Tw,Uw=u_eval(T,[w]),u_eval(U,[w])
+            Ev,Fv,Bv,mv=u_eval(E0,[w]),u_eval(F0,[w]),u_eval(B,[w]),u_eval(m,[w])
+            cv,fv=u_eval(Ce,[w]),u_eval(Cf,[w])
+            k3=scale(mul(k,D),3)
+            for s in gs:
+                for r in (1,2):
+                    def phi(a):
+                        for _ in range(r):
+                            a=u_mu(a)
+                        return u_eval(a,[s])
+                    R=sub(phi([[]]+U),phi(U))
+                    D0=scale(phi(T),w-1)
+                    an=sub(mul(D0,Uw),mul(Tw,R))
+                    ad=mul(H,D0)
+                    E=mul(H,add(mul(mul(k3,ad),Ev),mul(cv,an)))
+                    F=add(mul(mul(k3,ad),sub(Fv,mv)),mul(an,add(fv,mul(D,Bv))))
+                    guards.append(norm(D0,Q))
+                    fresh.append(norm(sub(mul(cf1,E),mul(mul(H,ce1),F)),Q))
+    print("Width15 both-early AP regular repeats: exact degree and two-root guards at p1000033")
+    print("200/200 regular repeat pairs, double-1, 200/200 repeated fourth probes:",
+          tuple(prod_nonzero(a,200) for a in (oldcuts,repeatcuts)),
+          tuple(fixed),tuple(prod_nonzero(a,200) for a in (guards,fresh)))
+
+if "--ap-both-early-regular-repeats" in argv[1:]:
+    ap_both_early_regular_repeats()
+elif "--ap-both-early-lost-degree" in argv[1:]:
+    ap_both_early_lost_degree()
+elif "--ap-both-early-drop-guards" in argv[1:]:
+    ap_both_early_drop_guards()
+elif "--zero-kappa-ap-binary" in argv[1:]:
     zero_kappa_ap_binary()
 elif "--zero-kappa-ap-nonbinary" in argv[1:]:
     zero_kappa_ap_nonbinary()

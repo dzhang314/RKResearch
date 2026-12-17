@@ -481,15 +481,16 @@ and the identical equation at a distinct clean clock \(y\) for raw11.
 
 #### Exhaustive physical 11 census
 
-**Dirty at the same clock \(x\).** On raw11, \((U_A)_{11}=0\) and \(K_{11}=s_*\sigma_{11}=(U_A)_{12}A_{12,11}\). The literal two-tap calculation including the now present two-step through raw12 gives
+**Dirty at the same clock \(x\).** On raw11, \((U_A)_{11}=0\) and \(K_{11}=s_*\sigma_{11}=(U_A)_{12}g\ne0\), where \(g=A_{12,11}\). The true \(D_{12,11}=0\) at equal clocks does not set \(g=0\). The two direct \(V\)-taps into living13/14 have sum \(S=(U_A)_{11}-V_{12}g\); denote their \(Y\)-weighted sum by \(T\). At either of these later living rows \(i\), \(D_{i,11}=(x-Y_i)A_{i,11}-A_{i,12}g\), since \(A_{14,13}=0\). Thus \(VD_{11}=0\) gives \(xS-T=K_{11}\), and \(VD_{12}=0\) makes the two-step contribution to \(H_{11}\) equal to \(-xK_{11}\). The actual identity is
 \[
-                   H_{11}=(c+d-2x)K_{11}.
+ H_{11}=(x-c-d)T+cdS-xK_{11}
+       =(x-c)(x-d)S+(c+d-2x)K_{11}.
 \]
-Indeed for \(i=13,14\), \(D_{i,11}=(x-Y_i)A_{i,11}-A_{i,12}A_{12,11}\), with no step through 13 because \(A_{14,13}=0\). The direct two \(V\)-terms in \(H_{11}\) sum to \((x-c)(x-d)(U_A)_{11}+(c+d-x)K_{11}\), by \(VD_{11}=0\); the step through 12 contributes \(-xK_{11}\) by \(VD_{12}=0\). Since \(h_{11}=0\) and \(\sigma_{11}\ne0\), this says \(\lambda(x-a)=c+d-2x\). If \(x=c\) or \(d\), (5) and \(G_*(x)=-4R_1(x)M(x)/x\ne0\) give \(\lambda=0\), contradiction. Otherwise (5) requires
+Consequently the dirty \(h_{11}=0\) read and the actual clean ratio \(V_{12}/(U_A)_{12}=\theta/R_1(x)\) give
 \[
-            (x-a)J_*(x)-(c+d-2x)G_*(x)=0 .
+      \lambda(x-a)=c+d-2x-(x-c)(x-d)\theta/R_1(x).
 \]
-The two fixed possibilities \(x=u,t\) or \(x=1\) both fail the exact root checks below. A different-clock dirty11 was already excluded by \(K_{11}=0\).
+At \(x=c,d\) the correction vanishes, and (5) with \(G_*(x)\ne0\) gives \(\lambda=0\), a contradiction. At \(x=u,t,1\) combine with (5) and clear \(R_1(x)\ne0\); the corrected exact test is below. A different-clock dirty11 was already excluded by \(K_{11}=0\).
 
 **Clean at a different clock.** The two clean raw clocks must differ and neither is \(a\). If both are proper, retain the already verified two \(K\)-pools (2) and first-clean moment, the fixed three-by-three exclusion. Otherwise one is reflected 1 and the other is a proper \(y\ne a\). The two instances of (5) require
 \[
@@ -497,7 +498,12 @@ The two fixed possibilities \(x=u,t\) or \(x=1\) both fail the exact root checks
 \]
 All fixed role pairs fail below, in either physical orientation of the zero. This is the entire actual raw11 census, as no other proper life is before 13.
 
-**Exact fixed grid.** Use the same 239 split proper residues and checksummed old provider at `f506bf8`, `ai-generated/research/erk12-zero-total-pooled-tail-replay.py`. The shared successor `python -B erk12-zero-total-distinct-tail-replay.py erk12-zero-total-pooled-tail-replay.py` checks its SHA and reproduces the old receipts. It uses \(R_1=y(a-u)(a-t)+(y-a)ut\) with arbitrary common nonzero scale, and multiplies \(J_*,G_*\) by 120. The new products are \(60/25\) for dirty proper, \(30/10\) for dirty zero, and \(120/216\) for zero/proper clean. For the last group one modular role \((61,120,179,99)\) has zero first residue and nonzero complementary residue 167, with the same genuine simultaneous sign conjugation already proved in the tracked two-living floor. No other arithmetic or unknown coefficient reduction is used.
+**Exact fixed grid.** The same linked replay runs the checksummed pooled-tail provider and preserves the old 239 transcript. Only its \(120/216\) zero/proper clean product is used here: its one first-residue collision \((61,120,179,99)\) has complementary residue 167 by the tracked two-living conjugation. The old \(60/25,30/10\) numbers are historical only. For the corrected dirty test rebind the same \(J,G\) evaluator to the split 113, with five proper simple residues \(7,21,57,93,107\). In its common scaling let \(R(y)=y(a-u)(a-t)+(y-a)ut\). The calibrated \(R_1=-R/[4t(a-2u)]\) gives \(\theta/R_1(x)=2(a-2u)(a-2t)/R(x)\). The checked expression is
+\[
+ R(x)[(x-a)J(x)-(c+d-2x)G(x)]
+ +(x-c)(x-d)\,2(a-2u)(a-2t)G(x).
+\]
+It has products \(60/44\) (proper-late) and \(30/48\) (numerical zero), with each \(R(x)\) nonzero. No unknown tableau coefficient is reduced. Run `python -B erk12-zero-total-distinct-tail-replay.py erk12-zero-total-pooled-tail-replay.py` from this directory.
 
 **Raw13 repeats living14.** Mark \(S=V(Y-c)\), supported through 12, and \(Z=SA=U_A(Y-c)-K\) by \(VD=0\), supported through11. A raw12 must be clean: a dirty has \(U_A=0\) and would give \(Z_{12}=-s_*\sigma_{12}\ne0\). Its proper label \(x=u\) or \(t\) is excluded by (2) at \(c\), (3) at \(x\) (both actual pair reads are after 11), and the first-clean integral, another fixed three-by-three. The same gate applies whenever the last active clean raw on one of \(u,t\) has its actual \(Z\)-read zero: in particular in the next paragraph if that raw is physical11. The first-clean role differs from \(a,c,x\) in both uses.
 

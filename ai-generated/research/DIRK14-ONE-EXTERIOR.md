@@ -1546,3 +1546,52 @@ At \(1013\) the degree-75 parameter norm has residue factor degrees \([5,8,8,18,
 The replay is `DIRK14-REVERSE-XI-SEEDLESS-FORWARD-ROW8-REPLAY.py` supplied beside this note. Run it from the repository root with sole argument `ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py` (`85cdf916e0d130e1350ba80f910f553c10897539e80997f29acae269d04f45cd`). It executes the exact supplier in a non-main namespace, changes no existing runner or historical stdout, and checks the actual denominator, paid factor, monic lift dimensions and residual gcds.
 
 From the repository root, run `python -B ai-generated/research/dirk14-reverse-xi-seedless-forward-row8-replay.py ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py`. The independent exact replay checked all 24 moving-clock factors, with residual gcd 1 after the paid factor removal in every case (combined quotient rank 14,175).
+
+
+## The reverse Xi exceptional case forces the forward first mismatch at seven
+
+**Result.** In the real ordinary order-fourteen width-twenty unpinned one-exterior, twelve-dead DIRK chart, keep the actual forward nonalias slot-five carrier and assume the true reflected cubic has one clock block and its true fifth has rank three. The first mismatch of the actual forward anchored fit is at **physical seven**. In particular the fit cannot match the entire first seven. This does **not** exclude the physical-seven mismatch, any other reverse fifth rank, or width twenty.
+
+Use the tracked [physical-eight and seventh leakage condition](DIRK14-ONE-EXTERIOR.md#the-actual-eighth-row-is-the-first-nonalias-mismatch-when-all-first-seven-match) and the [seedless eighth exclusion](DIRK14-ONE-EXTERIOR.md#no-seedless-forward-row-eight-over-the-reverse-degree-75-xi-base). If the first seven matched, the first mismatch would be the actual proper dead eighth \(a\notin R=\{v,w,x,y\}\), with nonzero fourth read and actual diagonal zero. The seedless proof excludes zero carried seed in exactly this reverse case. Here only the alternative with a nonzero carried seed remains.
+
+### Two scalar necessities on the actual leading pair
+
+The proper \((4,6)\) contact and the scalar moments of the seedless proof were earned before using zero seed at eight. The actual left profile ends at eight, annihilates the two fifth axes there, and has zero exterior scalar total. Thus its paid scalar moments \(\Lambda\) are supported on \(R\cup\{a\}\), allowing a nonzero mass at \(a\) in this seeded case. Keep the contact model
+\[
+ p(X)=X-\frac{3(t+1)}{2a}X^2+\frac{(t+1)(t+2)}{2a^2}X^3
+          -\frac{(t+1)(t+2)(t+3)}{24a^3}X^4,\qquad f=Jp .
+\]
+The leading normalization \(p_1=1\) is paid by the contact. The right affine multiplier is \(\ell=A+BX\), so \(f=\ell p\) at the four matched passives, and \(f-\ell p=\kappa X P_R\), with \(P_R=\prod_{r\in R}(X-r)\). Put \(L_1=\Lambda((X-a)p/X),\ L_2=\Lambda(f/X)\). Since \((X-a)P_R\) vanishes on the entire scalar support, and the actual contact pays \(\Lambda(f)=0\) and \(\Lambda((X-a)p)=0\), the same necessary relation holds:
+\[
+                         A L_1+a L_2=0 .
+\]
+It does not require the scalar mass at \(a\) to vanish. Let \(U,V\) be \(L_1,L_2\) multiplied by the same previously proved denominator \(1400a^3(t+1)(t+2)(t+3)\). No inverse of \(U\) is used below.
+
+Use just the **actual ordered first two passive labels** \(v,w\). The already earned real reads \(-v^3/6\) and \(w^3(2v-w)/(6(v-2w))\) give, in the common contact scale,
+\[
+ K_v=v^3(v-2w),\qquad K_w=w^3(2v-w),\qquad
+ R_3(t)=K_vp(w)+K_wp(v)=0 .
+\]
+The two exact affine fits also give
+\[
+ w f(v)p(w)-v f(w)p(v)=(w-v)A p(v)p(w).
+\]
+Multiply by \(K_v\), substitute \(K_vp(w)=-K_wp(v)\), and cancel the actual nonzero \(p(v)\). Using \(AU+aV=0\) then gives the second polynomial
+\[
+ G(t)=a(w-v)K_wp(v)V+\bigl[wK_w f(v)+vK_v f(w)\bigr]U=0 .
+\]
+This tests the actual first two reads, not a free selection of four old labels or an inferred value at the fifth-only axis.
+
+### The genuine monic cubic, with no degree assumption on the other test
+
+Use the same monic degree-75 reverse \(\Xi^-\) base over \(\mathbb Z_{(1013)}\), and successively adjoin the actual proper clock \(a\), then \(v\) from the complementary degree-six polynomial, and then \(w\) from the complementary degree-five polynomial. These are exact synthetic divisions by the chosen earlier roots. All three clocks must be distinct by the first-mismatch result and the leading passive chronology. The total rank is \(75\cdot7\cdot6\cdot5=15750\).
+
+The replay checks the **complete** moving polynomial split and the nonzero sum at every distinct pair in each residue field, so \(v+w\) is a unit in this exact ordered-clock algebra. The nonzero clock factors and differences are already units from the moving endpoint and distinct-root checks. Therefore the actual cubic leader is a unit:
+\[
+           [t^3]R_3=-\frac{v^3w^3(v^2-w^2)}{12a^3}.
+\]
+The replayer multiplies \(p\) and \(f\) by \(a^3\) in both equations, which only removes the \(a^3\) in that leader. The normalized monic cubic thus gives a finite-free algebra of rank 47250. The second polynomial is evaluated **modulo that cubic**; its own degree may drop, and no leading coefficient of it is assumed or divided by.
+
+At 1013 the five base factors have degrees \([5,8,8,18,36]\). The verified moving splitting fields have degrees \([15,24,16,36,144]\) over the prime field. In each such field all 210 distinct ordered triples \((a;v,w)\) are checked; the monic cubic and the second residue have gcd one in every case. The exact order chosen in a splitter has no bearing on the test. The residue is therefore a unit after extension to each splitting field, hence on every original residue factor and on the finite-free characteristic-zero algebra by the multiplication determinant. The actual two simultaneous zero conditions are impossible. This completes the seeded alternative without removing any unearned \(t\)-factor.
+
+The [shared replay](dirk14-reverse-xi-seedless-forward-row8-replay.py) is the same entry point used above. With its sole existing supplier argument, the default seedless invocation and its stdout are unchanged; appending `--seeded-row8` runs both and appends two lines for the genuinely monic cubic. Supplier and seedless source prefix remain pinned. Since the fit cannot fail before physical seven and matching there would force an impossible eighth, the result leaves exactly the actual physical-seven mismatch under the stated reverse hypothesis.

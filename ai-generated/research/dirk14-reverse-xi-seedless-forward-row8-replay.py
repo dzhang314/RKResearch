@@ -9,7 +9,7 @@ import warnings
 import sympy as S
 
 SUPPLIER_SHA = "85cdf916e0d130e1350ba80f910f553c10897539e80997f29acae269d04f45cd"
-assert len(sys.argv) == 2
+assert len(sys.argv) == 2 or (len(sys.argv) == 3 and sys.argv[2] == "--seeded-row8")
 supplier = Path(sys.argv[1])
 source = supplier.read_bytes()
 assert sha256(source).hexdigest() == SUPPLIER_SHA
@@ -160,3 +160,201 @@ assert prod_base==[v*pow(n[-1],-1,p)%p for v in n]
 assert len(duties)==24 and sum(d*k for d,k in duties)==525
 print("Reverse Xi-/seedless forward row8:",p,"base/fibres",duties)
 print("Paid exact factor (t+1)^2(t+2); monic degree 27; residual gcd 1 throughout; rank",525*27)
+
+if len(sys.argv) == 3:
+    from itertools import permutations
+    from random import Random
+
+    # Share the exact contact profile and moments computed by the default
+    # seedless path. Scale p by the paid a^3 in both seeded polynomials.
+    Um, Vm = S.Poly(U,t,a).terms(), S.Poly(V,t,a).terms()
+    p_maps = [S.Poly(S.cancel(a**3*c),t,a).terms() for c in pc]
+
+    class SplitExtension:
+        def __init__(self, B, F):
+            self.B,self.F=B,F
+            self.n=len(F)-1
+            self.p,self.d=B.p,B.d*self.n
+            self.zero,self.one,self.gen=[],[B.one],[B.zero,B.one]
+        def lift_base(self,a):
+            return [a] if self.B.nz(a) else []
+        def lift(self,a):
+            return self.lift_base(self.B.lift(a))
+        def plus(self,a,b):
+            return G["pa"](a,b,self.B)
+        def minus(self,a,b):
+            return G["ps"](a,b,self.B)
+        def scl(self,a,k):
+            return G["ptr"]([self.B.scl(x,k) for x in a],self.B)
+        def nz(self,a):
+            return bool(a)
+        def times(self,a,b):
+            B=self.B
+            r=G["pm"](a,b,B)
+            for k in range(len(r)-1,self.n-1,-1):
+                z=r[k]
+                if B.nz(z):
+                    for j in range(self.n):
+                        r[k-self.n+j]=B.minus(r[k-self.n+j],B.times(z,self.F[j]))
+            return G["ptr"](r[:self.n],B)
+        def inv(self,a):
+            return G["pinv"](a,self.F,self.B)
+
+    rng=Random(21187)
+    def random_elem(K):
+        if isinstance(K,SplitExtension):
+            return G["ptr"]([random_elem(K.B) for _ in range(K.n)],K.B)
+        return K.lift([rng.randrange(K.p) for _ in range(K.d)])
+
+    def power(K,x,n):
+        z=K.one
+        while n:
+            if n&1:
+                z=K.times(z,x)
+            n//=2
+            if n:
+                x=K.times(x,x)
+        return z
+
+    def square_root(K,v):
+        if not K.nz(v):
+            return K.zero
+        o=K.p**K.d-1
+        h,s=o,0
+        assert not K.nz(K.minus(power(K,v,o//2),K.one))
+        while h%2==0:
+            h//=2
+            s+=1
+        for _ in range(64):
+            z=random_elem(K)
+            if K.nz(z) and K.nz(K.minus(power(K,z,o//2),K.one)):
+                break
+        else:
+            raise ValueError("failed to find a nonsquare")
+        b,r,c=power(K,z,h),power(K,v,(h+1)//2),power(K,v,h)
+        while K.nz(K.minus(c,K.one)):
+            i,w=1,K.times(c,c)
+            while K.nz(K.minus(w,K.one)):
+                w=K.times(w,w)
+                i+=1
+            assert i<s
+            d=power(K,b,2**(s-i-1))
+            r=K.times(r,d)
+            b=K.times(d,d)
+            c=K.times(c,b)
+            s=i
+        assert not K.nz(K.minus(K.times(r,r),v))
+        return r
+
+    def all_nodes(K,cf):
+        A1,A2=G["low_degree_factors"](cf,p**K.d,K)
+        rest=cf
+        for f in A1+A2:
+            rest,rem=G["pd"](rest,f,K)
+            assert not rem
+        d=len(rest)-1
+        assert d in (0,3,4)
+        orig_lift=lambda a:a
+        high=[]
+        if d:
+            L=SplitExtension(K,rest)
+            orig_lift=L.lift_base
+            node=L.gen
+            for _ in range(d):
+                high.append(node)
+                node=power(L,node,p**K.d)
+            assert not L.nz(L.minus(node,L.gen))
+        else:
+            L=K
+        if A2:
+            f=A2[0]
+            disc=K.minus(K.times(f[1],f[1]),K.scl(f[0],4))
+            assert K.nz(disc)
+            if d%2==0 and L is not K:
+                root0=square_root(L,orig_lift(disc))
+            else:
+                T=SplitExtension(L,[orig_lift(c) for c in f])
+                high=[T.lift_base(c) for c in high]
+                tmp=orig_lift
+                orig_lift=lambda a:T.lift_base(tmp(a))
+                L=T
+                root0=L.plus(L.scl(L.gen,2),orig_lift(f[1]))
+            ii=K.inv(disc)
+            for j,f in enumerate(A2):
+                di=K.minus(K.times(f[1],f[1]),K.scl(f[0],4))
+                rr=root0 if j==0 else L.times(orig_lift(square_root(K,K.times(di,ii))),root0)
+                negs=L.minus(L.zero,orig_lift(f[1]))
+                high.append(L.scl(L.plus(negs,rr),pow(2,-1,p)))
+                high.append(L.scl(L.minus(negs,rr),pow(2,-1,p)))
+        roots=high+[orig_lift(K.minus(K.zero,f[0])) for f in A1]
+        assert len(roots)==7 and all(L.nz(L.minus(a,b)) for a,b in permutations(roots,2))
+        product=[L.one]
+        for a in roots:
+            product=G["pm"](product,[L.minus(L.zero,a),L.one],L)
+        assert len(product)==len(cf) and all(
+            not L.nz(L.minus(c,orig_lift(d0))) for c,d0 in zip(product,cf))
+        nodes=[L.minus(L.one,a) for a in roots]
+        # Earn the proper clock and the exact cubic leader at every fibre.
+        assert all(L.nz(a) and L.nz(L.minus(L.one,a)) for a in nodes)
+        assert all(L.nz(L.plus(a,b)) for a,b in permutations(nodes,2))
+        return L,nodes
+
+    def eval_contact(K,a0):
+        powers=[K.one]
+        for _ in range(7):
+            powers.append(K.times(powers[-1],a0))
+        def map_terms(terms):
+            b=[K.zero]*(1+max(j for (j,i),_ in terms))
+            for (j,i),c in terms:
+                k=int(S.numer(c))*pow(int(S.denom(c)),-1,p)%p
+                b[j]=K.plus(b[j],K.scl(powers[i],k))
+            return G["ptr"](b,K)
+        return [map_terms(ts) for ts in p_maps],map_terms(Um),map_terms(Vm)
+
+    def values(K,P,v):
+        f,jf,w=[],[],K.one
+        for j,c in enumerate(P,1):
+            w=K.times(w,v)
+            f=G["pa"](f,[K.times(h,w) for h in c],K)
+            jf=G["pa"](jf,[K.scl(K.times(K.times(h,w),v),pow(j+1,-1,p)) for h in c],K)
+        return f,jf
+
+    def check_pair(K,v,w,ctx):
+        P,A,B=ctx
+        def lin(A,c):
+            return G["ptr"]([K.times(h,c) for h in A],K)
+        pv,fv=values(K,P,v)
+        pw,fw=values(K,P,w)
+        v3=K.times(v,K.times(v,v))
+        w3=K.times(w,K.times(w,w))
+        kv=K.times(v3,K.minus(v,K.scl(w,2)))
+        kw=K.times(w3,K.minus(K.scl(v,2),w))
+        R=G["pa"](lin(pw,kv),lin(pv,kw),K)
+        lead=K.scl(K.times(K.times(v3,w3),K.minus(K.times(v,v),K.times(w,w))),-pow(12,-1,p))
+        assert len(R)==4 and K.nz(lead) and not K.nz(K.minus(R[-1],lead))
+        iR=K.inv(lead)
+        R=[K.times(c,iR) for c in R]
+        x=lin(pv,K.times(K.minus(w,v),kw))
+        y=G["pa"](lin(fv,K.times(w,kw)),lin(fw,K.times(v,kv)),K)
+        # The term with V has an additional a. The caller includes it.
+        T=G["prem"](G["pa"](G["pm"](x,B,K),G["pm"](y,A,K),K),R,K)
+        assert len(G["pg"](R,T,K))==1,(K.d,"seeded resultant nonunit")
+
+    receipt=[]
+    for f,e in fac:
+        assert e==1 and f[-1]==1
+        K,cf,_=G["xi_residue_data"](f,p,True)
+        L,nodes=all_nodes(K,cf)
+        count=0
+        for a0 in nodes:
+            old=[x for x in nodes if L.nz(L.minus(x,a0))]
+            P,A,B=eval_contact(L,a0)
+            ctx=P,A,[L.times(a0,z) for z in B]
+            for v,w in permutations(old,2):
+                check_pair(L,v,w,ctx)
+                count+=1
+        assert count==210
+        receipt.append((K.d,L.d,count))
+    assert receipt==[(5,15,210),(8,24,210),(8,16,210),(18,36,210),(36,144,210)]
+    print("Reverse Xi-/seeded forward row8:",p,"base/split/roles",receipt)
+    print("Nonzero proper leaders; 1050 split checks; monic cubic units throughout; rank",75*7*6*5*3)

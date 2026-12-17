@@ -644,3 +644,99 @@ For the last six/seven read, use the genuinely weighted reflected ordinary table
 ### One short exact replay
 
 Run the [shared exact checker](sdirk10-seven-weighted-dirty-all-dirty-end-six-check.py) with `python -B`, assertions enabled, and SymPy. An independent run reproduced the 120-byte stdout (SHA-256 `7a8c8303f3e22e416d3eeb743e2a419c4d788de9fe5e5c0be68c935d8c8a67dc`). It checks the three univariate opening roles and the separate cubic quotient for a triple at rows 4, 5, and 6.
+
+
+## No exceptional triple in an end seven with only two or three ordinary labels
+
+**Result and scope.** In real strict fifteen-stage SDIRK of ordinary rooted order at least ten in the seven-weighted-dirty all-dirty census, if the three stages of the exceptional Gaussian fibre all lie within one end seven, the physical prefix through its last member, read from that end, must contain **four distinct ordinary numerical labels**, in addition to the triple label. The existing combined end-six proof already forbids either end six. This result does not exclude four distinct ordinary labels in the end-seven prefix, or a spread-out triple. It makes no unrestricted stage-count claim.
+
+### The same support produces two shared primitive reads
+
+Use diagonal-one \(L=A_{\mathrm{RK}}/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ G=\operatorname{diag}g,\ N=L-I,\ M=XL-LX-L^2\). Write \(A=a/\gamma\) for the normalized exceptional Gaussian clock and \(Jp(X)=\int_0^X p(t)\,dt,\ \mu=J-I\). The signed census pays all fifteen individual weights and all defects nonzero, two unequal actual defects at each ordinary label, and three distinct defects at \(A\). The actual grade-four column \(R=g^2-S(x)g+P(x)\) is supported precisely on the triple; \(P\) is a nonzero multiple of the quartic Gaussian cardinal at \(A\), and \(W=qR\ne0\). Put \(\rho=q\operatorname{diag}(R)/W\), \(r=\rho L\). Its triple coefficients are the degree-two evaluation weights at residual zero, since the paid \(qR,qgR,qg^2R\) moments are \(W,0,0\).
+
+For every genuine \(f\in E_4\) with scalar model \(p_f\),
+\[
+        \rho f=p_f(A),\qquad r f=(Jp_f)(A),\qquad \rho N f=(\mu p_f)(A).       \tag{1}
+\]
+The middle equality is the genuine grade-nine pairing \(q(R\odot Lf)\) and Gaussian exactness on the quartic cardinal times \(Jp_f\). Normalization uses \(J\) in \(x\) and Gaussian quadrature in \(c=\gamma x\), also when \(\gamma<0\). The left equality also follows directly from the three residual evaluation moments. All \(E_j\) are the actual rooted spaces.
+
+If the triple lies in the first seven, physical one is ordinary, since \(qA_{\mathrm{RK}}=q(I-C)\) and a nonzero last weight send a Gaussian first clock to a Gaussian last clock, necessarily the same lone Gaussian physical label. Use the exact first-three head: actual distinct \(1,y,z\), STAR \(y+z=4\) or AP \(z=2y-1\), and \(k=2g_2\ne0\). The audited end-six proof and its two-ordinary-label corollary reduce the case at hand to a triple ending at physical seven, with exactly three ordinary labels through seven. Those four ordinary stages are one complete pair and two singletons.
+
+A true \(E_4\) column has representation \(p_4(X)+Gq_2(X)+cR\). If supported through seven, its reads on the three complete ordinary suffix pairs force \(p_4,q_2\) to vanish at their three distinct labels, so \(q_2=0\); then the two further singleton suffix labels force \(p_4=0\). This support space is exactly the line \(R\). With \(B_q=\operatorname{diag}q_i\), actual \(M^\dagger=B_q^{-1}M^TB_q\) satisfies \(M^\dagger R\in E_3^{\perp_{B_q}}=GE_4\). The inclusion pays the true zero-model grade of \(M E_3\) paired with \(R\), and the equality follows from the invertible \(G,B_q\), the \(g E_4 E_3\) marks and dimensions \(9=15-6\). Its support is through seven by upper triangularity. Hence the genuine seventh diagonal of \(M^\dagger\) determines
+\[
+                         \rho M=-\rho G/g_7.                              \tag{2}
+\]
+No reflected dynamics are needed for this forward direction.
+
+### If physical six is ordinary
+
+The component six of (2) is
+\[
+                              (A-x_6-2) r_6=0,                           \tag{3}
+\]
+because \(\rho_6=(\rho G)_6=(\rho N^2)_6=0\), \(\rho X=A\rho\), and \(L^2=I+2N+N^2\).
+
+**Sixth is a prefix ordinary singleton.** Then \(r_6\ne0\): otherwise \(r\), supported through seven, uses only the other three numerical labels. The other ordinary prefix singleton has coefficient equal by (1) to the nonzero integral of its quadratic cardinal square on \([0,A]\); the grade-four pairing of \(g\) against the same quadratic cardinal makes that coefficient times its nonzero defect zero. Thus \(x_6=A-2\). First five have only three labels, so first three are \(1,A,s\) in some actual order with \(A\) second or third, and fourth repeats one of those clocks with an unequal defect. The true fourth fit \(B_0(x_4)g_4=m(x_4)\) and its old-label fit force \(B_0(x_4)=0\). The pure polynomial \((X-A)(X-1)(X-s)(X-A+2)\) vanishes through seven, so its primitive at \(A\) is zero by (1). Its three cubic numerators have the following full-degree resultant residues modulo 13 against \(B_0(A),B_0(1),B_0(s)\), respectively: STAR \((5,12,4)\), AP with \(y=A\) \((8,7,7)\), AP with \(z=A\) \((2,9,2)\). This is a coefficient certificate with nonzero leaders, not reduction of any unknown clock.
+
+**Sixth is the ordinary mate.** First five have the earlier two triple members and three distinct ordinary clocks. Let \(V_2\) interpolate the three actual ordinary defects there and \(f=(X-A)(g-V_2)\). The actual sixth read \(f_6=(x_6-A)(g_6-V_2(x_6))\) is nonzero. Suppose \(r_6=0\). Then (1) with \(f,Xf\) forces \(V_2=K_A/(2K_A(1))\), where \(K_A=X^2-4AX/5+A^2/10\). The pure product on all four prefix labels gives the same ordinary-clock integral as in the combined end-six proof. If the first three include \(A\), the already audited two actual fourth comparisons of that proof now give exactly the same three-head coprime cuts: its scalar conditions have just been re-earned, not its old chronology assumed. If the first three are ordinary, rows four and five are the first two triple members. The audited literal 4,5,6 proof fixes exactly the same two defects and constructs the same \(Z\) vanishing through five. Its possible ordinary sixth value does not enter \(rZ\) because \(r_6=0\), and \(r_7=\rho_7\), so the same \((Jp_Z)(A)=g_4g_5\) contradiction follows from the three actual triple moments. This proves \(r_6\ne0\), hence again \(t=x_6=A-2\).
+
+If first three contain \(A\), write their other ordinary label \(s\). The new ordinary label \(v\) among rows four/five is given by
+\[
+ d=(X-A)(X-1)(X-s),\qquad
+ v=(J(Xd))(A)/(Jd)(A).
+\]
+A zero denominator and the physical pure product would force both moments zero, hence \((X-1)(X-s)=K_A\); the two-ordinary-label STAR/AP arithmetic already excludes this. If \(t=1\) or \(s\) use \(t=A-2\); if \(t=v\) use the same pure cubic as the singleton case. When row four is the repeated \(A\), the actual unequal repeat forces \(B_0(A)=0\), which is coprime to the old polynomial in every nonduplicate role. Four remaining regular roles with an ordinary fourth use the cut below. The two old STAR \(t=1,s\) roles give \(s=1\), excluded by actual first-three distinctness. The three AP lost-degree roles have \(u=1\) or \(2\); here \(U=X/2\) or \(1/2\), respectively, and the actual \(N(g-U)=B_0(X)(g-U)\) forces its first departure to occur at clock \(2\) or \(1\). Neither the actual fourth \(v\) nor fifth \(A\) is that clock, contrary to the unequal fifth triple repeat. If the first three are all ordinary, put \(t\in\{1,y,z\}\), \(A=t+2\). Substitute in the same pure product \((X-A)T_3\), where \(T_3=(X-1)(X-y)(X-z)\). The STAR role \(t=1\) is already constant nonzero; the five remaining one-variable algebras use the same cut below.
+
+#### One true crossed fit for an ordinary repeated sixth
+
+Use \(U\) for the true first-three quadratic and \(B_0= h_1-1-U_1-U_2D_1\), with \(h_1=1+(X-1)/k\), \(D_1=2(X+h_1)/3\), \(m=\mu U\). Here \(U_j=[X^j]U\) and \(U=2X-1-X^2/2\) in STAR, with the additional \((3u-2)(X-1)(X-y)/H\) in AP, \(u=y-1,H=-2+u+4u^2-u^3\). In the regular roles row four is fresh with clock \(v_4\); the exact finite old quotients pay nonzero \(B_0(v_4),c=g_4=m(v_4)/B_0(v_4),\Delta=c-U(v_4),T_3(v_4)\), and the three old defects. Thus \(F_4=GE_2\). Let \(a_0\) be the first triple defect, \(U(A)\) if within the old head or \(c\) otherwise, and let \(b_5\ne a_0\) be the fifth defect. The actual fourth tap in row five is \(N_{54}=B_0(A)(b_5-a_0)/\Delta\).
+
+Let \(P_e\) interpolate the literal first-three \(e/g\) reads for \(e=Lx^3-x^4/4\). With \(S_3=X^3-T_3\), \(C_e=(S_3)_1+D_1(S_3)_2-P_e\), the true fourth value is \(e_4^*=-\mu T_3(v_4)+cC_e(v_4)\). The actual \(e-gP_e\) is proportional to \(g(g-U)\) by its old three zero reads. Subtract its values at the fifth and the earlier triple label, retaining the genuine strict contribution \(N_{54}T_3(v_4)\). Cancellation of the actual \(b_5-a_0\) gives
+\[
+ b_5=U(A)-a_0+c\Delta[C_e(A)+B_0(A)T_3(v_4)/\Delta]/e_4^* .
+\]
+The exact old quotients also pay \(e_4^*\ne0\) wherever used.
+
+Keep \(f=(X-A)(g-V_2)\), with model \(p_f\). The true \(Nf=\mu p_f+g[\Lambda_2+\xi(g-U)]\), where the old three strict zero reads give \(\Lambda_2=-\mu p_f/g\) there and the true fourth zero strict read fixes \(\xi\) using \(c\Delta\ne0\). Let \(h=g_6\) and \(g_0=V_2(t)\). The actual sixth strict zero and its old mate, after cancellation of \(h-g_0\ne0\), give
+\[
+                  \Lambda_2(t)+\xi(h+g_0-U(t))=0 .
+\]
+Let \(T_{\rm ord}\) be the three-ordinary-clock hull, \(d_0=a_0+b_5-V_2(A)\), and
+\[
+ Z=(g-V_2)(g-d_0)+\sigma T_{\rm ord},\qquad
+ \sigma=(a_0-V_2(A))(b_5-V_2(A))/T_{\rm ord}(A).
+\]
+This is the genuine grade-four null through five, with model \(p_Z=d_0 V_2+\sigma T_{\rm ord}\). Its sixth read is \((h-g_0)(h-d_0)\). Equation (1) with \(N\) gives \((\mu p_f)(A)=r_6 f_6\) and \((\mu p_Z)(A)=r_6 Z_6\), because only the final triple strict row can read physical six. Using (3) and eliminating \(h\) gives the single exact cut
+\[
+ \xi(t-A)(\mu p_Z)(A)+[\Lambda_2(t)+\xi(g_0-U(t)+d_0)](\mu p_f)(A)=0.
+\]
+The four regular early roles and four regular nonexceptional all-ordinary first-three roles have exact rational quotient gcd one. The remaining AP all-ordinary \(t=z\) role is the previously audited cubic \(4u^3-12u^2-3u+6\), where \((\mu p_f)(A)=0\) identically; this contradicts the already paid \(r_6 f_6\ne0\), without the crossed equation.
+
+### If physical six is the second triple member
+
+Let \(g_a\) be the first triple defect. Equation (2) at column six gives
+\(\rho_7N_{76}=\rho_6(g_6/g_7-1)/2=g_a/[2(g_6-g_a)]\), using the actual Lagrange evaluation weights at residual zero. For any grade-at-most-four first-five null whose read at \(A\) is affine in \(g\), first-triple vanishing gives \(f_6=-p_f(A)(g_6-g_a)/g_a\). The sole strict contribution to \(\rho L f-\rho f\) is \(\rho_7N_{76} f_6\). Thus
+\[
+                              (Jp_f)(A)=p_f(A)/2 .                       \tag{4}
+\]
+Write \(b\) for the repeated ordinary label among the first five, and \(V_2\) for the quadratic through the other three literal numerical labels and actual defects (including \(A\)). The true first-five nulls \(f=(X-b)(g-V_2), X f\) in (4) give the two scalar moments of \(Q=(X-b)V_2\):
+\[
+                (JQ)(A)=Q(A)/2,\qquad (J[(X-A)Q])(A)=0.                 \tag{5}
+\]
+
+**First three already contain \(A\).** The fourth distinct clock \(v\) in the first five is given by the same pure moment ratio already guarded above. If \(b=v\), \(V_2=U\); the two univariate moments (5) have no root after the paid factors. If \(b\) is one of \(1,s\), the two equations are affine in \(c=g(v)\). For their exact coefficient construction, at nodes \(A,d,v\) with \(d\) the other old ordinary label, multiply \(V_2\) by the nonzero Vandermonde \((A-d)(A-v)(d-v)\) using ordinary Lagrange coefficients. If row four repeats \(b\), add the true \(B_0(b)=0\) to the determinant of the two affine rows. If row four is fresh \(v\), add the affine row \(B_0(v)c-m(v)=0\) and take all two-by-two minors. No inverse of \(B_0(v)\) is required. The six retained determinant degrees are \(4,6;\ 7,6;\ 7,9\), and both literal fourth alternatives have gcd one for each; the three \(b=v\) roles also have gcd one. Discarded factors are only units from \(A\ne0\), distinction of \(1,A,s,v\), \(k\ne0\), \(H\ne0\) in AP and the proved pure ratio denominator \((Jd)(A)\).
+
+**First three all ordinary.** Write \(T_3=(X-1)(X-y)(X-z)\) and let \(u=y-1\). If \(\ell_A(F)=-J[(X-A)F](A)/A^2\), the pure hull condition is \(\ell_A(T_3)=0\). The second equation in (5) is \(\ell_A((X-b)U-U_2 T_3)=0\), because \(V_2-U\) is a multiple of the product of the two old clocks other than \(b\), and the \(T_3\) moment vanishes. If the fourth repeats \(b\), use \(B_0(b)=0\). If it is fresh \(A\), use the true \(B_0(A)g_4=m(A)\) and \(m-B_0U=\eta T_3\). The first equation in (5) then gives, without an inverse of \(B_0(A)\),
+\[
+ B_0(A)[J((X-b)U)(A)-(A-b)U(A)/2]
+      +\eta(A-b)[JT_3(A)-T_3(A)/2]=0 .
+\]
+The exact \(A\)-caps are \(3,\le2,5\) for the three polynomials. The pure and second moments' padded resultant and the fourth repeat factor have no old root after \(u,k, y-z,z-1\) and AP \(H\). For the fourth fresh resultant there are four remaining old roles, STAR \(u=-1,3\) and AP \(u=-1,-1/2\) (the literal repeated ordinary \(b=0\)); restore each and the three \(A\)-polynomials have gcd exactly \(A\), impossible. No specialization degree loss is used to remove a true branch.
+
+These four situations exhaust a triple ending at seven and three ordinary labels: ordinary sixth singleton/repeated, or sixth triple with or without an initial triple in the old first three. For the last end, apply the same argument in the actual ordinary weighted reflection, allowed by the nonzero individual weights and saturated width-fifteen ordinary flags; the reflected quadratic defect is a common nonzero multiple of the original under coordinate reversal. No assumption of mirror numerical symmetry is needed.
+
+### Exact replay and historical scope
+
+The one separately frozen provider checks all five arithmetic blocks. It requires only Python 3 with assertions and SymPy, no external inputs. It reuses one true fourth/fifth helper for the crossed roles. Its unit checks are over exact characteristic-zero old quotient rings except for the optional full-degree p13 table. The earlier exact end-six manuscript and combined runner, which pay the \(r_6=0\) reuse and the lower-case chronology, remain unchanged. The four-distinct-ordinary-label end-seven case is not part of this provider.
+
+Run the [exact checker](sdirk10-seven-weighted-dirty-all-dirty-end-seven-check.py) using `python -B` and assertions. The independent replay reproduced the expected 853-byte output (SHA-256 `d20aff847e83b2700310e4dc03bdaae77a1d3265e399f4178f6ccb3d7d071353`) with empty stderr.

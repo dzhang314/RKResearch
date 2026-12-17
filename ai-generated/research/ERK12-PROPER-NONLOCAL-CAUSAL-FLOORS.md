@@ -2626,3 +2626,163 @@ transfer. This closes the pointwise-zero nonzero-total
 one-core slice only.
 
 To replay from this directory, run `python -B erk12-one-core-earlier-pivot-replay.py erk12-nonzero-total-early-clean-replay.py`. The earlier two output lines are unchanged, and the new line is `283 [30, 120] [[131, 101], [204, 29]]`. No exclusion is asserted for zero totals or for the other rank-one adjoint branch.
+
+## One core, normalized accessory and two zero total measures: distinct 13/14
+
+**Scope.** Real aligned strict width-19 ordinary ERK12 in the exact
+proper nonlocal active mixed 15/16 and no-local-\(L_6\) chart, wholly
+raw \(F_5\), full rank-seven raw sixth spread, \(U=F_2=\mathbb Rd_0\).
+Take the actual nonzero-accessory branch of the intrinsic split
+\(0078d9a6\), so we may choose
+\(\sigma=h\odot v\), \(v=Ad_0\).
+Assume every numerical \(h\)-pool and every numerical
+\(\sigma\)-pool individually vanishes. This removes **distinct**
+actual 13/14 only. The common-clock raw13/living14 remains open.
+This is not the pointwise-\(hv=0\) branch and makes no claim if
+either family of totals is nonzero.
+
+### Actual six-label inventory
+
+The split gives the sole \(h\)-silent raw axis at literal2, the
+support of \(d_0\); the eleven other raws are \(h\)-active.
+There are at most two such raws at a clock, with unequal \(v\)
+if there are two. Indeed any nonzero local raw column killing
+the two reads \(h,hv\) kills \(W\) and \(WY\), hence is true
+pure fifth by its six preterminal living zeros and terminal
+zero, and therefore lies in the local invariant core. None
+supported on active raws can lie there. Each nonzero-\(v\) label
+thus has exactly two active raws, both \(v\ne0\), because its
+\(\sigma\)-pool vanishes and the lives have \(v=0\).
+Its actual \((\sigma\odot v)\)-pool equals
+\(h_iv_i(v_i-v_j)\ne0\). The four true \(\sigma vP_3\)
+moments force at least five such labels. Thus there are exactly
+five distinct double labels and one other singleton raw with
+\(v=0\). At a double without an active living mate, the zero
+\(h\)- and \(\sigma\)-pools of its two raws would force equal
+\(v\), impossible. The singleton likewise needs an active
+living mate to kill its \(h\)-pool. These are therefore exactly
+the six distinct preterminal Lobatto labels (including literal
+origin). All six living \(h\)-reads are nonzero. The active
+proper raw15 has \(v_{15}\ne0\): in the true \(h\)-neutral
+inlet pair the living \(v\)-read is zero and the accessory
+read is nonzero.
+
+Use \(Y=I-C\), \(a=Y_{15}=Y_{16}\), \(u=Y_{17}\), \(t=Y_{18}\)
+and \(V,U_A=VA,K=U_AA,H=VYD,D,L,M,R_1\) of the actual
+calibrated tail. In particular \(VD=0\), \(K=\beta M+hR_3+s_*\sigma\)
+with \(s_*\ne0\), and \(U_A=\beta L+h(Y-a)R_1\).
+The adjacent-tail lemma now forces 14 living: its only possible
+raw clock \(q_*\) is off the preterminal grid. If 13/14 are
+distinct the same lemma forces 13 living for the same reason,
+and pays the literal \(A_{14,13}=0\). Write \(c,d\) for the
+reflected clocks of these two lives, with either labeling.
+Then \(U_A\) stops through12, \(K\) through11. The 11/12 rows are
+active raws, since both earlier proper lives are 13/14 and
+literal2 is the only quiet raw.
+
+### The actual two reads reduce to \(\{c,d\}\)
+
+Both \(H,U_AD\) belong to \(hP_4+\sigma P_1\).
+Their affine accessory multipliers vanish at \(a\) by the
+actual \(Dv_0=0\) and nonzero \(\sigma v_0\).
+Their \(hP_4\) terms vanish at all five proper lives: all
+these rows are clear (at 13 use the actual \(A_{14,13}=0\)),
+and \(\sigma=hv=0\) at each live. Thus
+\(H=\ell(Y-a)hv\) and \(U_AD=\omega(Y-a)hv\).
+
+Put \(x=Y_{12}\). This raw cannot have \(x=a\), since
+\(K_{12}=K_{15}=0\) would make their same-clock \(v\)'s equal.
+Thus \(U_{A,12}\ne0\) by the calibrated \(R_1\) guard.
+On a proper label \(x\ne a\), the actual zero \(K\) and
+\(U_A\) at the corresponding later living site give
+\(R_3(x)=4R_1(x)M(x)/(x(x-a))\ne0\), so \(K_{12}=0\) forces
+\(v_{12}\ne0\). At \(x=1\) (forward numerical zero) instead
+use the true two-tap identity
+\(H_{12}=(x-c)(x-d)U_{A,12}\ne0\).
+In either case the zero \(U_AD\)-read at 12 now makes
+\(U_AD=0\).
+
+Let \(y=Y_{11}\). If \(y\ne x\), this gives
+\(A_{12,11}=0\) and hence \(K_{11}=0\). Then \(y\ne a\) by the
+same \(K\)-contrast with raw15, and the original true direct
+identity gives \(H_{11}=(y-c)(y-d)U_{A,11}\). At the five
+proper lives the calibrated ratios also identify
+\(-(Y-a)R_3=G_*\) as polynomials: both vanish at \(a\), and at
+\(c,d,u,t\) they read \(-4R_1 M/Y\). Put \(\lambda=\ell/s_*\).
+At a \(K\)-zero raw read the true identity is therefore
+\(J_*(x)=\lambda G_*(x)\), with the same \(J_*,G_*\) and
+common scale as the corrected zero-core distinct-tail proof.
+If \(y\ne x\), the identical equation holds at \(y\).
+
+If \(y=x\), use the **corrected** true same-clock identity
+from main \(62f21b3ae\),
+\[
+ H_{11}=(x-c)(x-d)(U_{A,11}-V_{12}A_{12,11})+
+                    (c+d-2x)K_{11}.
+\]
+Subtract its normalized \(h_{11}\)-read from the analogous
+normalized \(h_{12}\)-read, using that \(U_A/h\) has the
+same raw value at \(x\), \(K_{12}=0\), and
+\(K_{11}/h_{11}=s_*(v_{11}-v_{12})\ne0\).
+This gives the identical corrected equality
+\[
+ \lambda(x-a)=c+d-2x-(x-c)(x-d)\theta/R_1(x).
+\]
+The same checked dirty-cut polynomial is thus necessary here
+despite both actual raws being active rather than dirty.
+It fails at \(u,t,1\) by the corrected 113 gate; \(c,d\)
+still give \(\lambda=0\) from \(J_*=\lambda G_*\) and then
+contradict the displayed equality. For distinct \(x,y\)
+the old 239 zero/proper cross applies if either is 1. For
+\(\{x,y\}=\{u,t\}\) the new cross below fails. If one is
+\(c\) or \(d\), the corresponding \(G_*\ne0\) forces
+\(\lambda=0\); the other must then be the other \(c,d\).
+Thus the only remaining two labels are exactly \(\{c,d\}\),
+and \(K\) now stops through10.
+
+### A true fifth and three actual weighted moments
+
+Raw11/12 are second distinct-\(v\) mates at \(c,d\);
+raw15 is the other late mate at \(a\). Indeed each of those
+labels is doubled: \(v_{12}\ne0\), and the same actual
+\(K=0\) argument at the other proper label gives
+\(v_{11}\ne0\). This leaves through10 one actual nonzero
+\(v\)-raw at each of \(a,c,d\), both raws at each of the
+other two double labels, and the singleton with \(v=0\),
+besides literal origin and dirty2. Choose a true
+\[
+       f=P(Y)\mathbf1+vB_2(Y)+\xi d_0\in E_5
+\]
+by letting \(B_2\) vanish at the two completed double labels,
+and interpolating degree-at-most-five \(P\) on the six
+preterminal labels to clear those raw reads.
+The literal origin matches \(P(1)=0\) because that label
+is completed or singleton. The nonzero \(d_{0,2}\) fixes
+\(\xi\) to clear literal2. Thus \(f\) really clears through10;
+the scalar \(P\) is zero on the grid except at \(a,c,d\),
+where all three values are nonzero.
+
+The actual rows \(K,YK,KA\) vanish on this \(f\) by support.
+The \(W\) correction of \(K\) kills \(f,Af\), and its \(Y\)
+mark kills \(E_5\) by the true \(W+WY\) bank. Scalar integration
+for the actual last row uses the reflected weighted primitive
+\(\mathcal I M(y)=y^{-1}\int_0^y zM(z)\,dz\), a polynomial;
+its density is \(\beta\mathcal I M\) on \(E_5\).
+Thus the actual moments are the rows \(M,YM,\mathcal I M\)
+on the three unknown \(\beta_y P(y)\) at \(y=a,c,d\).
+There is no terminal atom because \(\beta_{19}=0\).
+Their determinant is nonzero. This contradicts the three
+nonzero proper scalar reads.
+
+### Bounded receipt
+
+The sibling takes the pinned, corrected
+erk12-zero-total-distinct-tail-replay.py and its pooled provider,
+from the research directory, with literal bytes on stdin to
+`python -B erk12-one-core-normalized-double-zero-tail-replay.py erk12-zero-total-distinct-tail-replay.py erk12-zero-total-pooled-tail-replay.py` from this directory. No old phase is rewritten. The same 113 grid
+tests only the new proper-late contrast and the \(M,YM,\mathcal I M\)
+determinant. Each has 30 unordered-role rows, products 47 and
+12, respectively. The old 239 clean gate and corrected 113
+same-clock suite remain exactly as tracked. Actual clock roots
+reduce separately in the original Lobatto splitting field;
+every new divisor is a nonzero rational unit at 113.

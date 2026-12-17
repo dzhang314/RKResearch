@@ -1,4 +1,4 @@
-# The second and third stages of strict SDIRK10 at five abscissae
+# Strict SDIRK10 at five distinct abscissae
 
 **Theorem.** Let a real strict SDIRK tableau have ordinary rooted order at least ten and exactly five distinct physical abscissae. There is no stage-count, head, or decoder hypothesis. Its second row cannot lie on a singleton abscissa.
 
@@ -66,3 +66,66 @@ Finally \(g_3=h_3=0\) with \(w=2u\) give \(\kappa(2u)+2tu=0\) and \(2u+t(\kappa(
    =u(4u^3-12u^2+3u+2)=0,
 \]
 impossible for nonzero degree-four \(u\). Thus the third clock must repeat. The argument is algebraic, with no new replay or claimed stage bound.
+
+## Five physical Gauss clocks cannot occur at 15 stages
+
+**Result.** A real strict SDIRK tableau of ordinary rooted order at least ten and width fifteen cannot have exactly five distinct physical abscissae. There are no hypotheses on the weights, signs, vanishing quadratic defects, chronology by numerical clock, or a chosen head. This is a forward-only obstruction from the first five actual rows, not an unrestricted width-fifteen exclusion. The real unrestricted interval remains **15–17**.
+
+### The exact forward rank prerequisites
+
+Normalize the common nonzero diagonal by \(L=A/\gamma,\ x=c/\gamma=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I\). Define \(M=XL-LX-L^2\), \(g=Lx-x^2/2,\ h=Lg,\ d=Lx^2-x^3/3,\ G=\operatorname{diag}g\). Let \(E_j\) be the **full rooted** span of stage profiles of grade at most \(j\) (tree size at most \(j+1\)), and \(F_j\) its subspace of vectors admitting a zero model. Through grade four the scalar Hilbert marks make the polynomial model unique. All powers and products denote literal stage reads.
+
+For clarity, the known 15-stage rank recurrence uses \(ME_{j-2},GE_{j-2}\subset F_j\) (the latter rooted product includes \(g^2\)) and invertible lower triangular \(M\), with diagonal \(-1\). The Hilbert scalar marks separate \(\min(j+1,10-j)\) pure columns from \(F_j\). Both parity lower recursions attain the actual width fifteen, with ranks \(1,2,4,6,9,11,13,14,15,15\). Consequently \(F_3=M E_1\) has dimension two and \(F_4\) dimension four. The forward argument only needs \(\dim E_3=6,\ \dim E_4=9\) and the nonexistence of a duplicated physical row as used below; no reverse basis is used. The low rank identities give the same \(E_2,F_3,F_4\) from the stated dimensions. Identical word profiles are impossible at width fifteen because \(E_8\) spans all coordinates (or merge exact duplicate strict rows and contradict the elementary 15-stage floor).
+
+### The known first four rows, paid without a defect-count assumption
+
+Scalar precision nine forces the five physical nodes to be the shifted Gauss nodes. Write the first three normalized clocks as \(1,y,z\). The second cannot equal the first, since its sole strict tap would be zero and these rows duplicate all profiles. Let \(u=y-1\), \(t=L_{32}\), \(\kappa=1+2u-u^2\). On the first two rows \(F_3=ME_1\) has injective restriction by triangularity and distinct clocks. The grade-three commutator \([L,M]\mathbf1\) has zero first two reads and hence vanishes everywhere. The first-two reads of \(g,Ng\) are independent, so \((X-I)g=\kappa Ng\). Row three now gives \(tu(2y-1-z)=0\); if \(t=0\), then \(z\ne1,y\) by nonduplication, \(g_3=g_2\), and \(z=4-y\). Otherwise \(z=2y-1\), and the actual h read gives
+\[
+ t=\frac{2u(3u-2)}{H(u)},\qquad H(u)=-2+u+4u^2-u^3 .
+\]
+There is no Gauss triple with the first-sum relation \(c_2+c_3=4\gamma\), by exact brackets \((.046,.047),(.230,.231),1/2\) and reflected brackets. The only distinct Gauss arithmetic progressions have midpoint \(1/2\): the centered nodes are \(0,\pm a,\pm b\) with \(0<a<b<2a\). Thus \(y=1/(2\gamma),z=2y-1\), with \(\gamma\) noncentral; the residue verifies \(\kappa,H(u)\ne0\).
+
+The same actual identities give \(h=H_1(X)g,\ d=D_1(X)g\), where
+\[
+ H_1(X)=1+(X-1)/\kappa,\qquad D_1(X)=2(X+H_1(X))/3 .
+\]
+Here \(d\) follows from \([L,M]\mathbf1=0\) and \(Mx=Xg-\frac32d-h\). The quadratic interpolant \(U(X)\) of the first three actual \(g\)-values is
+\[
+ U(X)=2X-1-X^2/2+\frac{3u-2}{H(u)}(X-1)(X-y).
+\]
+Write \(U_1,U_2\) for its linear/quadratic coefficients, \(\mu=J-I\) for the model strict primitive, and \(B(X)=H_1(X)-1-U_1-U_2D_1(X)\). At the **actual fourth row** of clock \(v\),
+\[
+                         B(v)g_4=(\mu U)(v). \tag{1}
+\]
+Indeed the first three reads of \(g\) equal \(U\); the fourth diagonal adds \(g_4-U(v)\) when converting \(L U\) to \(L g\). The two defects in \(L U\) are \(U_1g+U_2d\).
+
+The residue certifies \(\mu U\ne0\) at every candidate clock. If \(v\) equals a previous clock, (1) therefore forces its \(g\)-value to equal the earlier one. The difference of those two row evaluations kills \(E_3\), since \(E_3\) is pure cubics plus \(\operatorname{span}(g,Xg)\). Its product with \(N\) is supported in the first three coordinates and annihilates \(1,x,x^2\); their three distinct prefix clocks make that product zero. Thus the difference is a common eigenrow for \(X,L\), vanishing on \(\mathbf1\); equivalently the two strict rows coincide and have the same clock. This is a forbidden duplicate. Hence \(v\) is one of the two unused Gauss labels, and (1) uniquely determines \(g_4\).
+
+The actual fourth strict row is then solved from the three prefix reads \(N1=v-1,\ Nx=v^2/2-v+g_4,\ Nx^2=v^3/3-v^2+D_1(v)g_4\); the three-clock Vandermonde is invertible. This determines the entire first-four \(L\) block. The residue checks all four \(g_i\) nonzero and the actual four-by-four evaluation matrix \(V=(1,x_i,x_i^2,g_i)_{i=1}^4\) invertible for all eight prefix frames. Hence \(G E_2\) has dimension four and equals \(F_4\).
+
+### The fifth actual row, including repeated clocks
+
+Let \(w=x_5,\ a=g_5\). Its four strict taps, as a row \(\ell\), are uniquely determined, **affine in \(a\)**, by
+\[
+ \ell V=\big(w-1,\ w^2/2-w+a,\ w^3/3-w^2+D_1(w)a,\ (H_1(w)-1)a\big).
+\]
+This uses genuine \(N1,Nx,Nx^2,Ng\) reads, not a fitted decoder. The two grade-four word defects
+\[
+              e=Lx^3-x^4/4,\qquad f=L(Xg)
+\]
+both belong to \(F_4=G E_2\). They have forms \(e=G E(x,g),\ f=G F(x,g)\), with each factor a linear combination of \(1,x,x^2,g\). Their coefficients are determined by the true first-four \(e_i/g_i,f_i/g_i\) using \(V\). Write \(x_{\rm pre}, g_{\rm pre}\) for the actual first-four coordinate columns. Consequently the following **two polynomials in the same \(a\)** must vanish:
+\[
+ \begin{split}
+  w^3-w^4/4+\ell x_{\rm pre}^3-aE(w,a)&=0,\\
+  wa+\ell(X_{\rm pre}g_{\rm pre})-aF(w,a)&=0.
+ \end{split}
+\]
+Both have degree at most two. No condition \(a\ne0\) is imposed.
+
+If \(w=x_i\) for one of the four prefix stages, substituting \(a=g_i\) copies that stage's strict row (padded to four entries), because its four reads solve the same invertible system. Its two defect reads also copy the prefix, so **both polynomials have the exact monic factor \(a-g_i\)** before reduction. But this input is an actual duplicate, hence forbidden. Remove that factor once from each, retaining all admissible roots. An unused fifth clock has no deflation. The declared resultant pads are therefore \((1,1)\) on a repeated clock, \((2,2)\) otherwise.
+
+### Exact residue and scope
+
+The short standalone replay uses the prime 211 only as a coefficient place. The quintic has full degree five and five distinct nonzero residues \(55,82,106,130,157\), central root \(106=1/2\). At a place above 211 in the Gauss splitting field, every actual clock reduces to these roots; distinctness is retained because the integral monic quintic has unit discriminant there. Thus the four possible noncentral diagonals, two unused fourth clocks per diagonal, and five fifth clocks per frame are exhausted by the literal residue loop. No condition is inferred from a coincident reduction. All denominators (clock scale, \(H,\kappa,B(v)\), the first-four \(g_i\), prefix Vandermonde and \(V\)) are units on the retained cases. The two quadratic leaders are nonzero in each residue, including after monic linear deflation, so the declared pads attain their degrees. The exact deflation is also checked in the residue. All forty padded Sylvester determinants are nonzero. This implies the characteristic-zero resultants are nonzero and rules out any common actual fifth defect, with no assumption that this defect is integral at the place.
+
+Run `python -B sdirk10-five-gauss-width15.py` in this directory. The exact audit retains all eight forward prefix frames and all 40 fifth-stage determinants. This is a written proof with exact arithmetic checks, not a Lean theorem.

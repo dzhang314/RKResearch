@@ -1124,3 +1124,57 @@ All resultants and linear subresultants stated here are formed in characteristic
 - both flags 879 bytes, `7ecad3dcb6688a9049a97d8580407b76576b1c808f628d58d2addeca2d0d1ff1`.
 
 The preceding two-sighting proof is unchanged. The missing-heads argument covers exactly one sighting and the neither-sighting cases with at least one STAR; the last argument covers the neither-sighting AP/AP. The union only imposes an ordinary pair splitting across the stated cuts in the all-dirty census with ordinary endpoints. Independent replay verified all four modes and preserved historical stdout.
+
+## Triple endpoints: a symmetric STAR pair of half hulls is impossible
+
+**Result.** In the real strict fifteen-stage ordinary order-ten seven-weighted-dirty all-dirty census, suppose an endpoint lies on the exceptional Gaussian triple. At a physical seven/eight separator, suppose all ordinary pairs are confined to one side or the other, the two ordinary cubic hulls are reflections of one another, and both actual end heads are STAR. These conditions are impossible. This uses mirror-related **numerical hulls**, not numerical symmetry of the whole tableau. It leaves the nonmirror and AP endpoint-triple cases open. The unrestricted real interval remains 15–17.
+
+Use the same genuine all-weighted reflection, complete-intersection and grade-four support properties as the tracked middle-cut proof (base `3d65cc3ce`). An endpoint on the only Gaussian physical label puts both endpoints there: the first clock is \(\gamma\), the last is \(1-\gamma\), and the Gauss set is symmetric. Thus \(a=\gamma=1/2\). Orient the seven-side first by genuine reflection if needed. That side contains one triple stage, precisely the first, and three whole ordinary pairs: its number of triple sites is odd, and it cannot already include the other endpoint. In the centered physical coordinate \(Y=X-1/2\), let \(I\) integrate over \([-1/2,1/2]\) and \(J\) take the primitive from \(-1/2\). The two STAR successor clocks in either head sum to \(4\gamma=2\) in that direction. Their centered values therefore sum to \(1\). In the reflected cubic set of three distinct ordinary labels at most one pair has sum \(1\), since two different such pairs would share one value and force equality of the other. Consequently the two actual STAR heads use corresponding pairs in the reflected coordinates. Write their product \(p\) and the unread left label \(r\); the true half hulls are
+\[
+ D_L=(Y^2-Y+p)(Y-r),\qquad D_R=(Y^2+Y+p)(Y+r).
+\]
+
+### One shared degree-eight clock algebra
+
+The \(Y\)-mark on the true node polynomial \(Y D_LD_R\) gives \(D r^2=N\), where
+\[
+ Q_s=(Y^2-Y+p)(Y^2+Y+p),\qquad D=I(Y^2 Q_s),\quad N=I(Y^4 Q_s).
+\]
+Here \(D\ne0\). If it were zero, \(N=0\) also; then \(Q_s\), a monic quadratic in \(Y^2\), is orthogonal to \(1,Y^2\) for the positive measure \(Y^2dY\). Uniqueness of that monic quadratic (by the positive square test) identifies it with the monic centered Gaussian quartic, since the centered Gaussian quintic is orthogonal to \(Y,Y^3\). Its roots would make the two ordinary heads Gaussian, forbidden.
+
+The literal grade-four profiles \(F_L=Y D_R\) and \(F_R=Y D_L\) are supported on opposite halves. The true paired primitive, using the stage-zero reads of \(F_R\) on the left, therefore pays \(I(F_L J F_R)=0\). This is quadratic in \(r\), say \(f_0+f_1r+f_2r^2=0\), so
+\[
+ C_0+C_1r=0,\quad C_0=D f_0+N f_2,\quad C_1=D f_1,\qquad
+ D C_0^2-N C_1^2=0.
+\]
+The last polynomial has degree ten in \(p\). Remove only the exact factors of the proved unit \(D\). The retained monic polynomial has degree eight, with \(C_1\) coprime to it; thus \(r=-C_0/C_1\) is the actual left choice. No root is dropped on residue evidence.
+
+### Signed endpoint readings on that algebra
+
+Put \(Q=1008Y^4-280Y^2+15\) and write the true ordinary defect-product quartic \(P=bQ\). Let \(k\ne0\) be the true reversed-to-original defect scale. The two head readings at their own first (triple) coordinates are both \(g_*=\gamma^2/2=1/8\), so their original defects are \(g_*,g_*/k\) at different triple sites. In particular \(k\ne1\).
+
+At either ordinary STAR companion on the left the genuine physical defect is \(g=1/8+p/2\): the physical STAR model is \(1/8+Y/2-Y^2/2\). Its mirrored companion observed from the other head has original defect \(g/k\). All these values are nonzero by the census. Modulo \(Y^2-Y+p\), the quartic \(Q\) is \(A Y+B\), with \(A=728-2016p,\ B=1008p^2-728p+15\). Set \(T=kb\). The true quadratic pair-sum polynomial \(S\) satisfies at those two companion values
+\[
+ S(Y)=g+bQ(Y)/g,\qquad S(-Y)=g/k+kbQ(Y)/g .
+\]
+Their odd parts, dividing by the nonzero \(Y\)'s and cancelling only \(k-1\), force \(g^2=TB\). Thus \(T=g^2/B\) is determined, including the unit \(B\). Their even parts give
+\[
+ S(0)=\frac{1+k}{2k}\,C,\qquad C=2g+TAp/g .
+\]
+Indeed \(Y=Y^2+p\) on the companions, and their squared values differ. This uses no inverse of \(k+1\).
+
+Write \(A_*=g_*^2-Cg_*/2,\ E_*=15T-Cg_*/2\). For \(R=g_{\mathrm{site}}^2-S(Y)g_{\mathrm{site}}+P(Y)\), the two actual endpoint values are \(R_1=(kA_*+E_*)/k,\ R_2=(A_*+kE_*)/k^2\). The true grade-four input \(D_L-D_L(0)R/R_1\) vanishes through the left side (three ordinary pairs and precisely the first triple site, with \(R_1\ne0\)). Thus its paired primitive against \(F_L\) gives the actual affine scale equation
+\[
+    (kA_*+E_*) I(F_L JD_L)-D_L(0)T I(F_L JQ)=0 .
+\]
+Its slope is a unit on the retained degree-eight quotient, so the true scale is recovered with no hidden exceptional real fibre.
+
+The actual triple cubic gives \((g_{\mathrm{site}}-h)R=\beta\) with \(h=-\beta b_a/\Delta,\ \Delta=w_a P(0)\ne0\), where \(b_a=I(D_LD_R)/(D_L(0)D_R(0))\) is the true pooled triple weight and \(w_a=I Q/Q(0)\) is its Gaussian weight. Eliminating \(\beta\) by the **two literal endpoints** now requires
+\[
+       g_* R_1(\Delta-b_a R_2)-(g_*/k)R_2(\Delta-b_a R_1)=0 .
+\]
+No inverse of \(b_a\) or \(\Delta-b_aR_i\) is used. The exact checker proves all used pivots and this final expression are units in the retained monic degree-eight algebra at 211. Unit multiplication determinants at this good place lift to characteristic zero, so the two actual readings contradict. Nothing is inferred from reduction of an unknown real \(p,r,k\).
+
+### Exact single insertion
+
+The [shared checker](sdirk10-seven-weighted-dirty-all-dirty-middle-pair-straddler-check.py) is 17,530 UTF-8 bytes, SHA-256 `0bd373d7928aa456a9211822037ba4af83b139cabc444fffffbf63eb50db0aec`. It adds one function and optional dispatch to the tracked 16,096-byte shared runner `269eba3e070d8aaae78c26f817fd5828c61d00a83f1e9d05c5885e131774e5bd`; the monic quotient provider is reused and no old function or selector is changed. Assertion-enabled Python 3/SymPy with `--endpoint-triple-mirror-star` exits zero, empty stderr; stdout 508 bytes SHA `2d3de841082889cdbe0f89b67bcf01c649d7ba609c3da9357f3c1d3e78d85009`, including the unchanged 434-byte default prefix `4671536d34f11262a13cb6b259e1230dd3d28141e4e0a6ee23447f0c61bc02c0`. The added line alone is 74 bytes, `4104b28d440da7c5292fd9bed84ddb2b66c4f594d6d80ff2e92f8dbe7e0c6f92`. Independent replay matched that output and reproduced the default and previous combined modes byte-for-byte.

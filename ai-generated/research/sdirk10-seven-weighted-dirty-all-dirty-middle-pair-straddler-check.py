@@ -477,6 +477,51 @@ def neither_ap_skew():
     print("Both missing AP, noncentral skew: degree32 causal unit at 211")
 
 
+def triple_endpoint_mirror_star():
+    y,p,r = symbols("Y p r")
+    h = S.Half
+    P = lambda f:Poly(f,p,domain=QQ)
+
+    def J(f):
+        g = Poly(f,y).integrate()
+        return g.as_expr()-g.eval(-h)
+
+    def I(f):
+        return J(f).subs(y,h)
+
+    Q = (y*y-y+p)*(y*y+y+p)
+    D,N = (P(I(y**j*Q)) for j in (2,4))
+    DL,DR = (y*y-y+p)*(y-r),(y*y+y+p)*(y+r)
+    f = Poly(I(y*DR*J(y*DL)),r)
+    c0,c1 = D*P(f.nth(0))+N*P(f.nth(2)),D*P(f.nth(1))
+    F = D*c0*c0-N*c1*c1
+    assert F.degree() == 10
+    while (d := F.gcd(D)).degree() > 0:
+        F = F.exquo(d)
+    F = F.monic()
+    assert F.degree() == 8 and F.gcd(c1).degree() == 0
+    V,M,J0,I0,E = quotient_tools(F,211,-h,h)
+    q = V(p)
+    r0 = -V(c0)/V(c1)
+    assert not (V(D)*r0*r0-V(N)).f
+    L,R = M([q,V(-1),V(1)],[-r0,V(1)]),M([q,V(1),V(1)],[r0,V(1)])
+    fl = [V(0)]+R
+    Q4 = list(map(V,(15,0,-280,0,1008)))
+    a,b = 728-2016*q,1008*q*q-728*q+15
+    g = S.One/8+q/2
+    T = g*g/b
+    C = 2*g+T*a*q/g
+    g0 = V(S.One/8)
+    A,E0 = g0*g0-C*g0/2,15*T-C*g0/2
+    j0,jq = I0(M(fl,J0(L))),I0(M(fl,J0(Q4)))
+    k = (L[0]*T*jq-E0*j0)/(A*j0)
+    r1,r2 = (k*A+E0)/k,(A+k*E0)/k**2
+    mass = I0(M(L,R))/(L[0]*R[0])
+    delta = I0(Q4)*T/k
+    (g0*r1*(delta-mass*r2)-g0*r2*(delta-mass*r1)/k).unit()
+    print("Triple endpoints, mirror STAR: degree10 -> 8, endpoint triple unit at 211")
+
+
 if __name__ == "__main__":
     middle_moment_gcds()
     centered_same_roles()
@@ -487,3 +532,5 @@ if __name__ == "__main__":
     if "--both-ap-neither" in argv[1:]:
         neither_ap_mirror()
         neither_ap_skew()
+    if "--endpoint-triple-mirror-star" in argv[1:]:
+        triple_endpoint_mirror_star()

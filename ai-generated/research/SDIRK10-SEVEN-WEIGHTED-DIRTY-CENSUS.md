@@ -1178,3 +1178,114 @@ No inverse of \(b_a\) or \(\Delta-b_aR_i\) is used. The exact checker proves all
 ### Exact single insertion
 
 The [shared checker](sdirk10-seven-weighted-dirty-all-dirty-middle-pair-straddler-check.py) is 17,530 UTF-8 bytes, SHA-256 `0bd373d7928aa456a9211822037ba4af83b139cabc444fffffbf63eb50db0aec`. It adds one function and optional dispatch to the tracked 16,096-byte shared runner `269eba3e070d8aaae78c26f817fd5828c61d00a83f1e9d05c5885e131774e5bd`; the monic quotient provider is reused and no old function or selector is changed. Assertion-enabled Python 3/SymPy with `--endpoint-triple-mirror-star` exits zero, empty stderr; stdout 508 bytes SHA `2d3de841082889cdbe0f89b67bcf01c649d7ba609c3da9357f3c1d3e78d85009`, including the unchanged 434-byte default prefix `4671536d34f11262a13cb6b259e1230dd3d28141e4e0a6ee23447f0c61bc02c0`. The added line alone is 74 bytes, `4104b28d440da7c5292fd9bed84ddb2b66c4f594d6d80ff2e92f8dbe7e0c6f92`. Independent replay matched that output and reproduced the default and previous combined modes byte-for-byte.
+
+## Triple endpoints with no ordinary straddler: the nonmirror STAR exit
+
+**Result.** In the real strict width-15 ordinary order-ten seven-weighted-dirty all-dirty census, suppose an endpoint is on the exceptional Gaussian triple and no ordinary pair straddles a physical seven/eight cut. If both actual end heads are STAR, the previously excluded mirror case is not the only obstruction: the nonmirror case is impossible as well. This does not exclude endpoint heads with AP at either end, or any straddler. The unrestricted real interval remains 15–17.
+
+Use the same all-weighted reflection, complete-intersection census, and paid grade-four support as the published mirror case (main 10d2622c2). An endpoint on the triple puts both endpoints there and gives \(a=\gamma=1/2\). By true reflection orient the seven side first; it has one triple site (the first), and three complete ordinary pairs. In \(Y=X-1/2\), let \(I\) be integration on \([-1/2,1/2]\) and \(J\) the primitive from \(-1/2\). The two literal STAR companions in their own centered orientation sum to one. Thus the actual half hulls, not presumed mirror-related, have the form
+\[
+ D_L=(Y^2-Y+p)(Y-v),\qquad D_R=(Y^2+Y+q)(Y-w).
+\]
+
+### A degree-eight projection with a two-sheeted lift
+
+Put \(u=p+q,\ s=v+w,\ t=v-w,\ z=s^2,\ H=u-13/18,\ d=vw\). The actual node polynomial \(Y D_LD_R\) pays its three marks \(\int Y^j\,Y D_LD_R=0\) for \(0\le j\le2\). The odd part of \(D_LD_R\) must be \(-s(Y^5-5Y^3/18+5Y/336)\): this is the unique odd polynomial with that leading term orthogonal to \(Y,Y^3\), by the positive square test on \(\operatorname{span}(Y,Y^3)\). Comparing coefficients gives
+\[
+ p-q=sH,\qquad (p-q)d=s(pq-5/336).
+\]
+If \(s=0\), then \(p=q,w=-v\), precisely the mirror hulls. Otherwise \(H\ne0\): if \(H=0\), then \(p=q=13/36\) and \(pq=5/336\), a contradiction. Hence in this branch
+\[
+ p,q=(u\pm sH)/2,\quad d=((u^2-zH^2)/4-5/336)/H,
+ \quad t^2=z-4d,\quad v,w=(s\pm t)/2.
+\]
+The remaining pure mark is \(I(Y^2D_LD_R)=0\). Also \(F_L=YD_R,\ F_R=YD_L\) are genuine grade-four profiles supported respectively left and right. Lower triangularity gives \(I(F_L JF_R)=0\) because \(F_R\) is zero through the left. After the above substitutions the pure mark is a rational function of \(u,z\), while the paired primitive is \(f_0(u,z)+t f_1(u,z)\). Odd \(s\) coefficients vanish in both. Let \(F,G\) be the exact reduced numerators of the pure mark and \(f_0^2-(z-4d)f_1^2\); the only variable denominator is a power of the proved unit \(H\). Their degrees in \(z\) are 2 and 3. The exact resultant in \(z\) has degree 20 in \(u\), with exact factor \((18u-13)^{12}\); remove only this proved nonzero factor and take the retained monic degree-eight polynomial \(O\). No root is discarded at a degree drop. The pseudo-remainder of \(G\) by \(F\) is \(L_1(u)z+L_0(u)\), a polynomial combination without any denominators in the parameters, and therefore vanishes on the actual pair.
+
+Use the local coefficient ring \(\mathbb Z_{(211)}\). The checker verifies \(O\) integral here and that \(L_1\) is a unit in the degree-eight quotient, by its reduced gcd. Thus \(z=-L_0/L_1\) is the exact lifted element in this quotient. The columns of \(1,z,\dots,z^7\) in the old power basis are invertible modulo 211, hence the same change of basis is invertible locally. Write \(u\) and \(z^8\) in this basis. On setting \(z=s^2\) the latter gives a monic degree-16 polynomial for \(s\); the former recovers \(u\) from \(s\). The replay uses the reduction of this exact rank-16 algebra, so both choices of \(s\) are retained. It verifies all denominators used below in that quotient, in particular \(f_1\), and recovers \(t=-f_0/f_1\), not a free square-root choice. These unit tests use a free finite algebra over the local ring: an integral multiplication matrix invertible after reduction is invertible before reduction. Nothing asserts reduction of a particular real solution.
+
+### One signed comparison
+
+Let \(P=bQ\) be the true ordinary defect-product quartic, \(Q=1008Y^4-280Y^2+15\) and \(b\ne0\). The true pair-sum \(S\) is quadratic. Let \(g_*=1/8\) be the actual first defect, and \(k\ne0\) the true reversed-to-original defect factor, so the last defect in the original orientation is \(g_*/k\). For the true profile \(R=g_{\rm site}^2-S(Y)g_{\rm site}+bQ(Y)\), write its first and last readings \(R_1,R_2\). The first reading is nonzero by the already paid triple cubic. The genuine grade-four \(D_L-D_L(0)R/R_1\) vanishes through the seven side, including its single triple site. Pair it against \(F_L\) as above. Its model uses \(bQ\) for \(R\), hence
+\[
+ \Omega=R_1/b=D_L(0)\,I(F_LJQ)/I(F_LJD_L).
+\]
+The denominator is an exact unit on the retained algebra; no inverse of the pooled triple mass is used.
+
+The physical left STAR defects at its two companions both equal \(g_p=g_*+p/2\). The corresponding right STAR readings are \(g_q/k\) in original units, with \(g_q=g_*+q/2\). Define \(A(x)=728-2016x,\ B(x)=1008x^2-728x+15\), the remainders of \(Q\) being \(B(p)+A(p)Y\) on the left pair and \(B(q)-A(q)Y\) on the right pair. The first triple reading and the two left pair readings fit the **actual** sum as \(S=U+bV\), where
+\[
+ U=g_*+Y/2-Y^2/2,\quad
+ V=\frac{B(p)+A(p)Y}{g_p}
+   +\eta(Y^2-Y+p),\qquad
+ \eta p=\frac{15-\Omega}{g_*}-\frac{B(p)}{g_p}.
+\]
+Indeed the three clocks used are distinct, \(p\ne0\), and \(g_p,g_q\ne0\) by the census. Write \(v_0+v_1Y\) for \(V\bmod(Y^2+Y+q)\), and \(q_0+q_1Y=(B(q)-A(q)Y)/g_q\). The two actual right fits require \(U+bV=g_q/k+kb(q_0+q_1Y)\) on that pair. Because \(U\bmod(Y^2+Y+q)=g_q+Y\), the slope and constant give
+\[
+ b^{-1}=H_k=kq_1-v_1,\qquad
+ C(k)=g_q(k-1)H_k+k v_0-k^2q_0=0 .
+\]
+
+Let \(m=I(D_LD_R)/(D_L(0)D_R(0))\), the actual pooled triple mass, and \(I_Q=I(Q)\). The previously paid signed triple invariant is \(\Delta=b I_Q\), \((g_i+\beta m/\Delta)R_i=\beta\) on the triple. The true terminal reading has \(k^2R_2/b=Z_2\) with
+\[
+ Z_2=g_*^2(1-k)H_k-(15-\Omega)k+15k^2.
+\]
+Eliminating \(\beta\) by the two **literal** endpoint readings gives \(g_*R_1(\Delta-mR_2)-(g_*/k)R_2(\Delta-mR_1)=0\), equivalently
+\[
+ E(k)=\Omega I_Q k^3 -Z_2(I_Q-m\Omega+m\Omega k)=0 .
+\]
+No division by \(m\), \(k+1\), or either bracket. The padded degree-(2,3) Sylvester determinant of \(C,E\) is an exact unit in the rank-16 algebra at 211 (its residue polynomial has degree 15 and constant 81). A shared actual \(k\) would annihilate the rows on \(1,k,\ldots,k^4\) regardless of leading-degree drops, a contradiction. Together with the mirror result this closes precisely the both-STAR scope above.
+
+### Immutable additive exact replay
+
+## Exceptional triple endpoints: mixed STAR/AP cannot have a no-straddler cut
+
+**Result.** In the strict real width-15 ordinary order-ten seven-weighted-dirty all-dirty census, assume an endpoint is on the exceptional Gaussian triple and a physical seven/eight cut splits no ordinary pair. A mixed STAR/AP pair of actual first-three end heads is impossible. Both placements of the STAR head relative to the seven side are covered by one signed comparison. This says nothing about AP/AP, genuine straddlers, or the unrestricted real interval 15–17.
+
+As in the mirror and nonmirror STAR proofs, the actual all-weighted reflection applies. Both endpoints are on the exceptional triple, \(a=\gamma=1/2\). Each half consists of three ordinary pairs and its one or two triple stages. Both literal heads have three distinct clocks. In \(Y=X-1/2\), use \(I\) on \([-1/2,1/2]\) and \(J\) from its left endpoint. For the geometry orient the STAR head first, regardless of the side sizes. The actual old hulls are
+\[
+ D_L=(Y^2-Y+p)(Y-r),\qquad D_R=(Y+u)(Y+2u)(Y-w),
+\]
+where the centered AP gap \(u\) is literal in its own reflected orientation. The two paid profiles \(F_L=YD_R,F_R=YD_L\) vanish on opposite sides, and lower triangularity gives \(I(F_LJF_R)=0\). The pure moments \(I(Y^j D_LD_R)=0\) for \(j=1,2,3\) follow by the actual support hull and order ten. All these marks still hold if the seven side is made first: reflection swaps the pairings and \(J\) becomes the right primitive under change of variable; Fubini gives the same paired scalar.
+
+### One clock projection; its only singular gap is directly excluded
+
+Put \(s=r+w,\ d=rw\), \(K=(Y^2-Y+p)(Y+u)(Y+2u)\). The three pure marks are \(I(Y^j K(Y^2-sY+d))=0\) for \(j=1,2,3\). Let \(F\) be their \(3\times3\) determinant on \((s,d,1)\). From the rows \(j=1,3\) take the \(2\times2\) slope determinant \(\lambda\) and Cramer numerators \(s_n,d_n\); actual \(s_n=\lambda s,d_n=\lambda d\) hold without any division. Write the genuine primitive as \(c_{00}+c_{10}r+c_{01}w+c_{11}rw\). Set
+\[
+ N=c_{00}\lambda+(c_{10}+c_{01})s_n/2+c_{11}d_n,\qquad
+ B=(c_{10}-c_{01})/2,\qquad G=N^2-(s_n^2-4d_n\lambda)B^2.
+\]
+The paired primitive gives \(N+\lambda B(r-w)=0\), so \(F=G=0\) on all true candidates, including \(\lambda=0\).
+
+Use \(Q(Y)=1008Y^4-280Y^2+15\). The exact resultant of \(\lambda,s_n\) in \(p\) is a nonzero rational constant times \(u^2(3u-1)^2 Q(u)Q(2u)\). Here \(u\ne0\) and \(Q(u)Q(2u)\ne0\) because the two AP companions are distinct ordinary non-Gauss labels. At \(u=1/3\), the exact gcd of \(F,G\) in \(p\) is \(p-2/9\). There the pure rows give \(s=0,\ d=-411/1300\); the genuine primitive at \(w=-r\) has nonzero linear coefficient in \(r\). In conjunction with \(r^2=411/1300\), it makes \(r\) rational, whereas \(411/1300\) is not a rational square. Thus \(u=1/3\) is impossible and \(\lambda\ne0\) in the remainder.
+
+The exact polynomials \(F,G\) have bidegrees \((3,6),(6,12)\) in \((p,u)\). Their resultant in \(p\) has degree 68 in \(u\); divide out precisely \([u(3u-1)Q(u)Q(2u)]^2\), which is a proved unit at any surviving real solution. The retained monic polynomial \(O(u)\) has degree 48. The linear subresultant in \(p\) is an exact polynomial combination of \(F,G\); its leading coefficient is a unit on \(O\) at 211. Thus the true \(p\) is recovered by that line, and \(s,d,r-w\) by \(s_n/\lambda,d_n/\lambda,-N/(\lambda B)\), using unit tests over the whole quotient. All degree claims and factorizations here precede the modular checks.
+
+### One signed comparison, with the seven side first
+
+Orient the actual seven side first, so there is a single left triple site. In the AP-first role this merely replaces \((D_L,D_R)\) by \((-D_R(-Y),-D_L(-Y))\) in the clock algebra above. Write \(U_L(Y),U_R(Y)\) for the true quadratic defect fits interpolating the first three in their **own** centered orientations. Set \(g_*=1/8\), the common physical first defect in each direction. STAR has \(U_S=g_*+Y/2-Y^2/2\). For AP put \(\rho=2u,\ H_\rho=-2+\rho+4\rho^2-\rho^3,\ \theta=(3\rho-2)/H_\rho\); then
+\[
+ U_A=g_*+(1/2-\rho\theta/2)Y+(\theta-1/2)Y^2.
+\]
+For clarity, the actual normalized first-two reads pay \(Lg=(1+(X-1)/\kappa)g\) with \(\kappa=1+2\rho-\rho^2\) in the AP role. Its literal third row forces the tap \(2\rho\theta\), without dividing by an unearned zero: \(\rho\ne0,\ \kappa\ne0\) and \(H_\rho=0\) would force \(3\rho-2=0\), but \(H_{2/3}=4/27\). This gives the displayed physical fit after \(X=1+2Y\). In STAR, with normalized offsets \(\alpha,\beta\) and \(\alpha+\beta=2\), the same row forces \(\alpha(2-\alpha)(\kappa-2)\) times its third tap to vanish. All factors are nonzero by the two distinct companions, so that tap is zero and the displayed STAR fit follows.
+
+Let the true ordinary product be \(P=bQ\) with \(b\ne0\), sum polynomial \(S\), and profile \(R=g^2-Sg+bQ\). Let \(R_1,R_2\) be its literal endpoint values and \(k\ne0\) the reversed-to-original defect factor. In original units the endpoints have defects \(g_*,g_*/k\). As in the preceding nonmirror STAR proof, \(R_1\ne0\) by the triple cubic, and \(D_L-D_L(0)R/R_1\) vanishes through the left seven. Its model paired against the genuine \(F_L=YD_R\) requires
+\[
+ \Omega=R_1/b=D_L(0)\,I(F_LJQ)/I(F_LJD_L).
+\]
+The denominator is a unit in the retained algebra. Fit \(S=U_L+bV\) using three distinct clocks: \(V(0)=(15-\Omega)/g_*\) and \(V(y)=Q(y)/U_L(y)\) at the two actual left companions. These are paid nonzero defects, not an assumed interpolation for other ordinary sites.
+
+Write \(G_R(Y)=U_R(-Y)\) and let \(K_R\) be the right companion quadratic. At its two distinct roots \(G_R\) is the true reflected defect, so the true \(S\) satisfies \(S=G_R/k+kbQ/G_R\) there. Equivalently, with \(\zeta=b^{-1}\), the two coefficients of the remainder
+\[
+        (k U_LG_R-G_R^2)\zeta+kVG_R-k^2Q\bmod K_R
+\]
+are zero. This produces two actual rows on \((\zeta,1)\), without an inversion involving the right companion polynomial. Let \(m=I(D_LD_R)/(D_L(0)D_R(0))\), the actual pooled triple mass, and \(I_Q=I(Q)\). As before the actual signed triple equations at the two literal endpoints give a third row
+\[
+  E(k,\zeta)=\Omega I_Q k^3 -
+   [g_*^2(1-k)\zeta-(15-\Omega)k+15k^2]\,(I_Q-m\Omega+m\Omega k)=0.
+\]
+It uses \(\Delta=bI_Q\) and the same two-endpoint cubic comparison as the nonmirror STAR proof. It does not divide by \(m\), \(k+1\), or either triple bracket.
+
+Take two determinantal consequences: the minor of the two companion coefficient rows, and the minor of the constant-coefficient row against \(E\). Each is divisible by \(k\) before any specialization, since the second column of every row has that factor; only this actual nonzero unit is removed. The two resulting polynomials have degrees at most 2 and 3. The single padded \(5\times5\) Sylvester determinant is a unit over the rank-48 algebra at 211 in **each** literal STAR/AP orientation. Each input division is unit-checked in the finite module, so the tests lift to the local characteristic-zero algebra, not by reducing unknown real roots. A common actual \(k\) annihilates the five rows on \((1,k,\ldots,k^4)\), even at a dropped leading degree. This contradiction closes the mixed case without changing the AP/AP scope.
+
+### Immutable single-provider replay
+
+Replay both exclusions with `ai-generated/research/sdirk10-seven-weighted-dirty-all-dirty-middle-pair-straddler-check.py` using `--endpoint-triple-nonmirror-star --endpoint-triple-mixed-star-ap`. All previous selectors retain their historical output. The mixed determinants have degree 47 and nonzero constants 11 and 28 at the tracked place; no AP/AP exclusion is implied.

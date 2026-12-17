@@ -522,6 +522,233 @@ def triple_endpoint_mirror_star():
     print("Triple endpoints, mirror STAR: degree10 -> 8, endpoint triple unit at 211")
 
 
+def triple_endpoint_nonmirror_star():
+    from itertools import permutations
+    from sympy import Matrix, cancel, fraction, resultant
+
+    y,a,s,t,z,d = symbols("Y a s t z d")
+    h = S.Half
+    H = a-S(13)/18
+    pp,qq = (a+s*H)/2,(a-s*H)/2
+    vv,ww = (s+t)/2,(s-t)/2
+    DL,DR = (y*y-y+pp)*(y-vv),(y*y+y+qq)*(y-ww)
+    dv = ((a*a-z*H*H)/4-S(5)/336)/H
+
+    def J(f):
+        q = Poly(f,y).integrate()
+        return q.as_expr()-q.eval(-h)
+
+    def I(f):
+        return J(f).subs(y,h)
+
+    def reduce_even(f):
+        fs = Poly(f,s,t).terms()
+        assert all(i%2 == 0 for (i,j),c in fs)
+        return cancel(sum(c*z**(i//2)*(z-4*d)**(j//2)*t**(j%2)
+                          for (i,j),c in fs).subs(d,dv))
+
+    pure = reduce_even(I(y*y*DL*DR))
+    paired = Poly(reduce_even(I(y*DR*J(y*DL))),t)
+    assert paired.degree() == 1
+    f0,f1 = (cancel(paired.nth(i)) for i in range(2))
+    norm = cancel(f0*f0-(z-4*dv)*f1*f1)
+    F,G = (Poly(fraction(g)[0],z) for g in (pure,norm))
+    assert (F.degree(),G.degree()) == (2,3)
+    outer = Poly(resultant(F.as_expr(),G.as_expr(),z),a,domain=QQ)
+    assert outer.degree() == 20
+    O = outer.exquo(Poly(18*a-13,a,domain=QQ)**12).monic()
+    assert O.degree() == 8
+    line = G.prem(F)
+    assert line.degree() == 1
+
+    prime = 211
+    V,*_ = quotient_tools(O,prime)
+    A,Z = V(a),-V(line.nth(0))/V(line.nth(1))
+
+    def col(c):
+        return Matrix([int(c.f.nth(i)) for i in range(8)])
+
+    base = Matrix.hstack(*(col(Z**i) for i in range(8))).inv_mod(prime)
+    old_coords,next_power = base*col(A),base*col(Z**8)
+    Om = Poly(s**16-sum(next_power[i]*s**(2*i) for i in range(8)),
+              s,modulus=prime)
+    V,M,J0,I0,_ = quotient_tools(Om,prime,-h,h)
+    ss,zz = V(s),V(s*s)
+    aa = V(sum(old_coords[i]*s**(2*i) for i in range(8)))
+
+    def evaluate(f):
+        def polynomial(p):
+            return sum((V(c)*aa**i*zz**j for (i,j),c in
+                        Poly(p,a,z,domain=QQ).terms()),V(0))
+        n,d = fraction(f)
+        return polynomial(n)/polynomial(d)
+
+    tt = -evaluate(f0)/evaluate(f1)
+    assert not evaluate(pure).f and not evaluate(norm).f
+    assert not (tt*tt-zz+4*evaluate(cancel(dv))).f
+    HH = aa-S(13)/18
+    p,q = (aa+ss*HH)/2,(aa-ss*HH)/2
+    v,w = (ss+tt)/2,(ss-tt)/2
+    L,R = M([p,V(-1),V(1)],[-v,V(1)]),M([q,V(1),V(1)],[-w,V(1)])
+    FL,FR = [V(0)]+R,[V(0)]+L
+    assert not I0(M(FL,J0(FR))).f
+
+    Q4 = list(map(V,(15,0,-280,0,1008)))
+    iq = I0(Q4)
+    omega = L[0]*I0(M(FL,J0(Q4)))/I0(M(FL,J0(L)))
+    mass = I0(M(L,R))/(L[0]*R[0])
+    g0 = V(S.One/8)
+    gp,gq = g0+p/2,g0+q/2
+
+    def A4(p):
+        return 728-2016*p
+
+    def B4(p):
+        return 1008*p*p-728*p+15
+
+    vstar = (15-omega)/g0
+    d0,d1 = B4(p)/gp,A4(p)/gp
+    eta = (vstar-d0)/p
+    v0,v1 = d0+eta*(p-q),d1-2*eta
+    q0,q1 = B4(q)/gq,-A4(q)/gq
+    Hk = [-v1,q1]   # inverse physical scale b, affine in k
+    C = M([-gq,gq],Hk)
+    C[1] += v0
+    C[2] -= q0
+    r2 = M([g0*g0,-g0*g0],Hk)
+    r2[1] -= 15-omega
+    r2[2] += 15
+    E = M(r2,[-(iq-mass*omega),-mass*omega])
+    E[3] += iq*omega
+
+    rows = [[V(0)]*i+f+[V(0)]*(5-len(f)-i)
+            for f,n in ((C,3),(E,2)) for i in range(n)]
+
+    def signed_term(p):
+        x = V((-1)**sum(p[i] > p[j] for i in range(5) for j in range(i+1,5)))
+        for i,j in enumerate(p):
+            x *= rows[i][j]
+        return x
+
+    det = sum(map(signed_term,permutations(range(5))),V(0)).unit()
+    assert det.f.degree() == 15 and det.f.nth(0)%prime == 81
+    print("Triple endpoints, nonmirror STAR: degree20 -> 8, rank16 signed unit at 211")
+
+
+def triple_endpoint_mixed_star_ap():
+    from sympy import resultant
+
+    y,u,p,r,w,s,d = symbols("Y u p r w s d")
+    h = S.Half
+    KL,KR = y*y-y+p,(y+u)*(y+2*u)
+
+    def J(f):
+        q = Poly(f,y).integrate()
+        return q.as_expr()-q.eval(-h)
+
+    def I(f):
+        return J(f).subs(y,h)
+
+    pure = [expand(I(y**i*KL*KR*(y*y-s*y+d))) for i in (1,2,3)]
+    rows = [[f.coeff(s),f.coeff(d),f.subs({s:0,d:0})] for f in pure]
+    (a,b,c),(i,j,k) = rows[0],rows[2]
+    lam,sn,dn = a*j-b*i,b*k-c*j,c*i-a*k
+    odd = Poly(resultant(lam,sn,p),u,domain=QQ)
+    Q4 = lambda z: 1008*z**4-280*z*z+15
+    known = Poly(u*(3*u-1)*Q4(u)*Q4(2*u),u,domain=QQ)
+    assert odd.monic() == (known*Poly(u*(3*u-1),u,domain=QQ)).monic()
+
+    paired = Poly(I(y*KR*(y-w)*J(y*KL*(y-r))),r,w)
+    c00,c10,c01,c11 = (paired.coeff_monomial(m) for m in (1,r,w,r*w))
+    N = c00*lam+(c10+c01)*sn/2+c11*dn
+    B = (c10-c01)/2
+    F,G = Poly(det(rows),p),Poly(N*N-(sn*sn-4*dn*lam)*B*B,p)
+    assert (F.degree(),G.degree()) == (3,6)
+    z0,z1 = S.One/3,S(2)/9
+    special = [Poly(f.as_expr().subs(u,z0),p,domain=QQ) for f in (F,G)]
+    assert special[0].gcd(special[1]).monic() == Poly(p-z1,p,domain=QQ)
+    sp0,sp1 = [f.subs({u:z0,p:z1}) for f in pure[:2]]
+    assert sp0 == 65*s/108864 and sp1 == -(1300*d+411)/2177280
+    spJ = Poly(paired.as_expr().subs({u:z0,p:z1,w:-r}),r,domain=QQ)
+    assert spJ.gcd(Poly(r*r-S(411)/1300,r,domain=QQ)).degree() == 0
+
+    sr = F.subresultants(G)
+    outer = Poly(sr[-1].nth(0),u,domain=QQ)
+    line = sr[-2]
+    assert outer.degree() == 68 and line.degree() == 1
+    O = outer.exquo(known**2).monic()
+    assert O.degree() == 48 and O.gcd(known).degree() == 0
+
+    prime = 211
+    V,M,J0,I0,E = quotient_tools(O,prime,-h,h)
+    u0,p0 = V(u),-V(line.nth(0))/V(line.nth(1))
+
+    def ev(f):
+        return E([V(c) for c in reversed(Poly(f,p).all_coeffs())],p0)
+
+    delta = ev(lam)
+    ss,dd = ev(sn)/delta,ev(dn)/delta
+    tt = -ev(N)/(delta*ev(B))
+    r0,w0 = (ss+tt)/2,(ss-tt)/2
+    assert not (r0*w0-dd).f and not ev(F.as_expr()).f
+    SL,AR = M([p0,V(-1),V(1)],[-r0,V(1)]),M([u0,V(1)],[2*u0,V(1)],[-w0,V(1)])
+    g0 = V(S.One/8)
+    rho = 2*u0
+    theta = (3*rho-2)/(-2+rho+4*rho*rho-rho**3)
+    US,UA = [g0,V(h),V(-h)],[g0,h-rho*theta/2,theta-h]
+    Q = list(map(V,(15,0,-280,0,1008)))
+    iq = I0(Q)
+
+    def reflect(f):
+        return [(-1)**(j+1)*x for j,x in enumerate(f)]
+
+    def rem(f,g):
+        out = f[:]
+        while len(out) >= len(g):
+            q = out.pop()
+            for i,c in enumerate(g[:-1],len(out)-len(g)+1):
+                out[i] -= q*c
+        return out
+
+    def sub(f,g):
+        assert len(f) == len(g)
+        return [a-b for a,b in zip(f,g)]
+
+    values = []
+    for ap_right,L,R,UL,UR in ((True,SL,AR,US,UA),
+                                (False,reflect(AR),reflect(SL),UA,US)):
+        FL,FR = [V(0)]+R,[V(0)]+L
+        assert not I0(M(FL,J0(FR))).f
+        omega = L[0]*I0(M(FL,J0(Q)))/I0(M(FL,J0(L)))
+        mass = I0(M(L,R))/(L[0]*R[0])
+        if ap_right:
+            HL,HR = [p0,V(-1),V(1)],[2*u0*u0,3*u0,V(1)]
+            vl = [c/(g0+p0/2) for c in rem(Q,HL)]
+        else:
+            HL,HR = [2*u0*u0,-3*u0,V(1)],[p0,V(1),V(1)]
+            d1,d2 = (E(Q,t)/E(UL,t) for t in (u0,2*u0))
+            vl = [2*d1-d2,(d2-d1)/u0]
+        eta = ((15-omega)/g0-vl[0])/HL[0]
+        vv = [vl[0]+eta*HL[0],vl[1]+eta*HL[1],eta]
+
+        gr = [(-1)**i*c for i,c in enumerate(UR)]
+        mx,my,mz,mq = (rem(f,HR) for f in (M(UL,gr),M(gr,gr),M(vv,gr),Q))
+        rows = [([-b,a],[V(0),c,-q]) for a,b,c,q in zip(mx,my,mz,mq)]
+        ht = [iq-mass*omega,mass*omega]
+        ea = M([-g0*g0,g0*g0],ht)
+        eb = M([V(0),15-omega,V(-15)],ht)
+        eb[3] += omega*iq
+        (c0,c1),(d0,d1) = rows
+        f,g = sub(M(c0,d1),M(c1,d0)),sub(M(c0,eb),M(c1,ea))
+        assert not f[0].f and not g[0].f
+        f,g = f[1:],g[1:]
+        assert (len(f),len(g)) == (3,4)
+        res = det([[V(0)]*j+a+[V(0)]*(5-len(a)-j)
+                   for a,n in ((f,3),(g,2)) for j in range(n)]).unit()
+        values.append((res.f.degree(),int(res.f.nth(0))%prime))
+    print("Triple endpoints, mixed STAR/AP: degree68 -> 48, two signed units at 211",values)
+
+
 if __name__ == "__main__":
     middle_moment_gcds()
     centered_same_roles()
@@ -534,3 +761,7 @@ if __name__ == "__main__":
         neither_ap_skew()
     if "--endpoint-triple-mirror-star" in argv[1:]:
         triple_endpoint_mirror_star()
+    if "--endpoint-triple-nonmirror-star" in argv[1:]:
+        triple_endpoint_nonmirror_star()
+    if "--endpoint-triple-mixed-star-ap" in argv[1:]:
+        triple_endpoint_mixed_star_ap()

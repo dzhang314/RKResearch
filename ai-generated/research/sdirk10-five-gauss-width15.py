@@ -3285,6 +3285,75 @@ def _ap_three_early_fixed_fourth_exact():
         q,inv=qa,ia
 
 
+def five_dirty_pairs_quadratic_clean_bank():
+    from functools import reduce
+    from itertools import permutations
+
+    place(10079,(613,2326,5040,7754,9467))
+    W={v:q(sum(P[k]*v**j*inv(k-j) for k in range(1,6) for j in range(k)))
+       for v in nodes}
+    assert all(W[v] and W[v]==W[q(1-v)] for v in nodes)
+    psum=lambda A:reduce(add,A,[])
+    comb=lambda A,a:psum(scale(x,y) for x,y in zip(A,a))
+    reflect=lambda U:[psum(U),sub(scale(U[1],-1),scale(U[2],2)),U[2]]
+
+    def marked(U,diagonal,t,roots):
+        Q=[1]
+        for a in roots:
+            Q=mul(Q,[q(-a),1])
+        coeffs=[sub([q(sum(v*t**(i+j+1)*inv(i+j+1) for i,v in enumerate(Q)))],
+                    scale(diagonal,q(ev(Q,t)*t**j))) for j in range(3)]
+        return scale(mul(comb(U,[1,t,t*t]),psum(mul(x,y) for x,y in zip(U,coeffs))),W[t])
+
+    def second(U,h,a,b):
+        return sub(marked(U,h,b,(a,)),marked(U,h,a,(a,)))
+
+    def third(U,h,a,b,c):
+        return comb([marked(U,h,t,(a,b)) for t in (a,b,c)],(c-b,a-c,b-a))
+
+    def cuts(U,h,a,b,d,e):
+        return second(U,h,a,b),second(reflect(U),h,q(1-e),q(1-d))
+
+    counter=[0]*4
+    rank_leads,cuts5,cuts3,binary_leads=[],[],[],[]
+    for a,b,c,d,e in permutations(nodes):
+        A=[add([q(a**(j+1)*inv(j+1))],[0,q(-a**j)]) for j in range(3)]
+        E=[add([q((1-e**(j+1))*inv(j+1))],[0,q(-e**j)]) for j in range(3)]
+        U=[sub(mul(A[(j+1)%3],E[(j+2)%3]),mul(A[(j+2)%3],E[(j+1)%3]))
+           for j in range(3)]
+        symmetric=q(a+e-1)==0
+        if symmetric:
+            assert a!=e and q(2*a-1)
+            z=q(a*(a-1)*inv(2*a-1))
+            l=[q(ev(V,z)) for V in A]
+            assert l==[q(ev(V,z)) for V in E] and l[0]==q(a*a*inv(2*a-1)) and l[0]
+            # Homogeneous basis l0*X-l1, l0*X^2-l2; variable is alpha/beta.
+            B=[[q(-l[2]),q(-l[1])],[0,l[0]],[l[0]]]
+            f,g=cuts(B,[z],a,b,d,e)
+            assert len(f)==len(g)==3 and len(gcd_poly(f,g))==1
+            binary_leads.extend((l[0],f[-1],g[-1]))
+            counter[3]+=1
+            V=[divrem(R,[q(-z),1]) for R in U]
+            assert all(not rem for _,rem in V)
+            U=[R for R,_ in V]
+        lead=max(U,key=len)
+        assert len(lead)==3-symmetric and len(reduce(gcd_poly,U))==1
+        rank_leads.append(lead[-1])
+        f,g=cuts(U,[0,1],a,b,d,e)
+        t=third(U,[0,1],a,b,c)
+        assert len(f)==len(g)==len(t)==6-2*symmetric
+        (cuts3 if symmetric else cuts5).extend((f[-1],g[-1],t[-1]))
+        fg=gcd_poly(f,g)
+        mirror=symmetric and q(b+d-1)==0
+        assert len(fg)==(4 if mirror else 1) and len(gcd_poly(fg,t))==1
+        counter[2 if mirror else int(symmetric)]+=1
+    assert counter==[96,16,8,24]
+    print("Width15 five weighted dirty pairs: quadratic defect, five actual clean Gaussian reads")
+    print("p10079: 96 degree5 / 16 degree3 / 8 mirror third cuts / 24 binary rank-one:",
+          tuple(prod_nonzero(A,n) for A,n in
+                ((rank_leads,120),(cuts5,288),(cuts3,72),(binary_leads,72))))
+
+
 def ap_three_early_fixed_fourth_regular():
     _ap_three_early_fixed_fourth_exact()
     place(10079,(613,2326,5040,7754,9467))
@@ -4989,5 +5058,7 @@ elif "--late-outsider-guards" in argv[1:]:
     late_outsider_guards()
 elif "--early-outsider" in argv[1:]:
     early_outsider()
+elif "--five-dirty-pairs-quadratic-clean-bank" in argv[1:]:
+    five_dirty_pairs_quadratic_clean_bank()
 else:
     five_gauss()

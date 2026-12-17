@@ -217,3 +217,47 @@ These advances use true causal triangularity, not the transport of a rooted prod
 ### Debit to the exact-eight Schur complement
 
 Use the [anchored pivot definitions and true Schur complement](DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md). Let \(\ell_\pm=|P_5^\pm|\), let \(T^\pm\) be the true interior pivot sets, and use the already established no-singleton result for this carrier, \(\ell_\pm\ge2\). A grade-five match is excluded by the genuine cubic mark \(5+5+3=13\), and a right pivot strictly after a left pivot is excluded above, so \(P_5^+<P_5^-\). Every chronological prefix contains at most as many true right as true left pivots: the sorted right omissions precede the sorted left omissions, by their nonsingular minor in the strictly lower triangular interior Schur complement. Through the last right grade-five pivot, the true left set therefore has at least \(\ell_+\) positions, none in \(P_5^-\). It also contains the \(\ell_-\) left fifth pivots after that cut. Thus the common true interior dimension is at least \(\ell_++\ell_-\ge4\). With six interior zeros this gives Schur rank at most two. No assertion about Schur ranks zero, one or two is made.
+
+## The mixed rank-two contacts force both terminal eighth defects
+
+**Written necessary condition.** Keep the real ordinary width-twenty, nine-clock cubic-square-pool leak, exactly eight zero primitive diagonals, interior Schur rank two, fifth pivot sizes \((2,2)\), and both fourth pivot sets singletons. Then \(LE_6\) has a nonzero actual read at the original literal terminal, and the reflected commutator image of the common sixth has a nonzero actual read at its literal terminal. The new requirement concerns the commutator image, not the existence of a terminal defect in the full eighth pure space. This is not a contradiction to order fourteen or a rank-two exclusion.
+
+Use original physical coordinates, \(L=CA-AC-A^2\), \(B=\operatorname{diag}(b)\), and \(L^\ast=B^{-1}L^{\mathsf T}B\); all opposite spaces hereafter are normalized by \(B^{-1}\). The common numerical \(E_5,E_6,E_7\), common \(F_6,F_7\), and both literal endpoints' zero reads on \(F_7\) are the [nine-clock leak banks](DIRK14-NINE-ABSCISSAE-CUBIC-SQUARE-POOL.md). In particular \(\mu_d(t)=0\), \(\mu_{d^2}(t)=\rho/P_\Lambda'(t)\) with \(\rho\ne0\), two active distinct nonzero \(d\)-reads at each clock, and \(\mu_{d^3}(t)=\Sigma(t)\mu_{d^2}(t)\) with \(\deg\Sigma\le3\).
+
+Write \(a,b\) for the right and left third pivots. Strict fifth ordering and rank two give \(|T^\pm|=4\), with the two extra left pivots through the last right fifth pivot and the two extra right pivots from the first left fifth pivot onward. The separated \((3,6)\) argument for this bank, together with the cubic mark at a match, gives \(a<P_6^-\) and \(P_6^+<b\): the separated argument uses the actual grade-three kernel column and its zero diagonal, not the size of its fifth pivot set. At most one true pivot in each orientation is not visible at grade six. Hence \(a\) is the first right fifth pivot and \(b\) the last left fifth pivot. The singleton fourths give full opposite grade-seven visibility and exclude \(a\) from \(T^-\) and \(b\) from \(T^+\) by the \((3,7)\) contact. Consequently the two unused fifth sites are the first and last interior zero sites. These constraints place
+\[
+\begin{array}{c|cccc}
+ & P_3=P_4&P_5&P_6&P_7=T\\ \hline
+ +&2&23&234&2346\\
+ -&5&45&345&1345
+\end{array}
+\]
+in the ordered list \(r_1<\cdots<r_6\) of nonliteral zero diagonals. Here true grade-six visibility loses at most one pivot, and all true opposite pivots are visible through seven because the fourth sets are singletons. The first mixed contact has actual \(u\in E_5\cap\ker L\) starting at \(r_3\) and actual normalized \(w\in E_6\cap\ker L^\ast\) ending there. Their product is supported only at \(r_3\). The second contact is its mirror at \(r_4\).
+
+### One genuine new seventh detects the pure seventh
+
+For the \(B\)-pairing \(F_7\times E_7\), the quotients by \(F_6\) on the left and \(E_6\) on the right are legitimate by the paid \(6+7\) tests. In the representatives \((C^4d,Cd^2)\) for \(F_7/F_6\), and the first two columns \((C^7\mathbf1,C^4d)\) of \(E_7/E_6\), the matrix is
+\[
+ \begin{pmatrix}0&\rho\\ \rho&\rho[X^3]\Sigma\end{pmatrix}.
+\]
+These are evaluations of actual paired powers, not a claim of new grade-fourteen order: the first entry uses the individual zero cube pools, and the other entries use the known square/cube cofactors and degree-eight Lagrange sums. Its rank is two. Thus the annihilator of \(F_7\) inside \(E_7\) has dimension thirteen. It is exactly \(E_6+\operatorname{span}(e_1,e_{20})\): both literal axes lie in \(E_7\), vanish against \(F_7\), and their sum, but neither alone, belongs to \(E_6\).
+
+Choose a genuine opposite seventh kernel column ending at \(r_1\), which is in \(P_7^-\setminus P_6^-\). It cannot lie in that annihilator. Otherwise the endpoint-sum relation would write it as an \(E_6\) column plus a multiple of the true remote left kernel axis \(e_1\). Subtracting that multiple would keep both the left kernel and the literal reflected anchor at row \(20\), and would not change the last nonzero read at \(r_1>1\). The resulting \(E_6\) column would incorrectly realize \(r_1\) at grade six. This proves a nonzero test on \(F_7\) by an actual left kernel column. Since every vector in \(\operatorname{im}L\) annihilates it and \(LE_5\subseteq F_7\) has dimension \(9-(2+1)=6\),
+\[
+                \operatorname{im}L\cap F_7=LE_5 .
+\]
+The grade-six right kernel has dimension \(3+1\), including the seed, so \(\dim LE_6=12-4=8\). Consequently \(\dim(LE_6+F_7)=8+7-6=9\).
+
+### The paid replacement works precisely if the terminal is silent
+
+No nonzero \(E_5=P_5(C)\mathbf1+d\mathcal P_2(C)\) column is supported on the two literal endpoints: zero on both active levels at nine clocks kills both polynomial coefficients. Hence the two literal read functionals on the eleven-dimensional \(E_5^{\perp_B}\) are independent. Its subspace of zero reads at both endpoints has rank nine and equals \(dE_5\), by injectivity of multiplication by \(d\) on \(E_5\) and the genuine rooted \(5+5+3=13\) annihilation. Also \(dE_5=d\mathcal P_5+d^2\mathcal P_2\) is genuinely word-pure through eight by clock shifts of the true cubic and square.
+
+If \(LE_6\) had zero literal terminal read, then \(LE_6+F_7\) would lie in \(E_5^{\perp_B}\) with both literal reads zero. Here \(LE_6\subset F_8^+\) by the exact commutator model, the \(8+5\) pairing is paid, and the initial read vanishes for all genuine forward pures. The two spaces of rank nine would be equal. The actual left sixth \(w\) kills \(LE_6\) by its kernel equation and kills \(F_7\) by \(6+7\). This would give \(\langle w,du\rangle_B=0\) by this paid representation, contradicting the actual single corner \(b_{r_3}d_{r_3}u_{r_3}w_{r_3}\ne0\). Thus \(LE_6\) really leaks at the literal terminal. Reflect for \(L^\ast E_6\) at literal row one.
+
+Since \(dE_5\) is a rank-nine word-eighth subspace in either direction and these terminal reads add one dimension on the respective side, the exact numerical conclusions are
+\[
+ F_8^+=E_5^{\perp_B}\cap\{v_1=0\},\qquad
+ B^{-1}F_8^-=E_5^{\perp_B}\cap\{v_{20}=0\},\qquad
+ F_8^+\cap B^{-1}F_8^-=dE_5 ,
+\]
+where \(F_8^-\) in this display is the original unnormalized reflected space. The endpoint hyperplanes alone are not special to rank two. The literal terminal axis \(e_{20}\) has true seventh model \(XD\), and \(Ae_{20}=0\), so \(J(XD)(C)\mathbf 1\) is an eighth pure with terminal value \(1/56\); reflection gives the other endpoint. The stronger conclusion here is that each terminal read is already attained on the corresponding commutator image of the sixth space.

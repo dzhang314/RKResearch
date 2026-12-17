@@ -19268,6 +19268,12 @@ full forward cubic support and reflected fifth rank three, the
 excludes that row as well, reusing the pinned ingress solver. These are
 restrictions in the indicated charts, not a new 20-stage exclusion.
 
+For [exactly six forward cubic labels](DIRK14-SEVEN-SHARED-SIX-FORWARD-CUBIC-LABELS.md), the rank-four
+reflected fifth is impossible. The same late-row argument applies in
+the indicated six-forward/six-reflected case when the actual weighted
+reflected cubic entry is zero, even if earlier entries at that clock
+are individually nonzero.
+
 **Local tests and exact dimensions.** By §15.1, every true reflected
 seventh has zero total pool at each of the seven labels and vanishes
 at reflected literal zero. By §13 the whole true forward sixth is

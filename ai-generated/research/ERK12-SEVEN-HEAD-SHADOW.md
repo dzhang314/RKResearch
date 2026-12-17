@@ -84,3 +84,26 @@ In particular \(Q(a/2)\) is divisible by \(a^2\).
 For the universal 71-term padded quartet pair norm, every term has \(\deg_A+\deg_B+\deg_{Q(0)}\ge3\). At the original inlet coefficients \((A,B,C)=(r_0a^2,-r_0a,2r_0+ar_1)\) this proves the factor \(r_0^3\); translating by \(a\) proves \(R_1(a)^3\); translating by \(a/2\), both corresponding \(A,B\) and the translated constant of \(Q\) are multiples of \(a^2\), proving \(a^6\). These factors are mutually coprime before cubing (the retained \(r_0,R_1(a)\) degrees and modular gcd certify this), and genuine nonzero at the actual proper inlet. The full norm has degree at most \(6\cdot8+3\cdot8=72\); exact degrees \(6,7\) of \(r_0,R_1(a)\) leave the quotient cap 27. Those degrees and the norm degrees 72/27 are retained at p113 at the same two needed \(d\)-fields \(z=7,57\). The quartet leading, raw pair leading, \(Q(0),Q(a)\) are units in the quotient. The existing complementary \(VYD\) norm (formed cross-multiplied before modular division) has gcd one there. This excludes both raw 11/12 after same-clock living10 in the shadow chart.
 
 **Replay.** From this directory run `python3 -B erk12-seven-head-shadow-shared.py erk12-seventh-phase-six-label-lobatto.py`. It hashes the exact used provider prefixes; all three off-shadow users share one cubic cross implementation. The two-stage weighted pair test uses the same symmetric universal separator as the existing scoped living9 both-raw arithmetic, with the actual early ratio changed. The existing provider and its command-line interface are unchanged.
+
+## Mixed eleventh and twelfth stages after two raw rows
+
+The [Radau residual proof](ERK12-SEVEN-HEAD-SHADOW-RADAU.md) treats the remaining mixed histories
+when rows 9 and 10 are both raw. It excludes both orders of mixed
+rows for a raw literal origin and the forward equal-clock order for
+a living literal origin. The living-origin distinct and reverse-equal
+orders are not covered.
+
+### Consequence for a raw literal origin
+
+In the proper mixed-inlet, no-local, length-two chart at eight anchored
+scalar sites, there are eleven anchored raw coordinates. Six vanishing
+head moments and the nonzero mixed-inlet pool force at least seven effective
+head clocks. Their witnesses cannot support the three-dimensional core,
+so at most eight such clocks are possible. The [eight-effective-head case](ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#eight-anchored-scalar-sites-and-eight-effective-heads-proper-nonlocal-exclusion)
+is already impossible. At seven effective heads a raw literal origin forces
+the repeated fourth read by the relative onset proof. The living-9 and
+living-10 cases above, followed by the both-raw 9/10 cases, exhaust that
+branch: after two raw rows, both 11 and 12 cannot also be raw by the count,
+and the Radau proof handles the two mixed orientations. This closes the
+raw-origin branch at the eight-site census, not the cases with seven or
+fewer anchored sites or the full width-nineteen problem.

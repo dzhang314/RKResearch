@@ -894,3 +894,100 @@ The standalone [exact checker](sdirk10-seven-weighted-dirty-all-dirty-end-seven-
 \end{array}
 \]
 Every restored retained quotient used prime 211. Their vector spaces are taken over \(\mathbb Q\) using \(1,u,\ldots,u^{d-1}\) from each exact monic old factor and the powers of \(A\) below the retained monic degree. The checker verifies the distinct formal modulus of each algebra before restoration. It builds the ideal span by starting at the two residues and closing under the two literal companion actions \(u,A\); a full-rank span modulo 211 certifies the same rank in characteristic zero. The standalone checker needs no external input. The previous two/three-ordinary proof and exact provider are unchanged. The corrected checker was independently reviewed and reproduced this complete output. This corrected packet supersedes the earlier four-ordinary proof and checker (`c0d6da9e` / `e6edaff5`); their matching historical output is not a substitute for the corrected run.
+
+## A spread all-dirty triple with two early sightings needs a middle-straddling ordinary pair
+
+**Result.** In the real strict width-fifteen ordinary order-ten seven-weighted-dirty all-dirty census, suppose both physical endpoint clocks are ordinary and the exceptional Gaussian clock is read in the first three actual stages from each end. At least one of the six ordinary two-stage fibres must cross each physical seven/eight separator. Thus the six ordinary pairs cannot all lie entirely on one side or the other of such a cut. This does not treat a head missing the exceptional clock, endpoints on that clock, or the possible spread placements with an ordinary pair crossing. It does not change the unrestricted real interval 15–17.
+
+Use the tracked all-dirty census/complete intersection, the independent end-seven exclusion, and `SDIRK10-WIDTH15-ALL-WEIGHTED-REFLECTION.md` (census on main `886d3f5b9`). In the original physical coordinates let \(a\) be the exceptional Gaussian clock, let \(\gamma\ne0\) be the common diagonal, and put \(Jf(X)=\int_0^X f(t)\,dt\) and \(If=\int_0^1 f(t)\,dt\). In particular all weights and defects are nonzero; the six ordinary labels are pairwise different and not Gaussian. On the Gaussian triple the three defects are different, and for \(R=g^2-S(X)g+P(X)\), with \(S\) quadratic and \(P\) a nonzero multiple of the Gauss quartic cardinal at \(a\), we have
+\[
+  (g-h)R=\eta,\qquad h=-\eta b/\Delta,\qquad
+  \Delta=w_aP(a)\ne0,\quad\eta\ne0.
+\]
+Here \(b\) is the triple's pooled weight and \(w_a\) the five-point Gauss weight at \(a\). \(R\) is a genuine grade-four stage profile supported exactly on the triple, with scalar trace \(P\), and none of its three actual reads is zero. No numerical ordering of the clocks is used.
+
+### The two pure supports give one shared small projection
+
+Use the genuine reflected tableau if the seven-stage side is last: the reflection preserves the original numerical fibres under \(X\mapsto1-X\), gives the literal reverse order with the same diagonal, and multiplies the true defects by a common nonzero scalar. Assume the first seven do not split an ordinary pair. Their number of triple members is odd, and cannot be three by the already proved end-seven theorem. Thus they have one triple member and three whole ordinary pairs; the last eight have two triple members and the other three pairs.
+
+The physical first and last clocks are \(\gamma,1-\gamma\). The ordinary head companions, when the third label in each head is \(a\), are
+\[
+ \begin{split}
+ r&\in\{4\gamma-a,\ 2a-\gamma,\ (a+\gamma)/2\},\\
+ s&\in\{2-4\gamma-a,\ 2a+\gamma-1,\ (1+a-\gamma)/2\}.
+ \end{split}
+\]
+These are the true STAR, AP with \(a\) second, and AP with \(a\) third, in forward and reverse head coordinates respectively, with the second line pulled back to original clocks. For STAR the two successor values can be interchanged because the relation is their sum. All earlier literal distinctness and AP guards are those of the paid order-ten head theorem; no interpolation claims that these scalar clock equations suffice.
+
+Let \(v,w\) be the remaining ordinary labels in the first and second halves, respectively. Write
+\[
+ Q_L=(X-\gamma)(X-r),\quad Q_R=(X-1+\gamma)(X-s),\quad
+ D_L=Q_L(X-v),\quad D_R=Q_R(X-w).
+\]
+The necessary scalar system below uses only these hulls and the genuine separate supports. First, \(m_k=I[X^k(X-a)Q_LQ_R]\) for \(0\le k\le4\) satisfies
+\[
+ m_{k+2}-(v+w)m_{k+1}+vw\,m_k=0\quad(k=0,1,2),
+\]
+by the actual degree-nine pure quadrature since the whole seven-label hull vanishes on all stages. Second, the two true pure grade-four profiles \(F_L=(X-a)D_R\), \(F_R=(X-a)D_L\) are supported respectively on the first and second halves. The true primitive of \(F_R\) is zero on the left half by literal triangularity; hence the genuine grade-nine paired product gives
+\[
+                             I[F_L JF_R]=0.                    \tag{1}
+\]
+Write \((v_0,v_1,v_2)=(m_0,m_1,m_2)\times(m_1,m_2,m_3)\). It is proportional to \((vw,-(v+w),1)\) on any physical candidate, allowing the zero cofactor vector. The third moment equation gives \(v_0m_2+v_1m_3+v_2m_4=0\). Put \(L=(X-a)Q_L,\ U_R=(X-a)Q_R\), and let
+\[
+ (c_0,c_v,c_w,c_p)=I[XU_RJ(XL),\ XU_RJL,\ U_RJ(XL),\ U_RJL]
+\]
+entrywise. Equation (1) is \(c_0-vc_v-wc_w+vw c_p=0\). With \(A=c_w-c_v,\ C=v_2c_0+v_1c_w+v_0c_p\), it gives \(C+v_2A v=0\). Together with \(v_2v^2+v_1v+v_0=0\), this pays
+\[
+                           C^2-v_1 A C+v_0v_2 A^2=0.          \tag{2}
+\]
+No Cramer or slope inverse is needed: the proportional cofactor identity gives (2) including the zero cofactor vector. The two exact univariate polynomials have gcd one in all nine noncentral roles over the quartic Gauss field (degrees \(12,24\)), and in all six unequal centered roles over \(\mathbb Q\) (degrees \(11,24\)). The noncentral field is the irreducible factor of the literal five-point Gauss polynomial other than \(2a-1\); this is one exact calculation for all its conjugate real labels. There are no discarded roots in these fifteen gcd checks.
+
+### Same centered head types: locate the only remaining left clock
+
+Now \(a=1/2\) and both end formulas have the same type. Centered AP with \(a\) second puts \(r=1-\gamma\), which is the other endpoint's ordinary label and already splits a pair across the cut. The other two cases have \(r-a=d_*=4u+1\) (STAR) or \(d_*=u/2\) (AP with \(a\) third), where \(u=\gamma-a\); their opposite ordinary companion is \(s=1-r\).
+
+Set \(Y=X-a\). Reflecting the two remaining roots of \(D_LD_R\) gives another monic quadratic with the same three pure moments, since \((X-a)Q_LQ_R\) is odd about \(a\). Uniqueness is exact: evaluate the moments by the five-point Gauss rule. The centered value is killed and the other four multipliers \((X-a)Q_LQ_R\) at the Gaussian nodes are nonzero. The three-by-four matrix of marks is Vandermonde with nonzero diagonal scaling, so its kernel is a line, and evaluation on four distinct nodes is injective on quadratics. Thus the two remaining roots are \(a+z,a-z\) in their actual left/right roles. This also shows that, writing
+\[
+ D=I[Y^2(Y^2-u^2)(Y^2-d_*^2)],\qquad
+ N=I[Y^4(Y^2-u^2)(Y^2-d_*^2)],
+\]
+we have \(D\ne0\): if \(D=0\), the constant polynomial would satisfy the same three pure moment rows, contrary to uniqueness of their projective quadratic. The middle moment pays \(Dz^2=N\).
+
+The pure primitive (1), with
+\(F_R=Y(Y-u)(Y-d_*)(Y-z)\), \(F_L=Y(Y+u)(Y+d_*)(Y+z)\), is a quadratic \(f_0+f_1z+f_2z^2\). Set \(C_0=D f_0+N f_2,\ C_1=D f_1\). The necessary old polynomial \(D C_0^2-N C_1^2\) has exact degree twenty in both roles. Strip only factors of
+\[
+       DN\,u\,\gamma\,d_*(u^2-d_*^2)(N-Du^2)(N-Dd_*^2).
+\]
+All are actual units: \(z^2=N/D\), and the six ordinary labels \(a\pm u,a\pm d_*,a\pm z\) are all different and noncentral. Each retained monic polynomial has degree sixteen. All following pivots are tested in each entire finite algebra; no real root is selected or dropped. In particular \(C_1\) is a unit there, and \(z=-C_0/C_1\) restores the literal left choice.
+
+### A true mixed grade-four support pays the final triple relation
+
+Write \(P=p Q\) with \(Q=1008Y^4-280Y^2+15\), so \(w_a=I Q/Q(a)=64/225\). Let \(g_0,g_r,g_*\) be the genuine known original defects at the first head's \(\gamma,r,a\), with the physical normalization \(g=A_{\rm RK}c-c^2/2\). The opposite head is the same STAR or AP type, has the same \(\gamma\), and uses the same three values in its own reflected coordinates. Its true defects there are consequently these very three values; in original coordinates the corresponding defects are \(g_0/k,g_r/k,g_*/k\) for the single genuine nonzero reflection scale \(k\). The two head observations at \(a\) are on distinct triple stages, and their actual defects differ, so \(k\ne1\).
+
+At each of the two symmetric pairs of ordinary labels, the other defect within a fibre is its product \(pQ\) divided by the one just read. The odd part of the genuine quadratic \(S\), after cancelling \(k-1\), then gives
+\[
+ T=kp=\frac{g_0/u-g_r/d_*}{Q(\gamma)/(g_0u)-Q(r)/(g_r d_*)}.
+\]
+The even part evaluated at \(u,d_*\) gives \(S(a)=(1+k)C/(2k)\), where
+\[
+ C=\frac{[g_0+TQ(\gamma)/g_0]d_*^2-[g_r+TQ(r)/g_r]u^2}{d_*^2-u^2}.
+\]
+The additional odd denominator is actually a unit on the entire restored quotient, as certified. Set \(A_*=g_*^2-C g_*/2,\ E_*=TQ(a)-C g_*/2\). For the two chronological head reads at \(a\) the true values of \(R\) are
+\[
+                   R_1=(kA_*+E_*)/k,\qquad R_2=(A_*+kE_*)/k^2 .
+\]
+
+The true grade-four profile \(D_L-D_L(a)R/R_1\) is zero on the first seven (all three ordinary pairs and the one literal triple member), so its paired primitive against \(F_L\) is zero by the same causal argument as (1). Its scalar trace gives a single affine equation for \(k\):
+\[
+ (kA_*+E_*) I[F_L JD_L]-D_L(a)T I[F_L JQ]=0.
+\]
+The actual slope is a unit on the restored quotient; no assumption on its sign or on the triple's pooled weight enters. Recover that weight as \(b=I(D_LD_R)/(D_L(a)D_R(a))\) from the ordinary degree-six scalar cardinal. The triple identity quoted at the start implies the following necessarily zero quantity from these two actual head reads, by eliminating \(\eta\) without dividing by \(b\) or \(\Delta-bR_i\):
+\[
+             g_*R_1(\Delta-bR_2)-(g_*/k)R_2(\Delta-bR_1),\qquad
+             \Delta=w_a TQ(a)/k .
+\]
+The exact checker proves this quantity is a **unit** in both retained algebras. All coefficient denominators and all pivots are units at the good prime 211. Reducing the monic degree-sixteen coefficient algebra gives a finite free module of unchanged rank, and a modular unit has invertible multiplication determinant in characteristic zero. This is not reduction of an actual unknown real clock or defect. It closes the two same-type centered roles and proves the scoped statement.
+
+### Exact immutable replay
+
+Run assertion-enabled Python 3 with SymPy, no arguments. The standalone source [exact checker](sdirk10-seven-weighted-dirty-all-dirty-middle-pair-straddler-check.py) is 6,162 UTF-8 bytes, SHA-256 `c0e4e101bb5879c984da20c487a0fa305d2c0ef16caaad3e1b8287ba6a97ec88`. Independent replay exited zero, empty stderr, four lines / 434 bytes stdout SHA-256 `4671536d34f11262a13cb6b259e1230dd3d28141e4e0a6ee23447f0c61bc02c0`: nine offcenter \((12,24)\), six mixed centered \((11,24)\), and two centered same-role \(20\to16\) restorations with the p211 units. It does not import or change old runners. The necessary cut (1) and the cofactor argument work without either early sighting, but the finite role sets above do not.

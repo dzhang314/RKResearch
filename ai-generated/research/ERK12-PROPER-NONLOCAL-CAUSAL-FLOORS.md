@@ -7351,3 +7351,79 @@ python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-sole-origin-
 ```
 
 Source SHA-256 `cf5ff0f08d6fa9afd517f3d03e68e459664a07ca7bdce37b4774c160fea0536f`. Canonical exit0 stdout 2294 bytes SHA-256 `baba2c01acf7f500c56d843fb9fe6753dcac5a610310b031d54c2ca8981a84d0`; common 2209-byte prefix `4a8a33c81d817649809a58dd9e18372335df60df4299a2a0486f432e541c7400` unchanged. Sole new line: `first13 d3 sole-origin late profiles 283 [(30, 193, 2), (120, 241, 4), (30, 258, 1)]`.
+
+## Sole-origin three-double closure from the actual supported fifth
+
+**Exact scope.** Keep the tracked real strict aligned width-19 ERK12 proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread, wholly raw \(F_5\), actual active raw15/living16 and \(U=F_2=\mathbb Rd_0,\ v=Ad_0,\ \sigma=h\odot v\). Both numerical measures are nonzero and the first proper living site is actual13. There are exactly three exterior raw doubles and the only on-grid double is the forward-origin double. The previous origin packet leaves only \(k=2\), a linear \(h\)-numerator, and a second off-grid pair split between early \(3,6,7\) and late \(10,11,12\). This excludes that last survivor. It neither changes the origin statement for two raw doubles nor excludes a proper or a no-overlap double case.
+
+### The two actual origin taps constrain the same fifth used in the measured pair
+
+Use forward \(X=C\) for the early scalar models. Put \(q=C_{33}\), \(b=2q\) at actual 4/5, \(x=C_{66},y=C_{77}\), and \(\gamma=C_{22}\ne0\). These \(q,b,x,y\) are distinct and nonzero: the old fresh/no-return front and the actual split count exclude a second completed off-grid pair. Use the genuine origin head \(w^\sharp\) and the true fourth \(\phi\) from the prior origin packet. Its true advance has a nonzero \(w^\sharp\)-coefficient \(\eta_\phi\) (the common critical pair head and \(J(X^2(X-b)^2)(b)\ne0\)). The two exterior zero raws are actual8 and9, not the anchored literal1. At them \(A\phi\) has zero scalar primitive, and the two already paid literal taps give
+\[
+ (A\phi)_8=0,\qquad
+ (A\phi)_9=A_{9,8}\phi_8=(4qb/\gamma)A_{9,8}v_8\ne0,
+ \quad v_8=d_{0,2}A_{8,2}.
+\]
+Consequently the real two-by-two origin head matrix is invertible:
+\[
+        \eta_\phi (v_8w^\sharp_9-v_9w^\sharp_8)=v_8(A\phi)_9\ne0. \tag{1}
+\]
+There is no assumed nonzero literal-origin \(\beta\)-read.
+
+Take the genuine \(f\in E_5\) nonzero and zero through actual10 from the usual distinct first13 pair recovery, with scalar model \(p\in P_5\). Its true basis is \(p(C)\mathbf1+\xi d_0+vR_2(C)+\eta w^\sharp\). Literal1 gives \(p(0)=0\), and actual8/9 give \(R_2(0)=\eta=0\) by (1), since the literal-axis defect is absent there. Actual unequal-\(v\) raws4/5 then give \(p(b)=R_2(b)=0\). Thus \(R_2=\kappa X(X-b)\). The actual cubic reads at 3 and6, and the separately earned one at7 from \(A(\phi+4\psi)=(C-x)\phi\) off literal2, give
+\[
+                 v_i=\frac{\gamma}{4q}X_i^2(X_i-b),
+                    \qquad i=3,6,7 .
+\]
+The true zero \(f\)-reads at those three clocks imply that \(p+(\kappa\gamma/4q)X^3(X-b)^2\) vanishes at \(0,b,q,x,y\). Its degree is at most five. Hence the same scalar model measured at the late pair satisfies
+\[
+ p(X)=A X^3(X-b)^2+D X(X-q)(X-b)(X-x)(X-y)                    \tag{2}
+\]
+for actual scalars \(A,D\). Neither is divided out.
+
+### Fixed quartic and its two shared late checks
+
+The usual pair-recovery proof fixes \(p\) up to one nonzero scalar, not just the raw-clock hull. Use the exact normalization of its actual supported \(hf\)-pools, \(\ell R_1-\mu(Y-u)(Y-t)=W_2\). At \(u,t\) it gives \(Z_u=-C_u,\ Z_t=-C_t\), and at \(a,c,d\) the three genuine \(K,KY,KA\) moments determine their \(Z\)'s by the same matrix with columns \((1,j,T_j)\), \(T_j=\mathcal I M(j)/M(j)\). Here \(C_j=M(j)(j-a)/(L(j)P'_5(j))\), and \(P_5\) is the five-proper hull. The actual proper values are \(p(1-j)=Z_j/(\beta_jM(j))\), with the actual anchored \(p(0)=0\). Thus the reconstructed \(P=p/X\) is the quartic determined by its five reads at the proper forward clocks. This uses only the supported \(hf\)-pools, not either numerical base measure. The replay uses the ordinary Lobatto \(\beta_j=j/\mathcal L_6(2j-1)^2\) and the inherited \(M\) scale up to common nonzero factors, which scale all of \(P\) together.
+
+The forward critical label \(b\) is a true root of \(P\), and the late partner of the split lies at \(U=1-Y\) for a real root \(Y\) of \(W_2\) (actual11/12) or of \(\Gamma\) (actual10). For an **early endpoint at raw3**, \(U=q=b/2\), so \(P(2-2Y)=0\). Each of the two fixed late quotient norms of this polynomial is a unit in the exact check below.
+
+For an **early endpoint at raw6 or raw7**, use the polynomial divided differences
+\[
+ H(U;B)=\frac{P(U)-P(B)}{U-B},\qquad
+ E(U;B)=
+ \frac{B^3 H(U;B)+8H(B/2;B)\,U^2(U-B)}{U-B/2}.
+\]
+The first is polynomial, and the second numerator vanishes formally at \(U=B/2\); these are polynomial identities, not divisions by an actual clock difference. On the actual \(B=b\), equation (2) gives \(H(U;b)=A U^2(U-b)+D(U-q)(U-x)(U-y)\). The genuine \(q=b/2\) makes \(H(q;b)=-A b^3/8\); hence
+\[
+                         E(U;b)=b^3D(U-x)(U-y).
+\]
+In particular the real split endpoint \(x\) or \(y\) is a root even if \(D=0\). In the replay \(E(1-Y;B)\) is evaluated in its polynomial form; the inner norm over the quartic \(P(B)\), then the outer norm over \(W_2\) or \(\Gamma\), must vanish if such a pair of clocks is actual. The degree-four leader of \(P\), and the degree-two leader of \(\Gamma\) when used, are guarded in the admitted place. These are norms in fixed quotients, so there is no reduction or choice of any unknown real \(b,x,y\) or late root.
+
+The same 30 proper roles pass each of the four tests at 283 (including the old simultaneous proper complement when needed): 116 and 261 for the raw3 mate at \(W_2,\Gamma\), and 95 and 128 for the shared raw6/7 mate at \(W_2,\Gamma\), with respectively 0,1,0,2 complements. The actual earlier mate must be 3,6, or 7; its later mate must be 10,11, or12. All are now excluded. Together with the preceding constant-profile and all-singleton cases this closes the exact sole-origin three-double first13 chart only.
+
+### Exact replay
+
+The sibling pins the tracked origin-chronology/profile checker, reuses its common raw10/pair helpers, and adds just the fixed quartic reconstruction and the four quotient tests. From the checkout root run:
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-sole-origin-supported-fifth-closure-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-d3-sole-origin-retap-and-profiles-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-two-overlap-first-thirteen-rational-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-first-thirteen-common-raw-ten-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-first-thirteen-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `b5e3a7886d079ba701fb82f7d20d22250cb8120e918cd91a1ef90e497595c16f`. Canonical exit0 stdout 2394 bytes SHA-256 `0fc14108235ccaa353ee97d92d4911075513eb421d351bc479ea9622c16f6dcc`, with the 2294-byte origin chronology prefix `baba2c01acf7f500c56d843fb9fe6753dcac5a610310b031d54c2ca8981a84d0` byte-identical. The only new line is `sole-origin actual early split 3 or 6/7 283 [(30, 116, 0), (30, 261, 1), (30, 95, 0), (30, 128, 2)]`.

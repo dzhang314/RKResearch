@@ -153,3 +153,8 @@ With eight effective head clocks, the [five/six repeated-raw case](ERK12-SEVEN-L
 is impossible. A common nonhalf clock uses the actual scalar seventh
 and the shared five-pool receiver. The half clock is excluded separately.
 This does not address distinct reads or seven effective heads.
+
+The [distinct fifth/sixth argument](ERK12-SEVEN-LIVE-DISTINCT-ARM.md) closes the other arm, including
+an early half-clock. With the repeated-raw exclusion above (only possible
+with one spare), this rules out eight or nine effective head clocks in
+this seven-live chart. Seven effective heads remain outside this proof.

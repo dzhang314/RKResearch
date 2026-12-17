@@ -535,7 +535,7 @@ Write \(k=Kf/(\kappa_R\rho)=S_{12}(Af)_{12}/(\kappa_R\rho)\ne0\). Substitute the
  \frac{\Lambda(g)}{k}=\frac{(c-x)g(g-a)}{4(2-m)},\qquad
  \frac{\Lambda(x)}{k}=\frac{(g-c)J_2(x)}{4(m-1)} .
 \]
-Since \(\Lambda(g)/(g-c)=\Lambda(x)/(x-c)\), substitution of \(C=c/a,G=g/a\) and \(J_2(am)=a^2m(1-m)^2/(2-m)\) gives
+Since \(\Lambda(g)/(g-c)=\Lambda(x)/(x-c)\), substitution of \(C=c/a,G=g/a\) and \(J_2(am)=-a^2m(1-m)^2/(2-m)\) gives
 \[
  (C-m)^2G(G-1)=m(m-1)(C-G)^2 .
 \]

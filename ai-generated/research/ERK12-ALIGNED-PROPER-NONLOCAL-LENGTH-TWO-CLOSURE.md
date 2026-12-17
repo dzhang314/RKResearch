@@ -307,3 +307,8 @@ with a raw fourth shadow is expressly not touched.
 For the full-fourth length-three case, the [stationary transpose argument](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md)
 forces two literal core axes when both members of the mixed inlet are
 active for the dual row. It does not exclude that different family.
+
+For the full-spread-seven sibling, [exact linear countermodels](ERK12-FULL-SPREAD-MARKER-COUNTERMODELS.md)
+show why terminal-marker division alone cannot replace the length-two
+argument. The countermodels are not tableaux and do not satisfy the
+actual stage-matrix conditions.

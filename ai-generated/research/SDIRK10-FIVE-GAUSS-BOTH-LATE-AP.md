@@ -124,3 +124,94 @@ Take the first later clean stage at a different Gaussian label \(t\ne s\). Every
 ### Exact shared receipt
 
 The shared runner preserves all previous receipts. Run --ap-both-late-clean-fourth-dirty-fifth stdout SHA b3b2a0fc67cfb08f8d545b2ca15f46d33bafda8c275b09b0198a0a3fc4259014, assertion-enabled exit zero, empty stderr. At the same split/simple \(10079\) place, \(m\) is a full cubic with nonzero leading coefficient for each fixed diagonal. The 20 first / 80 shifted norm products by diagonal are (9175,6318), (5699,6690), (4310,393), (7152,9421). The unknown outside \(v\) is never enumerated or reduced; only coefficient norms in the cubic algebra are tested. No tracked edits.
+
+## Both late AP outsiders, both clean: complete width-fifteen exclusion
+
+**Result.** In real strict width-fifteen SDIRK of ordinary rooted order at least ten with exactly five nonzero pooled Gaussian clocks, suppose exactly two physical stages are outside those clocks, on distinct labels, and both are in rows 4 and 5. The nonzero-\(\kappa\) progression case with \(g_4=g_5=0\) is impossible. This completes all defect patterns for the two-outside placement \(\{4,5\}\) in the progressing chart. It does not cover the placement \(\{2,3\}\), any \(\kappa=0\) progression, or unrestricted width.
+
+### A retained cubic over a cubic, with an actual clean grade-four line
+
+Continue the actual first-three Gaussian progression notation of the mixed AP proof. Use \(v=x_4,\ w=x_5,\ N=L-I,\ \mu=J-I,\ u=g-U(X)\mathbf1,\ m=\mu U,\ B\) affine, and \(m-BU=\eta T\), where \(T\) is the first-three monic clock polynomial. The first three sites are dirty. Both \(v,w\) are distinct from these three and from one another. The true relation \(Nu=B(X)g-m(X)\mathbf1\) gives \(m(v)=0\). Hence \(B(v)U(v)=-\eta T(v)\ne0\), so the first-four physical \(V=(1,x,x^2,g)\) is invertible. Consequently \(F_4=ME_2\) restricts invertibly to those four coordinates. The subspace \(GE_2\) has zero fourth read and has rank exactly three from the three distinct dirty sites; this gives \(g^2=gU(X)\mathbf1\) globally by the three-read interpolation. In particular \(u=0\) at all dirty sites.
+
+The actual \(j=Mu\in F_4\) vanishes on the first three, and its two literal clean outside reads are
+\[
+ J_v=U(v),\qquad J_w=U(w)-(w-v-2)m(w).
+\]
+Indeed \(Nu_5=-m(w)\), \([X,N]u_5=(w-v)(Nu)_5\) because only predecessor four has nonzero \(u\), and \(N^2u=0\) through row five; insert these in \(M=-I+[X,N]-2N-N^2\). Since \(J_v\ne0\), the clean restriction of \(F_4\) is precisely the line through \(j\). Also \(j\) generates the one-dimensional kernel of the first-three \(F_4\) evaluation.
+
+For the true fourth-grade \(e=Lx^3-x^4/4\), subtract \(gP_e(X)\) fitted on the first three as in the mixed proof. The resulting fourth read is \(e_0(v)\) and the true fifth read is \(A=e_0(w)-(B(v)/\eta)m(w)\), with \(e_0=-\mu T\). This is the same actual four-tap formula at \(a=g_5=0\); it uses the invertible \(V\), not \(F_4=GE_2\). The actual \(e-gP_e\) is in the first-three kernel line through \(j\), so
+\[
+ E(v,w)=U(v)\big[e_0(w)-(B(v)/\eta)m(w)\big]-e_0(v)J_w=0 .
+\]
+This polynomial has degree at most four in \(w\); modulo \(m(v)\) it vanishes identically at \(w=v\), since there \(J_w=U(v)\) and \(m(v)=0\). Divide by the exact monic \(w-v\) in the coefficient algebra modulo \(m(v)\). Its retained cubic \(Q_v(w)\) is necessary for every actual distinct pair. The leading coefficient has nonzero norm at the same split place in all four Gaussian frames, and \(m\) is a full cubic, so the finite coefficient algebra obtained by monic normalization has dimension nine. No factorization or enumeration of a hypothetical outside root is used.
+
+For the first-five kernel, take the same two genuine grade-three first-four null columns as in the mixed proof:
+\[
+ R_f=\Delta T(X)-T(v)u,\quad S_f=(X-v)u,\quad
+ \Delta=g_4-U(v)=-U(v).
+\]
+The column \(f=(S_f)_5R_f-(R_f)_5S_f\) is nonzero: simultaneous zero fifth reads would imply \(u_5=0\) since \(w\ne v\), then \(\Delta T(w)=0\), impossible. Its scalar model divided by \(\Delta\), denoted \(p\), is
+\[
+ p(X)=T(w)(X-v)U(X)-U(w)\big[(w-v)T(X)+(B(v)/\eta)(w-X)U(X)\big].
+\]
+Rescale the actual \(f\) by this same nonzero \(\Delta\) below, so its literal first-five reads are still zero and its model is exactly \(p\). The arithmetic first probes show \((\mu p)(s)\ne0\), and twice-strict probes show \((\mu^2 p)(s)\ne0\), for each Gaussian choice \(s\). Both norms are in the same nine-dimensional algebra.
+
+### Signed terminal pooling and the two sparse cases
+
+The two outside weights are zero, so by the five-actual-weighted-label exclusion \(qG=0\). All five Gaussian pools are positive and contain a clean row. Since the last four physical clocks are Gaussian, the true terminal argument gives \(K=qM\) supported on clean Gaussian sites, nonzero at its four distinct terminal labels, with zero \(K\)-pool at every label. Thus at least nine of the thirteen Gaussian physical stages are clean: four terminal pairs plus one at the fifth label. There are only \(d=3\) or \(d=4\) dirty stages, since the first three are dirty and both outsiders clean.
+
+Here \(qj\) has zero pool at every Gaussian label by the genuine grade-four zero-model column and paid degree-four cardinals. Also the row \(K\operatorname{diag}j\) annihilates \(E_3\) because \(jE_3\subset E_7\). It has Gaussian support. Consequently if any of its five pools is zero, all are zero by the four pure marks. With zero pools, a terminal pair's opposite nonzero \(K\)'s force equal clean \(j\); positive pooled \(q\) and zero pooled \(qj\) make both reads zero. For a single clean read at the fifth label, the positive pool makes its \(j\) zero.
+
+If \(d=4\), there are exactly nine clean Gaussian sites, hence the fifth group is a singleton with \(K=0\). All five \(Kj\)-pools vanish and every clean Gaussian \(j\)-read is zero. Thus \(F_4\) is exactly zero at all clean Gaussian sites. If row six is clean, or row six is dirty and \(f_6=0\), the strict first probe now gives a forbidden \(\mu p=0\) at clean Gaussian row six or seven respectively. In the other case row six is the only further dirty stage and \(f_6\ne0\). This earns \(\dim GE_3\ge4\): the first three dirty reads are independent, and \(f\) vanishes on them but is detected by the sixth dirty site. Therefore \(F_5\) has clean restriction of dimension at most two. The hull \(P_{\rm G}(X)\mathbf1\in F_5\) has clean support only at the two outsiders, by the actual pooled degree-four marks. So does the clean restriction of \(j\) in this branch. They are independent on the two clean outsiders since
+\[
+ C_0=P_{\rm G}(v)J_w-P_{\rm G}(w)J_v\ne0
+\]
+by its exact module norm. They fill the clean \(F_5\) restriction, so \(F_5\) is zero at clean Gaussian row seven. The strict \(N^2 f\) has zero seventh read, paying the forbidden \(\mu^2p(x_7)=0\).
+
+If \(d=3\), all dirty stages are exactly the first three. In particular the first clean Gaussian label \(s\) occurs at physical row six. There are ten clean Gaussian sites. If all \(Kj\)-pools vanish, only the one extra clean site beyond the nine baseline can make any Gaussian label \(j\)-visible. The following argument works whenever there is at most one such label. The strict \(Nf\) read is zero at \(s\), and the nonzero \(\mu p(s)\) together with the actual \(F_4\) clean line forces \(j_s\ne0\). Thus \(s\) is the unique visible Gaussian label. Define
+\[
+ C_a=P_{\rm G}(v)(w-a)J_w-P_{\rm G}(w)(v-a)J_v .
+\]
+The two actual clean \(F_5\) restrictions \(P_{\rm G},(X-s)j\) are independent on the outsiders by the nonzero \(C_s\) norm, and both vanish on all Gaussian clean sites. Add \(j\) detected at \(s\); these three fill the clean \(F_5\) restriction, of dimension at most three because \(GE_3\) detects the first three dirty stages. Thus \(F_5\) vanishes at clean Gaussian labels other than \(s\). At the first physically later clean stage at a different Gaussian label \(t\), the true \((X-s)f\) has all earlier reads zero (the first five are null, and earlier clean Gaussian reads have label \(s\)). Its strict read yields the paid \(\mu((X-s)p)(t)=0\), contradicted by the eighty shifted norms.
+
+### All five nonzero pools: genuine grade-four lifts and the last affine gate
+
+The remaining \(d=3\) case has every pooled \(Kj\) nonzero. In particular each of the five Gaussian labels has a nonzero clean \(j\)-read. Thus \(j\) and \(Xj\) are independent on clean Gaussian sites, and \(P_{\rm G}\) is independent of them by its nonzero outsider reads. They fill the actual clean \(F_5\) restriction. Each clean grade-five zero-model read therefore has the form \(cP_{\rm G}+\mathcal L(X)j\) there, for a scalar \(c\) and an affine polynomial \(\mathcal L\).
+
+In this branch **every** scalar polynomial \(p_*(X)\) of degree at most four is the model of a genuine \(E_4\) column which reads \(p_*(x)\) at all clean sites and is zero at all dirty sites. To see it, interpolate \(p_*(x_i)/U(x_i)\) at the first three to obtain \(r_*(X)\) of degree at most two, using their nonzero dirty defects. Then \(p_*=T\ell_*+Ur_*\) with \(\deg\ell_*\le1\) by exact division by \(T\). The actual column \(T(X)\ell_*(X)\mathbf1-u\,r_*(X)\) lies in \(E_4\) and has the two stated read properties since all dirty sites are the first three, and \(u=-U(X)\mathbf1\) on clean sites. Its pure model is exactly \(p_*\).
+
+Let \(s,t\) be the first physical clean Gaussian label and the first subsequent distinct one. Use the two genuine lifts with
+\[
+ p_1=(X-v)(X-w)(X-s),\qquad p_2=Xp_1,\qquad g_i^*=\mu p_i.
+\]
+These inputs vanish on every earlier physical stage at each of the four cuts \(v,w,s,t\): all first-three dirty sites are zero by construction, the clean outsiders and the repeated \(s\)-label are zero by the literal polynomial. Thus their \(N\)-reads at those four actual stages are zero. Let \(\mathcal L_i\) be the affine coefficient in their actual grade-five errors described above.
+
+The earlier first-five \(f\) gives \(j_s=J_v \mu p(s)/\mu p(v)\): its strict \(Nf\) is zero at both \(v\) and \(s\), and its grade-four clean error is proportional to \(j\). The denominator and numerator are nonzero by the paid first norms (the denominator also has a separate norm). Put
+\[
+ E_i^* = P_{\rm G}(w)g_i^*(v)-P_{\rm G}(v)g_i^*(w).
+\]
+The two clean outsider error reads eliminate \(c_i\) and give
+\[
+ P_{\rm G}(v)J_w\mathcal L_i(w)-P_{\rm G}(w)J_v\mathcal L_i(v)=E_i^*.
+\]
+At \(s\), \(\mathcal L_i(s)=-g_i^*(s)/j_s\). Affine interpolation therefore gives
+\[
+ C_s\mathcal L_i(t)=C_t\mathcal L_i(s)+(t-s)E_i^*.
+\]
+Here \(C_s\ne0\) by the same exterior norm as in the sparse case. At \(t\) the two true errors give \(g_i^*(t)+\mathcal L_i(t)j_t=0\). After clearing the common nonzero scalar \(C_s j_s\mu p(v)\), the two rows
+\[
+ \left(g_i^*(t),\ -C_t\mu p(v)g_i^*(s)
+       +(t-s)J_v\mu p(s)E_i^*\right),\qquad i=1,2,
+\]
+are dependent. These are the last eighty exact determinant norms over the retained nine-dimensional algebra, all nonzero. This excludes the remaining dense signed branch without assuming nonnegative individual weights, a pure profile for a fitted decoder, or any unearned order at the outsiders.
+
+### Exact shared receipt
+
+The [shared replay](sdirk10-five-gauss-width15.py) preserves all 16 earlier CLI outputs. Run --ap-both-late-clean-clean gives assertion-enabled exit zero, no stderr, stdout 334ff6974a2ed864cafd529aac7231a51dc78af2c2c58c604d84f13d626463c0. At the split simple place \(10079\), nonzero norms certify both monic retentions and test only coefficient polynomials, not unknown stage values. By four Gaussian diagonals, the graph-lead / \(C_0\) / \(\mu p(v)\) / first / twice / exterior / shifted / affine products are
+\[
+(3205,2974,5258,5415,9488,4298,4031,8558),\
+(6303,7083,8317,1979,2655,7054,7627,2525),\
+(4738,3941,4053,3559,4156,8155,9458,4828),\
+(7775,1740,7722,1365,620,3433,8238,1162).
+\]
+The separate both-outsiders-in-2/3 progression remains open.

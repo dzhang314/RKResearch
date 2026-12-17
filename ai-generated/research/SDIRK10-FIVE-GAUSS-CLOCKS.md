@@ -248,4 +248,4 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   positions are split between rows 2/3 and rows 4/5.
 
 - [Both outsiders in rows 4 and 5 in the progressed opening](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md)
-  are excluded when the first-three parameter is nonzero and at least one of the fourth and fifth quadratic defects is nonzero. The both-clean case is separate.
+  are excluded when the first-three parameter is nonzero, whether either quadratic defect is zero or nonzero. Both outsiders in rows 2 and 3 remain separate.

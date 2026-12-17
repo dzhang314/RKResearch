@@ -1146,7 +1146,147 @@ def zero_kappa_star_binary_equal_h():
     print("Width15 binary zero-kappa STAR, the equal-h two-dirty gate: p211")
     print("60 paid first/second Gaussian reads:",prod_nonzero(cuts,60))
 
-if "--zero-kappa-star-binary-equal-h" in argv[1:]:
+
+def ap_clean_pair_algebra(data):
+    _,U,m,_,_,_,B,_,eta,_,_,_,_,e0,_,_=data
+    def red(A):
+        return divrem(A,m)[1]
+    def vm(A,B):
+        return red(mul(A,B))
+    alpha=scale(B,inv(eta))
+    raw=[]
+    for k in range(5):
+        u=(U+[0,0])[k]
+        mk=(m+[0])[k]
+        A=sub([(e0+[0])[k]],scale(alpha,mk))
+        J=[q(u+2*mk-(m[k-1] if k else 0)),mk]
+        raw.append(sub(mul(U,A),mul(e0,J)))
+    # Exact w-v factor after working modulo m(v).
+    Q=[[] for _ in range(4)]
+    Q[-1]=red(raw[-1])
+    for k in range(2,-1,-1):
+        Q[k]=red(add(raw[k+1],[0]+Q[k+1]))
+    assert not red(add(raw[0],[0]+Q[0]))
+    unit=norm(Q[-1],m)
+    assert unit
+    inv_lead=solve(trans([(vm([0]*j+[1],Q[-1])+[0,0,0])[:3] for j in range(3)]),
+                   [1,0,0])
+    Q=[vm(c,inv_lead) for c in Q]
+    assert Q[-1]==[1]
+
+    def reduce(A):
+        A=[red(c) for c in A]
+        while A and not A[-1]:
+            A.pop()
+        while len(A)>3:
+            j=len(A)-4
+            a=A.pop()
+            for k in range(3):
+                A[j+k]=sub(A[j+k],vm(a,Q[k]))
+            while A and not A[-1]:
+                A.pop()
+        return A
+    def plus(A,B):
+        return reduce([add(a,b) for a,b in zip(A+[[]]*max(0,len(B)-len(A)),
+                                              B+[[]]*max(0,len(A)-len(B)))])
+    def times(A,B):
+        if not A or not B:
+            return []
+        C=[[] for _ in range(len(A)+len(B)-1)]
+        for j,a in enumerate(A):
+            for k,b in enumerate(B):
+                C[j+k]=add(C[j+k],vm(a,b))
+        return reduce(C)
+    def smul(A,b):
+        return reduce([scale(a,b) for a in A])
+    def get_norm(A):
+        matrix=[]
+        for j in range(3):
+            for k in range(3):
+                R=reduce([[]]*j+[red([0]*k+c) for c in A])+[[],[],[]]
+                matrix.append([a for c in R[:3] for a in (c+[0,0,0])[:3]])
+        return det(matrix)
+    return unit,reduce,plus,times,smul,get_norm
+
+def ap_both_late_clean_clean():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        _,U,m,gs,_,_,B,T,eta,_,_,_,_,_,_,_=data
+        unit,red,plus,mul_w,sc,nm=ap_clean_pair_algebra(data)
+        def scalar(t):
+            return [[q(t)]] if q(t) else []
+        def W(A):
+            return red([[a] for a in A])
+        def evaluate(A,z):
+            out=[]
+            for a in reversed(A):
+                out=plus(mul_w(out,z),a)
+            return out
+        def strict(A):
+            B=[[]]+[sc(a,inv(j+1)) for j,a in enumerate(A)]
+            return [plus(a,sc(b,-1)) for a,b in zip(B,A+[[]])]
+        def product_x(A,t):
+            return [plus(a,sc(b,-t)) for a,b in zip([[]]+A,A+[[]])]
+        v,w=[[0,1]],[[],[1]]
+        tw,uw=W(T),W(U)
+        ac=mul_w([scale(B,inv(eta))],uw)
+        b=plus(tw,ac)
+        c=plus(sc(mul_w(v,tw),-1),sc(mul_w(w,ac),-1))
+        r=sc(mul_w(uw,plus(w,sc(v,-1))),-1)
+        f=[plus(plus(sc(b,U[j-1] if j else 0),sc(c,(U+[0])[j])),sc(r,T[j]))
+           for j in range(4)]
+        mf=strict(f)
+        mv=evaluate(mf,v)
+        G=[scalar(a*ga**j) for j,a in enumerate(P)]
+        Pv,Pw=evaluate(G,v),evaluate(G,w)
+        Jv=[U]
+        Jw=plus(uw,mul_w(plus(plus(v,scalar(2)),sc(w,-1)),W(m)))
+        C0=plus(mul_w(Pv,Jw),sc(mul_w(Pw,Jv),-1))
+        def contrast(s):
+            return plus(mul_w(mul_w(Pv,Jw),plus(w,scalar(-s))),
+                        sc(mul_w(mul_w(Pw,Jv),plus(v,scalar(-s))),-1))
+        first,second,exterior,shifted,affine=[],[],[],[],[]
+        for s in gs:
+            ms=evaluate(mf,scalar(s))
+            first.append(nm(ms))
+            second.append(nm(evaluate(strict(mf),scalar(s))))
+            exterior.append(nm(contrast(s)))
+            shifted_model=strict(product_x(f,s))
+            p1=[sc(mul_w(v,w),-s),
+                plus(mul_w(v,w),sc(plus(v,w),s)),
+                sc(plus(plus(v,w),scalar(s)),-1),scalar(1)]
+            p2=[[]]+p1
+            g1,g2=strict(p1),strict(p2)
+            for t in gs:
+                if t==s:
+                    continue
+                shifted.append(nm(evaluate(shifted_model,scalar(t))))
+                Ct=contrast(t)
+                def row(gi):
+                    E=plus(mul_w(Pw,evaluate(gi,v)),sc(mul_w(Pv,evaluate(gi,w)),-1))
+                    L=plus(sc(mul_w(mul_w(Ct,mv),evaluate(gi,scalar(s))),-1),
+                           sc(mul_w(mul_w(Jv,ms),E),t-s))
+                    return evaluate(gi,scalar(t)),L
+                a,b=row(g1)
+                c,d=row(g2)
+                affine.append(nm(plus(mul_w(a,d),sc(mul_w(b,c),-1))))
+        guards=[unit,nm(C0),nm(mv)]
+        assert all(guards)
+        receipt.append(tuple(guards)+tuple(prod_nonzero(z,n) for z,n in
+                                          ((first,5),(second,5),(exterior,5),
+                                           (shifted,20),(affine,20))))
+    assert len(receipt)==4
+    print("Width15 both-late AP, both outsiders clean: degree-nine nested norms at p10079")
+    print("4 graph/4 outside/4 first-pay guards, 20/20/20/80/80 exact probes")
+    print("Exact Gaussian-diagonal products:",receipt)
+
+if "--ap-both-late-clean-clean" in argv[1:]:
+    ap_both_late_clean_clean()
+elif "--zero-kappa-star-binary-equal-h" in argv[1:]:
     zero_kappa_star_binary_equal_h()
 elif "--ap-both-late-clean-fourth-dirty-fifth" in argv[1:]:
     ap_both_late_clean_fourth_dirty_fifth()

@@ -3022,7 +3022,8 @@ if {'--physical-ten-both-six-closure',
     '--physical-eleven-four-varied-uniform',
     '--physical-twelve-unique-global-active',
     '--physical-twelve-repeated-both-six-unequal',
-    '--physical-twelve-reverse-five'} & set(__import__('sys').argv[1:]):
+    '--physical-twelve-reverse-five',
+    '--physical-twelve-one-active-crossed-primitives'} & set(__import__('sys').argv[1:]):
     def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
@@ -3188,6 +3189,7 @@ if {'--physical-ten-both-six-closure',
         run_repeat_twelve='--physical-twelve-repeated-both-six-unequal' in __import__('sys').argv[1:]
         repeat_counts=[0]*4; repeat_units=[1]*4
         run_twelve_five='--physical-twelve-reverse-five' in __import__('sys').argv[1:]
+        run_crossed='--physical-twelve-one-active-crossed-primitives' in __import__('sys').argv[1:]
         five_twelve_counts=[0,0]; five_twelve_units=[[1,1],[1,1]]
         five_twelve_lead=1
 
@@ -3232,6 +3234,76 @@ if {'--physical-ten-both-six-closure',
                     assert u,(X,R,k)
                     repeat_counts[k]+=1
                     repeat_units[k]=repeat_units[k]*u%p
+
+        def twocut_tables():
+            # Labels here are reflected; JP is evaluated at the forward clock.
+            table,guards={},[1]*4
+            for omitted in S:
+                D=[i for i in S if i!=omitted]
+                BDP={i:BW[1-i]*prod(j-i for j in D if j!=i)%p for i in D}
+                for T in combinations(D,3):
+                    R=set(D)-set(T)
+                    T0=[1-i for i in T]
+                    base=[1-i for i in S if i not in T]
+                    psi=[mul(hull([0,*T0]),card(base,j)) for j in base]
+                    M=[[J(v,1-i) for v in psi] for i in T]
+                    mdet=det(M)%p
+                    assert mdet
+                    MI=[[(-1)**(j+k)*det([[M[i][l] for l in range(3) if l!=j]
+                                          for i in range(3) if i!=k])*inv(mdet)%p
+                         for k in range(3)] for j in range(3)]
+                    assert all(sum(M[i][l]*MI[l][j] for l in range(3))%p==(i==j)
+                               for i in range(3) for j in range(3))
+                    JP={x:[sum(J(psi[l],1-x)*MI[l][j] for l in range(3))*inv(BDP[i])%p
+                           for j,i in enumerate(T)] for x in S}
+                    JL={x:[J(card([0,*D],j),x)*prod(j-i for i in R)%p for j in T]
+                        for x in S}
+                    a,b=JP[omitted],JL[omitted]
+                    cross=[[sum(BW[1-x]*JP[x][i]*JL[x][j] for x in S)%p
+                            for j in range(3)] for i in range(3)]
+                    guards=record(guards,[mdet,prod(BDP[i] for i in T)%p,
+                                          prod(b)%p,prod(a)%p])
+                    table[omitted,T]=(a,b,cross)
+            return table,guards
+
+        if run_crossed:
+            twocut_table,twocut_clock=twocut_tables()
+        twocut_count=[0]*4
+        twocut_products=[1]*4
+
+        def twocut_norms(X,omitted,P,h,ih,times):
+            def scale(v,c):
+                return trim([c*x%p for x in v])
+            def sumvec(items):
+                out=[]
+                for v in items:out=add(out,v)
+                return out
+            y=X[-1]
+            for T in combinations([i for i in S if i!=omitted],3):
+                a,b,cross=twocut_table[omitted,T]
+                for delta in (0,1):
+                    last=y in T
+                    role=2*delta+int(last)
+                    if not last:
+                        weights,values=(b,h) if delta else (a,ih)
+                        target=sumvec(scale(values[i],k) for i,k in zip(T,weights))
+                    else:
+                        j=T.index(y)
+                        # Recover the fifth cube projectively, never invert its unknown.
+                        if not delta:
+                            den=sumvec(scale(ih[T[i]],a[i]) for i in range(3) if i!=j)
+                            projected=[times(den,h[T[i]]) if i!=j else [(-a[j])%p]
+                                       for i in range(3)]
+                        else:
+                            num=sumvec(scale(h[T[i]],-b[i]) for i in range(3) if i!=j)
+                            projected=[scale(h[T[i]],b[j]) if i!=j else num for i in range(3)]
+                        target=sumvec(scale(times(times(projected[j],projected[(i+1)%3]),
+                                                  projected[(i+2)%3]),cross[i][j])
+                                      for i in range(3) for j in range(3))
+                    unit=norm(P,qr(target,P)[1])
+                    assert unit,(X,T,delta)
+                    twocut_count[role]+=1
+                    twocut_products[role]=twocut_products[role]*unit%p
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
             nonlocal five_twelve_lead
@@ -3418,12 +3490,14 @@ if {'--physical-ten-both-six-closure',
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
-            if run_five or run_four or run_uniform or run_twelve_five:
+            if run_five or run_four or run_uniform or run_twelve_five or run_crossed:
                 five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
             if run_five or run_uniform or run_twelve_five:
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
+            if run_crossed:
+                twocut_norms(X,aa,P,h,ih,times)
             if not (run_both or run_twelve or run_repeat_twelve):
                 continue
             PQ={z:inv(prod(z-q for q in X if z!=q)) for z in X}
@@ -3555,6 +3629,13 @@ if {'--physical-ten-both-six-closure',
             print("uniform cyclic fifth, inherited guards:",p,uniform_count[0],scalar_guards,five_units)
             print("uniform cyclic fifth, monomial deflation:",p,uniform_count[0],uniform_units)
 
+        if run_crossed:
+            assert twocut_clock==[56823,40558,92269,23550]
+            assert five_units==[4609,20377,33433,1,1,99990]
+            assert twocut_count==[2880,4320,2880,4320]
+            assert twocut_products==[68018,96856,4098,49442]
+            return p,twocut_clock,scalar_guards,five_units,twocut_count,twocut_products
+
     def check_pure_cyclic_raw_masks():
         from itertools import combinations
 
@@ -3613,7 +3694,7 @@ if {'--physical-ten-both-six-closure',
 
     if '--physical-eleven-four-varied-unequal' in __import__('sys').argv[1:]:
         check_pure_cyclic_raw_masks()
-    check_physical_fifteen_profiles(
+    _physical_twelve_crossed_receipt = check_physical_fifteen_profiles(
         '--physical-ten-both-six-closure' in __import__('sys').argv[1:],
         '--physical-eleven-reverse-five-fifteen' in __import__('sys').argv[1:])
 
@@ -5377,3 +5458,46 @@ if '--physical-twelve-saturated-seedless-old-current' in __import__('sys').argv[
         receipt = _seedless_twelve_checks(p,S)
         assert receipt == ([60,180,360,120],want)
         print("physical twelve, saturated seedless old current:",p,*receipt)
+
+
+def _fifth_only_fourth_seed(p,S):
+    from itertools import combinations
+
+    inv, hull, _, card, J, det, *_ = helpers(p,S)
+    tests, guard = [], 1
+    for R in combinations(S,4):
+        r,s = [x for x in S if x not in R]
+        K = hull([0,*R])
+        z = {x:J(K,x)*inv((x-r)*(x-s) % p) % p for x in R}
+        assert all(z.values())
+        guard = guard*prod(J(K,x) for x in R) % p
+        for T in combinations(R,3):
+            t = next(x for x in R if x not in T)
+            L = {x:card([0,t,*T],x) for x in [t,*T]}
+            for x in T:
+                Q = hull([0,t,x])
+                qt,qx = J(Q,t),J(Q,x)
+                assert qt*qx
+                f = {t:qt*inv(qx)*z[x] % p, **{y:z[y] for y in T}}
+                Jf = {y:sum(J(L[w],y)*f[w] for w in [t,*T]) % p for y in T}
+                d = det([[z[y],y*z[y] % p,Jf[y]] for y in T]) % p
+                assert d
+                tests.append((d,qt*qx))
+    return len(tests),guard,[prod(x) % p for x in zip(*tests)]
+
+
+if '--fifth-only-fourth-seed' in __import__('sys').argv[1:]:
+    for p,S in (
+        (1237,[184,435,507,731,803,1054]),
+        (100279,[26138,39768,49844,50436,60512,74142]),
+    ):
+        got = _fifth_only_fourth_seed(p,S)
+        assert got == ((180,330,[680,830]) if p==1237 else (180,22445,[28802,83101]))
+        print("four-read fifth-only refund, additional t in R:",p,*got)
+
+
+if '--physical-twelve-one-active-crossed-primitives' in __import__('sys').argv[1:]:
+    p,clock_guards,profile_guards,inverse_guards,counts,norms = _physical_twelve_crossed_receipt
+    print("physical twelve one active, crossed-clock and profile guards:",
+          p,clock_guards,profile_guards,inverse_guards)
+    print("physical twelve one active, crossed primitives:",p,counts,norms)

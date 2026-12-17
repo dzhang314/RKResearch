@@ -11118,8 +11118,8 @@ In real ordinary width-twenty DIRK14, assume twelve dead weights,
 a live literal origin, and exactly six dead numerical labels,
 all six proper Lobatto clocks. Neither endpoint has a dead copy.
 This is not the [six-shared chart with a dead zero](DIRK14-SIX-SHARED-THREE-EXTRAS.md)
-or a chart with an exterior label. **The first proper live
-row is at least ten.** At physical eight the only local
+or a chart with an exterior label. **The first proper weighted
+row is at least thirteen (§18.58).** At physical eight the only local
 candidate has an earlier copy of \(a\) at physical seven,
 both diagonals zero, and an ordinary local order-seven
 tableau with \(D(1),D(2)\). Exact real examples realize
@@ -11133,13 +11133,8 @@ is physical ten, it needs an earlier copy of its clock (§18.10);
 §18.11 excludes three specified nonzero-pool cases, not the whole
 physical-ten inventory. This does not resolve unrestricted width twenty.
 
-The later census in §18.31 excludes physical ten as well. At physical
-eleven the following additional exclusion is scoped to this mask:
-
-* With zero cubic pools \(M=0\), exactly one strict cubic-silent
-  copy of the current clock and just one active strict proper
-  cubic label are impossible (§18.46). Multiple old copies and
-  other repeated-current inventories are not covered by this result.
+The complete censuses for physical ten, eleven and twelve are
+§§18.31, 18.56 and 18.58, respectively.
 
 ### 18.1. The actual current-clock repeat
 
@@ -18680,3 +18675,221 @@ option `--physical-twelve-saturated-seedless-old-current` checks
 \([68,873,207,793]\) at \(1237\) and \([4202,20285,33817,16029]\)
 at \(100279\), alongside all pivot/read guards and rank 25 of
 the early degree-six target. No old selector or receipt changes.
+
+
+### 18.58. The first proper weighted row is at least thirteen
+
+Keep the exact §18 six-proper, twelve-dead, live-literal-origin real
+ordinary DIRK14 width-twenty mask. Section 18.56 excludes earlier
+rows, and the [physical-twelve cubic census](#physical-twelve-six-forward-five-reflected)
+forces repeated \(a\), \(M=0\), and at most four global active forward
+labels. The actual \(d_2\ne0\) gives at least one strict active block.
+Sections 18.55–55a exclude two, three and four. It remains to rule
+out one at physical twelve.
+
+**The fifth-only refund.** Concentrate the dirty third and focus the
+five \(D\)-seeds as in §18.56. Its lower-rank and extra-axis dispatch
+is unchanged: the typed 1260 flags, §18.42 with two fourth lifts, and
+the three-/four-hidden tests use no upper count on later extras.
+For a fifth-only extra \(e\), the remaining fifth/sixth are
+\(z\mathcal P_1,z\mathcal P_2\); a true fourth projects to \(z\),
+with only the dirty third as fourth kernel. Clear later same-clock
+seeds causally. Let \(R\) be the first four distinct proper passive
+seeds and \(T\) their first three. The actual \(K_R=XP_R\) sixth
+restores both hidden inputs and permits at most two active raw
+clocks through the fourth seed, outside \(R\). Zero or one uses the
+old §18.46 refunds. Two fixes the profile on \(R\) as
+\(JK_R(x)/[(x-r)(x-s)]\), \(\{r,s\}=S\setminus R\).
+
+An active raw before the third seed is impossible: through that raw
+and the second seed, use a three-label hull containing the first two
+seeds and the hidden \(e\)-clock if seeded on the cut, padded as needed. Its genuine
+fifth has an affine multiplier vanishing at the raw, violating
+§18.56's two-read mod-five linear coefficient. The \(K_T\) fifth and
+the same quadratic coefficient exclude a zero or later \(e\)-mark.
+Otherwise its seeded clock \(t\notin T\) occurs before the third read.
+Between the second and third use §18.56's first-two fourth ratio.
+Before the second, its actual short fourth through \(t,x\) fixes the
+hidden mark by \(J[X(X-t)(X-x)](t)/J[X(X-t)(X-x)](x)\) times the
+\(x\)-profile, for \(x\in T\). Fit on \(0,t,T\); its genuine fifth
+must have affine ratio on \(T\). The prior 360 roles cover
+\(t\in\{r,s\}\); only \(t=R\setminus T\) is new. The
+[shared replay](dirk14-six-proper-current-repeat-replay.py) option
+`--fifth-only-fourth-seed` checks its 180 roles at each split prime:
+four-hull and residual/short-hull products \(330;680,830\) and
+\(22445;28802,83101\), respectively. This refund uses only the
+actual indicated cuts, not the receiver's position.
+
+**The saturated seeded bank.** The no-passive-\(a\) carrier uses
+the first-two-raw proof of the unique-twelve zero-pool continuation,
+and §18.57 covers no passive \(a\)-seed. Otherwise there are nine
+strict passive proper sites and six seeded proper labels. Unless
+three distinct pairs are nonaligned, a nonzero strict row killing
+both seed and \(z\) on each fibre (and ignoring \(d\)) exists.
+It kills the sixth. Its advance has scalar pools \(K/(XP_S)'\)
+for a scalar \(K\), by the degree-five tests. If the \(b\le2\)
+nonaligned labels form \(B\), use the genuine fifths
+\(C^jP_B(C)z\), \(0\le j\le2-b\). Restore the dirty input in their
+strict fits on \(0,S\); the first is nonzero since \(z\mathcal P_3\)
+has rank four. A degree-six fit forces \(K=0\). Otherwise
+the fits are \(p,Xp,\ldots\), with \(\deg p\le3+b\), and the
+compensated sixth and actual contrasts give \(Jp=pq\) in degree
+at most six, \(\deg q\le3-b\). Anchored \(p\ne0\) would be
+monomial, impossible at a proper root if \(b>0\), or by the paid
+\(\beta(C-a)z=0\) if \(b=0\). Hence \(K=0\). The three true
+\(z,Cz,C^2z\) tests then separate all remaining pair sums, making
+the annihilator invariant, contrary to full \(E_{11}^+\).
+
+If one of the three pairs is at \(a\), clear its later \(z\)-read
+causally, or keep the earlier zero read. Nonalignment leaves a
+seeded sixth-clean old \(a\)-site \(c\). The affine \(\beta(C-a)\)
+profile and the noninvariance guard give at least four \(D\)
+supports and the \(a\)-support. Thus \(d,z\mathcal P_4\) have rank
+six. Mask all three pairs in the actual sixth \(P_B(C)z\). Its
+nonzero degree-six fit matches the **actual current** too, since
+\(p(a)=0\), after restoring \(d\). Its primitive seventh is
+independent of those six directions: otherwise all three pair
+contrasts give \(Jp=0\) at the masked clocks, and the four double
+roots including zero are impossible. Current cleanliness gives
+\(Jp(a)=0\), so \(c\) is seventh-clean. In normalized seed
+coordinates \(\ell=e_{12}^{\mathsf T}-e_c^{\mathsf T}\) has
+\(\ell A\) annihilating the sixth. Degree-six scalar tests kill
+all seven pools and \(z,Cz,C^2z\) kill all three pair sums.
+Only opposite taps at the two clean \(a\)-sites remain, making
+\(\ell\) an invariant seed-zero row, impossible.
+
+**Earn the reflected crop.** There is one dirty third \(d\) at
+clock \(u\), six passive seeded clocks, and three pairs on \(T\subset D\).
+The strict sixth is injective; it makes \(Cd=ud\) and carries
+\(z,Cz,C^2z\) globally as genuine fifths by their strict lifts.
+Thus \(F_6^+=\mathbb R d+z\mathcal P_3\). The sixth and seventh
+forward pures are all dead. Use the contragredient reflected
+flags after the dead-coordinate changes, so a zero total
+pool at clock \(x\) is \(\langle f,g\rangle_x=0\) with the
+actual carried forward seed \(g\).
+
+On the twelve-dimensional proper reverse zero-total space the
+sixth kills \(d\) and its mixed \(z\)-pools have zero moments
+through degree four (the fourth shift of \(z\) is genuine seventh).
+If \(z\) sees at most four labels, the forward sixth is invariant.
+With five labels, if \(z_u\) is a nonzero multiple of \(d\),
+subtract it and reduce to four. Otherwise the five separate
+\(z\)-tests and the \(d\)-test give an invariant six-dimensional
+kernel containing the whole sixth-to-seventh reverse enlargement,
+forbidden by §3. With six labels a proportional \(z_u\) again
+reduces to five. Hence all six \(z_x\) occur and \(z_u,d\) are
+independent. The mixed sixth cofactor \(\rho/P'_S\) is nonzero
+for some true \(w\): otherwise the reverse sixth would equal
+the invariant five-dimensional kernel of all seven local tests.
+The genuine fifth pays the extra moment via \(C^5z\) of grade
+eight, so the fifth and its advance are in the four-dimensional
+zero-cofactor kernel in the sixth. Rank four would be invariant.
+The receiver-free minimum of §18.17 therefore gives at least
+five reverse cubic labels, the actual cyclic fourth/fifth
+\(v\mathcal P_1,v\mathcal P_2\), and the sixth is
+\(v\mathcal P_3+\mathbb R w\).
+
+The actual two-raw ingress of §§18.23, 18.48 applies to this
+cyclic bank: a first silent/repeated raw before the fifth seed
+loses its earlier scalar and cyclic taps, and the short and
+first-raw tests exclude any earlier active raw. The five
+preceding seeds are active; the raw rows are physical 14 and
+13, with no remote unit seed in the cut. At an unpaired clock
+without a late raw the individual \(v,z_x\) and \(v,d\) tests
+kill its dead reads (using independence at \(u\)); its total
+pool kills the weighted read. Thus the actual two late slots
+must be \(x,y\) for \(\{x,y\}=D\setminus T\), and the whole
+\(a\)-fibre is reverse-cubic-silent.
+
+If one late raw is silent, its strict passive \(z\)-read is
+zero by the \(v,z_x\) test and nonzero weighted \(v\). The
+§18.48 two fifth inputs \((Y-\nu)Y^j v\), \(j=0,1\), masking
+the other raw, actually match the scalar fits through both.
+Their compensated sixths vanish there; the \(d\)-test kills
+any remaining dirty read at the silent fibre. Its zero mixed
+\(z\)-pool forces both sixths into \(v\mathcal P_3\), the old
+30-role pure veto. If both raws are silent, the first raw's
+nonzero scalar cofactor on the six preceding seeds and its
+zero \(Nv,N(Yv)\) give the monomial test of the unique-twelve
+proof. The omitted weighted \(a\) is the first mismatch of
+that monomial, with two incompatible actual diagonals.
+Thus both actual raws at \(x,y\) are active.
+
+**One crossed primitive.** Put \(r=1-a\). The true sixth
+\(h=P_T(C)z\) has a strict fit \(p(C)g+\gamma d\) with
+\(p\in XP_T\mathcal P_2\). There is no late \(a\), so
+\(p(a)\ne0\) by the seeded old \(a\)-read (independence from
+\(d\) if \(u=a\)). Its discrepancy
+\(e=h-p(C)g-\gamma d\in E_6^+\) vanishes strictly and
+reads \(-p(a)\) at the actual receiver. The true seventh
+\(\phi=Ae+Jp(C)g\) is scalar on the strict crop and zero at
+weighted \(a\), hence \(Jp(a)=\delta p(a)\).
+The three contrast roots in a strict-vanishing sixth
+force its \(z\)-multiplier proportional to \(P_T\), and
+the seven seeded scalar nodes and dirty read then force
+the remaining coefficients. Thus \(e\) generates the
+strict \(E_6^+\) kernel. Its nonzero current read gives full
+rank on physical 1–12, so by the seam the reflected crop
+through both raws detects the true seventh.
+
+Normalize \(v\) by its first seed-divided cube. Write \(H_t\)
+for its seed-divided weighted read at forward \(t\in D\),
+and \(b_t\) for that seed. Put \(Q=(Y-(1-x))(Y-(1-y))\),
+and fit \(p_Q\) in degree five on zero and \(1-D\) from
+the actual \(Q(1-t)H_t\). Then \(f=Q(Y)v-p_Q(Y)g_-\)
+is a true reverse fifth input, zero through both raws.
+Its commutator \((YN-NY-N^2)f\) is a true seventh, zero on
+the detecting crop, and its actual diagonal gives
+\(\delta^2 p_Q(r)=0\). The two advanced columns \(Ae,Nf\)
+can intersect only at physical twelve. Their actual
+diagonal product there is zero, while their scalar models
+pair at grade \(7+6=13\). Consequently
+\[
+                    \int_0^1 Jp(s)Jp_Q(1-s)\,ds=0 .
+\]
+The actual \(\phi,v\mathcal P_3\) pairs give a single cofactor
+on \(D\). A \(T\)-fibre has no late dead site, and \(\phi\)
+is weighted-zero, so its zero-total \(v\)-pool gives
+\(b_t H_t P'_D(t)Jp(t)=\lambda\), \(t\in T\).
+Here \(\lambda\ne0\): otherwise \(Jp\) has four double
+roots at zero and \(T\) in degree at most seven.
+
+Scale \(\lambda=1\) and let \(J_t\) be the primitive
+cardinal on \(T\) in \(J(XP_T\mathcal P_2)\), divided by
+\(b_tP'_D(t)\). Put \(K_t=Q(1-t)J L_{1-t}^{\,0,1-D}\).
+Then \(Jp=\sum J_t/H_t\), \(Jp_Q=\sum H_tK_t\).
+The crossed integral, cleared by \(\prod H_t\), is the
+homogeneous cubic
+\[
+ \sum_{i,j\in T}\left(\sum_{s\in S}b_sJ_i(s)K_j(1-s)\right)
+                 H_j\prod_{\ell\ne i}H_\ell=0 .
+\]
+The sum is true degree-13 quadrature; the endpoints contribute
+zero. Additionally \(\delta=0\) gives \(\sum J_t(a)/H_t=0\);
+\(\delta\ne0\) gives \(\sum K_t(r)H_t=0\). Use the old **full**
+monic first-four profile of §18.24, with no additional removed
+factor. If the fifth seed is outside \(1-T\), the diagonal
+norm already excludes it. Otherwise the corresponding diagonal
+equation determines its projective value: for zero diagonal
+multiply the known \(H_i\) by \(c=\sum_{i\ne j}J_i(a)/H_i\)
+and use \(-J_j(a)\) for the unknown; for nonzero diagonal multiply
+by \(K_j(r)\) and use \(-\sum_{i\ne j}K_i(r)H_i\). The displayed
+coefficients are nonzero; no unknown cube is inverted.
+The resulting crossed cubic is a unit in the same quotient.
+
+In the [shared runner](dirk14-six-proper-current-repeat-replay.py),
+`--physical-twelve-one-active-crossed-primitives` uses the
+existing first-four solver. At \(100931\) the map/weight/diagonal
+guards are \([56823,40558,92269,23550]\), the inherited profile
+guards are \([79110,79110,38942,79110,79110]\) and
+\([4609,20377,33433,1,1,99990]\), and the direct/projected
+norms have counts \([2880,4320,2880,4320]\) and products
+\([68018,96856,4098,49442]\) (zero then nonzero diagonal,
+each with fifth outside then inside \(1-T\)). The monic
+finite-free lift of §13 proves the exclusion. All older replay
+modes retain their exact outputs.
+
+The one-active case is now exhausted; the initial census covers
+every physical-twelve configuration in this exact §18 mask.
+Thus the first proper weighted row is at least thirteen here,
+not for arbitrary real width-twenty tableaux.

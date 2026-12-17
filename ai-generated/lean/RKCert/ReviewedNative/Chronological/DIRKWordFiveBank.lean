@@ -5,6 +5,8 @@ public import RKCert.ReviewedNative.Chronological.DIRKWordSixDependentBranch
 public import RKCert.ReviewedNative.Chronological.DIRKProportionalOpening
 
 import RKCert.ReviewedNative.Chronological.WordRankStep
+import RKCert.ReviewedNative.DIRKSeedReduction
+import RKCert.ReviewedNative.TwoSeedRank
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
@@ -193,5 +195,101 @@ theorem word_grade_six_gain_of_five_inputs {s p : ℕ}
       exact ⟨r₂,r₃,r₄⟩
     exact five_scan_grade_six_impossible units (by omega) T x weak F
       (monotone_nat_of_le_succ (fun j => (advance j).1)) (fun j _ => advance j) paid cap f clock seed C
+
+
+/-- The usual grade-three-to-six gain also holds in the annihilators of
+the actual complementary forward word spaces. The grades in the
+opposite tests are `p-4` and `p-7`. No weight is divided out, and no
+reflected order or endpoint alignment is assumed. -/
+theorem word_complementary_grade_three_to_six_gain {s p : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    (ha : A.IsLowerTriangular) (ho : HasACWordOrder p A b) (hp : 10 ≤ p) :
+    finrank K (annih (acWordSpace A (p-4)))+4 ≤ finrank K (annih (acWordSpace A (p-7))) := by
+  -- Only indices 0 through 5 enter the five-clock lemma. Extend by top
+  -- outside this interval solely to use its existing total-flag interface.
+  let U (j : ℕ) := if j ≤ 5 then annih (acWordSpace A (p-(j+2))) else ⊤
+  have form {j : ℕ} (hj : j ≤ 5) : U j = annih (acWordSpace A (p-(j+2))) :=
+    by simp [U,hj]
+  have mono : Monotone U := by
+    intro i j ij
+    by_cases j5 : j ≤ 5
+    · rw [form (ij.trans j5), form j5]
+      exact annih_antitone (acWordSpace_mono A (by omega))
+    · simp [U,j5]
+  have uA (j : ℕ) (hj : j ≤ 4) : U j ≤ (U (j+1)).comap (mat A.transpose) := by
+    rw [form (by omega : j ≤ 5), form (by omega : j+1 ≤ 5)]
+    apply Submodule.map_le_iff_le_comap.mp
+    apply annih_map_transpose
+    rw [← show p-(j+1+2)+1 = p-(j+2) by omega]
+    exact mat_acWordSpace A _
+  have uC (j : ℕ) (hj : j ≤ 4) : U j ≤ (U (j+1)).comap (diag (reflectedClock A)) := by
+    rw [form (by omega : j ≤ 5), form (by omega : j+1 ≤ 5)]
+    apply Submodule.map_le_iff_le_comap.mp
+    apply annih_map_diag
+    rw [← show p-(j+1+2)+1 = p-(j+2) by omega]
+    exact one_sub_diag_acWordSpace A _
+  have credit (j : ℕ) : reflectedStageRow A b j ∈ U j := by
+    by_cases j5 : j ≤ 5
+    · rw [form j5]
+      have mem : reflectedStageRow A b j ∈ primitiveBack A b j := by
+        cases j with
+        | zero => exact Submodule.mem_span_singleton_self _
+        | succ j =>
+          exact adjointFlag_credit (monomialCredit A b) j (monomial_mem_credit j (j+1) le_rfl)
+      exact primitiveBack_acWord_annih ho _ j (by omega) mem
+    · simp [U,j5]
+  have strict (j : ℕ) (low : 2 ≤ j) (high : j ≤ 4) : U j < U (j+1) := by
+    refine RKCert.ReviewedNative.RankFlags.strict_of_two_seed_forcing
+      (mono (Nat.le_succ j)) (uA j high) (uC j high)
+      (mono (by omega : 1 ≤ j+1) (credit 1)) (mono (by omega : 2 ≤ j+1) (credit 2))
+      ?_ (reverse_dirk_seeds_force_clock ha)
+    intro hv
+    rw [form (by omega : j ≤ 5)] at hv
+    have one : (1 : Fin (s+1) → K) ∈ acWordSpace A (p-(j+2)) := by
+      simpa using Φ_mem_acWordSpace A ACWordTree.leaf (by simp [FiniteRootedTree.order])
+    exact reflected_target_ne_zero_of_quadrature ho.hasQuadratureOrder (by omega)
+      (mem_annih.mp hv _ one)
+  let ρ := LinearMap.funLeft K K (Fin.rev : Fin (s+1) → Fin (s+1))
+  let F (j : ℕ) := (U j).map ρ
+  let T := ρ.comp ((mat A.transpose).comp ρ)
+  let x := ρ (reflectedClock A)
+  let h (j : ℕ) := ρ (reflectedStageWeight A b j)
+  have inv (v : Stages K (s+1)) : ρ (ρ v) = v := by
+    funext i
+    change v i.rev.rev = v i
+    rw [Fin.rev_rev]
+  have comm (v : Stages K (s+1)) : T (ρ v) = ρ (mat A.transpose v) := by
+    simp only [T,LinearMap.comp_apply,inv]
+  have rank (j : ℕ) : finrank K (F j) = finrank K (U j) :=
+    (Submodule.equivMapOfInjective ρ (Function.LeftInverse.injective inv) _).finrank_eq.symm
+  have advance (j : ℕ) (j4 : j ≤ 4) :
+      F j ≤ F (j+1) ∧ F j ≤ (F (j+1)).comap T ∧ F j ≤ (F (j+1)).comap (diag x) := by
+    refine ⟨Submodule.map_mono (mono (Nat.le_succ j)), ?_, ?_⟩
+    · rintro _ ⟨v,hv,rfl⟩
+      exact ⟨mat A.transpose v, uA j j4 hv, (comm v).symm⟩
+    · rintro _ ⟨v,hv,rfl⟩
+      exact ⟨diag (reflectedClock A) v, uC j j4 hv, rfl⟩
+  have seed (j : ℕ) : ((j+1 : ℕ) : K) • T (h j) - h (j+1) ∈ F j := by
+    change ((j+1 : ℕ) : K) • T (ρ (reflectedStageWeight A b j)) -
+      ρ (reflectedStageWeight A b (j+1)) ∈ F j
+    rw [comm,←map_smul,←map_sub]
+    exact Submodule.mem_map_of_mem (credit j)
+  have opposite : U 4 ≤ annih (acWordSpace A 4) := by
+    rw [form (by decide : 4 ≤ 5)]
+    exact annih_antitone (acWordSpace_mono A (by omega))
+  obtain ⟨clock,weak,⟨scan⟩⟩ := reflected_positive_scan_of_word_annihilator ha ho
+    (by omega : 2*(4+1) ≤ p) opposite
+  have step (j : ℕ) (lo : 2 ≤ j) (hi : j ≤ 4) : finrank K (F j)+1 ≤ finrank K (F (j+1)) := by
+    rw [rank,rank]
+    exact Nat.succ_le_of_lt (Submodule.finrank_lt_finrank_of_lt (strict j lo hi))
+  by_contra! failure
+  have cap : finrank K (F 5) ≤ finrank K (F 2)+3 := by
+    rw [rank,rank,form (by decide : 5 ≤ 5),form (by decide : 2 ≤ 5)]
+    simpa only [Nat.reduceAdd] using (Nat.le_of_lt_succ failure)
+  exact five_scan_grade_six_impossible
+    (fun _ hi le => (ho.hasQuadratureOrder.isUnit hi le).ne_zero) (by omega)
+    T x weak F (fun _ _ le => Submodule.map_mono (mono le)) advance
+    ⟨step 2 (by decide) (by decide),step 3 (by decide) (by decide),step 4 (by decide) (by decide)⟩
+    cap h clock seed scan
 
 end RKResearch.Certified.Graded.Chronological

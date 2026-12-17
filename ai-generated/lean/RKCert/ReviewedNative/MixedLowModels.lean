@@ -143,6 +143,52 @@ private theorem wordSpace_le_model (ho : HasOrder p A b)
   have m : normTree T t ∈ F := by simpa only [sub_add_cancel] using F.add_mem d a
   exact (F.smul_mem_iff_of_isUnit (forestFactorial_isUnit ho t (hj.trans pay))).mp m
 
+/-- The affine change of numerical clock preserves the polynomial
+column image at every grade, regardless of the two primitives. -/
+private theorem coeffEval_range_eq_of_reflected_nodes {T : Matrix (Fin s) (Fin s) K}
+    (clock : nodes T = 1 - nodes A) (j : ℕ) :
+    (coeffEval A j).range = (coeffEval T j).range := by
+  have expand (U : Matrix (Fin s) (Fin s) K) (w : Fin (j+1) → K) :
+      coeffEval U j w = ∑ k, w k • (nodes U)^k.val := by
+    rw [coeffEval_apply]
+    apply Finset.sum_congr rfl
+    intro k _
+    rw [normTree_clockTree]
+    rfl
+  apply le_antisymm
+  · rintro _ ⟨w, rfl⟩
+    obtain ⟨v, e⟩ := exists_weighted_clock_reflection (nodes A) (1 : Fin s → K) w
+    refine ⟨v, ?_⟩
+    simpa only [expand, clock, one_mul] using e
+  · rintro _ ⟨w, rfl⟩
+    obtain ⟨v, e⟩ := exists_weighted_clock_reflection (nodes T) (1 : Fin s → K) w
+    refine ⟨v, ?_⟩
+    have flip : 1 - nodes T = nodes A := by rw [clock, sub_sub_cancel]
+    simpa only [expand, flip, one_mul] using e
+
+/-- Comparing just the two pure subspaces suffices for comparing their
+complete numerical flags: polynomial columns are shared by the actual
+complementary clocks. No reflected order is assumed for cancellation. -/
+theorem treeSpace_eq_normalizedReflection_acWordSpace_of_zeroSpace_eq
+    (ho : HasOrder p A b) (live : ∀ i, b i ≠ 0) (aligned : reflectedStageRow A b 0 = 0)
+    {j : ℕ} (pay : j+1 ≤ p)
+    (pureAgreement : zeroSpace A j = acWordZeroSpace (normalizedReflection A b) j) :
+    treeSpace A j = acWordSpace (normalizedReflection A b) j := by
+  rw [treeSpace_coeff_sup ho pay,
+    coeffEval_range_eq_of_reflected_nodes (normalizedReflection_nodes A b live aligned) j,
+    pureAgreement]
+  exact le_antisymm (acWordMidpoint_le_wordSpace _ le_rfl) (wordSpace_le_model ho _ pay)
+
+/-- Low-pure equality is a sufficient input to the field mixed rule
+engine. This uses only degrees already paid by the original order. -/
+theorem LowFlags.of_pure_agreement (ho : HasOrder p A b) (live : ∀ i, b i ≠ 0)
+    (aligned : reflectedStageRow A b 0 = 0) (paid : 2*half+1 ≤ p)
+    (samePure : ∀ j ≤ half, zeroSpace A j = acWordZeroSpace (normalizedReflection A b) j) :
+    LowFlags A b p half :=
+  ⟨ho, live, aligned, paid, fun j hj =>
+    treeSpace_eq_normalizedReflection_acWordSpace_of_zeroSpace_eq ho live aligned
+      (by omega) (samePure j hj)⟩
+
 private theorem rooted_model_mem {j : ℕ} {x : Fin s → K} {P : K[X]}
     (d : P.natDegree ≤ j) (h : x - evalNodes A P ∈ zeroSpace A j) : x ∈ treeSpace A j := by
   simpa only [sub_add_cancel] using

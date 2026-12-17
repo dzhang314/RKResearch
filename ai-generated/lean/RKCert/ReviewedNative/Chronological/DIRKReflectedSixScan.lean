@@ -44,6 +44,80 @@ private theorem clock_scan_of_shifted_moments {s p q : ℕ}
     simpa only [v,map_sum,map_smul,smul_eq_mul,cells,mul_one_div] using hz
   exact weakRowCompression_exists P _ (normalize_comp_weak U weak) sep
 
+/-- Scan the positive reflected scalar powers modulo an actual space
+annihilating the opposite original word columns through degree `q`.
+The Hilbert cells come from original quadrature for powers of `1-c`;
+neither normalized reflected clocks nor reflected order are premises. -/
+theorem reflected_positive_scan_of_word_annihilator {s p q : ℕ}
+    {A : Matrix (Fin (s+1)) (Fin (s+1)) K} {b : Fin (s+1) → K}
+    {U : Submodule K (Fin (s+1) → K)}
+    (ha : Matrix.IsLowerTriangular A) (ho : HasACWordOrder p A b)
+    (momentPay : 2*(q+1) ≤ p) (opposite : U ≤ annih (acWordSpace A q)) :
+    let ρ := LinearMap.funLeft K K (Fin.rev : Fin (s+1) → Fin (s+1))
+    let T := ρ.comp ((mat A.transpose).comp ρ)
+    let x := ρ (reflectedClock A)
+    let h (j : ℕ) := ρ (reflectedStageWeight A b j)
+    (∀ j, h (j+1) = x*h j) ∧ WeakCausal T ∧ Nonempty (WeakRowCompression (d:=q)
+      (fun j => normalize (U.map ρ) (h (j.val+1))) ((normalize (U.map ρ)).comp T)) := by
+  let ρ := LinearMap.funLeft K K (Fin.rev : Fin (s+1) → Fin (s+1))
+  let T := ρ.comp ((mat A.transpose).comp ρ)
+  let x := ρ (reflectedClock A)
+  let h (j : ℕ) := ρ (reflectedStageWeight A b j)
+  have inv (v : Stages K (s+1)) : ρ (ρ v) = v := by
+    funext i
+    change v i.rev.rev = v i
+    rw [Fin.rev_rev]
+  have weak : WeakCausal T := by
+    intro i v hv
+    change (A.transpose *ᵥ ρ v) i.rev = 0
+    rw [Matrix.mulVec_apply_eq_sum]
+    apply Finset.sum_eq_zero
+    intro j _
+    by_cases L : j < i.rev
+    · have entry : A.transpose i.rev j = 0 := ha L
+      rw [entry,zero_mul]
+    · have hj : j.rev ≤ i := Fin.rev_le_iff.mpr (le_of_not_gt L)
+      change A.transpose i.rev j*v j.rev = 0
+      rw [hv _ hj,mul_zero]
+  have clock (j : ℕ) : h (j+1) = x*h j := by
+    funext i
+    change b i.rev*(reflectedClock A i.rev)^(j+1) =
+        reflectedClock A i.rev*(b i.rev*(reflectedClock A i.rev)^j)
+    rw [pow_succ']
+    ring
+  refine ⟨clock,weak,?_⟩
+  let test (i : Fin (q+1)) := (row (reflectedClock A ^ i.val)).comp ρ
+  have units (j : ℕ) (pos : 0 < j) (pay : j ≤ p) : (j : K) ≠ 0 :=
+    (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
+  have power (k : ℕ) : reflectedClock A ^ k ∈ acWordSpace A k := by
+    induction k with
+    | zero => simpa using Φ_mem_acWordSpace A (j:=0) ACWordTree.leaf (by decide)
+    | succ k ih =>
+      rw [pow_succ']
+      exact one_sub_diag_acWordSpace A k ih
+  have zero (i : Fin (q+1)) : (U.map ρ) ≤ (test i).ker := by
+    rintro _ ⟨v,hv,rfl⟩
+    rw [LinearMap.mem_ker]
+    change row (reflectedClock A ^ i.val) (ρ (ρ v)) = 0
+    rw [inv,row_apply,dotProduct_comm,←row_apply]
+    exact mem_annih.mp (annih_antitone (acWordSpace_mono A (Nat.le_of_lt_succ i.isLt)) (opposite hv))
+      _ (power i.val)
+  have cells (i j : Fin (q+1)) : test i (h (j.val+1)) =
+      1/((i.val+j.val+2 : ℕ) : K) := by
+    apply (eq_div_iff (units _ (by omega) (by have := i.isLt; have := j.isLt; omega))).mpr
+    have same : test i (h (j.val+1)) = reflectedProbe A b 0 (i.val+(j.val+1)) 1 := by
+      change row (reflectedClock A ^ i.val) (ρ (ρ (reflectedStageWeight A b (j.val+1)))) = _
+      rw [inv]
+      simp only [reflectedStageWeight,reflectedProbe,row_apply,dotProduct,Pi.pow_apply,
+        Pi.one_apply,pow_zero,mul_one,pow_add]
+      apply Finset.sum_congr rfl
+      intro l _
+      ring
+    rw [same,mul_comm]
+    exact ho.reflected_power_mass (i.val+(j.val+1)) (by have := i.isLt; have := j.isLt; omega)
+  exact clock_scan_of_shifted_moments (U.map ρ) T (fun j => h (j.val+1)) test weak units
+    momentPay zero cells
+
 /-- The reflected positive powers retain independence after cleanup.
 The grade index is one below the physical forward grade. -/
 theorem reflected_word_scan_and_transport {s p q g : ℕ}
@@ -72,19 +146,9 @@ theorem reflected_word_scan_and_transport {s p q g : ℕ}
   have inj : Function.Injective ρ := Function.LeftInverse.injective inv
   have comm (v : Stages K (s+1)) : T (ρ v) = ρ (mat A.transpose v) := by
     simp only [T,LinearMap.comp_apply,inv]
-  have weak : WeakCausal T := by
-    intro i v hv
-    change (A.transpose *ᵥ ρ v) i.rev = 0
-    rw [Matrix.mulVec_apply_eq_sum]
-    apply Finset.sum_eq_zero
-    intro j _
-    by_cases L : j < i.rev
-    · have entry : A.transpose i.rev j = 0 := ha L
-      rw [entry,zero_mul]
-    · have hj : j.rev ≤ i := Fin.rev_le_iff.mpr (le_of_not_gt L)
-      change A.transpose i.rev j*v j.rev = 0
-      rw [hv _ hj,mul_zero]
-  refine ⟨?_,?_,?_,?_,weak,?_⟩
+  obtain ⟨clock,weak,scan⟩ := reflected_positive_scan_of_word_annihilator ha ho momentPay
+    (primitiveBack_acWord_annih ho q g (by omega))
+  refine ⟨?_,?_,clock,?_,weak,scan⟩
   · intro j
     exact (Submodule.equivMapOfInjective ρ inj _).finrank_eq.symm
   · intro j
@@ -97,12 +161,6 @@ theorem reflected_word_scan_and_transport {s p q g : ℕ}
       exact ⟨diag (reflectedClock A) v,
         Submodule.map_le_iff_le_comap.mp (adjointFlag_clock (monomialCredit A b) j) hv,rfl⟩
   · intro j
-    funext i
-    change b i.rev*(reflectedClock A i.rev)^(j+1) =
-        reflectedClock A i.rev*(b i.rev*(reflectedClock A i.rev)^j)
-    rw [pow_succ']
-    ring
-  · intro j
     have seed : reflectedStageRow A b j ∈ primitiveBack A b j := by
       cases j with
       | zero => exact Submodule.mem_span_singleton_self _
@@ -112,37 +170,6 @@ theorem reflected_word_scan_and_transport {s p q g : ℕ}
       ρ (reflectedStageWeight A b (j+1)) ∈ F j
     rw [comm,←map_smul,←map_sub]
     exact Submodule.mem_map_of_mem seed
-  · let test (i : Fin (q+1)) := (row (reflectedClock A ^ i.val)).comp ρ
-    have units (j : ℕ) (pos : 0 < j) (pay : j ≤ p) : (j : K) ≠ 0 :=
-      (ho.hasQuadratureOrder.isUnit pos pay).ne_zero
-    have power (k : ℕ) : reflectedClock A ^ k ∈ acWordSpace A k := by
-      induction k with
-      | zero => simpa using Φ_mem_acWordSpace A (j:=0) ACWordTree.leaf (by decide)
-      | succ k ih =>
-        rw [pow_succ']
-        exact one_sub_diag_acWordSpace A k ih
-    have zero (i : Fin (q+1)) : F g ≤ (test i).ker := by
-      rintro _ ⟨v,hv,rfl⟩
-      rw [LinearMap.mem_ker]
-      change row (reflectedClock A ^ i.val) (ρ (ρ v)) = 0
-      rw [inv,row_apply,dotProduct_comm,←row_apply]
-      exact mem_annih.mp (primitiveBack_acWord_annih ho i.val g (by have := i.isLt; omega) hv)
-        _ (power i.val)
-    have cells (i j : Fin (q+1)) : test i (h (j.val+1)) =
-        1/((i.val+j.val+2 : ℕ) : K) := by
-      apply (eq_div_iff (units _ (by omega) (by have := i.isLt; have := j.isLt; omega))).mpr
-      have same : test i (h (j.val+1)) = reflectedProbe A b 0 (i.val+(j.val+1)) 1 := by
-        change row (reflectedClock A ^ i.val) (ρ (ρ (reflectedStageWeight A b (j.val+1)))) = _
-        rw [inv]
-        simp only [reflectedStageWeight,reflectedProbe,row_apply,dotProduct,Pi.pow_apply,
-          Pi.one_apply,pow_zero,mul_one,pow_add]
-        apply Finset.sum_congr rfl
-        intro l _
-        ring
-      rw [same,mul_comm]
-      exact ho.reflected_power_mass (i.val+(j.val+1)) (by have := i.isLt; have := j.isLt; omega)
-    exact clock_scan_of_shifted_moments (F g) T (fun j => h (j.val+1)) test weak units
-      momentPay zero cells
 
 /-- Reverse the physical rows, not the grades: reflected grade j+1
 is primitiveBack j. All six positive weighted clock powers survive

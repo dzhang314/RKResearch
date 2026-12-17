@@ -30,10 +30,13 @@ are checked by Lean 4.34.1 and 4.36.0. The latter proves uniqueness over
 the coefficient ring itself, including rings with nilpotents, from the
 paid moment equations for the same stage column. The
 [field-level terminal pairing](../lean/RKCert/ReviewedNative/ReflectedPolynomialBudget.lean)
-also passes both versions: it pairs an actual rooted profile with an
-unnormalized reflected word without assuming reflected ordinary order.
-The full theorem still needs the normalized word/model connection and
-the assembly of the mixed pairing rules.
+also passes both versions. It now constructs the normalized adjoint,
+establishes the complementary clock and transports actual word defects
+through the weight diagonal. It pairs an original rooted model with a
+normalized reflected word model, including one further reflected
+primitive, without assuming reflected ordinary order. The original
+rooted and reflected low representations still have to be built from
+the common numerical spans and assembled into the mixed pairing rules.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

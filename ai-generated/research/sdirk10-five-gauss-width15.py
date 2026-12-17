@@ -95,10 +95,10 @@ def three_frame(clocks,arithmetic):
         return q(2*inv(3)*(x+h(x)))
     return ga,v3,g3,G,mu,L3,xx,h,d
 
-def fourth_frames(clocks,arithmetic):
+def fourth_frames(clocks,arithmetic,fourth_mesh=None):
     ga,v3,g3,G,mu,L3,xx,h,d=three_frame(clocks,arithmetic)
     assert all(q(ev(mu,x)) for x in xx)
-    for v in xx:
+    for v in xx if fourth_mesh is None else fourth_mesh:
         B=q(h(v)-(G[1]+1)-G[2]*d(v))
         assert B
         gv=q(ev(mu,v)*inv(B))
@@ -127,9 +127,9 @@ def defect_fits(V,L4,x4,g4,x3,xg):
     f=solve(V,[q(dot(r,xg)*inv(g)) for r,g in zip(L4,g4)])
     return e,f
 
-def fifth_rows(clocks,arithmetic,fifth_mesh=None):
+def fifth_rows(clocks,arithmetic,fifth_mesh=None,fourth_mesh=None):
     output=[]
-    for ga,v,L4,x4,g4,x3,xg,V,h,d,xx in fourth_frames(clocks,arithmetic):
+    for ga,v,L4,x4,g4,x3,xg,V,h,d,xx in fourth_frames(clocks,arithmetic,fourth_mesh):
         e,f=defect_fits(V,L4,x4,g4,x3,xg)
         vals=[]
         for w in xx if fifth_mesh is None else fifth_mesh:
@@ -2020,7 +2020,112 @@ def double_single_outsider_early_census():
     print("20 twice-strict repeated-early quadratic norms at p2617:",products)
 
 
-if "--double-single-outsider-early-census" in argv[1:]:
+
+def double_single_outsider_dead_fourth():
+    place(2617,(41,1098,1309,1520,2577))
+    ingress=[[],[],[],[]]
+    late=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        _,U,m,gs,_,_,B,T,eta,_,_,_,_,e0,f0,affine=data
+        # The actual raw determinant is -(3/2)*kappa*B(gamma^-1-X).
+        D=reflected_fourth_raw_polynomial(ga,U)
+        u=q(half*inv(ga)-1)
+        k=q(1+2*u-u*u)
+        assert len(B)==len(D)==2 and D[1] and k
+        assert D==scale(compose(B,[inv(ga),q(-1)]),q(-3*half*k))
+        a=q(-D[0]*inv(D[1]))
+        assert a not in gs and all(q(ev(F,a)) for F in (m,B,T))
+        # The first diagonal is Gaussian; i=1,2 means physical slot 2 or 3.
+        for progression in (False,True):
+            for i in (1,2):
+                for frame in early_frames(progression,i):
+                    if frame[0]!=ga:
+                        continue
+                    # If alpha occupies this early slot, the other outside is later.
+                    ingress[0].append(q(ga*a-frame[i]))
+                    # If beta occupies it, alpha is the fourth or fifth clock.
+                    four=fifth_rows(frame,progression,fourth_mesh=[a])
+                    five=fifth_rows(frame,progression,fifth_mesh=[a])
+                    assert len(four)==1 and len(four[0][2])==5
+                    assert len(five)==3 and all(len(row[2])==1 for row in five)
+                    ingress[1].extend(four[0][2])
+                    ingress[2].extend(row[2][0] for row in five)
+                b=q((2*a-1 if i==1 else (1+a)*half) if progression else 4-a)
+                frame=[ga,q(ga*a),q(ga*b)] if i==1 else [ga,q(ga*b),q(ga*a)]
+                assert len(set(frame))==3 and all(z not in nodes for z in frame[1:])
+                rows=fifth_rows(frame,progression)
+                assert len(rows)==4 and all(len(row[2])==5 for row in rows)
+                ingress[3].extend(x for _,_,row in rows for x in row)
+        # If the two outsiders are fourth/fifth and g4=0, alpha cannot be fourth.
+        # The true rank-three product relation forces g5=0 or U(alpha).
+        assert len(m)==4 and m[-1]
+        fourth_clean=[]
+        for c in (0,q(ev(U,a))):
+            A,C=affine(a,c)
+            fourth_clean.append(norm(sub(mul(e0,C),mul(f0,A)),m))
+        # At a clean fifth with dirty fourth, the true quartic is mu(m)(w)
+        # and the exact clock graph is v*m(w)=mu(XU)(w).
+        Q=mu(m)
+        assert len(Q)==5 and Q[-1]
+        fifth_clean=[q(ev(Q,a)),norm(sub(scale(m,a),mu([0]+U)),Q)]
+        # With both dirty, one of the first/twice-strict Gaussian reads is paid.
+        fit=ap_paid_model(data)
+        regular=[]
+        for v,w,d in (([a],[0,1],2),([0,1],[a],5)):
+            for power in (1,2):
+                for t in gs:
+                    C,E,F=ap_paid_cut(data,fit,v,w,t,power,d,formal=True)
+                    assert C and all(len(R)<=d+1 for R in (E,F))
+                    regular.append(padded_syl(E,F,d,d))
+        late.append(tuple(prod_nonzero(xs,n)
+                          for xs,n in ((fourth_clean,2),(fifth_clean,2),(regular,20))))
+    assert len(late)==4
+    print("Width15 double+singleton dead fourth-last outside: fixed raw clock p2617")
+    print("56/280/168/320 exact early comparisons:",
+          tuple(prod_nonzero(xs,n) for xs,n in zip(ingress,(56,280,168,320))))
+    print("8/8/80 both-late clean4/clean5/regular products by diagonal:",late)
+
+
+def double_single_gaussian_endpoints():
+    place(1579,(403,772,790,808,1177))
+    cuts=[[],[],[],[],[]]
+    for arithmetic in (False,True):
+        count=0
+        for frame in early_frames(arithmetic,0):
+            count+=1
+            ga=frame[0]
+            assert ga and ga not in nodes and q(1-ga) not in nodes
+            w=q(inv(ga)-1)
+            u=q(w-1)
+            cuts[0].append(q(1+2*u-u*u))
+            cuts[1].extend(q(5*ga-1-x) for x in nodes)
+            u=q(half*inv(ga)-1)
+            H=q(-2+u+4*u*u-u**3)
+            cuts[2].append(q(H*(1+4*u-4*u*u)+4*u*u*(3*u-2)))
+            _,_,_,_,m,_,_,_,_=three_frame(frame,arithmetic)
+            cuts[3].append(ev(m,w))
+            # If alpha is fifth, all four predecessors were solved before its clean read.
+            n=0
+            for ga0,_,_,x4,_,x3,_,V,_,_,_ in fourth_frames(frame,arithmetic):
+                n+=1
+                assert ga0==ga and w not in x4
+                tap=solve(trans(V),[w-1,w*w*half-w,w**3*inv(3)-w*w,0])
+                cuts[4].append(q(dot(tap,x3)+w**3-w**4*inv(4)))
+            assert n==3
+        assert count==(16 if arithmetic else 20)
+    print("Width15 double/single: no outside physical first clock at p1579")
+    print("Clean alpha in slots 2, 3 STAR/AP, 4, 5 (36/180/36/36/108):",
+          tuple(prod_nonzero(a,n) for a,n in zip(cuts,(36,180,36,36,108))))
+
+
+if "--double-single-outsider-gaussian-endpoints" in argv[1:]:
+    double_single_gaussian_endpoints()
+elif "--double-single-outsider-dead-fourth" in argv[1:]:
+    double_single_outsider_dead_fourth()
+elif "--double-single-outsider-early-census" in argv[1:]:
     double_single_outsider_early_census()
 elif "--many-same-outsiders" in argv[1:]:
     many_same_outsiders()

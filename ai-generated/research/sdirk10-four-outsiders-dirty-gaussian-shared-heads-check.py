@@ -342,6 +342,119 @@ if "--both-dirty-gaussian-ends" in argv[2:]:
     two_dirty_gaussian_endpoints()
 
 
+def ap_head_polynomials(t,Z):
+    H0=-2+t+4*t*t-t**3
+    U0=2*Z-1-Z*Z/2
+    HU=expand(H0*U0+(3*t-2)*(Z-1)*(Z-1-t))
+    return H0,U0,HU
+
+
+def coefficient_poly(f,t,prime):
+    return Poly.from_dict({i:int(c.p)*pow(int(c.q),-1,prime)%prime
+                           for i,c in Poly(f,t,domain=QQ).terms()},
+                          t,modulus=prime)
+
+
+def ap_clean_fourth_fifth_units(prime,t,H0,Z,MH,cases,degree):
+    red=lambda f:coefficient_poly(f,t,prime)
+    results=[[],[]]
+    for v,fifth_roles in cases:
+        primary=red(MH.subs(Z,v))
+        assert primary.degree()==degree
+        O=primary.monic()
+
+        class Cell:
+            def __init__(self,f):
+                self.f=(f.f if isinstance(f,Cell) else
+                        f if isinstance(f,Poly) else red(f)).rem(O)
+
+            def __add__(self,b):
+                return Cell(self.f+Cell(b).f)
+
+            __radd__=__add__
+
+            def __neg__(self):
+                return Cell(-self.f)
+
+            def __sub__(self,b):
+                return self+-Cell(b)
+
+            def __rsub__(self,b):
+                return Cell(b)+-self
+
+            def __mul__(self,b):
+                return Cell(self.f*Cell(b).f)
+
+            __rmul__=__mul__
+
+            def __pow__(self,n):
+                return Cell(self.f**n)
+
+            def __truediv__(self,b):
+                den=Cell(b).f
+                assert den.gcd(O).degree()==0
+                return Cell(self.f*den.invert(O))
+
+            def __rtruediv__(self,b):
+                return Cell(b)/self
+
+        def ev0(fs,w):
+            out=Cell(0)
+            for c in reversed(fs):
+                out=out*w+c
+            return out
+
+        def mu0(fs,w):
+            w=Cell(w)
+            return sum(c*(w**(i+1)/(i+1)-w**i) for i,c in enumerate(fs))
+
+        def fit(xs,fs):
+            out=[Cell(0) for _ in range(3)]
+            for i,l in enumerate(xs):
+                a,b=[z for j,z in enumerate(xs) if i!=j]
+                d=fs[i]/((l-a)*(l-b))
+                out=[out[0]+d*a*b,out[1]-d*(a+b),out[2]+d]
+            return out
+
+        uu=Cell(t)
+        kk=1+2*uu-uu**2
+        HH=Cell(H0)
+        cc=(3*uu-2)/HH
+        y,z=1+uu,1+2*uu
+        g0,g1,g2=Cell(1)/2,kk/2,-kk*(4*uu**3-12*uu**2+3*uu+2)/(2*HH)
+        tap3=2*uu*cc
+        U=[-1+cc*y,2-cc*(1+y),-g0+cc]
+        old=(Cell(1),y,z)
+        gs=(g0,g1,g2)
+        pe=fit(old,[c/d for c,d in zip(
+            (Cell(3)/4,y-1+y**3-y**4/4,z-1-tap3+tap3*y**3+z**3-z**4/4),gs)])
+        pf=fit(old,[c/d for c,d in zip(
+            (g0,(y-1)*g0+y*g1,(z-1-tap3)*g0+tap3*y*g1+z*g2),gs)])
+        T=[-y*z,y*z+y+z,-1-y-z,Cell(1)]
+        Se=[-n for n in T[:3]]
+        Sf=[-U[2]*T[0],U[0]-U[2]*T[1],U[1]-U[2]*T[2]]
+        h=lambda w:1+(w-1)/kk
+        D=lambda w:2*(w+h(w))/3
+        B=lambda w:h(w)-1-U[1]-U[2]*D(w)
+        Ce=lambda w:Se[1]+Se[2]*D(w)-ev0(pe,w)
+        Cf=lambda w:Sf[1]+Sf[2]*D(w)+w-ev0(pf,w)
+        E0=lambda w:-mu0(T,w)
+        F0=lambda w:mu0(Sf,w)
+        v=Cell(v)
+        V=ev0(U,v)
+        iv=1/V
+        for w,is_dirty in fifth_roles:
+            w=Cell(w)
+            b=ev0(U,w) if is_dirty else Cell(0)
+            tap=(mu0(U,w)-B(w)*b)*iv
+            E=E0(w)+b*Ce(w)+tap*ev0(T,v)
+            F=F0(w)+b*Cf(w)+tap*(-v*V+U[2]*ev0(T,v))
+            C=E0(v)*F-F0(v)*E
+            assert C.f.gcd(O).degree()==0
+            results[is_dirty].append(q(O.resultant(C.f)))
+    return results
+
+
 def nonquadratic_gaussian_endpoints():
     # First true reverse clean read, with a mixed three-row head.
     place(1579,(403,772,790,808,1177))
@@ -360,9 +473,7 @@ def nonquadratic_gaussian_endpoints():
     place(211,(55,82,106,130,157))
     gi=A["inv"]
     t,Z=symbols("tau Z")
-    H0=-2+t+4*t*t-t**3
-    U0=2*Z-1-Z*Z/2
-    HU=expand(H0*U0+(3*t-2)*(Z-1)*(Z-1-t))
+    H0,U0,HU=ap_head_polynomials(t,Z)
     mu0=lambda f:integrate(f,Z)-f
     STAR=mu0(mu0(U0))
     M0=mu0(HU)
@@ -416,116 +527,19 @@ def quadratic_gaussian_endpoints():
     prime=2617
     place(prime,(41,1098,1309,1520,2577))
     t,Z=symbols("tau Z")
-    H0=-2+t+4*t*t-t**3
-    U0=2*Z-1-Z*Z/2
-    UH=expand(H0*U0+(3*t-2)*(Z-1)*(Z-1-t))
+    H0,U0,UH=ap_head_polynomials(t,Z)
     ST=integrate(U0,Z)-U0
     MH=integrate(UH,Z)-UH
 
-    def red(f):
-        return Poly.from_dict({i:q(c.p*inv(c.q)) for i,c in Poly(f,t,domain=QQ).terms()},
-                              t,modulus=prime)
-
     star=[]
-    results=[[],[]]
+    cases=[]
     for gamma in A["nodes"]:
         mesh=[q(c*inv(gamma)) for c in A["nodes"]]
         for v in mesh:
-            star.append(q(red(ST.subs(Z,v)).nth(0)))
-            cubic=red(MH.subs(Z,v))
-            assert cubic.degree()==3
-            O=cubic.monic()
-
-            class Cell:
-                def __init__(self,f):
-                    self.f=(f.f if isinstance(f,Cell) else
-                            f if isinstance(f,Poly) else red(f)).rem(O)
-
-                def __add__(self,b):
-                    return Cell(self.f+Cell(b).f)
-
-                __radd__=__add__
-
-                def __neg__(self):
-                    return Cell(-self.f)
-
-                def __sub__(self,b):
-                    return self+-Cell(b)
-
-                def __rsub__(self,b):
-                    return Cell(b)+-self
-
-                def __mul__(self,b):
-                    return Cell(self.f*Cell(b).f)
-
-                __rmul__=__mul__
-
-                def __pow__(self,n):
-                    return Cell(self.f**n)
-
-                def __truediv__(self,b):
-                    den=Cell(b).f
-                    assert den.gcd(O).degree()==0
-                    return Cell(self.f*den.invert(O))
-
-                def __rtruediv__(self,b):
-                    return Cell(b)/self
-
-            def ev0(fs,w):
-                out=Cell(0)
-                for c in reversed(fs):
-                    out=out*w+c
-                return out
-
-            def mu0(fs,w):
-                w=Cell(w)
-                return sum(c*(w**(i+1)/(i+1)-w**i) for i,c in enumerate(fs))
-
-            def fit(xs,fs):
-                out=[Cell(0) for _ in range(3)]
-                for i,l in enumerate(xs):
-                    a,b=[z for j,z in enumerate(xs) if i!=j]
-                    d=fs[i]/((l-a)*(l-b))
-                    out=[out[0]+d*a*b,out[1]-d*(a+b),out[2]+d]
-                return out
-
-            uu=Cell(t)
-            kk=1+2*uu-uu**2
-            HH=Cell(H0)
-            cc=(3*uu-2)/HH
-            y,z=1+uu,1+2*uu
-            g0,g1,g2=Cell(1)/2,kk/2,-kk*(4*uu**3-12*uu**2+3*uu+2)/(2*HH)
-            tap3=2*uu*cc
-            U=[-1+cc*y,2-cc*(1+y),-g0+cc]
-            old=(Cell(1),y,z)
-            gs=(g0,g1,g2)
-            pe=fit(old,[c/d for c,d in zip(
-                (Cell(3)/4,y-1+y**3-y**4/4,z-1-tap3+tap3*y**3+z**3-z**4/4),gs)])
-            pf=fit(old,[c/d for c,d in zip(
-                (g0,(y-1)*g0+y*g1,(z-1-tap3)*g0+tap3*y*g1+z*g2),gs)])
-            T=[-y*z,y*z+y+z,-1-y-z,Cell(1)]
-            Se=[-n for n in T[:3]]
-            Sf=[-U[2]*T[0],U[0]-U[2]*T[1],U[1]-U[2]*T[2]]
-            h=lambda w:1+(w-1)/kk
-            D=lambda w:2*(w+h(w))/3
-            B=lambda w:h(w)-1-U[1]-U[2]*D(w)
-            Ce=lambda w:Se[1]+Se[2]*D(w)-ev0(pe,w)
-            Cf=lambda w:Sf[1]+Sf[2]*D(w)+w-ev0(pf,w)
-            E0=lambda w:-mu0(T,w)
-            F0=lambda w:mu0(Sf,w)
-            V=ev0(U,v)
-            iv=1/V
-            for w in mesh:
-                for is_dirty in (0,1):
-                    if (not is_dirty and w==v) or (is_dirty and w==1):
-                        continue
-                    b=ev0(U,w) if is_dirty else Cell(0)
-                    tap=(mu0(U,w)-B(w)*b)*iv
-                    E=E0(w)+b*Ce(w)+tap*ev0(T,v)
-                    F=F0(w)+b*Cf(w)+tap*(-v*V+U[2]*ev0(T,v))
-                    C=E0(v)*F-F0(v)*E
-                    assert C.f.gcd(O).degree()==0
-                    results[is_dirty].append(q(O.resultant(C.f)))
+            star.append(q(coefficient_poly(ST.subs(Z,v),t,prime).nth(0)))
+            cases.append((v,[(w,j) for w in mesh for j in (0,1)
+                             if (j==0 and w!=v) or (j==1 and w!=1)]))
+    results=ap_clean_fourth_fifth_units(prime,t,H0,Z,MH,cases,3)
     p1,p2,p3=(A["prod_nonzero"](a,n) for a,n in ((star,25),(results[0],100),(results[1],100)))
     assert (p1,p2,p3)==(257,793,1537)
     print("Quadratic four-outsider chart, Gaussian diagonal")
@@ -535,3 +549,150 @@ def quadratic_gaussian_endpoints():
 
 if "--quadratic-gaussian-ends" in argv[2:]:
     quadratic_gaussian_endpoints()
+
+
+def outside_early_head_checks():
+    # The old outside full/full ratios leave only AP with the other outsider third.
+    t=symbols("tau")
+    K0=1+2*t-t*t
+    H0=-2+t+4*t*t-t**3
+    D0=4*t**3-12*t*t+3*t+2
+    pos=t**3-3*t*t+1
+    neg=2*t**5-10*t**4+11*t**3+6*t*t-3*t-2
+    assert expand(-K0*D0-H0-4*t*(t-2)*pos)==0
+    assert expand(-K0*D0+H0-2*neg)==0
+    # t=2 is the exact first-departure contradiction; the remaining roots split.
+    sums=[]
+    for prime,roots,nodes,F,n in (
+        (379,(31,111,240),(75,143,190,237,305),pos,60),
+        (19031,(328,1900,6551,11711,17577),(5315,6448,9516,12584,13717),neg,100),
+    ):
+        place(prime,nodes)
+        assert len(set(roots))==Poly(F,t).degree()
+        assert all(q(F.subs(t,d))==0 for d in roots)
+        reads=[]
+        for gap in roots:
+            gamma=inv(2*(1+gap))
+            assert gamma not in A["nodes"] and q(1-gamma) not in A["nodes"]
+            rows=A["fifth_rows"]((gamma,inv(2),q(1-gamma)),True)
+            assert len(rows)==4 and all(len(r)==5 for _,_,r in rows)
+            reads.extend(c for _,_,r in rows for c in r)
+        sums.append(A["prod_nonzero"](reads,n))
+    assert sums==[5,16930]
+
+    place(1579,(403,772,790,808,1177))
+    ev0=A["ev"]
+
+    def fourth(gamma,y,z,ap):
+        _,_,_,U,m,_,mesh,h,D=A["three_frame"]((gamma,y,z),ap)
+        assert all(q(ev0(m,s)) for s in mesh)
+        v=q((1-gamma)*inv(gamma))
+        return q(h(v)-1-U[1]-U[2]*D(v)),q(ev0(m,v))
+
+    cross=[[],[]]
+    for ap in (False,True):
+        for gamma,y,z in A["early_frames"](ap,0):
+            if not ap and y>z:
+                continue
+            B,m=fourth(gamma,y,z,ap)
+            _,_,g0,*_=A["three_frame"]((gamma,inv(2),q(1-gamma)),True)
+            cross[ap].append(q(4*g0[2]*m-B))
+    m0,m1=(A["prod_nonzero"](row,n) for row,n in zip(cross,(10,16)))
+    assert (m0,m1)==(585,400)
+
+    pair=[[],[]]
+    for a in A["nodes"]:
+        if a==inv(2):
+            continue
+        B,m=fourth(inv(4),a,q(1-a),False)
+        pair[0].append(q(2*m-B))
+        B,m=fourth(q(3*a-1),a,q(1-a),True)
+        pair[1].append(q(4*m*m-B*B))
+    x0,x1=(A["prod_nonzero"](row,4) for row in pair)
+    assert (x0,x1)==(562,1333)
+    print("Outside endpoints, actual early heads: full/full 60/100 fifth units",*sums)
+    print("Outside endpoints, mixed/full 10/16 and mixed/mixed 4/4 units",m0,m1,x0,x1)
+
+
+def nonquadratic_outside_endpoints():
+    place(1579,(403,772,790,808,1177))
+    rr=[[],[]]
+    for ap in (False,True):
+        for clock in A["early_frames"](ap,0):
+            if not ap and clock[1]>clock[2]:
+                continue
+            _,_,_,_,m,_,mesh,*_=A["three_frame"](clock,ap)
+            U=A["mu"](m)
+            rr[ap].extend(q(A["ev"](U,s)) for s in mesh)
+    r0,r1=(A["prod_nonzero"](r,n) for r,n in zip(rr,(50,80)))
+    assert (r0,r1)==(701,150)
+
+    prime=211
+    place(prime,(55,82,106,130,157))
+    t,Z=symbols("tau Z")
+    _,U0,HU=ap_head_polynomials(t,Z)
+    mu0=lambda f:integrate(f,Z)-f
+    S=mu0(mu0(U0))
+    M=mu0(HU)
+    R=mu0(M)
+    Q=mu0(Z*HU)
+    red=lambda f:coefficient_poly(f,t,prime)
+    out=[[],[],[]]
+    for d in A["nodes"]:
+        for c in A["nodes"]:
+            gamma=q((1+d)*inv(5))
+            s=q(c*inv(gamma))
+            out[0].append(q(red(S.subs(Z,s)).nth(0)))
+            gamma=q((2-d)*inv(3))
+            s=q(c*inv(gamma))
+            gap=q(inv(gamma)-2)
+            out[1].append(q(red(R.subs({Z:s,t:gap})).nth(0)))
+            if d==inv(2):
+                continue
+            s=2*c*(1+t)
+            V=2*d*(1+t)
+            P0=red(R.subs(Z,s))
+            P1=red(Q.subs(Z,s)-V*M.subs(Z,s))
+            assert (P0.degree(),P1.degree())==(7,7)
+            out[2].append(q(P0.resultant(P1)))
+    p0,p1,p2=(A["prod_nonzero"](r,n) for r,n in zip(out,(25,25,20)))
+    assert (p0,p1,p2)==(21,133,109)
+    print("Outside nonquadratic, mixed 50/80 units, full 25/25/20 units:",r0,r1,p0,p1,p2)
+
+
+def quadratic_outside_endpoints():
+    # The actual dirty fourth is handled by the already paid quarter-diagonal case,
+    # or by the exact one-sixth affine-coordinate contradiction.
+    prime=2617
+    place(prime,(41,1098,1309,1520,2577))
+    t,Z=symbols("tau Z")
+    H0,U0,HU=ap_head_polynomials(t,Z)
+    ST=integrate(U0,Z)-U0
+    MH=integrate(HU,Z)-HU
+    red=lambda f:coefficient_poly(f,t,prime)
+    out=[[],[]]
+    for d in A["nodes"]:
+        for c in A["nodes"]:
+            gamma=q((1+d)*inv(5))
+            v=q(c*inv(gamma))
+            out[0].append(q(red(ST.subs(Z,v)).nth(0)))
+            gamma=q((2-d)*inv(3))
+            v=q(c*inv(gamma))
+            gap=q(inv(gamma)-2)
+            out[1].append(q(red(MH.subs({Z:v,t:gap})).nth(0)))
+    p0,p1=(A["prod_nonzero"](r,25) for r in out)
+    assert (p0,p1)==(1941,1301)
+    mid=inv(2)
+    cases=[(2*c*(1+t),[(2*d*(1+t),j) for d in A["nodes"] for j in (0,1)
+                       if (j==0 and d!=c) or (j==1 and d!=mid)])
+           for c in A["nodes"]]
+    ans=ap_clean_fourth_fifth_units(prime,t,H0,Z,MH,cases,6)
+    p2,p3=(A["prod_nonzero"](r,20) for r in ans)
+    assert (p2,p3)==(423,1325)
+    print("Outside quadratic, clean fourth 25/25 and fifth 20/20 units:",p0,p1,p2,p3)
+
+
+if "--outside-dirty-four-outsiders" in argv[2:]:
+    outside_early_head_checks()
+    nonquadratic_outside_endpoints()
+    quadratic_outside_endpoints()

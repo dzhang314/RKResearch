@@ -368,3 +368,116 @@ python -B sdirk10-five-gauss-width15.py --ap-both-late-clean-clean
 ```
 
 The first two checks share homogeneous evaluation in a quotient polynomial algebra. At the split prime 10079, the first returns the four graph/read product pairs (6289,1747), (1512,353), (315,4417), (3541,6708); the second returns the products (514,807,6527,8241,9991), (8920,643,7017,8607,2706), (1834,7752,4605,5032,6388), (2393,5869,1892,2713,8461). The last two modes verify precisely the existing scalar tests used by the proof-only reductions. All 31 predecessor modes preserve stdout, stderr and exit status. This is written mathematics with exact arithmetic checks, not a full Lean proof.
+
+## If all three outsiders are early, both outside abscissae occur by stage three
+
+In the same five-pool, 2+1 case, assume all three outside stages are among physical rows 1–5. Then both outside numerical abscissae must occur among the first three. The first physical stage is Gaussian, and the first three actual abscissae are distinct. If only one outside label occurs in the first three, then rows four and five are also outside. If the early label is the singleton, those two rows must be the double, excluded below. If the early label is the double, its second occurrence cannot be row four by the [existing repeated-fourth test](SDIRK10-FIVE-GAUSS-CLEAN-SAME-OUTSIDER.md): the actual common fourth equation fixes the same defect, and the literal tap solve duplicates the earlier row. The other order is the second case below. The result does not exclude openings with both outside labels in the first three.
+
+### Early singleton followed by a same-clock double in rows four and five
+
+**Result.** Consider real strict width-fifteen SDIRK of ordinary rooted order at least ten with exactly five nonzero pooled Gaussian abscissae and exactly three physical outsiders, at a double clock \(\alpha\) and the singleton \(\beta\). The literal placement with \(\beta\) in row 2 or 3 and the two copies of \(\alpha\) in rows 4,5 is impossible. This includes STAR and AP, and all actual fourth and fifth defects. It does not exclude other three-early patterns (in particular \(\beta\) at 4 or 5), or change the unrestricted interval 15–17.
+
+Normalize as \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ M=XL-LX-L^2,\ \mu=J-I\). Use the true saturated rooted flags \(E_j,F_j\) and the existing terminal and clean-pair results. Because all outsiders are early, the authentic last five are Gaussian, the Gaussian endpoint \(\gamma\) is noncentral by the true centered terminal triple, and the paid \(qG=0,KG=0\) terminal pairing gives at least nine clean Gaussian sites. These implications use the actual terminal rows. The forward first-three bank is the existing one-outside STAR/AP atlas (its only outside is \(\beta\)); in particular its three defects are nonzero and the usual first-three normalization and polynomial identities are paid. There are 32 STAR and 24 AP ordered roles after selecting the noncentral Gaussian diagonal and one of slots 2,3.
+
+#### One necessary clock factor for both clean and dirty fourth
+
+Use the shared first-three quadratic defect fit \(U\), the monic clock cubic \(T\), and \(m=\mu U,\ B,\eta\) with \(m-BU=\eta T\). Write \(v=x_4=x_5\) for the common normalized \(\alpha\), and \(c=g_4,a=g_5\) for its two actual defects. This \(v\) is different from all three previous values (including \(\beta/\gamma\)), so \(T(v)\ne0\). The true fourth \(B(v)c=m(v)\) earns \(B(v)\ne0,\ \Delta=c-U(v)=\eta T(v)/B(v)\ne0\). Hence the actual four-tap matrix \(V=(1,x,x^2,g)\) is invertible, and \(a=c\) would duplicate the padded strict fourth row by the same four true targets. Thus \(a-c\ne0\).
+
+Use the existing same-clock formulas with \(e=Lx^3-x^4/4,\ f_{\rm d}=L(Xg)\), \(S_e=X^3-T,\ S_f=XU-U_2T\), fourth pure baselines \(e_0=-\mu T,\ f_0=\mu S_f\), and \(P_e,P_f\) interpolating \(e_i/g_i,f_{{\rm d},i}/g_i\) on the first three. Write \(A_c=(S_e)_1+D_1(S_e)_2,\ B_c=X+(S_f)_1+D_1(S_f)_2\), with \(D_1\) the true cubic-defect coefficient. The real same-clock row differences, divided by \(a-c\), give
+\[
+ T_e=A_c+B^2/\eta-P_e,\qquad T_f=B_c+XB+U_2B^2/\eta-P_f .
+\]
+The exact normalized degree-four fits \(e_2,f_2\) have numerator identities
+\[
+ \eta T e_2=B e_0+m(A_c-P_e),\qquad
+ \eta T f_2=B f_0+m(B_c-P_f).
+\]
+These are the established same-clock moment formulas, with the \(\beta\)-frame in place of the centered frame. The first-four moment solve is the same, including the actual diagonal difference \(v(a-c)\) in \(f_{\rm d}\).
+
+If \(c\ne0\), \(F_4=GE_2\) gives \(cT_e=e_2(a+c-U),\ cT_f=f_2(a+c-U)\) at \(v\). Hence \(C=f_2T_e-e_2T_f\) vanishes at \(v\), and
+\[
+                    mT_e-\eta e_2T=B e_2 a
+\]
+at the same literal clock. If \(c=0\), the two true grade-four discrepancies \(e-gP_e,\ f_{\rm d}-gP_f\) belong to the one-dimensional first-three kernel of \(F_4=ME_2\) (the known first-three Vandermonde earns rank three). Their row-four reads are \(e_0(v),f_0(v)\), and their row-five minus row-four differences are \((a-c)T_e(v),(a-c)T_f(v)\). Thus \(e_0T_f-f_0T_e=0\) at \(v\). Since \(m(v)=0\), the exact numerator identities give \(e_0(v)=\eta T(v)e_2(v)/B(v)\) and its \(f_{\rm d}\) counterpart. Therefore **the same \(C(v)=0\)** holds in the clean fourth case; no inversion of \(c\), \(a\), or \(e_2\) is made.
+
+Substituting these numerator identities gives
+\[
+ \eta T C
+ = B\big[f_0 T_e-e_0 T_f + m((B/\eta)T_f-(X+U_2 B/\eta)T_e)\big].
+\]
+Here \(B\) is nonzero at each of the actual first-three labels by the old frame guards, so it is coprime to \(T\). Thus \(B\) divides \(C\) before reduction and the actual outsider must be a zero of \(C/B\). This division does not discard a physical \(B(v)=0\), which was already impossible.
+
+#### STAR is algebraic, AP uses the same exact quadratic as before
+
+In STAR the normalized first-three clocks are \(1,y,4-y\) with true third mutual tap zero, and \(k=\kappa(y-1)\ne0\), \(\kappa(t)=1+2t-t^2\). The unshifted defect interpolation is \(U=(-X^2+4X-2)/2\), and \(T=(X-1)(X^2-4X+k+2)\). At all three readings the literal predecessor formula gives \(e_i=(x_i-1)+x_i^3-x_i^4/4\) and \(f_{{\rm d},i}=(x_i-1)/2+x_i U(x_i)\). Using the values of \(U\) (one half at 1 and \(k/2\) at the other two) gives
+\[
+ P_e=\frac{(k+4)X^2-4X+2k}{2k},\quad P_f=\frac{(k+1)X-1}{k},\quad
+ B=\frac{(k+4)X-(5k+4)}{3k},\quad \eta=\frac{2}{3k}.
+\]
+Substitution in the exact numerator identities yields \(e_2=-(2k-1)/2,\ f_2=k/2\). Equivalently these computations use \(U^{-1}\equiv 2+2/k-4U/k\) modulo \(T\), so they do not assume \(y\) or \(4-y\) separately generic. Expanding \(8(f_2T_e-e_2T_f)\) now gives \((X-1)[(k+4)X-(5k+4)]\), i.e.
+\[
+                         C/B=\tfrac38 k(X-1).
+\]
+The root \(1\) is the first Gaussian label, not the outsider \(v\). This rules out every possible fourth/fifth defect in STAR with no new residue scan.
+
+For AP, the exact leading-degree identity of the shared repeated-clock proof uses only \(1,1+u,1+2u\), the actual tap \(2u(3u-2)/H(u)\) and the unit \(g_3,\kappa,H\). That rational polynomial identity is valid for all such progressions before reduction (its cleared degree-eight numerator is zero identically), not just for the centered Gaussian progression. Hence \(\deg C\le3\); the 24 AP \(\beta\)-frames with noncentral \(\gamma\) have affine unit-leading \(B\) and full monic-normalized quadratic \(Q=C/B\) at split \(1579\). The exact multiplication norm of \(m\) modulo \(Q\) excludes the clean fourth, and the norm of \(mT_e-\eta e_2T\) excludes a clean fifth by the true actual equation. They make all first-five defects nonzero. There are no lost-degree fibers or scale inversions at an unobserved actual stage value.
+
+The actual grade-three \(f=(X-vI)(U(X)\mathbf1-g)\) is zero through the first five; its scalar model is \(p_3=(X-v)U\). The four distinct prefix clocks and the unequal actual fifth defect at the repeated clock give evaluation rank five in \(E_3\) (pure cubics separate the four labels and \(g\) separates the repeat). Thus this is a genuine nonzero kernel column. Since all outsiders are early, the terminal-five clean-pair theorem applies with its nine clean Gaussian sites. It gives \(\dim GE_3\le5\); the five dirty evaluations give equality and identify the first-five kernel with \(\ker(G|_{E_3})\). Hence \(f\) vanishes on every dirty row, not just on the first five. At the first clean Gaussian after these five there are no preceding nonzero reads of \(f\): every outsider was early and every earlier Gaussian is dirty. The true strict \(Nf\) is zero there; \(F_4=GE_2\) makes its actual model discrepancy zero as well, forcing \((\mu p_3)(s)=0\). The 120 Gaussian first-norm comparisons in the same 24 quadratic algebras exclude it. No second-stage or hidden later-tap condition is imposed.
+
+### Early doubled outsider repeated at fifth, with singleton fourth
+
+**Result.** In real strict fifteen-stage ordinary order-ten SDIRK with exactly five nonzero pooled Gaussian abscissae and three physical outsiders at two numerical labels, the following literal placement is impossible: a copy of the doubled clock \(\alpha\) at row 2 or 3, the singleton \(\beta\) at row 4, and the other \(\alpha\) at row 5. This includes STAR/AP and all actual fourth/fifth defect patterns. It does not exclude an opening with **both** outsiders in the first three, or alter the unrestricted interval 15–17.
+
+Normalize \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ M=XL-LX-L^2,\ \mu=J-I\). Use the established genuine width-fifteen flags, the five-pool \(2+1\) results \(qG=0,\ KG=0\) and the active terminal-four theorem. All outside occurrences are in the first five, so the literal last five are Gaussian. In particular \(\gamma\) is Gaussian and noncentral by the actual centered reverse first-three triple. The actual first-three forward clocks contain only one outside clock, the first \(\alpha\), with the other two Gaussian. The paid STAR or AP equations make this one of the known finite one-outside frames after their exact denominator guards. For noncentral \(\gamma\), the atlas has 16 STAR and 12 AP frames at each of slots 2,3. Their first three true \(g\)'s, and the corresponding \(\kappa\) and AP \(H\) guards, are nonzero.
+
+#### One repeated-fifth polynomial for either fourth defect
+
+Use the old first-three defect interpolation \(U\), clock cubic \(T\), and \(m=\mu U,\ B,\eta\) with \(m-BU=\eta T\). Put \(v=x_4=\beta/\gamma,\ w=x_5=\alpha/\gamma\). We have \(T(w)=0\) **literally** because the fifth repeats an actual first-three label, while \(T(v)\ne0\) and \(v\ne w\). The fourth comparison \(B(v)c=m(v)\) for \(c=g_4\) gives \(B(v)\ne0,\ \Delta=c-U(v)=\eta T(v)/B(v)\ne0\). Hence \(V=(1,x,x^2,g)\) is invertible on the first four, also when \(c=0\). Set \(a=g_5,\ \delta=a-U(w)\). If \(\delta=0\) the fifth repeats the earlier actual clock and defect; the true four strict moment targets through \(V\) would give the identical padded strict row. So \(\delta\ne0\).
+
+Let \(e=Lx^3-x^4/4,\ f_{\rm d}=L(Xg)\), \(P_e,P_f\) their old quadratic first-three fits after division by the three nonzero defects, and \(e_0=-\mu T,\ f_0=\mu(XU-U_2T)\). Use the genuine first-three \(C_e,C_f\) and \(e_2,f_2\) fits of the existing paid model, so the exact numerator identities are
+\[
+ \eta T e_2=B e_0+m C_e,\qquad
+ \eta T f_2=B f_0+m C_f .
+\]
+In particular \(e_2,f_2\) have true degree at most two (degree-at-most-five numerators divided by the whole monic cubic), not just residue degree. Define
+\[
+ b_v=B(v)/\eta,\qquad d_v=v+U_2b_v,\qquad
+ E(v)=C_e(w)+b_v B(w),\quad F(v)=C_f(w)+d_v B(w).
+\]
+The actual residuals \(e-gP_e(X)\mathbf1,\ f_{\rm d}-gP_f(X)\mathbf1\) have fifth reads \(\delta E(v),\delta F(v)\). To see the two clock corrections directly, the old fifth comparison against the first-three \(U\) has strict fourth-tap contribution \(\lambda=N_{54}\Delta=B(w)a-m(w)=B(w)\delta\). In the true interpolation of \(X^3\), the remainder \(T\) then gives the tap correction \(\lambda T(v)/\Delta=b_v\lambda\); for \(Xg\) the two remainders give \((v+U_2 b_v)\lambda\). The remaining pure terms plus \(U(w)C_e(w),U(w)C_f(w)\) vanish at the old clock since the corresponding exact quotients are multiples of \(T(w)\). This is the old repeated-fifth identity, retaining the genuine diagonal terms and not fitting a stage after row five.
+
+If \(c\ne0\), \(F_4=GE_2\) gives the same residuals at stage five as \(a\delta e_2(v)/c,\ a\delta f_2(v)/c\); hence \(cE=a e_2,\ cF=a f_2\) and the necessary equation is
+\[
+                         P(v)= f_2(v)E(v)-e_2(v)F(v)=0 .
+\]
+If \(c=0\), the two true residuals lie in the same one-dimensional \(F_4=ME_2\) kernel on the first three actual reads (the first-three \(M\) block and pure Vandermonde give rank three). Their fourth reads are \(e_0(v),f_0(v)\); with the fifth reads just obtained and \(\delta\ne0\) the same determinant gives \(e_0F-f_0E=0\). At \(m(v)=0\), the exact numerator identities make \(e_0,f_0\) proportional to \(e_2,f_2\) by the same nonzero factor \(\eta T(v)/B(v)\). This gives exactly the **same** necessary \(P(v)=0\) without dividing by \(c\), \(a\), or a residual. The declared degree cap of \(P\) is three.
+
+#### Clean fourth, clean fifth, then a simple first paid row
+
+If \(c=0\) the two requirements \(P(v)=m(v)=0\) are excluded by the 56 norms modulo full cubic \(m\). If \(c\ne0\) and \(a=0\), the first four are dirty and \(F_4=GE_2\). The genuine grade-two \(g-U(X)\mathbf1\) has its first three reads zero, so its double strict primitive vanishes through the fifth. Subtracting its true model makes the grade-four discrepancy vanish at the clean fifth and pays \((\mu m)(w)=0\). The 56 actual old-label scalar evaluations exclude it.
+
+It remains that the first five are dirty. The four distinct prefix clocks and the unequal defects at the repeat give rank five of the actual \(E_3\) evaluations. Put \(b_v=B(v)/\eta\) as above and form the true column
+\[
+ f=(w-v)T(X)\mathbf1+b_v(X-wI)(g-U(X)\mathbf1),
+       \qquad p=(w-v)T-b_v(X-w)U .
+\]
+It is zero through row five: at the first three from their fits, at the fourth from \(b_v\Delta=T(v)\), and at the fifth from the literal old clock. Its scalar model is nonzero (at either of the other first-three labels \(x_i\ne w\), its value is \(-b_v(x_i-w)U(x_i)\ne0\)). Thus it is a genuine first-five kernel column. The last-five clean-pair split, paid by the Gaussian terminal block and at least nine clean Gauss sites, gives \(\dim GE_3\le5\). The five dirty rows now force equality and identify the first-five kernel with \(\ker(G|_{E_3})\). Hence \(f\) vanishes at every dirty site. All outsiders were early, and at the first clean Gaussian site \(s\) all earlier reads of \(f\) vanish. The true first strict read and its discrepancy in \(F_4=GE_2\) pay \(\mu p(s)=0\).
+
+Writing \(H=(\mu T)(s),R_0=(\mu U)(s),R_1=(\mu(XU))(s)\), that last constraint is the actual affine-in-\(v\) equation
+\[
+        D(v)=(w-v)H+b_v(w R_0-R_1)=0.
+\]
+Together with \(P(v)=0\) it is ruled out by the 280 already-shaped repeated-fifth padded \((1,3)\) determinants. No leading-degree claim beyond the characteristic-zero caps is required; these padded determinants retain every finite common root even when one leading coefficient specializes away. There is no need to solve for \(v\) when the affine slope vanishes. All reductions are of exact known first-three coefficients at one simple split place, not of a hypothetical \(v\) or actual stage defect.
+
+In the sibling pattern with the same early \(\alpha\) repeated at row 4 and \(\beta\) fifth, the old literal repeated-fourth gate \(B(\alpha/\gamma)\ne0\) fixes the same defect and gives an actual duplicate before row five. Together with the separately checked \(\beta\)-early double 4/5 result, this leaves only openings with both outside labels in the first three when all three outside sites lie among the first five. No claim is made about that remaining repeat pattern.
+
+### Exact reproduction
+
+These checks factor the existing repeated-clock quadratic and repeated-fifth polynomial into shared helpers rather than repeating them.
+
+```sh
+python -B sdirk10-five-gauss-width15.py --double-single-outsider-beta-early-alpha-repeat
+python -B sdirk10-five-gauss-width15.py --double-single-outsider-alpha-early-repeat-fifth
+```
+
+At the split prime 1579 the respective check counts are 24/24/120 and 56/56/280, with products (174,415,85) and (370,143,1534). All 33 earlier modes preserve stdout, stderr and exit status. These are exact scalar checks for the written proof, not a Lean certificate.

@@ -551,6 +551,44 @@ def slot45_degree_identity():
         B0=3*H-W*(k+1)
         assert B0*D-W*P0+(3*H*k+B0)*(3*u-2)==0
 
+def slot45_repeat_graph(data):
+    _,U,m,_,_,_,B,T,eta,pe,pf,_,_,_,_,_=data
+    Ac,Bc,e,f=fourth_residue_data(data)
+    D=scale(mul(B,B),inv(eta))
+    Te=sub(add(Ac,D),pe)
+    Tf=sub(add(add(Bc,mul([0,1],B)),scale(D,U[2])),pf)
+    C=sub(mul(f,Te),mul(e,Tf))
+    assert len(C)<=4 and len(B)==2
+    Q,rem=divrem(C,B)
+    assert not rem and len(Q)==3 and Q[-1]
+    Q=scale(Q,inv(Q[-1]))
+    an=sub(mul(m,Te),mul(e,scale(T,eta)))
+    return Q,an,e,Te,Tf
+
+
+def double_single_beta_early_alpha_repeat():
+    slot45_degree_identity()
+    place(1579,(403,772,790,808,1177))
+    cuts=[[],[],[]]
+    for slot in (1,2):
+        count=0
+        for frame in early_frames(True,slot):
+            if frame[0]==half:
+                continue
+            count+=1
+            data=forward_model(frame,True)
+            _,U,m,gs,*_=data
+            Q,an,_,_,_=slot45_repeat_graph(data)
+            R=mu([0]+U)
+            cuts[0].append(norm(m,Q))
+            cuts[1].append(norm(an,Q))
+            cuts[2].extend(norm([ev(R,t),q(-ev(m,t))],Q) for t in gs)
+        assert count==12
+    print("Width15 double/single beta old third bank, alpha repeated rows 4/5: p1579")
+    print("24 clean-fourth, 24 clean-fifth and 120 first strict norms:",
+          tuple(prod_nonzero(z,n) for z,n in zip(cuts,(24,24,120))))
+
+
 def slot45_same_outsider(on_graph=None):
     slot45_degree_identity()
     place(2617,(41,1098,1309,1520,2577))
@@ -560,17 +598,8 @@ def slot45_same_outsider(on_graph=None):
             continue
         data=late_model(ga)
         x,U,m,gauss,_,_,B,T,eta,pe,pf,_,_,e4,f4,_=data
-        Ac,Bc,e,f=fourth_residue_data(data)
-        D=scale(mul(B,B),inv(eta))
-        Te=sub(add(Ac,D),pe)
-        Tf=sub(add(add(Bc,mul([0,1],B)),scale(D,U[2])),pf)
+        Q,an,e,Te,Tf=slot45_repeat_graph(data)
         exc=norm(sub(mul(e4,Tf),mul(f4,Te)),m)
-        C=sub(mul(f,Te),mul(e,Tf))
-        assert len(C)<=4 and len(B)==2
-        Q,rem=divrem(C,B)
-        assert not rem and len(Q)==3 and Q[-1]
-        Q=scale(Q,inv(Q[-1]))
-        an=sub(mul(m,Te),mul(e,scale(T,eta)))
         mesh=[q(c*ga**j) for j,c in enumerate(P)]
         guards=[m,B,e,an,T,mesh,[Q[1],q(2*Q[2])]]
         # The true null model is (X-v)U(X); no fifth graph division is used.
@@ -853,6 +882,17 @@ def ap_paid_model(data):
     assert not re and not rf and len(ze)<=2 and len(zf)<=2
     return ce,cf,ze,zf,e,f
 
+def ap_repeat_paid_fifth_poly(data,fit,v,w):
+    _,U,_,_,_,_,B,_,eta,*_=data
+    ce,cf,_,_,e,f=fit
+    alpha=scale(compose(B,v),inv(eta))
+    beta=add(v,scale(alpha,U[2]))
+    bw=q(ev(B,w))
+    E=add([q(ev(ce,w))],scale(alpha,bw))
+    F=add([q(ev(cf,w))],scale(beta,bw))
+    return sub(mul(f,E),mul(e,F))
+
+
 def ap_paid_cut(data,fit,v,w,t,power,degree,*,formal=False):
     _,U,m,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
     ce,cf,ze,zf,e,f=fit
@@ -869,9 +909,7 @@ def ap_paid_cut(data,fit,v,w,t,power,degree,*,formal=False):
     D=add(scale(diff,h),mul(alpha,sub(scale(w,u0),[u1])))
     if not formal and len(w)==1 and not q(ev(T,w[0])):
         # Repeated old fifth clock: the real fifth defect differs from U(w).
-        E=add([q(ev(ce,w[0]))],scale(alpha,q(ev(B,w[0]))))
-        F=add([q(ev(cf,w[0]))],scale(beta,q(ev(B,w[0]))))
-        return 1,padded_syl(D,sub(mul(f,E),mul(e,F)),1,3)
+        return 1,padded_syl(D,ap_repeat_paid_fifth_poly(data,fit,v,w[0]),1,3)
 
     C=q(eta*h+B[0]*u0+(B+[0])[1]*u1)
     S=sub(mul(compose(U,w),D),mul(compose(T,w),R))
@@ -995,6 +1033,34 @@ def gcd_poly(a,b):
         _,r=divrem(a,b)
         a,b=b,r
     return a
+
+def double_single_alpha_early_repeat_fifth():
+    place(1579,(403,772,790,808,1177))
+    cuts=[[],[],[]]
+    for arithmetic in (False,True):
+        for slot in (1,2):
+            count=0
+            for frame in early_frames(arithmetic,slot):
+                ga=frame[0]
+                if ga==half:
+                    continue
+                count+=1
+                data=forward_model(frame,arithmetic)
+                _,_,m,gs,_,_,_,T,*_=data
+                w=q(frame[slot]*inv(ga))
+                assert q(ev(T,w))==0 and len(m)==4 and m[-1]
+                fit=ap_paid_model(data)
+                P=ap_repeat_paid_fifth_poly(data,fit,[0,1],w)
+                cuts[0].append(norm(P,m))
+                cuts[1].append(q(ev(mu(m),w)))
+                for t in gs:
+                    _,cut=ap_paid_cut(data,fit,[0,1],[w],t,1,1)
+                    cuts[2].append(cut)
+            assert count==(12 if arithmetic else 16)
+    print("Width15 double/single alpha early and repeated fifth, beta fourth: p1579")
+    print("56 clean fourth, 56 clean fifth, and 280 first strict padded cuts:",
+          tuple(prod_nonzero(a,n) for a,n in zip(cuts,(56,56,280))))
+
 
 def ap_both_late_regular():
     place(10079,(613,2326,5040,7754,9467))
@@ -2333,12 +2399,16 @@ elif "--star-two-early-outsiders" in argv[1:]:
     star_two_early_outsiders()
 elif "--twice-strict-clean-window" in argv[1:]:
     twice_strict_clean_window()
+elif "--double-single-outsider-beta-early-alpha-repeat" in argv[1:]:
+    double_single_beta_early_alpha_repeat()
 elif "--clean-same-outsider" in argv[1:]:
     clean_same_outsider()
 elif "--common-reflected-outsider" in argv[1:]:
     common_reflected_outsider()
 elif "--unique-outsider" in argv[1:]:
     unique_outsider()
+elif "--double-single-outsider-alpha-early-repeat-fifth" in argv[1:]:
+    double_single_alpha_early_repeat_fifth()
 elif "--late-outsider-guards" in argv[1:]:
     late_outsider_guards()
 elif "--early-outsider" in argv[1:]:

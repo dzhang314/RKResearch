@@ -2121,7 +2121,82 @@ def double_single_gaussian_endpoints():
           tuple(prod_nonzero(a,n) for a,n in zip(cuts,(36,180,36,36,108))))
 
 
-if "--double-single-outsider-gaussian-endpoints" in argv[1:]:
+
+def double_single_outsider_both_late_all_dirty():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        _,U,m,gs,_,_,B,_,eta,*_=data
+        _,_,Ze,Zf,_,_=ap_paid_model(data)
+        assert len(Ze)<=2 and len(Zf)<=2
+        R1=mu([0]+U)
+        units,checks=[],[]
+        for s in gs:
+            r0=q(ev(m,s))
+            assert r0
+            v=q(ev(R1,s)*inv(r0))
+            b=q(ev(B,v))
+            units.append(r0)
+            checks.append(padded_syl(sub(Ze,[b]),
+                                     sub(Zf,[q(eta*v+U[2]*b)]),1,1))
+        receipt.append((prod_nonzero(units,5),prod_nonzero(checks,5)))
+    assert len(receipt)==4
+    print("Width15 double+singleton both late all dirty: paid r=0 at p10079")
+    print("20 first-probe units and 20 affine determinants by diagonal:",receipt)
+
+
+def double_single_active_alpha_terminal_triple():
+    place(1579,(403,772,790,808,1177))
+    frames={ga:[] for ga in nodes}
+    for arithmetic in (False,True):
+        for slot in (1,2):
+            frames0=list(early_frames(arithmetic,slot))
+            assert len(frames0)==(16 if arithmetic else 20)
+            for frame in frames0:
+                frames[frame[0]].append((arithmetic,slot,frame))
+    cuts=[[],[],[],[],[]]
+    for ga,roles in frames.items():
+        one_early=[]
+        for arithmetic,_,frame in roles:
+            _,_,_,_,m,_,_,_,_=three_frame(frame,arithmetic)
+            one_early.append((m,mu(m)))
+        both_late=None
+        if ga!=half:
+            _,U,m,_,_,_,_,_,_,_,_,_,_,_,_,_=late_model(ga)
+            assert len(m)==4 and m[-1]
+            both_late=m,mu(m),mu([0]+U)
+        for _,slot,frame in roles:
+            # Both physical windows have the same candidate set, not necessarily the same frame.
+            assert q(1-frame[slot]) not in nodes
+            w=q((1-frame[slot])*inv(ga))
+            s=q(w-1)
+            cuts[0].append(q(1+2*s-s*s))
+            u=q(s*half)
+            H=q(-2+u+4*u*u-u**3)
+            cuts[1].append(q(H*(1+4*u-4*u*u)+4*u*u*(3*u-2)))
+            for m,Q in one_early:
+                cuts[2].append(ev(m,w))
+                cuts[3].append(ev(Q,w))
+            if both_late is not None:
+                m,Q,R=both_late
+                mw,qw,rw=ev(m,w),ev(Q,w),ev(R,w)
+                cuts[2].append(mw)
+                cuts[3].append(qw)
+                cuts[4].append(norm(sub(mul(Q,[rw,q(-mw)]),scale(R,qw)),m))
+    print("Width15 double/single: no active alpha at row 13 or 14, p1579")
+    print("Slot2/3 STAR, 3 AP, 4 clean, 5 clean with dirty/clean fourth",
+          "(72/72/1096/1096/56):",
+          tuple(prod_nonzero(a,n) for a,n in zip(cuts,(72,72,1096,1096,56))))
+
+
+if "--double-single-outsider-active-alpha-13-14" in argv[1:]:
+    double_single_active_alpha_terminal_triple()
+elif "--double-single-outsider-both-late-all-dirty" in argv[1:]:
+    double_single_outsider_both_late_all_dirty()
+elif "--double-single-outsider-gaussian-endpoints" in argv[1:]:
     double_single_gaussian_endpoints()
 elif "--double-single-outsider-dead-fourth" in argv[1:]:
     double_single_outsider_dead_fourth()

@@ -565,12 +565,14 @@ The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS
 
 A rank-one change can preserve every rooted order condition while making a direction invisible to the output. This gives a support restriction whenever the order and width force the backward word span to be full.
 
-**Theorem.** Let \(A,\mathbf b\) have order at least \(p\) over a field in which \(p!\ne0\). Let \(E_j\) be the span of its original Butcher weight vectors of stage grade at most \(j\), with stage grade \(|t|-1\). Suppose \(1\le j\le p-1\), \(0\ne\mathbf v\in E_j\), \(C\mathbf v=\lambda\mathbf v\), \(\mathbf b^\top\mathbf v=0\), and a row \(\boldsymbol r^\top\) annihilates \(E_{j-1}\) with \(\boldsymbol r^\top\mathbf v=1\). For any scalar \(a\), define
+**Theorem.** Let \(A,\mathbf b\) have order at least \(p\) over a commutative ring. The order conditions make \(p!\) a unit. Let \(E_j\) be the span of its original Butcher weight vectors of stage grade at most \(j\), with stage grade \(|t|-1\). Suppose \(1\le j\le p-1\), \(0\ne\mathbf v\in E_j\), \(C\mathbf v=\lambda\mathbf v\), \(\mathbf b^\top\mathbf v=0\), and a row \(\boldsymbol r^\top\) annihilates \(E_{j-1}\) with \(\boldsymbol r^\top\mathbf v=1\). For any scalar \(a\), define
 \begin{equation}
  \mathbf d\coloneqq(A-aI)\mathbf v,\qquad
  A'\coloneqq A-\mathbf d\boldsymbol r^\top .
 \end{equation}
 Then \(A'\) has the same clocks, and \(A',\mathbf b\) still has order at least \(p\). Moreover \(A'\mathbf v=a\mathbf v\). If the correction is lower triangular, it preserves lower triangularity; if it is strictly lower triangular, it also preserves the original diagonal.
+
+The [nonreduced audit](lean/AuditRootedCausalRefundNonreduced.lean) checks a nonzero RK4 edit over \(\mathbb Z/25\mathbb Z\). The causal prefix consequence below still assumes a field.
 
 **Proof.** First show that the original output annihilates every one-hole context on \(\mathbf d\) whose additional cost is at most \(p-j-2\). A context is built by applying \(A\) or multiplying entrywise by original Butcher weight vectors; the cost counts one per application of \(A\) and adds the stage grades of the side vectors. Choose any representation of \(\mathbf v\) by trees through grade \(j\), and let \(P\) be its scalar model. Transpose the scalar operations in a context \(\mathcal T\) of cost \(k\) against the test polynomial \(1\): multiplication transposes unchanged and the lower primitive transposes to \(q\mapsto\int_x^1 q(t)\,dt\). This gives a polynomial \(Q\) of degree at most \(k\), with
 \[
@@ -579,7 +581,7 @@ Then \(A'\) has the same clocks, and \(A',\mathbf b\) still has order at least \
  = \mathbf b^\top Q(C)\mathbf v
  \qquad (j+k\le p-1).
 \]
-The first equality uses order on the filled context; the second uses order on the products with the bushy-tree weight vectors. Both use the same linear combination of original trees, so no uniqueness of the scalar model is needed. The transpose identities are monomial identities with denominators at most \(p\) in the stated grade range. Inserting \(\mathbf d\) instead of \(\mathbf v\) adds one inner advance in the first summand and subtracts \(a\) times the old context. The corresponding polynomial still evaluates to zero on \(\mathbf v\) after weighting, since \(C\mathbf v=\lambda\mathbf v\) and \(\mathbf b^\top\mathbf v=0\).
+The first equality uses order on the filled context; the second uses order on the products with the bushy-tree weight vectors. Both use the same linear combination of original trees, so no uniqueness of the scalar model is needed. The transpose identities are monomial identities with denominators at most \(p\) in the stated grade range. These are units by the original order; the native proof clears them before cancellation. Inserting \(\mathbf d\) instead of \(\mathbf v\) adds one inner advance in the first summand and subtracts \(a\) times the old context. The corresponding polynomial still evaluates to zero on \(\mathbf v\) after weighting, since \(C\mathbf v=\lambda\mathbf v\) and \(\mathbf b^\top\mathbf v=0\).
 
 Next show that every change in a weight vector of grade \(g\) is a linear combination of these contexts on \(\mathbf d\), with cost at most \(g-j-1\). First, by induction the edited vectors of grade \(g\) still belong to the original \(E_g\). Products add grades. When \(A'\) acts on an edited child \(\mathbf u'\in E_{g-1}\), its correction vanishes for \(g-1<j\); otherwise \(\mathbf d\in E_{j+1}\subseteq E_g\). In particular \(A'\mathbf1=A\mathbf1\).
 

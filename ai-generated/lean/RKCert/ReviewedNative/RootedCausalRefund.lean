@@ -3,12 +3,12 @@ module
 public import RKCert.ReviewedNative.FiniteRootedSeriesCertificate
 public import Mathlib.LinearAlgebra.Matrix.Block
 import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FieldSimp
 
 @[expose] public section
 
 /-! A rank-one primitive edit, using the original graded spaces of actual
-rooted stage profiles. -/
+rooted stage profiles. The paid moment equations supply their own units
+over any commutative coefficient ring. -/
 namespace RKResearch.Certified.Graded.RootedRefund
 
 open RKResearch FiniteRootedTree RKResearch.FiniteSeries
@@ -145,7 +145,7 @@ open scoped BigOperators
 
 section Paid
 
-variable {ι K : Type*} [Fintype ι] [Field K]
+variable {ι K : Type*} [Fintype ι] [CommRing K]
 variable {A : Matrix ι ι K} {b : ι → K} {p : ℕ}
 
 private theorem probe_mat_normTree (ho : HasOrder p A b)
@@ -166,16 +166,20 @@ private theorem probe_mat_normTree (ho : HasOrder p A b)
       probe A b k (mat A (normTree A t)) = 1 := by
     rw [show k + 1 + n = k + (n + 1) by omega]
     exact hz
-  have nnz : (n : K) ≠ 0 := (IsUnit.of_mul_eq_one _ h₀).ne_zero
-  have qnz : ((k + 1 + n : ℕ) : K) ≠ 0 := (IsUnit.of_mul_eq_one _ h₁).ne_zero
-  have e₀ := mul_left_cancel₀ nnz (h₀.trans (mul_inv_cancel₀ nnz).symm)
-  have e₁ := mul_left_cancel₀ qnz (h₁.trans (mul_inv_cancel₀ qnz).symm)
-  have ez := mul_left_cancel₀ (mul_ne_zero qnz nnz)
-    (hz'.trans (mul_inv_cancel₀ (mul_ne_zero qnz nnz)).symm)
-  rw [e₀, e₁, ez]
-  field_simp [nnz, qnz]
-  simp only [Nat.cast_add, Nat.cast_one]
-  ring
+  -- Clear the two paid factors together; no field cancellation or division is needed.
+  let q : K := ((k + 1 + n : ℕ) : K)
+  have qn : IsUnit (q * (n : K)) := IsUnit.of_mul_eq_one _ hz'
+  apply qn.mul_left_cancel
+  calc
+    q * (n : K) * (((k + 1 : ℕ) : K) * probe A b k (mat A (normTree A t))) =
+        ((k + 1 : ℕ) : K) * (q * (n : K) * probe A b k (mat A (normTree A t))) := by ring
+    _ = ((k + 1 : ℕ) : K) := by rw [hz', mul_one]
+    _ = q - (n : K) := by simp [q]
+    _ = q * (n : K) * (probe A b 0 (normTree A t) - probe A b (k + 1) (normTree A t)) := by
+      rw [mul_sub]
+      congr 1
+      · rw [mul_assoc, h₀, mul_one]
+      · rw [mul_comm q, mul_assoc, h₁, mul_one]
 
 /-- The paid monomial form of the upper primitive: multiplication by
 k+1 transposes A on a true degree-bounded input to 1 - X^(k+1). -/
@@ -190,9 +194,9 @@ theorem probe_mat_eq (ho : HasOrder p A b) {m k : ℕ} {u : ι → K}
     rintro _ ⟨t, ht, rfl⟩
     have law := probe_mat_normTree ho t k (by omega)
     have eq : L (normTree A t) = 0 := sub_eq_zero.mpr law
-    have nz := (forestFactorial_isUnit ho t (ht.trans (by omega))).ne_zero
+    have unit := forestFactorial_isUnit ho t (ht.trans (by omega))
     rw [normTree, map_smul, smul_eq_mul] at eq
-    exact (mul_eq_zero.mp eq).resolve_left nz
+    exact unit.mul_left_cancel (eq.trans (mul_zero _).symm)
   exact sub_eq_zero.mp (kills hu)
 
 private theorem probe_mul_normTree_aux (ho : HasOrder p A b)
@@ -209,7 +213,7 @@ private theorem probe_mul_normTree_aux (ho : HasOrder p A b)
   have a := probe_normTree ho (t # s) k (by rw [o]; omega)
   have u := probe_normTree ho s (k + treeGrade t) pay
   rw [o, ← Nat.add_assoc] at a
-  exact mul_left_cancel₀ (IsUnit.of_mul_eq_one _ a).ne_zero (a.trans u.symm)
+  exact (IsUnit.of_mul_eq_one _ a).mul_left_cancel (a.trans u.symm)
 
 /-- A forest-normalized original rooted side factor is the corresponding
 clock power in a paid product with an original stage column. -/
@@ -223,9 +227,9 @@ theorem probe_mul_normTree (ho : HasOrder p A b) {m k : ℕ} {u : ι → K}
     rintro _ ⟨s, hs, rfl⟩
     have law := probe_mul_normTree_aux ho s t k (by omega)
     have eq : L (normTree A s) = 0 := sub_eq_zero.mpr law
-    have nz := (forestFactorial_isUnit ho s (hs.trans (by omega))).ne_zero
+    have unit := forestFactorial_isUnit ho s (hs.trans (by omega))
     rw [normTree, map_smul, smul_eq_mul] at eq
-    exact (mul_eq_zero.mp eq).resolve_left nz
+    exact unit.mul_left_cancel (eq.trans (mul_zero _).symm)
   exact sub_eq_zero.mp (kills hu)
 
 
@@ -252,9 +256,9 @@ theorem mat_mem_momentIdeal (ho : HasOrder p A b) {m : ℕ} {u : ι → K}
   intro k pay
   have law := probe_mat_eq ho (k := k) uE (by omega)
   rw [zero 0 (by omega), zero (k + 1) (by omega), sub_self] at law
-  have nz : ((k + 1 : ℕ) : K) ≠ 0 :=
-    (ho.hasQuadratureOrder.isUnit (by omega) (by omega)).ne_zero
-  exact (mul_eq_zero.mp law).resolve_left nz
+  have unit : IsUnit (((k + 1 : ℕ) : K)) :=
+    ho.hasQuadratureOrder.isUnit (by omega) (by omega)
+  exact unit.mul_left_cancel (law.trans (mul_zero _).symm)
 
 theorem mul_mem_momentIdeal (ho : HasOrder p A b) {m n : ℕ} {u w : ι → K}
     (hu : u ∈ momentIdeal A b p m) (hw : w ∈ treeSpace A n) :
@@ -271,9 +275,9 @@ theorem mul_mem_momentIdeal (ho : HasOrder p A b) {m n : ℕ} {u w : ι → K}
       change probe A b k (u * normTree A t) = 0
       rw [mul_comm, probe_mul_normTree ho uE t (by omega)]
       exact zero _ (by omega)
-    have nz := (forestFactorial_isUnit ho t (ht.trans (by omega))).ne_zero
+    have unit := forestFactorial_isUnit ho t (ht.trans (by omega))
     rw [normTree, map_smul, smul_eq_mul] at eq
-    exact (mul_eq_zero.mp eq).resolve_left nz
+    exact unit.mul_left_cancel (eq.trans (mul_zero _).symm)
   exact kills hw
 
 /-- A weighted clock mark on an actual clock eigenvector scales the
@@ -311,9 +315,9 @@ private theorem defect_mem_momentIdeal (ho : HasOrder p A b) {j n : ℕ}
   rw [map_sub, map_smul, zero k, smul_zero, sub_zero]
   have law := probe_mat_eq ho (k := k) hv (by omega)
   rw [zero 0, zero (k + 1), sub_self] at law
-  have nz : ((k + 1 : ℕ) : K) ≠ 0 :=
-    (ho.hasQuadratureOrder.isUnit (by omega) (by omega)).ne_zero
-  exact (mul_eq_zero.mp law).resolve_left nz
+  have unit : IsUnit (((k + 1 : ℕ) : K)) :=
+    ho.hasQuadratureOrder.isUnit (by omega) (by omega)
+  exact unit.mul_left_cancel (law.trans (mul_zero _).symm)
 
 /-- The rank-one refund preserves every paid ordinary rooted output.
 It uses the literal reviewed trees, not only the clock/primitive words. -/
@@ -336,6 +340,7 @@ theorem hasOrder_edited (ho : HasOrder p A b) {j : ℕ} {v r : ι → K} {a csta
   rw [eq]
   exact ho t ht
 
+/-- Ordinary order, physical clocks, and the selected eigenvalue survive over a commutative ring. -/
 theorem refund_preserves_order_and_clocks (ho : HasOrder p A b)
     {j : ℕ} {v r : ι → K} {a cstar : K}
     (hv : v ∈ treeSpace A j) (clock : diag (nodes A) v = cstar • v) (quiet : row b v = 0)

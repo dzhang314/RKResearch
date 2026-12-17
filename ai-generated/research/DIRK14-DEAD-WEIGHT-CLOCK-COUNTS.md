@@ -19247,6 +19247,202 @@ no real ordinary width-twenty DIRK14 tableau in this exact
 mask.** The unrestricted real stage interval \(20\)–\(21\)
 is unchanged.
 
+## 19. Seven fully shared dead labels
+
+**Scope.** Real ordinary DIRK14, width twenty, exactly twelve dead
+positions, all seven nonterminal live clocks shared by dead positions
+(\(m=e=7\)). Thus there are no dead unit positions, the scalar live
+clocks are the eight pinned Lobatto nodes, and
+\(\Lambda=\{0\}\cup S\), where \(S\) is the six proper nodes. Assume the
+true forward cubic \(d\) has nonzero block \(d_x\) at every \(x\in
+\Lambda\). This is a structural reduction, not an exclusion. The
+rank-four branch below and the local cubic-square result allow either
+literal-origin status; the small-fifth chronology is asserted with a
+live literal origin.
+
+**Local tests and exact dimensions.** By §15.1, every true reflected
+seventh has zero total pool at each of the seven labels and vanishes
+at reflected literal zero. By §13 the whole true forward sixth is
+dead. Use the actual original coordinates and the reflected cubic
+\(v\). The mixed \(\langle d_x,v\rangle\) pools vanish individually by
+the seven paid scalar moments. The pools \(\langle d_x^{\odot2},v\rangle\)
+have five paid moments (\(6+3+4=13\)). Each can be nonzero only
+where the nonzero forward cubes have two different values, because
+otherwise the local square is proportional to \(d_x\). This costs
+one dead slot beyond the first. There are just five extras, so all
+square pools vanish individually, too. In particular a reverse
+cubic block at a forward-active clock needs two dead sites, and
+on a double with two unequal nonzero forward cubes the whole
+reverse cubic block is zero, including its weighted read.
+
+Within the actual reflected zero-total space let \(W\) be the
+local annihilator of all seven \(d_x\)'s. It is clock invariant
+and has dimension \(12-7=5\): restriction to the dead rows in
+each block is an isomorphism for zero-total vectors, and each
+\(d_x\) is nonzero. Write \(\mathcal T(w)_x=\langle d_x,w\rangle\).
+For reflected grades \(4,5,6,7\) the allowable \(\mathcal T\)
+images are respectively zero, or the cofactor vectors
+\(\Gamma(x)/P_\Lambda'(x)\) with \(\deg\Gamma\le0,1,2\)
+(the successive paid scalar moment counts are \(7,6,5,4\)).
+
+**Rank-four reflected fifth (both origins).** The exact 4-to-5
+gain and the old two-detector noninvariance give
+\(F_6^-=F_5^-+YF_5^-\). The grade-five cofactor is nonzero:
+otherwise \(F_6^-\subset W\) and, by dimension, equals invariant
+\(W\), contrary to the three-detector cap. Choose a true
+\(u\in F_5^-\) with nonzero cofactor. Its clock shift consumes
+the second independent \(\mathcal T\) value in the sixth, so
+\[
+ K=\ker(\mathcal T|_{F_5^-})=F_6^-\cap W,\quad
+ \dim K=3,\quad YK\subset K,\quad
+ F_5^-=K+\mathbb R u,\quad F_6^-=K+u\mathcal P_1(Y).
+\]
+Here \(F_4^-\subset K\) and \(f_4^-=2\): a rank-three fourth
+would be invariant and has only one fifth gain, forbidden by
+the two-detector test. In particular \(v\) has at most three
+clocks. Both first nonzero actual reflected seed clocks (physical
+19 and 18) belong to the support of \(K\). The first cubic read
+is nonzero; if the second is zero, the exact degree-two row on
+literal zero, \(r,s\) gives a nonzero tap into the first,
+\(N_{s,r}g_r/g_s=-s^3/[6r(r-s)]\), so \(Nv\) is nonzero there.
+Thus both forward labels have at least two dead sites.
+
+The true seventh has one extra direction beyond \(K+u\mathcal
+P_2\). Modulo \(K\) it can be taken in \(W/K\); this invariant
+quotient has dimension two, hence spectral support on at most
+two labels. This does **not** establish the six-dimensional
+seventh band required by the old signed fifth-debut obstruction.
+
+**Rank-three reflected fifth (live literal origin).** The
+receiver-free cubic minimum (§18.17) applies: seven distinct
+nonzero seed labels plus literal zero, original physical 19/18
+proper, and the typed early roles include the possible seedless
+unit-clock axis. No current-receiver assumption is used. Hence
+\(v\) uses at least five labels. At most five can be shared with
+full forward support by the double count above, so there are
+exactly five active reverse labels, each a dead double; the
+other two dead blocks are singletons. The true \(F_5^-\) and
+\(F_6^-\) are cyclic \(v\mathcal P_2\) and \(v\mathcal
+P_3+\mathbb Rw\), respectively. The actual normalized cube at
+physical 18 is nonzero: otherwise the cyclic fourth is zero
+there, contradicting the short degree-three hull on its two
+proper seed clocks. Thus both first reverse nonzero seeds'
+true cubic support has one silent and one active forward dead
+mate. Indeed their weighted \(v\)-reads are nonzero, which
+excludes both equal nonzero forward cubes (the linear test
+would give zero total dead \(v\)) and two unequal nonzero cubes
+(the square test). These are two distinct silent dead labels.
+
+The true fifth lives in \(W\), and \(w\) has nonzero affine
+mixed cofactor (otherwise the sixth equals invariant \(W\)).
+That cofactor is nonzero at at least six labels, so \(w,Yw\)
+are independent modulo the five paid cubic block columns
+\(v\mathcal P_4\). This gives \(F_7^-=v\mathcal P_4+w\mathcal
+P_1\). Each of its five \(v_x\)'s has a nonzero dead restriction
+by the true zero total. Their joint annihilator on the dead
+coordinates has dimension seven and contains the seven
+independent \(d_x\)'s, hence is precisely
+\(D_0=\bigoplus_x\mathbb R d_x\). The exact \(6+7\) pairing yields
+\[
+ F_6^+ = D_0\cap\ker(\ell,\ell C),\qquad
+ \ell(d_x)=\Gamma(x)/P_\Lambda'(x),
+\]
+with an affine \(\Gamma\not\equiv0\) (the use of \(C\) instead of
+\(Y=I-C\) does not change the two conditions). In particular
+\(d^{\odot2}\in F_6^+\) forces identical nonzero forward values
+on each individual clock. Every sixth is zero at every original
+cubic-silent physical site. The noninvariance cap gives at least
+six true sevenths in \(F_6^++CF_6^+\subset D_0\); so all seventh
+reads on the actual silent sites have rank at most one.
+
+**Earliest proper silent observations.** Through the first
+\(r=2\) or \(3\) distinct proper cubic-silent labels \(R\), let
+\(k\) be the number of labels \(x\) with \(\Gamma(x)\ne0\) at
+which no physical cube has yet been nonzero on that cut. For
+\(p\in XP_R\mathcal P_{5-r}\), matching \(p(C)\mathbf1\) by a
+true sixth costs at most \(2-\min(2,k)\) linear conditions:
+each already active value determines the coefficient of \(d_x\)
+and free labels supply the indicated rank in \((\ell,\ell C)\).
+All original silent sites are matched, since the other possible
+silent label is zero and the terminal unit is not on the cut.
+This pays \(Af_p-\Delta p\) (where \(f_p\in F_6^+\) is the
+matched sixth), with reads \(Jp\) at the \(r\) actual silent
+sites. The joint kernel for \(r=2\) has dimension two
+(\(Jp\in X^2P_R^2\mathcal P_1\)); for \(r=3\) it is zero.
+Against silent seventh rank one this gives \(k\le1\) at the
+second observation and \(k=0\) at the third. If the first two
+observations are both weighted, the rank there is zero and
+\(k=0\) already at the second. The first three cannot all be
+weighted.
+
+If \(\Gamma\) has a proper root outside the first three silent
+labels, the other two proper labels off \(R\) must be roots
+of the matching \(p\) by the two independent local conditions;
+equivalently use \(p=XP_{S\setminus\{\text{root of }\Gamma\}}\).
+It is genuinely matched and its three primitive reads are
+nonzero by the existing pinned length-five tuple integrals.
+In this subcase **none** of the first three observations is
+weighted. This last guard assumes a proper root outside \(R\);
+no analogous claim is made for a constant cofactor or a root
+inside \(R\).
+
+All chronologies above concern original actual sites. No
+same-clock product is transported through a shear; all rooted
+products and signed scalar tests are paid at their stated
+grades. No new replay.
+
+### Bilateral rank-four restrictions
+
+Use exactly the high-rank branch of the argument above:
+full forward cubic support on the seven dead labels, \(f_5^-=4\),
+either literal-origin status, and the spaces \(W,K,u\) defined there.
+Write \(D_0=\bigoplus_{x\in\Lambda}\mathbb R d_x\). The true
+\(F_7^-=K+u\mathcal P_2(Y)+\mathbb Rw\) has \(w\in W\setminus K\).
+Indeed the three genuine mixed cofactor directions \(u,Yu,Y^2u\)
+fill its rank-three mixed image. No six-dimensional seventh
+or old signed fifth-debut transfer is assumed.
+
+If \([w]\in W/K\) has two clock components, then \(w,Yw\) span
+\(W/K\) and \(W\subset F_8^-\). Its restriction to all actual
+dead positions is precisely the block direct sum of \(d_x^\perp\):
+the unique weighted read is determined by total zero. Thus the
+paid \(5+8\) tests imply \(F_5^+\subset D_0\).
+The four true columns \(u\mathcal P_3(Y)\subset F_8^-\)
+impose four independent conditions on \(D_0\) (the mixed
+cofactor of \(u\) is nonzero at all seven distinct labels);
+hence \(f_5^+=3\).
+
+Suppose instead that **both fifth ranks are four**. Then \([w]\)
+has just one clock component, and \(W'=K+\mathbb Rw\) is
+clock invariant with ordinary coordinate sum zero on each
+clock block. We do not claim \(Bw=0\). Its restriction to the
+dead sites is injective, and its dead annihilator is \(D_0\)
+plus one local direction at the spectral label \(\theta\) of
+\(W/W'\); this need not be the label of \([w]\). The whole
+forward sixth is in that annihilator by the \(6+7\) pairing.
+By the same four \(u\mathcal P_3\) tests, \(F_5^+\) has a
+true \(f\) outside \(D_0\). Thus \(F_5^+=d\mathcal
+P_2(C)+\mathbb Rf\) and \(F_6^+=d\mathcal P_3(C)+\mathbb Rf\).
+The extra part is at \(\theta\), so the true shift gives
+\((C-\theta)f=P_3(C)d\) with \(\deg P_3\le3\).
+Reading the nonzero \(d_\theta\) forces \(P_3(\theta)=0\);
+subtract the exact quotient \((P_3/(X-\theta))(C)d\)
+to earn a genuine fifth \(e_\theta\) at that clock.
+
+Now \(Ae_\theta=R_3(C)d+\alpha e_\theta\), with \(R_3\ne0\)
+or else the common dead eigenline contradicts full opposite
+word \(E_{11}\). Every distinct active clock off \(\theta\)
+at or before the first physical \(e_\theta\) read would be
+a root of \(R_3\) by causality. Thus that read precedes the
+fourth such clock. If \(f_4^+=3\), the actual clock advance
+forces \(F_4^+\subset d\mathcal P_1+\mathbb R e_\theta\)
+(seven active labels distinguish the polynomial degrees),
+and equality earns \(e_\theta\) at grade four. The same
+argument uses \(R_2\) and makes the read precede the third.
+
+These are necessary structures only; no extra proof of
+seven-shared impossibility or replay is asserted.
+
 ## A conditional reduction to the exact six-proper DIRK14 mask
 
 **Scope.** Real ordinary order fourteen at width twenty, with at most eight distinct numerical clocks total. Assume that numerical zero and one have only their literal physical endpoint occurrences. If every true sixth forward pure is zero at every nonzero-weight row, the tableau has an ordinary-order-fourteen representative in the exact §18 mask. This last purity hypothesis is automatic for nonnegative output weights; a signed sufficient test is given below. No prior number of dead weights, pinned terminal weight, terminal ordering of other clocks, or architectural ansatz is assumed.

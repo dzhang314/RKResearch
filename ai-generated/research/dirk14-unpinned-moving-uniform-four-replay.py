@@ -169,3 +169,13 @@ assert [len(T) for T in triples]==[35,35]
 cubic_products=[prod(map(cubic,T))%P for T in triples]
 assert cubic_products==[85155,85155]
 print('moving three-passive cubic, forward and reflected:',P,[35,35],cubic_products)
+
+# The actual one-axis typed scalar solver, on the same moving family.
+M["live_labels"]=ROOTS
+run(frag(leading,"def crossing_response(M,b):","cross_counts=[0,0]"),M)
+run(frag(leading,"def typed_scalar(x,slots,corrections):","assert typed_counts=="),M)
+assert M["typed_counts"]==[42,252,210,210,840]
+assert M["typed_products"]==[52519,99877,89870,22915]
+assert M["typed_last_det"]==25932 and M["typed_last"]==[9327,9327,41598]
+print('moving one-axis typed scalar:',P,M["typed_counts"],M["typed_products"],
+      M["typed_last_det"],M["typed_last"])

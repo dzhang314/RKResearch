@@ -47,8 +47,12 @@ half grade gives both actual model representations at those grades,
 without an assumption of reflected order. The [concrete mixed pairing
 rules and mixed output theorem](../lean/RKCert/ReviewedNative/MixedPaidPairing.lean)
 now also compile on both versions. They apply to mixed stage-expression
-syntax under the half-grade hypothesis. Embedding ordinary reflected
-rooted trees into that syntax remains a separate step.
+syntax under the half-grade hypothesis. The [ordinary-order embedding](../lean/RKCert/ReviewedNative/MixedReflectedOrder.lean)
+completes the conditional **field** theorem, including triangularity after
+reversing the stage indices of a lower-triangular source. Independent
+module builds and axiom checks pass on Lean 4.34.1 and 4.36.0. The broader
+commutative-ring theorem stated above remains a written proof; the
+concrete DIRK14 span premises below are not certified by this Lean theorem.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

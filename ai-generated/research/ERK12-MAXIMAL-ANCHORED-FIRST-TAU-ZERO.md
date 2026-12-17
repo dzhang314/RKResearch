@@ -1113,3 +1113,69 @@ Write \(X=C,\ a=c_9,\ b=c_{11},\ x=c_{12}\). Since 11 and 12 both live, \(x\ne b
 If \(A_{12,11}\ne0\), the actual \(Dq\in F_7\) clears11 and has adjacent read \((b-x)A_{12,11}q_{11}\ne0\) at 12. Therefore the genuine \(S Dq=0\) (cost four against pure seventh) and actual \(S\) through12 force \(S_{12}=0\). It follows that \(S\) stops through11 and \(K\) through10. If instead \(A_{12,11}=0\), then \(\Psi\) clears through12 and \(K_{11}=S_{12}A_{12,11}=0\), so again \(K\) stops through10. No extra zero tap is used.
 
 In either case \(S\Psi=YS\Psi=K\Psi=K\Omega=0\) by these exact supports. Their four scalar moments, the true anchor \(F(a)=0\), and the same affine primitive equation are precisely the exact contradiction from the raw-stage-12 section above, with degrees 27/103 at prime 13 and no new replay. Thus a surviving living12 would require actual 13/14 mixed at one numerical label. This addendum does not identify the status order within that repeat.
+
+## Maximal nine, same-clock raw12: the seventh advance is supported at the actual inlet
+
+**Scope.** Real strict width-19 ordinary order 12 in the tracked aligned proper nonlocal/full-fourth length-three maximal-nine chart, with wholly raw fifth, literal \(F_3=U\) at 2,3 and the original active mixed proper inlet. First nonliteral living is actual9 with \(\tau_9\ne0\), actual10 is its raw same-clock retap, actual11 lives, and actual12 is its same-clock raw retap with \(A_{12,11}\ne0\). Keep the measured nonunit first two living clocks if using this in the current residual. This gives an actual seventh-column support, a nonzero inlet and terminal advance, and excludes a preterminal numerical unit at either 13 or 14. It does not exclude this raw12 chart or the different living12 chart.
+
+### Actual support and the two pure comparisons
+
+Use forward \(X=C\), \(D=AX-XA+A^2\), reflected \(Y=I-C\), and \(a=X_9=X_{10}\), \(b=X_{11}=X_{12}\). Write \(\alpha=X_{15}=X_{16}=1-p\), \(x=X_{13},z=X_{14}\), and \(R=(X-a)(X-b)\). The exterior raw count makes 13,14,17,18 living. Their distinct preterminal anchored clocks, and \(a,b,\alpha\), have the tracked nonzero \(h,P\)-reads. Physical18 is nonunit by its literal last \(h\)-read; here a preterminal numerical unit at 13, 14 or 17 is still allowed.
+
+Use the original true \(u=X(P-w)+u_0\) and \(\phi=Au\), \(\Omega=A\phi\), \(f=J(XP)\), where \(u_0\) clears the literal core. Thus \(u\) reads \(f'=XP\) on anchors and is zero off them. The genuine \(Du=0\) and raw fit \(\phi=\kappa H_5\), \(\kappa\ne0\), are already paid; \(H_5\) is the hull of the exterior raws 4–8, \(f+PM_2=\kappa H_5\), \(\deg M_2\le2\), and \(P\) is cubic. The first true \(q=(X-a)u\) input is living11. Its advance \(\Psi=Aq=(X-a)\phi-\Omega\) clears through11, while \(\Omega\) clears through10.
+
+Use the shared calibrated actual \(V,S=VA,K=VAA\), through14, 12, 11, respectively, and \(VD=0\); all 13,14,17,18 live and \(X_{14},\alpha,X_{17},X_{18}\) are distinct. If \(S_{12}=0\), then \(S\) stops through11 and \(K\) through10. The four already checked 605c08e8 pairings \(S\Psi,YS\Psi,K\Psi,K\Omega\) give the same scalar contradiction without any distinct 11/12 premise. Thus \(S_{12}\ne0\). If \(V_{14}=0\), the actual \((VD)_{12}=(b-x)S_{12}\) would be nonzero. Hence \(V_{14}\ne0\), the distinct adjacent \((VD)_{13}\) earns literal \(A_{14,13}=0\), and then \(V_{13}\ne0\) by the same \((VD)_{12}\) test on the other lone possible receiver.
+
+The real \(Dq\in F_7\) clears through12: the only possible adjacent tap at 12 is at the identical \(b\)-clock. The two genuine \(V,VY\) pairings (costs 3,4) kill the 13 and 14 reads because \(V_{13}V_{14}\ne0\) and \(x\ne z\). On 15–19 the paid \(bP_4\) moments kill every living clock pool. The sole raw at \(\alpha\), and any living17 sharing the terminal, are separated by \(h,hX\) at distinct clocks, since \(h_{19}=0\). Thus \(Dq=0\). Set \(q_2=(X-b)q=Ru\). The true \(Aq_2\) and \(Dq_2\) both clear through14: \(q_2\) first reads at living13 and the actual \(A_{14,13}=0\) removes that only possible intervening tap. Now \(Dq_2\in F_8\), and the same suffix separation with \(bP_3,hP_1\) gives \(Dq_2=0\).
+
+### The exact eighth relation controls the seventh advance
+
+Put \(K_4=\prod_{i\in\{13,14,17,18\}}(X-X_i)\). The unique relation among the displayed generators \(P_8+U+wP_5+\mathbb RT\) of the actual rank-17 \(E_8\) has nonzero scalar part \(Q_8=X R(X-\alpha)K_4\) up to scale: it vanishes at all eight distinct preterminal anchors, and a relation without scalar part is impossible by the eight nonzero raw heads. On the eight distinct exterior raws,
+\[
+             Q_8+P B_5=\gamma R(X-\alpha)H_5,\qquad \gamma\ne0 .
+\]
+Indeed equality as polynomials of degree at most eight follows from the eight raw roots; \(\gamma=0\) would make the cubic \(P\) divide \(Q_8\), although \(P\) is nonzero at every root of \(Q_8\). Cancel the three common linear factors modulo \(P\), since \(P(a)P(b)P(\alpha)\ne0\). Compare with the true raw fit of \(\phi\) and use the double zero \(f(0)=f'(0)=0\), \(P(0)\ne0\). This gives an affine \(\ell(X)\) and \(c_0\ne0\) such that
+\[
+                         Z:=f-\ell f'=c_0 X K_4.                   \tag{1}
+\]
+This cancellation does not assume that an earlier physical exterior raw cannot be at numerical zero.
+
+Let \(v=Aq_2\) and \(k_7\) be its preterminal scalar representative in \(E_7=P_7+U+wP_4+\mathbb RT\). Its actual seven raw zeros through12 give a raw fit proportional to \(R H_5\). Its two anchored zeros \(a,b\) and \(P(a)P(b)\ne0\) make the head correction divisible by \(R\). After dividing by \(R\), comparing the original raw fit of \(\phi\), and using the zero at literal0, one obtains
+\[
+                         k_7=R[\eta f+\omega(X) f'],\qquad \deg\omega\le1 .
+\]
+Actual living13 and14 are zeros of \(v\), and \(R f'\ne0\) at each. By (1), the affine \(\eta\ell+\omega\) has two distinct zeros, so it vanishes identically. Thus \(k_7=\eta R Z\), and \(v\) is zero also at 17/18, not just through14. Its only possible support is 15/16 and 19. On the inlet its \(h\)-pool is zero, as \(h v=0\), so \(v\in\operatorname{span}(v_0,T)\) for the original \(h\)-neutral inlet column and literal terminal. Equivalently its true primitive satisfies \(J(R f')+\lambda_0 F_0+\lambda_1 XF_0+\lambda_2 JF_0=\eta RZ\), by the exact published seventh pure bank. The three scalar moment masks \(Y(Y-p)P_2\) of this support need not be advertised as independent of all earlier genuine moments.
+
+### The inlet part really is nonzero
+
+If \(v\) were terminal-only, \(Av=0\) and \(AXq_2=Xv=v\) by \(Dq_2=0\). Then \(N=D(Xq_2)=AX^2q_2-v\in F_9\) clears through15: at 15 the two possible nonzero earlier \(q_2\) donors have distinct clocks \(x,z\), and the two actual \(Aq_2,AXq_2\) reads give zero taps. If 15 is raw, the same gives zero at16. The genuine \(bP_2\) and \(h\) moments on 17–19 then kill \(N\), allowing living17 at the unit. The first three moments now separate the three donors \(x,z,\alpha\) into actual17, so \(D(X^2q_2)=AX^3q_2-v\in F_{10}\) clears through17 and its two ordinary moments kill 18/19. The four moments separate the four donors \(x,z,\alpha,X_{17}\) at actual18. In particular \(A_{17,16},A_{18,16},A_{18,17}=0\) in this raw15 orientation. The genuine \(hA\in hP_1,\ hXA\in hP_2\) vanish at the three distinct active labels of 16–18, hence both are zero. Evaluate \(hXD\) on \(v_0\), using \(Dv_0=0\). This makes \(hX^2 Av_0=0\), impossible by the original nonzero three-node \(h\)-barycentric measure on \(Av_0\).
+
+If instead 15 lives and 16 is raw, a numerical-unit17 is impossible already: the only possible nonzero \(\beta\)-donor in \(Av_0\) would be 18, whereas its genuine three \(\beta Y^j\) moments make its mean \(2p/3\) and second moment \(p^2/2\), inconsistent for one donor. Thus 17,18,19 have distinct living clocks, and the three ordinary moments of \(N\) supported on 16–19 kill them; \(h_{16}\ne0\) kills the raw16 read. Now at actual16 the three distinct donors \(x,z,\alpha\) in \(A X^j q_2,\ j=0,1,2\), force \(A_{16,15}=0\). This contradicts the original nonzero \(h_{16}(Av_0)_{16}\) from the same barycentric calculation. These two arguments prove \(\eta\ne0\) and actual nonzero \(v\) on both inlet members.
+
+### The genuine eighth advance and low-degree consequences
+
+Let \(W_2=A v\), \(Q_X=(X-x)(X-z)\), and \(Q(Y)=Q_X(1-Y)\). The true eighth \(W_2\) clears through15. Its seven raw zeros again give raw fit \(R H_5\) times an affine. The same two anchored cancellations at \(a,b\), followed by the zero at literal0, give its preterminal scalar expression
+\[
+             R[\eta_1(X)f+\omega_2(X) f'],\qquad
+             \deg\eta_1\le1,\quad \deg\omega_2\le2 .
+\]
+The actual zeros at 13/14 now mean \(\eta_1\ell+\omega_2=\delta Q_X\) by (1); this gives \(R\eta_1 Z+\delta Q_X R f'\). Because \(v\) is supported just at the inlet and terminal, \(\eta_1(X)v/\eta\) differs from a constant multiple of \(v\) only at the terminal. Subtract that multiple and \(\delta Q_X q_2\) from \(W_2\), and subtract the remaining literal terminal coordinate. This is a true anchored-zero \(E_8\) column, hence in \(U+wP_5\). The original core and seven raw zeros through12 detect it. Therefore the following is an equality of actual columns:
+\[
+                         W_2=\delta Q(Y)q_2+\lambda v+\lambda_T T . \tag{2}
+\]
+For raw15 the genuinely zero second advance at 15 and the nonzero \(v_{15}\) give \(\lambda=0\).
+
+Let \(m=b_{\mathrm{live}\,\alpha}v_{\mathrm{live}\,\alpha}\ne0\) and \(m_T=b_{19}v_{19}\). The true \(q_2\)-scalar is \(R f'\), and ordinary primitive moments for \(v\) give
+\[
+ \int_0^1 Y R f'=m+m_T,\qquad
+ \int_0^1 Y^j R f'= j m p^{j-1}\quad(2\le j\le5).
+\]
+The true model of \(W_2\) is \(J^2(R f')\). Applying \(bY^j,\ j=1,2,3\), to (2) with the same true Fubini rules gives, first from \(j=2,3\),
+\[
+ \delta Q(p)=-p^2/12,\qquad \lambda+\delta Q'(p)=p/2 ,
+\]
+and then from \(j=1\),
+\[
+                         Q(0)m_T=-Q(p)m .
+\]
+All are literal scalar equalities: for \(j=2,3\), divide by \(m p^{j-1}\) to get \(p^2/(j+1)=\lambda p+\delta[jQ(p)+pQ'(p)]\); for \(j=1\) the extra term is precisely \(\delta Q(0)m_T\). In particular \(Q(0)\ne0\) and \(m_T\ne0\). Thus 13 and 14 are both nonunit. In the raw15 orientation one also has \(Q'(p)/Q(p)=-6/p\). No inequality on the actual live abscissae inside \([0,1]\) is imposed. Both residual orientations beyond these necessities remain open.

@@ -3483,3 +3483,243 @@ The literal receipt is:
 ```text
 50033 30 [26591, 6645, 36250, 17096, 48352, 43376, 9640, 30380] 39561
 ```
+
+## One core, zero accessory pools / nonzero total h: the actual mixed 13/14 tail
+
+**Exact scope.** As in the zero-advance section above and the nonzero-advance section above: real strict aligned
+width-19 ordinary ERK12, proper nonlocal active mixed raw15/living16
+inlet, no local \(L_6\), wholly raw \(F_5\), full raw rank-seven
+\(F_6=F_5+CF_5\), \(U=F_2=\mathbb R d_0\), original
+\(\sigma=h\odot v,\ v=Ad_0\). Every numerical \(\sigma\)-pool is zero
+and some numerical \(h\)-pool is nonzero. The only possible
+not-both-living 13/14 chart is one raw and one living; this proof
+excludes it in either physical order. Together with those two
+both-living results this completes this exact normalization with
+nonzero total \(h\). The tracked the stage-five donor identity separately handles zero
+total \(h\) under zero \(\sigma\)-pools. Neither the pointwise-zero
+\(h\odot v\) model with separate accessory nor a
+nonzero \(\sigma\)-pool is included.
+
+### 1. One physical cutoff and one actual kernel line
+
+Use the six-raw-label census, common fifth gauge \(w\), actual
+calibration \(V,U_A=VA,K=U_AA,H=VYD\), and \(Y,\beta,D,R_0,R_1,L,M,s_*\)
+of the zero-advance section above, the nonzero-advance section above, **before** their restriction to both 13
+and 14 living. The proper reflected lives are \(a,c,d,u,t\), with
+\(a\) at 16, \(u,t\) at 17/18; \(c\) will be the one in 13/14 and
+\(d\) the earlier one. Set \(q=aut/[(a-u)(a-t)+ut]\), the finite
+off-grid root of \(R_1\). The only preterminal grid occupied by an
+exterior raw is the actual \(a\)-double; all exterior raws are
+\(h\)-active, and distinct raws at the same clock must have unequal
+\(v\). The five proper lives also have nonzero \(h\), from the actual
+eleven-pool total-\(h\) interpolation.
+
+The original \(V\) stops through14, \(U_A\) through13, \(K\)
+through12. A raw14 cannot have label \(a\) since \(K_{14}=K_{15}=0\);
+its \(U_A\)-zero would therefore put it at \(q\). Its actual \(V\)-read
+is nonzero: at a raw \(q\) use \((q-a)h_{14}\theta_V\), and at a
+proper life use the original two-tail calibration
+\(V/h\) proportional to \((Y-u)(Y-t)/Y\) on a new \(U_A\)-zero
+proper label. The true \(VD\) is in \(W=hP_3+\mathbb R\sigma\);
+its accessory dies on the actual \(Dv_0=0,\ h v_0=0,\ \sigma v_0\ne0\)
+inlet. Its four distinct \(h\)-active roots \(a,u,t,Y_{14}\)
+force \(VD=0\) (at \(a\), use the actual nonzero \(h_{16}\)). Physical13 cannot share 14's label: if both are
+raw this would give equal \(v\) from two zero \(K\)-reads; if mixed
+that raw would be on an off-\(a\) proper grid label; two lives
+have distinct clocks. The real adjacent \(VD_{13}=0\) now gives
+\(A_{14,13}=0\) and \(U_{A,13}=0\). Any raw13 must be \(q\), since
+again its \(K\)-zero rules out \(a\). Both raw would now have the same \(q\), which was just excluded. Thus 13/14 are mixed at
+\(q,c\), in either physical order, or both living (the other proof).
+The literal new support is \(U_A\) through12 and \(K\) through11.
+
+For the mixed case write \(x=Y_{12},y=Y_{11}\). A raw12 cannot
+be at \(a\) or \(q\), because their other **actual** late raws
+already read zero \(K\). If 12 lives it is \(d\). The two
+actual rows \(H,U_AD\) belong to \(hP_4+\sigma P_1\).
+The accessory coefficient has factor \(Y-a\) by the original
+\(Dv_0\); the \(h\)-coefficient has roots \(a,c,u,t\) from the
+actual support through12 at those proper lives. At the literal
+raw \(q\) both rows are zero. Consequently each is a multiple of
+the same row
+\[
+ (Y-a)h\odot\left(v-v_q\,\frac{(Y-c)(Y-u)(Y-t)}
+                                  {(q-c)(q-u)(q-t)}\right).
+ \tag{1}
+\]
+This uses no nonzero \(v_q\) premise. The original two surviving
+taps and \(VD_{12}=0\) give
+\(H_{12}=(x-c)(x-q)U_{A,12}\).
+For nonzero \(U_{A,12}\) this is nonzero, since \(x\ne c,q\);
+then \(U_AD=0\) by its zero read at 12 and (1).
+For \(x\ne y\) the actual adjacent equation gives
+\(A_{12,11}=0\), so \(K\) stops through10. For \(x=y\) it is a
+raw double, and the literal tap will instead be retained.
+
+If \(U_{A,12}=0\), physical12 must live at \(d\) (a raw was
+already off \(a,q\)). Then all five proper living sites have
+zero \(U_A,K\), and \(K\) stops through10. The original
+zero-advance proof the zero-advance section above applies without a new
+calculation: its five through10 density rows force raw11 at
+unit \(Y=0\); its \(0,q,a\) really are three split late
+raw doubles by the zero \(K\)-values and (2) of that proof.
+The sole positional change is that the real \(q\)-raw is
+13 or 14, not 12. That proof uses only that both \(q,a\)
+are after11 for true fifth detection and that their \(K\)-reads
+are zero for the actual pair-product, unchanged here. In
+particular it does not use a 12th \(D\)-read in its donor test.
+We now keep \(U_{A,12}\ne0\).
+
+### 2. Five actual densities; first handle a live \(d\) through ten
+
+Choose a nonzero genuine fifth \(f\in E_5\) clearing through10;
+its scalar \(P\ne0\). There are at least seven active raws
+through10 (at most one early proper live, besides literal origin
+and core2). This includes at least one completed raw double and
+at least three different nonzero-\(v\) double labels. If \(P=0\),
+the completed contrast kills the quadratic multiplier at that
+clock, its nonzero \(w\)-value kills the \(w\)-coefficient,
+and the distinct nonzero-\(v\) reads kill the quadratic
+altogether; literal2 then kills the remainder. Also \(P(1)=0\).
+All of the density rows below are paired with this real fifth.
+Use the true grade payments of the nonzero-advance section above §1 with
+\(P_4=(Y-c)(Y-q)(Y-a)(Y-a/2)\) in place of its old \(P_4\).
+In particular \([V(Y-c)(Y-q)]A\) before advancing has a
+true \(W\)-correction, and the supported scalar density is
+\(\mathcal I P_4=Y^{-1}\int_0^Y zP_4(z)\,dz\). No pretend
+raw or diagonal enters a grade-six test.
+
+If \(x\ne y\), the genuine supported rows are
+\(K,YK,KA,(Y-x)(Y-y)U_A,[V(Y-c)(Y-q)]A\). The last uses
+the literal \(A_{12,11}=0\). As in the nonzero-advance section above equations
+(3)–(5), their first, second, third, and last densities
+\(M,YM,\mathcal I M,\mathcal I P_4\) fix
+\(\widetilde P=P/(Y-1)\) up to nonzero scale by the same
+ordinary four-by-five moment matrix, with \(q\) replacing the
+second mask root, not the proper living label \(d\).
+If the physical \(d\)-live is through10, then \(P(d)=0\)
+by the wholly raw fifth. Its evaluation cofactor is a unit
+on all 60 roles in the exact check. This is the entire
+early-\(d\), distinct pair case.
+
+If \(x=y\), both actual 11/12 are raw, so \(d\) is through10
+and the proper scalar \(P(d)=0\) again. Now
+\(K_{11}/h_{11}=s_*(v_{11}-v_{12})\ne0\), and
+\(K_{11}=U_{A,12}A_{12,11}\) with that literal tap nonzero.
+The true supported rows are
+\[
+ (Y-x)U_A,\quad Y(Y-x)U_A,\quad (Y-x)K,\quad KA,\quad
+    [V(Y-c)(Y-q)]A-\rho K,\qquad
+ \rho=(x-c)(x-q)\,T_0/R_0(x),\quad T_0=2(a-2u)(a-2t).
+\]
+The last removes exactly the actual
+\((x-c)(x-q)V_{12}A_{12,11}=\rho K_{11}\), as in
+the nonzero-advance section above; it does not remove other columns. The four
+proper scalar columns can now be restricted to \(a,c,u,t\).
+The three common rows have entries \((z-X)L(z)\),
+\(z(z-X)L(z)\), \((z-X)M(z)\) at these labels \(z\).
+Their four-by-four determinant with last row \(\mathcal I M(z)\)
+has degree at most three in \(X\); with last row
+\[
+       R_0(X)\mathcal I P_4(z)-(X-c)(X-q)\,T_0M(z)
+\]
+it has degree at most four: the apparent degree-five
+leading terms of the third and fourth rows are proportional
+to the same \(M\)-row. Both determinants vanish at the true
+\(x\) since the scalar proper vector is nonzero. No division
+by \(M\), by a tap, or by an additional unknown profile was
+made; \(R_0(x)\ne0\) follows from nonzero \(U_{A,12}\) on a
+raw \(x\). The exact check retains both caps and a unit
+resultant, ruling out this case.
+
+### 3. A live \(d\) at either 11 or 12
+
+The two clocks \(x,y\) are distinct, since the one raw cannot
+have a proper off-\(a\) living label. Denote the raw one
+by \(s\). Its pair hull is now
+\[
+ (Y-d)(Y-s)=(1-r)Y(Y-a)+r(Y-c)(Y-q)
+\]
+by exactly the prior quotient (3), with \(q\) in the mask.
+Evaluating first at \(d\), then comparing constants, gives
+\[
+ s=-\frac{(d-a)cq}{(d-c)(d-q)-d(d-a)}.                 \tag{2}
+\]
+The true denominator cannot vanish since \(d(d-a)\ne0\).
+The real \(q\)-raw has \(v_q\ne0\). If it were zero,
+(1) would give \(H_d=0\), since \(d\) lives. With the actual
+\(A_{12,11}=A_{14,13}=0\), the two original \(c,q\) taps give
+\(H_d=(d-c)(d-q)U_{A,d}\) at that living 11 or 12.
+Thus all proper \(U_A,K\) would vanish, restoring (2) of
+the zero-advance section above; at \(q\) it gives \(R_3(q)\ne0\) and the
+zero K-read forces \(v_q\ne0\), a contradiction.
+Hence \(q,a\) are always late split doubles with their real
+other mates through10. Write \(\Pi=(Y-c)(Y-d)(Y-u)(Y-t)\).
+
+There are two final true raw inventories.
+* If \(s\) is a split double, there are precisely two completed
+  earlier doubles \(z_1,z_2\) and the singleton \(\theta\) through10.
+  The actual \(v\)-multiplier is a nonzero multiple of their
+  quadratic hull, or all six represented raw-label zeros kill
+  \(f\) as before. Write
+  \[
+     P+\eta G/\nu=(Y-1)J_3 A,\quad
+       J_3=(Y-\theta)(Y-z_1)(Y-z_2),\quad \deg A\le1.
+  \]
+  The affine \(A\) is not identically zero, by the actual
+  earlier nonzero-\(v\) reads of a split double and the
+  nonzero multiplier. Unlike the both-living proof we need not
+  solve for a new \(R_3\): the actual total-\(h\) hull is
+  \(G(Y)(Y-a)(Y-q)(Y-s)J_3(Y)\), \(G=(Y-1)\Pi\).
+  At each real living \(z=c,u,t\), \(U_A=0\) gives
+  \(h_z/\beta_z=-z(z-a)/(4R_1(z))\). The exact barycentric
+  total-\(h\) measure (whose sole physical \(h_z\)-read there
+  is that living stage) hence gives
+  \[
+     A(z)\ \propto\
+       \widetilde P(z)\,\beta_z\,z(z-a)^2(z-s)G'(z).
+  \]
+  The common factor is nonzero; the \(R_1(z)\) factor
+  \(z-q\) has canceled against the raw hull at the same
+  proper node. The displayed values at \(c,u\) determine
+  a bona fide affine with root \(b\) by the exact slope guard
+  (either choice of \(u,t\) gives the same actual affine).
+  The independent check finds \(\Pi(b)\ne0\); hence the same
+  cubic (8) of the nonzero-advance section above with this \(b\) is proportional
+  to \(J_3\). This uses the true \(h\)-pools, not any chosen
+  pair's raw \(h\)-ratio.
+* If \(s\) is the raw singleton, it is not through10 and three
+  raw doubles are completed there. Their true \(v\)-contrasts
+  kill the quadratic multiplier. The effective quotient
+  \(\widetilde P+\eta\Pi/\nu\) consequently zeros at \(q\)
+  (earlier actual split mate), and at the three completed
+  labels. It is not identically zero: the real earlier
+  \(a\)-read would then kill \(\eta\) and \(f\).
+  Thus its quotient by \(Y-q\) is precisely the same cubic
+  formula (8), now evaluated at \(b=q\).
+
+In either case, the true critical donor lemma the stage-five donor identity
+gives \(Y_4=2Y_3-1\), with actual stages 4 and 5 a completed
+early raw double. Thus \(Y_4\) is a cubic root. For the split
+inventory \(Y_3\) is one of \(a,q,s\) or a cubic root; for the
+singleton it is one of \(a,q\) or a cubic root, since \(s\)
+does not occur through10. The scalar checks at \(2a-1,2q-1\)
+(and \(2s-1\) when split) and the cubic resultant with its
+\(2Y-1\) translate are all units. This excludes the final
+physical placements without changing any earlier scope.
+
+### Exact receipt
+
+Run `python -B erk12-normalized-sigma-zero-mixed-tail-replay.py` from this directory, without arguments. It uses the same proper Lobatto split \(p=50033\);
+all 60 assignments of \(a,c,d\) and the remaining unordered
+pair \(u,t\) are checked. The ordinary reflected weights are
+\(b_z=1/(42L_6(z)^2)\), \(\beta_z=z b_z\), with the shifted
+Legendre \(L_6\). All divisions reduce as units at this
+common place. The two determinant degrees are exact upper
+bounds 3 and 4 with leaders retained; the unit resultant
+therefore rules out a genuine actual \(x\), not only modular
+values. The same-clock earlier case has no stripping of a
+factor. The last two arrays include the cubic leaders. Literal
+stdout is
+```text
+50033 60 [44442, 3989, 11045, 24898, 14947, 25696, 23994, 29345, 25505, 45084, 4892, 6413, 9168, 16344, 22148, 18038]
+```

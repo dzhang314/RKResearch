@@ -583,6 +583,13 @@ def clean_same_outsider():
     repeated_late_probes()
     slot45_same_outsider()
 
+def twice_probe(p3,y):
+    E=[]
+    for j,c in enumerate(p3):
+        mu2=q(y**(j+2)*inv(j+1)*inv(j+2)-2*y**(j+1)*inv(j+1)+y**j)
+        E=add(E,scale(c,mu2))
+    return E
+
 def twice_strict_clean_window():
     place(2617,(41,1098,1309,1520,2577))
     counts={3:0,4:0,6:0}
@@ -599,11 +606,7 @@ def twice_strict_clean_window():
                 p3=null_model(model)
                 cuts=[]
                 for y in gauss:
-                    E=[]
-                    for j,c in enumerate(p3):
-                        mu2=q(y**(j+2)*inv(j+1)*inv(j+2)-2*y**(j+1)*inv(j+1)+y**j)
-                        E=add(E,scale(c,mu2))
-                    cuts.append(norm(E,Q))
+                    cuts.append(norm(twice_probe(p3,y),Q))
                 products[degree]=q(products[degree]*prod_nonzero(cuts,5))
                 counts[degree]+=1
     assert counts=={3:12,4:8,6:8}
@@ -678,7 +681,108 @@ def star_two_early_outsiders():
     assert counts==60 and len(receipt)==5
     print("Width15 two early distinct outsiders, star: 60 Gauss roles, 300/300 probes",receipt)
 
-if "--star-two-early-outsiders" in argv[1:]:
+def star_mixed_models(ga,r):
+    # r is the other Gaussian clock among the first three; their remaining clock is 4-r.
+    gs=[q(z*inv(ga)) for z in nodes]
+    outside=q(4-r)
+    k=q(4*r-2-r*r)
+    assert k and outside not in gs
+    U=[q(-1),2,q(-half)]
+    T=[q(-k-2),q(k+6),q(-5),1]
+    R=[q(-6),18,q(-9),1]
+    Bn=[q(-4-5*k),q(4+k)]
+    B=scale(Bn,inv(3*k))
+    m=mu(U)
+    eta=q(2*inv(3*k))
+    e0=scale(mu(T),-1)
+    f0=mu([q(-half*(k+2)),q(half*(k+4)),q(-half)])
+    D=[q(2*inv(3)*(1-inv(k))),q(2*inv(3)*(1+inv(k)))]
+    Pe=[1,q(-2*inv(k)),q(half+2*inv(k))]
+    Pf=[q(-inv(k)),q(1+inv(k))]
+    Ce=sub(add([q(-k-6)],scale(D,5)),Pe)
+    Cf=sub(add([q(half*(k+4)),1],scale(D,-half)),Pf)
+    Z=[0,1]
+
+    def fifth_pair(v,w):
+        # Regular scaled f equation, as a polynomial in the fifth defect.
+        bv,mv=q(ev(B,v)),q(ev(m,v))
+        bw,mw=q(ev(B,w)),q(ev(m,w))
+        assert bv and mv
+        coeff=q(v-half*bv*inv(eta))
+        C0=q(ev(f0,w)-coeff*mw)
+        C1=q(ev(Cf,w)+coeff*bw)
+        return [q(mv*C0),q(mv*C1+bv*k*half*ev(U,w)),q(-bv*k*half)]
+
+    def graph(t):
+        value=q(ev(B,t))
+        assert value and q(ev(m,t))
+        return q(ev(m,t)*inv(value))
+
+    def divide_clock(fixed):
+        Q,rem=divrem(sub(scale(Bn,ev(R,fixed)),scale(R,ev(Bn,fixed))),[-fixed,1])
+        assert not rem and len(Q)==3 and Q[-1]
+        return Q
+
+    for w in gs:
+        # When the fourth defect is zero, the only two possible fifth defects
+        # follow g(g-U)=0; at an old clock the nonzero old read is a duplicate.
+        for a in [0]+([q(ev(U,w))] if w not in (1,r) else []):
+            lam=q(ev(B,w)*a-ev(m,w))
+            AA=add([q(ev(e0,w)+a*ev(Ce,w))],scale(B,q(lam*inv(eta))))
+            CC=add([q(ev(f0,w)+a*ev(Cf,w)),lam],scale(B,q(-half*lam*inv(eta))))
+            yield "zero4",norm(sub(mul(e0,CC),mul(f0,AA)),m),None,None
+        if w!=1:  # The fixed-clock branch at w=1 has v=1, not an outsider.
+            v=q((2*w+1)*inv(3))
+            assert v not in (1,r,outside)
+            gv=graph(v)
+            Q=fifth_pair(v,w)
+            degree=2
+            if w==r:
+                Q,rem=divrem(Q,[-q(ev(U,w)),1])
+                assert not rem
+                degree=1
+            yield "fixed4",None,[v],(degree,Q,U,T,[v],[w],[q(gv-ev(U,v))],[1],Z,[1],[])
+        if w not in (1,r):
+            gw=graph(w)
+            yield "free4",None,Z,(2,divide_clock(w),U,T,Z,[w],sub([gw],U),[1],[gw],[1],[])
+    for v in gs:
+        if v in (1,r):
+            continue
+        gv=graph(v)
+        n4=[q(gv-ev(U,v))]
+        w=q((3*v-1)*half)
+        yield "fixed5",None,[w],(2,fifth_pair(v,w),U,T,[v],[w],n4,[1],Z,[1],[])
+        yield "free5",None,Z,(2,divide_clock(v),U,T,[v],Z,n4,[1],[gv],[1],[])
+
+def star_mixed_early_outsiders():
+    place(2617,(41,1098,1309,1520,2577))
+    counts=dict.fromkeys(("zero4","fixed4","free4","fixed5","free5"),0)
+    products={name:[1,1,1] for name in counts}
+    for ga in nodes:
+        gs=[q(z*inv(ga)) for z in nodes]
+        mesh=[q(c*ga**j) for j,c in enumerate(P)]
+        for r in gs:
+            if r==1:
+                continue
+            for name,exc,outside,model in star_mixed_models(ga,r):
+                counts[name]+=1
+                if name=="zero4":
+                    assert exc
+                    products[name][0]=q(products[name][0]*exc)
+                    continue
+                Q,unit=monic_graph(model,compose(mesh,outside))
+                p3=null_model(model)
+                F=[norm(probe_at(p3,z,0),Q) for z in gs]
+                G=[norm(twice_probe(p3,z),Q) for z in gs]
+                for j,val in enumerate((unit,prod_nonzero(F,5),prod_nonzero(G,5))):
+                    products[name][j]=q(products[name][j]*val)
+    assert counts=={"zero4":160,"fixed4":80,"free4":60,"fixed5":60,"free5":60}
+    print("Width15 two early distinct outsiders, mixed STAR counts",counts)
+    print("Exact cubic/graph, one-strict and twice-strict products at p2617",products)
+
+if "--star-mixed-early-outsiders" in argv[1:]:
+    star_mixed_early_outsiders()
+elif "--star-two-early-outsiders" in argv[1:]:
     star_two_early_outsiders()
 elif "--twice-strict-clean-window" in argv[1:]:
     twice_strict_clean_window()

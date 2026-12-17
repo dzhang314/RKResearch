@@ -2262,3 +2262,172 @@ for a nonzero scalar polynomial of degree
 at most three. This earns the shifted cubic
 profile, not the zero-core early quadratic
 read argument or any subsequent exclusion.
+
+## One-core full spread: a scoped nonzero-total transfer, not the early norm
+
+**Scope.** Use the same real strict width-19 ordinary aligned
+proper nonlocal ERK12, active mixed 15/16, no local \(L_6\),
+wholly raw fifth, full rank-seven raw sixth spread and
+\(U=F_2\) rank one. Keep the **pointwise** \(h\odot v=0\)
+branch for \(v=Ad\) in the intrinsic split above.
+Here some numerical \(h\)-pool is nonzero. This transfers
+the checked zero-core nonzero-total tail exclusions and
+two fixed-cubic reconstructions, but **not their final
+three-primitive norm** or a chart closure. No new replay.
+
+### The physical and graded substitutions
+
+Use the exact census above:
+literal dirty2 with nonzero \(d\) only there, five quiet
+\(v\)-heads at distinct clocks with \(\sigma_j\ne0\),
+and six active clean raw \(w\)-heads at distinct clocks.
+The two head sets can share clocks; “quiet head” here is a
+physical position, not a deleted label. The true banks are
+\(F_5=\mathbb Rd+vP_2+w\),
+\(F_6=\mathbb Rd+vP_3+wP_1\), and
+\(v^{\odot2}=vR_3\), \(\deg R_3\le3\). Thus the one literal
+axis plus five quiet heads replace the **six** zero-core
+dirties. On literal2 \(h_2=\sigma_2=0\) by true \(d\in E_6\),
+so an actual living \(A\)-row has no dirty2 tap (also
+\(Ad=v\) is raw).
+
+Write \(X=C,\ Y=I-C,\ \alpha=c_{15}=c_{16},\ a=1-\alpha\),
+\(G=F_0/(X-\alpha)\). In
+\(\tau=F_0(C)\mathbf1-T\in F_6\), the affine \(w\)-multiplier
+is \(\nu(X-\alpha)\) by actual raw15 with \(d=v=0\) and
+\(w\ne0\). If \(\nu=0\), every active raw head clock is
+preterminal Lobatto, leaving at most six \(h\)-labels
+and making all scalar totals zero. Hence \(\nu\ne0\);
+the other five active raw labels are off the preterminal
+living grid. Their only clean raw/living overlap is the
+actual inlet at \(\alpha\). The ten \(hP_9\) moments thus
+give the same eleven-pool barycentric measure as the
+tracked zero-core cutoff.
+
+The real fifth carrier \(g=G(C)\mathbf1-\nu w\) is
+zero at every other clean raw and preterminal living
+site except the inlet. The \(h\odot w\) six-head measure
+and the eleven-pool total-\(h\) measure make its inlet
+part \(h\)-neutral just as in that cutoff: at the five
+off-grid heads \(w=G/\nu\), and at \(\alpha\) the
+barycentric head pool is \(H_\alpha F_0'(\alpha)/\nu\).
+Thus the inlet part is the actual \(v_0\)-line with
+nonzero \(\sigma\)-read. Its literal2 value need not
+be zero but \(\sigma_2=0\); the terminal is \(\sigma\)-
+and \(A\)-inert. On the five quiet heads \(z_i\),
+\(\sigma_i v_i\propto1/\prod_{j\ne i}(z_i-z_j)\) by four
+true \(\sigma vP_3\) moments. Accordingly the actual
+ratio \(g_i/v_i\) is fitted by a degree-at-most-four
+\(R\) whose leading coefficient is nonzero:
+\(\sigma g=0\) makes that coefficient proportional
+to the negative of the actual inlet \(\sigma\)-read.
+Here the zero-core degree-five fit has become degree
+four, and the literal \(d\) direction remains separate.
+
+The adjacent-tail argument above now
+has no repeated 13/14 case: the only candidate
+raw13/living14 proper repeat off \(\alpha\) is forbidden
+by the actual clean overlap census. Quiet \(v\)-heads
+cannot be 13 or14 since \(K\) there is zero whereas
+\(K=s_*\sigma\ne0\) on a quiet head. Thus either both
+13/14 live or one is the actual \(q_*\)-raw, with
+\(A_{14,13}=0,\ U_A\) supported through12 and \(K\)
+through11. All five quiet heads and literal2 are
+through11; 12 is active raw or proper living, with
+three distinct clean clocks at 12–14.
+
+### Actual detection and permitted consumers
+
+Before 15, for a true column with scalar \(P\), literal
+core coefficient \(\xi\), \(v\)-coefficient polynomial
+\(B\) and \(w\)-coefficient polynomial \(\ell\), the clean
+read is \(\widetilde P=P+G\ell/\nu\) (at a living site
+before15, \(G=0\)). On a quiet head the read is
+\(\widetilde P+v(B-R\ell/\nu)\). Literal2 is read
+separately via \(d_2\ne0\).
+
+* Through12 there are six clean labels. For \(E_5\) the
+  six clean zeros kill \(\widetilde P\); the five quiet
+  zeros kill \(B_2-R\ell/\nu\), and its nonzero leading
+  degree-four term kills the constant head \(\ell\).
+  Literal2 then kills its core coefficient. Thus actual
+  \(E_5\) injects through12.
+* For \(E_6\) through13 use \(P_6\) to fill seven clean
+  labels. Vary the constant term of \(\ell\) while
+  compensating \(P\) by \(G\); \(P_3+\mathbb RR=P_4\)
+  fills the five quiet heads. Literal2 is independent.
+  Thus true rank thirteen and kernel exactly the
+  known actual \(T\).
+* True \(E_7=\operatorname{Ann}(hP_2)\) has rank sixteen.
+  Its raw kernel is \(d+vP_4+wP_2\) of rank nine:
+  six active raw head reads see three independent
+  \(w\)-marks, the five quiet heads see all five
+  \(v\)-marks, and literal2 is separate. The seven
+  scalar dimensions are \(P_6\) on the living grid.
+  Through14 \(P_6+G P_2\) fills the eight clean
+  labels, and the quiet/core directions fill the
+  other six slots. Thus true rank fourteen with
+  kernel exactly the actual \(T,v_0\).
+  The ordinary two-clock test detects \(F_7\)
+  through14. Its pure living trace is still
+  \(\lambda=JF_0\) by the actual terminal alias.
+
+These are the ranks and scalar forms, not structural
+identifications of each original quadratic defect.
+In the tracked
+this note
+consume them as follows:
+
+1. The `Nonzero-total U0: the actual 12–14 cutoff`
+   argument detecting \(F_7\) through11 iff
+   \(U_{A,12}\ne0\) uses only the true raw kernel and
+   weighted/clean suffix, \(h\)-measure and scalar
+   \(\lambda\). Its two-vector proof for \(E_5\)
+   injectivity through11 uses those and the above
+   true \(E_5/E_6\) ranks, not the quadratic shape.
+   If \(U_{A,12}=0\) and a true fifth clears through11,
+   the zero retaps put its advance in the terminal
+   line as before. A pure fifth clearing the early
+   quiet heads and clean heads is zero here as well:
+   \(w\) from distinct active reads, \(vP_2\) from
+   the five quiet reads, and \(d\) from literal2.
+2. The `one true degree-six row` proof now excludes
+   zero advance and numerical forward-unit12
+   unchanged. Its possible “dirty 10/11” is a quiet
+   \(v\)-head, with \(U_A=0,K=s_*\sigma\ne0\).
+   The same is true for the dirty11 proof: in its
+   actual \(E_5\) pivot, \(p+\eta G=\kappa H_5\)
+   on the five clean reads through10, and if
+   \(\kappa,\eta=0\), four earlier quiet heads
+   already kill \(vP_2\) (plus literal2 kills \(d\)).
+   All its real two-tap terms and its fixed
+   113 checks depend only on these scalar
+   profiles and original \(\beta,h\) clocks.
+3. With quiet11 gone in that sense, the tracked
+   quiet **clean** 11 cut and the two clean-cubic
+   reconstructions have the same paid \(E_5\)
+   pivot, \(K A\) moment, actual \(Av\) effective
+   scalar and nonzero normalized \(Jp\) multiplier.
+   Their \(H_6\) hull depends only on the eleven
+   \(h\)-pools. In the same both-living and
+   \(q_*\)-tail inventories (with the same
+   \(2a-d-1\) proper-pair guard for the latter),
+   the first three nonorigin active clean raws
+   therefore have exactly the same reconstructed
+   cubic clocks, in some actual chronological order.
+
+**Open step.** Do not apply the final rank-six
+early norm. The replacing head is \(v=Ad\) of
+grade three, with cubic \(R_3\), not a grade-two
+quadratic defect. In particular the old first
+mask \(Xv\) is grade four, whose advance can
+already have the \(w\)-read in true \(F_5\),
+and the old last three-clock mask is grade
+six, whose advance can have the true seventh
+\(\lambda\)-trace. The distinct literal2 is not a
+sixth member of the \(R_3\) coordinate model.
+These are real grade/ledger losses, not solved
+by declaring the cubic positive or padding the
+old quadratic norm. No zero-total transfer,
+nonzero-\(\sigma\)-coefficient case, or whole
+one-core exclusion is claimed.

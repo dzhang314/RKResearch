@@ -7427,3 +7427,113 @@ python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-sole-origin-
 ```
 
 Source SHA-256 `b5e3a7886d079ba701fb82f7d20d22250cb8120e918cd91a1ef90e497595c16f`. Canonical exit0 stdout 2394 bytes SHA-256 `0fc14108235ccaa353ee97d92d4911075513eb421d351bc479ea9622c16f6dcc`, with the 2294-byte origin chronology prefix `baba2c01acf7f500c56d843fb9fe6753dcac5a610310b031d54c2ca8981a84d0` byte-identical. The only new line is `sole-origin actual early split 3 or 6/7 283 [(30, 116, 0), (30, 261, 1), (30, 95, 0), (30, 128, 2)]`.
+
+## A sole proper overlap at raw 8/9: the real retap and the missing homogeneous mark
+
+**Exact scope.** Real strict aligned width-19 ordinary ERK12 proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread, wholly raw \(F_5\), actual active raw15/living16, \(U=F_2=\mathbb Rd_0,\ v=Ad_0,\ \sigma=h\odot v\). Both numerical measures are nonzero and first proper living is actual13, in the usual distinct-raw11/12 cut. There are three exterior raw doubles, exactly one on the preterminal grid, at a proper forward clock \(j\), and its two actual raws are 8 and 9. Assume actual7 does not repeat actual6. Then the actual \(A_{9,8}\) and the actual fourth input \(\phi_8\) below are both nonzero. This forbids only a zero effective retap in this placement; it is not a proper-overlap exclusion or a transfer of the origin-hull rank.
+
+### Why the two-read rank is not the origin rank
+
+Use the proved proper-overlap gauge \(w\) with \(w_i=W(C_i)\) on every exterior raw off \(j\), where \(W\) is the forward preterminal hull divided by \(X-j\). Do not give the two raws at \(j\) this value. The only later living read at \(j\) has \(v=w=0\); it is one of the other proper lives, not the inlet, since otherwise raw15 would be a third exterior \(j\)-raw. On these three actual coordinates the true \(E_5+\mathbb RT\) features are \(1,v,w\). Therefore \(D_j=v_8 w_9-v_9 w_8\ne0\) by no local \(L_6\).
+
+Take the genuine supported fifth \(f\) through10 from the usual first13 pair proof, with scalar \(p\), coefficient \(\eta_f\) of \(w\), and a \(v\)-quadratic. Its two actual zero raw reads are **nonhomogeneous** in the heads:
+\[
+                       \eta_f D_j=(v_9-v_8)p(j).              \tag{1}
+\]
+The proper living \(p(j)\)-read has not cleared. In particular for \(j=1-u\) or \(1-t\) the actual \(Z_u,Z_t=-C_u,-C_t\) in the fixed pair recovery are nonzero, so (1) forces a nonzero \(w\)-coefficient rather than killing it.
+
+For a small exact countermodel to the inference from those two raw zeros alone, normalize \(W(j)=1\) and take on the two raws and the living coordinate \(v=(1,2,0)\), \(w=(2,3,0)\), \(h=(-4,1,-2)\). The localizer \(g=1-w=(-1,-2,1)\) has both \(h g=0\) and \((hv)g=0\), and \(D_j=-1\). Nevertheless \(f=1+v-w=(0,0,1)\) has nonzero scalar and nonzero \(w\)-coefficient. These are exact local feature data, not an RK tableau or a model of all the paid early advances.
+
+### One calibrated subtraction pays the actual retap
+
+Put \(q=C_{33}, b=2q,\ x=C_{66},y=C_{77}\), \(\gamma=C_{22}\ne0\). The offsets \(q,b,x,y,j\) are distinct and nonzero: \(b\) is the completed critical double (off-grid because the sole overlap is the actual 8/9 pair), \(x\) is fresh, 7 cannot return to \(q,b\) or repeat \(x\) in the asserted scope, and no earlier raw can be a third raw at \(j\). If 7 were zero, the same combined fifth below would give \(v_7=0\), while the off-\(j\) gauge gives \(w_7=W(0)=0\); this is forbidden by its actual contrast with literal1.
+
+Use the old true fourth \(\phi=X^2(X-b)^2-(4q/\gamma)(X-b)v\) with literal2 correction, and \(\psi\) with scalar \(X(X-q)(X-b)(X-x)\), also corrected at literal2. Both clear through6. As in the sole-origin chronology, their actual fifth combination \(A(\phi+4\psi)\) equals \((C-x)\phi\) off literal2: the primitive is \(X^2(X-b)^2(X-x)\), the common real nonzero \(W(b)\) and unequal \(v\)-reads pay removal of the \(w\) coefficient, and the actual \(b,x,q\) fits pin its \(v\)-quadratic. Thus \(\phi_7=0\) and the actual \(v\)-reads at \(q,x,y\) are \((\gamma/4q)X^2(X-b)\). In particular \(A\phi\) clears through8, and its actual raw9 read is \(U_9=A_{9,8}\phi_8\).
+
+Let \(J_F=J_{\rm fwd}(X^2(X-b)^2)\). The true fifth \(A\phi\) has scalar \(J_F\). The exact determinant for its two early raws on the proper fibre is
+\[
+                     \eta_{A\phi}D_j=(v_9-v_8)J_F(j)+v_8U_9 ,
+                     \tag{2}
+\]
+retaining the real retap. If \(U_9=0\), subtract the genuine \((p(j)/J_F(j))A\phi\) from \(f\); \(J_F(j)>0\) since the proper forward clock \(j>0\). This true fifth now clears through9, the scalar \(\widetilde p(j)\) is zero, and (1), or the invertible real head pair, kills its \(w\)-coefficient. Its \(v\)-quadratic has roots \(b,j\) by the actual pairs. Hence for some real \(k\)
+\[
+                   \widetilde p(X)+k X^2(X-b)^2(X-j)
+\]
+vanishes at the six distinct actual labels \(0,q,b,x,y,j\), using the paid cubic reads at \(q,x,y\). Its degree is at most five, so it vanishes identically. Thus \(\widetilde p'(0)=0\), and \(J_F'(0)=0\) gives \(p'(0)=0\).
+
+But the *same* supported fifth measured in the V2 usual pair has fixed scalar \(p/X\) up to a nonzero common factor, from the five proper reads of its already paid \(K,KY,KA\) moments. The one reused interpolation below certifies its constant coefficient \(p'(0)\ne0\) at all 30 proper roles. Therefore \(U_9=A_{9,8}\phi_8\ne0\). This is a literal nonzero retap and a nonzero fourth read, not a claim that \(v_8\ne0\) or that the original \(f\) loses its \(w\)-head.
+
+### Single fixed arithmetic guard
+
+Execute the sibling literally on stdin with the pinned supported-fifth closure source as the first argument, the tracked first13 distinct V2 checker as second, then the same unchanged V2 arguments. It reads only the closure source's reviewed scalar-interpolation function; it does not run or assume the sole-origin exclusion. No role is enlarged.
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-proper-overlap-retap-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-d3-sole-origin-supported-fifth-closure-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `070014b68cbe270f285b46f9971d165ddc113b48e6a93dffc855460b3e3291ca`; interpolation provider SHA-256 `b5e3a7886d079ba701fb82f7d20d22250cb8120e918cd91a1ef90e497595c16f`. Exact exit0 stdout 2119 bytes, SHA-256 `c5508278821432a60fe31faac55deade649afebbf5f9ae6b3029ce347670c7e3`, old V2 2053-byte prefix `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee` unchanged. Sole new line: `proper overlap supported p derivative at origin 283 [(30, 33, 0)]`.
+
+## Proper overlap: a reusable nonhomogeneous whole-fibre identity
+
+Use the real proper doubled overlap whose two active exterior raws are \(i,k\) and whose one living mate is \(\ell\) at the same clock \(j\). In the already earned divided-marker gauge of the exact three-double/one-overlap chart, the localized probe has the actual reads \(g=W(j)\mathbf1-w\) **on this fibre**, with \(W(j)\ne0\), \(h g=0\), and \(\sigma g=0\), \(\sigma=hv\). The inert terminal correction is outside this fibre. At the living mate \(v_\ell=w_\ell=0\). A literal2 at the same clock is \(h\)-quiet and does not contribute to these pools. Neither the two exterior raws nor the living read is identified with its numerical pool.
+
+Write \(H=\sum h_i,\ \Sigma=\sum h_iv_i,\ \Theta=\sum h_iv_i^2\) for the actual pooled values at \(j\), and \(\Delta_j=H\Theta-\Sigma^2\). For any true fifth with actual reads \(f_i=p(j)+R_2(j)v_i+\eta w_i\) on these three coordinates, let \(X_f=\sum h_if_i,\ Y_f=\sum h_iv_if_i\) be its supported pools there. The exact identity, without any cutoff or determinant hypothesis, is
+\[
+ \begin{pmatrix}X_f\\Y_f\end{pmatrix}
+  =\begin{pmatrix}H&\Sigma\\\Sigma&\Theta\end{pmatrix}
+    \begin{pmatrix}p(j)+\eta W(j)\\R_2(j)\end{pmatrix}.
+\]
+Indeed \(h g=\sigma g=0\) replace \(hw\) and \(hv w\) in the two sums by \(H W(j)\) and \(\Sigma W(j)\).
+
+**Where the prior determinant is used.** The existing pooled numerator \(\Delta=L_hG_2-P_mG^2\) for three doubles with exactly one overlap double is a nonzero scalar times the off-grid singleton hull: it has that many forced simple sites, degree no larger, and is nonzero at an off-grid double. The proper overlap is not one of those singleton sites, so \(\Delta_j\ne0\) by its known nonzero barycentric denominators. Thus one can recover the true affine \(v\)-read and constant head amplitude from the pooled marks; in particular
+\[
+       \eta W(j)=\frac{\Theta X_f-\Sigma Y_f}{\Delta_j}-p(j).
+\]
+Equivalently, local rank with the living row \((1,0,0)\) gives \(\Delta_j=-\det(v,w)h_i h_k(v_k-v_i)/W(j)\ne0\); the division-free matrix identity does not need either proof of invertibility.
+
+**Only if both raws are before the supported-fifth cutoff.** Then their physical \(f\)-reads are zero, so \(X_f=h_\ell p(j)\) and \(Y_f=0\). This gives
+\[
+   \eta W(j)
+     =-p(j)\frac{(H-h_\ell)\Theta-\Sigma^2}{\Delta_j},
+   \qquad (H-h_\ell)\Theta-\Sigma^2=h_i h_k(v_i-v_k)^2\ne0 .
+\]
+Thus the normalized head follows from the whole second pool and the true living read, not from equating either raw to a numerical pooled mean. In this placement \(\eta=0\) exactly when \(p(j)=0\); the origin's homogeneous conclusion does not automatically transfer. If one raw remains in the support, keep both actual supported pools in the general identity instead. For example, at the common first13 \(u,t\) reads where both raws cleared, the actual nonzero scalar model forces \(\eta\ne0\). No chronology advance, new exclusion, or numerical checker is claimed.
+
+### Proper 8/9 overlap: the second whole moment measures the literal retap
+
+Keep exactly the earlier three-double, sole proper overlap, standard first13 full-raw-sixth one-core placement: the doubled proper forward clock \(j\) has its exterior raws at actual 8 and9, and raw7 does not repeat actual6. Use its already proved genuine fourth \(\phi\) through7 and actual \(U:=(A\phi)_9=A_{9,8}\phi_8\ne0\), with \((A\phi)_8=0\). This note is only a relation on that fibre, not a new chronology or exclusion.
+
+Let \(h_\ell\) be the actual living \(h\)-read at \(j\) and \(H,\Sigma,\Theta\) the three actual whole pools \(h,hv,hv^2\) there. Put \(M=H-h_\ell=h_8+h_9\). In the genuine marker gauge \(w\), the true fifth \(A\phi\) has scalar \(J_F=J_{\rm fwd}F\), quadratic \(v\) coefficient \(R_2\), and constant head coefficient \(\eta\). Here \(F(X)=X^2(X-b)^2,\ b=2q\), where \(q=C_{33}\), and \(x=C_{66}\). These coefficients are earned on the original early rows: both actual 4/5 \(A\phi\)-reads are zero and have common \(W(b)\ne0\), so \(R_2(b)=0,\ \eta=-J_F(b)/W(b)\); the real 3 and 6 zero-reads then determine \(R_2(q),R_2(x)\) using their nonzero \(v\)-reads and the paid gauge \(w=W\) there. The earlier \(q,b,x\) are distinct, \(v_3,v_6\ne0\), and \(W(b)\ne0\) since \(b\) is off-grid. The integrand \(F\) is a nonzero square product, so \(J_F(b)\ne0\) for \(b\ne0\) (no sign asserted for negative \(b\)) and \(J_F(j)>0\) at proper \(j>0\). In particular \(R=R_2(j)\) is the value of that true quadratic, not a free tap fit. Write \(J=J_F(j)\) and \(P=J+\eta W(j)\).
+
+Apply the actual whole-fibre matrix identity to \(A\phi\in E_5\), not to a further advance. Its reads on the two raws and living mate are exactly \(0,U,J\), while the living \(v\)-read is zero. Consequently
+\[
+             L:=H P+\Sigma R-h_\ell J=h_9 U,\qquad
+             V:=\Sigma P+\Theta R=h_9 v_9 U .
+\]
+The raw two-read determinant \(M\Theta-\Sigma^2=h_8h_9(v_8-v_9)^2\) is nonzero, even for signed weights or \(M=0\). The exact retap relation is
+\[
+              U\,L\,(M\Theta-\Sigma^2)
+                 =L^2\Theta-2\Sigma L V+M V^2 .
+\]
+Indeed the right side is \(L^2 h_8(v_8-v_9)^2\). Thus \(U\) is determined by the actual whole \(\Theta\) and the other displayed actual quantities, with \(L\ne0\). No division by \(R,v_8,v_9,M\) occurs. In turn
+\[
+ v_8=\frac{U\Sigma-V}{M U-L},\qquad
+ A_{9,8}=\frac{U}{F(j)-(4q/\gamma)(j-b)v_8},\qquad \gamma=C_{22}.
+\]
+Here \(MU-L=h_8 U\ne0\), and the final denominator is the already paid nonzero literal \(\phi_8\). A literal2 at the same numerical clock stays \(h\)-quiet and contributes to none of these pools.
+
+The only second moment used is the existing \(hv^2\) pool; its earlier payment uses \(vP_3\subset E_6\) and \(\sigma=hv\). The on-fibre matrix uses the true localized fifth's \(h,\sigma\)-neutrality, and all new read equations are for \(A\phi\in E_5\). There is no extra rooted grade, unknown scalar-tap division, or claim that the three whole pools are themselves fixed from clock labels. No new checker.

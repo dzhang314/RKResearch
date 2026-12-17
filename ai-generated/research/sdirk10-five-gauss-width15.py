@@ -1530,8 +1530,9 @@ def ap_cubic_pair_algebra(m,old,raw):
     assert not red(add(raw[0],vm(old,Q[0])))
     unit=norm(Q[-1],m)
     assert unit
-    inv_lead=solve(trans([(vm([0]*j+[1],Q[-1])+[0,0,0])[:3] for j in range(3)]),
-                   [1,0,0])
+    n=len(m)-1
+    inv_lead=solve(trans([(vm([0]*j+[1],Q[-1])+[0]*n)[:n] for j in range(n)]),
+                   [1]+[0]*(n-1))
     Q=[vm(c,inv_lead) for c in Q]
     assert Q[-1]==[1]
 
@@ -4050,7 +4051,8 @@ def zero_kappa_ap_binary():
 
 
 def q3_drop_ring(P):
-    assert len(P)==4 and P[-1]
+    assert len(P)>=2 and P[-1]
+    n=len(P)-1
     def val(A):return divrem(A,P)[1]
     def s(x):return [q(x)] if q(x) else []
     def a(*L):
@@ -4063,7 +4065,7 @@ def q3_drop_ring(P):
         for x in L:z=val(mul(z,x))
         return z
     def ii(x):
-        out=solve(trans([(val([0]*j+x)+[0]*3)[:3] for j in range(3)]),[1,0,0])
+        out=solve(trans([(val([0]*j+x)+[0]*n)[:n] for j in range(n)]),[1]+[0]*(n-1))
         assert m(x,out)==[1]
         return out
     def evalx(C,x):
@@ -4088,10 +4090,12 @@ def q3_drop_ring(P):
     def dotq(x,y):return a(*(m(a0,b0) for a0,b0 in zip(x,y)))
     return s,a,d,m,ii,evalx,val_u,lag,interp,dotq
 
-def drop_q3_one_frame(dat,ga,v,kind,repeat_outside=False,*,outer_client=None):
+def drop_q3_one_frame(dat,ga,v,kind,repeat_outside=False,*,outer_client=None,old_override=None):
     H,k,D,W,e,Un,Tn,mn,Bn,*_=dat
     if kind==3:Q=D
     else:Q=u_eval(mn,[v])
+    if old_override is not None:
+        Q=old_override
     s,a,d,m,ii,evx,vl,lag,itp,dot=q3_drop_ring(Q)
     u=[0,1]
     H0,kk=vl(H),vl(k)
@@ -4237,8 +4241,9 @@ def _ap_drop_fifth_polynomials(Q,fifth,g5,interp):
 
 def _ap_clean_fourth_dirty_fifth_tests(Q,X,U,Jv,raw,ga,gs):
     s,a,d,m,ii,evx,vl,lag,*_=q3_drop_ring(Q)
-    basis=[[0]*i+[1] for i in range(3)]
-    arith=(a,m,lambda f,b:m(f,s(b)),lambda x:norm(x,Q),basis,lambda a:(a+[0]*3)[:3])
+    n=len(Q)-1
+    basis=[[0]*i+[1] for i in range(n)]
+    arith=(a,m,lambda f,b:m(f,s(b)),lambda x:norm(x,Q),basis,lambda a:(a+[0]*n)[:n])
     ap,ps,neg,pm,pe,strict,strip,_=ap_distinct_outer_polynomials(arith)
     P1=strip(raw,X[:3])
     assert len(P1)==2
@@ -4436,6 +4441,118 @@ def ap_three_early_fresh_fourth_clean_complement():
     print("Both clean: 16 graph/16 old first, 64+64 first guards, 192+192 sparse/dense cuts")
     print("Dirty first four/clean fifth: exact resultant 21→12, 16 quartic units, 80+80 probes")
     print("Exact products by noncentral diagonal at p10079:",receipts)
+
+
+def ap_three_early_repeated_gaussian_fourth():
+    from itertools import permutations
+    from sympy import Poly, QQ
+    res,u,v=_ap_fixed_fourth_clean_fifth_old()
+    Q=[-2,1,4]
+    assert Poly(res.as_expr().subs(v,1),u,domain=QQ).gcd(Poly(4*u*u+u-2,u,domain=QQ)).degree()==0
+
+    place(10079,(613,2326,5040,7754,9467))
+    data=ap_early_u_frame()
+    H,k,D3,_,_,U,T,m,B,Ce,Cf,*_=data
+    assert scale(u_eval(m,[1]),6)==mul([-2,1],Q)
+    E0=u_scale(u_mu(T),[-1])
+    F0=u_mu(u_sub([[]]+U,u_scale(T,U[2])))
+    s,a,d,mul0,ii,pe0,red,lag,itp,_=q3_drop_ring(Q)
+    basis=([1],[0,1])
+    sc=lambda x,b:mul0(s(b),x)
+    arith=(a,mul0,sc,lambda x:norm(x,Q),basis,lambda x:(x+[0,0])[:2])
+    ap,ps,neg,pm,pe,strict,strip,_=ap_distinct_outer_polynomials(arith)
+    lift=lambda A:[red(x) for x in A]
+    U0=ps(lift(U),ii(red(H)))
+    T0=lift(T)
+    y,z=[1,1],[1,2]
+    Y=pm([sc(y,-1),[1]],[sc(z,-1),[1]])
+    X1=[[-1],[1]]
+    H0,K3,D0=red(H),red(scale(mul(k,D3),3)),red(D3)
+    ce1,cf1=pe(lift(Ce),[1]),pe(lift(Cf),[1])
+    assert norm(ce1,Q) and norm(cf1,Q)
+    head_lag=lag([[1],y,z])
+    it=trans([solve([[w**j for j in range(5)] for w in range(5)],
+                   [int(i==j) for j in range(5)]) for i in range(5)])
+
+    def detb(A):
+        R=[]
+        for pi in permutations(range(len(A))):
+            term=mul0(*(A[i][x] for i,x in enumerate(pi)))
+            odd=sum(pi[i]>pi[j] for i in range(len(pi)) for j in range(i+1,len(pi)))%2
+            R=a(R,sc(term,-1 if odd else 1))
+        return R
+    def clean_fourth(ga,gs,QQ0,X,F,Jv,fifth):
+        A,_=_ap_drop_fifth_polynomials(QQ0,fifth,F,it)
+        B,_=_ap_drop_fifth_polynomials(QQ0,fifth,[],it)
+        return _ap_clean_fourth_dirty_fifth_tests(QQ0,X,F,Jv,A,ga,gs)+ \
+               _ap_clean_fourth_clean_fifth_tests(QQ0,X,F,Jv,B,gs)
+
+    receipts=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(x*inv(ga)) for x in nodes]
+        graph,simple,same,live=[],[],[],[]
+        for s0 in gs:
+            ss=s(s0)
+            phi=lambda P:pe(strict(P),ss)
+            HT=phi(T0)
+            R=phi(pm(X1,U0))
+            assert norm(HT,Q) and norm(R,Q)
+            Rn=mul0(H0,R)
+            ad=mul0(H0,HT)
+            an=ap(ps(lift(U),HT),ps(Y,sc(Rn,-1)))
+            E=ps(ap(ps(lift(E0),mul0(K3,ad)),pm(lift(Ce),an)),H0)
+            F=ap(ps(ap(lift(F0),neg(lift(m))),mul0(K3,ad)),pm(an,ap(lift(Cf),ps(lift(B),D0))))
+            cross=ap(ps(E,cf1),ps(F,sc(mul0(H0,ce1),-1)))
+            cw=strip(cross,([1],y,z))
+            assert len(cw)==2
+            w=mul0(sc(cw[0],-1),ii(cw[1]))
+            gw=mul0(pe(an,w),ii(ad))
+            dw=d(gw,pe(U0,w))
+            Ew=pe(E,w)
+            c=mul0(H0,ad,ce1,gw,dw,ii(Ew))
+            ic,dc=ii(c),ii(d(c,s(half)))
+            for X in (HT,R,cw[1],Ew,c,d(c,s(half))):
+                graph.append(norm(X,Q))
+
+            p0=ap(ps(T0,sc(R,-1)),ps(pm(X1,U0),HT))
+            F1=strict(p0)
+            F2=strict(F1)
+            assert not pe(F1,ss)
+            fit0=itp(head_lag,[mul0(sc(pe(F1,x),-1),ii(pe(U0,x))) for x in ([1],y,z)])
+            beta=mul0(d(sc(mul0(pe(F1,[1]),ic),-1),pe(fit0,[1])),dc)
+            Z=pm([sc(w,-1),[1]],T0)
+            Zm=strict(Z)
+            V1=strict(pm([s(-s0),[1]],p0))
+            Srow=[pe(p0,ss),[],[],pe(Z,ss)]
+            Mrow=[[],pe(V1,ss),pe(F2,ss),pe(Zm,ss)]
+            for t in gs:
+                if t==s0:
+                    continue
+                tt=s(t)
+                Trow=[pe(A,tt) for A in (F1,V1,F2,Zm)]
+                simple.append(norm(d(mul0(Mrow[2],Trow[1]),mul0(Mrow[1],Trow[2])),Q))
+                if s0==1:
+                    assert Srow[0]==[]
+                    continue
+                same.append(norm(detb([[row[i] for i in (0,1,3)] for row in (Srow,Mrow,Trow)]),Q))
+                for b in gs:
+                    if b==1:
+                        continue
+                    x=s(b)
+                    fx=mul0(sc(R,-1),pe(Y,x),ii(HT))
+                    gx=a(pe(U0,x),fx)
+                    NF=a(pe(F1,x),mul0(gx,a(pe(fit0,x),mul0(beta,fx))))
+                    live.append(norm(detb([Srow,Mrow,[[],[],NF,pe(Z,x)],Trow]),Q))
+        zero4=drop_q3_one_frame(data,ga,1,4,outer_client=lambda *xs:clean_fourth(ga,gs,*xs),
+                               old_override=Q)
+        receipts.append(tuple(prod_nonzero(A,n) for A,n in
+            ((graph,30),(simple,20),(same,16),(live,64)))+zero4)
+    assert len(receipts)==4
+    print("Width15 three early distinct outsiders, regular AP repeated Gaussian fourth")
+    print("Exact clean-fifth old gcd; 80 simple / 64 live at one / 256 other live")
+    print("Four actual clean-fourth quadratic roles: products at p10079:",receipts)
 
 
 def ap_three_early_repeat5_forms(data,v,leg,phi=None):
@@ -5290,7 +5407,9 @@ def five_dirty_pairs_nonquadratic_clean_rank():
     print("p10079: 120 upper-corner units, 600 diagonal units, 120 degree-four ranks 64/70:",
           (prod_nonzero(leaders,120),prod_nonzero(diags,600)))
 
-if "--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth" in argv[1:]:
+if "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:
+    ap_three_early_repeated_gaussian_fourth()
+elif "--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth" in argv[1:]:
     ap_three_early_fresh_fourth_clean_complement()
 elif "--three-distinct-outsiders-three-early-ap-clean-third-gauss-fourth" in argv[1:]:
     ap_three_early_clean_third_gauss_fourth()

@@ -1052,3 +1052,62 @@ Multiplying this model by the paid \(H\varepsilon\) gives exactly the numerator 
 ### Exact reproductions for the fresh Gaussian fourth
 
 From the repository root, run the shared verifier with `--three-distinct-outsiders-three-early-ap-clean-third-gauss-fourth` and `--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth`. Both modes pass with assertions enabled and no stderr. Their stdout SHA-256 values are `0c96393e9e502883b530a3d6ca7cc372fd414514463bc38ea9f8068e2f264d73` and `c17cfad19975a9b903c30dbff820c9b4ea5565f999759c6e70430d50abed400b`. The shared runner still reproduces the existing five-pair quadratic/nonquadratic and corrected STAR controls. Together with the earlier all-dirty result, these checks cover the fresh Gaussian fourth, not a repeated fourth or the opposite placement with a Gaussian fifth.
+
+
+## Regular both-initial AP: the literal repeated Gaussian fourth
+
+**Result.** A real strict width-fifteen order-at-least-ten SDIRK tableau with five nonzero Gaussian pools and exactly three physical exterior singletons on distinct labels, all among the first five, is impossible in the following opening: literal rows 2 and 3 are outside, row 4 repeats the Gaussian clock of row 1, row 5 is the third outside, and the actual AP parameters satisfy \(\kappa\eta\ne0\). Both fourth and fifth defect statuses are covered. Together with the fresh-Gaussian-fourth and lost-degree packets this exhausts the both-initial AP placement with Gaussian fourth. The opposite placement with exterior fourth and Gaussian fifth remains outside; no unrestricted stage bound.
+
+Use the proved singleton ingress and actual rooted \(E_j,F_j\), \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g\), and \(\mu=J-I\). The last five clocks are Gaussian, the diagonal is noncentral Gaussian, exterior \(q,K\) vanish individually, \(qG=KG=0\), and at least nine of the twelve Gaussian stages are clean. Keep the same AP head \(1,y=1+u,z=1+2u\), \(U,T,m=\mu U,B,\eta\) and paid \(H,\kappa,D_3,\varepsilon\) of the actual regular frame. Write \(v=1\) for the physical fourth clock and \(w\) for the third exterior at fifth, \(c=g_4,\ a=g_5,\ f_0=g-U(X)\mathbf1\).
+
+A true \(c=g_1=1/2\) would copy the first padded strict row by the three actual strict moments on the distinct predecessors \(1,y,z\), so it is impossible. Therefore \(B(1)c=m(1)=B(1)/2\) pays \(B(1)=m(1)=0\). The exact \(6H m(1)=(u-2)(4u^2+u-2)\) yields the **actual repeated-fourth** old quadratic
+\[
+                         Q_2(u)=4u^2+u-2=0
+\]
+because \(\eta\ne0\) excludes \(u=2\). The dirty-third numerator \(D_3\) is coprime to \(Q_2\): its residue is \(33u/4-9/2\), whose root \(6/11\) does not satisfy \(Q_2\). Thus the first three are dirty. The literal first-four \(V=(1,x,x^2,g)\) is invertible by \(c\ne1/2\). In particular no use is made of \(\Delta=\eta T(v)/B(v)\) at this repeated clock.
+
+### Clean fourth
+
+For \(c=0\), the same true \(g^2-gU(X)\mathbf1\) vanishes through four and hence globally by \(F_4=ME_2\) and the invertible literal \(V\). Thus \(f_0=0\) on all dirty and \(j=Mf_0\) has the actual clean fourth read \(J_v=U(1)=1/2\ne0\). The clean fourth regular proof reuses its two fifth-tap equations and causal conclusions with **this** old \(Q_2\) instead of the fresh-fourth cubic \(m_n(v)\). In particular:
+* For a dirty fifth, \(a=U(w)\). Formal roots \(w=1,y,z\) copy the appropriate **dirty** literal old row by the full \(V\) solve, even though a **clean** fourth also has numerical clock \(1\). The three exact factors retain an affine fifth graph. The true \(P_{\rm G}\in GE_3=g\mathcal P_3\) fixes \(P_{\rm G}/U\) at the four dirty labels, and restricts any dirty Gaussian to \(1\). The first three distinct clean labels \(v,s,t\) pay exactly the two true grade-four inputs \((X-v)(X-s)f_0\) and the pure dirty quartic, with \(Nf_0=-m\) and \(N((X-v)f_0)\) giving the two actual total clean taps. No argument infers that a later clean stage at \(1\) has the first clean read automatically.
+* For a clean fifth the formal \(w=v=1\) duplicate is the **clean fourth**, not the dirty first. The same true e-residual gives the exact factor and the retained monic cubic. The true wide input \((X-v)(X-w)f_0\) excludes any additional dirty Gaussian label other than \(1\), then the same sparse three-model relation or dense affine \(j\)-fit applies on the first three distinct clean labels. The actual grade-three first-five null provides the ratio \(j_s/J_v=\mu p(s)/\mu p(v)\), exactly as in the fresh clean-fourth proof. All signs and chronology are unchanged.
+
+The old quadratic arithmetic and actual \(V\) supply every former finite-cubic premise in these uses. The new selector uses the same two genuine clean-fourth workers, not repeated proof fixtures.
+
+### Dirty fourth and clean fifth
+
+Here \(F_4=GE_2\). The literally clean fifth pays \(Q(w)=\mu^2U_n(w)=0\) and \(\mu(XU_n)(w)-\mu U_n(w)=0\) via the genuine \(N^2 f_0,N(X f_0)\) as before. The exact \(w\)-resultant of \(Q\) and \(\mu(XU_n)-v\mu U_n-3Q\) at \(v=1\) has no common divisor with \(Q_2(u)\), verified on the retained degree-twelve resultant (the removed \(u^6(u-1)^2(u-2)\) is nonzero). This is exact over \(\mathbb Q[u]\), with no hypothetical \(w\) evaluated at a residue.
+
+### Dirty fourth and dirty fifth: one exact affine fifth graph
+
+The first-five \(E_3\) reads have rank five by four distinct pure clocks \(1,y,z,w\) and the two distinct actual \(g\) at clock \(1\). The same terminal equal-pair argument excludes \(\dim GE_3=6\): it would give six dirty and exactly nine clean Gaussians, whence the forbidden \(X\)-invariant \(E_5\). Hence \(\dim GE_3=5\), the actual first-five null vanishes on all dirty sites, and at the first later clean Gaussian \(s\) its actual \(NF\) is zero and pays its scalar \(\Phi=\mu_s\).
+
+The true first-four nulls now use \(\Delta=c-1/2\) without dividing by \(B(1)\). At physical fifth the paid first-null equation gives
+\[
+ (w-1)(a-U(w))\Phi T+T(w)\Phi((X-1)U)=0 .
+\]
+Put \(H_T=\Phi T,\ R=\Phi((X-1)U)\), both units on the old quadratic by the exact coefficient test. As \(w\ne1,y,z\), cancel precisely \(w-1\) in this equation. The normalized actual fifth defect is \(a_n/a_d\), where \(a_d=H H_T,\ a_n=H_T U_n(w)-(w-y)(w-z)HR\). An actual first-five null and its correctly signed scalar are therefore
+\[
+       F=-R T(X)\mathbf1-H_T(X-1)f_0,\qquad
+       p=-R T+H_T(X-1)U .
+\]
+The paid \(\Phi p=0\) holds identically. These models are independent of the unknown fifth clock.
+
+The two actual fifth defect residuals from the old repeated-1 local provider are
+\[
+ A=e_0(w)+a C_e(w),\qquad
+ C'=z_0(w)+a C_z(w)+\Lambda,\quad \Lambda=B(w)a-m(w).
+\]
+The primitive into fourth uses \(\Lambda/\Delta\): its old \(X^3\)-interpolation discrepancy is zero at \(1\), its \(Xg\) discrepancy is exactly \(\Delta\). The literal fourth fits give
+\(cA=C_e(1)a(a-U(w)),\ cC'=C_z(1)a(a-U(w))\). Cross them and clear the common \(3H\kappa D_3 a_d\); equivalently take \(C_z^n(1)A'-HC_e^n(1)C''\) in the old exact normalization. The result has degree at most four in \(w\). At the formal \(w=y,z\), \(a=U(w)\) by its graph, \(\Lambda=0\), and the true padded old row (equivalently the exact \(T\)-divisibility of \(e_0+UC_e,\ z_0+UC_z\)) gives both residuals zero. At the formal \(w=1\) the graph after cancellation need not give \(a=1/2\); nevertheless \(B(1)=m(1)=0\) and those \(T\)-divisibilities give \(A=(a-1/2)C_e(1)\), \(C'=(a-1/2)C_z(1)\), so the **cross** is exactly zero. Thus the quotient after the three monic factors \((w-1)(w-y)(w-z)\) is affine, with unit leader on \(Q_2\). The actual exterior differs from all three roots. This pays the actual fifth graph and then the literal fourth \(c=C_e(1)a(a-U(w))/A\): \(A\ne0\) is paid both by the tested denominator and by \(R,T(w),C_e(1),a\ne0\) in the true fifth relation. The graph also pays the inversions on \(c\) and \(c-1/2\). Never identify the repeat by clock alone.
+
+### True chronological cuts on the repeated-fourth graph
+
+There is at most one dirty Gaussian after the first five (the two early dirty Gaussian sites are both at \(1\), but physically distinct). Let \(t\) be the first clean Gaussian after \(s\) at a different label. If no intervening dirty stage is live for \(NF\), the strict \(N((X-s)F)\) and \(N^2F\) are zero at both \(s,t\), giving the same simple two-column rank-one clean \(F_5\) cut. It excludes all 80 roles of \(s,t\). If \(s=1\), \(p(1)=0\) and every preceding \(F\)-read at a putative live row is zero, so there is no additional live case there.
+
+Otherwise take \(Z=(X-w)T(X)\mathbf1\in E_4\), a genuine first-five null, and the other genuine inputs \(F,(X-s)F,NF\). If the live dirty \(a_{\rm live}\) has clock \(1\), \(Z,F,(X-s)F\) all vanish there, yielding the three-column cut using only the actual \(s\)-input. If it has a different clock \(b\), its true dirty null gives \(f_0(b)=-R(b-y)(b-z)/H_T\). The \(GE_2\) fit of \(NF-\mu p(X)\mathbf1\) is \(g(Q_{\rm fit}(X)+\theta f_0)\), with \(Q_{\rm fit}\) the quadratic of \(-\mu p/U\) at the literal first three and \(\theta=(-\mu p(1)/c-Q_{\rm fit}(1))/(c-1/2)\) from the literal fourth. Thus \(NF\) at the live row is actually read with no late tap choice. The genuine four-column \(F_5\) determinant has the initial clean input, its negative error model, the live input (only \(NF,Z\) can be nonzero), and the final model row at \(t\), as in the other paid live cases. The already tested simple two-row determinant ensures that at least one of \(\mu^2p(s)\) and \(\mu((X-s)p)(s)\) is nonzero. The actual clean error at \(s\) is therefore nonzero, and the clean error at \(t\) is proportional to it before projection. The projected clean rank at most one forces both the three-column and four-column cuts to vanish; the exact 64 and 256 corresponding norms are nonzero. This argument does not use the six-**distinct**-dirty-clock hull (here physical fourth is a repeat).
+
+
+### Exact replay
+
+Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth`. Independent replays of the frozen and merged sources match: 502 bytes of stdout, SHA-256 `14bb8049224bbac5b0425a7de70c0469603f77225c4a7220744a2207df7c6bed`, exit zero, empty stderr. The merge also preserves the fresh-fourth complement and five-pair nonquadratic outputs. Together with the fresh-fourth results, this excludes a Gaussian fourth in the remaining both-initial AP case. The opposite placement with an exterior fourth and Gaussian fifth is separate.

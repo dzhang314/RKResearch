@@ -9080,37 +9080,40 @@ or ordinary rooted identity in the re-expressed crop is used.
 
 ### 16.7a. Three actual passive reads exclude a rank-one fifth
 
-Suppose a genuine passive fifth \(z\) spans the passive fifth and the
-sixth restricts to \(z\mathcal P_1\). Match all other marked inputs by
-actual fifth coordinate lifts. Through the first three distinct seeded
-proper labels \(R\) from the six pinned proper roots, the only other
-seed-carrying passive labels allowed are zeros with zero fifth read.
-Seed-zero rows can have other clocks.
+Use either actual word orientation and suppose the passive fifth and
+sixth are \(z\mathcal P_0,z\mathcal P_1\). In physical order select
+the first three **nonzero** clocks with seeded passive reads, and
+stop at the first such read of the third. Let \(R\) be the three clocks. Then \(U=XP_R\) and \(XU\) have only hidden
+coordinate marks on this cut: seeded passive clocks are in
+\(\{0\}\cup R\). Match both scalar inputs by genuine fifth axis lifts
+on the whole cut, including the current diagonal. Advancing and
+subtracting the respective discrepancies gives two true sixths with
+passive reads \(g_i(JU)(c_i),g_i(J(XU))(c_i)\).
 
-For each passive clock subtract from every later row its carried
-seed ratio times the first seeded same-clock row. This clears the
-later seeds. The invertible lower triangular, clock-commuting map
-conjugates the primitive and carries the true word flags and hidden
-coordinate lifts; no rooted products are transported.
+These two reads are \(z_i\) times affine clock multipliers. The
+[native nodal fit](../lean/RKCert/NodalPrimitive.lean),
+`rankOne_nodalFit`, proves that the multipliers are independent and
+gives an anchored cubic \(p\) with \(z_i=g_i p(c_i)\) throughout the
+passive cut, including repeated clocks and unseeded sites. No passive
+coordinate change or per-clock pivot is needed.
 
-Put \(K=XP_R\). Through the actual third read, \(K,XK\) mark only
-the paid hidden coordinates. Their compensated sixths read
-\(A=JK|_R,B=J(XK)|_R\) after seed division. Section 2 gives rank two.
-An earlier seed-zero site with nonzero \(z\) would force the two
-affine multipliers to share its clock root, making their rank at
-most one. Thus each such actual spare has zero \(z\)-read on this cut.
+Write \(A=JU|_R,\ B=J(XU)|_R\) and \(\ell=A\times B\). The tested cross
+has nonzero components; independence of the affine pair makes
+\(\ell\) kill both \(p(x)\) and \(xp(x)\) on \(R\). Thus
+\(p(x)\) is a common nonzero multiple of \(1/(\ell_xP_R'(x))\).
+Use the same genuine fifth axes to match the remaining coordinates of
+\(p(C)g\) before advancing a lift of \(z\). Its compensated sixth
+would make \(\ell^{\mathsf T}(Jp)|_R=0\), the forbidden primitive.
 
-The fixed cross \(\ell=A\times B\) has nonzero components. As
-\(\ell\) kills \(z,Xz\), the proper seed-divided profile is proportional
-to \(z_x=1/(\ell_xP_R'(x))\). Fit it by \(p_z=\sum_{x\in R}z_xL_x\)
-on \(0,R\). This matches the whole passive cut, including the
-unseeded rows, and the hidden marks cost at most five. Hence the
-actual sixth primitive requires \(\ell^{\mathsf T}Jp_z|_R=0\).
 The [shared replay](dirk14-six-proper-current-repeat-replay.py)
-\(\texttt{--rank-one-three-passive-reads}\) checks all 20 unordered
-proper triples at each of \(1237,100279\), with cross-component and
-forbidden primitive products \([1068,172]\), \([56369,18292]\).
-The fixed minors lift by §13. No spare contrast or fourth read is needed.
+\(\texttt{--rank-one-three-passive-reads}\) checks the 20 unordered
+all-proper roles, with cross/primitive products \([1068,172]\) at
+\(1237\) and \([56369,18292]\) at \(100279\).
+The [unit-knot replay](dirk14-rank-one-passive-unit-replay.py), with the
+same runner as its sole argument, checks the 15 roles consisting of
+two proper nodes and the rational unit: \([163,608]\), \([64646,86327]\).
+Both use the fixed-minor lift of §13. No spare contrast or fourth
+read is needed.
 
 ### 16.8. Four distinct active doubled labels
 

@@ -667,3 +667,53 @@ Thus neither physical12 status is possible (the separate raw12 route is already 
 ### Exact coefficient check
 
 From this directory run `python -B erk12-maximal-nine-equal-eleven-replay.py`. It verifies the seventh determinant factorization, the degree-60 projection after removal of the guarded factors, and coprimality with each of the four factor projections of degrees 15, 15, 30 and 75. The living-stage-twelve deduction uses the same guard and no new arithmetic. Neither argument excludes a fresh raw followed by a living stage, a living stage eleven, or unrestricted real width 19.
+
+## Fresh raw11 and living12 cannot extend to two mixed fibres through14
+
+**Exact scope.** Real strict aligned width-19 order-twelve ERK12, in the actual proper nonlocal/full-fourth length-three maximal-nine chart, active mixed 15/16 inlet, literal \(F_3=U\) at 2,3 and wholly raw \(F_5\). Assume first nonliteral living at actual9 with \(\tau_9\ne0\), actual living10, fresh exterior raw11 at a clock different from both early living clocks, and actual living12. Use the [fresh-raw proof above](#first-nonzero-tau-living9-a-fresh-raw11-and-raw12-cannot-follow-living10) for true \(F_7\) detection at raw11 and the nonzero affine raw advance. This rules out only when **actual11–14 consist of two mixed clock fibres**, each with one raw and one living read, at two distinct clocks. Both the adjacent and crossed placements are covered; a four-distinct continuation and the other partially repeated continuations are not addressed. No new replay.
+
+### Original columns and the actual eighth kernel
+
+Use original forward clocks \(X=C\), \(D=AX-XA+A^2\), \(Jp(X)=\int_0^X p\), and the complete cubic head \(P\). With literal core correction set \(u=X(P-w)+U,\ \phi=Au,\ \Omega=A\phi\). Let \(a,b\) be the two original living clocks at 9/10 and \(Q=(X-a)(X-b)\). The genuine living model of \(\phi\) is \(f=J(XP)\), and on exterior raws \(\phi=\kappa H_5\), where \(H_5\) is the monic hull of the five earlier exterior raws and \(\kappa\ne0\). The original \(\Omega\) has raw fit \(H_5 L\) with nonzero affine \(L\) and genuine nonterminal living model \(g=Jf+\lambda F_0\), \(F_0=XD_5\). Also \(Du=D\phi=0\), \(\phi=0\) through10 and \(\Omega=0\) through11. Put \(r=X_{11}\); the actual raw11 has \(H_5(r)\ne0\), so \(L(r)=0\), its unique root. The identity of the first two scalar fits, exactly as in the repeated-abscissa proof above but with \(r\) now a fresh clock, gives
+\[
+        g=\rho f+\mu Q f',\qquad \rho=L/\kappa,\quad \mu\ne0,\quad f'=XP.
+\]
+Indeed \(g-\rho f\) is \(P\) times a degree-at-most-three head multiplier and vanishes at the actual \(0,a,b\), with \(P\) nonzero at those sites. Thus it is a multiple of \(XQP\). The coefficient of \(F_0\) in \(g\) is nonzero by the triple origin and double \(a,b\) veto for \(Jf\); the linear coefficient then makes \(\mu\ne0\). In particular at any new preterminal living clock \(z\ne0,a,b\), \(g(z)=0\) implies \(f(z)\ne0\).
+
+Put \(N=D(Xu)\in F_7\). It clears through10 and the actual fresh raw11 read is
+\[
+                         N_{11}=-Q(r)\phi_{11}\ne0.
+\]
+This follows from the two true original living donors \(a,b\), \(Du=0\), and \(A(Xu)=X\phi-\Omega\) clearing through10. The same formula \(N_i=-Q(z)\phi_i\) holds at clock \(z=X_i\) whenever there are no additional nonzero \(u\)-donors, the two-step term of \(D(Xu)\) is zero, and \(\Omega_i=0\): use \(a^2=(a+b)a-ab\) and its \(b\)-analogue on those two original taps. Also \(A(X\phi)=X\Omega-A\Omega\), since \(D\phi=0\).
+
+The genuine \(E_8=P_8(X)\mathbf1+U+wP_5(X)+\mathbb RT\) has rank seventeen and maps onto the nine anchored reads (the eight distinct preterminal anchors and the literal terminal axis). Thus its wholly raw kernel is exactly \(U+wP_5\), of dimension eight, detected through actual12 by the two cores and six actual exterior raw heads through11. The true \(F_8\) has rank at most twelve from its four paid ordinary moments and the literal origin (these five tests are independent already on scalar \(P_4\), by testing \(XP_3^2\)). Its anchored trace has dimension at most four. In each case below there are three independent preterminal trace tests through12: the first two living tests at \(a,b\) are independent on the true seventh scalar trace \(\langle\tau,X\tau,JF_0\rangle\) as in that fresh-raw proof, and a genuine eighth vector with zero earlier living reads has nonzero read at actual12. Hence the true \(F_8\) kernel through12 has dimension at most one.
+
+### Earn \(D(X\phi)=0\) in each physical placement
+
+**Adjacent mixed pairs.** Here 11 raw / 12 living share \(r\), and 13/14 share a different clock \(s\), in either status order. Because \(\rho(r)=0\) and \(r\) is an actual later living clock,
+\[
+             \Omega_{12}=g(r)=\mu Q(r)f'(r)\ne0,\qquad
+             A_{12,11}=\Omega_{12}/\phi_{11}\ne0 .
+\]
+The genuine eighth \(AN\) clears through11 and reads \(A_{12,11}N_{11}\ne0\) at actual12, so it supplies the third trace test above regardless of whether \(N_{12}\) vanishes. Both \(D(X\phi)\) and \(D\Omega\) clear through12: for the former, the only potential adjacent \(\phi\)-donor is at the same clock, with no two-step path. At 13, both potential \(\phi\)-donors still have label \(r\), and \((A(X\phi))_{12}=r\Omega_{12}\); hence the actual \(D(X\phi)\)-read at 13 is \(r(D\phi)_{13}=0\).
+
+If \(\Omega_{13}\ne0\), the true \(0=(D\phi)_{13}=(r-s)\Omega_{13}+A_{13,12}\Omega_{12}\) pays \(A_{13,12}\ne0\). Then \((D\Omega)_{13}=(r-s)A_{13,12}\Omega_{12}\ne0\), which detects the kernel. If \(\Omega_{13}=0\), that same equation kills \(A_{13,12}\); the actual sum \(\Omega_{13}=A_{13,11}\phi_{11}+A_{13,12}\phi_{12}\) kills \(A_{13,11}\) as well. This cannot be a raw13, whose genuine \(H_5(s)L(s)\ne0\). Thus 13 lives with \(g(s)=0\), \(f(s)\ne0\), and the two original living donors give \(N_{13}=-Q(s)f(s)\ne0\) (both intervening taps were just killed). The true \((X-r)N\in F_8\) clears through12 and detects the kernel at 13. In both possibilities \(D(X\phi)=0\) globally.
+
+**Crossed mixed pairs.** Here 11 is raw \(r\), 12 lives at \(s\ne r\), and the later two reads are living \(r\) and raw \(s\) in either physical order. The actual adjacent \(D\phi=0\) kills \(A_{12,11}\), so \(\Omega=0\) through12, \(g(s)=0\), \(f(s)\ne0\), and \(N_{12}=-Q(s)f(s)\ne0\). This is the third genuine trace test. A true eighth kernel vector is
+\[
+ k_8=(X-s)N-c_*wH_5+U_*,\qquad
+ c_*=\frac{(r-s)N_{11}}{w_{11}H_5(r)}\ne0,
+\]
+with the harmless literal core correction. It clears through12, and at the actual later raw \(s\) its read is \(-c_* w_i H_5(s)\ne0\) since that raw is distinct from the five earlier heads.
+
+The true \(D(X\phi)\) clears through12 by the paid zero tap. If the raw \(s\) is 13, its direct \(D(X\phi)\)-read is \(r(D\phi)_{13}=0\) (the \(s\)-donor contributes zero clock difference and the square term is absent). If the raw \(s\) is 14, the actual 13 is living \(r\); through 14 the potential \(\phi\)-donors have clocks \(r,s,r\). At 14 the direct \(s\)-term vanishes, and the sole possible square contribution is through 13, where \(A(X\phi)_{13}=r\Omega_{13}\) because \(\Omega\) clears through12. Hence the same literal identity \(D(X\phi)_{14}=r(D\phi)_{14}=0\) holds. Since \(k_8\) detects the kernel at that raw \(s\), again \(D(X\phi)=0\) globally.
+
+### Two clock marks advance to the actual last two living reads
+
+There are eight exterior raws in total. Five are before 9, two more occupy the mixed 11–14 bank, and the last is the prescribed raw member of 15/16. Thus actual 17,18,19 are living; call the proper 15/16 clock \(p\), and the 17/18 clocks \(u_*,t_*\). The five labels \(r,s,p,u_*,t_*\) are distinct by the actual distinct preterminal anchors. The terminal is at \(1\), with \(h_{19}=0\); \(h_{17},h_{18}\ne0\) by the complete-head anchored pool theorem. In particular \(t_*\ne1\): strictness gives \(h_{18}=-\beta_{18}(1-t_*)\), where \(\beta=b(I-C)\) has terminal read zero. The 17 clock may equal numerical \(1\); do not assume it away.
+
+For any physical row form the pooled numbers \(\sum_{j<i:c_j=z}D_{ij}\phi_j\). Each actual identity \(D(X^m\phi)=0\) is exactly its \(m\)-th clock moment at each row. The first two marks \(m=0,1\) were just earned. Through actual16 there are at most the two contributing donor labels \(r,s\): all earlier reads through10 are zero, and the strict adjacent 16←15 entry of \(D\) is zero at its same clock \(p\). Thus \(D(X^2\phi)\in F_9\) clears through16. Its three paid \(bP_2\) moments kill 17–19 if their labels are distinct. If 17 shares the terminal label, the same moments first kill 18 and the combined unit pool, and the paid \(h\)-moment (cost \(2+9=11\)), with \(h_{17}\ne0,\ h_{19}=0\), separates the pair. Thus the third mark vanishes. Now through17 the at-most-three earlier labels \(r,s,p\) give \(D(X^3\phi)\in F_{10}\) zero through17, and its two ordinary moments kill the distinct 18/19 labels. Through18 the four labels \(r,s,p,u_*\) likewise give \(D(X^4\phi)\in F_{11}\) zero through18, and the ordinary moment kills the terminal.
+
+At actual18 and19 these marked equations separate the singleton physical17 and18 donor pools wherever present. In particular \(D_{19,18}\phi_{18}=0\) forces \(\phi_{18}=0\): \(D_{19,18}=(t_*-1)A_{19,18}\ne0\) by strict adjacency and the original alignment \(b_{19}A_{19,18}=\beta_{18}\). Also \(D_{18,17}\phi_{17}=D_{19,17}\phi_{17}=0\). If \(\phi_{17}\ne0\), then \(A_{18,17}=0\) by distinct adjacent clocks, and \((u_*-1)A_{19,17}=0\) by the only possible square path in the actual \(D_{19,17}\). Alignment then gives \((1-u_*)\beta_{17}=0\), and \(h_{17}=2\beta_{18}A_{18,17}-\beta_{17}(1-u_*)=0\), impossible even if 17 is a numerical unit. Hence \(\phi_{17}=0\) too.
+
+The actual true fifth scalar \(f\) now vanishes at the two distinct \(u_*,t_*\), both distinct from its earlier two nonzero roots \(a,b\). Together with the double origin this exceeds degree five. The two mixed fibres through14 are therefore impossible, with all actual retaps and the optional preterminal unit handled.

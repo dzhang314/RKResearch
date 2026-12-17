@@ -168,3 +168,64 @@ The maximal invariant fifth \(K\) contains the cubic and has rank \(r\le2\) by t
 As a further direct consequence in this \(m=6\) residual, the corresponding forward dead annihilator \(W\) has rank five and is invariant. It contains \(F_5^+\) by \(5+8\) and contains the singleton exterior axis. A rank-four forward fifth would give \(F_6^+=F_5^++CF_5^+\subset W\), hence \(F_6^+=W\) invariant, forbidden. Therefore \(f_5^+=3\). The clock hull of the forward cubic is inside \(W\), so \(k_+\le5\), with five possible only if the exterior block is active. In this scope two forward labels already force rank four by the two real fourth axes and the nonzero two-passive primitive determinant on their first two distinct nonzero seeded passives; that determinant needs no fixed-clock restriction. Thus \(k_+\in\{1,3,4,5\}\) is a necessary residual, not an existence claim. This last debit uses neither the new exterior three-axis replay nor any forward actual seventh silence.
 
 Suppliers: \(\texttt{DIRK14-ONE-EXTERIOR.md}\), §18.23 and the reverse-five terminal section of \(\texttt{DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md}\), and the exact proper/unit/support sections of \(\texttt{DIRK14-SEVEN-SHARED-BOTH-SIX.md}\) (including the combined weighted-zero ingress and terminal). No new replay or clock scan.
+
+## The top endpoint of the actual fifth-invariance guard
+
+**Result.** Three **global numerical** cubic blocks cannot fill a rank-three fifth in either real DIRK14 word orientation. This is the top endpoint of the published invariant-enlargement argument, proved directly here so that it does not rely on interpreting strict inclusion notation. In the leaking one-exterior chart it also excludes an actual two- or three-block cubic opposite six effective cubic blocks. No knot pinning, receiver position, or replay is used.
+
+### Two projected primitive reads
+
+Let \(N\) be a real lower triangular matrix in chronological order, \(X\) a real diagonal clock, \(g\) the seed, and \(S\) the output row. Write \(Jp(x)=\int_0^x p\) and \(\Delta p=Np(X)g-(Jp)(X)g\). Assume the scalar moments \(SX^j g=1/(j+1)\) for \(j=0,1,2,3\). Let \(K\) be \(X\)-invariant, with \(SK=0\), and assume \(\Delta(\mathcal P_4)\subset K\). We prove that the induced image of \(NK\) modulo \(K\) has dimension at least two.
+
+Split \(K\) into its numerical clock blocks. Within each block retain the earliest sequentially independent coordinate reads on \(K\) as pivots, and clear every dependent row using earlier same-clock pivots. Let \(\pi\) take the remaining reads after clearing, and let \(E\) reinsert zeros at the omitted pivots. Thus \(\ker\pi=K,\ \pi E=I\), and both maps intertwine the original and retained diagonal clocks. They follow physical order: the \(i\)-th retained row of \(\pi\) reads only its original coordinate and earlier pivots. In particular \(N'=\pi NE\) is lower triangular. Put \(X'\) for the retained diagonal, \(g'=\pi g\), \(S'=SE\), and \(P=I-E\pi\). Then \(P\) has image in \(K\), so \(SP=0\) and the retained scalar moments are unchanged:
+\[
+                  S'(X')^jg'=S E\pi X^jg=SX^jg,\qquad j\le3 .
+\]
+There are at least two distinct **nonzero** clocks with nonzero retained seed. Otherwise \(X(X-a)^2\), with \(a\) the sole such label (or zero if none), would give zero quadrature and positive integral on \([0,1]\).
+
+For any \(p\in\mathcal P_4\) the actual projected defect satisfies
+\[
+ N'p(X')g'-(Jp)(X')g'
+     =\pi\Delta p-\pi NP\,p(X)g \in \pi NK .
+\]
+No exact row-sum or second-order primitive of \(N'\) is assumed. Let \(a,b\) be the first two distinct nonzero seeded clocks in the retained chronology; choose the first physical retained read at each with nonzero seed. For \(p=X(X-a)(X-b)\mathcal P_1\), its marked input vanishes through the second selected read, including the current diagonal. The defect therefore reads minus the two primitives times their nonzero seed factors. Those two linear measurements have rank two: a joint-kernel \(Jp\) would have double roots at \(0,a,b\), impossible for a nonzero polynomial of degree at most five. Thus \(\dim\pi NK\ge2\).
+
+### Apply only to a true global fifth
+
+For exactly three genuine numerical support blocks of \(d=\Delta X^2\), the columns \(d,Xd,X^2d\) are independent and their span is invariant. They are actual fifths. If \(f_5=3\), set \(K=F_5=d\mathcal P_2(X)\); this is global, not a crop or measurement image. Word order pays \(SK=0,\ \Delta(\mathcal P_4)\subset K\), and the true advance \(NF_4\subset F_5\). Also \(f_4\ge2\) from \(d,Xd\), so \(F_4\subset K\) makes \(\dim\pi NK\le\dim K-f_4\le1\), contradiction. This uses only the genuine word grades. In particular a global three-support cubic forces \(f_5=4\) at the DIRK14 tight seam. The old first-clean role when four global axes have just three preceding seeded axes is **not** covered by this argument.
+
+For comparison, an actual two-support cubic also forces \(f_5=4\) without any knot arithmetic: the two cubic block columns are genuine fourths; causal concentration makes them physical axes. On the first two distinct nonzero seeded passive labels use \(X(X-a)(X-b)\) and its first clock shift, matching each actual hidden mark by those fourths. The two compensated fifth primitive reads are independent by the same double-root test, in addition to the two axes. The required passive labels exist because the DIRK14 live quadrature already gives at least seven nonzero seed labels in either orientation, and a two-axis concentration changes seeds at at most two distinct clock labels.
+
+### A leaking one-exterior application
+
+In the published eleven-dimensional dead pairing, six active local cubic tests in one direction (six **effective** tests if the direction is forward) annihilate the actual opposite fifth individually by its six true \(5+(3+j)\le13\) pairings. Their invariant annihilator has dimension five. If the opposite fifth had rank four, its actual sixth would be its first clock enlargement by the one-gain \(5\to6\) guard. It would fill this invariant five-space, impossible by the established quotient lift into the true sixth-to-seventh band. Thus the opposite fifth has rank at most three and its actual cubic cannot have two or three global blocks, by the preceding arguments. In the unpinned one-exterior chart leakage is automatic and the effective forward cubic count is the actual count. This excludes \((2,6),(3,6),(6,2),(6,3)\) there, not the other support pairs.
+
+## The singleton-exterior fifth hull pays the original rooted square
+
+**Scope.** Use the exact pinned twelve-dead singleton-exterior \(m=6\) residual, with the rank-seven actual reflected fifth clock hull \(B_-=K_-+z_-\mathcal P_4(Y)\subset F_8^-\) from the singleton-exterior proof. Its quotient cyclic representative has all five shared clocks and no exterior component; \(K_-\) is a true invariant fifth of dimension two. The result concerns the original forward rooted square, not a product computed after any coordinate change.
+
+Let \(D\) be the original twelve dead coordinates and \(W=(B_-|_D)^\perp\). This is an invariant five-dimensional direct sum over the numerical clocks. It contains \(F_5^+\) by the genuine \(5+8\) pairings (the forward fifth is already pointwise dead from grade six). At the exterior singleton \(B_-\) has zero read, so its unit vector lies in \(W\), leaving only four dimensions of \(W\) across the five shared clocks. Hence \(W_x=0\) for at least one shared clock \(x\). The actual \(d_x\) vanishes there on every dead row (and already vanishes at its weighted mate).
+
+The **original** rooted square \(d^{\odot2}\) has grade six, is actually dead, and annihilates every local component of \(K_-\) by true \(6+5\) pairing. Each such component is itself a genuine fifth because \(K_-\) is invariant. The five original block sums
+\[
+                  \lambda_t=\langle (d^{\odot2})_t,(z_-)_t\rangle
+\]
+have their four moments through degree three zero: \(z_-\mathcal P_3(Y)\subset F_7^-\), since \(z_-,Yz_-\) really are both fifths. Thus \((\lambda_t)\) is on the single constant cofactor line on the five distinct shared labels. One component is zero at the above actual \(d_x=0\), so the entire line is zero. There is no exterior sum because \(B_-\) vanishes at that site. Therefore \(d^{\odot2}\in W\). No other sixth was assumed to have these local zero pairings.
+
+In fact \(F_6^+\cap W\) has dimension four. The true rank-six space \(K_-+z_-\mathcal P_3\subset F_7^-\) is six-dimensional on the dead mask (all these vectors have zero block totals), so its annihilator has dimension six and contains both \(F_6^+\) and \(W\). Their intersection has dimension at least four. If it had dimension five, the actual \(F_6^+\) would equal invariant \(W\), forbidden by the grade-six guard.
+
+If \(k_+=4\) or \(5\), the genuine \(d\mathcal P_3(C)\) has rank four and lies in that intersection by the actual clock advances and invariance of \(W\). Thus
+\[
+                    d^{\odot2}=d\,h(C),\qquad \deg h\le3 .
+\]
+All original nonzero cube values agree within each label. Since \(f_5^+=3\) from the singleton-exterior reduction, the actual fourth and fifth are the cyclic \(d\mathcal P_1,d\mathcal P_2\). The result is arithmetic-free and neither assumes nor proves a position for the exterior site.
+
+### The exterior stage occurs by physical stage six
+
+If the exterior first occurs **after** physical 6, every one of physical 2–6 has clock in \(\{0\}\cup S\); numerical unit can only be the literal terminal before any exterior encounter. Their original forward seeds equal one. The uniform-cubic head of \(\texttt{DIRK14-SEVEN-SHARED-BOTH-SIX.md}\) then has exactly its old leading proper clock domain, despite the missing shared block:
+
+* Stop at the earliest deviation from literal zero and distinct active proper stages. A new silent proper row is genuinely fifth-clean, so the actual old short/840/720 comparisons apply. At an equal proper repeat or a silent numerical zero, subtract its earlier same-clock mate (literal origin for zero); the resulting seedless fifth-clean row has all strictly earlier scalar taps killed by the true moments through degree four. Subtracting its earlier same-clock mate makes an unequal proper repeat an active tied raw and falls in the old proper §18.23 tied tests with at most four earlier seeded proper clocks.
+* At a nonzero-cube numerical zero the subtraction from the literal origin gives an actual active seedless zero. If there are fewer than two preceding proper seeds, its two positive moments make its cube zero. After three or four proper seeds, the genuine compensated numerical-zero tests end at this raw, so no exterior row enters. After two, this actual raw would be physical 4 and its next actual site physical 5 is still strictly before the exterior. A second zero is made silent seedless by subtracting from the original literal row if silent or by the simultaneous original-row difference if active (the two original nonzero zero-cubes are equal by the just-proved rooted square). An equal proper repeat gives a silent raw; a silent proper repeat becomes an active raw of another clock, impossible since both actual affine cube ratios would equal \(u+s\). In the silent cases true \(Ad=0\) kills the only prior raw tap after scalar separation of \(0,u,s\). Hence physical 5 must be the new actual proper seed, active by the true anchored marked hull. This pays the old after-two numerical-zero comparison without assuming any seed beyond the cut.
+* It follows that all five actual physical 2–6 rows are distinct active proper seeds. The true scalar uniform fifth test uses \(Xh(C)\mathbf1\) through that very fifth, \(h\) fixed by the first four proper cube values. The known \(720\)-role marked fifth excludes it. The removed monomial profiles still yield two incompatible actual diagonal equations; the mismatch vanishes at every zero because the original identity \(d^2=dh(C)\) then forces \(d=0\) there, and is nonzero at an actual weighted proper seed. A later exterior read is not used in this cut or in the polynomial recovery.
+
+This puts the exterior by physical 6 for \(k_+=4,5\). The old exact modes already include every required proper tuple; no new calculation. This chronology uses the original square identity and the earlier exact proper-clock tests. It does not close early exterior or the one-/three-forward cases.

@@ -7143,3 +7143,92 @@ python -B ai-generated/research/erk12-one-core-two-nonzero-pools-two-overlap-fir
 ```
 
 Source SHA-256 `d0838f103bd385190dfc0622ed416ebfda7bf39bec1797652852c84083c34c6f`; pinned first argument `6d2586581d283ab3b3bd25295f727d21e224010d71893b9aa25fb9bebfd79f39`. Canonical exit0 stdout 2283 bytes SHA-256 `9d7e1064f5e280a10a3e274176c3bb321145c09815961f67d85b6b0dbe2e6832`, old 2206-byte squarefree prefix `a5b90ba16555abe60c465d5af5caa241fe160ac66f5165bdcc1f12b7b99a168e`. No change to earlier executable paths or receipts.
+
+
+## First proper thirteen: a common raw-ten receiver and one off-grid double placement
+
+**Scope.** Real strict aligned width-19 ordinary ERK12, proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread with wholly raw \(F_5\), original active raw15/living16, \(U=F_2=\mathbb Rd_0,\ v=Ad_0,\ \sigma=h\odot v\), first proper living at actual 13. Apply this here to the remaining **both numerical measures nonzero, at most one on-grid raw double** chart. The receiver itself uses neither numerical measure nor a double census beyond the actual at-most-two raw fibres and unequal-\(v\) contrast. It excludes every exceptional \(S_{12}=0\) placement and gives a fixed quadratic for the actual physical10 clock in the usual cut. If the critical 4/5 double is proper, the off-grid raw3 double cannot be completed at 10, 11 or 12. It does not exclude an earlier completion or a different double in the usual cut.
+
+### Paid first-thirteen facts and the common \(KA\) row
+
+Use \(Y=1-C\), with actual \(s=Y_{10},x=Y_{11},y=Y_{12}\), proper lives \(c,d\) at 13/14 and \(a,u,t\) at 16/17/18; \(a=Y_{15}\) is the inlet. The three sites 10–12 are exterior raws with actual \(h_i\ne0\). The physical adjacent \(A_{14,13}=0\) and first13 true \(F_7\) detector are those already established. The equal-\(x,y\) exclusion also transfers: its two correct actual primitive comparisons use only the \(hf\)-pools of a supported true fifth, ordinary pairing, and the actual unequal-\(v\) contrast, not that either base numerical measure is zero. The corrected proper test and the already proved 30-role off-proper resultant \(157\) are unchanged. For distinct \(x,y\), use the actual cut and scalar/pair portion of the tracked V2 proof, *before* its early inventory: the one-proper tests give both raw clocks off proper, \(W_2(1)\ne0\) excludes forward zero in the usual cut, and the exceptional actual labels are \(x=0,y=q_*\). In either cut \(K=VA^2\) stops through10, and literal \(KA\) through9. No reduction sets the \(12\leftarrow11\) tap to zero in the exceptional cut.
+
+Use the established rows
+\[
+ S=VA=\beta L+h(Y-a)R_1,\quad K=\beta M-hN+s_*\sigma,\quad
+ H=VYD=\ell(Y-a)\sigma,\quad SD\in\mathbb R(Y-a)\sigma,\quad VD=0,
+ \qquad D=AY-YA-A^2.
+\]
+Here \(\beta=b_{\rm out}Y\), \(R_1\) is affine with root \(q_*\) off the proper grid and distinct from \(0,1\), \(M=Y^2(6Y^2-15aY+10a^2)/120\), and put \(v_*=s_*v\). Use the known \(K\)-fit \(N=G_* /(Y-a)\), where
+\[
+ \Pi=(Y-c)(Y-d)(Y-u)(Y-t),\qquad
+ G_*=-4R_1 M/Y+[4R_1(a)M(a)/(a\Pi(a))]\Pi .
+\]
+Thus \(N(0),N(q_*)\ne0\) by the nonzero hull term (at zero \(M/Y=0\), at \(q_*\) the affine factor vanishes). Set \(T=\mathcal I M/M\), \(\mathcal I M(z)=z^{-1}\int_0^z tM(t)\,dt\).
+
+The true cost-six pure compensation \(KA-\beta\mathcal I M\in L_6=hP_4+\sigma P_1\) gives
+\[
+                   KA=\beta\mathcal I M+h L_4+h v_* Q
+\]
+with \(Q\) affine. This is real weighted Fubini on \(E_5\) (and the inert terminal), using \(K-\beta M\) on the true advance in \(E_6\). The five proper living reads fix \(L_4(j)=-N(j)T(j)\). Let \(Q_0=Y-a/2\). Directly
+\[
+ T-Q_0=-5(Y-a)^3/(6Y^2-15aY+10a^2).
+\]
+Using the displayed formula for \(N(j)\) at \(j=c,d,u,t\), and the actual \(T(a)=a/2\), yields the exact degree-four identity
+\[
+                   L_4=-NQ_0-\tfrac16 Y(Y-a)^2R_1.               \tag{1}
+\]
+The original \(h\)-neutral \(v_0\) lives on actual 15/16, with \(\sigma v_0\ne0\). Applying the real \(K, KA\) zeros to it gives \(Q(a)=T(a)=a/2\). Hence the genuine
+\[
+ F:=L_4+NQ=(Y-a)\left[(Q'-1)N-\tfrac16Y(Y-a)R_1\right].           \tag{2}
+\]
+All cuts below retain \(KA_{10}=0\) by actual support. If \(s=a\), the two actual zero \(KA\)-reads at raw10 and raw15 with unequal \(v\) force \(L_4(a)=Q(a)=0\); the real living16 value instead gives \(L_4(a)=-N(a)a/2\ne0\). So \(s\ne a\).
+
+### Exceptional \(S_{12}=0\): no new arithmetic or adjacent zero tap
+
+Here \(y=q_*,x=0\). The actual \(K,KA\) zeros at raw12 give \(F(q_*)=0\). Equation (2) with \(N(q_*)\ne0\) pays \(Q'=1\), so \(Q=Q_0\) and \(F=-Y(Y-a)^2R_1/6\). In particular \(L_4=-NQ_0\) at \(0,q_*\), and both values are nonzero: \(a\ne0\) and \(q_*\ne a/2\). The last inequality follows from the formula \(q_*=aut/[(a-u)(a-t)+ut]\): equality would say \(a=u+t\), impossible at a place over 5 where each of the five proper Lobatto roots reduces to 3. Consequently \(s\) cannot be \(x\) or \(y\): two actual co-clock zero raw \(KA\)-reads with unequal \(v\) would force \(L_4\) to vanish there.
+
+Also \(SD=0\) genuinely: \(SD_{12}=0\) by strictness and \(S\) through12, while at raw12 \(v_*(q_*)=N(q_*)\ne0\) and its real \(h\ne0\), detecting the sole \((Y-a)\sigma\) coefficient. Since \(S_{12}=0\), only the actual \(S_{11}\)-tap contributes to \(K_{10}\). Thus \(0=SD_{10}=(s-x)K_{10}-KA_{10}\) gives \(K_{10}=0\) because \(s\ne x\). The two real zero reads \(K_{10},KA_{10}\) now force \(F(s)=0\), whose only roots are \(0,q_*,a\), all forbidden. No claim about \(A_{12,11}\) is used or earned.
+
+### Usual cut: one fixed quadratic and the off-grid 3/10 exclusion
+
+Here the real \(A_{12,11}=0\) and \(SD=0\) are already paid, as are \(R_1(x)R_1(y)\ne0\). Let \(W=(Y-x)(Y-y)\) be the fixed monic V2 pair. Compute \(Q=-L_4/N\bmod W\); this is its actual affine from the two \(K,KA\) raw zeros. A quotient unit for \(N\), and later for \(R_1\), is verified in the admitted split place. The same role check gives \(L_4\) a unit modulo \(W\); thus \(s=x\) or \(s=y\) would again contradict the unequal-\(v\), actual zero \(KA\) reads. In particular \(W(s)\ne0\). Raw11/12 are also not reflected zero: by (2), \(F(0)=0\) would give \(Q'=1\); both zeros \(x,y\) would then need to lie among \(0,a,q_*\), contrary to the distinct usual pair.
+
+Set \(P_{cd}=(Y-c)(Y-d)\), \(J_*=(Y-a)P_{cd}R_1\), \(I_1=P_{cd}/R_1\bmod W\), and \(B_1=c+d-2Y-\theta I_1\) with \(\theta=1-a/(2t)\). Define \(\lambda=\ell/s_*\), the constant \(P_{cd}R_1/N\bmod W\) by the actual \(H\)-reads at 11/12. At the actual column 10 the two real \(S\)-weighted taps into 11/12 sum to \(K_{10}\), and their \((s-Y)\)-weighted sum is zero by \(SD_{10}=0=KA_{10}\). On the four actual later \(V\)-weighted taps (11/12,13/14), the three consecutive moments in \(s-Y\) are \(S_{10},K_{10},-H_{10}\); the last uses \((VYA^2)_{10}=((SY)A-KA)_{10}=sK_{10}\). Testing the quadratic \(P_{cd}\) kills the two living taps, while \(V_i/S_i=\theta/R_1(Y_i)\) at 11/12 turns that same test into \(\theta I_1(s)K_{10}\). Therefore, using the real \(h_{10}\ne0\),
+\[
+ J_*(s)-\lambda(s-a)v_*(s)+B_1(s)\bigl(v_*(s)-N(s)\bigr)=0 .
+\]
+This is the paired K/commutator identity from the rational raw10 proof, but no profile or singleton ratio is used here. Multiply it by \(Q(s)\) and use the real \(L_4(s)+v_*(s)Q(s)=0\); there is **no** division by \(Q(s)\) or \(v_*(s)\). The actual \(s\) is a root of
+\[
+ \Gamma(Y)=
+ \frac{(J_*-B_1N)Q-[B_1-\lambda(Y-a)]L_4}{(Y-a)W}.
+\]
+The numerator has degree at most five. Its two \(W\)-roots are paid by the real later \(H,K,KA\) reads; the \(a\)-factor is independently paid by the actual inlet \(Q(a)=T(a)\). Thus \(\Gamma\) is a polynomial of degree at most two on the actual chart. The quotient factors are nonzero at \(s\); no finite-field factors are inferred.
+
+The exact roles below give nonzero quadratic leader and nonzero evaluations at \(0,1,c,d,u,t\), in addition to the already forbidden \(s=a\). Consequently the actual 10–12 clocks are three distinct **off-grid** raw clocks (and avoid reflected zero). In particular no off-grid double can consist of two of these three physical sites. For a separate earlier/later placement, suppose the genuine critical 4/5 double is proper with reflected label \(b\). It cannot be \(a\), or raw15 would be a third exterior raw there. Actual raw3 has reflected label \((1+b)/2\), off the preterminal grid by the old mod-five proper-node check. The new \(\Gamma((1+b)/2)\) is a unit at all 120 roles \(b\in\{c,d,u,t\}\), so actual10 cannot be its second raw. The old already paid V2 \(W((1+b)/2)\) guard excludes the same completion at 11 or 12. Together with the original freshness/no-return at 6/7 and the actual early 4/5 pair, the possible second exterior raw at the raw3 clock, if any, can only be physical8 or 9 (raw15 is proper). This does not rule out those earlier placements.
+
+### Bounded exact receipt
+
+The checker pins the tracked three-overlap file only for its existing \(G_*\), exact role and pair providers; it does not use the three-overlap theorem as a hypothesis here. It shares V2's role symmetry: \(c,d\) exchange, \(u,t\) exchange rescales \(R_1,\theta,N,L_4,\Gamma\) by a common nonzero factor where appropriate, and the admitted simultaneous proper complement is recomputed. Rational reflected \(0,1\) stay fixed. Thirty roles at \(283\) give the \(L_4\bmod W\) unit times quadratic leader (102, one complement), and the six-anchor evaluation product (145, two complements); the 120 half-clock roles give product 161, four complements. Required quotient inverses are checked. These exact units prove the fixed characteristic-zero comparisons; they do not reduce an unknown actual clock or tableau coefficient. No real discriminant pilot is used.
+
+From the checkout root, execute the literal sibling note bytes on stdin, passing the tracked d3 checker, tracked V2 checker and the unchanged V2 arguments:
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-first-thirteen-common-raw-ten-replay.py \
+ ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-first-thirteen-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `aa71ca1d8bd6976227cfc15097d1bac832ae6caec825986dc48caaaa9156c520`. Exact exit0 stdout 2209 bytes SHA-256 `4a8a33c81d817649809a58dd9e18372335df60df4299a2a0486f432e541c7400`, unchanged 2127-byte d3 prefix `c7b81cb16d000a484ee5190bcf994ed4be49f78d971f5321b802b58791e04384`. The only new line is `first13 common actual raw10 usual 283 [(30, 102, 1), (30, 145, 2), (120, 161, 4)]`.

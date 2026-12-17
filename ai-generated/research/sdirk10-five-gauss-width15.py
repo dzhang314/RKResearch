@@ -2248,6 +2248,182 @@ def three_distinct_three_early_binary_one_dirty_visible_high():
           receipts)
 
 
+def _binary_distinct_monic_arithmetic(K,anchor,degree):
+    s,_,_,_,_,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,_=binary_distinct_polynomials(K)
+    anchor=trim(anchor)
+    assert len(anchor)==degree+1 and nm(anchor[-1])
+    def divmod_(A,B):
+        A,B=trim(A),trim(B)
+        C=[[]]*max(0,len(A)-len(B)+1)
+        v=iv(B[-1])
+        while len(A)>=len(B):
+            i=len(A)-len(B)
+            C[i]=times(A[-1],v)
+            A=trim(ap(A,neg([[]]*i+ps(B,C[i]))))
+        return trim(C),A
+    def rem(A):
+        return divmod_(A,anchor)[1]
+    def mul(A,B):
+        return rem(pm(A,B))
+    def ev(F,x):
+        r=[]
+        for f in reversed(F):
+            r=ap([f],mul(r,x))
+        return r
+    def inverse(A):
+        L,R=anchor,rem(A)
+        B,C=[],[s(1)]
+        while R:
+            q0,r0=divmod_(L,R)
+            L,R=R,r0
+            B,C=C,ap(B,neg(mul(C,q0)))
+        assert len(L)==1
+        return rem(ps(B,iv(L[0])))
+    return rem,mul,ev,inverse
+
+
+def three_distinct_three_early_binary_one_dirty_two_visible():
+    place(2621,(218,957,1311,1665,2404))
+    K=sqrt2_exact_coefficients()
+    s,_,_,_,_,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,_=binary_distinct_polynomials(K)
+    one=s(1)
+    results=[]
+    for is_ap in (True,False):
+        if is_ap:
+            y,z,hy,hz,Q,U,b,m0,m2,B,_=zero_kappa_ap_models(K)
+            V=trim(strip(ap(pm(B,m0),neg(ps(m2,b))),(y,z)))
+            assert len(V)==3 and nm(V[-1])
+        else:
+            y,z,hy,hz=(2,1),(2,q(-1)),(half,half),(half,q(-half))
+            Q=[s(2),s(-4),one]
+            U=ps(Q,s(-half)); m0=strict(U); m2=strict(m0); b=s(4*inv(3))
+        XQ=[[]]+Q
+        mXQ,mQ=strict(XQ),strict(Q)
+        rows=[]
+        for ga in nodes:
+            Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+            ratios=[times(pe(Pg,x),iv(h)) for x,h in ((y,hy),(z,hz))]
+            exterior_line=interp((y,z),ratios)
+            gs=[q(x*inv(ga)) for x in nodes]
+            paid,silent,visible,seventh=[],[],[],[]
+            for w in gs:
+                wx=s(w)
+                for t in gs:
+                    if t==w:
+                        continue
+                    tx=s(t)
+                    D=interp((y,z,tx),ratios+[[]])
+                    Dw=pe(D,wx)
+                    assert nm(Dw)
+                    branches=range(2 if is_ap else 1 if w==1 else 3)
+                    for branch in branches:
+                        roles=(y,z,wx,tx)
+                        if is_ap:
+                            x=[[],one]
+                            carry=ps([plus(V[1],times(V[2],wx)),V[2]],U[2])
+                            if branch==0:
+                                v=[[],one]
+                                den=ap([times(U[2],pe(B,wx))],neg(pm([s(w-2),s(-1)],V)))
+                                Ap=ap([times(U[2],pe(B,wx))],ps([s(w-2),s(-1)],sc(pe(V,wx),-1)))
+                                paid.append(ideal(den,3,carry))
+                                n0=ps(pm(carry,[sc(wx,-1),one]),pe(Q,wx))
+                                h_x=ps(m0,iv(b)); j_x=neg(U)
+                                Hx,Jx=pm(den,h_x),pm(den,j_x)
+                                Hw=ps(ap(ps(den,pe(m0,wx)),n0),iv(b))
+                                Jw=ps(Ap,sc(pe(U,wx),-1))
+                                F=ap(ps(pm(pm([sc(tx,-1),one],j_x),Hw),Dw),
+                                     ps(pm(Jw,ap(Pg,neg(pm(h_x,D)))),s(w-t)))
+                            else:
+                                v=[wx]
+                                den=ap(ps(B,U[2]),ps([s(w+2),s(-1)],pe(V,wx)))
+                                paid.append(ideal(den,1,carry))
+                                n0=neg(pm(carry,pm(Q,[sc(wx,-1),one])))
+                                Hx=ps(ap(pm(den,m0),n0),iv(b))
+                                Jx=neg(ap(pm(den,U),pm([s(-w-2),one],n0)))
+                                hw=times(pe(m0,wx),iv(b)); jw=sc(pe(U,wx),-1)
+                                Hw, Jw=ps(den,hw),ps(den,jw)
+                                F=ap(ps(pm([sc(tx,-1),one],Jx),times(hw,Dw)),
+                                     ps(ap(pm(den,Pg),neg(pm(Hx,D))),sc(jw,w-t)))
+                            anchor,degree=strip(F,roles),2
+                        elif branch==0:
+                            x=v=[[],one]
+                            den=[one]; carry=[]
+                            Hx=ps(m0,iv(b)); Jx=ps(U,s(-half))
+                            Hw=[times(pe(m0,wx),iv(b))]; Jw=[sc(pe(U,wx),-half)]
+                            F=ap(ps(pm(pm([sc(tx,-1),one],Jx),Hw),Dw),
+                                 ps(pm(Jw,ap(Pg,neg(pm(Hx,D)))),s(w-t)))
+                            anchor,degree=strip(F,roles),1
+                        else:
+                            xo=s((2*w+1)*inv(3) if branch==1 else (3*w-1)*half)
+                            vv,ww=(xo,wx) if branch==1 else (wx,xo)
+                            x,v=[xo],[vv]
+                            den=[one]
+                            carry=[[],sc(iv(raw(times(pe(Q,ww),plus(ww,sc(vv,-1))))),-1)]
+                            hv,jv=times(pe(m0,vv),iv(b)),sc(pe(U,vv),-half)
+                            H5=ps([pe(m0,ww),one],iv(b))
+                            J5=[sc(pe(U,ww),-half),sc(plus(ww,sc(vv,-1)), -half)]
+                            J5[1]=plus(J5[1],one)
+                            Hx,Jx,Hw,Jw=([hv],[jv],H5,J5) if branch==1 else (H5,J5,[hv],[jv])
+                            anchor=ap(ps(pm(Jx,Hw),times(plus(xo,sc(tx,-1)),Dw)),
+                                      ps(pm(Jw,ap([pe(Pg,xo)],neg(ps(Hx,pe(D,xo))))),s(w-t)))
+                            degree=1
+                        rem,mul,ev,inverse=_binary_distinct_monic_arithmetic(K,anchor,degree)
+                        def model(F,G,H,r):
+                            return ap(neg(mul(den,ev(F,r))),mul(carry,ap(ev(G,r),neg(mul(v,ev(H,r))))))
+                        p0=lambda r:model(m0,XQ,Q,r)
+                        R0=lambda r:model(m2,mXQ,mQ,r)
+                        for u in gs:
+                            silent.append(ideal(anchor,degree,R0([s(u)])))
+                        den_i=inverse(den)
+                        hx,hw,jx,jw=[mul(f,den_i) for f in (Hx,Hw,Jx,Jw)]
+                        dx=ap(ev(Pg,x),neg(mul(hx,ev(exterior_line,x))))
+                        dw=ps(hw,sc(pe(exterior_line,wx),-1))
+                        qw=ps(hw,pe(Q,wx))
+                        qx=mul(hx,ev(Q,x))
+                        det=ap(mul(qw,dx),neg(mul(qx,dw)))
+                        det_i=inverse(det)
+                        def fit_line(fy,fz,r):
+                            ay=ps(ap(r,[sc(z,-1)]),iv(plus(y,sc(z,-1))))
+                            az=ps(ap(r,[sc(y,-1)]),iv(plus(z,sc(y,-1))))
+                            return ap(mul(ps(fy,iv(hy)),ay),mul(ps(fz,iv(hz)),az))
+                        def fit_at_t(fy,fz,fw,fx):
+                            rw=ap(fw,neg(mul(hw,fit_line(fy,fz,[wx]))))
+                            rx=ap(fx,neg(mul(hx,fit_line(fy,fz,x))))
+                            A=mul(ap(mul(dx,rw),neg(mul(dw,rx))),det_i)
+                            c=mul(ap(mul(qw,rx),neg(mul(qx,rw))),det_i)
+                            return ap(fit_line(fy,fz,[tx]),ap(ps(A,pe(Q,tx)),ps(c,sc(pe(exterior_line,tx),-1))))
+                        jratio=fit_at_t([],[],jw,jx)
+                        Ry,Rz=neg(R0([y])),neg(R0([z]))
+                        hv,jv=(hw,jw) if v==[wx] else (hx,jx)
+                        e=mul(neg(ap(R0(v),mul(hv,fit_line(Ry,Rz,v)))),inverse(jv))
+                        coeff=ap(fit_line(Ry,Rz,[tx]),mul(e,jratio))
+                        ht=mul(neg(R0([tx])),inverse(coeff))
+                        phi=ap(p0([tx]),ps(mul(den,ht),b))
+                        visible.append(ideal(anchor,degree,phi))
+                        shift=lambda f:strict(pm([sc(tx,-1),one],f))
+                        # Third strict probe: use the genuine pure quartic first-five null.
+                        old=pm(Q,[sc(wx,-1),one])
+                        P4=lambda F,r:ap(ev(F([[]]+old),r),neg(mul(x,ev(F(old),r))))
+                        read0=P4(lambda f:f,[tx])
+                        W1=lambda r:model(strict(m2),strict(mXQ),strict(mQ),r)
+                        W2=lambda r:model(shift(m0),shift(XQ),shift(Q),r)
+                        W3=lambda r:ap(mul(phi,P4(strict,r)),neg(mul(read0,R0(r))))
+                        fits=[(W,ap(W([tx]),mul(ht,fit_at_t(neg(W([y])),neg(W([z])),neg(W([wx])),neg(W(x))))))
+                              for W in (W1,W2,W3)]
+                        for u in gs:
+                            r=[s(u)]
+                            M0=ap(neg(p0(r)),ps(R0(r),s(u-t-2)))
+                            comps=[ap(mul(phi,W(r)),mul(Wt,M0)) for W,Wt in fits]
+                            seventh.append(ideal(anchor,degree,*comps))
+            sizes=(40,200,40,200) if is_ap else (0,260,52,260)
+            rows.append(tuple(prod_nonzero(A,k) for A,k in zip((paid,silent,visible,seventh),sizes)))
+        results.append(rows)
+    print("Binary one dirty, two h-visible Gaussians: AP and STAR at p2621")
+    print("AP denominator, zero-h sixth, h-bearing sixth, all fifth-grade seventh crosses:",results)
+
+
 def three_distinct_three_early_binary_two_dirty():
     three_distinct_three_early_binary_two_dirty_carriers()
     three_distinct_three_early_binary_two_dirty_high_kj()
@@ -4088,6 +4264,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-two-visible" in argv[1:]:
+    three_distinct_three_early_binary_one_dirty_two_visible()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-high" in argv[1:]:
     three_distinct_three_early_binary_one_dirty_visible_high()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-low" in argv[1:]:

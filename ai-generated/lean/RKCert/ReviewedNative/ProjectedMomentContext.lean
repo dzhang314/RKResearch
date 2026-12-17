@@ -25,7 +25,7 @@ def PaidUnits (K : Type*) [Field K] (p : ℕ) : Prop :=
 
 theorem PaidUnits.of_tableau {ι : Type*} [Fintype ι] {p : ℕ}
     {A : Matrix ι ι K} {b : ι → K} (h : RKResearch.HasOrder p A b) : PaidUnits K p :=
-  fun j pos pay => (h.hasQuadratureOrder.isUnit pos pay).ne_zero
+  fun j pos pay => (h.hasQuadratureOrder.isUnit (n := j) pos pay).ne_zero
 
 /-- Formal evaluation of the existing native primitive at one. -/
 def unitMoment : Polynomial K →ₗ[K] K := (Polynomial.leval 1).comp primitive
@@ -94,6 +94,41 @@ theorem unitMoment_byParts {p : ℕ} (units : PaidUnits K p)
       unitMoment f * unitMoment g - unitMoment (primitive f * g) := by
     rw [sub_mul, ← Polynomial.smul_eq_C_mul, map_sub, map_smul, smul_eq_mul]
   exact (eq_sub_iff_add_eq.mpr h).trans q.symm
+
+/-- Reflecting the anchored primitive is the ordinary polynomial
+right primitive in the reflected variable. Only the divisors through the
+degree of the primitive are used. -/
+theorem primitive_comp_one_sub {p : ℕ} (units : PaidUnits K p)
+    (f : K[X]) (paid : f.natDegree + 1 ≤ p) :
+    (primitive f).comp (1-X) = C (unitMoment (f.comp (1-X))) - primitive (f.comp (1-X)) := by
+  let U := (primitive f).comp (1-X)
+  let V := C (U.eval 0) - U
+  have affine : (1-X : K[X]).natDegree ≤ 1 :=
+    natDegree_sub_le_of_le (show (1 : K[X]).natDegree ≤ 1 by simp)
+      (show (X : K[X]).natDegree ≤ 1 by simp)
+  have ud : U.natDegree ≤ p := by
+    have d : U.natDegree ≤ (primitive f).natDegree := natDegree_comp_le.trans
+      (by simpa only [Nat.mul_one] using Nat.mul_le_mul_left (primitive f).natDegree affine)
+    exact (d.trans (primitive_natDegree_le le_rfl)).trans paid
+  have vd : V.natDegree ≤ p := (natDegree_sub_le _ _).trans (max_le (by simp) ud)
+  have v0 : V.coeff 0 = 0 := by
+    simp only [V, coeff_zero_eq_eval_zero, eval_sub, eval_C, sub_self]
+  have u1 : U.eval 1 = 0 := by
+    simp only [U, eval_comp, eval_sub, eval_one, eval_X, sub_self,
+      ← coeff_zero_eq_eval_zero, primitive_coeff_zero]
+  have udiff : U.derivative = -(f.comp (1-X)) := by
+    simp [U, derivative_comp, derivative_primitive_paid units f paid]
+  have vdiff : V.derivative = f.comp (1-X) := by
+    simp [V, udiff]
+  have e := primitive_derivative_paid units V v0 vd
+  rw [vdiff] at e
+  have mass : unitMoment (f.comp (1-X)) = U.eval 0 := by
+    change (primitive (f.comp (1-X))).eval 1 = _
+    rw [e]
+    simp only [V, eval_sub, eval_C, u1, sub_zero]
+  rw [mass, e]
+  change U = C (U.eval 0) - (C (U.eval 0) - U)
+  abel
 
 /-- A polynomial quotient or other algebra carrying normal representatives.
 The moment law compares scalar polynomial readouts, not tree outputs. -/

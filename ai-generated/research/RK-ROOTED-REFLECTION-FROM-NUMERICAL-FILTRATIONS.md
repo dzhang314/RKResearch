@@ -38,8 +38,11 @@ primitive, without assuming reflected ordinary order. Both primitive
 terminal cases and the terminal product now pass in Lean, as do the
 two product reassociation rules. The forward terminal reuses the same
 finite-unit primitive proof as the two existing public wrappers.
-The common low representations, the primitive adjoint move, and the
-full mixed pairing assembly are not yet certified end to end.
+Both [primitive adjoint moves](../lean/RKCert/ReviewedNative/MixedPrimitiveAdjoint.lean)
+also pass on both Lean versions. They use the same finite-unit
+integration-by-parts identity after expressing the reflected primitive
+in the forward variable. The common low representations and full
+mixed pairing assembly are not yet certified end to end.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

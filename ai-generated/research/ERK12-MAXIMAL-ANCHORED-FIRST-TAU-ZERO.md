@@ -487,3 +487,40 @@ At raw8, \(\Omega_8=0\) by strictness since \(\chi\) clears through7; thus the n
 If \(X_9\ne d\), the true adjacent \(Dv_f=0\) kills \(B_{9,8}\) since \(v_{f,8}=q_f(d)\ne0\) and \(\phi\) clears through8. Then \(\phi_9=\Omega_9=0\). A living9 at a new clock is incompatible with its exact \(\Omega\) model. A raw9 cannot have clock \(1\) or \(7/8\) because \(\phi_9=0\); the other exceptional clocks \(0,r,s\) and the used \(d\) are excluded by raw distinctness. So raw9 forces the same affine bracket at a different \(x\), impossible. If \(X_9=d\), 9 must instead live, and one keeps its literal tap: \(\phi_9=B_{9,8}q_f(d)\), \(\Omega_9=B_{9,8}\chi_8\). Substituting the two genuine living values and the already derived \(\chi_8\), and cancelling the nonzero \(d^3(d-1)^2/20\), gives \((4d-3)/(8d-7)=1\), which forces the forbidden \(d=1\). Thus physical7 is impossible in this inventory too. This part only uses the proved \(\tau_7\ne0\), not a scalar sixth model at another living stage.
 
 This proves the scoped lower floor eight. The first nonliteral living at actual 8 or 9 with nonzero \(\tau\) remains open. All polynomial identities and guarded comparisons above are exact rational or real identities and require no runner.
+
+## Maximal anchored nine, literal third: first nonzero-\(\tau\) living cannot be physical eight
+
+**Scope.** Real strict width-19 ordinary ERK12 in the exact aligned proper nonlocal/full-fourth length-three chart, active proper mixed 15/16 inlet, nine anchored sites and \(F_3=U\) literal at 2,3. Use only the initial complete cubic-head and clock support of the preceding zero-marker analysis, not its subsequent zero-\(\tau\) normalization. In particular \(F_4=U+wP_1,\ F_5=U+wP_2\) are wholly raw, \(F_6=U+wP_3+\mathbb R\tau\), and the eight exterior raws have distinct clocks and nonzero heads \(w=P(C)\) for a degree-at-most-three polynomial \(P\) with \(P(0)\ne0\) and nonzero values at the preterminal living labels. The literal anchor and all preterminal living labels are distinct. This excludes first nonliteral living at actual physical8 **if its actual \(\tau\)-read is nonzero**. It reads only through actual9 and requires no arithmetic replay.
+
+Use \(X=C/z,\ B=A/z\) with actual first living clock \(z=c_8\ne0\), and rename the head polynomial in this normalized coordinate \(P\). Put \(D=BX-XB+B^2\). Let \(H_4\) be the monic hull of the four distinct preceding exterior raw clocks (physical 4–7), and set \(m=H_4(0)/P(0)\). The actual fourth probes, corrected on the literal core, are
+\[
+        u=XP-Xw+u_*, \qquad
+        v=H_4-mP+mw+v_*,\qquad u_*,v_*\in U.
+\]
+Their models \(q_1=XP,\ q_2=H_4-mP\) are linearly independent: otherwise \(H_4\) would equal \(P\) times an affine, which cannot vanish at four distinct preceding raw clocks where \(P\ne0\). Both original columns clear through actual7: \(u\) is zero on all exterior raws and at literal origin, \(v\) has raw fit \(H_4\) and literal-origin zero by the definition of \(m\), and the literal corrections clear the core. Both are true \(E_4\) since \(Xw\in F_4\).
+
+The true \(F_6\) is detected through8: its \(\tau\)-coefficient is detected by the nonzero actual living read at 8, and the early four distinct nonzero heads and the two literal core axes detect \(U+wP_3\). Thus \(Du=Dv=0\), since \(D:E_4\to F_6\) (the scalar integration identity \(J(Xq)-XJq+J^2q=0\)) is strict and both probes vanish through7.
+
+Write \(J_i=Jq_i=\int_0^X q_i(t)\,dt\). On every exterior raw the exact fifth fits for the two advances have the form \(J_i+P M_i\), with \(\deg M_i\le2\). Both advances clear through8 by strictness; in particular \(J_i(1)=0\) at living8. Their four true earlier exterior raw zeros give the **polynomial** identities
+\[
+                  J_i=H_4\ell_i-PM_i,\qquad \deg\ell_i\le1 .
+\]
+The two affine polynomials \(\ell_i\) are independent. Otherwise a nonzero linear combination gives \(J=-PM\) with \(M\) quadratic or less. Both models \(q_i\) vanish at literal zero, so \(J\) has a double origin zero; \(P(0)\ne0\) forces \(M(0)=M'(0)=0\). The actual first living zero \(J(1)=0\) and \(P(1)\ne0\) give \(M(1)=0\), hence \(M=J=0\), contrary to independence of the \(q_i\).
+
+Set \(N=\ell_1M_2-\ell_2M_1\), of degree at most three. The identity
+\[
+                 \ell_1J_2-\ell_2J_1=-PN
+\]
+and the double origin and first living zeros show \(N=\nu X^2(X-1)\).
+
+**Read actual9.** If \(x=X_9\ne1\), the literal \(Du\)-read is \((1-x)B_{9,8}q_1(1)\), since \(u\) has no earlier read and \(Bu\) clears through8. As \(q_1(1)=P(1)\ne0\), this cuts the actual tap. Both advances then vanish at 9. If 9 is raw its new exterior clock cannot kill \(H_4\), so both independent \(\ell_i\) would vanish there, impossible. If 9 lives, its clock differs from both \(0,1\); its two zero primitive reads give \(N(x)=0\), hence \(\nu=0\).
+
+If \(X_9=1\), actual9 must be raw by the distinct preterminal living labels. Then \(H_4(1)\ne0\) by distinct exterior raws. Its actual two advances have reads \(H_4(1)\ell_i(1)\) and, from the literal sole donor at 8, \(B_{9,8}q_i(1)\). At least one \(\ell_i(1)\ne0\), so the actual tap is nonzero and the two read pairs are proportional. Thus \(\ell_1(1)q_2(1)-\ell_2(1)q_1(1)=0\). This is exactly the derivative of \(\ell_1J_2-\ell_2J_1\) at 1 because both \(J_i(1)=0\). Consequently \(P(1)N'(1)=0\), again forcing \(\nu=0\). The equal-clock tap was not assumed zero.
+
+**The common primitive is impossible.** Since \(N=0\) and the two independent affines are coprime, there are polynomials \(K,M\) with \(J_i=\ell_iK,\ M_i=\ell_iM\), \(\deg M\le1\). The exact fit gives \(H_4=K+PM\). Both original primitives vanish to order at least two at zero and both vanish at 1, so \(K\) has these same zeros (the two affines do not vanish simultaneously). Independence of the models ensures \(K\ne0\). At zero the last identity gives \(M(0)=m\), so \(q_2=H_4-mP=K+\mu XP=K+\mu q_1\) for a real scalar \(\mu\). Integration from zero gives
+\[
+                      JK=K(\ell_2-\mu\ell_1).
+\]
+The affine multiplier must have zero constant term by the order at the origin. It is then a nonzero multiple of \(X\); differentiating gives \(XK'=\gamma K\), so \(K\) is a monomial. This cannot vanish at 1. This is the contradiction in every actual physical9 inventory, including a new exterior raw at numerical zero and the real same-clock retap.
+
+Together with the separate first-through-seven floor, this leaves only actual first living9 with nonzero \(\tau\) in the stated maximal-anchor literal-third chart. It makes no claim at physical9 itself, for other third flags, or about the unrestricted real width.

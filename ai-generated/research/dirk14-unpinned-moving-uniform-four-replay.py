@@ -191,28 +191,46 @@ E["_dirk14_external_shared"]=lambda:E
 four=named_helper(repeat,"_dirk14_four_passive_reads")
 selector="for tau in (x for x in proper if x not in R):"
 assert four.count(selector)==1
-run(four.replace(selector,"for tau in (x for x in [0,*proper] if x not in R):"),E)
-zero,one=E["_dirk14_four_passive_reads"](P,ROOTS)
+# At this split the reflected moving knots give the same numerical tuples.
+assert sorted((1-x)%P for x in ROOTS)==ROOTS
+four=four.replace(selector,"for tau in (x for x in [0,1,*proper] if x not in R):")
+for before,after in (
+    ("late, early = [], []","late, early, unit_raw = [], [], []"),
+    ("early.append(","(unit_raw if tau==1 else early).append("),
+    ("for rows in (late,early)]","for rows in (late,early,unit_raw)]"),
+):
+    assert four.count(before)==1
+    four=four.replace(before,after)
+run(four,E)
+zero,one,unit_raw=E["_dirk14_four_passive_reads"](P,ROOTS)
 assert zero==(140,[26424,13353,98342,47175])
 assert one==(560,[41494,15458,3380,91754,17729])
+assert unit_raw==(140,[13353,81797,57644,45539,53000])
 
 two_count,two_unit,kr=0,1,1
+unit_two_count,unit_two_product=0,1
 for R in combinations(ROOTS,4):
     K=hull([0,*R])
     a={x:J(K,x) for x in R}
     assert all(a.values())
     kr=kr*prod(a.values())%P
-    exceptional=[x for x in [0,*ROOTS] if x not in R]
+    outside=[x for x in ROOTS if x not in R]
+    pairs=[*combinations([0,*outside],2),*((1,x) for x in outside)]
     for last in R:
         T=[x for x in R if x!=last]
         H=hull([0,*T])
-        for tau,rho in combinations(exceptional,2):
+        for tau,rho in pairs:
             u=sum((x-tau)*(x-rho)*J(H,x)*inv(a[x]*prod(x-y for y in T if x!=y))
                   for x in T)%P
             assert u,(R,T,tau,rho)
-            two_count+=1
-            two_unit=two_unit*u%P
+            if tau==1:
+                unit_two_count+=1
+                unit_two_product=unit_two_product*u%P
+            else:
+                two_count+=1
+                two_unit=two_unit*u%P
 assert (two_count,two_unit,kr)==(840,21782,20920)
+assert (unit_two_count,unit_two_product)==(420,23247)
 print("moving four-passive with true fourth axes:",P,zero,one,(two_count,two_unit),kr)
 
 # The fifth-only second axis needs the other genuine fourth refunds.
@@ -270,3 +288,4 @@ for R in combinations(ROOTS,4):
                 fifth_pay(1,sum(W[y]*r[y]*J(fit,y) for y in T),(R,T,t,x))
 assert (counts,units,guards)==([630,1260,840],[42367,74592,78375],[20920,25630,72173,95963])
 print("moving fifth-only refunds:",P,fifth,counts,units,guards)
+print("moving reflected two-fourth axes, exceptional unit:",P,unit_raw,(unit_two_count,unit_two_product))

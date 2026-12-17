@@ -1053,3 +1053,43 @@ Test the three moment densities of (1) on \(X^{i+2}\), clear constant row denomi
 Let \(H(a)=99a^4-165a^3+90a^2-18a+1\). For the first three rows, project the two minors of (3) on coefficient rows \((0,1,2)\), \((0,1,3)\) against \(\mathcal D\) in \(p\). After only the factor \(a^6H(a)^9\) is removed, both projections have degree 48 and exact gcd one, also with degree preservation and gcd zero at 17. Thus \(H(a)\ne0\) is excluded since \(a\ne0\). If \(H(a)=0\), use the first two moment rows and the fourth row \(F(a)=0\) instead. At 73 the simple split \(a\)-residues are \(24,36,47,65\); the full \(\mathcal D\) has unit cubic leader in \(p\) in each. Its gcd with the same two coefficient minors is one in all four fibres. This reduces only the two algebraic clocks at a common extension place, does not require the cubic to split, and does not divide by specialized coefficient leads in any resultant.
 
 Run `python -B erk12-maximal-nine-raw-ten-eleven-two-column-replay.py` from this directory. It prints `17 (48,48) 0` and `73 [24,36,47,65] [0,0,0,0]`. Raw 10 and raw 11 therefore cannot coexist in this precise chart, with the actual nonzero 10←9 retap retained.
+
+## Maximal anchored nine: a raw12 must repeat living11 after the raw10 retap
+
+**Scope.** Exact real strictly explicit width-19 ordinary order-12 aligned proper nonlocal/full-fourth length-three maximal-nine case, wholly raw fifth, active mixed proper 15/16 and literal \(F_3=U\) at 2,3. First nonliteral living is actual9 with \(\tau_9\ne0\), 10 is raw (hence it repeats living9 with the actual nonzero 10←9 tap), and 11 lives. If 12 is raw, it must repeat the living11 clock and have a nonzero actual \(A_{12,11}\). The surviving same-clock retap and living12 are separate. This uses the checked two-column proof in the preceding section in the zero-tap arm and one small new exact projection in the distinct arm.
+
+### The actual new grade-seven read
+
+Use \(X=C,\ D=AX-XA+A^2\), \(a=c_9,\ b=c_{11},\ x=c_{12}\), the original fourth \(u=X(P-w)+u_0\), and \(\phi=Au,\ \Omega=A\phi,\ f=J(XP)\), \(Jq(X)=\int_0^X q\). The actual raw fits are \(\phi=\kappa H_5\) and \(\Omega=H_5L_{\rm raw}\), with nonzero \(\kappa\), and \(\Omega_{10}=0\) at the raw repeat \(a\) gives \(\rho=L_{\rm raw}/\kappa=\xi(X-a)\) for an actual scalar \(\xi\). The fits and anchored values give the genuine preterminal scalar identity
+\[
+       g=Jf+\lambda F_0=\rho f+(m+nX)(X-a)f',\qquad
+       f=X^2F,\quad F(a)=0,\quad F_0=XD_5 .
+\tag{1}
+\]
+Indeed \(g-\rho f\) equals \(P\) times a cubic by the eight distinct raw fits, and its zeros at \(0,a\) are anchored with \(P(0)P(a)\ne0\). No nonzero assumption on \(m,n\) is needed.
+
+The eight exterior raws are exactly 4–8, 10, 12 and the original inlet raw; thus 13,14,17,18 all live. The same actual backward cutoff of in the preceding section gives \(S=VA\) through12 and \(K=VAA\) through11: the original \(VD\in W\) loses its accessory on \(v_0\), then has four actual distinct active zero labels (14, the inlet, 17 and 18), giving \(VD=0\). If \(V_{14}\ne0\) the distinct adjacent 13 read gives \(A_{14,13}=0\); if \(V_{14}=0\), \(V\) stops through13 already.
+
+Set \(q=(X-a)u\), \(\Psi=Aq=(X-a)\phi-\Omega\) by the actual \(Du=0\). Its first input is living11, so \(\Psi\) clears through11, and the true scalar model of \(\Psi\) is \((X-a)f-Jf\). If \(A_{12,11}=0\), then \(\Psi\) clears through12. Its actual raw12 read \((1-\xi)(x-a)\phi_{12}\) forces \(\xi=1\), since \(x\ne a\) by raw uniqueness and \(\phi_{12}\ne0\). Then the same supported \(S\Psi,YS\Psi,K\Psi\), first anchor \(F(a)=0\), and two-column scalar equation in `84181811\) exclude the case. This use is independent of whether \(x=b\); it does not transplant the old raw11 chronology.
+
+Suppose \(A_{12,11}\ne0\) and \(x\ne b\). The true \(Dq\in F_7\) clears through11 and reads
+\[
+    (Dq)_{12}=(b-x)A_{12,11}(b-a)u_{11}\ne0
+\]
+where \((b-a)u_{11}=(b-a)bP(b)\ne0\). There is no square path to this first input. The genuinely paid \(S Dq=0\) (true cost four against pure seventh) and actual \(S\) support through12 therefore force **\(S_{12}=0\)**. Hence \(S\) stops through11 and \(K\) through10. In addition to the same three supported \(S\Psi,YS\Psi,K\Psi\), the actual \(\Omega\) clears through10, so \(K\Omega=0\).
+
+### The compact exact completion
+
+In reflected \(Y=I-C\), \(p=Y_{15}=Y_{16}\ne0\), use \(W=Y^2(Y-p)^2/4,\ B=Y^3(6Y^2-15pY+10p^2)/120,\ C_*=Y^4(2Y^2-6pY+5p^2)/240\). The first three genuine weighted equations are as in in the preceding section; the fourth is \(\int B\,Jf=0\), equivalent to \(\int C_* f=0\) by integrating in the opposite order. Thus four scalar densities on \(f\) are
+\[
+   (X-a)W-B,\qquad (X-a)YW-YB+C_*,\qquad (X-a)B-C_*,\qquad C_* .
+\]
+Test these on \(X^{i+2}\), \(0\le i\le3\), clearing constant row denominators. Append \(F(a)=0\) with row \((1,a,a^2,a^3)\), giving five rows annihilating the actual four coefficients of nonzero \(F\). Let \(M_0,M_1\) be the four-row determinants on the first four and last four rows, respectively. Both are necessary zeros.
+
+Normalize the signed cofactors \(c\) of the first three rows by their common \(440p^2\). If this vector is nonzero it gives the actual \(F\) up to scale; if zero the following augmented determinant vanishes trivially. The coefficient of \(X\) in (1) gives \(\lambda=2ac_0m\), so the scalar \(Jf/X^2\) is in the span of
+\[
+       (X-a)F,\qquad [(X-a)f'-2ac_0F_0]/X^2,\qquad (X-a)f'/X .
+\]
+Take the augmented four-column determinant \(M_2\) on coefficient rows 0–3. This is a genuine necessary zero with arbitrary affine slope \(\xi\). Strip from \(M_i\) only monomials in \(a,p\), both nonzero. The two \(a\)-resultants of \(M_0\) with \(M_1,M_2\) then have degrees 33 and 109 in \(p\); after removing only \(p^6\) they have degrees 27 and 103 and exact gcd one. The separate degree-preserving check at 13 also has gcd degree zero. Padded resultants remain necessary under degree specialization, and no variable degree, unknown weight, or residue clock was assumed good.
+
+Run `python -B erk12-maximal-nine-after-raw-ten-distinct-raw-twelve-replay.py` from this directory. It prints `13 (27,103) 0`. Thus only the stated same-clock raw12 with a genuine nonzero tap is left among the raw-12 possibilities.

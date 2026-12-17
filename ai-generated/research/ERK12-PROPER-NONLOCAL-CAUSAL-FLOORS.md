@@ -6685,3 +6685,78 @@ python -B ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-tw
 Canonical replay source SHA-256: `666b69a5e555e8aa8e5f854fb756f08847cc65810a9a4d4e4810d042bf1fbe8f`. Full stdout: 1833 bytes, SHA-256 `7935a21db8b932f65be88308308371cf1df2b731d09ba5634078486e7cda9dd6`, exit 0.
 
 Together with the exact first-eleven floor, these cases prove **first proper living \(\ge 13\)** only under the displayed normalized hypotheses. This is a written exact proof, not a Lean result or a new unrestricted stage-count bound.
+
+
+## First proper thirteen: the same-clock 11/12 raws and the strict true seventh detector
+
+**Result.** Keep the real strict aligned width-19 ordinary ERK12 proper nonlocal/no-local-\(L_6\) **one-core** chart, original active raw15/living16 inlet, \(U=F_2=\mathbb Rd_0,\ \sigma=h\odot v,\ v=Ad_0\), wholly raw \(F_5\) and full raw rank-seven \(F_6\). All numerical \(h\)-pools vanish and some numerical \(\sigma\)-pool is nonzero. If the first proper living read is actual 13, the two actual exterior raws at **11 and 12 cannot have the same numerical clock**. The true seventh detector below is valid for this first-proper13 chart whether or not those two clocks agree. No distinct-11/12 exclusion or claim about other charts is made; this is independent of the first-proper12 closure.
+
+The exact five proper living labels are Lobatto. As the three actual 16–18 are already proper, first proper13 makes **both actual 13 and14 living**, at distinct reflected \(c,d\), respectively. Put \(a=Y_{15}=Y_{16},u=Y_{17},t=Y_{18}\), \(Y=1-C,\ \beta=b_{\rm out}Y,\ D=AY-YA-A^2\). Use the actual calibrated rows \(V,S=VA,K=SA,H=VYD\):
+\[
+ \begin{gathered}
+ V=(Y-a)[\beta(Y-a/2)+\theta h],\quad \theta=1-a/(2t),\quad VD=0,\\
+ S=\beta L+h(Y-a)R_1,\quad
+ K=\beta M+hR_3+s_*\sigma,\\
+ L=y(y-a)^2/4,\quad M=y^2(6y^2-15ay+10a^2)/120,\quad
+ R_1(y)=\frac{[(a-u)(a-t)+ut]y-aut}{4t(2u-a)} .
+ \end{gathered}
+\]
+The actual adjacent-tail proof pays \(A_{14,13}=0\), so \(S\) stops through12 and \(K\) through11. Every proper living \(h\)-read is active. The finite root \(q_*\) of \(R_1\) is off the proper grid and differs from 0 and 1; in particular \(L(q_*)\ne0\). This does not assume a physical raw at that root: the exact 283 role guard checks the actual scalar slope, nonzero constant, and all the proper and reflected-unit evaluations directly. The actual \(S=0\) proper reads at \(c,d,u,t\) have \(\beta_y/h_y=-4R_1(y)/[y(y-a)]\).
+
+### A true seventh detector on the actual prefix through12
+
+Let \(g\in F_7\) vanish through12. Its six actual later ordinary read sites are \(c,d,a,u,t,T\), at distinct clocks, with \(Y_T=0\). The five genuine ordinary moments \(b_{\rm out}Y^j g=0,\ j=0,\ldots,4\), make their weighted reads \(\rho/P_6'(y)\), where \(P_6(Y)=Y P_5(Y)\), \(P_5\) the five-proper hull. The only later raw is actual15 at \(a\). The paid \(h(Y-a)g=0\) kills that raw term automatically, and the living \(a,T\) terms also vanish. At \(c,d,u,t\) use the actual \(S\)-ratio above. It gives
+\[
+ 0=-\rho\sum_{y\in\{a,c,d,u,t\}}
+                       \frac{L(y)}{R_1(y)P'_5(y)} .
+\]
+The \(a\)-term is zero and can be inserted honestly. Divide \(L\) by the affine \(R_1\). The quotient has degree two and sums to zero against \(1/P_5'\); the remainder \(L(q_*)\ne0\) gives \(-L(q_*)/[R_1'P_5(q_*)]\) by the partial-fraction identity. Thus \(\rho=0\). The actual \(h\)-read at 15 then kills its lone remaining raw coordinate. This is a detector on **genuine \(F_7\)**, not on an arbitrary weakly supported degree-seven column.
+
+### The actual common raw clock
+
+Let \(x=Y_{11}=Y_{12}\). These are two distinct active exterior raw sites; their actual \(v\)-reads are different by the original local contrast. \(K_{12}=0\) and the actual model of \(K\) give \(K_{11}/h_{11}=s_*(v_{11}-v_{12})\ne0\). Strictness gives \(K_{11}=S_{12}A_{12,11}\). In particular \(S_{12}\ne0\); hence \(x\ne a,q_*\). Do not discard the actual \(12\leftarrow11\) tap.
+
+The proper \(x\) guard is the **corrected same-clock** test in the prior *One core, normalized accessory and two zero total measures: distinct 13/14*, but its actual two-read calculation uses no zero \(\sigma\)-pool hypothesis. Indeed \(H\in hP_4+\sigma P_1\) loses the affine constant on the actual inlet \(Dv_0=0\), and its \(hP_4\) part vanishes at all five proper lives by strict support and \(A_{14,13}=0\). Thus \(H=\ell(Y-a)\sigma\). The true \(K=0\) living reads identify \(-(Y-a)R_3=G_*\), where
+\[
+ J_*=(Y-c)(Y-d)(Y-a)R_1,\quad
+ G_*=-4R_1 M/Y+\frac{4R_1(a)M(a)}{a\Pi(a)}\Pi,\quad \Pi=(Y-c)(Y-d)(Y-u)(Y-t).
+\]
+With \(\lambda=\ell/s_*\), actual raw12 gives \(J_*(x)=\lambda G_*(x)\). The physical diagram with same \(x\) at raw11,12 gives
+\[
+ H_{11}=(x-c)(x-d)(S_{11}-V_{12}A_{12,11})+(c+d-2x)K_{11}.
+\]
+Comparing its \(h_{11}\)-normalized read to raw12's \(h_{12}\)-normalized read, divide only by the genuine \(K_{11}/h_{11}\ne0\), to get
+\(\lambda(x-a)=c+d-2x-(x-c)(x-d)\theta/R_1(x)\).
+At \(x=c,d\) this contradicts \(\lambda=0\) since \(G_*(x)\ne0\). At \(x=u,t\) the corrected 113 fixed guard applies verbatim; all it uses are these two equations and the fixed proper scalar roles. The executable's pinned ancestry reruns that corrected guard. Hence the residual same \(x\) is off the proper grid; no endpoint value of the raw is presupposed.
+
+### Two real sixth primitives and the detector
+
+Choose nonzero \(f\in E_5\) zero through actual10, by \(\dim E_5=11\). Since the real adjacent \(D_{12,11}=(x-x)A_{12,11}=0\), \(Df\in F_7\) clears through12, and the true detector gives \(Df=0\). Write \(p\) for the actual scalar polynomial of \(f\), fixed by its living reads at the origin and the five proper sites, \(p(0)=0\). Then the **true** living reads of \(Af\) are \(J_{\rm fwd}p(1-y)\), since the pure sixth is wholly raw.
+
+The six actual \(hf\)-pools on \(x\) and the five proper labels have the same numerator \(\rho\) over their hull derivative; this follows from the five true \(hP_4\) moments. Put \(Z_y=\beta_y M(y)p(1-y)\). On \(y=c,d,u,t\) the actual \(hf\)-pool consists only of the living read, as any earlier mate has \(f=0\). Thus
+\[
+ Z_y=\frac{\rho d_y}{y-x},\qquad
+ d_y=-\frac{M(y)(y-a)R_1(y)}{L(y)P'_5(y)}\quad(y=c,d,u,t).
+\]
+The real \(K(Y-x)f=0\) holds by support through11. Its genuine \(W+WY\) correction kills \(E_5\), so the same formula holds at \(a\) with \(d_a=-\sum_{y\ne a}d_y\). The scalar numerator \(\rho\) is nonzero: otherwise the four living values clear, then \(Z_a\) clears; \(Kf=0\) makes \(f_{11}=0\) by \(K_{11}\ne0\), after which the actual \(h\)-pools kill raw12 and raw15. Only \(T\notin E_5\) would remain. Normalize \(\rho=1\).
+
+The pooled density sum \(\sum_yZ_y\) is exactly \(Kf= S_{12}(Af)_{12}\), by the true \(W\) annihilator and actual \(S\)-support. At each actual living checkpoint \(i=c,d\), the real \(D f_i=0\) now says
+\[
+ (x-i)(Af)_i=A_{i,12}(Af)_{12}.
+\]
+Here the only strictly earlier nonzero \(f\)-inputs are the two actual raws of the common clock \(x\); the only earlier possible nonzero \(Af\)-input is raw12, as \(A_{14,13}=0\). The two actual \(S,VD\) equations into raw12 give \(A_{c,12}=(x-d)S_{12}/[(c-d)V_c]\) and \(A_{d,12}=(x-c)S_{12}/[(d-c)V_d]\); both \(V_c,V_d\ne0\) by their calibrated fresh proper \(S=0\) reads. Thus the two true primitive comparisons are
+\[
+ \begin{aligned}
+ (x-c)(c-d)V_c J_{\rm fwd}p(1-c)&=(x-d)\sum_y Z_y,\\
+ (x-d)(d-c)V_d J_{\rm fwd}p(1-d)&=(x-c)\sum_y Z_y.
+ \end{aligned}
+\]
+No tap division or equality of the two raw \(f\)-reads is used.
+
+### Exact finite certificate
+
+Multiply the two equations by \(P_5(x)\ne0\). For each \(y\) the scaled \(Z_y\) is \(-d_y\prod_{v\ne y}(x-v)\). Write the scalar \(p\) in actual degree-five cardinals on forward \(0,1-a,1-c,1-d,1-u,1-t\); the \(y\)-th coefficient is \(Z_y/(\beta_yM(y))\). Both cleared equations have degree at most five. The replay uses \(\widehat\beta_y=y/\mathcal L_6(2y-1)^2\) up to common scale, actual \(L,M,R_1,\theta\), and \(\widehat V\) in that same \(\beta\)-scale. Thus each side has the same scale, including the density at \(a\) from the actual \(K(Y-x)\) comparison.
+
+At the good split place 283 the five simple proper residues are \(69,106,142,178,215\). Both polynomial degrees remain five in all 30 proper roles, all denominators are units, and the product of their (5,5) Sylvester determinants is **157**. The 30 roles treat \(c,d\) as an unordered pair because interchanging them exchanges the two equations. Interchanging \(u,t\) only rescales \(R_1,\theta\) by a common nonzero scalar, leaves \(\theta/R_1\) and the \(\widehat V\)-ratios unchanged, and rescales the two polynomial rows together. This does not permute the physical tableau; it is an arithmetic role symmetry after the true two checkpoint equations. A true common scalar root would force the characteristic-zero resultant to vanish; retained degrees and a unit reduction exclude this. No unknown clock or tableau entry is reduced.
+
+The executable pins the tracked shared first-eleven replay at SHA-256 \(\texttt{cc5fa7dd6c2c3237446f245157b0cc7b208e0aff16b680b8b4377e6ecce9ca33}\), takes it as its first argument, and passes its same ten providers in their existing order. Run the [exact replay](erk12-one-core-zero-h-nonzero-accessory-first-thirteen-same-raw-replay.py) with `python -B`, the first-eleven checker as the first argument, and its ten dependencies as listed above. Its previous stdout is unchanged; the single new line is \(\texttt{first-thirteen same exterior 11/12 283 30 157}\). Exact source SHA-256 `ed1fbc67cd6d1971c7b232903019412695739e1430a251dfd4ef82bb091ab373`; canonical exit0 stdout 1330 bytes, SHA-256 `de81ff948c106cdccde50fa44898eb6c850973c55169061f4be327a0d5ba7682`, with the 1284-byte predecessor prefix unchanged. This is an exact written subcase exclusion, not Lean and not a claim that all first-proper13 layouts are impossible.

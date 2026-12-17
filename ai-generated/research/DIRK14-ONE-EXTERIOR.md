@@ -1298,3 +1298,110 @@ The elected cubic \((X-t)(X^2-sX+m)\) exactly divides the monic moving polynomia
 Run the existing shared runner with \(\texttt{--slot5-alias-theta}\) from the repository root. No other mode is changed and no wider moving-role scan is used. Combined with the separately proved \(\Phi\) limb, fixed Jacobi degeneration and symbolic \(\Phi\Theta\) factor identity, this removes the active slot-five third-passive alias, and no other placement.
 
 The independent exact replay of the Θ mode produced stdout SHA-256 `2d24ada991f584f09c2b1d8326891cf9a0d734e73de5725f9b833b1007bd655f`.
+
+
+## The actual fourth passive detects the seventh band in the nonalias slot-five chart
+
+**Result.** In the real ordinary order-fourteen width-twenty unpinned one-exterior DIRK14 chart, take the one-block forward cubic carrier with true fifth rank four and invariant rank-two \(K\) whose other axis \(e\) is fifth-only. Suppose the actual forward \(e\) is physical five, and its clock \(t\) differs from the clock \(x\) of the third distinct nonzero seeded passive. Then the first four actual passives have nonzero genuine fourth reads and **all of physical 1–7 are dead**. In particular the true dead seventh band is detected through7. This does not assume eight opposite cubic blocks, and does not exclude the dead physical-seven carrier or another placement. There is no new replay.
+
+Use the already paid actual positions \(0,u,v,w,e,x,y\) and the nonzero \(q\)-mark, so \(t\notin\{0,v,w,x\}\) and the seed at \(e\) is nonzero. In the carried forward word \((C,N,g)\) normalize the selected nonzero seeds to one. The causal changes concentrating \(K\) have affected only dead coordinates, and do not change any actual live status or the exact silence \(F_6^+\subset D\). Write \(d\) for the true cubic axis at \(u\) and \(z=u(u-v)N e_u\) for the scaled true fourth. The paid bands on passives are \(F_5=z\mathcal P_1\) and \(F_6=z\mathcal P_2\), besides the two actual axes. The first two passive reads, each before \(e\), satisfy
+\[
+ z_v=-v^3/6,\qquad z_w=w^3(2v-w)/[6(v-2w)]\ne0 .
+\]
+Indeed the first value is the actual two-power fit. For \(q=X(X-v)(X-w)\), its fourth discrepancy has constant \(z\)-multiplier after the head is refunded, so \(Jq(v)/z_v=Jq(w)/z_w=(v-2w)/2\); if \(v=2w\) the actual \(Jq(w)\ne0\) forbids it. If \(2v=w\) the zero \(z_w\) instead contradicts the actual fifth discrepancy of \(Xq\) at \(w\), where \(J(Xq)(w)\ne0\).
+
+The axes and physical 3/4 are dead. If \(z_x=0\), its entire actual sixth is clean by the passive band. Then true \(Nd,Ne\) kill its taps to both axes, and true \(Nz,N(Cz)\) kill both strict taps to \(v,w\), since their clocks are distinct and their fourth reads nonzero. Its first and second scalar moments would require its diagonal to be \(x/2\) and \(x/3\). Thus \(z_x\ne0\), and physical 6 is dead.
+
+### At a hypothetical sixth-clean seventh row, the diagonal is nonzero
+
+Assume \(z_y=0\). Its whole actual sixth is then clean, whether or not it is weighted. It ignores both actual axes, its two marked advances are zero, and its exact scalar quadrature through degree five is on \(0,v,w,x,y\), with its actual diagonal at \(y\).
+
+Suppose the real diagonal at \(y\) is zero. In this paragraph scale all numerical values by \(y\), so \(y=1\). The quadrature is now on \(0,v,w,x\), and annihilates the two marked sums \(z,Cz\). Write \(s=v+w,\ m=vw\). The two actual hull primitives give
+\[
+ h_1=1/5-(s+x)/4+(m+sx)/3-mx/2=0,\quad
+ h_2=1/6-(s+x)/5+(m+sx)/4-mx/3=0 .
+\]
+The two marked zero sums make the old three taps times their \(z\)-reads proportional to \((1/P_{\{v,w,x\}}'(b))_b\), with zero scale allowed. Use the degree-three scalar cardinals at \(v,w\), with \(A(a,b)=1/4-(a+b)/3+ab/2\). Equality of the first two cofactor entries is
+\[
+ v^2(v-2w)A(w,x)+w^2(2v-w)A(v,x)=0.
+\]
+After dividing by \(v-w\ne0\), the left side is
+\[
+ c=s^2(1/4-x/3)+sm(x/2-1/3)+m(x-3/4).
+\]
+The two linear-in-\(x\) determinants of \(h_1,h_2\) and \(h_1,c\), up to nonzero rational factors, are
+\[
+ R=50m^2-60ms+45m+15s^2-20s+6,\qquad
+ T=10m^2-4ms-3m+s^2 .
+\]
+Their elementary quadratic Sylvester determinant in \(m\) is \(400(s-1)^2(5s-6)^2\); no slope or pivot is inverted. At \(s=1\), \(R-5T=0\) gives \(m=1/5\), and \(h_1=0\) gives \(x=1\), forbidden. At \(s=6/5\), the same subtraction gives \(m=3/10\) and \(h_2=1/600\ne0\). Hence the actual diagonal at this sixth-clean \(y\) is nonzero.
+
+### One actual fourth fit and its two primitives cannot have a later mismatch
+
+Return to the original scale. Let \(p\) be the anchored quartic interpolating the actual normalized \(z\)-reads at \(v,w,x,t\), including the real \(e\)-read at \(t\). These four numerical knots are distinct and nonzero; \(t=y\) is harmless. The genuine fourth \(h=p(C)g-z-\alpha d\), with the true head coefficient \(\alpha\), has zero entire strict-before-\(y\) cut. For \(\mathcal L=CN-NC-N^2\), its true sixth \(\mathcal Lh\) reads \(-N_{yy}^2p(y)\) at the actual sixth-clean \(y\). The actual sixth silence and nonzero diagonal give \(p(y)=0\), so \(h=0\) through \(y\). The two true primitive models \(Jp,J(Xp)\) are exact at this sixth-clean row (grades five and six), and their reads are zero by the whole input match. Thus the real anchored polynomial, nonzero at \(v,w,x\), is
+\[
+            p=\gamma X(X-y)(X^2-yX+y^2/5),\qquad \gamma\ne0 .
+\]
+Indeed after scaling by \(y\), the two vanishing primitives say its residual quadratic is orthogonal to \(1,X\) for the positive weight \(X(1-X)\). This also rules out degree below two by the square test.
+
+The **actual \(F_6\) is detected through physical6**: the three distinct, genuinely nonzero \(z\)-reads at \(v,w,x\) detect its passive quadratic and the literal two axes detect the rest. Hence \(\mathcal Lh=0\) globally. The true \(Nh\in E_5\) and \(N(Ch)\in E_6\) have passive equations \(gJp-\ell(C)z\) and \(gJ(Xp)-M(C)z\) for an affine \(\ell\) and quadratic-or-less \(M\). This is the actual low-grade band, not a fit past the first four passives. With \(H=X^2(X-y)^2\),
+\[
+ Jp=\gamma H U,\qquad J(Xp)=\gamma H V,\qquad
+ U=(2X-y)/10,\quad V=X(5X-2y)/30 .
+\]
+The actual zero advances at \(v,w,x\) imply that the cubic-or-less \(B=\ell V-MU\) vanishes at these three knots. It is not identically zero: coprimality of \(U,V\) would give \(\ell=kU,M=kV\) for a constant \(k\); the actual old reads \(z_b=p(b)\ne0\) would then give
+\[
+              k(X^2-yX+y^2/5)=X(X-y)
+\]
+at three distinct knots. This is impossible by degree two and the nonzero constant term at \(k=1\). Therefore the exact three roots of \(B\) are \(v,w,x\).
+
+At a first later physical mismatch \(h_i\ne0\), causality and \(\mathcal Lh=0\) pay its real \(N_{ii}=0\). Both actual \(Nh,N(Ch)\) vanish there. If \(g_i\ne0\), their two equations require \(H(c_i)B(c_i)=0\); if \(g_i=0\), then \(z_i=-h_i\ne0\) forces \(\ell(c_i)=M(c_i)=0\), so it also requires \(B(c_i)=0\). This independently includes every carried zero-seed repeat. Thus \(c_i\) is one of \(0,y,v,w,x\). At \(v,w,x\) at least one of \(\ell,M\) is nonzero by the actual earlier fit and coprimality of \(U,V\), so \(z_i=g_i p(c_i)\). At \(0,y\) they cannot vanish together because \(B(0)B(y)\ne0\); both primitive values and \(p\) are zero, so again \(z_i=g_ip(c_i)\). This contradicts the mismatch. Both genuine \(Nh\) and \(N(Ch)\) are therefore zero globally. On any other nonterminal actual live row the two true primitive models must both vanish, but their common roots are only \(0,y\). Its real moving clock is nonzero and different from \(y\), contradiction to the supposed sixth-clean read. Thus \(z_y\ne0\). The actual dead seventh \(H=F_6+CF_6=K+z\mathcal P_3\) is then detected through7 by the two axes and these four genuine nonzero passive knots.
+
+## A true quadratic first-mismatch selector after the nonalias slot-five ingress
+
+**Necessary conditions, not a closure.** Keep the real ordinary-order-fourteen width-twenty unpinned one-exterior forward carrier of the weighted-seven note (one true cubic block, rank-four fifth, two invariant axes with the fifth-only \(e\) at physical five, \(t\ne x\)). The actual \(F_6\) is detected through physical six. Its dead seventh enlargement is detected through7 by the separately proved no-sixth-clean seventh-row theorem. There is a real later scalar-fit mismatch, and its first actual clock is a root of a **nonzero polynomial of degree at most two**, including same-clock and zero-seed roles. At a first weighted row at physical eight this gives the two actual necessary cases at the end. There is no opposite support premise or new arithmetic scan.
+
+### Pay the actual two primitive fits
+
+Use carried \(N,C,g\), with the two real axes at physical 2 and 5, and \(z=u(u-v)Ne_u\). The true off-axis bands are \(z\mathcal P_1,z\mathcal P_2\) at fifth and sixth. The actual prior \(v,w\) values are \(z_v=-v^3/6,\ z_w=w^3(2v-w)/[6(v-2w)]\ne0\), in normalized nonzero seeds. In fact \(z_x\ne0\) is automatic: otherwise this actual off-axis row is entirely sixth-clean. Its true \(Nd,Ne\) kill the two axis taps and its true \(Nz,N(Cz)\) then kill the two old passive taps at \(v,w\). The first two exact positive scalar moments would force both real diagonals \(x/2,x/3\). Therefore through physical six all three passive \(z\)-reads are nonzero at distinct labels and the two axes are present, proving actual sixth injection on that cut.
+
+Let \(p\) be the anchored quartic fitting \(z\) at the three actual normalized \(v,w,x\) reads and at the real normalized \(e\)-read at \(t\). These are four distinct nonzero knots. With the actual head mark let \(h=p(C)g-z-\alpha d\). It is genuine \(E_4\) and clears the whole physical first six. Its true commutator \(\mathcal L h=(CN-NC-N^2)h\in F_6\) clears the same cut and hence vanishes globally. On passives, the genuine \(Nh\in E_5\) and \(N(Ch)\in E_6\) read \(g f-\ell(C)z,\ g g_2-M(C)z\), where \(f=Jp,\ g_2=J(Xp)=Xf-Jf\), \(\ell\) is affine, and \(M\) quadratic or less. On the three original old passives they give \(f(b)=\ell(b)p(b),\ g_2(b)=M(b)p(b)\); there \(p(b)\ne0\). At a first later mismatch \(h_i\ne0\), the real commutator diagonal \(-N_{ii}^2\) forces its actual diagonal zero. The two genuinely supported advances at this row thus read zero. At its clock \(c\),
+\[
+                 g_i f(c)=\ell(c) z_i,\qquad g_i g_2(c)=M(c)z_i .
+\]
+
+### The stripped first-mismatch polynomial is nonzero
+
+Let \(B=\ell g_2-Mf\), of degree at most \(\deg p+3\), divisible by \(X^2\prod_{b=v,w,x}(X-b)\). We first show \(B\not\equiv0\). If it were zero and \(\ell=0\), then \(M=0\) too (since \(f\ne0\)); \(Jf\) would have three old double roots plus the triple origin, over its degree bound six. Otherwise let \(G=\gcd(f,Jf)=\gcd(f,g_2)\). The reduced factor \(f/G\) divides \(\ell\), hence has degree at most one.
+
+If \(f/G\) is linear, it does not vanish at zero. At a common root where \(f\) has multiplicity \(m\), \(Jf\) has exactly multiplicity \(m+1\). Since \(Jf/G\) is quadratic, \(G\) has at most two distinct roots, including zero. Write \(f=G H_1\) with \(H_1\) affine; coprimality after division by \(G\) gives \(\ell=k H_1,\ M=k g_2/G\) for the same nonzero constant. Thus \(G=kp\) at all three old knots (at least one of the two reduced factors detects each); none is a \(G\)-root. But \(p/G=H_1'+H_1 G'/G\). After multiplying by the simple-root hull of \(G\), constancy at the three old knots makes a degree-at-most-two polynomial identically zero. The original rational expression has a genuine pole at zero, since \(H_1(0)\ne0\). This is impossible.
+
+If \(f/G\) is constant, \(Jf/f\) is affine with zero constant term by the literal origin. Hence \(p=\gamma X^m,\ 1\le m\le4\). Its two actual old fourth reads, writing \(w/v=r\), now give \(r^{m-3}(1-2r)+(2-r)=0\); the only real possibilities at \(r\ne0,1\) are \(m=2,4\) and \(r=-1\). The two old primitive fits force \(\ell=X/(m+1), M=X^2/(m+2)\). A first mismatch at a nonzero clock is then impossible by the first true primitive equation; in particular the fourth actual passive \(y\ne0\) still matches \(p\). Its full-cut sixth refund on \(K_R=X P_R\), \(R=\{v,-v,x,y\}\), matches the two true fifth axes and has passive reads \(J K_R\). Its quadratic \(z\)-multiplier forces
+\[
+ 0=\sum_{b\in R}\frac{J K_R(b)}{b^mP_R'(b)}
+    =\begin{cases}-(x+y)/30,&m=2,\\-(x+y)/(6xy),&m=4.\end{cases}
+\]
+For these identities put \(s=x+y,\ q=xy\). The coefficients in \(J K_R/X^2\) are \(1/6,-s/5,(q-v^2)/4,v^2s/3,-v^2q/2\) in decreasing degree. For \(m=2\) take its cubic coefficient modulo \(P_R\); for \(m=4\) the polynomial part after division by \(X^2\) has zero cofactor sum and the \(1/X,1/X^2\) sums are \(-1/P_R(0),P_R'(0)/P_R(0)^2\). Thus \(y=-x\), giving two still distinct negative moving labels. This is impossible: \(P_\sigma=\sigma X D+(1-\sigma)L_7\), \(D=L_7'/56\), is orthogonal to \(\mathcal P_5\) for weight \(1-X\) on \([0,1]\), using one integration by parts for \(XD\). Hence at least six of its seven roots are in \((0,1)\), by the sign-change test. The monomial case too is impossible.
+
+Consequently
+\[
+        B_2=\frac{\ell J(Xp)-M Jp}{X^2\prod_{b=v,w,x}(X-b)}
+\]
+is a nonzero polynomial of degree at most \(\deg p-2\le2\), and **every first actual mismatch clock is a zero of \(B_2\)**. For a new nonzero clock the actual two primitive equations force \(B=0\): if \(g_i=0\), mismatch means \(z_i\ne0\), so both multipliers are zero there. At an old clock \(b\in\{v,w,x\}\), a mismatch forces \(\ell(b)=M(b)=0\) by the earlier genuine fit, hence \(f(b)=g_2(b)=0\) too; the numerator has a double root. At numerical zero a mismatch forces \(z_i\ne0,\ \ell(0)=M(0)=0\), so the numerator has at least a triple origin. These are actual clock multiplicities, not omitted exceptional roles. A mismatch eventually occurs since at some nonterminal live clock \(p\ne0\) among the seven distinct moving live clocks, but the true \(z\)-read is zero. In particular \(\deg p\ge3\).
+
+### If the first live is actual eight
+
+Use \(a=c_8\ne0\), retaining \(y=c_7\). If \(h_7=0\), both primitive values \(f(a),Jf(a)\) are zero. Indeed if \(p(a)=0\), the whole cut through \(a\) matches; if \(p(a)\ne0\), the first mismatch forces zero diagonal and both advances are still zero. In the first case \(p(a)=0,\ Jp(a)=J(Xp)(a)=0\) is the fixed anchored quartic \(p=\gamma X(X-a)(X^2-aX+a^2/5)\). Its two primitives share \(X^2(X-a)^2\); the nonzero \(B\) just proved then leaves only \(v,w,x\) after stripping this factor. There is no first mismatch at those old roots (the third-root factor is simple), or at \(0,a\) (the quotient \(B/[X^2(X-a)^2]\) is nonzero there and the actual multiplier pair does not vanish together). This contradicts eventual mismatch. Thus **\(p(a)\ne0\), actual \(N_{88}=0\), and \(f(a)=Jf(a)=0\)**. There is at most one nonzero common \(f,Jf\) root since \(Jf\) has at least a triple origin and degree at most six.
+
+If \(h_7\ne0\), there is a genuine first mismatch at \(y\), its diagonal is zero, and \(B_2(y)=0\). Its sole possible prior donation to physical eight is the real physical \(8\leftarrow7\) entry. Write \(\delta=N_{88}\) and \(\eta=N_{8,7}h_7\), with the actual live seed normalized to one. The two true scalar primitive reads at live eight are \(f(a)=\eta+\delta p(a)\), \(g_2(a)=y\eta+a\delta p(a)\). Since \(Nh\) clears through seven, the real commutator gives \(Jf(a)=\delta f(a)\). Eliminating \(\eta,\delta\) without dividing gives the new necessary value
+\[
+     (a-y)f(a)^2-\bigl[f(a)+(a-y)p(a)\bigr]Jf(a)=0 .
+\]
+This includes a genuine repeat \(a=y\). Its highest degree terms cancel identically, leaving degree at most \(2\deg p+2\). If \(m=\operatorname{ord}_0 p\ge1\) and \(c\) is its first nonzero coefficient, its exact lowest term is \(-yc^2X^{2m+2}/[(m+1)^2(m+2)]\). Removing that power of \(X\), nonzero at the actual \(a\), leaves a **nonzero polynomial of degree at most six**. No remaining actual first-eight case is claimed impossible.
+
+
+### An immediate second live after the first live mismatch
+
+This part applies whenever the first mismatch itself is the first actual live \(a\); in particular it applies to the matched-physical7 / first-live8 branch above. The same strict cut makes \(f(a)=Jf(a)=0\), with \(p(a)\ne0\) and real diagonal zero. The actual \(E_5\) column \(Ch\) has its genuine commutator in \(F_7\), zero on the strict prefix and at \(a\). The unpinned live trace of \(F_7^+\) is the line \(L_7(C)\) on all actual live coordinates, nonzero at \(a\). Thus \(\mathcal L(Ch)\) is in the actual dead seventh \(H=K+z\mathcal P_3\). It clears through physical7 and \(H\) is detected there, so both \(\mathcal Lh,\mathcal L(Ch)\) vanish globally.
+
+If the next **physical** row were live \(b\), its clock would differ from \(a\). Those two literal marked moments separate the actual earlier \(a\)-donation and the diagonal term at \(b\): \(\mathcal L_{b,a}h_a=0,\ -N_{bb}^2h_b=0\). If \(h_b\ne0\), both real diagonals are zero, and the first relation is \((b-a)N_{b,a}h_a=0\). Both advances then vanish at \(b\), giving another nonzero common \(f,Jf\) root, impossible. If \(h_b=0\), then \(p(b)=0\) and the actual only \(h\)-donor at \(a\) gives \(N(Ch)_b=a(Nh)_b\), hence \(Jf(b)=(b-a)f(b)\). Let \(F=Jf/(X-a)\). It has a triple origin, degree at most five, and \(F(a)=0\) by the double root of \(Jf\). The last scalar identity gives \(F'(b)=0\); differentiating \(f=F+(X-a)F'\) and using \(p(b)=0\) gives \(F''(b)=0\). Therefore \(F'=\eta X^2(X-b)^2\) for \(\eta\ne0\), whose integral from zero to real \(a\ne0\) is nonzero. This is a contradiction. The next physical row must be dead; this does not assert the same if the first mismatch was a dead row.

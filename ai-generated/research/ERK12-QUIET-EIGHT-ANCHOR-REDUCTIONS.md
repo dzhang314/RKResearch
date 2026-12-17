@@ -474,3 +474,36 @@ Run the [exact checker](erk12-quiet-eight-anchor-equal-mixed-asymmetric-tail-sym
 \texttt{[137, 84, 76, [[105, 48, 114, 35, 1, 80], [24, 49, 115, 58, 120, 128]]]} .
 \end{gathered}
 \]
+
+## Quiet equal mixed 11/12: a finite scalar projection, with one nondivisibility witness
+
+**Scope and result.** Keep the exact quiet eight-anchor \(n=8,s=3\) proper nonlocal/two-escape width-19 ordinary ERK12 wholly raw full-fourth length-three fifth, true terminal spill, original quiet living15/active raw16, **distinct** mixed checkpoint 13/14, and the **equal-clock mixed 11/12** pair in either physical order. Use the actual nonzero \(A_{12,11}\) and \(K(Y-c)f=0\) from the common ordinary-row reduction above. Then the actual \((a,m)\), \(m=x/a\), lie in a **finite algebraic set** for each physical order. In particular so do the actual living clock parameters, and the quiet quotient clock is rational in the base pair and chosen living role by the true marker. Neither exclusion of the finite set nor a list of its points is claimed. The finite-place computation below is a nondivisibility witness, not an assumed complementary-tail or symmetric-hull specialization of the actual tableau.
+
+### Ordinary curve and a monic, six-role algebra
+
+Use \(D_5,D_4,L,H,K_*\) in the ordinary Cramer construction above (here \(K_*\) is the determinant there, not the actual adjoint \(K\)). With the true inlet \(u+t=3a/[2(2-m)],\ ut=a^2m/[2(2-m)]\) the ordinary monic six-nonendpoint hull is
+\[
+   S_6(Y)=[(LY-H)D_5(Y)+K_*D_4(Y)]/(132 L).
+\]
+The actual \(L\ne0\), because \(D_5(u),D_5(t)\ne0\), \(u\ne t\) and the literal \(u,t\) roots would otherwise make \(D_4/D_5\) constant between them. The true inlet has \(a,m\ne0,\ m\ne1,2\), and \(J_2(a)\ne0\), \(J_2=(Y-u)(Y-t)\). The primitive integral \(a\)-root condition \(\mathcal A(a,m)=0\) is obtained from the numerator of \(S_6(a)\) after removing the genuine factor \(J_2(a)\). The exact companion verifies \(\mathcal A\) irreducible over \(\mathbb Q\), bidegree \((12,4)\) and \(a\)-leader \(91476m^4\).
+
+As a rational polynomial model even off \(\mathcal A=0\), take the **monic quotient part** of \(S_6(Y)\) by \((Y-a)J_2(Y)\), and normalize it at \(Y=aZ\) to a monic cubic \(\mathcal C(Z)\). On the actual curve this division is exact and its three roots are the genuine \(b/a,c/a,g/a\). Monic division only uses base denominators consisting of constants, \(a,2-m\) and the Cramer pivot. Form the polynomial divided difference
+\[
+  \mathcal C^\#(C,G)=\frac{\mathcal C(G)-\mathcal C(C)}{G-C}.
+\]
+In the actual chart \(C=c/a,\ G=g/a\) are distinct genuine roots, hence \(\mathcal C(C)=\mathcal C^\#(C,G)=0\). The two monic equations, first in \(C\) of degree three and then in \(G\) of degree two, give a free rank-six algebra over the localized base ring in \(a,m\), with basis \(C^iG^j\), \(0\le i<3,\ 0\le j<2\). In particular the setup uses no division by a possibly coalescing residue \(G-C\).
+
+### Independent numerator and why it cuts the whole curve
+
+The genuine sixth payment \(K(Y-c)f=0\), on the actually supported fifth, fixes the active/late density \(T_*\) in each equal order; the real \(H\)-retap formula fixes its remaining co-clock density. Thus use **the same independent ordinary row** \(\beta D_5(Y)f=0\) derived above, with no reliance on the redundant sixth primitive relation. Its normalized left side \(D_{\rm ord}(a,m,C,G)\) is the exact rational function \(\sum_{j=0}^5 [Y^j]D_5\ a^j\mu_j\) determined there by the actual H-retap and \(K\)-rows. On the remaining nonzero odd-hull stratum it is equivalently \(\mu[S_6(1-aZ)]=0\); we use \(D_{\rm ord}\) to keep a uniform equation at the algebraic witness.
+
+For each physical order choose a numerator \(N\) of \(D_{\rm ord}\) by clearing its actual denominator factors **as polynomials in \(C,G\) before passing to the six-role algebra**. Work over the base obtained by inverting only the prime-to-113 integer factors of the displayed formulas and the actual base factors \(a,2-m,L\) (equivalently the primitive numerator of \(L\)). The genuine role has all required denominator factors nonzero: distinct nonendpoint \(a,c,g,u,t\) and \(c\ne x\), actual nonzero \(H\)-pivot and retap, and the quiet \(\sigma\)-read or \(M(C)\) in the respective formula. These are exactly the guards in the common ordinary-row calculation above. It is **not** necessary that denominators be invertible at the other five formal roles at the same actual base point. On the genuine role, \(N=0\). Evaluating at that role is a nonzero real linear functional on the specialized rank-six algebra; the image of multiplication by \(N\) is in its kernel. Therefore the multiplication determinant of \(N\) vanishes at the actual \((a,m)\).
+
+Let \(\mathcal N(a,m)\in\mathbb Z[a,m]\) be this determinant after clearing its base denominators (all actual units), without cancellation of any necessary actual role. It is **not** divisible by \(\mathcal A\). To prove this, use the single fixed base residue \((a,m)=(58,28)\bmod113\), known from the earlier complementary-tail check but used here only as an algebraic point of \(\mathcal A=0\). The companion directly checks the irreducible curve has this residue, the actual-model pivot reduces to \(L=21\), and the ordinary cubic in the unnormalized clock has the distinct residues \(56,12,102\). The rank-six algebra over this residue field is the product of the six distinct ordered-role fields. For both physical orders every density divisor used in forming \(N\) reduces to a unit in all six roles, and the six independent ordinary row values are nonzero (their products are \(52,68\), respectively). Therefore multiplication by \(N\) is invertible at this witness and clearing the base denominators there preserves a nonzero value of \(\mathcal N\). If the primitive \(\mathcal A\) divided the integral \(\mathcal N\) over \(\mathbb Q\), Gauss's lemma would give integral divisibility and a zero at the residue, contradiction.
+
+Thus \(\mathcal A,\mathcal N\) are relatively prime over \(\mathbb Q(m)[a]\). Their resultant in \(a\) is a nonzero polynomial in \(m\); actual \(m\)'s lie among its finitely many roots and the nonzero \(a\)-leader \(91476m^4\) gives only finitely many \(a\)'s per admissible \(m\). This argument covers even a true base where some *other* ordered roles make a denominator zero; only the genuine role was used to force the multiplication determinant to vanish. There is no unhandled singular component inside the stated co-clock chart. It gives a finite necessary projection, not an arithmetic exclusion or a closure of different inlet and checkpoint charts. The large elimination polynomial is not constructed.
+
+Run the [exact companion](erk12-quiet-eight-anchor-equal-mixed-finite-scalar-projection-replay.py) with `python -B` and sole argument [the complementary-tail checker](erk12-quiet-eight-anchor-equal-mixed-complementary-tail-replay.py). It preserves that checker’s line and appends:
+\[
+ \texttt{quiet eight equal mixed finite scalar witness 113 58 28 21 [56, 12, 102] [52, 68]} .
+\]

@@ -137,3 +137,17 @@ The eight-site case is closed above; the
 closes the other case. Therefore the entire zero-first-weight branch
 is impossible **in this aligned, proper mixed-inlet, no-local,
 length-two chart**, not in an arbitrary width-19 ERK12 tableau.
+
+### The repeated fourth read is impossible at the eight-site census
+
+With a living literal origin and a repeated fourth retained read, the
+living-9 and living-10 branches and the both-raw 9/10 branches with
+both 11/12 living are covered above. Both 11 and 12 raw is impossible
+by the count. For mixed rows 11/12, the
+[forward equal](ERK12-SEVEN-HEAD-SHADOW-RADAU.md),
+[reverse equal](ERK12-SEVEN-HEAD-SHADOW-LIVING-REVERSE.md), and
+[distinct cases](ERK12-SEVEN-HEAD-SHADOW-LIVING-DISTINCT.md) now exhaust the possibilities. Together with
+the zero-first-weight dispatch, this excludes the repeated fourth read
+for either first weight under the stated chart assumptions at eight
+anchored sites. A genuinely living fourth read, or a lower census
+with living literal origin, is not covered by this argument.

@@ -72,6 +72,5 @@ From this directory, run the exact replay with `python3 -B erk12-seven-head-shad
 
 The [reverse equal-clock continuation](ERK12-SEVEN-HEAD-SHADOW-LIVING-REVERSE.md) now handles living literal
 origin with raw row 11 followed by living row 12 at the same abscissa.
-For a living literal origin in the repeated-fourth-read chart the two
-**distinct** mixed orders remain; this does not treat a genuinely living
-fourth read.
+The two [distinct mixed orders](ERK12-SEVEN-HEAD-SHADOW-LIVING-DISTINCT.md)
+are excluded separately. These do not treat a genuinely living fourth read.

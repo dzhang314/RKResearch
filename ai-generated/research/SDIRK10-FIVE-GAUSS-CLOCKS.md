@@ -718,3 +718,47 @@ After multiplying the two necessary equations by this paid \(H(u)\), both are po
 ### Shared exact checker
 
 Use the [shared checker](sdirk10-four-outsiders-dirty-gaussian-shared-heads-check.py), SHA-256 `b12faf61face27a8885bc468bc6e6f5c07f81588639ed75333f93c12cab12ec9`. This adds one mode to the existing shared checker, without changing any earlier declaration. Give the unchanged canonical runner (SHA `399c4e74368752202fffe2d3c17c29f84fdf9df830bd5eea0bc88da7055f7409`) as the first path argument and `--nonquadratic-gaussian-ends`. The exact stdout is `6af6e17404da113bda527d500165560a7dcf1a1823434c2f6af0dcca61a39c46` (three-line suffix `69697ca86b2ef4b74fd883a803d072e358e3899e5ffb119ef8ad6afcc83cfaa6`); with both older flags as well it is `648b7350b521a7c9219c20076c29521cb7f9fae3818e8f61f6dd215c63b5186e`. Empty stderr, assertions enabled, exit zero. Independent replay confirmed both legacy outputs and both new invocations. This is not a Lean certificate.
+
+## Quadratic complement: no Gaussian diagonal in the dirty four-outsider chart
+
+**Result.** In real strict fifteen-stage SDIRK of ordinary rooted order at least ten with five nonzero pooled Gaussian clocks and four physical outsiders, suppose \(qG\ne0\), exactly two Gauss labels are weighted dirty, and both exterior pairs are active and dirty. If the four common weighted-dirty defects fit a polynomial of degree at most two, the diagonal cannot be Gaussian. With the separately audited nonquadratic exit this excludes the Gaussian-diagonal chart. Outside endpoints and \(qG=0\) remain open, and no unrestricted width bound follows.
+
+Use normalized \(L,X,N=L-I,g,G\), the genuine reverse shape and scale, and the prior Gaussian-endpoint rule. The latter forces one early individual zero weight and hence one common active nonzero value per dirty Gauss fibre; both exterior pairs already share their defects. Their weighted quadratic model remains quadratic under reflection and common nonzero rescaling. As proved in the same prior rule, original first-three cannot read both outsiders. The raw true active reverse first four are available independently of any clean-window claim; the nonquadratic prefix-rank formula will **not** be used.
+
+### If the actual fourth reverse row is dirty
+
+It must have a fresh clock, since an equal-clock dirty-weighted copy with the same \(g\) would duplicate by the three true strict reads. Therefore the reverse first four, if all dirty, read all four weighted-dirty labels. Their true weighted quadratic then equals the old three-read quadratic \(U\), so the actual fourth fit gives \(\eta T(v)=B(v)(g_4-U(v))=0\) at the fresh fourth. Since \(T(v)\ne0\), this is the genuine AP lost branch with gap \(u=1\) or \(2\).
+
+An actual mixed reverse first three would have two Gaussian clocks in the old AP at a ratio \(2,3\), or \(5\); their physical affine coordinates on \(1,a,b\) have rational part \(1/2\), so none of these ratios is possible. An all-Gaussian reverse first three is also impossible (three distinct active dirty Gauss reads). Thus reverse first three read both outsiders; their original physical clocks are \(1-\gamma(1+u)\) and \(1-\gamma(1+2u)\).
+
+If the original first three were mixed, its exterior physical clock as an affine expression in the two Gauss clocks would have constant coefficient \(3/2\) (STAR) or \(1/2\) (AP) on the centered basis \(1,a,b\). Neither of the just determined exterior clocks has that constant coefficient, because \(1-j\gamma\) has coefficient \(1-j/2\) for \(j=2,3,5\). Since original first-three full was already ruled out, original first three are all Gauss, the actual noncentral centered AP. Now its two extra clock values are fixed by the displayed lost reverse formulas. Run the unchanged true forward \(V_4\) and padded fifth bank on the four noncentral diagonals, both gaps, the four fresh fourth roles, and all seven fifth labels. At p211 all shared fourth and old-duplicate guards hold and all 224 actual padded fifth determinants are units, product 146. This uses no weight assumption at the original fourth or fifth and no defective stage parameter is reduced.
+
+### If the actual fourth reverse row is clean
+
+A mixed reverse head would already read the two weighted-dirty Gaussian labels and one exterior. Its actual active fourth, by the prior mixed-head fourth fit, is the other exterior and hence dirty. Thus the only remaining first-three shape is full: \(\gamma\) and both outsiders, all three actual dirty. Let \(U\) be their genuine quadratic interpolant, \(T=(X-1)(X-y)(X-z)\), \(\mu=J-I\), \(m=\mu U\), \(m-BU=\eta T\). Denote the normalized clean fourth clock by \(v\); it is Gaussian and \(m(v)=0\).
+
+The actual first-four \(V_4=(1,x,x^2,g)\) is invertible: singularity with a clean fourth says \(U(v)=0\). A repeated old clock already has nonzero \(U\); at a fresh clock \(m(v)=U(v)=0\) would force the same lost AP \(u=1,2\), giving \(U=X/2\) or \(1/2\), which cannot vanish at the nonzero Gauss clock \(v\). This also pays the genuine raw fifth deletion: \(K_i=0\) at a putative first dead fifth, and the actual raw moments on \(1,x,x^2,g\) kill all its incoming coefficients by \(V_4\). Therefore fifth is active. A repeat of a dirty read with the same weighted common nonzero value, or a repeat of the fourth clean read, would duplicate by the four actual strict targets. The fifth clock \(w\) is Gaussian. It can be clean with \(w\ne v\), or the other weighted-dirty Gauss label with \(w\ne1\). In the latter case its actual defect is \(b=U(w)\), by the genuine weighted quadratic, and **\(w=v\) is allowed**: the fourth is clean and the fifth can be dirty at that very clock.
+
+For the fifth equations, use only actual dual word rows. Normalize the genuine suffix reads by their nonzero weights; the zero-model grade-four row space \(D_4^0=\operatorname{Ann}(E_5)\) has dimension four. The true rows \(g,xg,x^2g\) are in it and independent on the first three dirty distinct reads. Thus its subspace with those three reads zero has dimension one. Let \(P_e,P_f\) be the actual quadratic fits to \(e/g,f/g\) on those three, with \(e=\widehat L\widehat x^3-\widehat x^4/4,\ f=\widehat L(\widehat X\widehat g)\). The true differences \(e-gP_e,\ f-gP_f\) are in the one-dimensional subspace, so their fourth/fifth determinant is zero. This does not require \(F_4=GE_2\) or a global reverse ordinary-order assumption.
+
+Put
+\[
+ S_e=X^3-T,\quad S_f=XU-U_2T,\quad E_0=-\mu T,\quad F_0=\mu S_f,\qquad
+ C_e=(S_e)_1+D_1(S_e)_2-P_e,\quad C_f=(S_f)_1+D_1(S_f)_2+X-P_f ,
+\]
+with the genuine \(D_1\) from the low-degree primitive. The actual fourth reads of the two differences are \(E_0(v),F_0(v)\) because fourth is clean. If \(\tau\) is its strict tap into fifth, the true strict equation for \(g-U\) gives
+\[
+       \tau=\frac{m(w)-B(w)b}{U(v)},\qquad b=0\text{ or }U(w).
+\]
+Indeed the first three \(g-U\) reads are zero and the fourth is \(-U(v)\), already nonzero. Its actual fifth error reads are
+\[
+       E_0(w)+b C_e(w)+\tau T(v),\qquad
+       F_0(w)+b C_f(w)+\tau[-vU(v)+U_2 T(v)] .
+\]
+These are from the literal degree-two primitive of \(S_e,S_f\), keeping the actual strict tap to their old zero remainders; in particular the \(+w b\) diagonal contribution to \(f\) belongs in \(bC_f(w)\). Their determinant against the two fourth reads is valid in both \(b=0\) and \(b=U(w)\), even at \(v=w\) in the dirty branch.
+
+For STAR the fourth \(m(v)\) alone gives 25 units at p2617, product 257. For AP with gap \(u=y-1\), \(H(u)U=H(u)(2X-1-X^2/2)+(3u-2)(X-1)(X-1-u)\), with \(H\ne0\). For each literal \(\gamma\) and physical fourth Gauss clock, use the necessary \(H(u)m(v)=0\) as a monic cubic in \(u\). Its full degree and unit leading coefficient hold at p2617. The checker tests all divisions in that finite free quotient (including the actual \(H,\kappa\), the old defect and Vandermonde reads, and \(U(v)\)). The true fifth determinant is a unit for all 100 clean choices \(w\ne v\) and all 100 dirty choices \(w\ne1\), products 793 and 1537. In particular the clean repeat \(v=1\) and the dirty-fifth same-clock case \(w=v\) are retained, and no AP lost factor is pruned. The monic quotient and these modular multiplication units lift to characteristic zero, so no actual unknown gap is reduced with an unproved denominator. This completes the Gaussian-diagonal quadratic complement.
+
+### Exact additive checker
+
+Use the [shared checker](sdirk10-four-outsiders-dirty-gaussian-shared-heads-check.py), SHA-256 `feb1fe5a2226c03d81939724594048fe02a2912223ee9374c102c8d880a89ebd`. Its new mode is additive. With the unchanged shared five-Gauss runner as the first path argument (SHA `399c4e74368752202fffe2d3c17c29f84fdf9df830bd5eea0bc88da7055f7409`) and `--quadratic-gaussian-ends`, exact output SHA-256 is `9925e690bd57abe114e7f24378617f05957fe52dda4d05bf585793c62e957476` (new suffix `e8e109395144be463dc67f1b46fabeee3edb04d2d1fd5f0afe70d9b24014522e`). With all three previous optional modes as well, stdout SHA is `b3b2471e543414e0e0af3979b4a0dd6cfd611763fb7410862c33283d9f0697c9`; the exact three-mode old output `648b7350b521a7c9219c20076c29521cb7f9fae3818e8f61f6dd215c63b5186e` is an unchanged byte prefix. Assertions enabled, empty stderr, zero exit. Independent replay matched the complete outputs and preserved the old mode output. No Lean theorem is claimed.

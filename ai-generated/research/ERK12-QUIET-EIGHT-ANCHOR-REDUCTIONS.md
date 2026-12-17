@@ -292,3 +292,185 @@ up to nonzero scale, with \(F_{72}\) irreducible over the rationals. The four di
 Let \(Q(Y)\) have the coefficients of the cross product of rows 0 and 1 of \(B\). At the actual point either \(Q=0\) or it is proportional to \((Y-b)(Y-c)\). The real \(p(1-Y)\) is divisible by \((1-Y)(Y-b)(Y-c)\). Therefore the four true equations (1) require a **zero determinant** of the \(4\)-by-\(4\) matrix with three columns \(\int_0^1 Y^{3+i+j}(1-Y)Q(Y)\,dY\) (\(i=0,\ldots,3,\ j=0,1,2\), with the same factor 27720) and last column \((i+2)(i+3)a^i\): when \(Q\ne0\), the nonzero \(\alpha\beta_a\) puts that last column in the image; when \(Q=0\), the determinant is zero anyway. No actual \(b,c\) or unknown tableau entry is reduced. At the single chosen residue \((a,m)=(-20,42)\) the cross product is nonzero and the determinant is a unit, as reproduced by the attached exact SymPy code (literal stdin, no arguments). Exact output: `quiet eight/three distinct checkpoint two different raws 113 72 42 -20 [22, 111, 29] 26`. This excludes the stated two different raw clocks only.
 
 Run the [exact replay](erk12-quiet-eight-anchor-distinct-checkpoint-two-different-raws.py) with `python -B` and no arguments. An independent run reproduced `quiet eight/three distinct checkpoint two different raws 113 72 42 -20 [22, 111, 29] 26`.
+
+## Quiet eight anchors: the common ordinary row for equal-clock mixed 11/12
+
+**Scope.** Keep the real strict width-19 aligned ordinary-order-12 quiet proper nonlocal/two-escape full-fourth length-three chart above: wholly raw \(F_5\), true terminal spill, original quiet living15/active raw16, \(n=8,s=3\). Take an actual distinct mixed 13/14 checkpoint (active living \(g\), active raw \(x=q_*\), either order), and take one actual living and one actual raw at 11/12, **at the same clock \(c\)**. The living member is quiet; write \(b\) for the other, earlier quiet living clock. The physical hypotheses are these placements, not a symmetry of the ordinary hull and not \(u+t=1\). This section supplies one common necessary equation, rather than excluding the chart.
+
+Use reflected \(Y=1-C\), \(\beta=b_{\rm out}Y\), \(D=AY-YA-A^2\), \(S=VA,\ K=SA,\ H=VYD\), and the actual calibrated densities
+\[
+ S=\beta L+h(Y-a)R_1,\quad K=\beta M+hR_3+s_*\sigma,\quad
+ L=Y(Y-a)^2/4,\quad M=Y^2(6Y^2-15aY+10a^2)/120,\quad R_1=\kappa_R(Y-x).
+\]
+Here \(a=Y_{15}=Y_{16}\), \(u=Y_{17},t=Y_{18}\), and \(m=x/a\notin\{0,1,2\}\). The original inlet gives \(u+t=3a/[2(2-m)]\) and \(ut=a^2m/[2(2-m)]\). Here \(V=(Y-a)[\beta(Y-a/2)+\theta h]\), with \(\theta/\kappa_R=4(m-1)\) by the same calibration. Use the previously earned \(VD=0,\ A_{14,13}=0\) and literal support of \(S,K\) through12 and11. By the eight-anchor marker all six proper living \(D_5\)-reads are nonzero (six \(\beta\tau\) pools with five homogeneous moments, and the degree-five root count). In particular \(D_5(u)D_5(t)\ne0\).
+
+### The actual tap and a true supported fifth
+
+The paired raw at \(c\) is \(h\)-active. Otherwise its clock is disjoint from the quiet-raw quotient labels, so its literal axis lies in \(U\). Its genuine advance in \(F_5\) has strict zeros at at least five earlier distinct nonzero head reads, killing its quadratic head part. No later quiet raw is available, so this advance is zero and deletion would give width eighteen. Consequently \(c\) avoids \(a,x,g,u,t\); both \(S_{11},S_{12}\) are nonzero.
+
+Put \(J_2=(Y-u)(Y-t)\), \(P_*=(Y-g)J_2\), and
+\[
+ {\cal N}(Y)=-6Y^2+9aY-a^2+
+       \frac{a^3[P_*(a)-P_*(Y)]}{(a-Y)P_*(a)}.
+\]
+The true row \(H\in hP_4+\sigma P_1\) has its accessory factored at \(a\) by the real \(Dv_0=0\), and its \(h\)-part also by the raw16 zero read. In the representation
+\[
+             H=\lambda(Y-a)[K-\beta M+\kappa_R h(Y-x){\cal N}(Y)/30],
+\]
+the residual cubic is fixed by the zero \(x\)-read and the three \(S=K=H=0\) reads at \(g,u,t\): \({\cal N}(i)/30=-(i-a)M(i)/L(i)\) there. This proves the representation by interpolation, with no same-clock collapse.
+
+For \(B_c=(c-g)(c-x)\), \(j=A_{12,11}\), the literal rows give
+\[
+ K_{11}=S_{12}j,\qquad H_{12}=B_c S_{12},\qquad
+ H_{11}=B_c(S_{11}-V_{12}j)-(2c-g-x)K_{11}.
+\]
+The last two identities are the true \(VD\) comparisons, retaining the path through actual12. At 12 the \(H\)-representation gives \(\lambda=30 B_c/{\cal N}(c)\) if it is raw, and \(\lambda=-B_cL(c)/[(c-a)M(c)]\) if it lives. In either case \(K_{11}=0\) in the third identity would require
+\[
+       {\cal N}(c)+30(c-a)M(c)/L(c)
+                 =\frac{a^3P_*(c)}{(c-a)P_*(a)}=0,
+\]
+which is impossible. Thus \(j\ne0\); the equation for \(K_{11}\) has nonzero right side in both orientations, guarding its coefficient as well.
+
+Take any nonzero genuine \(f\in E_5\) clearing through10, and its reflected scalar \(p\in P_5\). The six actual \(hf\)-pools at \(c,x,a,g,u,t\), with \(c\) read only by the active raw, have common barycentric numerator \(\rho\) by \(hP_4 f=0\). If \(\rho=0\), the actual \(K(Y-c)f=0\) (its only possible input through11 is at \(c\)) and \(K-\beta M\in W\) give \(p(a)=0\). The six distinct zeros \(1,b,a,g,u,t\) then give \(p=0\), and all remaining raw reads have already cleared. This leaves only \(T\notin E_5\), impossible. Put \(\zeta=\kappa_R\rho\ne0\). Neither a pure sixth scalar fit nor a \(Df\)- or affine-advance argument is used.
+
+### One normalized density and the ordinary test
+
+For this paragraph put \(z=c/a,\ G=g/a,\ J(Z)=Z^2-3Z/[2(2-m)]+m/[2(2-m)]\), \(P(Z)=(Z-G)J(Z)\), \(n={\cal N}(c)/a^2\); let \(\bar L,\bar M\) denote \(L,\ M\) in \(a=1\) scale. Write \(w_i=a^6\beta_{ai}p(ai)/\zeta\) at the five possible normalized living sites \(1,z,G,u/a,t/a\). The three active \(S\)-reads give \(w_i=-1/[\bar L(i)(i-z)P'(i)]\) on the roots of \(P\). The actual \(K(Y-c)f=0\) then gives
+\[
+ T_*=\sum_{i\ne z}w_i\bar M(i)=\frac{n}{30(1-z)P(z)}.
+\]
+For the last equality the active sum uses \((Z-1)\bar M/\bar L=[6Z^2-9Z+1+1/(Z-1)]/30\); its simple remainders are at \(1,z\).
+
+Put \(B=(z-G)(z-m)\). The literal \(H_{11}\) identity yields the following two ways of obtaining the **same** \(w_z\), using \(Kf=\beta M f\):
+- **Living11:** \(d=2z-G-m+4(m-1)(z-G)\), \(\lambda=30B/n\),
+  \[
+   q=\frac{B\bar L(z)+\lambda(z-1)\bar M(z)}{d+\lambda(z-1)}
+        =\frac{K_{11}}{a^4\beta_c},\qquad
+   w_z=\frac{T_*}{q-\bar M(z)} .
+  \]
+- **Raw11:** \(d=2z-G-m+B(z-1)(z-1/2)/\bar L(z)\), \(\lambda=-B\bar L(z)/[(z-1)\bar M(z)]\),
+  \[
+   q=\frac{B-\lambda n/30}{d+\lambda(z-1)}=\frac{K_{11}}{a S_{11}},\qquad
+   w_z=\frac{q/P(z)-T_*}{\bar M(z)} .
+  \]
+The \(H_{11}\) comparisons above guard \(d+\lambda(z-1)\); the quiet living11 \(\sigma\)-read guards \(q-\bar M(z)\). The other divisors are nonzero by the actual nonendpoint labels, inlet and \(H_{12}\) guards (in particular \(n\ne0\) is needed only for raw12).
+
+For \(\mu[Q]=\sum_i w_i Q(i)\), tests of degree at most five can use
+\[
+ \mu[Q]=r_1Q(1)+r_dQ'(1)+r_zQ(z)+r_0Q(0),
+ \quad
+ \begin{cases}
+ r_d=4/[(1-z)P(1)],&r_0=-4/[zP(0)],\\
+ r_z=w_z+4/[z(z-1)^2P(z)],&
+ r_1=120T_*+r_d-480\bar M(z)/[z(z-1)^2P(z)] .
+ \end{cases}
+\]
+Indeed the three-root sum uses the residues of \(-4[Q(Z)-120\bar M(Z)Q(1)]/[Z(Z-1)^2(Z-z)P(Z)]\) at \(0,1,z\); the \(a\)-read is restored by \(T_*\). The **ordinary equation** is \(\beta D_5(Y)f=0\): the true degree-eleven scalar pairing is \(\int_0^1 YD_5(Y)p(Y)\,dY=0\), since \(p(1)=0\) and \(D_5\) is orthogonal to degree at most four for weight \(Y(1-Y)\). Literal origin contributes zero by \(p(1)=0\), terminal by \(\beta_{19}=0\). Thus the common check is \(\mu[D_5(aZ)]=0\) on the two actual-tap densities above. The legitimate sixth payment here is the marked \(K(Y-c)f\) using \(W=\operatorname{Ann}E_6\); no assertion that \(F_6\) is wholly raw is needed.
+
+Separately, true ordinary quadrature makes the monic hull of \(a,b,c,g,u,t\) orthogonal to degree at most three for weight \(Y(1-Y)\). The two symmetry exclusions and finite scalar projection consume this hull and the one common ordinary row. If the row is written as a reflected-hull pairing in a nonzero odd stratum, interpret \(\mu\) as the actual finite sum, not a degree-six extension of the last displayed Hermite formula.
+
+## Quiet eight-anchor equal mixed pair: the e-free row excludes a complementary late tail
+
+**Exact scope.** Keep the real strict aligned ordinary-order-12 width-19 proper nonlocal/two-escape full-fourth length-three chart, wholly raw fifth with true terminal spill, original quiet living15/active raw16, \(n=8,s=3\), distinct mixed actual 13/14, and the **equal-clock mixed actual 11/12** pair in either order from the ordinary-row reduction above. In addition assume the **actual reflected living17/18 clocks satisfy \(u+t=1\)**. This is a physical hypothesis for this subcase, not a condition asserted for a general quiet tail. Both orientations are excluded under this hypothesis. The true \(12\leftarrow11\) tap remains nonzero; no asymmetric tail or unrestricted stage-count claim is made.
+
+### Ordinary symmetry is forced only in this physical slice
+
+Use \(U(Y)=Y(1-Y)\) and put \(\delta=ut\). The original real inlet identities give \(m=2-3a/2\) and \(\delta=a(4-3a)/6\) when \(u+t=1\). The monic six-nonendpoint hull \(S_6\) is orthogonal to degree at most three for weight \(U\) by the genuine degree-eleven ordinary quadrature; all its weighted roots, including the masked endpoints, are actual. Both actual \(\tau_u,\tau_t\ne0\) by the eight-anchor marker.
+
+Write \(Z=Y-1/2\); the factor at \(u,t\) is \(Z^2-\xi\), \(\xi=1/4-\delta\). Write the odd part of the remaining monic quartic as \(d_1 Z+d_3 Z^3\). On the two odd ordinary tests \(Z,Z^3\), its matrix is
+\[
+ \begin{pmatrix}I_2-\xi I_1&I_3-\xi I_2\\ I_3-\xi I_2&I_4-\xi I_3\end{pmatrix},
+ \qquad I_j=\int_{-1/2}^{1/2}(1/4-Z^2)Z^{2j}\,dZ
+            =\frac{1}{2^{2j+1}(2j+1)(2j+3)}.
+\]
+The determinant is \((66\delta^2-18\delta+1)/279417600\). The factor cannot vanish: the exact identity
+\[
+       D_5(Y)=(2Y-1)[66U(Y)^2-18U(Y)+1]
+\]
+would give \(D_5(u)=D_5(t)=0\), contrary to the actual nonzero \(\tau\)-reads. Thus the quartic and the whole hull are symmetric under \(Y\mapsto1-Y\). Its roots are distinct, so no root is the midpoint; the partner of \(a\) is \(1-a\) and is different from \(u,t\).
+
+Let \(\gamma=r(1-r)\) for the third complementary pair. With
+\[
+ S_4=(\delta-U)(a(1-a)-U),\qquad M_i=\int_0^1 U^{i+1}S_4\,dY\quad(i=0,1,2),
+\]
+the two ordinary even tests imply \(M_1=\gamma M_0\) and \(M_2=\gamma M_1\). No division by \(M_0\) is needed for the necessary equation. The primitive numerator of \(M_0M_2-M_1^2\) is exactly the irreducible octic
+\[
+ 4158a^8-19404a^7+37884a^6-40194a^5+25165a^4-9442a^3+2060a^2-240a+12.
+\]
+Its leading coefficient is a unit \(90\bmod113\), and it has the root \(a=58\bmod113\). Since this is the characteristic-zero minimal polynomial after monic rescaling, choose that place of the actual field \(\mathbb Q(a)\). At the chosen place \(M_0=94\), so \(\gamma=M_1/M_0\) is integral and reduces to 94. Extend the place to the two integral roots of their monic quadratic; the reductions are 12 and 102. Hence the three distinct actual \(b,c,g\) roles have residues \((56,12,102)\) in some order, since \(1-a=56\).
+
+### One and the same e-free check for both physical orders
+
+Use the literal \(H,K\) retap densities and their normalized moments \(\mu_j\) from the common ordinary-row calculation above. In particular for 11 living the actual quiet \(\sigma_{11}\)-read and the raw12 \(H\)-read determine \(w_C=T_* /(q-M(C))\); for 11 raw the actual living12 \(H\)-read and the retained \(V_{12}A_{12,11}\) term determine \(w_C=(q/P(C)-T_*)/M(C)\), with the orientation-specific \(q\) as in that proved reduction. Here \(C=c/a\), \(G=g/a\), and \(P\) is the normalized active cubic; no leading coefficient of a new fifth is divided out. These densities use the actual \(K(Y-c)f=0\) and \(Kf\) without setting \(Kf\) to zero. Their shared necessary new ordinary row is
+\[
+          \beta D_5(Y)f=\int_0^1 YD_5(Y)p(Y)\,dY=0
+\]
+because \(p(1)=0\) and \(D_5\) is the true degree-five orthogonal polynomial for weight \(U\). Equivalently the row is \(\sum_{j=0}^5 [Y^j]D_5\,a^j\mu_j=0\). It is **not** the separate primitive relation with the already accounted-for sixth \(\tau\)-correction. The residue argument uses this ordinary equation and actual \(H\)-density, without even filtering by the earlier affine geometry equalities.
+
+The same exact checker evaluates that scalar row in all six ordered \((c,g)\) roles, for each actual 11 status. The denominators of the two real \(H\)-densities, \(a\), and all active partial fractions are units in these roles. In order induced by \((56,12,102)\), the six raw11 residues are \(1,52,91,15,42,29\), and the six living11 residues are \(6,27,8,45,53,106\). No tableau coefficient, undivided weight, quotient clock \(e\), or individual actual tap is reduced. These units give the scoped contradiction in both actual orientations, not a modular factor inference.
+
+Run the [exact checker](erk12-quiet-eight-anchor-equal-mixed-complementary-tail-replay.py) with `python -B` and no arguments. Independent replay reproduced:
+\[
+ \texttt{quiet eight equal mixed complementary tail 113 58 94 94 [[1, 52, 91, 15, 42, 29], [6, 27, 8, 45, 53, 106]]}.
+\]
+
+## Quiet eight-anchor equal mixed pair: no symmetric living hull, even with asymmetric late tail
+
+**Exact scope.** Keep the real strict width-19 aligned ordinary ERK12 quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, original quiet living15/active raw16, \(n=8,s=3\), **distinct** mixed actual 13/14 and the **equal-clock mixed 11/12** pair from the ordinary-row reduction above, either physical order with its real nonzero \(12\leftarrow11\) tap. In this bank the six-nonendpoint living hull **cannot be symmetric under reflection**. The physical complementary-tail case \(u+t=1\) is already excluded by the preceding complementary-tail argument; this addition handles a symmetric hull with \(u+t\ne1\) without repeating its calculation. The genuinely asymmetric hull remains open.
+
+### Determined hull and its actual odd factor
+
+Use \(Y=1-C_{\rm tableau}\), \(s=u+t,\ p=ut\), \(J_2(Y)=Y^2-sY+p\). The six distinct nonendpoint living labels \(a,b,c,g,u,t\) give a monic hull \(S_6\) orthogonal to degree at most three against weight \(Y(1-Y)\), by genuine degree-eleven quadrature. Write \(D_4=42Y^4-84Y^3+56Y^2-14Y+1\) and \(D_5=132Y^5-330Y^4+300Y^3-120Y^2+20Y-1\), with the two usual centered parities. Then
+\[
+              S_6(Y)=[(Y-h_*)D_5(Y)+\lambda D_4(Y)]/132.
+\]
+Indeed the three displayed degree \(6,5,4\) directions are orthogonal to the requisite tests. For the degree-four direction one can use \(Y(1-Y)D_5'+5(Y-1/2)D_5=(5/2)D_4\) and integration by parts. The actual nonzero \(\tau\)-reads imply \(D_5\ne0\) at all six roots. In particular \(\lambda\ne0\), since otherwise the two distinct roots \(u,t\) would both have to equal \(h_*\).
+
+Let \(V(f)\) be the two coefficients, in increasing order, of \(f\bmod J_2\). Put \(d=V(D_5), k=V(D_4), t_*=V(YD_5)\), and
+\[
+       L=\det(d,-k),\qquad H=\det(t_*,-k),\qquad K=\det(d,t_*).
+\]
+Evaluating at the two actual \(u,t\) shows \(L\ne0\): otherwise \(D_4/D_5\) would take the same value there, incompatible with \(u-h_*+\lambda D_4(u)/D_5(u)=t-h_*+\lambda D_4(t)/D_5(t)=0\). Thus \(h_*=H/L,\ \lambda=K/L\); the entire ordinary hull is fixed from the genuine inlet's \((a,m)\) by its two-root quotient. Its odd numerator is exact:
+\[
+ L-2H=-4(s-1){\cal R},\qquad
+ {\cal R}=\frac{33}{4}X^2-462XQ-\frac{15}{8}X+2772Q^2+\frac{141}{2}Q+\frac5{64},
+\]
+where \(X=(u-1/2)^2+(t-1/2)^2\), \(Q=(u-1/2)^2(t-1/2)^2\). For example evaluate the two-column determinants at \(u,t\), subtract twice the numerator for \(h_*\), and factor the difference of their squared centered clocks; its quotient is \({\cal R}\). Equivalently use \(X=(s-1)^2-2(p-s/2+1/4)\) and \(Q=(p-s/2+1/4)^2\). The identity is checked exactly in the sibling. In general \(s\ne1\) **does not** itself exclude a symmetric hull, since \({\cal R}\) could vanish.
+
+### Bounded exact projection on the symmetric hull with \(s\ne1\)
+
+A symmetric hull requires \(h_*=1/2\), so the bona fide \(s-1\ne0\) factor can be removed. The genuine inlet supplies \(s=3a/[2(2-m)],\ p=a^2m/[2(2-m)]\), \(m\notin\{0,1,2\}\). After these substitutions form primitive integral numerators \(U_*,W_*\) of
+\[
+   \frac{(aL-H)D_5(a)+K D_4(a)}{a^2-sa+p},\qquad
+   \frac{L-2H}{s-1},
+\]
+respectively. The first polynomial division already holds before substitution by the two-column Cramer construction modulo \(J_2\), and its divisor is nonzero at the distinct actual inlet \(a\). Their actual zeros follow from the inlet being a root and the assumed symmetry. The bidegrees in \(a,m\) are \((12,4),(8,4)\); \(U_*\)'s \(a\)-leader is \(91476m^4\).
+
+The exact \(a\)-resultant has primitive part \(m^{20}(m-2)^{16}F_{8,1}F_{8,2}F_{12}F_{16}\), up to sign, where the four displayed factors are irreducible with leaders \(341138,2637376,25176592,917924479808\). The indexed degree-eight factors are spurious: reducing the exact subresultant sequence over each corresponding number-field order gives a nonzero linear equation for \(a\); its unique value forces the characteristic-zero numerator of \(L\) to be zero. This contradicts the real Cramer pivot before any place is chosen. No field factor is inferred from congruences.
+
+For \(F_{12},F_{16}\) use respectively \((\text{prime},m,a)=(239,18,223),(137,84,76)\). The prime reductions of the irreducible \(m\)-leaders and the \(a\)-leader are units. The specialized gcd of the two projected polynomials is the stated monic linear \(a\) factor. Thus use that place of the actual \(m\)-field and extend it to the integral actual \(a\). The true Cramer pivot is a unit there. Deflate the reconstructed monic hull by \((Y-a)J_2(Y)\) to get the ordinary monic cubic for \(b,c,g\); extending the same places gives the distinct complete residue sets \((64,136,176)\) and \((51,62,66)\), respectively. All six ordered \((c,g)\) roles are kept, without assigning a residue to an actual tableau coefficient.
+
+### The same true ordinary row on both orientations
+
+Use the actual retained-tap densities from the common ordinary-row calculation above for raw11 and living11, respectively. The single independent row is still **\(\beta D_5(Y)f=0\)**, not the redundant primitive with its genuine sixth \(\tau\)-term. In normalized \(Z=Y/a,\ C=c/a,\ P(Z)=a^{-3}H_3(aZ)\) coordinates, its compact Hermite pairing is
+\[
+ \mu[D_5(aZ)]=H_1D_5(a)+aH_dD_5'(a)+H_cD_5(c)+H_0D_5(0)=0 .
+\]
+Here \(\mu\) acts by the actual normalized five weights of the supported fifth, \(T_*,w_C\) are the two real \(H\)-retap densities, and
+\[
+ H_d=\frac4{(1-C)P(1)},\quad H_0=-\frac4{CP(0)},\quad
+ H_c=w_C+\frac4{C(C-1)^2P(C)},\quad
+ H_1=120T_*+H_d-\frac{480M(C)}{C(C-1)^2P(C)} .
+\]
+The formula is just the exact \(\mu_j\) identity from the common ordinary-row calculation above for the coefficients of \(D_5(aZ)\); \(M\) here is in normalized \(a=1\) scale. All divisions in the two actual tap densities and this row are units at the chosen places. The six raw11 and six living11 residues at each place are all nonzero; no affine-geometry filter is needed for this bounded exclusion.
+
+In the remaining truly odd stratum, the same row has the useful equivalent form \(\mu[S_6(1-aZ)]=0\), since \(132[S_6(Y)-S_6(1-Y)]=(1-2h_*)D_5(Y)\), the actual \(\mu\) support lies on roots of \(S_6\), and now \(h_*\ne1/2\). This is a factored ordinary condition on the reflected hull, not a closure of the odd stratum.
+
+Run the [exact checker](erk12-quiet-eight-anchor-equal-mixed-asymmetric-tail-symmetric-hull-replay.py) with `python -B` and no arguments. Independent replay reproduced:
+\[
+\begin{gathered}
+\texttt{quiet eight equal mixed asymmetric tail symmetric hull [8, 8, 12, 16]}\\
+\texttt{[239, 18, 223, [[20, 40, 162, 51, 236, 175], [59, 175, 79, 73, 64, 215]]]}\\
+\texttt{[137, 84, 76, [[105, 48, 114, 35, 1, 80], [24, 49, 115, 58, 120, 128]]]} .
+\end{gathered}
+\]

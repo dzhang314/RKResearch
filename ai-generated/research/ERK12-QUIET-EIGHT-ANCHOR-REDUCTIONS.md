@@ -1,0 +1,134 @@
+# Quiet eight-anchor ERK12 reductions
+
+## Quiet proper full-fourth length three: eleven active labels and the quiet-anchor trace
+
+**Scope.** Real strict aligned order-12 width19 ERK in the exact proper nonlocal/two-escape, full-fourth length-three bank, wholly raw fifth, with true terminal spill and the original proper mixed inlet quiet living15 / active raw16. Keep \(W=hP_3+\mathbb R\sigma,\ L_6=W+WY=hP_4+\sigma P_1=\operatorname{Ann}(E_5+\mathbb RT)\) with no nonzero local row, and the genuine stationary decompositions \(F_4=U+wP_1,\ F_5=U+wP_2,\ E_6=P_6\mathbf1+U+wP_3+\mathbb RT,\ \dim U=2,\ YU\subset U\). No literal core, maximal anchored census, or assumption on \(F_3\) is imposed. This is a structural lemma and an actual tail cutoff, not exclusion of a lower-anchor chart.
+
+Anchors count literal origin once even if raw and the literal terminal separately. Write \(n\) for that census, \(r\) for nonorigin \(h\)-active raws, \(s\) for \(h\)-active preterminal anchors and \(q=19-n-r\) for nonorigin \(h\)-quiet raws. Then:
+\[
+ r+s=11,\qquad (r,s)=(8,3)\ \text{or}\ (9,2),\qquad 7\le n\le9 .
+\]
+The quiet raw fibre quotient modulo actual \(U\) is one-dimensional at exactly \(q-2\) labels, none shared by any quiet preterminal anchor. There is an actual row supported on all \(n-1\) preterminal anchors with every read nonzero, obtained from \(\sigma\) by a degree-at-most-two clock mark and subtraction of an \(h\)-polynomial; in particular \(\sigma\) itself reads nonzero at each quiet preterminal anchor. The literal 13/14 cutoff follows as in the maximal case; when \(s=2\) it rules out **distinct** 13/14. A repeated 13/14 may still have either active count.
+
+### Earn the cubic head without prescribing the quiet supports
+
+Write \(a=Y_{15}=Y_{16}\), \(\beta=bY\), \(D=AY-YA-A^2\). The original inlet and right pivots give a nonzero multiple \(v_0\) of \(e_{15}\), \(hv_0=Dv_0=0,\ \beta v_0\ne0\), and three distinct active \(h\)-reads at 16–18. The three true \(\beta Y^jAv_0\) moments force both 17/18 to live and have nonzero \(\beta\); otherwise a single possible donor cannot reproduce both the first and second moment. The actual \(hP_1\) moments and known last \(\beta/h\) calibrate \(V\) through14 exactly as in \(\texttt{7a68dc37}\), before its maximal-nine count. Its genuine \(K=VAA=\beta M+hR_3+s_*\sigma\), \(M(Y)=Y^2(6Y^2-15aY+10a^2)/120\), strictly clears actual15. Since \(h_{15}=0\) and \(\beta_{15}M(a)\ne0\), this **pays both \(s_*\ne0\) and \(\sigma_{15}\ne0\)** without any anchor census.
+
+The stationary row \(h\odot w=hP(Y)+\kappa\sigma\), \(\deg P\le3\), loses its constant accessory at actual15, since \(h_{15}=0,\sigma_{15}\ne0\). Thus \(w_i=P(Y_i)\) at every \(h\)-active coordinate, and \(P=0\) at active preterminal anchors. The local \(h\odot U^x\) rows, paid by \(2+4+5=11\) and \(hT=0\), are zero, hence \(h\odot U=0\). A same-clock pair of active raws would have equal reads on every direction of \(E_5+\mathbb RT=P_5+U+wP_2+\mathbb RT\): scalar and head agree, \(U\) and \(T\) miss them. The same holds on a pair of active raw and active preterminal anchor (at an active living anchor \(w=P=0\)); both are forbidden same-clock local contrasts. Preterminal anchors, including the literal origin, are also pairwise distinct by this no-local test using the wholly raw fifth. The literal terminal has \(h=0\).
+
+The restriction of \(E_5+\mathbb RT\) to \(a\)'s full clock fibre is onto. For an actual raw16 unit axis with zero living15 read the scalar constant there is zero, and \(U\) is zero at the active raw16. Thus \(w_{16}\ne0\). The \(h\odot w\) pool at \(a\) is nonzero, since no other active raw shares it and living head is zero. The seven genuine moments of \(h\odot w\) then give at least eight distinct active raws with nonzero \(w\). In particular \(P\ne0\), and \(s\le3\), whereas the real later active lives give \(s\ge2\). Each of the \(r+s\) \(h\)-read sites has a different clock by the local contrasts just proved. Their ten homogeneous moments therefore give \(r+s\ge11\).
+
+### One exact marking count, including nonliteral U
+
+There are at least seven anchored sites: with at most six, the nonzero polynomial \(X(1-X)\) times the square hull of all the preterminal nonorigin anchored clocks has degree at most ten, nonnegative on \([0,1]\) with positive integral and zero ordinary quadrature. This contradicts real order12. Thus there are at least six distinct preterminal anchored labels, regardless of a possible coincidence with the terminal unit.
+
+For a vector supported on the nonorigin \(h\)-quiet raws at a single clock \(y\), killing its literal \(\sigma\)-read is equivalent to killing \(L_6\), hence to membership in \(E_5+\mathbb RT\). In its exact scalar/terminal model, all preterminal anchor reads are zero, so the scalar polynomial of degree at most five is zero on at least six labels, and the zero terminal fixes its \(T\)-part too. Thus it belongs to the true raw \(F_5=U+wP_2\). Clock locality now puts it in \(U\): apply \(Y-y\) and use independence of the actual \(U+wP_3\) head degrees. Conversely \(U\) is clock-invariant, supported on \(h\)-quiet raws, and kills literal \(\sigma\) on each fibre. Hence on those raw coordinates at each clock the kernel of one actual row is precisely the local \(U\)-part. Summing over clocks gives **exactly \(q-2\) labels** where this quotient is nonzero, equivalently some quiet raw read of \(\sigma\) is nonzero. This is a count of quotient labels, not coordinates.
+
+Let \(G\) be the hull of those \(q-2\) labels and of the \(n-1-s\) quiet preterminal anchor labels, with repetitions removed. The actual column \(G(Y)[P(Y)\mathbf1-w]\) vanishes on all anchors except possibly the terminal and on all active raws. At a nonmarked quiet raw its unit axis belongs to \(U\) by the preceding fibre test. Thus the entire marked column lies in actual \(U+\mathbb RT\) (at marked quiet raws it is zero, regardless of the actual \(w\)-values). But
+\[
+       \deg G\le n-1-s+q-2=16-r-s\le5 .
+\]
+If this degree were at most four, that would be a nontrivial dependence in the displayed basis \(P_7\mathbf1+U+wP_4+\mathbb RT\) of \(E_6+YE_6\). To check independence without a census assumption, the map \(W\to(W+WY)/W\) given by clock multiplication has rank two and kernel of dimension three, so \(E_6+YE_6\) has rank sixteen. It is spanned by the sixteen displayed directions from the exact sixth decomposition. The head multiplier \(G\) in the alleged relation is nonzero. Consequently \(\deg G=5,\ r+s=11\), and all quiet-raw quotient labels are disjoint from the quiet preterminal anchored labels. Since \(s\in\{2,3\}\), \(r\in\{9,8\}\), and \(q\ge2\) (the genuine \(U\) has rank two), \(n\le9\). This proof does not turn a local \(U\)-contrast into a literal axis.
+
+### A uniform true trace on all quiet anchors
+
+Let \(e=q-2\), and let \(Q_e\) mark the \(e\) quiet-raw quotient labels. Normalize \(w\) only if desired; it vanishes at all anchored coordinates including the literal origin (being pure), while any raw with \(\sigma\ne0\) and \(h=0\) is marked by \(Q_e\). The \(h\)-active raws with \(w\ne0\) number \(r_0=8\) or9, with hull \(H\) in \(Y\). If \(r=9,\ r_0=8\), there is precisely one remaining active raw with zero head at a label \(d\ne a\), and otherwise every active raw has nonzero head. Indeed the head-nonzero count is at least eight. On the \(r_0\) distinct labels the true \(h w\) moment vector has the form
+\[
+           h_iw_i=\ell(Y_i)/H'(Y_i),\qquad \deg\ell\le r_0-8 .
+\]
+All its displayed numerators there are nonzero. The true \(\sigma w\)-moments through degree three follow from \(wP_3\subset E_6\). Marking by \(Q_e\) leaves moments through \(3-e\), supported on those same \(r_0\) labels. Thus
+\[
+      Q_e(Y_i)\sigma_iw_i=M(Y_i)/H'(Y_i),\qquad
+      \deg M\le r_0-5+e .
+\]
+Both claims are just the corresponding Vandermonde nullspace (multiply each weight by its hull derivative). This also works when a quiet-raw quotient label coincides with an active raw label: the literal mark sets the unwanted coordinate to zero, and no division by that mark occurs.
+
+If \(r_0=r=8\), set \(\mathcal R=Q_e\sigma-hM/\ell\) using the nonzero constant \(\ell\). If \(r_0=8,\ r=9\), multiply this row by \(Y-d\) to clear the single zero-head active raw. If \(r_0=r=9\), set \(\mathcal R=\ell Q_e\sigma-h M\) (including constant \(\ell\)). In all cases \(\mathcal R\) is supported only on the preterminal anchors, and belongs to \(hP_{3+m}+\sigma P_m\), \(m=9-n\in\{0,1,2\}\), since \(r+s=11\). At quiet living15 its read is nonzero: \(\sigma_{15}\ne0,\ Q_e(a)\ne0\) by the proved disjointness; any \(Y-d\) factor is nonzero there, and any \(\ell\) factor is nonzero by the active raw16 head. All moments through degree \(6-m=n-3\) vanish, from the actual \(h\)-moments through9 and \(\sigma\)-moments through6. There are \(n-1\) distinct preterminal anchor labels, so their one-dimensional barycentric kernel has no zero individual read. Thus at every quiet preterminal anchor the actual \(\mathcal R\) read is nonzero, and in particular its actual \(\sigma\) read is nonzero. No scalar leading coefficient of \(\ell\) was divided out in the projective case.
+
+### Actual tail consequence and reuse
+
+In the true calibration, \(S=VA=\beta L+h(Y-a)R_1\) through13 and \(K\) through12 are as in \(\texttt{7a68dc37}\). Any quiet living14 is vetoed by \(S_{14}=\beta_{14}L(Y_{14})\) off reflected zero, or \(K_{14}=s_*\sigma_{14}\ne0\) at reflected zero. A quiet raw14 would have \(\sigma_{14}=0\) by its true \(K\)-read, so its literal axis is genuinely in \(U\). Its advance lies in \(F_5\) and the three or more earlier distinct actual nonzero raw heads kill the quadratic multiplier, hence \(Ae_{14}\in U\). There is no later quiet raw (16 is active and 15,17,18,19 live). Strictness makes \(Ae_{14}=0\). Deleting this completely unused, zero-weight stage preserves every rooted output and contradicts the width-18 lower bound. There is no deletion of a signed contrast.
+
+Thus 14 is active. Its clock is distinct from \(a,u,t\) by active-raw/anchor separation and distinct active labels. The same scalar \(S_{14}=0\) elimination as in \(\texttt{7a68dc37}\) gives \(V_{14}\ne0\): raw uses \((Y_{14}-a)\theta h_{14}\); living uses the known quadratic whose only roots are \(u,t\). The true \(VD\) loses its accessory on \(v_0\), then its four distinct active zero labels at 14,16,17,18 give \(VD=0\). If 13/14 are distinct, the actual zero adjacent tap gives \(S_{13}=K_{13}=0\). A quiet raw13 is excluded by the same literal-axis argument, now because 14 is active and no later quiet raw exists; a quiet life is excluded by the same \(S,K\) reads. Hence the two distinct active coordinates are one active live and one active raw at the finite \(q_*\), since only one of the at-most-three active lives remains and the affine \(R_1\) cannot supply two distinct offpole raw roots. In particular **\(s=2\) forbids distinct 13/14**. If 13/14 repeat, 13 cannot be a quiet raw by the same \(K\)-argument, so it is the actual quiet living and 14 the active \(q_*\)-raw. The same true nonzero retap and \(De_{13}=De_{15}=0\) follow exactly as in \(\texttt{2800439a}\), using the now-paid nonzero quiet \(\sigma\)-reads and just the actual tail support.
+
+In this repeated tail, for any other quiet preterminal anchor \(j\) with \(P(Y_j)\ne0\), use the degree-five mark hull \(G\) above **with the three factors \(j,13,15\) removed**. Its remaining degree is exactly two. Thus the original \(E_5\) supported quiet-axis advance still works even when \(U\) is not literal: all omitted quiet-raw axes are corrected in actual \(U\), all marked quotient raw reads are zero, and its only active support is on the three advertised quiet anchors and inert terminal. Consequently \(De_j\in F_7\) on that exact guard. When \(s=3\) the three distinct active living roots exhaust the cubic, so every quiet anchor meets the guard. When \(s=2\), a quiet anchor could be a third head root; neither its scalar-zero read nor its proved nonzero \(\sigma\)-read is a substitute. The two actual mixed quiet axes at \(a,x\) themselves are not head roots, by the same-clock local contrast with their active raw peers. Lower-census forward chronology and any quiet exterior-raw 11/12 status are new separate obligations; no maximal-nine forward proof is imported.
+
+## Quiet lower anchors: no seven-pool case; the true eight-anchor marker and five-label read
+
+**Scope.** Exact proper quiet-inlet, width19 real strict ordinary-order-12, nonlocal/two-escape/full-fourth length-three bank of the quiet-anchor census above. This records two separate consequences, not an eight-anchor exclusion. The second uses only the \(r=8,s=3\) branch of the new census.
+
+### Seven ordinary pools are impossible; eight anchors give a nonzero marker everywhere
+
+At seven anchored labels counting terminal separately, or at eight anchors if a preterminal numeric unit shares the terminal clock, there are at most seven distinct numerical anchored clocks including \(0,1\). Fewer than seven is impossible by the nonnegative \(X(1-X)\) times the square hull of the other labels. With seven distinct nominal clocks \(0,1\) and the other five, either endpoint's missing numerical \(b\)-pool is impossible by the other endpoint's linear factor times the square hull of the five labels (degree eleven, nonnegative and nonzero integral). The monic hull of the five nonendpoint labels is orthogonal to \(P_4\) with weight \(X(1-X)\), by true ordinary quadrature through degree eleven. Hence it is exactly the shifted proper Lobatto \(D_5\), by weighted-square uniqueness. The active inlet and both true later living clocks from the quiet inlet have nonzero \(\beta\), so they are among these proper labels. Reducing their reflected roots in a place over \(5\) gives \(a,u,t\equiv3\) with unit polynomial leader. The actually paid inlet relation \(3a^2-4a(u+t)+6ut=0\) has residue \(4\), contradiction. This is the existing wholly-Lobatto obstruction, not a new coefficient search. It does not matter which individual weights occur in the possible original numerical unit pool.
+
+Thus a quiet lower chart must have exactly eight anchors, with no preterminal numerical unit. There are six nonliteral preterminal living clocks; they are distinct and nonzero (no local anchored contrast with literal zero). The true \(\beta\tau\)-row is supported only at those six actual positions and has five homogeneous moments (ordinary weight \(bY^{j+1}\), \(j=0,\ldots,4\), paired with genuine \(\tau\in F_6\)). If any of its six reads vanishes, all vanish by Vandermonde. But then the six distinct nonliteral clocks with \(\beta\ne0\) would all solve \(D_5=0\), impossible. In particular every nonliteral preterminal living, not just the first, has its actual \(\tau\)-read nonzero.
+
+### The extra quiet quotient genuinely reads the fourth \(P-w\)
+
+In the \(r=8,s=3\) census, all three active anchors are precisely the distinct roots of the cubic \(P\), and every active raw has nonzero head. Let \(G_q\) be the hull of quiet preterminal anchored labels, \(Q_e\) that of distinct quiet-raw quotient labels, and \(G=G_qQ_e\) (degree five, no common root, as proved in the quiet-anchor census above). The genuine anchor-supported row there is \(\mathcal R=Q_e\sigma-hM\) after a scalar normalization, with anchor values \(\kappa/H_{\mathrm{anch}}'\) on the \(n-1\) actual preterminal labels. On each quiet anchor \(j\), the actual \(\sigma_j[P(Y_j)-w_j]\) equals a common nonzero scale times \(1/G'(Y_j)\): cancel the three actual active roots \(P\) from the full preterminal hull derivative and use \(Q_e\sigma=\mathcal R\) at that quiet anchor.
+
+Now \(P(Y)\mathbf1-w\) is a genuine \(E_4\) vector. The numerical row \(\sigma\odot(P-w)\) therefore has three paid moments from \(\sigma\in\operatorname{Ann} E_6\) and the first two marks. Its only possible labels are the five of \(G\): at an active raw \(P=w\), at an active living \(P=w=0\), at terminal \(\sigma=0\), and at unmarked quiet raws \(\sigma=0\) locally. The full five-label barycentric vector annihilates these same three moments and has the already determined anchor entries. Their difference is supported only on \(e\le2\) quiet-raw quotient labels, so Vandermonde kills it. Thus **each quiet-raw quotient label has a nonzero actual \(\sigma(P-w)\)-pool**, of that same barycentric scale \(1/G'\). This is a quotient statement and survives any legitimate per-fibre \(U\)-correction. In particular for the eight-anchor \(s=3\) chart one cannot silently correct the extra raw quotient away from the actual fourth to borrow the maximal-nine forward proof.
+
+## Quiet eight-anchor ERK12 with two active living anchors: a paid scalar exclusion
+
+**Scope.** Use the exact real strict ordinary-order-12 width-19 ERK proper nonlocal/two-escape, full-fourth length-three, wholly raw fifth chart, with true terminal spill and the original quiet living15 / active raw16 at reflected \(a\). Keep the actual \(W=hP_3+\mathbb R\sigma=\operatorname{Ann}E_6\), no-local \(L_6=\operatorname{Ann}(E_5+\mathbb RT)\), and stationary \(F_4=U+wP_1,\ F_5=U+wP_2,\ F_6=U+wP_3+\mathbb R\tau,\ \tau=CD_5(C)-T/(42b_{19})\), \(\dim U=2\), \(CU\subset U\). Take exactly \(n=8\) anchors (literal origin counted even when raw, and terminal separately) and exactly \(s=2\) \(h\)-active preterminal anchors. This excludes the whole **\(n=8,s=2\)** bank, including either earlier \(r_0\in\{8,9\}\) count of nonzero raw heads. It does not assume \(F_3=U\), the four adjacent mixed pairs, or any early stage number, and says nothing about \(n=8,s=3\), different phases or unrestricted width.
+
+Use the exact quiet-inlet census/actual tail of the quiet-anchor census above (with the reflected adjoint calibration in \(\texttt{ERK12-MAXIMAL-ANCHORED-FIRST-TAU-ZERO.md}\), “Both 17/18 live; the actual 13/14 alternatives”) and the eight-anchor ordinary marker above. Those give \(r+s=11\), so there are nine distinct active nonorigin raw labels and two quiet nonorigin raw axes, which are exactly the actual \(U\). Indeed \(h\odot U=0\) and \(U\) is wholly raw with zero literal-origin read, so its rank two fills those two axes. The true pointwise head is \(h\odot w=hP(Y)\), \(\deg P\le3\), \(P(a)=w_{16}\ne0\). The two active preterminal living reads are precisely actual 17/18, at distinct \(u,t\). The tail is repeated: 13 is quiet living, 14 is active raw at the same \(x=q_*\), and \(0,1,a,x,u,t\) are distinct. The actual sixth marker \(\tau\) is nonzero at every nonliteral preterminal living site, and none of their clocks equals either numerical endpoint. Denote their two remaining clocks, in physical order, by \(y,z\); both occur before 13.
+
+### Two independent actual conditions on the same ordinary hull
+
+Use \(Y=1-C,\ \beta=bY\); polynomial arguments in this proof are reflected. The original three \(\beta\)-moments of the actual inlet and the actual affine root \(R_1(x)=0\) give
+\[
+ 3a^2-4a(u+t)+6ut=0,\qquad
+ x[(a-u)(a-t)+ut]=aut .
+\]
+Put \(m=x/a\). These two identities give
+\[
+ u+t=\frac{3a}{2(2-m)},\qquad ut=\frac{a^2m}{2(2-m)},
+ \qquad m\notin\{0,1,2\}.
+\]
+For example the normalization \(p=ut/a^2\) gives \(m(1+2p)=4p\), so the \(m=2\) case is impossible before division. Define the unnormalized degree-four hull
+\[
+ H_2=2(2-m)Y^2-3aY+a^2m=2(2-m)(Y-u)(Y-t),\qquad
+ S_4=(Y-a)(Y-ma)H_2 .
+\]
+The true ordinary quadrature through degree 11 applied to the hull with both endpoints says that the coefficient vector of \((Y-y)(Y-z)\) lies in the kernel of the explicit \(4\)-by-\(3\) matrix
+\[
+ B_{ij}=27720\int_0^1 Y(1-Y)S_4(Y)Y^{i+j}\,dY,
+ \qquad i=0,\ldots,3,\quad j=0,\ldots,2.                         \tag{1}
+\]
+Indeed the full masked polynomial has degree \(8+i\) and is zero at every possibly nonzero ordinary weight. This does not assert the nonendpoint clocks lie inside \((0,1)\); it also allows the literal origin to be raw. All four maximal minors of \(B\) therefore vanish.
+
+Independently the shared actual head ratio determines a primitive with root \(y\). Write \(J_2=(Y-u)(Y-t)\), \(\lambda=P/J_2\) (affine or constant, since \(P(u)=P(t)=0\)). Let \(H\) be the hull of **all nine** active raw labels, including any zero-head raw. The ten true moments of \(h\) on the eleven distinct \(h\)-active labels give a nonzero scale \(d_h\) and values \(h_i=d_h/(H'(Y_i)J_2(Y_i))\) at the nine raws. The genuine \(wP_3\subset E_6\) gives four homogeneous \(\sigma w\)-moments; with the same nine raw slots, \(\sigma_i w_i=N(Y_i)/H'(Y_i)\), \(\deg N\le4\). Both follow by the ordinary Vandermonde nullspace formula. These are all its possible slots because the other two nonorigin raws lie in \(U\) and have \(\sigma_i=0\), while \(w\) vanishes on the anchors. Thus
+\[
+             \mathcal R=\lambda(Y)\sigma-h\,N(Y)/d_h
+\]
+vanishes on every exterior raw. On an active raw with \(w_i\ne0\) this is the equality from the two barycentric formulas. On a zero-head active raw, both \(\lambda(Y_i)\) and \(N(Y_i)\) vanish, so no division by a head read is needed. On the quiet axes both rows vanish. At terminal also both vanish. This true row belongs to \(hP_4+\sigma P_1=L_6\), so its seven preterminal anchor reads have six homogeneous ordinary scalar moments. It is nonzero because its actual 15 read is \(\lambda(a)\sigma_{15}\ne0\) (the nonzero active raw16 head and the true \(K_{15}\) calibration). In particular \((Y-1)\mathcal R\) is nonzero by the seven-node Vandermonde and annihilates scalar degree at most four. It is supported on the six nonliteral preterminal anchors.
+
+The true \(\beta\odot\tau\) row has the same support and five homogeneous moments by \(6+1+j\le11\). Its terminal read is zero because \(\beta_{19}=0\). Thus it is proportional to \((Y-1)\mathcal R\). Since \(D_5(1-Y)=-D_5(Y)\), on these six sites \(\tau_i=(Y_i-1)D_5(Y_i)\); we obtain one common nonzero scale between \(\beta_i D_5(Y_i)\) and \(\mathcal R_i\) by cancelling \(Y_i-1\ne0\). Now the genuine supported \(K=VAA=\beta M_0+hR_3+s_*\sigma\), with
+\[
+                  M_0(Y)=Y^2(6Y^2-15aY+10a^2)/120,
+\]
+has literal zero reads at quiet 13 and 15, with \(s_*\ne0,\ h_{13}=h_{15}=0\). Therefore \(\lambda(a):\lambda(x)=D_5(a)/M_0(a):D_5(x)/M_0(x)\). Both ratios are defined and nonzero: \(D_5(a)D_5(x)\ne0\) by the paid marker, and \(a,x\ne0\) and the quadratic discriminant \(-15a^2<0\) give the \(M_0\) guards. Two distinct interpolation reads determine \(\lambda\) up to scale (also when constant). Consequently \(P\) is a nonzero scale times \(P_*=H_2\ell_*\), where
+\[
+       \ell_*=(Y-a)D_5(ma)+(ma-Y)m^2(6m^2-15m+10)D_5(a).             \tag{2}
+\]
+Its values at \(a,x\) have the same ratio just proved; there is no division by its affine coefficient.
+
+Finally the actual fourth \(v=C[P(Y)\mathbf1-w]+v_U\) is chosen to clear the two quiet axes using the actual \(v_U\in U\). It clears all other raws by the true pointwise head, and clears the literal origin by \(C_1=0\). Hence the strict first nonliteral living read of \(Av\) is zero. The genuine fifth defect of \(Av\), whose scalar model is the primitive of \(X P(1-X)\) in forward \(X=C\), lies in the wholly raw \(F_5\); it is zero at that living read. Therefore
+\[
+       J_*(y)=0,\qquad J_*(Y)=\frac{\int_Y^1(1-Z)P_*(Z)\,dZ}{(1-Y)^2}.       \tag{3}
+\]
+The division is exact in the polynomial ring since the integrand vanishes at 1; \(y\ne1\). The result has degree at most three. This is an actual fourth-to-fifth condition, independent of the ordinary hull. It does not assume any early retap, nor a clock sequence beyond the first living read.
+
+### Fixed finite certificate; no early clock or unknown tap reduced
+
+Let \(C_i\) be the primitive integral maximal minors of (1) in lexicographic row-subset order. Put \(R=\operatorname{Res}_a(C_0,C_1)\); exact arithmetic gives \(\deg_m R=135\), and the primitive part \(G\) of \(R/[m^{36}(m-2)^9]\) has degree 90. Thus the real \(m\) solves \(G(m)=0\). At 101 its leading coefficient and its values at \(0,2\) are \(18,52,34\). The actual \(m\) is algebraic and integral at a place over 101, with reduction off \(0,2\). The \(a\)-leader and constant of \(C_0\) are \(116424m^6,-280(m-2)^3\); the scalar factors reduce to \(72,23\). Therefore the actual \(a\) is algebraic and integral in the extended place (and cannot reduce to zero). This uses no algebraicity of the tableau coefficients, head scale, or \(y,z\).
+
+Take the cross product \(Q=(Q_0,Q_1,Q_2)\) of rows 0 and 3 in (1), in ascending coefficient order. If the two rows are dependent, \(Q=0\); otherwise their one-dimensional kernel contains the coefficient vector of \((Y-y)(Y-z)\), so \(Q_0+Q_1Y+Q_2Y^2\) is proportional to this hull. In both cases the padded degree-\((2,3)\) Sylvester determinant with (3) vanishes at the actual \(a,m\): either the first rows of the matrix are zero, or evaluation at the actual common root kills its columns. This does not divide by \(Q_2\) or require nonvanishing of a specialized primitive leading coefficient. In particular no reduction of the first living clock is needed.
+
+The attached exact SymPy replay reduces only \(a,m\). Over \(\mathbb F_{101}\), it constructs the ideal of \(G,C_0,\ldots,C_3\) and computes that padded determinant in the quotient. Adding its computed remainder gives Gröbner basis \([1]\). All moments use integer coefficients after the common factor 27720; the primitive's denominators divide an integer prime to 101. Run the [exact replay](erk12-quiet-eight-anchor-two-active-exclusion.py) with `python -B` and no arguments; output:
+\[
+  \texttt{quiet eight/two 101 135 90 [18, 52, 34, 72, 23] 60 unit}.
+\]
+The residue contradiction excludes exactly the bank stated above. It uses no separate forward four-pair proof or broad clock search.

@@ -18,7 +18,7 @@ For strict SDIRK with a **nonzero but not necessarily unit** common diagonal, th
 
 **Strict SDIRK10:** At width 15 with exactly five abscissae of nonzero pooled weight, the [five nodes are Gaussian](research/SDIRK10-FIVE-GAUSS-CLOCKS.md). If there is exactly one additional numerical abscissa, it [must occur at least three times](research/SDIRK10-FIVE-GAUSS-CLEAN-SAME-OUTSIDER.md#consequence-without-a-weighted-defect-assumption). If there are exactly two outside stages at different abscissae, [both must be among the first five](research/SDIRK10-FIVE-GAUSS-TWICE-STRICT.md#why-it-applies-to-two-distinct-outsiders-one-early). Other clock inventories are not ruled out; the unrestricted real interval remains **15–17**.
 
-**DIRK14:** The [late first-weight restrictions](research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#19-seven-fully-shared-dead-labels) exclude physical rows 13 and 14 in stated rank and cubic-support cases, sharing the earlier exact replay where possible. The unrestricted real interval remains **20–21**.
+**DIRK14:** The [late first-weight restrictions](research/DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#19-seven-fully-shared-dead-labels) exclude physical rows 13 and 14 in stated rank and cubic-support cases, sharing the earlier exact replay where possible. In the fully shared seven-label mask with a live literal origin, [four or five forward cubic support labels are excluded](research/DIRK14-SEVEN-SHARED-BOTH-SIX.md#five-forward-cubic-labels-fail-the-already-paid-tied-first-raw-test), with no restriction on reflected support. The unrestricted real interval remains **20–21**.
 
 ## December 15: stronger DIRK lower bounds
 

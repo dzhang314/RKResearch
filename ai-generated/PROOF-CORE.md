@@ -93,7 +93,8 @@ If equality holds, \(\sigma^{-1}(F)\) is the whole scalar kernel. There is no ne
 
 When opposite reads have zero total at a clock with one balancing
 live site, the live read is minus the sum of the dead reads. The
-dead pairing is therefore perfect. On a block of dead dimension
+full zero-total opposite block restricts isomorphically to the dead
+block; the pairing of these full spaces is therefore perfect. On a block of dead dimension
 \(n_x\), mutually annihilating test spaces of dimensions \(u_x,v_x\)
 cost \(u_x+v_x\le n_x\). An actual \(f\notin B\) gives a nonzero
 evaluation on the opposite annihilator of a blockwise test span \(B\).

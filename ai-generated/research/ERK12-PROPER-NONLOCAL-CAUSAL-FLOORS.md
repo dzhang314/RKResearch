@@ -436,7 +436,9 @@ Apply the three receiver parts of the [tracked seven-live length-two closure](ER
 
 These are precisely the inputs of the audited regular/half and repeated-front seven-live consumers, including their last two-spare deflations. Consequently the raw-zero-6 remainder at living8 is impossible. No new numerical test is used; the old exact four/six-field, fixed proper and five-pool checks apply verbatim to these genuine scalar/adjoint equations. The conclusion is that the first nonorigin living read is **at least physical 9** in the stated wholly raw sixth, literal \(F_3=U\) full-fourth length-three scope. Later actual first living reads and other \(F_3\) subtypes remain open.
 
-## The remaining physical-nine configuration in the literal-third case
+## The first nonorigin living stage is at least ten in the literal-third case
+
+Under the hypotheses of the preceding section, the same proper nonlocal length-three chart cannot have its first nonorigin living stage at physical nine either. The proof first restricts the five exterior donor abscissae to be distinct and nonzero, then uses two actual fourth-order inputs to rule out the only surviving configuration. This is a physical-row restriction for this chart, not a conclusion about all 19-stage tableaux.
 
 **Scope.** Keep the exact proper nonlocal full-fourth length-three flag with wholly raw \(F_6\), active mixed proper inlet and \(F_3=U\) literal at physical 2,3. The real ordinary grid is Lobatto with literal living origin, and the [first-live cutoff packet](erk12-proper-nonlocal-length-three-literal-third-first-live-cut.md) gives the actual first two exterior raws, clocks \(c_4,c_5\) distinct nonzero with both head reads nonzero, and first nonorigin living no earlier than 9. Suppose it is **physical9**, of proper clock \(z\). The statements here concern its actual normalized inner order-six method and actual first-eight clocks; they do not exclude physical9.
 
@@ -576,4 +578,62 @@ For the second equality, the two already paid orthogonal moments are \(\int X^2(
 \]
 This last strict positive-square step is where real coefficients are needed. The contradictory span is entirely from three actual fourth inputs and their actual fifth residuals. No arithmetic scan, grade-seven model or assumption about the output weight on raw6 is used.
 
-Thus if the first nonorigin living stage in this scoped case is physical nine, all five exterior raw donor abscissae at physical stages 4–8 must be distinct and nonzero. This does not exclude physical nine.
+Thus if the first nonorigin living stage in this scoped case is physical nine, all five exterior raw donor abscissae at physical stages 4–8 must be distinct and nonzero. The following argument excludes the remaining all-distinct case.
+
+### The all-distinct physical-nine first living case is impossible
+
+**Scope.** Real strict width-19 ordinary order-12 ERK in the exact proper nonlocal full-fourth length-three phase, whole raw \(F_6=V+\mathbb R\tau\), genuine rank-six \(V=U+wP_3(C)\), active proper mixed 15/16 inlet, and \(F_3=U\) literal at physical 2,3. Use the paid stage-nine inner alignment and actual raw8/living9 same-clock result from `ai-generated/research/ERK12-PROPER-NONLOCAL-CAUSAL-FLOORS.md` (`cd4749410571\)). Assume the first nonorigin living stage is physical9 at proper \(z\ne0\), and its five exterior raw donors at physical4–8 have distinct nonzero clocks; normalized raw8 has clock 1 and \(w_8\ne0\). The first two raw heads 4,5 are nonzero by the preceding actual cutoff. This excludes the remaining all-distinct branch only. Combined with the independently checked repeat and raw-zero vetoes it gives first nonorigin living at least physical10 in this exact literal-third, wholly raw sixth phase; it is not a full length-three or width-19 exclusion.
+
+Use normalized \(X=C/z,\ B=A/z\), and \(JQ(x)=\int_0^x Q\). Polynomial expressions in columns denote true evaluation on the original stages. At a preterminal clock, outside the literal core, actual \(E_5+\mathbb RT\) reads have only the features \(1,w\) at that clock; its local restriction is full by the no-local-\(L_6\) hypothesis. Thus no third exterior stage shares raw8/living9's clock, and two actual same-clock exterior rows cannot have equal \(w\).
+
+#### The first two actual fourth probes and their joint primitive
+
+Choose nonzero \((P,L)\), \(P\in XP_3(X),\ L\in P_1(X)\), satisfying \(P(x_i)+L(x_i)w_i=0\) at the five nonzero raw donor labels \(i=4,\ldots,8\): five homogeneous equations on six coefficients. Neither polynomial is zero: if \(P=0\), the three known distinct nonzero heads 4,5,8 force \(L=0\); if \(L=0\), the five labels force \(P=0\). The true fourth input \(v=P+Lw+u_v\), correcting only the two literal core axes, clears through physical8 since \(w,Xw\in F_4\). At live9 the actual strict \(Bv,BXv\) reads vanish and their genuine models are exact there by raw \(F_6\). Consequently for \(G=JP,\ H=G/(X-1)\),
+\[
+                     G(1)=0,\qquad \int_0^1G=0 .
+\]
+Here the second follows from \(\int_0^1XP=0\) by parts. At the origin \(P(0)=0\), so \(H\) has order at least two there and \(P=G'\) has one less. Also \(\deg H=\deg P\le4\).
+
+The actual fifth correction of \(Bv\) belongs to \(U+wP_2\), and the zero at raw8 with \(w_8\ne0\) earns its factor \(X-1\). Thus outside the core \(Bv=G+w(X-1)M\), \(M\) affine. At the four old nonunit raw donor clocks \(x_i,\ i=4,\ldots,7\), strictness gives both \(P=-Lw\) and \(H=-Mw\). Set \(R=X\prod_{i=4}^7(X-x_i)\). The polynomial \(LH-MP\), degree at most five, vanishes at the five simple roots of \(R\). It is not identically zero: otherwise \(M\ne0\) and the orders at zero force \(M=\eta X,\ \eta\ne0\). The formal logarithmic derivative \(G'/G=L/[\eta X(X-1)]\) then has poles only at 0 and 1. Each complex root of a nonzero polynomial in characteristic zero gives a pole in its logarithmic derivative, so \(G\) is a multiple of \(X^m(X-1)^n\), contradicting \(\int_0^1G=0\) by its constant strict sign inside the interval. Thus
+\[
+                    LH-MP=\gamma R,\qquad \gamma\ne0 .
+\]
+The simple zero of \(R\) at zero now forces \(H\) of order exactly two, \(P\) of order one, and \(M(0)\ne0\). Degree forces \(\deg H=\deg P=4\). At \(1\), \(H(1)=P(1)\), and \((L(1)-M(1))P(1)=\gamma R(1)\ne0\); hence \(P(1)\ne0\) and \(L(1)\ne0\) by the raw8 interpolation.
+
+The quadratic \(H/X^2\) has nonzero moment of its square and zero weighted mean against \(X^2(1-X)\) (from \(\int G=0\)). In particular it cannot have a repeated real root, which would give constant sign. Thus \(H,P\) have no common real root away from 0,1. At each early nonunit donor a zero head would give just such a common root, by the two actual equations there. All five early head reads are genuinely nonzero; in particular the two cores and four distinct head clocks detect \(V\) through physical8.
+
+The true fourth input \(u=H+Mw+u_H\), with the same literal core correction convention, clears through7 by those very fifth equations and has
+\(u_8=\gamma R(1)/L(1)\ne0\). Its actual advance clears through8, and \(Bu=JH+w N\) off core for a polynomial \(N\) of degree at most two. Thus \(LJH-NP\) vanishes at \(0,x_4,x_5,x_6,x_7,1\); its degree is at most six. Write it as \(\mu(X-1)R\). Substituting the envelope gives
+\[
+       L(JH-KG)=P\,[N-K(X-1)M],\qquad K=\mu/\gamma .
+\]
+
+We use the following exact cancellation in this identity and below. If \(L F=P Z\) with \(F(0)=0,\ \deg F\le5\), and the actual values satisfy \(F(\ell)=-w_\ell Z(\ell)\) at any common nonzero root of \(L,P\), then \(F/P\) is a polynomial of degree at most one. For constant \(L\) this follows at once. For nonconstant \(L\) at its root \(\ell\), \(Z(\ell)=0\) if \(P(\ell)\ne0\). Otherwise \(\ell\) is a simple \(R\)-root by the envelope. At \(\ell=0\), the orders of \(LF\) and of \(P\) give \(Z(0)=0\). At an old nonunit donor \(\ell\) we have \(H(\ell)=-w_\ell M(\ell)\ne0\) (since \(P(\ell)=0\)). Differentiating the exact envelope gives
+\[
+       \gamma R'(\ell)=-M(\ell)(L' w_\ell+P'(\ell))\ne0 .
+\]
+Then differentiating \(LF=PZ\) and using the genuine \(F(\ell)=-w_\ell Z(\ell)\) forces \(Z(\ell)=0\). This cancellation does not assume that a formal ratio of polynomials equals the actual head at a common root.
+
+Here take \(F=JH-KG,\ Z=N-K(X-1)M\); the actual \(Bu=0\) and \(H=-wM\) give the needed old-root value. We get \(JH=KG+\nu X P\): the polynomial quotient is affine and its constant is zero by the orders at zero. Low and high coefficients give \(K+2\nu=0,\ K+5\nu=1/5\), so \(K=-2/15,\nu=1/15\). We have also earned the polynomial identity
+\[
+                      N=K(X-1)M+\nu X L.
+\]
+Integrating the primitive identity with \(1-X\), its two sides are respectively \(\tfrac12\int_0^1 XG\) and \(\tfrac4{15}\int_0^1 XG\), using \(\int G=0,\ P=G'\) and the endpoint zeros. Hence \(\int XG=0\). It follows by integration by parts that all of \(H,XH,P,XP\) have zero integral against \(1-X\).
+
+#### The actual sixth terminal spill is detected through eight
+
+If \(F_6\) were not detected there, detection of \(V\) would give \(\tau=wQ_3+u_\tau\) on this prefix. The actual marker reads \(F_0(zX)\) there, with \(F_0=XD_5\) the ordinary Lobatto polynomial; the literal terminal correction is absent before 19. At raw8 its zero and the nonzero head give \(Q_3=(X-1)Q_2\), \(\deg Q_2\le2\). Write \(J_0=F_0(zX)/(X-1)\), a polynomial of degree five anchored at zero. Then at the four old nonunit donors \(J_0=wQ_2\), and \(LJ_0+P Q_2\) is divisible by \(R\) with affine quotient \(K_1\). Subtract \((K_1/\gamma)(LH-MP)\) to get
+\[
+       L[J_0-(K_1/\gamma)H]=-P[Q_2+(K_1/\gamma)M].
+\]
+At a common old root of \(L,P\) the genuine \(J_0=wQ_2\) and \(H=-wM\) again give the cancellation hypothesis. Therefore \(J_0\in\operatorname{span}(H,XH,P,XP)\), contradicting
+\[
+             \int_0^1(1-X)J_0(X)\,dX=-JF_0(z)/z\ne0 .
+\]
+For the last fixed-grid fact, the shifted Legendre \(L_6\) satisfies \(L_6'=42D_5\) and \((X(1-X)L_6')'=-42L_6\). At the proper simple \(D_5\)-root \(z\), these give \(JF_0(z)=zL_6(z)/42\ne0\); \(L_6\) and its derivative cannot share an interior root by the displayed second-order equation. This only uses the original proper Lobatto clock, not any inferred normalized grid. Hence all true \(F_6\) is detected by actual physical1–8.
+
+#### Physical ten has no admissible clock
+
+The true strictly causal commutator \(D=BX-XB+B^2\) sends \(E_4\) to \(F_6\): the scalar identity is \(J(XP)-XJP+J^2P=0\). Since both fourth probes clear through7, \(Dv,Du\) vanish through8 and hence globally by the full sixth detection. Put \(d=X_{10}\ne1\) by the full local fibre at raw8/living9. The literal \(Dv\) read at 10 is \((1-d)B_{10,9}P(1)\), because \(v_8=0,\ v_9=P(1)\ne0\) and its \(B^2\) read is zero by strictness. Thus \(B_{10,9}=0\). The literal \(Du\) read now is \((1-d)B_{10,8}u_8\), since the only possible two-step via 9 was just killed. Thus \(B_{10,8}=0\). Both actual advances therefore vanish at 10.
+
+The \(v\)-fit gives \(H(d)+w_{10}M(d)=0\). Subtract \(K(d-1)\) times this from the \(u\)-fit, using the two exact polynomial identities above, to get \(\nu d(P(d)+w_{10}L(d))=0\). If \(d=0\), the first relation gives \(w_{10}=0\) since \(M(0)\ne0\), contradicting the local contrast with literal origin. Otherwise both relations give \(R(d)=0\); \(d\) is one of the prior raw4–7 clocks. At least one of \(L,M\) is nonzero at that clock, since otherwise the old head matches would give \(H=P=0\). The new head is therefore forced to equal the prior head, again an actual forbidden local contrast. These exhaust the actual physical10 options without assuming a weight or a new clock at that row.

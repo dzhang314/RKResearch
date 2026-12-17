@@ -6760,6 +6760,262 @@ def seven_weighted_dirty_sole_clean_close():
     print("Centered AP/AP diagonal quartic: exact physical scale and seventh-label cuts")
 
 
+def _ap_fresh_exact_old_resultant(E, F, K, U):
+    # Degree-five padded Bezout determinant over the exact Gauss field.
+    # Integer arrays use powers of 63 times its generator and of u.
+    from math import lcm
+    n, size, scale_t = 5, 206, 63
+    m = [Fraction(c.numerator, c.denominator) for c in reversed(K.mod.to_list())]
+    d = len(m)-1
+    m = [c*scale_t**(d-i)/m[d] for i,c in enumerate(m)]
+    assert d==8 and m[-1]==1 and all(c.denominator==1 for c in m)
+    m = list(map(int,m))
+
+    def coeffs(P):
+        C={(i,j,k):Fraction(a.numerator,a.denominator*scale_t**k)
+           for (i,j),c in P.items() for k,a in enumerate(reversed(c.to_list()))}
+        den=lcm(*(a.denominator for a in C.values()))
+        A=[[0]*(size*d) for _ in range(n+1)]
+        for (i,j,k),a in C.items():
+            A[i][j*d+k]=int(den*a)
+        return A
+
+    stride=2*d-1
+    span=size*stride
+    zero=[0]*(size*d)
+    one=[1]+zero[1:]
+
+    def times(A,B):
+        a,b=max(map(abs,A)),max(map(abs,B))
+        if not a or not b:
+            return zero
+        # Balanced signed tiles: the unreduced convolution has at most
+        # size*d terms per tile; no tile can carry into its neighbour.
+        width=(a.bit_length()+b.bit_length()+(size*d).bit_length()+8)//8
+        bits=8*width
+        mask=(1<<(bits*span))-1
+        bias=(mask//((1<<bits)-1))<<(bits-1)
+        offset=1<<(bits-1)
+        pad=offset.to_bytes(width,"little")*(stride-d)
+
+        def pack(C):
+            raw=b"".join(b"".join((C[i*d+j]+offset).to_bytes(width,"little")
+                                  for j in range(d))+pad for i in range(size))
+            return int.from_bytes(raw,"little")-bias
+
+        raw=((pack(A)*pack(B)+bias)&mask).to_bytes(span*width,"little")
+        S=[]
+        for i in range(size):
+            start=i*stride*width
+            L=[int.from_bytes(raw[start+j*width:start+(j+1)*width],"little")-offset
+               for j in range(stride)]
+            for j in range(stride-1,d-1,-1):
+                if L[j]:
+                    for k in range(d):
+                        L[j-d+k]-=L[j]*m[k]
+            S.extend(L[:d])
+        return S
+
+    plus=lambda A,B:[a+b for a,b in zip(A,B)]
+    neg=lambda A:[-a for a in A]
+    E,F=coeffs(E),coeffs(F)
+    A=[[zero]*n for _ in range(n)]
+    for i in range(1,n+1):
+        for j in range(i):
+            c=plus(times(E[i],F[j]),neg(times(E[j],F[i])))
+            for k in range(i-j):
+                A[i-1-k][j+k]=plus(A[i-1-k][j+k],c)
+    D={0:one}
+    for i in range(n):
+        nextD={}
+        for used,a in D.items():
+            for j in range(n):
+                bit=1<<j
+                if used&bit:
+                    continue
+                col=used|bit
+                term=times(a,A[i][j])
+                if (used>>j).bit_count()%2:
+                    term=neg(term)
+                nextD[col]=plus(nextD.get(col,zero),term)
+        D=nextD
+    a=63*K.unit
+    C={}
+    out=D[(1<<n)-1]
+    for i in range(size):
+        v=K.zero
+        for z in reversed(out[i*d:(i+1)*d]):
+            v=a*v+z
+        if v:
+            C[i,]=v
+    return U.from_dict(C)
+
+
+def ap_three_early_dirty_fresh_gaussian_fifth_regular():
+    from math import prod
+    from sympy import GF, QQ, sqrt
+    from sympy.polys.rings import ring
+    global q,inv
+    qr,ir=q,inv
+    counts=[0]*5
+    nonzero=[1]*7
+
+    def frames(K,gs,data,exact):
+        global q,inv
+        A,av=ring("v",K)
+        U,u=ring("u",K)
+        R,v,z_u=ring("v,u",K)
+        q=lambda a:A(a)
+        def inv(a):
+            f=A(a)
+            assert f and f.degree(av)==0
+            return A(K.one/f.LC)
+
+        def box(P):
+            return R.from_dict({(j,i):c for i,f in enumerate(P) for (j,),c in A(f).items()})
+
+        def only(P):
+            assert P.degree(v)<=0
+            return U.from_dict({(j,):c for (i,j),c in P.items()})
+
+        def res(P,Q):
+            return U.from_dict(dict(P.resultant(Q)))
+
+        def dg(P,*Q):
+            for a in Q:
+                P=P.gcd(a)
+            return P.degree(u)
+
+        def record(j,a):
+            assert a
+            nonzero[j]=(nonzero[j]*int(a))%p
+
+        H,k,D,W,eps,Un,T,m,B,*_=data
+        y,z=1+z_u,1+2*z_u
+        Uy,Uz=box(u_eval(Un,[1,1])),box(u_eval(Un,[1,2]))
+        bv,mv=box(u_eval(B,[av])),box(u_eval(m,[av]))
+        scale_h=box(scale(mul(k,H),3))
+        b0,b1=map(box,B)
+        bn=lambda x:b0+b1*x
+        basic=[u,u-1,u-2,only(box(k)),only(box(H)),only(box(D))]
+        old_roots=[4*u*u+u-2,u**5-9*u**4+14*u**3+16*u*u-6*u-4,2*u**3-8*u*u+u+2]
+        for r,g,b in zip(([1],[1,1],[1,2]),old_roots,
+                         [basic[3]*(u-2),u-1,-basic[4]]):
+            assert only(box(u_eval(B,r)))==b*g
+        m_v=[U.from_dict({(j,):c for (i,j),c in mv.items() if i==h}) for h in range(4)]
+
+        for i,w in enumerate(gs):
+            if i==0:
+                continue
+            aw=A(w)
+            for j,s in enumerate(gs):
+                ass=A(s)
+                phi=lambda f:u_eval(u_mu(f),[ass])
+                c0=phi(m)
+                vp,vq=phi(Un),phi([[]]+Un)
+                tc=phi(T)
+                rr=sub(vq,scale(vp,av))
+                cc=scale(mul(mul(k,H),c0),3)
+                assert cc==add(add(mul(B[0],vp),mul(B[1],vq)),mul(eps,tc))
+                er,fr,den,rr0=ap_early_univariate(data,av,aw,phi)
+                assert rr0==rr
+                ell=lambda x:bn(x)*box(rr)-box(cc)*(x-v)
+                assert ell(w)==-box(den)
+                E,F=(box(f).exquo(w-v) for f in (er,fr))
+                assert (E.degree(v),F.degree(v),E.degree(z_u),F.degree(z_u))==(5,5,22,19)
+                C0,VP,VQ,GT=map(only,map(box,(c0,vp,vq,tc)))
+                assert C0.degree(u)==3 and GT.degree(u)==2
+                GR=sum((c*VQ**h*VP**(3-h) for h,c in enumerate(m_v)),U.zero)
+                assert GR.degree(u)==12
+                if j==0:
+                    GR=GR.exquo(u-2)
+                old_paid=[(a,e) for a,e in zip(basic,(33,15,9 if j==0 else 8,6,1,5))]
+                old_paid.append((C0,6 if i==j else 5))
+                ghosts=old_roots+[GR,GT]
+                factors=old_paid+[(a,1) for a in ghosts]
+                L=_ap_fresh_exact_old_resultant(E,F,K,U) if exact else res(E,F)
+                assert L.degree(u)==195
+                for f,e in factors:
+                    L=L.exquo(f.monic()**e)
+                assert L.degree(u)==(67 if i==j else 70)
+                counts[0 if exact else 1]+=1
+
+                if not exact:
+                    simple=prod(old_roots)*GR
+                    assert dg(simple,simple.diff(u))==dg(simple,GT)==0
+                    assert dg(simple*GT,prod(a for a,e in old_paid))==0
+                    assert all(dg(a,w-b)==0 for a,b in zip(old_roots,(U.one,1+u,1+2*u)))
+                    assert dg(GR,VP)==dg(GR,w*VP-VQ)==0
+                    assert dg(GT,only(b1))==dg(GT,only(bn(w)))==0
+                    record(0,L.LC)
+
+                P=u_sub(u_scale(u_mul([[-av],[1]],Un),c0),u_scale(m,rr))
+                assert not phi(P)
+                A0=u_mu(u_mu(P))
+                B0=u_mu(u_sub([[]]+P,u_scale(P,[ass])))
+                aa,bb=u_eval(A0,[ass]),u_eval(B0,[ass])
+                for h,t in enumerate(gs):
+                    if h==j:
+                        continue
+                    Z=box(sub(mul(aa,u_eval(B0,[A(t)])),mul(u_eval(A0,[A(t)]),bb)))
+                    assert (Z.degree(v),Z.degree(z_u))==(2,12)
+                    if not exact:
+                        re,rf=res(E,Z),res(F,Z)
+                        assert dg(L,re,rf)==0
+                        record(1,re.LC)
+                        record(2,rf.LC)
+                        counts[2]+=1
+
+                for h,a in enumerate(gs):
+                    if h==i:
+                        continue
+                    other=[b for b in gs if b not in (gs[0],w,a)]
+                    p0=lambda x:prod(x-b for b in other)
+                    if h==0:
+                        Q=(z-y)*Uy*Uz*p0(v)*bv-scale_h*mv*((z-v)*Uz*p0(y)+(v-y)*Uy*p0(z))
+                        Q=Q.exquo((v-y)*(v-z))
+                        Z=ell(1)
+                        assert Q.degree(v)==2 and Z.degree(v)==1
+                        if not exact:
+                            re,rf,rh=res(E,Z),res(F,Z),res(Q,Z)
+                            assert dg(L,re,rf,rh)==0
+                            record(3,re.LC)
+                            record(4,rh.LC)
+                            counts[3]+=1
+                    else:
+                        Z=(z-y)*Uy*Uz*p0(v)*bv*bv*box(rr)
+                        Z-=scale_h*mv*((z-v)*Uz*p0(y)*ell(y)+(v-y)*Uy*p0(z)*ell(z))
+                        Z=Z.exquo((v-y)*(v-z))
+                        assert Z.degree(v)==3
+                        if not exact:
+                            re,rf=res(E,Z),res(F,Z)
+                            assert dg(L,re,rf)==0
+                            record(5,re.LC)
+                            record(6,rf.LC)
+                            counts[4]+=1
+
+    try:
+        q=lambda a:a
+        inv=lambda a:Fraction(1,a)
+        data=ap_early_u_frame(True)
+        ta=sqrt((35+2*sqrt(70))/63)
+        tb=sqrt((35-2*sqrt(70))/63)
+        K=QQ.algebraic_field(ta,tb)
+        ta,tb=K.convert(ta),K.convert(tb)
+        frames(K,tuple((K.one+a)/(K.one+ta) for a in (ta,-ta,tb,-tb,K.zero)),data,True)
+        q,inv=qr,ir
+        place(1000033,(264181,457184,500017,542850,735853))
+        a,b=nodes[:2]
+        gs=tuple(q(x*inv(a)) for x in (a,q(1-a),b,q(1-b),half))
+        frames(GF(p),gs,ap_early_u_frame(),False)
+    finally:
+        q,inv=qr,ir
+    assert counts==[20,20,80,20,60]
+    print("Width15 three early distinct outsiders, AP dirty fresh Gaussian fifth, regular clean graph")
+    print("Exact/finite old graphs, no-live/same-live/fresh-live:",tuple(counts))
+    print("p1000033 retained degrees 67/70 and nonzero leading products:",tuple(nonzero))
+
+
 if "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:
     ap_three_early_repeated_gaussian_fourth()
 elif "--three-distinct-outsiders-three-early-ap-clean-complement-gauss-fourth" in argv[1:]:
@@ -6915,5 +7171,7 @@ elif "--seven-weighted-dirty-paired-head-mismatch" in argv[1:]:
     seven_weighted_dirty_paired_head_mismatch()
 elif "--seven-weighted-dirty-sole-clean-close" in argv[1:]:
     seven_weighted_dirty_sole_clean_close()
+elif "--three-distinct-outsiders-three-early-ap-dirty-fresh-gauss-fifth-regular" in argv[1:]:
+    ap_three_early_dirty_fresh_gaussian_fifth_regular()
 else:
     five_gauss()

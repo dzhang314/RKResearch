@@ -1544,3 +1544,102 @@ For distinct \(t\ne w\), in either case the augmented \(4\times3\) matrix with c
 At the established split prime \(1000033\), the five simple Gauss residues are \(264181,457184,500017,542850,735853\). The old cubic has its full leading degree at every role, or the exact retained quadratic at \(w=1\). The receiver equations have the stated exact degree/cancellation bounds; the replay checks their full retained leading coefficients and all inversion/multiplication units. Hence the nested old-times-receiver algebra is finite free at the coefficient place. An algebraic multiplication norm unit lifts without reducing any unknown stage or gap. Selecting one nonzero minor per fixed role is legitimate over the entire retained coefficient algebra (the unit norm does not select a single residue root). The receiver degree is zero in the four \(a=w=1\) roles after the two paid factors, explaining 96 rather than 100 detector roles.
 
 Run the [shared checker](sdirk10-five-gauss-width15.py) with `--three-distinct-outsiders-three-early-ap-dirty-fourth-clean-gauss-fifth` and assertions enabled. Independent exact replay exited zero with empty stderr and matched the expected output (SHA-256 `59b081e670063e9e6897c96075a1c75675b8cf8b085cd284fddb49170190ec64`). This is a written proof with an exact replay, not a Lean stage theorem.
+
+
+## Regular dirty fresh Gaussian fifth in the exterior AP opening
+
+**Result.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten, with exactly five nonzero pooled Gaussian clocks and exactly three distinct singleton exterior stages in physical rows 2, 3, 4, cannot have literal regular AP \(\kappa\eta\ne0\), all first-five defects nonzero, a fifth Gaussian clock different from the first, and \(C_0=(\mu m_n)(s)\ne0\) at the first later clean Gaussian \(s\). Together with the existing singular, repeated, clean-fifth, and other exterior-fourth parts, this closes the regular exterior-fourth/Gaussian-fifth placement. It is a written proof with exact arithmetic, not a Lean certificate or an unrestricted stage-count statement.
+
+Use the actual distinct-singleton ingress and terminal-five split: the original diagonal is a noncentral Gaussian clock, all exterior \(q,K\) entries vanish individually, \(qG=KG=0\), the last five clocks are Gaussian and their last four active \(K\) reads are distinct and nonzero. At least nine physical Gaussian sites are clean, and the clean restriction of \(F_5\) is nonzero. In diagonal-one notation \(L=A/\gamma,\ N=L-I,\ x=L\mathbf1,\ G=\operatorname{diag}(g),\ g=Lx-x^2/2,\ \mu=J-I\).
+
+### The one true null and the shared fifth equations
+
+Let \(1,y=1+u,z=1+2u,v=x_4,w=x_5\) be the first five labels, \(U\) the actual initial defect quadratic, \(m=\mu U\), \(T=(X-1)(X-y)(X-z)\), and \(m-BU=\eta T\). The current five clocks are distinct. The actual fourth relation \(B(v)g_4=m(v)\), with \(v\) exterior and \(g_4\ne0\), pays \(B(v),m(v)\ne0\) and \(g_4-U(v)=\eta T(v)/B(v)\ne0\). The first-four \(V=(1,x,x^2,g)\) is invertible, so \(F_4=GE_2\). The five dirty \(E_3=\mathcal P_3+g\mathcal P_1\) evaluations have rank five: if \(g\) fits a cubic on those five distinct labels, its cubic coefficient is nonzero by \(V\), and \(Xg\) then contributes the fifth direction. The terminal clean split gives \(\dim GE_3=5\), so their first-five null is zero on **all** dirty coordinates. Also \(F_5\cap\operatorname{im}G=GE_3\), and the clean image of \(F_5\) is one-dimensional.
+
+Write \(U_n=HU,\ m_n=Hm,\ B_n=3\kappa H B,\ \varepsilon=3\kappa H^2\eta=-u^3(u-1)^2(u-2)\), \(T\) unscaled, and let \(\Phi f=(\mu f)(s)\). Define
+\[
+ V_0=\Phi U_n,\quad V_1=\Phi(XU_n),\quad R=V_1-vV_0,\quad
+ C_0=\Phi m_n,\quad C=3\kappa H C_0,\quad
+ \ell(X)=B_n(X)R-C(X-v).
+\]
+The paid identity \(3\kappa H m_n=B_nU_n+\varepsilon T\) gives \(C=\varepsilon\Phi T+B_{n,0}V_0+B_{n,1}V_1\). In particular
+\[
+ \ell(X)=B_n(v)R-[\varepsilon\Phi T+B_n(v)V_0](X-v),\quad
+ D=-\ell(w)=(w-v)\varepsilon\Phi T+B_n(v)(wV_0-V_1).
+\]
+Thus \(\ell\) uses the polynomial \(B_n(X)\), not its value at \(v\).
+
+The first-four null space has basis \(T-\alpha(g-U)\), \((X-v)(g-U)\), with \(\alpha=B(v)/\eta\), and the real first-five null has zero strict read at \(s\). Its scalar \(\Phi\)-read is therefore zero by \(F_4=GE_2\). The functional is not zero on both displayed basis members: otherwise \(R=0\) and \(\varepsilon\Phi T+B_n(v)V_0=0\), giving \(C=0\). Its one-dimensional kernel is the actual null
+\[
+ \mathcal F=-\varepsilon R\,T+H\ell(X)(g-U),\qquad
+ p=-\varepsilon R\,T-\ell U_n
+     =3\kappa H\,p_*,\qquad
+ p_*=-R m_n+C_0(X-v)U_n .
+\]
+Here a polynomial expression in \(g,X\) denotes its actual evaluated stage column, and \(p\) is the scalar model. The first-four vanishing is literal; \(\Phi p_*=0\) by the definition of \(R\). The remaining true fifth equation is \(H D[g_5-U(w)]+\varepsilon R T(w)=0\). In particular \(D\ne0\): otherwise \(R=0\) since \(T(w)\ne0\), but then \(D=C(w-v)\ne0\).
+
+Use the already tracked genuine AP fifth fit provider \(\operatorname{ap\_early\_univariate}\) for the two actual \(F_4\) errors \(Lx^3-x^4/4,\ L(Xg)\), first subtracting their old three quadratic \(g\)-interpolants. This provider uses the real tap \(N_{54}=[B(w)(g_5-U(w))-\eta T(w)]/[g_4-U(v)]\), including its \(vN_{54}(g_4-U(v))\) contribution in the second error. Denote the two cleared equations after the exact old \(w-v\) deflation by \(E(u,v)=0,\ F(u,v)=0\). Both have \(v\)-degree five. The normalization only divides by paid \(\kappa,H,W=(u-1)^2(u-2)\) factors, and the exact \(w-v\) division removes no actual exterior \(v\). For the retention below, before these divisions each equation is of the form
+\[
+ 3m_n(v)\,[Z_f(w)D^2-\varepsilon R C_f(w)D
+                   -(w-v)D_3\,P_f(v) C D]
+       + B_n(v)e_f(v)R[U_n(w)D-\varepsilon T(w)R] ,
+\]
+where \(f\) denotes either fit, and \(Z_f,C_f,P_f,e_f\) are the corresponding old polynomial functions. This records which literal factors survive, not a separate model.
+
+### A lossless old resultant, retaining the formal-root branches
+
+Let \(A(u)=\operatorname{Res}^{5,5}_v(E,F)\). The exact characteristic-zero calculation divides \(A\) by
+\[
+ u^{33}(u-1)^{15}(u-2)^{8+[s=1]}
+      \kappa^6 H D_3^5 C_0^{5+[s=w]}\,
+      \beta_1\beta_y\beta_z\,R_m\,T_s ,
+\]
+up to a nonzero coefficient scalar. Here \(D_3=4u^3-12u^2+3u+2\), and the factors after \(C_0\) are **not** assumed nonzero at the actual spacing:
+\[
+\begin{gathered}
+ B_n(1)=\kappa(u-2)\beta_1,\quad B_n(y)=(u-1)\beta_y,\quad B_n(z)=-H\beta_z,\\
+ \beta_1=4u^2+u-2,\quad \beta_y=u^5-9u^4+14u^3+16u^2-6u-4,\quad
+ \beta_z=2u^3-8u^2+u+2,\\
+ R_m=V_0^3m_n(V_1/V_0)\ /\ (u-2)^{[s=1]},\qquad T_s=\Phi T .
+\end{gathered}
+\]
+The polynomial expression for \(R_m\) is the padded homogeneous cubic evaluation; the \(u-2\) factor at \(s=1\) divides exactly. The first part through \(C_0\) consists of actual units on this chart. At a root of one of the five factors \(\beta_1,\beta_y,\beta_z,R_m,T_s\), use the corresponding **formal** branch \(v_0(u)\):
+* \(\beta_r\): \(v_0=r\in\{1,y,z\}\). Here \(B_n(r)\) and \(m_n(r)=B_n(r)U_n(r)/(3\kappa H)\) have the full local factor.
+* \(R_m\): \(v_0=V_1/V_0\), where \(V_0\) is a unit locally. Here \(R=0\) identically and \(m_n(v_0)\) has the local factor.
+* \(T_s\): \(v_0=-B_{n,0}/B_{n,1}\), where \(B_{n,1}\) is locally a unit. Here \(B_n(v_0)=0\) identically and \(D=(w-v_0)\varepsilon\Phi T\) has the full local factor, even the double factor at \(s=1\).
+
+These factor families have pairwise disjoint roots (the residue coprimalities are checked with full unit leaders). At each corresponding root \(w-v_0\) is a unit locally by the checked graph guards. The displayed fifth numerators show that **both** \(E(u,v_0(u))\) and \(F(u,v_0(u))\) have the full local order of the corresponding factor, not just a zero in the residue.
+
+To see retention, use the Sylvester multiplication map on the two degree-\(<5\) multipliers. At an actual \(u_*\) where a formal factor has order \(d\ge1\), take as one output row evaluation at \(v_0(u)\); it carries \((u-u_*)^d\). The genuine common finite root \(v_*\) is different from \(v_0(u_*)\), by literal exterior \(v\ne1,y,z\), by \(m_n(v)\ne0\), or by \(B_n(v)\ne0\), respectively. Evaluation at the constant \(v_*\) is a second independent row at \(u_*\), carrying \(u-u_*\). Extend the two rows to an invertible local row operation; their two evaluations are independent on polynomials of degree \(<10\). Thus \(A\) has order at least \(d+1\), and its quotient by the exact formal factor still vanishes at the actual \(u_*\). If no formal factor vanishes, retention is immediate. This does not require \(\Phi T\) to be squarefree and does not discard any true \(v\)-branch.
+
+The retained old polynomial \(L_{\rm old}\) has degree \(67\) for \(s=w\) and \(70\) otherwise. All divisions and the exact degree \(195\) of \(A\) are checked in the degree-eight Gaussian splitting field. The exact worker computes the degree-five Bezout determinant as an integer polynomial in \(u\) and the integral scaled Gaussian generator; clearing constant denominators does not affect zeros, degrees, or exact divisibility. Its truncation length 206 is safe by \(5(22+19)=205\), the degree bound for the determinant. This is separate from the reduction at the split prime.
+
+### Three actual continuations on the retained old polynomial
+
+There is at most one additional dirty physical Gaussian after the first five. Let \(t\) be the first clean Gaussian at a label different from \(s\); every Gaussian pool supplies a clean site. Define a live intervening site to mean an additional dirty site lying between the two reads with \(N\mathcal F\ne0\).
+
+**No live intervening site.** At \(s,t\), the real \(N^2\mathcal F\) and \(N((X-s)\mathcal F)\) vanish: all dirty inputs see \(\mathcal F=0\), every earlier clean has the label \(s\), and \(N\mathcal F\) on a clean \(s\) equals \(\mu p(s)=0\) by \(F_4=GE_2\). Before \(s\) even the strictly advanced read is zero. The two scalar error columns in the one-dimensional clean \(F_5\) image therefore give the two-by-two determinant of \(\mu^2p_*,\mu[(X-s)p_*]\) at \(s,t\). Its \(v\)-cap is two.
+
+**Live at \(a=1\).** A live row at a fixed label cannot have the same \((x,g)\) as an earlier row with zero \(N\mathcal F\), because \(N\mathcal F\) is one scalar model plus \(F_4=GE_2\), whose entries depend only on \((x,g)\). This rules out \(a=w\), since \(\ell(w)=-D\ne0\) forces the same dirty fifth defect using \(\mathcal F=0\). At \(a=1\) the two actual defects at \(1\) must differ and hence \(\ell(1)=0\). Then \(\ell\) has a nonzero linear part: if it were identically zero, \(\ell(v)=B_n(v)R\) would force \(R=0\), after which \(C\ne0\) makes it nonzero. Consequently at \(y,z,v,w\) the true \(g=-p/(H\ell)\) is one scalar quadratic (the global \(p\) is divisible by \(X-1\)).
+
+Apply the genuinely pure Gaussian nodal column \(P_G\in F_5\cap\operatorname{im}G=GE_3\), since every clean stage is Gaussian. Write \(P_G=Gh\), \(h=h_0(X)+h_1(X)g\) in true \(E_3\) with degrees at most \(3,1\). The two unequal dirty values at \(1\) give \(h_0(1)=h_1(1)=0\). At \(y,z,v,w\), \(h/(X-1)\) therefore agrees with one quadratic, which vanishes at \(w\). Thus one affine \(A_1\) has \(A_1(y/z)=\mathcal P(y/z)/g_{y/z}\) and \(A_1(v)=\mathcal P(v)/g_4\), where \(\mathcal P=P_G/[(X-1)(X-w)]\). Comparing the three values using \(g_4=3\kappa m_n(v)/B_n(v)\), clearing by \(H\), gives the replayed hull numerator. Its exact monic \((v-y)(v-z)\) removal follows by substituting either old label and \(3\kappa Hm_n=B_nU_n\) there. The retained hull has \(v\)-cap two; \(\ell(1)\) has cap one. No actual late defect is divided.
+
+**Live at \(a\notin\{1,w\}\).** Again use \(P_G=Gh\). At dirty sites \(\ell h=\ell h_0-(p/H)h_1\) is a scalar polynomial of degree at most four, vanishing at the three distinct Gaussian dirty labels \(1,w,a\). Its quotient by their factors is affine with values \(\mathcal P(y/z)\ell(y/z)/g_{y/z}\) and \(\mathcal P(v)\ell(v)/g_4\), now \(\mathcal P=P_G/[(X-1)(X-w)(X-a)]\). In particular \(\ell(v)=B_n(v)R\); interpolating the two old reads gives the genuine condition
+\[
+\begin{aligned}
+ &(z-y)U_n(y)U_n(z)\mathcal P(v)B_n(v)^2R\\
+ &\quad-3\kappa Hm_n(v)\big[(z-v)U_n(z)\mathcal P(y)\ell(y)
+                          +(v-y)U_n(y)\mathcal P(z)\ell(z)\big]=0.
+\end{aligned}
+\]
+The exact common factors \(v-y,v-z\) are paid by literal distinctness; after their removal the cap is three. No division by \(R\) or by an \(\ell\)-value at the moving label is used. This includes \(s=1\) and \(a=s\).
+
+### Exact arithmetic and combined scope
+
+Use one noncentral Gaussian diagonal and all normalized roles under its Gaussian field embeddings; the four noncentral roots are conjugate (the centered quartic is irreducible). Write the centered nonzero roots \(\pm t_a,\pm t_b\) with \(t_a^2+t_b^2=10/9,\ t_a^2t_b^2=5/21\). They form the degree-eight splitting field used by the exact worker. The simple split place 1000033 has nodes \(264181,457184,500017,542850,735853\); the first two fix the images of \(t_a,t_b\) up to the explicitly taken reflection signs. All fixed denominators and the exact old quotient leading coefficients remain units there.
+
+Use the old polynomial and the two additional padded resultants against \(E,F\) in the no-live and fresh-live cases. For live-at-1 use the linear \(\ell(1)\) against \(E,F\) and the hull. The exact and residue caps of each added comparison match; no unknown \(v\) is reduced. The characteristic-zero monic old quotient is integral at the place by exact division by the unit-leading factors, and its residue-polynomial ideal together with the new cuts is the unit ideal in every role. This proves actual exclusion: on the finite free quotient by the monic old polynomial the residue cuts generate the entire algebra, so a full-rank coefficient minor is a local unit. Hence the same ideal is the unit ideal before reduction, independently of the integrality of the real unknowns.
+
+The exact and residue old checks count 20 each; the continuation tests count 80 no-live, 20 repeated-label live and 60 fresh-label live. The nonzero leading products are \((688863,926636,557202,266980,142960,543024,565659)\). Run `python3 -B sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-ap-dirty-fresh-gauss-fifth-regular` with assertions enabled. The independent replay exited zero with empty stderr and matched the 286-byte stdout SHA-256 `f682310f595910ef3b680e6685a4c2c5f457a0d90909e79ddef8bd1ad7e9c430`. Only one function group and the single selector are inserted; removing them restores all predecessor source bytes.
+
+The regular exterior-fourth placement is now exhausted by the earlier clean-third/fourth alternatives, the clean fifth, the dirty repeated fifth, the singular \(C_0=0\) fresh branch, and this \(C_0\ne0\) branch. The separately tracked repeated/fresh Gaussian fourth, lost-degree, mixed AP, STAR, and zero-\(\kappa\) parts therefore close **three distinct singleton outsiders all among the first five**. Together with the previously closed zero/one/two early inventories for three distinct singletons, this excludes exactly three physical outsiders on three different labels in the five-pool width-fifteen chart. This packet itself does not reprove the double-plus-singleton case. In combination with the separately tracked [SDIRK10-FIVE-GAUSS-THREE-OUTSIDERS.md](SDIRK10-FIVE-GAUSS-THREE-OUTSIDERS.md) doubled-plus-singleton closure, [SDIRK10-FIVE-GAUSS-THREE-SAME-OUTSIDERS.md](SDIRK10-FIVE-GAUSS-THREE-SAME-OUTSIDERS.md), and the at-least-three-physical baseline in [SDIRK10-FIVE-GAUSS-CLOCKS.md](SDIRK10-FIVE-GAUSS-CLOCKS.md), it follows that there must instead be **at least four physical outsiders** in this exact real width-fifteen, five-nonzero-pool chart. There is no increase in the asserted number of distinct numerical abscissae and no conclusion about other pooled counts or unrestricted width.

@@ -284,11 +284,11 @@ If the right fourth pivot set were singleton, the right grade-four kernel would 
 
 The preceding conditional terminal-trace result for two singleton fourths is therefore not a surviving configuration. Its proof is retained to distinguish the terminal trace from weaker endpoint conditions.
 
-## Both terminal defects survive the two-fourth rank-two chart
+## Exact-eight Schur rank two is excluded in the square-leak carrier
 
-**Result.** In the real ordinary width-twenty DIRK14, nine-clock square-pool leak with exactly eight zero diagonals, interior Schur rank two, and two fourth pivots in each orientation, both actual terminal commutator traces on the sixth are nonzero. This is a necessary condition only: it does not remove the case with both traces nonzero. No new replay or higher-order assumption is used.
+**Result.** In the real ordinary width-twenty DIRK14 nine-clock cubic-square-pool leak carrier, exactly eight zero diagonals and interior Schur rank two are incompatible. The preceding singleton exclusion and prefix dominance force both fourth sets to have size two. The obstruction is a separated actual fourth/sixth pair, independently of either terminal trace. Other Schur ranks and zero counts are not covered. No new replay is needed.
 
-Use original physical coordinates, \(B=\operatorname{diag}(b)\), \(N=B^{-1}A^{\mathsf T}B\), \(Y=I-C\), \(L=CA-AC-A^2\); opposite spaces are weight-normalized. The square-leak bank has all weights live, two unequal nonzero cubes at every clock, \(F_j=d\mathcal P_{j-3}\) for \(j=4,5\), \(F_6=d\mathcal P_3+\mathbb R d^2\), \(F_7=d\mathcal P_4+d^2\mathcal P_1\), and \(E_j=\mathcal P_j+F_j\) through seven. Always \(d_i^2-\Sigma(x)d_i+\Pi(x)=0\) on the active pair at \(x\), with \(\deg\Sigma\le3,\ \Pi=\eta D_6\) and \(\eta\ne0\). In particular \(\Pi(0)\ne0\).
+Use original physical coordinates, \(B=\operatorname{diag}(b)\), \(N=B^{-1}A^{\mathsf T}B\), \(L=CA-AC-A^2\); opposite spaces are weight-normalized. The square-leak bank has all weights live, two unequal nonzero cubes at every clock, \(F_j=d\mathcal P_{j-3}\) for \(j=4,5\), \(F_6=d\mathcal P_3+\mathbb R d^2\), \(F_7=d\mathcal P_4+d^2\mathcal P_1\), and \(E_j=\mathcal P_j+F_j\) through seven. Always \(d_i^2-\Sigma(x)d_i+\Pi(x)=0\) on the active pair at \(x\), with \(\deg\Sigma\le3,\ \deg\Pi\le6\). The scalar primitive \(J\) is anchored at zero.
 
 ### The actual two separated fourth/sixth cuts
 
@@ -304,20 +304,44 @@ For any right third pivot \(a\), the known separated \((3,6)\) veto and the actu
 \]
 The digits are indices in the interior zero list. In particular take the actual \(u\in E_4\cap\ker L\) starting at \(r_3\) and \(w\in E_6\cap\ker L^\ast\) ending at \(r_2\); their causal supports are separated. The mirror gives the other cut.
 
-### Terminal silence forces a lower active shape
+### The strict cut earns the primitive identity before any terminal test
 
-The true left pivot at \(r_1\) detects \(F_7\): if its actual column were in \(\operatorname{Ann}_B F_7=E_6+\mathbb R e_1\), subtracting the remote actual kernel axis would realize \(r_1\) through sixth. Thus \(\operatorname{im}L\cap F_7=LE_5\), of rank six. The grade-six kernel dimension gives \(\dim LE_6=12-(3+1)=8\). If the actual literal terminal read of \(LE_6\) were zero, then \(LE_6+F_7\), of rank nine, would be the space with both literal reads zero in \(E_5^{\perp_B}\). This space is exactly \(dE_5\): multiplication by \(d\) is injective on \(E_5\) by separation of the two active levels at all nine clocks, the original rooted \(5+5+3\) annihilation is paid, and the two literal functionals on \(E_5^{\perp_B}\) are independent as no nonzero \(E_5\) column is supported on those endpoints.
+Let the actual forward \(u=G(C)\mathbf1+d\,p(C)\in\ker L\) start at the new fourth pivot \(a\), with \(\deg G\le4,\deg p\le1\). Its literal zero entry gives \(G(0)=0\). Let the actual opposite sixth \(w\) have its last nonzero entry at a nonliteral site strictly before \(a\). The weight normalization is invertible and keeps this support. On the active pairs write
+\[
+ w_i=R(c_i)+d_i S(c_i),\qquad \deg R\le6,\quad\deg S\le3 .
+\]
+These are the full grade-six degrees, obtained by reducing its square term with the actual pair law; no terminal silence lowers them. The real product \(u\odot w\) is pointwise zero by support. The two unequal active levels separate its linear coefficient
+\[
+                G S+pR+\Sigma pS
+\]
+at each of nine labels. It is identically zero since its degree is at most seven.
 
-It follows that \(w\) annihilates \(dE_5\), since it kills \(LE_6\) and \(F_7\). Write its active reads as \(R+dS\), initially with \(\deg R\le6,\deg S\le3\). The actual two tests \(dC^5,d^2C^2\) give \([X^3]S=[X^6]R=0\), successively: their values are \(\rho[X^3]S\) and \(\rho([X^6]R+[X^3]\Sigma[X^3]S)\) by the known original square and cube pools. Thus \(\deg R\le5,\ \deg S\le2\), despite \(w\)'s true grade six.
+If \(S=0\), the nonliteral read of \(w\) ensures \(R\ne0\), so \(p=0\) and \(G\ne0\). At least three distinct numerical labels have \(R\ne0\) by its degree bound. Both active sites of each such label lie strictly before \(a\), and \(G\) vanishes on the entire actual strict cut because \(u=G(C)\mathbf1\) does. The genuine pure \(\Delta G=A G(C)\mathbf1-JG(C)\mathbf1\in F_5\) consequently reads \(-JG\) at both sites of each such pair, with \(J\) anchored at zero. Being \(d\) times a polynomial, it can have equal reads on the unequal cube pair only if \(JG=0\) there. These three distinct double roots of \(JG\) contradict its degree at most five.
 
-### The true primitive at the fourth pivot contradicts this shape
+If \(S\ne0\), at least six distinct labels carry an active read of \(w\), since any missing pair makes \(S\) zero there. Each gives a genuine site in the strict cut with \(d_i\ne0\). Neither \(p\) nor \(G\) is zero: the linear coefficient handles \(p=0\), and the six reads of \(u=0\) handle \(G=0\). Write the genuine fifth
+\[
+                Au=JG(C)\mathbf1+d\,q(C),\qquad \deg q\le2 .
+\]
+Both \(u\) and \(Au\) vanish on the real strict cut. Hence \(pJG-qG\), of degree at most six, vanishes at all the six labels, with no division by \(p\) or \(d\). Its anchored origin is one additional root if those labels exclude zero. If a supported active row has numerical zero, its actual equations give \(p(0)=q(0)=0\) since \(d_i\ne0,\ G(0)=JG(0)=0\); the origin is then a double root. In either case
+\[
+                           pJG=qG
+\]
+identically. This paid actual origin is the extra mark; it costs no terminal hypothesis.
 
-Write \(u=G(C)\mathbf1+d\,p(C)\), where \(G(0)=0,\deg G\le4,\deg p\le1\). Reducing the pointwise zero product \(u\odot w\) on the two active levels gives the identically zero linear coefficient \(G S+pR+\Sigma pS\) (degree at most six and nine roots), and the constant coefficient \(G R-\Pi pS\) vanishes at all nine labels.
+### The actual pivot forces incompatible diagonals
 
-If \(S=0\), the nonliteral read of \(w\) gives \(R\ne0\), so \(p=0\). Then \(GR\) is a nonzero multiple of the nine-label hull by degrees. All four roots of \(G\) support both active \(w\)-reads in the strict cut. The true \(\Delta G\in d\mathcal P_2\) reads \(-JG\) on this whole cut (the actual scalar input \(G\) vanishes there). The unequal pairs force \(JG=0\) at all four such roots, giving four double roots in degree at most five, impossible.
+If nonconstant \(p\) divides \(G\) but not \(q\), form the genuine third \(z=d+(G/p)(C)\mathbf1\) by polynomial quotient. The identities \(u=p(C)z,\ Au=q(C)z\) show that \(z\) is zero at every strict site because \(p,q\) have no common root. At \(a\) it is nonzero. The genuine \(Lz\in F_5=d\mathcal P_2\) vanishes strictly before \(a\) by causality; the six actual distinct clocks with nonzero cubic reads detect that whole fifth, so \(Lz=0\). This would realize \(a\) already at grade three.
 
-Otherwise at least seven distinct active clocks support \(w\) and lie in the strict cut. Neither \(G\) nor \(p\) is zero: a pure \(u=d p\) could not clear these clocks, and \(p=0\) would force \(G S=0\) in the linear coefficient. The true fifth representation is \(Au=JG(C)\mathbf1+d q(C)\) with \(\deg q\le2\). The actual \(u=Au=0\) before its pivot thus gives \(p JG=qG\) identically (degree at most six). If \(p\) is nonconstant, divides \(G\), and does not divide \(q\), then \(z=d+G(C)/p(C)\), with the quotient taken as a polynomial, is a genuine third. Because \(u=p(C)z,\ Au=q(C)z\) and \(p,q\) have no common root, \(z\) clears the strict cut and is nonzero at \(r_3\). Its true \(Lz\in F_5\) clears the cut by causality; the seven distinct nonzero cubic reads detect \(d\mathcal P_2\), so \(Lz=0\). This would put \(r_3\) in \(P_3\), a contradiction.
+Otherwise \(q/p=JG/G\) is a polynomial, since a nonconstant \(p\) not dividing \(G\) must divide \(q\). Degree comparison gives degree one, and the anchored least power followed by coefficient comparison gives
+\[
+ G=kX^m,\quad 1\le m\le4,\qquad Au=Cu/(m+1).
+\]
+At the actual zero-diagonal pivot, \(u_a\ne0\) and \(Au\) has zero read, so \(c_a=0\) and \(p(0)\ne0\). If \(p\) is constant then \(m=4\), because otherwise \(u\) would already be an anchored third kernel column at \(a\).
 
-In all remaining cases \(q/p\) is a polynomial (if \(p\nmid G\), the identity forces \(p\mid q\)). Since \(JG/G=q/p\), comparing the lowest order at zero and all powers gives \(G=kX^m\) and \(Au=Cu/(m+1)\). At the actual zero-diagonal pivot \(r_3\) this forces clock zero and \(p(0)\ne0\), since \(u_{r_3}\ne0\). If \(p\) is constant, then \(m=4\): at the seven or more active support labels of \(w\), the cubic pair polynomial gives \(G^2+\Sigma pG+\Pi p^2=0\); for \(m\le3\) this would be a polynomial of degree at most six, nonzero at zero.
+Consider a genuine \(dP_4(C)+d^2Q_1(C)\in F_7\) which vanishes throughout the strict cut. Its six actual reads with \(d_i\ne0\) give \(pP_4=GQ_1\) there, hence identically by degree at most five. If \(p\) is nonconstant it is coprime to the monomial \(G\) (since \(p(0)\ne0\)), so \(Q_1\) is a scalar multiple of \(p\). If \(p\) is constant the same follows from \(m=4\) and \(\deg P_4\le4\). Thus the strict-null space is exactly \(\mathbb R(d\odot u)\), which is nonzero at \(a\). The actual \(F_7\) is detected through \(a\).
 
-Now a genuine \(dP_4+d^2Q_1\) vanishing strictly before \(r_3\) has \(pP_4=GQ_1\) identically, again by at least seven readings. If \(p\) is nonconstant it is coprime to \(G=kX^m\) and \(Q_1\) must be proportional to \(p\); if \(p\) is constant the same follows from \(m=4,\deg P_4\le4\). Thus this strict-null space is the line \(d\,u\), whose actual read at \(r_3\) is nonzero. The genuine seventh is detected through \(r_3\). Causality gives \(L(Cu)=0\) through that same cut, since \(Cu=0\) there; as \(L(Cu)\in F_7\) it therefore vanishes globally. Together with \(Lu=0\) and \(Au=Cu/(m+1)\) this gives two true primitive equations \(A(Cu)=C^2u/(m+2)\) and \(A(C^2u)=C^3u/(m+3)\). The actual \(Cu\) is nonzero by its paid scalar model. At its first nonzero read they require two distinct diagonals \(c/(m+2),c/(m+3)\). This contradicts silence. The mirrored proof gives nonzero reflected terminal trace in the same slice.
+Now \(L(Cu)\) is a true seventh and, by causality, vanishes through \(a\) since \(Cu\) does. Hence it is zero. Unwinding \(Lu=L(Cu)=0\) with \(Au=Cu/(m+1)\) gives
+\[
+         A(Cu)=C^2u/(m+2),\qquad A(C^2u)=C^3u/(m+3).
+\]
+The actual \(Cu\) is nonzero: its scalar output is \(\int_0^1 XG(X)\,dX=k/(m+2)\ne0\) by the original scalar moments and zero local cubic pools. At its first actual nonzero read, both strict inputs in the two displayed primitive equations are zero. They force the same actual diagonal to equal \(c/(m+2)\) and \(c/(m+3)\) at a nonzero clock. This contradiction proves the separation veto.

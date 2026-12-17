@@ -6872,3 +6872,67 @@ python -B - \
 ```
 
 Canonical source SHA-256 `c801e994a1bfda4847c6b78c4df16c583c367e77001855898821efaa7331e44c`. Exact exit0 stdout 2053 bytes, SHA-256 `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee`, unchanged 1833-byte prefix `7935a21db8b932f65be88308308371cf1df2b731d09ba5634078486e7cda9dd6`. This is a written proof with exact arithmetic, not a Lean result.
+
+
+## Both numerical measures nonzero: first proper thirteen fails when all three doubles overlap
+
+**Scope.** Real strict aligned width-19 ordinary order12 ERK, proper nonlocal/no-local-\(L_6\) **one-core** full raw sixth spread with wholly raw \(F_5\), original active raw15/living16, \(U=F_2=\mathbb R d_0,\ v=Ad_0,\ \sigma=h\odot v\). Here **both numerical \(h\) and \(\sigma\) measures are nonzero**. Keep exactly three raw doubles, **all overlapping the six preterminal Lobatto labels**, and suppose the first proper living site is actual 13. This excludes that exact placement. No exclusion is made of the two-double branch, a three-double inventory with an off-grid double, earlier first proper, or unrestricted width 19.
+
+### What transfers from the actual first-thirteen cut
+
+There are five proper living sites; physical16–18 already supply three, so both 13 and 14 are actually living at proper reflected \(c,d\). Use \(Y=1-C\), original \(a=Y_{15}=Y_{16}\), \(u=Y_{17},t=Y_{18}\), \(x=Y_{11},y=Y_{12}\), and \(V,S=VA,K=SA,H=VYD,\ D=AY-YA-A^2\) of that actual calibration. The genuine \(A_{14,13}=0\) precedes all comparisons. The true seventh \(F_7\) detector through12 is independent of numerical total \(h\): its five actual ordinary suffix moments and the single actual \(h(Y-a)\)-moment are the exact same six-slot test, using \(S=0\) at the four noninlet proper lives. No numerical clock pooling of the base \(h\)-measure is used in that test.
+
+An equal raw11/12 clock must be one of the preterminal labels, since every off-preterminal raw is a singleton in this overlap inventory. The tracked actual same-clock calculation and corrected p113 guard discard all these roles: \(a\) contradicts \(K_{12}=K_{15}=0\) at two actual unequal-\(v\) raws; \(c,d\) give the two conflicting zero-accessory and adjacent equations; the old corrected test covers \(u,t,1\) (reflected 1 is numerical forward origin). These identities require only the normalized actual \(\sigma=h\odot v\), the proper grid and the \(A_{14,13}\) cut, not the vanishing of either numerical measure.
+
+For unequal \(x,y\) use the **paid portions only** of the distinct first-thirteen V2 proof. Its two actual cut cases give:
+- \(S_{12}\ne0\): actual \(SD=0\) then forces \(A_{12,11}=0\).
+- \(S_{12}=0\): actual \(y=q_*\), with no claim about \(A_{12,11}\).
+
+In either case \(K\) stops through10. A nonzero true \(f\in E_5\) zero through10 gives the identical actual **\(hf\)-pools** and their five homogeneous \(hP_4\) moments. These are *not* the numerical \(h\)-measure: the pool shapes depend only on the support of that very \(f\). \(K,KY,KA\) kill \(f\), paying the same three living moments with scalar densities \(M,YM,\mathcal I M\). When the actual adjacent tap is zero, \(Df\) clears12 and the true detector kills it; its real cut at living13 gives the same raw equation \(J_*(x)h_{11}f_{11}+J_*(y)h_{12}f_{12}=0\). When \(y=q_*\), use the separate partial-fraction argument on the two \(K\)-moments with no \(Df\) premise. All formulas for the proper rank tests and the pair recovery therefore hold as written in V2. Its fixed receipts exclude every unequal case with a proper \(x\) or \(y\). In the two remaining off-proper possibilities they give:
+1. For the actual zero adjacent tap, the fixed monic quadratic \(W_2\) obtained by the V2 3-by-3 and 2-by-2 moment solves. Its genuine roots are \(x,y\), and its 30-role \(W_2(1)\) unit guard excludes a numerical forward-zero raw.
+2. For actual \(y=q_*\), the exact partial-fraction identity makes \(x=0\) reflected. Neither of these is a preterminal clock.
+
+Thus in both alternatives both actual raw11/12 are **off the six preterminal labels**, hence foreign **singletons**. No old early role inventory or early primitive is imported from zero totals.
+
+### New actual \(K\)-cofactor on the two foreign singletons
+
+The structural overlap lemma makes the inlet \(a\) one of the three overlaps, and the raw union has eleven nominal \(h\)-labels and eight raw \(\sigma\)-labels. The two nonzero barycentric numerators are therefore **nonzero constants**. On each foreign singleton the actual ratio of the \(\sigma\)-pool to the \(h\)-pool equals its individual \(v\)-read. Consequently all five foreign singleton reads obey \(v_j=\nu P_m(Y_j)\), with the **same** nonzero \(\nu\); here \(P_m\) is the reflected monic cubic of the three preterminal labels absent from the exterior raw hull. This is a physical singleton equation, not a use of the mean at a doubled label.
+
+On each actual proper living row \(K=0\), and \(S=0\) supplies the usual ratio at \(c,d,u,t\). Hence the same degree-four density fit defines
+\[
+ G_*(Y)=-(Y-a)R_3(Y)
+       =-4R_1(Y)M(Y)/Y+
+         \frac{4R_1(a)M(a)}{a\Pi(a)}\Pi(Y),\qquad
+ \Pi(Y)=(Y-c)(Y-d)(Y-u)(Y-t).
+\]
+The quotient \(M/Y\) is polynomial. At both actual raw11,12 the real \(K=0\) and each physical active \(h\)-read now give
+\[
+       G_*(j)=\zeta P_4(j)\quad(j=x,y),\qquad
+       P_4=(Y-a)P_m,\quad \zeta=s_*\nu .
+\]
+This is a **new** comparison specific to the two nonzero measures and three overlap doubles. It uses neither raw phase as a hypothetical root nor any reconstructed early \(w\)-profile. In the usual cut reduce \(G_*,P_4\) modulo the already earned monic \(W_2\); their two linear remainders must be proportional. Take their coefficient determinant, with no division by \(\zeta\) or a pointwise polynomial evaluation. In the exceptional cut use the two literal evaluations at \(0,q_*\), again a single homogeneous determinant. The old cross of \(H\)-densities on the recovered pair is not used here.
+
+### Exact lift and command
+
+Since \(a\) is an overlap, the missing triple is among the other five preterminal labels \(1,c,d,u,t\). Check all ten triples for each of the 30 proper-scalar roles of V2. This covers the case where numerical origin is an overlap and the case where it is missing; rational \(1\) is fixed under the proper splitting-field conjugation, and proper positions follow their role indices. All 300 usual-cut units at 283 have product **202** with 10 proper-complement fallbacks. All 300 exceptional-cut units have product **17** with 1 proper-complement fallback. The underlying truthful \(W_2(1)\) guard remains unit on all 30 roles. The two useful values come only from the earlier paid \(K\)-rows; no unknown pair coefficient or actual raw clock is varied by the test. This is exact source-backed arithmetic, not Lean.
+
+Canonical stdin execution takes the **exact V2 checker** as its first argument, then its already fixed tracked first-twelve-through-pooled chain. The older corrected proper/zero same-clock guard is in the executed ancestry. From the checkout root, with both new immutable files made available, use:
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-three-overlap-first-thirteen-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+The canonical sibling source SHA-256 is `fffe1db83b8c851a7a82a4bc2a06de599774d46b5d10fea6b6ab6909c40e3922`, with pinned V2 source `c801e994a1bfda4847c6b78c4df16c583c367e77001855898821efaa7331e44c`. Exit0 stdout is 2127 bytes, SHA-256 `c7b81cb16d000a484ee5190bcf994ed4be49f78d971f5321b802b58791e04384`; its 2053-byte V2 prefix is `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee`. The last line is `both totals d3 first-thirteen actual K 283 [(300, 202, 10), (300, 17, 1)]`.

@@ -1,6 +1,7 @@
 module
 public import RKCert.ReviewedNative.ReflectedMoments
 public import RKCert.ReviewedNative.GradedPrimitives
+public import RKCert.ReviewedNative.ACWordComplementaryMoments
 
 @[expose] public section
 
@@ -64,5 +65,42 @@ theorem reflected_power_mass (ho : HasOrder p A b) (k : ℕ) (pay : k+1 ≤ p) :
     simp only [order,PNat.one_coe,Nat.add_zero,Nat.zero_add,Nat.cast_one,one_mul,normTree_leaf] at sh
     simp only [Nat.cast_add,Nat.cast_one] at low sh ⊢
     linear_combination low - sh + ((k:K)+1)*eq
+
+/-- Terminal pairing for an actual original rooted model and an actual
+unnormalized reflected word model. The latter's column already carries
+the weight diagonal. No reflected ordinary order is assumed. -/
+theorem rooted_opposite_word_pair {s h ℓ : ℕ}
+    {M : Matrix (Fin s) (Fin s) K} {wgt x y : Fin s → K}
+    (ho : HasOrder p M wgt) {P : K[X]} (dP : P.natDegree ≤ h)
+    (hx : x - evalNodes M P ∈ zeroSpace M h) (w : Fin (ℓ+1) → K)
+    (hy : y - (∑ j, w j • reflectedStageWeight M wgt j.val) ∈ reverseWordDefect M wgt ℓ)
+    (pay : h+ℓ+1 ≤ p) :
+    row y x = ∑ j, w j * (primitive ((1-X)^j.val * P)).eval 1 := by
+  have mem : x ∈ treeSpace M h := by
+    have dz := zeroSpace_le_treeSpace M h hx
+    simpa only [sub_add_cancel] using
+      (treeSpace M h).add_mem dz (evalNodes_mem_treeSpace M P dP)
+  have ann : reverseWordDefect M wgt ℓ ≤ Reverse.annih (treeSpace M h) := by
+    cases ℓ with
+    | zero => exact bot_le
+    | succ n => exact Reverse.primitiveBack_annih ho h n (by omega)
+  have z := Reverse.mem_annih.mp (ann hy) x mem
+  rw [row_apply, sub_dotProduct, sub_eq_zero] at z
+  calc
+    row y x = row (∑ j, w j • reflectedStageWeight M wgt j.val) x := z
+    _ = ∑ j, w j * row (reflectedStageWeight M wgt j.val) x := by
+      rw [row_apply, dotProduct_comm, ← row_apply, map_sum]
+      apply Finset.sum_congr rfl
+      intro j _
+      rw [map_smul, smul_eq_mul, row_apply, dotProduct_comm, ← row_apply]
+    _ = _ := by
+      apply Finset.sum_congr rfl
+      intro j _
+      have cost : 0+j.val+h+1 ≤ p := by have := j.isLt; omega
+      have read : row (reflectedStageWeight M wgt j.val) x =
+          reflectedProbe M wgt 0 j.val x := by
+        simp only [reflectedStageWeight, reflectedProbe, row_apply, dotProduct,
+          pow_zero, mul_one]
+      rw [read, reflectedProbe_primitive_of_defect ho 0 j.val cost dP hx, pow_zero, one_mul]
 
 end RKResearch.Certified.Graded

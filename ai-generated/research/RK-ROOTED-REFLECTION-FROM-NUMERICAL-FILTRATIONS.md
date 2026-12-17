@@ -28,9 +28,12 @@ The [abstract pairing induction](../lean/RKCert/ReviewedNative/HalfGradePairPeel
 and the [paid low-model uniqueness lemma](../lean/RKCert/ReviewedNative/PaidRingLowModel.lean)
 are checked by Lean 4.34.1 and 4.36.0. The latter proves uniqueness over
 the coefficient ring itself, including rings with nilpotents, from the
-paid moment equations for the same stage column. The full theorem still
-needs the connection from rooted-order data to these moment equations
-and the terminal opposite-word pairing.
+paid moment equations for the same stage column. The
+[field-level terminal pairing](../lean/RKCert/ReviewedNative/ReflectedPolynomialBudget.lean)
+also passes both versions: it pairs an actual rooted profile with an
+unnormalized reflected word without assuming reflected ordinary order.
+The full theorem still needs the normalized word/model connection and
+the assembly of the mixed pairing rules.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

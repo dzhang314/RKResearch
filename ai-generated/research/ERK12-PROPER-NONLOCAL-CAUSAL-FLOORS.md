@@ -5321,3 +5321,185 @@ with the present \(c,d\); no zero retap was assumed.
 The 120 proper roles at 239 give product 45, all units.
 
 **Exact check.** From the repository root, invoke this subsection's [replay](erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py) with the preceding proper-critical helper as its first argument and the same four provider files as the remaining arguments. The predecessor's stdout is byte-identical. The new line is `omitted-origin reduction 239 [120, 1200, 120] [81, 136, 45]`. Independent stdout SHA-256: `2f279e59e84c011147a9a925f62c64391dd18a0a0956211eec520b0bc50c7c18`.
+
+
+## First proper nine: the omitted-origin distinct tail is impossible
+
+**Scope.** Retain the real strict aligned width-19 ordinary
+ERK12 proper nonlocal/no-local-\(L_6\), active mixed 15/16,
+wholly raw fifth, full raw rank-seven sixth, \(U=F_2=\mathbb Rd_0\),
+true \(\sigma=h\odot v,\ v=Ad_0\), zero numerical \(h\)-pools and
+some nonzero numerical \(\sigma\)-pool. The now-audited
+the omitted-origin reduction above reduction leaves, for first proper living9,
+only zero-free through8, one completed \(z=2q\) double
+(\(q=c_3\ne0\)), exceptional \(e=0\) with **no exterior raw
+at zero anywhere**, and actual distinct mixed 13/14. This
+excludes that residue. Together with the checked zero-prefix,
+multiple-completion and proper-critical antecedents, it gives
+first proper living **at least 10 in this exact chart**.
+It does not exclude a later ordinal or a different rank,
+core or accessory branch.
+
+Use forward numerical \(p=c_9\); write \(a,c,u,t\) for the
+original reflected inlet, the living checkpoint and late
+two clocks, and \(d=q_*\) for the actual reflected off-grid
+raw at distinct 13/14. Put \(d_f=1-d\) and call the three
+forward off-grid raw labels \(z,s,d_f\); \(z\) is already
+completed, so it cannot be \(d_f\). Each proper label has
+its one exterior raw. The eight-label gauge gives the same
+literal \(w=\nu G_5(C)\), \(\nu\ne0\), at **every** exterior
+raw, where \(G_5\) is the monic hull of the five proper
+forward labels. There is no assumption of numerical unit
+silence at an exterior off-grid label.
+
+### A real ingress primitive of degree at most five
+
+At living9, \(Aw=0\) because \(w\in F_5\) and the true
+\(F_6\) is wholly raw. Its actual literal2 input has zero
+tap by \(v_9=0\), and \(w_1=0\). Consequently any scalar
+polynomial of degree at most five that matches \(w/\nu\)
+on the strict prefix apart from literal2, with value zero
+at literal origin, has integral zero over \(0,p\).
+These are genuine paid scalar and \(w\)-advances, not a
+higher synthesis or a fitted current input.
+
+If \(z\) is the sole off-grid raw label represented before9,
+its actual two \(w\)-reads are the same nonzero value, so
+\(Aw_9=0\) kills the **total** tap at \(z\). The other four
+actual exterior labels are proper. The degree-five hull
+\(X\prod_{\text{four proper }r}(X-r)\) thus has primitive
+zero at \(p\). At a place over 5, five times that integral
+reduces to its \(X^4\)-coefficient times \(p^5\);
+the \(X^4\)-coefficient is \(-4\cdot3\ne0\). This is
+impossible.
+
+Suppose exactly two off-grid labels \(z,b\) are represented
+early. Let \(H_4=X\prod_{\text{three early proper }r}(X-r)\),
+\(I_j=\int_0^p X^j H_4(X)\,dX\), and let \(m,n\) be the
+other two proper forward labels. On \(z,b\) the ratio
+\(G_5/H_4=(X-m)(X-n)/X\) agrees with
+\[
+       X-(m+n)+\frac{mn}{zb}(z+b-X).
+\]
+Both denominator labels are nonzero, so the product with
+\(H_4\) is a real degree-five input matching the prefix,
+including zeros at earlier proper labels and literal origin.
+The paid primitive is equivalently
+\[
+ E_2(b)=[I_1-(m+n)I_0]zb+mn[(z+b)I_0-I_1]=0.                \tag{1}
+\]
+If \(b=d_f\), then \(b\) is integral and reduces to 3 over 5.
+In this alleged case \(q\) must be proper or \(d_f\), and
+all the clocks used in the reduction are already algebraic.
+The leading primitive gives \(v_5(I_0)=-1\). Moreover
+\(I_1/I_0+\sum_{\text{three early proper}}r\in5\mathcal O\):
+the numerator \(5I_1+5I_0\sum r\) cancels the unique
+\(X^4\) integration denominator. Since the total proper
+sum is \(5/2\), \(I_1/I_0\equiv m+n\equiv1\).
+For proper \(q\), \(z\equiv1\), and for \(q=d_f\),
+\(z=2q\equiv1\) also. Reducing (1) after dividing by this
+actual \(I_0\) would give \(z+b\equiv1\), not \(1+3=4\).
+Thus the second early off-grid label is \(s\), not \(d_f\).
+This argument does not reduce an unknown off-grid clock.
+
+With three off-grid labels \(z,s,d_f\) represented early,
+let \(H_3=X\prod_{\text{two early proper }r}(X-r)\), define
+the corresponding \(I_j\), and \(M_i\) the elementary
+symmetric functions of the three missing proper labels.
+Let \(A_*,B_*,C_*\) be the elementary symmetric functions
+of \(z,s,d_f\). On these three nonzero off-grid labels,
+\(1/X\) agrees with \((X^2-A_*X+B_*)/C_*\).
+Thus the degree-five scalar
+\[
+ H_3(X)\left[X^2-M_1X+M_2-\frac{M_3}{C_*}
+                              (X^2-A_*X+B_*)\right]
+\]
+matches all strict inputs in the same sense. Its paid
+primitive gives the exact polynomial equation
+\[
+ E_3(s)=C_*(I_2-M_1 I_1+M_2 I_0)
+                   -M_3(I_2-A_*I_1+B_*I_0)=0.              \tag{2}
+\]
+In either (1) with \(b=s\) or (2), \(z=2q\).
+If \(q\) is an early proper clock, or \(q=d_f\) in (2),
+the polynomial in the unknown \(s\) has degree at most
+one. If \(q=s\), it has degree at most two. These caps
+are unconditional; there is no guessed nonzero leading
+coefficient in the unknown clock.
+
+### The two actually paid tail reads give one affine
+
+The preceding count forces \(s\) represented before9.
+In the two-early-off-grid inventory, raw10–12 are the
+remaining \(s\)-mate, the other \(d_f\)-raw and the one
+remaining proper singleton raw (apart from \(a\)).
+In the three-early-off-grid inventory they are the
+\(s\)-mate and the two remaining proper singleton raws.
+All three labels are distinct and exclude \(a\). Thus the
+real two non-\(d\) read cut of the preceding two tail arguments
+applies, including its paid handling when \(d\) is
+physical11 or12. The \(K=0,H/h=J\) comparisons at the two
+chosen raws use the actual \(U_AD\) cut and retained
+\(d\)-taps, not a deleted row. Two proper labels are
+already ruled out by the 1200-role gate of the omitted-origin reduction above.
+Hence one of the two is \(1-s\) and the other is a
+proper reflected label \(r\) among the actual remaining
+singleton raws.
+
+For the true density functions \(J,G\), both polynomials
+of degree at most four, this says
+\(J(1-s)G(r)-J(r)G(1-s)=0\). As a polynomial in \(Y\),
+the cross has the three **distinct formal roots**
+\(a,d,r\): both \(J,G\) vanish at \(a,d\), and the
+condition at \(r\) is formal. The exact quotient by
+\((Y-a)(Y-d)(Y-r)\) is an affine \(\alpha+\beta Y\).
+At the actual off-grid \(1-s\) those removed factors
+are all nonzero, so
+\[
+                              \alpha+\beta(1-s)=0.          \tag{3}
+\]
+Here \(M(Y)/Y\) in \(G\) is a polynomial, so (3) does not
+divide by the actual raw clock, even if it is the
+reflected numerical zero.
+
+The necessary homogeneous evaluation is \(E^{\rm hom}
+(\alpha+\beta,\beta)=0\), with the proved degree cap
+one or two for \(E\) in (1)/(2). If \(\beta\ne0\) this
+follows from the two exact real equations; if \(\beta=0\)
+the existence of (3) forces \(\alpha=0\) and gives the
+same necessary vanishing. Thus it needs no affine
+leader guard or specialization of an unknown \(s\).
+
+### Bounded fixed-role arithmetic
+
+All coefficients of that homogeneous value are rational
+in the fixed proper labels: the calibrated \(d\) is
+computed from \(a,u,t\) and the common normalization
+of \(R_1\) cancels in \(J,G\). The replay uses the old
+\(J,G\) evaluator; the affine quotient's coefficients
+are obtained by two **formal** evaluations away from
+the three removed roots. The moment coefficients are
+obtained directly from (1)/(2), with normalized degrees
+one or two known in characteristic zero. The split
+\(239:\{61,99,120,141,179\}\) checks all denominators
+used at those formal evaluations.
+
+For every ordered \(a,c,p_*\) with \(p_*=1-p\), the
+roles \(u,t\) may be unordered since all formulas are
+symmetric in them. The early proper raws are any
+\(5-n\) of \(\{p_*,c,u,t\}\) when \(n=2,3\) off-grid
+labels are represented; \(r\) is one of the remaining
+ones. Either \(q\) is an actual early proper label,
+\(q=s\), or (only for \(n=3\)) \(q=d_f\). For a
+modular collision use the simultaneous proper
+complement at the same split. This is the already
+proved exact conjugation (both centered noncentral
+square roots change sign together), so exact vanishing
+would persist in the complemented role. The checked
+four categories \(n=2,3\) and fixed \(q\) versus \(q=s\)
+give counts \([720,240,2160,720]\), unit products
+\([123,18,221,43]\), complement counts \([2,0,12,2]\).
+No tableau tap, actual \(s\), or real polynomial
+leader in \(s\) was reduced.
+
+**Exact check.** Run the [final replay](erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py) with the preceding omitted-origin reduction helper and the proper-critical helper as its first two arguments, followed by the same four tracked providers. In the independent replay the entire previous transcript was byte-identical; the new line is `omitted-origin final 239 [720, 240, 2160, 720] [123, 18, 221, 43] [2, 0, 12, 2]`. Stdout SHA-256 is `cf1233062c9a8a111a6916ef920d1359c33d3b83ba060937b5c17528cd82393f`. This is a written proof with exact arithmetic checks, not a Lean result.

@@ -1065,26 +1065,33 @@ def ap_both_late_regular():
     print("Exact norm and padded products by Gaussian diagonal:",receipt)
 
 
+def late_ap_clean_fifth_model(data):
+    _,U,m,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
+    Q,v_num=mu(m),mu([0]+U)
+    assert len(Q)==5 and Q[-1]
+    # v=v_num(w)/m(w). Clear only this denominator in p_3/Delta.
+    delta=scale(U,-1)
+    S=sub(mul([0,1],m),v_num)
+    b=scale(add(scale(m,B[0]),scale(v_num,B[1])),inv(eta))
+    a=sub(mul(T,m),mul(delta,b))
+    c=sub(mul(mul(delta,b),[0,1]),mul(T,v_num))
+    r=mul(delta,S)
+    f=[add(add(scale(a,U[j-1] if j else 0),scale(c,(U+[0])[j])),scale(r,T[j]))
+       for j in range(4)]
+    return Q,v_num,f
+
+
 def ap_both_late_clean_fifth():
     place(10079,(613,2326,5040,7754,9467))
     receipt=[]
     for ga in nodes:
         if ga==half:
             continue
-        _,U,m,gs,_,_,B,T,eta,_,_,_,_,_,_,_=late_model(ga)
-        Q,v_num=mu(m),mu([0]+U)
-        assert len(Q)==5 and Q[-1]
+        data=late_model(ga)
+        _,_,m,gs,*_=data
+        Q,_,f=late_ap_clean_fifth_model(data)
         unit=norm(m,Q)
         assert unit
-        # v=v_num(w)/m(w). Clear only this denominator in p_3/Delta.
-        delta=scale(U,-1)
-        S=sub(mul([0,1],m),v_num)
-        b=scale(add(scale(m,B[0]),scale(v_num,B[1])),inv(eta))
-        a=sub(mul(T,m),mul(delta,b))
-        c=sub(mul(mul(delta,b),[0,1]),mul(T,v_num))
-        r=mul(delta,S)
-        f=[add(add(scale(a,U[j-1] if j else 0),scale(c,(U+[0])[j])),scale(r,T[j]))
-           for j in range(4)]
         first=[norm(probe_at(f,t,0),Q) for t in gs]
         second=[norm(twice_probe(f,t),Q) for t in gs]
         receipt.append((unit,prod_nonzero(first,5),prod_nonzero(second,5)))
@@ -2192,7 +2199,91 @@ def double_single_active_alpha_terminal_triple():
           tuple(prod_nonzero(a,n) for a,n in zip(cuts,(72,72,1096,1096,56))))
 
 
-if "--double-single-outsider-active-alpha-13-14" in argv[1:]:
+
+def double_single_outsider_both_late_clean_fifth():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        _,_,m,*_=data
+        Q,v_num,f=late_ap_clean_fifth_model(data)
+        unit=norm(m,Q)
+        assert unit
+        # Compute m^4 (mu p)(v_num/m) in the old quartic coefficient algebra.
+        f_mu=[sub(x,y) for x,y in zip([[]]+[scale(c,inv(j+1))
+                                           for j,c in enumerate(f)],f+[[]])]
+        value=module_homogeneous_eval(f_mu,v_num,m,Q)
+        read=norm(value,Q)
+        assert read
+        receipt.append((unit,read))
+    assert len(receipt)==4
+    print("Width15 double+singleton both late dirty fourth/clean fifth: p10079")
+    print("4 existing graph units and 4 clean repeated-fourth probes:",receipt)
+
+
+def module_homogeneous_eval(coeffs,num,den,modulus):
+    # den^n times evaluation at num/den, without division in the coefficient algebra.
+    assert coeffs
+    value,power=coeffs[-1],[1]
+    for c in reversed(coeffs[:-1]):
+        power=divrem(mul(power,den),modulus)[1]
+        value=divrem(add(mul(value,num),mul(c,power)),modulus)[1]
+    return value
+
+
+def double_single_clean_fourth_beta():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        _,U,m,gs,_,_,B,T,eta,_,_,_,_,e0,_,_=data
+        _,_,Ze,_,_,_=ap_paid_model(data)
+        assert 1<=len(Ze)<=2 and len(m)==4 and m[-1]
+        # True fifth profile gives D(v)*w=R(v) modulo the clean-fourth cubic.
+        D=add(scale(U,(Ze+[0])[1]),scale(e0,eta))
+        R=add(mul(U,sub(B,[Ze[0]])),scale(mul(e0,[2,1]),eta))
+        def red(f):
+            return divrem(f,m)[1]
+        def outside_factor(P0):
+            return [red(sub(mul(D,a),mul(R,b))) for a,b in zip([[]]+P0,P0+[[]])]
+        v=[0,1]
+        p3=[[q(-U[j-1]) if j else 0,(U+[0])[j]] for j in range(4)]
+        I_v=red(polynomial_probe(p3,v,0))
+        p_mu=[sub(a,b) for a,b in zip([[]]+[scale(c,inv(j+1))
+                                           for j,c in enumerate(p3)],p3+[[]])]
+        I_w=module_homogeneous_eval(p_mu,R,D,m)
+        mesh=[q(a*ga**j) for j,a in enumerate(P)]
+        P_v=red(mesh)
+        P_w=module_homogeneous_eval([[a] for a in mesh],R,D,m)
+        contrast=red(sub(mul(mul(P_v,I_w),D),mul(P_w,I_v)))
+        guards=[norm(D,m),norm(I_v,m),norm(contrast,m)]
+        assert all(guards)
+        first,second=[],[]
+        for s in gs:
+            first.append(norm(probe_at(outside_factor(p3),s,0),m))
+            Us,Ts=q(ev(U,s)),q(ev(T,s))
+            A=red(mul([s,-1],scale(U,Us)))
+            L0=red(sub(scale(T,q(s*Us)),mul(v,scale(U,Ts))))
+            L1=red(sub(scale(U,Ts),scale(T,Us)))
+            lifted=[red(sub(sub(scale(A,T[j]),scale(L0,(U+[0])[j])),
+                            scale(L1,U[j-1] if j else 0))) for j in range(4)]
+            F=outside_factor(lifted)
+            second.extend(norm(probe_at(F,t,0),m) for t in gs if t!=s)
+        receipt.append(tuple(guards)+(prod_nonzero(first,5),prod_nonzero(second,20)))
+    assert len(receipt)==4
+    print("Width15 double+singleton clean fourth singleton/dirty fifth double: p10079")
+    print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
+
+
+if "--double-single-outsider-clean-fourth-beta" in argv[1:]:
+    double_single_clean_fourth_beta()
+elif "--double-single-outsider-both-late-clean-fifth" in argv[1:]:
+    double_single_outsider_both_late_clean_fifth()
+elif "--double-single-outsider-active-alpha-13-14" in argv[1:]:
     double_single_active_alpha_terminal_triple()
 elif "--double-single-outsider-both-late-all-dirty" in argv[1:]:
     double_single_outsider_both_late_all_dirty()

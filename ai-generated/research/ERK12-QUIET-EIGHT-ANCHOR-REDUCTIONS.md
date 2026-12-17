@@ -821,3 +821,72 @@ Run [the exact checker](erk12-quiet-eight-anchor-mixed-distinct-stage-ten-quiet-
 \[
 \texttt{quiet eight distinct mixed10 quiet unit 73 [57, 16, 52] [20, 20, 63] [0, 0, 0]}.
 \]
+
+## Quiet raw10: guarded rational clock and finite scalar projection
+
+**Exact scope.** Keep the tracked quiet eight-anchor \(s=3\), proper nonlocal/two-escape full-fourth length-three **real strict width-19 ordinary ERK12** chart, wholly raw fifth, true terminal spill and original quiet living15/active raw16. Take actual distinct mixed 13/14 (active living \(g\), active raw \(x=q_*\), either order), and the canonical different-clock mixed pair: quiet living11 at \(c\), active raw12 at \(r\ne c\). Here actual10 is quiet raw at \(e\notin\{c,r\}\). The previously excluded \(e=0\) role is not needed. This gives a rational \(r/a\) from \(c/a\) and a finite set for the **measured scalar clocks**, not exclusion of the chart, determination of the earlier raw clocks or any wider stage claim.
+
+### The small two-quadratic projection
+
+Use the actual guards and identities of the tracked quiet-unit section, before specializing \(e\). Write \(C=c/a,G=g/a,R=r/a,E=e/a,\ m=x/a\). The true affine and marked \(KA\) comparisons give
+\[
+ G=\frac{RC(1-m)}{d_G},\quad d_G=R(C-m)-m(C-1),
+ \qquad E=\frac{C(5-4C)}{2(C^2-5C+5)}.
+\]
+Here \(R\ne0\) from the original \(R\)-decoder (it has numerator \(Gm(C-1)\)), so \(Gd_G=RC(1-m)\ne0\). The true primitive gives \(C^2-5C+5\ne0\), since a zero would force \(C=0\) or \(5/4\), neither a root. Use the same normalized \(J,\ell,M,q,n,\mathcal B_0,\lambda\) as in the tracked section, in which the actual \(H_{11},H_{12},H_{10}\) give
+\[
+ n(R)q(C)+30(C-1)M(C)q(R)/\ell(C)=0,\qquad
+ \mathcal B_0(E)+\lambda(E-1)=0 .
+\]
+Insert the above \(G,E\). The first left side becomes
+\[
+ \frac{C R(m-C)(m-R)}{m(C-1)(R-1)(m-1)d_G}\,Q_1(C,R,m)
+\]
+and the second becomes \(Q_2(C,R,m)/[(C-R)(C^2-5C+5)d_G]\). All factors removed are actual units: \(m\notin\{0,1,2\}\), \(C\ne0,1,m\) (the true \(Df_g\) comparison earns \(c\ne x\)), and \(R\notin\{0,1,C,m\}\). Thus the two explicitly specified cleared cores vanish. Their degree lists in \((C,R,m)\) are \((2,2,2)\) and \((4,2,2)\); in particular both are quadratic in \(m\). The exact padded \(m\)-resultant is
+\[
+ C R(C-1)(C-R)^2(R-1)(2R-1)(4R-3)
+      [D(C)R-CN(C)]^2,
+\]
+where
+\[
+ D(C)=6C^4-27C^3+45C^2-30C+5,\qquad
+ N(C)=9C^3-36C^2+51C-25.
+\]
+This uses the common finite actual \(m\), so it is valid even if a specialized leading coefficient of a quadratic vanishes.
+
+### Both exceptional ratios removed before division
+
+For \(R=1/2\), remove the true factor \(m-1\) from each specialized core; for \(R=3/4\), remove the true factor \(m\). The two remaining affine equations in \(m\) have resultants proportional to \(C(2C-1)F_{1/2}(C)\) and \((C-1)(4C-3)F_{3/4}(C)\), respectively, with
+\[
+ F_{1/2}=12C^4-45C^3+57C^2-20C-5,\qquad
+ F_{3/4}=18C^4-63C^3+69C^2-10C-15.
+\]
+This imposes the quartic in each case by the actual guards, **without dividing by a possibly singular coefficient of \(m\)**. Both quartics are irreducible over \(\mathbb Q\) in the exact checker. The respective first affine equations after the removal are
+\[
+ (10C^2-19C+8)m+2C(C-1)=0,\qquad
+ (28C^2-51C+22)m-30C^2+55C-24=0.
+\]
+Choose the good places of the actual C-fields \((p,C)=(17,10),(13,4)\) (quartic leaders retained). The respective affine coefficients are units there, giving \(m=12,4\). At each such place the true ordinary \(a\)-curve \(\mathcal A(a,m)\) has a unit leader, so \(a\) is integral after extension. The genuine previously paid quiet-raw marker numerator
+\[
+        \mathcal D_C(a)=D_5(aC)-C^3(2C^2-6C+5)D_5(a)
+\]
+has gcd 1 with the ordinary curve in both places, excluding those components. Neither real denominator was assumed invertible before its proof at the chosen place.
+
+It follows that \(D(C)R=CN(C)\). The exact gcd of \(D,N\) is 1, \(C\ne0\), hence
+\[
+              R=\frac{CN(C)}{D(C)}.
+\]
+Indeed \(R-C=-3C(C-2)(C-1)(2C^2-6C+5)/D(C)\). The quadratic is \(2(C-\tfrac32)^2+\tfrac12>0\) on the reals: after the existing \(C\ne0,1\), the sole additional **real** equality role \(R=C\) would be \(C=2\), now excluded.
+
+### Finite scalar projection without constructing a large resultant
+
+Set \(\mathcal P(C,m)=D(C)^2Q_1(C,CN(C)/D(C),m)/(C-1)\). The checker proves it is an integral primitive polynomial of bidegree \((9,2)\) (27 terms); \(D(C)^2Q_2\) under the same substitution is \(C(2C^2-6C+5)\mathcal P\). Thus \(\mathcal P(C,m)=0\) is the single residual compatibility of the two H cores. Its coefficient gcd in \(\mathbb Q[C]\) is 1. Its discriminant in \(m\) has the irreducible cubic \(3C^3-6C^2+5\) to odd multiplicity one (the other factor after \(C^2(C-1)^2\) is degree eleven and coprime to that cubic). Hence \(\mathcal P\) is irreducible over \(\mathbb Q(C)\), and primitive gives irreducibility in \(\mathbb Q[C,m]\).
+
+To prove the remaining scalar projection finite, consider the integral polynomial \(\mathcal R(C,m)=\operatorname{Res}_a(\mathcal A,\mathcal D_C)\), **without computing it**. The old quiet-unit place supplies the nondivisibility witness: \(\mathcal P(5/4,m)=25(517m^2+30m-775)/131072\), so \((C,m)=(5/4,16)\bmod73\) is a root. The ordinary \(a\)-curve and the marker have the retained leaders \(20,15\) and gcd 1 there, so \(\mathcal R\) is nonzero at that point. Gauss's lemma would force zero if the primitive integral \(\mathcal P\) divided \(\mathcal R\). Thus their resultant in \(m\) over \(\mathbb Q(C)\) is nonzero, and the common actual point forces \(C\) into a finite set. This use of the old \(e=0\) **residue** does not assume the actual physical \(e\) is zero.
+
+Each such \(C\) gives at most two \(m\)'s by the coefficient gcd, and \(R,E,G\) then have the true rational formulas. At most five \(a\)'s follow from \(\mathcal D_C\): it is not the zero polynomial when \(C\ne1\) (its constant and first coefficients would force the common multiplier to be 1 and then \(C=1\)). The two tail clocks and the remaining early living role \(b\) are then finite by their monic quadratic and the actual ordinary-hull quotient. This conclusion does not settle whether any point satisfies all the other actual tableau conditions.
+
+Run the [exact checker](erk12-quiet-eight-anchor-mixed-distinct-quiet-ten-guarded-ratio-replay.py) with `python -B` and sole argument [the shared affine-norm checker](erk12-quiet-eight-anchor-raw11-equal-living12-affine-norm-closure-replay.py). Only the shared ordinary Cramer setup is loaded, not the heavy replay modes. Independent replay reproduced:
+\[
+ \texttt{quiet eight quiet raw10 ratio [(17, 10, 12), (13, 4, 4)] finite (73, 56, 16, 20, 15) degrees (9, 2) 27}.
+\]

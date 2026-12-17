@@ -5,6 +5,7 @@ public import RKCert.ReviewedNative.Chronological.DIRKWordSixDependentBranch
 public import RKCert.ReviewedNative.Chronological.DIRKWordSixMinor
 
 import RKCert.ReviewedNative.ComplementaryMoments
+import RKCert.ReviewedNative.Chronological.DIRKReflectedSixScan
 import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Algebra.Polynomial.Roots
 import Mathlib.Tactic.FieldSimp
@@ -557,38 +558,7 @@ private theorem forward_word_six_paid_caps_impossible {s p : ℕ}
     (cap : finrank K (acWordZeroSpace A 7) ≤ finrank K (acWordZeroSpace A 6) + 1)
     (small : finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 4) + 3 ∨
       finrank K (acWordZeroSpace A 6) ≤ finrank K (acWordZeroSpace A 5) + 1) : False := by
-  let U := acWordZeroSpace A 6
-  let P (j : Fin 6) := normalize U (nodes A ^ (j.val+1))
-  have sep : Function.Injective (Fintype.linearCombination K P) := by
-    apply (injective_iff_map_eq_zero _).mpr
-    intro a ha
-    let a₀ : Fin 7 → K := Fin.cases 0 a
-    have normPow (j : Fin 6) : normTree A (clockTree j.succ.val) = nodes A ^ (j.val+1) := by
-      rw [normTree_clockTree]
-      rfl
-    have hz : normalize U (coeffEval A 6 a₀) = 0 := by
-      rw [coeffEval_apply, map_sum, Fin.sum_univ_succ]
-      simpa only [map_smul,a₀,Fin.cases_zero,Fin.cases_succ,zero_smul,map_zero,
-        zero_add,normPow,← Fintype.linearCombination_apply,P] using ha
-    have mem : coeffEval A 6 a₀ ∈ U :=
-      (normalize_ker U) ▸ LinearMap.mem_ker.mpr hz
-    have units (n : ℕ) (hn : 0 < n) (hpay : n ≤ p) : (n : K) ≠ 0 :=
-      (ho.hasQuadratureOrder.isUnit hn hpay).ne_zero
-    apply _root_.funext
-    apply moments_detect_of_units units (d:=2) (by decide) (by omega)
-      (fun i j => by have := i.isLt; have := j.isLt; omega) a
-    intro i
-    have eq : probe A b i.val (coeffEval A 6 a₀) = 0 :=
-      ho.zeroSpace_le_probe_ker (by have := i.isLt; omega) mem
-    rw [probe_coeffEval_of_quadrature ho.hasQuadratureOrder (by have := i.isLt; omega),
-      Fin.sum_univ_succ] at eq
-    simpa only [a₀,Fin.cases_zero,Fin.cases_succ,Fin.val_succ,zero_div,zero_add,
-      Nat.add_assoc] using eq
-  have causal : WeakCausal (mat A) := by
-    intro i v h
-    change (A *ᵥ v) i = 0
-    rw [lowerTriangular_mulVec_pivot ha i v (fun k hk => h k hk.le),h _ le_rfl,mul_zero]
-  obtain ⟨C⟩ := weakRowCompression_exists P _ (normalize_comp_weak U causal) sep
+  obtain ⟨C⟩ := forward_word_positive_scan (q:=5) (g:=6) ha ho (by omega) (by omega)
   exact forward_word_six_singular_minor_impossible ho (by omega) cap C
     (forward_word_six_greedy_minor_of_dim_caps ha ho (by omega) small C)
 /-- At word order at least twelve, a one-dimensional forward exit

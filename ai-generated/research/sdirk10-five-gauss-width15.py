@@ -722,6 +722,42 @@ def star_two_early_outsiders():
     assert counts==60 and len(receipt)==5
     print("Width15 two early distinct outsiders, star: 60 Gauss roles, 300/300 probes",receipt)
 
+
+def double_single_both_early_star_repeat():
+    star_fifth_identities()
+    place(211,(55,82,106,130,157))
+    R=[q(-6),18,q(-9),1]
+    U=[q(-1),2,q(-half)]
+    m,mu_XU=mu(U),mu([0]+U)
+    mu_m=mu(m)
+    k=[q(-2),4,q(-1)]  # k=4a-2-a^2 at the repeated outside clock a.
+    T=[sub(scale(k,-1),[2]),add(k,[6]),[q(-5)],[1]]
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(z*inv(ga)) for z in nodes]
+        cubic,clean,fixed=[],[],[]
+        for s in gs:
+            obs=sub([q(ev(mu_XU,s))],scale([0,1],ev(m,s)))
+            cubic.append(norm(add(mul(add(k,[4]),obs),scale(probe_at(T,s,0),2)),R))
+        for v in gs:
+            if v==1:
+                continue
+            w=q((3*v-1)*half)
+            kw=q(4*w-2-w*w)
+            Tw=[q(-kw-2),q(kw+6),q(-5),1]
+            bv=q((4*(v-1)+kw*(v-5))*half)
+            clean.append(q(ev(mu_m,w)))
+            H=mu(Tw)
+            fixed.extend(q((w-v)*ev(H,s)+bv*(w*ev(m,s)-ev(mu_XU,s))) for s in gs)
+        receipt.append(tuple(prod_nonzero(xs,n)
+                             for xs,n in ((cubic,5),(clean,4),(fixed,20))))
+    assert len(receipt)==4
+    print("Width15 both early labels and a third early outsider: nonzero-kappa STAR p211")
+    print("20 shared cubic, 16 fixed clean and 80 fixed first-strict guards:",receipt)
+
+
 def star_mixed_models(ga,r):
     # r is the other Gaussian clock among the first three; their remaining clock is 4-r.
     gs=[q(z*inv(ga)) for z in nodes]
@@ -1726,6 +1762,95 @@ def double_single_zero_kappa_repeat_fifth():
     print("50 literal same-outside denominators by diagonal:",result)
 
 
+def ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w):
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    ww=s(w)
+    k=ap0_binary_fifth_denominator(K,B,bh1,Ct[v],v,ww)
+    Nf=m(evk(U,ww),d(Ct[v],Ct[w]),invk(k))
+    h5=m(a(Nf,evk(mm,ww)),bh1)
+    j5=d(d(s(0),evk(U,ww)),m(s(w-v-2),Nf))
+    return k,h5,j5
+
+
+def double_single_dead_binary_ap_zero_kh():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+    bh1=invk(bh)
+    result=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        Ct={v:ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v) for v in gs}
+        cuts=[]
+        for v in gs:
+            vv=s(v)
+            h4,j4=m(evk(mm,vv),bh1),d(s(0),evk(U,vv))
+            Jv=m(j4,invk(h4))
+            for w in gs:
+                if w==v:
+                    continue
+                ww=s(w)
+                _,h5,j5=ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w)
+                Jw=m(j5,invk(h5))
+                for alpha in (y,z):
+                    cuts.append(n(d(m(d(vv,alpha),Jv,evk(Q,ww)),
+                                    m(d(ww,alpha),Jw,evk(Q,vv)))))
+        result.append(prod_nonzero(cuts,40))
+    assert len(result)==5
+    print("Width15 dead binary AP double/single with zero pooled Kh at alpha: p211")
+    print("200 two-Gaussian/old-outsider contrast norms by diagonal:",result)
+
+
+def double_single_dead_binary_nonzero_kh_two_dirty():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    receipt=[]
+    for ap in (True,False):
+        if ap:
+            y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+            bh1=invk(bh)
+        else:
+            y,z=(2,1),(2,q(-1))
+            hy,hz=(half,half),(half,q(-half))
+            U=[s(-1),s(2),s(-half)]
+            mm=nk(U)
+        branch=[]
+        for ga in nodes:
+            gs=[q(x*inv(ga)) for x in nodes]
+            G=[s(c*ga**j) for j,c in enumerate(P)]
+            Py,Pz=evk(G,y),evk(G,z)
+            assert n(Py) and n(Pz)
+            if ap:
+                Ct={v:ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v) for v in gs}
+            cuts=[]
+            for v in gs:
+                vv=s(v)
+                if ap:
+                    h4,j4=m(evk(mm,vv),bh1),d(s(0),evk(U,vv))
+                else:
+                    h4,j4=m(s(3*inv(4)),evk(mm,vv)),m(s(-half),evk(U,vv))
+                Jv=m(j4,invk(h4))
+                for w in gs:
+                    if w==v:
+                        continue
+                    ww=s(w)
+                    if ap:
+                        _,h5,j5=ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w)
+                    else:
+                        assert q(3*v-2*w-1)
+                        h5,j5=m(s(3*inv(4)),evk(mm,ww)),m(s(-half),evk(U,ww))
+                    A=lnk(vv,Jv,ww,m(j5,invk(h5)))
+                    cuts.append(n(d(m(Py,evk(A,z),hz,d(z,s(1))),
+                                    m(Pz,evk(A,y),hy,d(y,s(1))))))
+            branch.append(prod_nonzero(cuts,20))
+        assert len(branch)==5
+        receipt.append(branch)
+    print("Width15 dead binary AP/STAR with two dirty and nonzero pooled Kh: p211")
+    print("100 AP and 100 STAR terminal exterior contrasts by diagonal:",receipt)
+
+
 def zero_kappa_ap_binary():
     place(211,(55,82,106,130,157))
     K=sqrt2_exact_coefficients()
@@ -1748,15 +1873,12 @@ def zero_kappa_ap_binary():
             Jv=m(j4,invk(h4))
             for j,w in enumerate(gs):
                 ww=s(w)
-                k=ap0_binary_fifth_denominator(K,B,bh1,Ct[v],v,ww)
+                k,h5,j5=ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,v,w)
                 rows.append(n(k))
-                g=m(evk(U,ww),d(Ct[v],Ct[w]),invk(k))
-                h5=m(a(g,evk(mm,ww)),bh1)
                 clean.append(n(h5))
                 assert n(h5)
                 if w==v:
                     continue
-                j5=d(d(s(0),evk(U,ww)),m(s(w-v-2),g))
                 Qw,bw=evk(Q,ww),evk(B_G,ww)
                 Jw=m(j5,invk(h5))
                 ell=lnk(vv,m(d(h4,evk(H,vv)),invk(Qv)),
@@ -1824,7 +1946,7 @@ def q3_drop_ring(P):
     def dotq(x,y):return a(*(m(a0,b0) for a0,b0 in zip(x,y)))
     return s,a,d,m,ii,evalx,val_u,lag,interp,dotq
 
-def drop_q3_one_frame(dat,ga,v,kind):
+def drop_q3_one_frame(dat,ga,v,kind,repeat_outside=False):
     H,k,D,W,e,Un,Tn,mn,Bn,*_=dat
     if kind==3:Q=D
     else:Q=u_eval(mn,[v])
@@ -1887,26 +2009,200 @@ def drop_q3_one_frame(dat,ga,v,kind):
         poly=itp(GL,[m(d(E[i],m(j,J[i])),ii(G[i])) for i in dirty])
         return j,poly
     jE,pE=read(E);jF,pF=read(F)
-    gs=[q(z*inv(ga)) for z in nodes]
+    vint=vv[0]
+    if repeat_outside:
+        # Old y is dirty; old z is clean here only in the clean-third branch.
+        # Matching that old defect would be a literal padded duplicate.
+        candidates=[(vl([1,1]),False),(vl([1,2]),kind==3)]
+    else:
+        gs=[q(z*inv(ga)) for z in nodes]
+        candidates=[(s(w),isdirty) for w in gs for isdirty in (False,True)
+                    if not ((isdirty and (w==1 or (kind==3 and w==vint)))
+                            or (not isdirty and kind==4 and w==vint))]
     cuts=[]
-    for w in gs:
-        wc=s(w)
-        vint=vv[0]
-        for isdirty in (False,True):
-            if (isdirty and (w==1 or (kind==3 and w==vint))) or (not isdirty and kind==4 and w==vint):
-                continue
-            z=evx(P,wc) if isdirty else []
-            t5=targets(wc,z)
-            lh=m(d(m(d(h(wc),s(1)),z),dot(U,t5)),inv_delta)
-            tprev=[d(b,m(lh,pow0)) for b,pow0 in zip(t5,[s(1),vv,m(vv,vv)])]
-            r5=[dot(row,tprev) for row in Vlag]+[lh]
-            E,F,J=cols([r+[[]] for r in Nd]+[r5+[[]]],X+[wc],G+[z])
-            q0=d(E[-1],a(m(J[-1],jE),m(z,evx(pE,wc))))
-            q1=d(F[-1],a(m(J[-1],jF),m(z,evx(pF,wc))))
-            h1=gcd_poly(gcd_poly(Q,q0),q1)
-            assert len(h1)==1,(kind,ga,vint,w,isdirty,h1)
-            cuts.append(h1[0])
+    for wc,isdirty in candidates:
+        z=evx(P,wc) if isdirty else []
+        t5=targets(wc,z)
+        lh=m(d(m(d(h(wc),s(1)),z),dot(U,t5)),inv_delta)
+        tprev=[d(b,m(lh,pow0)) for b,pow0 in zip(t5,[s(1),vv,m(vv,vv)])]
+        r5=[dot(row,tprev) for row in Vlag]+[lh]
+        E,F,J=cols([r+[[]] for r in Nd]+[r5+[[]]],X+[wc],G+[z])
+        q0=d(E[-1],a(m(J[-1],jE),m(z,evx(pE,wc))))
+        q1=d(F[-1],a(m(J[-1],jF),m(z,evx(pF,wc))))
+        h1=gcd_poly(gcd_poly(Q,q0),q1)
+        assert len(h1)==1,(kind,ga,vint,wc,isdirty,h1)
+        cuts.append(h1[0])
     return None,cuts
+
+
+def ap_three_early_repeat5_forms(data,v,leg,phi=None):
+    H,k,D,W,e,U,T,m,B,Ce,Cf,Ze,Zf,e2,f2=data
+    w=[1,leg]
+    bv=u_eval(B,[v])
+    betav=add(scale(e,v),mul(U[2],bv))
+    Bw=u_eval(B,w)
+    E=add(mul(e,u_eval(Ce,w)),mul(mul(Bw,D),bv))
+    F=add(mul(e,u_eval(Cf,w)),mul(mul(Bw,D),betav))
+    P=sub(mul(u_eval(f2,[v]),E),mul(u_eval(e2,[v]),F))
+    factor=mul(mul(mul(e,k),H),D)
+    if leg==2:
+        factor=mul(factor,H)
+    P,rem=divrem(P,factor)
+    assert not rem
+    if phi is None:
+        return E,P
+    r0,r1,h=phi(U),phi([[]]+U),phi(T)
+    paid=add(mul(mul(e,h),sub(w,[v])),mul(bv,sub(mul(w,r0),r1)))
+    if leg==2:
+        paid,rem=divrem(paid,H)
+        assert not rem
+    return P,paid
+
+
+def ap_three_early_repeat_moduli():
+    return ((1,[-4,-6,16,14,-9,1]),(2,[2,1,-8,2]))
+
+
+def ap_three_early_repeat_exact_degrees():
+    global q,inv
+    qr,ir=q,inv
+    q=lambda a:a
+    inv=lambda a:Fraction(1,a)
+    try:
+        data=ap_early_u_frame(True)
+        H,_,_,_,_,_,_,m,B,*_=data
+        assert scale(u_eval(m,[1]),6)==mul([-2,1],[-2,1,4])
+        for leg,Q in ap_three_early_repeat_moduli():
+            assert u_eval(B,[1,leg])==mul(Q,[-1,1] if leg==1 else scale(H,-1))
+            assert len(u_eval(u_mu(m),[1,leg]))==8
+            for v in range(2,6):
+                for j in range(4):
+                    def phi(a):
+                        return a[j] if j<len(a) else []
+                    P,D=ap_three_early_repeat5_forms(data,v,leg,phi)
+                    assert (len(P)<=11 and len(D)<=10) if leg==1 else (len(P)<=8 and len(D)<=7)
+    finally:
+        q,inv=qr,ir
+
+
+def ap_three_early_repeat4_cuts(data):
+    H,k,D,W,e,U,T,m,B,Ce,Cf,*_=data
+    d3=scale(mul(k,D),3)
+    E0=u_scale(u_mu(T),[-1])
+    F0=u_mu(u_sub([[]]+U,u_scale(T,U[2])))
+    m2,H_T=u_mu(m),u_mu(T)
+    R0,R1=u_mu(U),u_mu([[]]+U)
+    out=[]
+    for leg,Q in ap_three_early_repeat_moduli():
+        v=[1,leg]
+        ec,fc=u_eval(Ce,v),u_eval(Cf,v)
+        guards=[norm(g,Q) for g in (H,k,D,e)]
+        assert all(guards)
+        clean4,dirty5,clean5,old1,first=[],[],[],[],[]
+        for ga in nodes:
+            if ga==half:
+                continue
+            gs=[q(x*inv(ga)) for x in nodes]
+            for w in gs:
+                Uw,mw,Bw=u_eval(U,[w]),u_eval(m,[w]),u_eval(B,[w])
+                A0,A1=mul(d3,u_eval(E0,[w])),u_eval(Ce,[w])
+                F0w=mul(d3,sub(u_eval(F0,[w]),mul(v,mw)))
+                F1=add(u_eval(Cf,[w]),mul(mul(v,D),Bw))
+                P0=sub(mul(fc,A0),mul(ec,F0w))
+                P1=sub(mul(fc,A1),mul(ec,F1))
+                clean4.append(norm(P0,Q))
+                if w!=1:
+                    dirty5.append(norm(add(mul(H,P0),mul(Uw,P1)),Q))
+                clean5.append(norm(u_eval(m2,[w]),Q))
+                for s in gs:
+                    h=u_eval(H_T,[s])
+                    if w==1:
+                        old1.append(norm(h,Q))
+                        continue
+                    B0=mul(sub([w],v),h)
+                    L0=sub(mul(u_eval(T,[w]),sub(u_eval(R1,[s]),mul(v,u_eval(R0,[s])))),mul(B0,Uw))
+                    L1=mul(H,B0)
+                    first.append(norm(sub(mul(P0,L1),mul(P1,L0)),Q))
+        out.append((tuple(guards),tuple(prod_nonzero(xs,n) for xs,n in
+                    ((clean4,20),(dirty5,16),(clean5,20),(old1,20),(first,80)))))
+    return out
+
+
+def ap_three_early_repeat5_cuts(data):
+    H,k,D,W,e,U,T,m,B,Ce,Cf,*_=data
+    Q2=[q(-2),1,4]
+    g30,g3,g4=[],[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(x*inv(ga)) for x in nodes]
+        for v in gs:
+            for kind,bank in ((3,g3),(4,g4)):
+                b,xs=drop_q3_one_frame(data,ga,v,kind,repeat_outside=True)
+                if b is not None:
+                    g30.append(b)
+                bank.extend(xs)
+    local=tuple(prod_nonzero(xs,n) for xs,n in ((g30,4),(g3,32),(g4,40)))
+    receipts=[]
+    for leg in (1,2):
+        w=[1,leg]
+        eq=u_eval(u_mu(m),w)
+        assert len(eq)==8 and eq[-1]
+        cross=sub(mul(u_eval(Cf,[1]),u_eval(Ce,w)),
+                  mul(u_eval(Ce,[1]),add(u_eval(Cf,w),mul(D,u_eval(B,w)))))
+        one=norm(cross,Q2)
+        assert one
+        clean,first=[],[]
+        for ga in nodes:
+            if ga==half:
+                continue
+            gs=[q(x*inv(ga)) for x in nodes]
+            for v in gs:
+                if v==1:
+                    continue
+                E,_=ap_three_early_repeat5_forms(data,v,leg)
+                clean.append(norm(E,eq))
+                for s in gs:
+                    P,G=ap_three_early_repeat5_forms(data,v,leg,lambda a:u_eval(u_mu(a),[s]))
+                    assert (len(P),len(G))==((11,10) if leg==1 else (8,7))
+                    first.append(norm(P,G))
+        receipts.append((one,prod_nonzero(clean,16),prod_nonzero(first,80)))
+    return local,receipts
+
+
+def ap_three_early_lost_u1_cuts():
+    place(211,(55,82,106,130,157))
+    T=[q(-6),11,q(-6),1]
+    mT,J=mu(T),[q(-3),3,q(-half)]
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(z*inv(ga)) for z in nodes]
+        clean,first=[],[]
+        for w in gs:
+            clean.append(q(ev(mT,w)+w*ev(J,w)))
+            if w==1:
+                continue
+            p3=sub(scale([0,-2,1],q(4*w-15)),scale(T,q(w-4)))
+            first.extend(q(ev(mu(p3),s)) for s in gs)
+        receipt.append((prod_nonzero(clean,5),prod_nonzero(first,20)))
+    assert len(receipt)==4
+    return receipt
+
+
+def double_single_both_early_ap_repeat():
+    ap_three_early_repeat_exact_degrees()
+    place(1000033,(264181,457184,500017,542850,735853))
+    data=ap_early_u_frame()
+    four=ap_three_early_repeat4_cuts(data)
+    local,five=ap_three_early_repeat5_cuts(data)
+    print("Width15 both early labels and a third early outsider: nonzero-kappa AP")
+    print("Repeated fourth, two moduli: 4 guards each and 20/16/20/20/80 cuts:",four)
+    print("Repeated fifth local 4/32/40 drop cuts:",local)
+    print("Repeated fifth, v=1 and 16/80 other cuts each:",five)
+    print("Lost u=1 repeat fourth, 20 clean and 80 proper p211:",ap_three_early_lost_u1_cuts())
+
 
 def ap_both_early_drop_guards():
     place(1000033,(264181,457184,500017,542850,735853))
@@ -2427,12 +2723,18 @@ elif "--three-same-outsiders" in argv[1:]:
     three_same_outsiders()
 elif "--ap-both-early-regular-repeats" in argv[1:]:
     ap_both_early_regular_repeats()
+elif "--double-single-outsider-both-early-ap-repeat" in argv[1:]:
+    double_single_both_early_ap_repeat()
 elif "--ap-both-early-lost-degree" in argv[1:]:
     ap_both_early_lost_degree()
 elif "--ap-both-early-drop-guards" in argv[1:]:
     ap_both_early_drop_guards()
 elif "--double-single-outsider-zero-kappa-repeat-fifth" in argv[1:]:
     double_single_zero_kappa_repeat_fifth()
+elif "--double-single-outsider-dead-binary-nonzero-kh-two-dirty" in argv[1:]:
+    double_single_dead_binary_nonzero_kh_two_dirty()
+elif "--double-single-outsider-dead-binary-ap-zero-kh" in argv[1:]:
+    double_single_dead_binary_ap_zero_kh()
 elif "--zero-kappa-ap-binary" in argv[1:]:
     zero_kappa_ap_binary()
 elif "--zero-kappa-ap-nonbinary" in argv[1:]:
@@ -2461,6 +2763,8 @@ elif "--star-mixed-early-outsiders" in argv[1:]:
     star_mixed_early_outsiders()
 elif "--star-two-early-outsiders" in argv[1:]:
     star_two_early_outsiders()
+elif "--double-single-outsider-both-early-star-repeat" in argv[1:]:
+    double_single_both_early_star_repeat()
 elif "--twice-strict-clean-window" in argv[1:]:
     twice_strict_clean_window()
 elif "--double-single-outsider-beta-early-alpha-repeat" in argv[1:]:

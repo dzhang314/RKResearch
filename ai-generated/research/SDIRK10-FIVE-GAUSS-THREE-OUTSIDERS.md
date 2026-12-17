@@ -649,3 +649,288 @@ python -B sdirk10-five-gauss-width15.py --double-single-outsider-zero-kappa-repe
 ```
 
 The first mode checks 48 repeat and 32 fresh reflected tests at split prime 2617, with products 662 and 2368. The second checks 50 quadratic norms at split prime 211, with products by diagonal (188,175,124,192,114), total 118. Both modes use shared scalar coefficient routines; all 35 predecessor modes retain stdout, stderr, and exit status. These are exact arithmetic checks for written case exclusions, not Lean or unrestricted bounds.
+
+## Completing the reduction to a zero-weight late repeat
+
+For the width-fifteen real strict order-ten case with five nonzero Gaussian weight pools and exactly three outside stages at two numerical abscissae, any candidate now has zero first-three parameter \(\kappa\), exactly two outside stages in the first five, and both individual weights at the repeated outside abscissa zero. Indeed, the earlier cases put at least two outside stages in the first five. With \(\kappa\ne0\), exactly two early stages have already been excluded. With three early stages both distinct outside abscissae occur by stage three; the STAR and AP proofs below now exclude this last nonzero-\(\kappa\) placement. The earlier zero-\(\kappa\) proof excludes three early stages and a nonzero-weight repeated pair. Two further binary subcases of the remaining case fail as shown below. The remaining zero-weight outside cases and the unrestricted 15–17 interval are not closed.
+
+### Three early outsiders with both labels in the first three: nonzero-kappa STAR
+
+**Result.** In a real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten with five nonzero Gaussian pools and three physical outsiders on two numerical labels, suppose both outside labels occur in the first three and the third physical outsider occurs by row five. The true STAR branch \(L_{32}=0,\ \kappa\ne0\) is impossible, for a repeat in row four or row five. This is not the AP branch, a new result at \(\kappa=0\), or an unrestricted stage-count exclusion.
+
+Use the old normalized \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ \mu=J-I\) and the actual \(E_j,F_j\) flags. The proved endpoint/census puts \(\gamma\) at a Gaussian clock and both original outsiders at rows 2,3, so the normalized clocks are \(1,y,z\) with \(y+z=4\). All outsiders are early, so the literal last five are Gaussian, and the true distinct centered reverse first-three frame makes \(\gamma\ne1/2\). There are at least nine clean Gauss sites by the genuine terminal paired count and \(qG=KG=0\); the clean-pair grade-five split is available. Put \(k=\kappa\ne0,\ U=(-X^2+4X-2)/2\), \(T=(X-1)(X^2-4X+k+2)\), \(R=X^3-9X^2+18X-6\), \(m=\mu U=-R/6\), and
+\[
+ B=\frac{(k+4)X-(5k+4)}{3k},\qquad \eta=\frac2{3k},\qquad m-BU=\eta T .
+\]
+At either repeated outside label \(a_*\in\{y,z\}\), \(k=4a_*-2-a_*^2\) and \(U(a_*)=k/2\ne0\). All first-three defects are nonzero. The old irreducible cubic \(R\) has no root in the Gaussian splitting field, which has degree a power of two.
+
+#### Local shared predecessor identity
+
+Write \(v=x_4,\ w=x_5,\ c=g_4,\ a=g_5\). Use the old literal primitive errors \(e=Lx^3-x^4/4\) and \(f_{\rm d}=L(Xg)\), their \(g\)-factored first-three quadratic fits \(P_e,P_f\), and \(e_0=-\mu T,\ f_0=\mu(XU+T/2)\). Denote their usual residual coefficients by \(C_e,C_f\). The established exact STAR identities are
+\[
+ f_2 e_0-e_2 f_0=-\beta m,\qquad
+ f_2 C_e-e_2 C_f=\beta B,\qquad
+ e_2=(1-2k)/2,\quad f_2=k/2,\quad \beta(X)=(2+k-3kX)/4.
+\]
+They concern the first three actual taps, not an assumed rank at the fourth. At any actual full fourth pivot \(\Delta=c-U(v)\ne0\), the strict contribution to the \(g-U\) read at fifth is \(\lambda_4\Delta=\Lambda=B(w)a-m(w)\). The literal \(X^3\) interpolation remainder has fourth read \(T(v)\), and the literal \(Xg\) remainder has fourth read \(v\Delta+U_2T(v)\). Therefore, writing \(b=T(v)/\Delta\) (not presupposing \(B(v)/\eta\)), the fifth residuals of the two genuine errors are
+\[
+ A=e_0(w)+a C_e(w)+b\Lambda,\qquad
+ C=f_0(w)+a C_f(w)+(v-b/2)\Lambda .
+\]
+This is paid by invertible actual \(V=(1,x,x^2,g)\) on the first four and the old \(h,d\) targets. In all the cases below \(b=B(v)/\eta\), but **in the repeated fourth case both numerators are zero while \(\Delta\ne0\)**.
+
+#### Repeat the outside clock at fourth
+
+If \(v=y\) or \(z\), then \(c\ne U(v)\) or its true three strict moment targets would copy the older row. Thus \(\Delta\ne0\) and \(V\) is full, and the true scalar fourth comparison \(B(v)c=m(v)=B(v)U(v)\) forces \(B(v)=m(v)=0\). In particular \(R(v)=0\), possible only outside the Gaussian splitting field. Do not use the regular formula \(\Delta=\eta T(v)/B(v)\) here.
+
+At that repeated fourth, the actual two grade-four residual reads are \(\Delta C_e(v),\Delta C_f(v)\), since their earlier rows at the same \(v\) vanish after the \(g\)-fit. If \(c\ne0\), \(F_4=GE_2\) makes their coefficients on \(g(g-U)\) equal to \(C_e(v)/c,C_f(v)/c\). Hence the fifth must satisfy \(C_f(v)A-C_e(v)C=0\). If \(c=0\), both genuine residuals are on the one-dimensional \(F_4=ME_2\) kernel of the actual first-three evaluation. Crossing their fourth and fifth reads gives exactly the same condition, since \(\Delta\ne0\). This has made no division by a clean fourth defect.
+
+The exact STAR formula \(C_f=X+(k+4)/2-D_1/2-P_f\), \(P_f=X+(X-1)/k\), gives \(6k C_f(v)=3k^2+10k+8-2(k+4)v\). From \(B(v)=0\) this is \(3k^2\), so \(C_f(v)=f_2\), and \(C_e(v)=e_2\) follows from the old \(\beta B\) identity and \(f_2\ne0\). The crossed condition now becomes
+\[
+ 0=f_2 A-e_2 C=(\beta(w)-e_2 v)\Lambda
+   =\tfrac{3k}{8}(3v-2w-1)\Lambda ,
+\]
+the last equality using \((k+4)v=5k+4\). Here \(w\) is Gaussian and \(v\) is cubic, so \(3v-2w-1\ne0\). Thus \(\Lambda=0\), giving \(B(w)a=m(w)\ne0\). If \(w=1\), then \(a=U(1)\), and the actual four strict targets would copy row one. Otherwise \(T(w)\ne0\). A clean fourth \(c=0\) would make \(\dim GE_2=3\) from the full \(V\) and the three earlier dirty reads, hence \(g^2=gU(X)\mathbf1\). At the fifth this gives \(a=U(w)\) as \(a\ne0\), contrary to \(m(w)-B(w)U(w)=\eta T(w)\ne0\). Therefore all first-five defects are nonzero. The four different clocks and the unequal actual \(g\)'s at \(v\) give rank five of the first-five \(E_3\) evaluation.
+
+For the true first-five kernel take the two actual first-four nulls \(\Delta T\) and \((X-v)(g-U(X)\mathbf1)\) and cross their actual fifth reads. After a nonzero rescaling its true scalar model is
+\[
+ p=(w-v)(a-U(w))T+T(w)(X-v)U .
+\]
+The kernel column is nonzero, since the actual first-four nulls are independent and the fifth reads detect a line (here \(T(w)\ne0\)). Its model is nonzero too, as seen on the normalized initial clock \(1\), where it reads \(T(w)(1-v)U(1)\ne0\). Because \(\Lambda=0\), \(a-U(w)=\eta T(w)/B(w)\); since \(B(v)=0\), \(B(w)=B_1(w-v)\) with \(B_1=(k+4)/(3k)\ne0\). Thus \(p\) is a unit-scaled version of the common cubic model
+\[
+                     p_*=(k+4)(X-v)U+2T .
+\]
+The proved clean-pair first-\(\mu\) entrance applies: all five are dirty and \(V\) and evaluation rank five are actually paid, so the true kernel is zero at every dirty site and the first later clean Gaussian gives \(\mu p_*(s)=0\). The twenty Gaussian norms in the old cubic \(R(v)=0\) exclude this.
+
+#### Repeat the outside clock at fifth
+
+Now \(v\) is Gaussian whereas \(w=y\) or \(z\). Then \(m(v)\ne0\), and a fourth repeat \(v=1\) would give \(c=U(1)\) by the true fourth comparison and \(B(1)\ne0\), copying row one. Thus \(T(v)\ne0\), \(B(v)\ne0,\ c\ne0,\ \Delta=\eta T(v)/B(v)\ne0\) and \(F_4=GE_2\). Write \(\delta=a-U(w)\). It is nonzero, or the true fifth strict targets would copy the earlier actual row at \(w\). Since \(T(w)=0\), the old exact numerator identities at the first-three labels yield \(A=\delta E,\ C=\delta F\) with
+\[
+ E=C_e(w)+(B(v)/\eta)B(w),\qquad
+ F=C_f(w)+(v-B(v)/(2\eta))B(w).
+\]
+The true \(F_4\) fits give \(cE=a e_2,\ cF=a f_2\), so crossing and the same exact STAR identities produce
+\[
+                   0=f_2E-e_2F=\tfrac{3k}{8}(3v-2w-1)B(w).
+\]
+If \(B(w)=0\), then \(R(w)=0\), and \(C_f(w)=f_2\) by the same local formula above. Thus \(a=c\ne0\). Otherwise the actual \(w=(3v-1)/2\) is fixed over the Gaussian field; a clean fifth would pay the true \(\mu m(w)=0\) by \(N^2(g-U(X)\mathbf1)\) zero through five and \(F_4=GE_2\). The sixteen fixed-clock tests exclude this. In either case rank five is again paid by the four distinct clocks and unequal defects at the literal repeat, and all first five sites are dirty.
+
+Put \(b=B(v)/\eta\). The genuine first-five null
+\[
+             (w-v)T(X)\mathbf1+b(X-wI)(g-U(X)\mathbf1)
+\]
+is zero at all five literal reads, and its scalar model is \(p=(w-v)T-b(X-w)U\). It is nonzero on an older label other than \(w\) because \(b\ne0\) and its earlier defect is nonzero. The same first clean Gaussian payment gives \(\mu p(s)=0\). If \(B(w)=0\), use \(b=B_1(v-w)/\eta\) to see that \(p\) is the *same* cubic model \(p_*\) above with \(w\) in place of \(v\), so the twenty norms already contradict it. Otherwise this is the exact fixed-clock first probe
+\[
+              (w-v)\mu T(s)+b\big(w\mu U(s)-\mu(XU)(s)\big)=0
+\]
+with \(w=(3v-1)/2,\ k=4w-2-w^2\). The eighty fixed Gaussian role tests exclude it. This completes STAR in the stated three-early position without a new clock-root search.
+
+### Three early outsiders with both labels in rows 2,3: nonzero-kappa AP
+
+**Result.** In real strict fifteen-stage SDIRK of ordinary rooted order at least ten with five nonzero Gaussian pools and precisely three physical outsiders on two numerical labels, suppose the two labels occur in rows 2,3 and the remaining physical outsider is in row 4 or 5. The literal AP branch \(L_{32}\ne0,\ \kappa\ne0\) is impossible. The repeated fourth and repeated fifth are handled separately; the repeated fourth never uses an inverse of \(B(v)=0\). Together with the separate STAR and zero-\(\kappa\) transfers this fits the larger placement program, but makes neither a new claim on those branches nor an unrestricted width claim.
+
+Use the ordinary rooted saturated flags \(E_j,F_j\) and the genuine normalized operators \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ M=XL-LX-L^2,\ \mu=J-I\). The Gaussian endpoint and actual terminal Gaussian triple give a noncentral Gaussian diagonal \(\gamma\). The first three original clocks are \(1,1+u,1+2u\), the latter two outsiders. Set
+\[
+ k=\kappa=1+2u-u^2,\ H=-2+u+4u^2-u^3,\ D_3=4u^3-12u^2+3u+2,
+ W=(u-2)(u-1)^2,\ \varepsilon=-u^3W .
+\]
+The true third tap is \(2u(3u-2)/H\), with \(u,k,H\ne0\). The actual three-read quadratic \(U\) has first defects \(1/2,k/2,-kD_3/(2H)\). Continue the actual normal form \(m=\mu U,\ m-BU=\eta T,\ \eta=\varepsilon/(3kH^2)\), and \(T=(X-1)(X-1-u)(X-1-2u)\) from the old AP proof. At any stages the true \(h=Lg=H_1(X)g,d=Lx^2-x^3/3=D_1(X)g\), with \(H_1=1+(X-1)/k,\ D_1=2(X+H_1)/3\). A same-clock stage with the same \(g\) and a full pure three-tap or actual four-tap solve really copies the earlier padded row; contraction violates the unconditional fifteen-stage lower bound. These facts do not require repeats to be excluded beforehand.
+
+All outsiders are physically early. The genuine all-Gaussian terminal five and \(qG=KG=0\) give at least nine clean Gaussian stages. Once the first four are dirty with invertible actual \(V=(1,x,x^2,g)\), and the first-five dirty \(E_3\) evaluation has rank five, the **first-clean Gaussian entrance** applies: \(F_4=GE_2\), the clean-pair split gives \(\dim GE_3=5\), and the actual first-five null \(f\) vanishes at every dirty site. At the first later clean Gaussian \(s\), the actual strict \(Nf\)-read is zero and its genuine scalar model \(p\) pays \(\mu p(s)=0\). No defect or tap at a guessed sixth or seventh label is used. Rank five is paid from the literal prefix below. In the regular model \(E_3=\mathcal P_3(x)+g\mathcal P_1(x)\); with four distinct labels and one unequal-\(g\) repeat, pure cubics and the repeat difference give rank five. With only three labels and two unequal-defect repeats at **different** labels, the two repeat differences detect the two affine coefficients of \(g\mathcal P_1\), again giving rank five.
+
+#### Nonlost case, repeated fourth outside
+
+Assume \(\eta\ne0\). Put \(v=x_4=1+l u,\ l=1\) or \(2\), and \(w=x_5\) Gaussian. With \(c=g_4,\ a=g_5\), \(\Delta=c-U(v)\ne0\); otherwise the actual three strict targets would copy the earlier row at \(v\). The genuine fourth comparison \(B(v)c=m(v)=B(v)U(v)\) forces \(B(v)=m(v)=0\), independently of whether \(c=0\). The full \(V\) is supplied by the actual unequal repeat, not by \(\eta T(v)/B(v)\).
+
+Use polynomial representatives \(U_n=HU,\ m_n=Hm,\ B_n=3H k B\), exactly the old cleared \(u\)-frame. At \(v=1+lu\) the exact polynomial factorizations are
+\[
+ \begin{array}{ll}
+  l=1:&B_n(v)=(u-1)\,[u^5-9u^4+14u^3+16u^2-6u-4],\\
+  l=2:&B_n(v)=-H\,[2u^3-8u^2+u+2].
+ \end{array}
+\]
+Thus the degree-five or degree-three bracket \(Q_l(u)\) is zero at the actual spacing; \(u-1\) is excluded by \(\eta\ne0\). The exact leading guard and the norms of \(H,k,D_3,\varepsilon\) modulo each \(Q_l\) are nonzero. In particular \(g_3\ne0\). The norm computations below mean multiplication determinants in this whole monic-normalized algebra; no root is selected.
+
+Write \(e=Lx^3-x^4/4,\ f_{\rm d}=L(Xg)\), \(P_e,P_f\) the old first-three fits, \(e_0=-\mu T,\ f_0=\mu(XU-U_2T)\), and \(C_e,C_f\) their literal fourth comparison coefficients. Denote \(b_v=T(v)/\Delta\), which is now zero. At the fifth the last strict coefficient obeys \(\lambda_4\Delta=\Lambda=B(w)a-m(w)\). The actual remainders of \(X^3\) and \(Xg\) at fourth are \(T(v)=0\) and \(v\Delta\), respectively. Hence the real residuals at fifth are
+\[
+                   A=e_0(w)+a C_e(w),\qquad
+                   C=f_0(w)+a C_f(w)+v\Lambda .
+\]
+Their earlier repeated fourth residuals are \(\Delta C_e(v),\Delta C_f(v)\), because \(e_0(v)+U(v)C_e(v)=f_0(v)+U(v)C_f(v)=0\) on the literal earlier copy. If \(c\ne0\), true \(F_4=GE_2\) gives coefficients \(C_e(v)/c,C_f(v)/c\) on \(g(g-U)\). If \(c=0\), the two residual columns lie on the one-dimensional first-three \(F_4=ME_2\) kernel by the actual triangular \(M\) block and distinct pure first-three reads. Both cases therefore pay the same crossing
+\[
+                         C_f(v)A-C_e(v)C=0.
+\]
+No inverse of \(c,a,B(v)\) or a stage-error coefficient enters that crossing. In the source it is the affine equation \(P_0+aP_1=0\) cleared by \(H(3kD_3)^2\). Explicitly \(C_{e,n}=3kD_3 C_e,\ C_{f,n}=3HkD_3 C_f\): with \(d_3=3kD_3\), set
+\[
+ \begin{split}
+ A_0&=d_3 e_0(w),\quad A_1=C_{e,n}(w),\\
+ F_0&=d_3\big(H f_0(w)-v m_n(w)\big),\quad
+ F_1=C_{f,n}(w)+vD_3 B_n(w),\\
+ P_i&=C_{f,n}(v)A_i-C_{e,n}(v)F_i,\qquad i=0,1 .
+ \end{split}
+\]
+
+If \(c=0\), \(\dim GE_2=3\) by the three initially dirty distinct reads and the clean fourth of the full actual \(V\), so \(g(g-U(X))=0\) globally. Thus \(a=0\) or \(U(w)\). The latter with \(w=1\) would duplicate row one through \(V\); otherwise test \(H P_0+U_n(w)P_1\), and for \(a=0\) test \(P_0\). All their norms modulo \(Q_l\) are nonzero. If \(c\ne0,a=0\), \(F_4=GE_2\) and the genuine \(N^2(g-U(X)\mathbf1)\), zero through five, give \(\mu m(w)=0\) at fifth. The corresponding \(Q_l\) norm of \(\mu m_n(w)\) is nonzero. The surviving first five are all dirty.
+
+For \(w=1\), the fifth \(a\) differs from \(U(1)\) by the actual duplicate rule; there are two unequal repeats at distinct labels \(v,1\), so rank five holds. If \(w\ne1\), the Gaussian \(w\) cannot be either old outside label, hence four distinct labels and the true unequal repeat give rank five. Cross the fifth reads of the actual first-four nulls \(\Delta T(X)\mathbf1\) and \((X-vI)(g-U(X)\mathbf1)\). Its scalar model, divided by \(\Delta\), is
+\[
+                p=(w-v)(a-U(w))T+T(w)(X-v)U .
+\]
+At \(w=1\) the genuine first-clean Gaussian probe therefore needs \(\mu T(s)=0\), already impossible in the \(Q_l\) norm. In the new-Gaussian fifth case the same \(\mu p(s)=0\), multiplied by \(H\), gives affine \(L_0+aL_1=0\) with
+\[
+ \begin{split}
+ J_s&=(w-v)\mu T(s),\\
+ L_1&=H J_s,\quad
+ L_0=-J_s U_n(w)+T(w)\big(\mu(XU_n)(s)-v\mu U_n(s)\big).
+ \end{split}
+\]
+Cross with \(P_0+aP_1=0\) to require \(P_0L_1-P_1L_0=0\), with no assumed affine slope. All eighty norms in each \(Q_l\) are nonzero. This closes the repeated fourth.
+
+#### Nonlost case, repeated fifth outside
+
+Now \(v=x_4\) is Gaussian and \(w=x_5=1+lu\). The separate **local clean-third and clean-fourth cubic fits** of the old drop packet are applied with this literal \(w\), not with a Gaussian fifth. Here is the scope check. If \(g_3=0\), use \(D_3(u)=0\). A fourth \(v=1\) would copy row one by the old \(B(1)\)-unit at this cubic. For \(v\ne1\) the cubic has the \(g_4\) and \(\Delta\)-units, giving full \(V\) with the third clean. If \(g_4=0\) and now \(g_3\ne0\), use the full cubic \(m_n(v)=0\) in \(u\) with its paid \(\Delta\)-unit. In either case there are three dirty first-four coordinates; their interpolation gives the same real \(g^2=g\widetilde U(X)\mathbf1\) and the old \(F_4\) line \(M(g-\widetilde U)\). At the repeated fifth, a defect equal to the actual older one would duplicate it. For a clean third, the only remaining fifth is \(a=0\) at old dirty \(y\) or \(a=\widetilde U(w)\) at old clean \(z\); for a clean fourth, both older outsider reads are dirty so only \(a=0\) remains. The existing literal fourth/fifth tap solver and actual \(e,f_{\rm d}\) fits apply on these very cubic reads. The source shares the same cubic worker, replacing only the retained fifth targets. Its common-unit-ideal checks lift by nonzero maximal minor, and leave no clean-third or clean-fourth branch (4/32/40 cuts). In particular no \(g_3\) or \(g_4\) division before these checks is used.
+
+If \(v=1\) repeats row one, the nonduplicate \(\Delta\ne0\) forces \(B(1)=m(1)=0\). The exact \(6m_n(1)=(u-2)(4u^2+u-2)\) and \(\eta\ne0\) give the quadratic \(Q_2=4u^2+u-2=0\). The repeated-fourth residual formulas above apply literally at this old fourth, with \(v=1,\ T(w)=0\). Since \(w\) is an actual earlier outside label, \(\delta=a-U(w)\ne0\) by the full \(V\) duplicate rule. The cross, after canceling only this paid \(\delta\), is
+\[
+              C_f(1)C_e(w)-C_e(1)\big(C_f(w)+B(w)\big)=0 .
+\]
+Its two quadratic norms are nonzero. This is a local zero-pivot case, not a regular first-clean probe.
+
+If \(v\ne1\), then \(T(v)\ne0\); now actual \(B(v)c=m(v)\) and \(\eta T(v)\ne0\) do give \(B(v)\ne0,\Delta=\eta T(v)/B(v)\ne0\). Since \(c\ne0\) and all first four are dirty, \(F_4=GE_2\). Put \(b=B(v)/\eta\), \(b'=v+U_2 b\). As in the actual shared repeated-fifth proof, the real residuals of \(e,f_{\rm d}\) are \(\delta E,\delta F\), with
+\[
+ E=C_e(w)+b B(w),\qquad F=C_f(w)+b'B(w).
+\]
+Indeed \(T(w)=0\) and \(m(w)=B(w)U(w)\) at the genuine old label. The true fits give \(cE=a e_2(v),\ cF=a f_2(v)\), so \(P=f_2(v)E-e_2(v)F=0\). If \(a=0\), this gives \(E=0\), and the actual clean fifth strict read of \(N^2(g-U(X)\mathbf1)\) gives \(\mu m(w)=0\). Sixteen \(E\) norms for each old-label choice in the full degree-seven \((\mu m_n)(1+lu)\) algebra exclude it, with that leading coefficient paid at the split place.
+
+For the surviving all-dirty case, \(v\ne1\) is a fourth distinct label and \(w\) repeats an old one with \(\delta\ne0\), so the actual first-five rank is five. Its real null \((w-v)T(X)\mathbf1+b(X-wI)(g-U(X)\mathbf1)\) has true scalar model \(p=(w-v)T-b(X-w)U\), thus the first Gaussian strict probe is
+\[
+       (w-v)\Phi T+b(w\Phi U-\Phi(XU))=0,\qquad\Phi A=(\mu A)(s).
+\]
+No nonzero affine slope has been assumed.
+
+For precision about reduction, scaled \(E,F\) are
+\[
+ E^\#=\varepsilon C_{e,n}(w)+D_3 B_n(v)B_n(w),\qquad
+ F^\#=\varepsilon C_{f,n}(w)+D_3\big(\varepsilon v+U_{n,2}B_n(v)\big)B_n(w).
+\]
+Use the old numerator fits \(e_{2,n}=(3D_3\varepsilon/H)e_2,\ f_{2,n}=3D_3\varepsilon f_2\). The crossed numerator is \(P^\#=f_{2,n}(v)E^\#-e_{2,n}(v)F^\#\). The paid numerator is
+\[
+ J^\#=\varepsilon(w-v)\Phi T + B_n(v)\big(w\Phi U_n-\Phi(XU_n)\big).
+\]
+The exact factors divided from \(P^\#\) are \(\varepsilon k H D_3\) for \(l=1\) and \(\varepsilon k H^2D_3\) for \(l=2\), all genuinely nonzero. Divide \(J^\#\) by \(H\) for \(l=2\) only. The characteristic-zero degree caps on the two quotients are \((10,9)\) or \((7,6)\). The exact degree check is a rational coefficient identity: \(P^\#\) has degree at most three in formal \(v\), and \(J^\#\) is affine in \(v\), linear in the four coefficient reads of \(\Phi\). Four rational \(v\)'s and the four basis coefficient reads for either \(l\) certify exact divisibility and the caps by interpolation, not by residue leading disappearance. The reduced quotients at the one split place have both full degrees in every true role. The corresponding eighty coprimality norms per \(l\) are nonzero. This completes the nonlost AP branches.
+
+#### Lost \(\eta=0\): literal summation repairs
+
+The true coefficient \(\eta\) only allows \(u=1\) or \(2\). At \(u=2\), the old \(\eta=0\) proof's actual constant-prefix \(M\) rows and fifth primitive identities already suffice with one local clarification. While \(g=1/2\) through a trial \(x\)-row, the old true \(M(1,x,x^2)=-(1,x,x^2)\) and the three previous normalized sites \(1,3,5\) give the exact \(M\)-entry comparisons
+\[
+ (x-7)\lambda_3=0,\quad (x-5)\lambda_2-2\lambda_3=0,\quad
+ (x-3)\lambda_1-2(\lambda_2+\lambda_3)=0 .
+\]
+If fourth repeats \(3\) or \(5\), then \(f=g-1/2\) still vanishes there by \(Nf=(X-I)f\) and its first-three null. At \(3\) those equations and the row sum \(x-1\) yield \((2,0,0)\); at \(5\) they yield \((2,2,0)\). They duplicate the older rows. If fifth instead repeats \(3\) or \(5\), the Gaussian fourth is the old first-changing \(v=1,\ c\ne1/2\) (no \(7\) Gaussian role). A constant fifth would have \(N_{54}=0\) by the actual \(Nf\) read; the same three-entry calculation again copies the right older row. Therefore \(f_5\ne0\). When \(c=0\), the old actual \(g(g-1/2)=0\) gives \(a=0\), and its two literal \(e_5\) formulas give the nonzero gap \(-\tfrac14(w-1)(w^3-15w^2+42w-10)\) at \(w=3,5\). When \(c\ne0\), the old actual \(j=g(g-1/2)/c\) and the same \(e_5\) comparison give
+\[
+ (w-1)\left[-(29w-95)f_5/2-(w-7)(w-5)(w-3)/4\right]=0,
+\]
+forcing \(f_5=0\) at \(3,5\) as \(29w-95\ne0\). The constant-row extension uses the literal taps, not a Gaussian-only test at the outside repeat.
+
+At \(u=1\), \(U=X/2,\ B=(X-2)/2\), the actual first three summation rows are \(1,2,3\), and \(Nf=B(X)f\) for \(f=g-x/2\). A Gaussian fourth is impossible by the earlier proof-only Faulhaber gate (true \(f_4=0\) and the literal fourth sum polynomial); a repeated fourth at \(3\) also has \(f_4=0\) and copies row three. Only repeat-fourth \(v=2,\ c\ne1\) remains. Put \(j=-Mf\). It vanishes on the first three, \(j_4=f_4=c-1\ne0\), and \(F_4=\operatorname{span}(g,Xg,X^2g,j)\). At the first three the true \(e/g=X^2+X/2\). At fourth use the actual predecessor identity \(x^3=6x^2-11x+6\) and \(D_1=X+1/3\): the strict pure reads are \(N1=1,\ Nx=c,\ Nx^2=(7c-4)/3\), and \(e_4=3c+2\). Thus the actual global fit is \(e=(X^2+X/2)g-2j\). Likewise \(g f\in F_4\) vanishes on the first three and reads \(c f_4\) at fourth, so \(g f=cj\) globally.
+
+At Gaussian fifth \(w\) the only earlier nonzero \(f\) is at \(2\), and \(N^2 f_5=0\). Hence the true \(j_5=J(w)f_5\), \(J(X)=-(X^2-6X+6)/2\), from \(N f_5=(w-2)f_5/2\) and the literal commutator. The same actual cubic interpolation on its four predecessor labels \(1,2,3,2\) gives \(e_5=-\mu T(w)+(6w-9)a\) with \(T=(X-1)(X-2)(X-3)\). Comparing with the just-paid \(e\)-fit:
+* At \(a=0\), the required \((\mu T)(w)+w J(w)=0\) fails all twenty Gaussian checks.
+* If \(f_5=0\), the constant Faulhaber residual is \(-\tfrac14(w-1)(w-2)(w-3)(w-4)\), so only \(w=1\) survives the outside and exact Gauss ratio guards, and gives a literal duplicate of row one through full \(V\).
+* Consequently \(f_5\ne0\) and \(a\ne0\), so \(c\ne0\) by \(g f=cj\). The coefficient of \(f_5\) in the same \(e_5\) difference after \(a=w/2+f_5\) is \(-\tfrac12(w-2)(4w-15)\). Thus \(4w-15\ne0\) (if zero the Faulhaber residual is nonzero), and
+\[
+                  f_5=-\frac{(w-1)(w-3)(w-4)}{2(4w-15)} .
+\]
+All first-five sites are dirty and full \(V\) is paid by the unequal repeat at \(2\). The four actual clocks \(1,2,3,w\) with that repeat give rank five. Crossing the actual first-four nulls \(T(X)\mathbf1\) and \((X-2I)f\) yields a kernel with model proportional, by \(T(w)/[2(4w-15)]\ne0\), to
+\[
+                     P_w=(4w-15)X(X-2)-(w-4)T .
+\]
+The true first clean Gaussian probe is therefore \(\mu P_w(s)=0\). All eighty tests at the same split \(211\) exclude it. This is the only lost case needing new arithmetic; it makes no singleton assumption about the repeated \(2\)-label.
+
+### Dead doubled outsider in binary zero-kappa AP: zero pooled Kh is impossible
+
+**Result.** Let a real strict fifteen-stage SDIRK tableau have ordinary rooted order at least ten, exactly five nonzero pooled Gaussian abscissae, and exactly three physical outsiders at a double clock \(\alpha\) and singleton \(\beta\). Assume the actual first-three frame is AP with \(\kappa=0\), \(g\) is binary (\(g_i=0\) or \(1/2\)), and the two \(\alpha\) weights are both zero. If the pooled \(Kh\) at the numerical \(\alpha\) is zero, this chart is impossible. Both literal outsider values occur in rows 2,3 and the mate is later than five, using the separate repeated-fourth/fifth exclusion. This does not exclude nonzero pooled \(Kh\), STAR, or unrestricted width fifteen.
+
+Use \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ h=Lg,\ K=qM\), and the true saturated rooted flags \(E_i,F_i\). The established \(2+1\) statements supply \(qG=0,\ KG=0\), Gaussian \(\gamma\), and four terminal active Gaussian rows with distinct nonzero \(K\)'s (all three physical outsiders are dead here). Write \(y,z\) for the two original normalized AP outsiders and \(\xi=\alpha/\gamma\in\{y,z\}\), \(Q=(X-y)(X-z)\), \(U=Q/(4u^2)\) for the true initial quadratic fit. The actual binary AP first-five lemmas give the genuine \(j=-M(g-U(X)\mathbf1)\) and \(F_4=\operatorname{span}(g,h,Xh,j)\) with full first-four \(V\). Physical rows 4,5 have distinct Gaussian clocks \(v,w\), are clean, and have nonzero \(h_4,h_5\); their true \(j/h\) values \(J(v),J(w)\) are those of the old exact AP fit. All these are local literal first-five claims. At each initial outsider \(j=0\) and \(h\ne0\).
+
+#### Ordinary signed pooling pays exactly one dirty row
+
+Pooled \(K=0\) on all seven numerical labels by the actual degree-six cardinals. The singleton has zero \(K\); the two physical \(K\)'s at \(\alpha\) are opposite. The row \(K\operatorname{diag}h\) annihilates \(E_4\) by the true grade-three product. With the prescribed zero \(\alpha\)-pool, its five pure marks therefore kill every Gaussian \(Kh\)-pool. Also \(q\operatorname{diag}h=K\ell(X)\) for an affine \(\ell\), because it annihilates \(E_6\) and \(K,KX\) are independent in that two-dimensional annihilator by distinct true terminal nonzero \(K\)'s. Thus every Gaussian \(qh^2\)-pool vanishes. The first \(qh\) pools vanish by the ordinary marks on the five individually weighted labels (all outsiders are dead).
+
+Two or fewer active sites at a positive Gaussian pool then all have \(h=0\), by the signed first/second moment argument. If \(\ell\ne0\), at least three of the four distinct terminal Gaussian \(K\)-reads would have nonzero \(h\), and their Gaussian labels would cost three active clean sites each. Add a clean pair for the remaining terminal group and a clean site from the fifth positive Gaussian pool, giving at least twelve clean Gauss. This contradicts the dirty first Gaussian \(g_1=1/2\) among only twelve Gaussian physical stages. So \(q\operatorname{diag}h=0\), and every active \(h\) is zero.
+
+Each minimal terminal clean pair then has both \(h=0\), by its active terminal zero-\(h\) read, opposite \(K\)'s and pooled \(Kh=0\). A clean singleton at the other Gaussian label has \(h=0\) by positive mass. Each \(h\)-visible Gaussian label costs an extra clean site above the baseline nine. There are at least two visible labels, exactly \(v,w\) if there are just two extras, by the already paid local fourth/fifth reads. As all dirty sites are at the Gaussian clock 1 and row one is dirty, there are at most eleven clean Gaussian sites, hence exactly two extras and exactly one dirty site. The only visible Gaussian labels are \(v,w\); all three physical outsiders are clean.
+
+The clean restriction of \(F_5\) has dimension at most five (a nonzero dirty-only \(g\) belongs to \(F_5\)). Its actual bank
+\[
+ {\cal B}=\operatorname{span}_{\rm clean}\{h,Xh,X^2h,P_{\rm G}(X)\mathbf1\}
+\]
+has dimension four by the old 50 signed exterior norms, using the original two outside \(h\)-reads and the visible Gaussian \(v,w\). Here \(P_{\rm G}(X)\mathbf1\in F_5\) is the true Gaussian hull, by its five zero pooled pure marks. The extra mate does not invalidate independence on the original witnesses.
+
+#### Terminal non-invariance still holds if fifth-last is the dead mate
+
+In this dead-pair chart \(E_5\) cannot be \(X\)-invariant. If fifth-last is Gaussian, use the old terminal-five gate (it allows a dead fifth). Otherwise fifth-last is the dead \(\alpha\) mate, because the singleton is early. If \(E_5\) were invariant, its annihilator would contain every numerical restriction of \(K\) by polynomial label interpolation. The four disjoint nonzero Gaussian restrictions from the true terminal four already span its dimension four. Thus \(K\) at the dead outsider would be zero. The actual raw fifth comparison with that consecutive active suffix then forces \(\lambda(1)=\lambda(\widehat x)=\lambda(\widehat x^2)=\lambda(\widehat g)=0\) (the Gaussian reverse first-third calibration has \(\widehat\kappa\ne0\)). The genuine reverse \(V\) kills all later taps, so this weight-zero stage would delete, contrary to the unconditional fifteen-stage floor. No reverse ordinary order is assumed.
+
+Whenever the actual clean image of \(F_5\) is shown to be \(X\)-invariant below, it lifts to \(F_5\) itself: for each \(F_5\) column choose a lift of its marked clean image, and their difference is supported at the sole dirty row, hence a multiple of \(g\in F_5\). The true decomposition \(E_5=\mathcal P_4(x)+F_5\) and degree-five hull \(P_{\rm G}\in F_5\) then imply the forbidden invariance of \(E_5\).
+
+#### Equal h across the dead mate
+
+If the two \(\alpha\) reads of \(h\) are equal, \({\cal B}\) is exactly \(h\mathcal P_3(x)\) on clean sites: only the four labels \(y,z,v,w\) support \(h\), and \(P_{\rm G}/h\) fits one scalar at each exterior label (zero on the visible Gaussian labels). Both support and dimension are four, so this bank is \(X\)-invariant. If clean \(j\) is outside it, \({\cal B}+\mathbb R j\) fills the actual clean \(F_5\) by the dimension bound. Since \(Xj\in F_5\), this clean image would be invariant, contradiction. Hence \(j\) is proportional to \(h\) on every such label, and zero elsewhere among clean sites.
+
+If row six is the repeated outside \(\xi\), its \(g,h,j,x\) and therefore all \(E_4\) reads match its earlier actual row (here the earlier and later \(j\)'s both vanish by that proportionality). If row six is Gaussian, use the old literal AP input \(h-R_3(X)\mathbf1-2(h_1-R_3(1))g\), with \(R_3\) interpolating the genuine \(h\)-reads at \(y,z,v,w\). It has zero first-five reads, so its actual sixth strict read is zero. The existing nonzero fifth-to-sixth \(\mu R_3\) units force this clean Gaussian sixth to be \(v\) or \(w\), because \(F_4\) is zero on the other clean Gaussian labels. At its earlier copy the actual strict read and model give the same nonzero error. On that label \(F_4\) scales with \(h\), so the sixth \(h\)-read matches, and \(j\) matches also. In either case the true \(N E_3\) targets agree by the matching \(E_4\), and the actual first-five \(E_3\) evaluation has rank five (pure cubics separate the four clean labels \(y,z,v,w\), and \(g\) selects row one). This gives an actual padded strict duplicate at six.
+
+#### Unequal h across the dead mate
+
+Now the zero \(\alpha\) \(Kh\)-pool and opposite \(\alpha\) \(K\)'s force those \(K\)'s individually zero. The row \(K\operatorname{diag}j\in\operatorname{Ann}(E_3)\) has only Gaussian possibly nonzero pools. The nonterminal Gaussian label has zero \(Kj\)-pool: if it is a singleton its \(K\) is zero; if it is visible and has the one available extra site at that label, its nonzero \(h\) is at a dead site and \(Kh=0\) and pooled \(K=0\) kill both \(K\)'s. Thus the four pure marks kill every pooled \(Kj\). The genuine degree-four \(qj\) also has every Gaussian pool zero by cardinal marks.
+
+At minimum groups, the opposite \(K\)'s (pair) and then positive \(q\)-pool force \(j=0\), or the singleton mass does this directly. At a visible terminal triple with one active site, its active \(j=0\) and a common nonzero \(K\)-row on two dead sites makes \(j\) proportional to \(h\). With two active sites, the sole dead nonzero \(h\) kills its \(K\); the opposite active \(K\)'s and positive \(q\)-pool zero the active \(j\)'s. Three active would not be visible because all active \(h\)'s are zero. A visible nonterminal pair has one active and one dead, and its active \(j=0\) by positive mass. Thus the actual clean Gaussian \(j\) is proportional to \(h\) at \(v,w\) and zero elsewhere.
+
+The chosen clean space \(W=h\mathcal P_3(x)+\mathbb R P_{\rm G}\) now has dimension **five**, since equal \(P_{\rm G}\ne0\) at the two \(\alpha\) sites cannot be represented by their unequal \(h\)'s at one label. It is exactly the space with an \(h\)-line at each of the two visible Gaussian labels, zero at every other Gaussian label, and arbitrary values on the three clean outside sites (ambient dimension five). It is therefore \(X\)-invariant and contains the chosen bank \({\cal B}\) and the actual clean \(j,Xj\). If either \(j\) or \(Xj\) lies outside \({\cal B}\), then the actual clean image of \(F_5\) **equals \(W\)** by dimension, giving the forbidden invariance. No assertion of equality with \(W\) is made in the remaining case.
+
+If both lie in \({\cal B}\), write \(j=hR_2+cP_{\rm G}\) and \(Xj=hS_2+dP_{\rm G}\) on clean sites, with scalar quadratics \(R_2,S_2\). Subtract the two same-clock \(\alpha\) reads using their unequal \(h\); since \(Xj=\xi j\) there this gives \(S_2(\xi)=\xi R_2(\xi)\). The original clean \(\alpha\)-read has \(j=Xj=0\) and \(P_{\rm G}(\xi)\ne0\), hence \(d=\xi c\). Let \(B_{\rm G}\) be the affine interpolation of \(P_{\rm G}/h\) at the original \(y,z\). The zero \(j,Xj\) reads at those two sites imply \(R_2=r Q-c B_{\rm G},\ S_2=s' Q-d B_{\rm G}\). The literal Gaussian fourth/fifth ratios \(J(v),J(w)\) then require
+\[
+ (v-\xi)J(v)=(s'-\xi r)Q(v),\qquad
+ (w-\xi)J(w)=(s'-\xi r)Q(w).
+\]
+Consequently \((v-\xi)J(v)Q(w)-(w-\xi)J(w)Q(v)=0\). The 200 exact quadratic norms for all actual Gaussian roles (including both possible outside \(\xi\)'s) are nonzero, with no inverse of an exterior contrast. This closes the unequal-\(h\) branch.
+
+### Dead binary double-plus-singleton with nonzero pooled Kh: two dirty sites
+
+**Result.** Suppose a real strict fifteen-stage SDIRK tableau has ordinary rooted order at least ten, exactly five nonzero Gaussian pools, and three physical outsiders on a doubled numerical label \(\alpha\) and a singleton \(\beta\). Assume the actual first-three parameter \(\kappa=0\), both individual weights at \(\alpha\) are zero, \(g_i\in\{0,1/2\}\), pooled \(Kh\) at \(\alpha\) is nonzero, and there are two dirty sites. This is impossible in STAR and AP. The one-dirty branch, zero pooled \(Kh\) and the unrestricted interval are not covered by this proof.
+
+Use \(L=A/\gamma,\ N=L-I,\ X=\operatorname{diag}(L\mathbf1),\ Y=\gamma^{-1}I-X,\ M=XL-LX-L^2,\ K=qM,\ g=Lx-x^2/2,\ h=Lg\). The existing \(2+1\) terminal and early-census results give \(qG=KG=0\), Gaussian \(\gamma\), dead exterior sites, the literal \(y,z\) outsiders in rows 2,3, and Gaussian fourth and fifth clocks \(v,w\) (all-three-early zero-\(\kappa\) is separately excluded). The physical mate at \(\alpha\) may still occur anywhere after fifth consistent with the prior terminal results. Write \(\xi=\alpha/\gamma\); the outside numeric labels are \(y,z\). The \(\kappa=0\) true support identity gives \(x_i=1\) at dirty sites. Use the existing literal binary \(F_4=\operatorname{span}(g,h,Xh,j)\) with \(j=N^2g\) in STAR and \(j=-M(g-U(X)\mathbf1)\) in AP. Both actual \(j\)'s vanish on the first three and have \(j_4\ne0\) at the clean fourth, a Gaussian. Both initial outside \(h\)'s are nonzero. The statements in this paragraph about \(F_4\) and rows 1–5 use the original binary local calculations, not their singleton-based signed counts.
+
+#### The five signed pairs give one actual affine ratio
+
+All seven pooled \(K\)'s vanish by the degree-six physical cardinals. In particular \(K_\beta=0\), and the two \(K\)'s at \(\alpha\) are opposite. Define \(\tau_i\) to be the pooled \(Kh\) at each of the five Gaussian normalized labels and at \(\xi\), six labels in all. The genuine grade-three product gives \(\tau\) five zero pure marks, because \(K\) annihilates \(E_7\). Nonzero \(\tau_\xi\) therefore makes every \(\tau_i\ne0\): any missing entry would leave at most five nonzero coordinates in a five-mark Vandermonde. At each Gaussian label this requires at least two clean sites with nonzero \(K\), since \(KG=0\) and the local \(K\)-pool is zero. The two dirty sites are Gaussian and leave exactly ten clean Gaussian sites, so there are five exact clean pairs, each \(h\)-visible. At the two copies of \(\alpha\), both \(K\)'s are nonzero. No sign of an individual output weight is asserted.
+
+Let \(\sigma_i\) be the pooled \(Kj\) at the same six labels. The true grade-four product gives four zero pure marks. The two independent vectors \(\tau\) and \(x\tau\) (where \(x\) denotes the six ordered labels componentwise) form a basis of this six-label four-mark nullspace. Hence there is an affine \(A\) satisfying \(\sigma_i=A(x_i)\tau_i\). Set \(J=j-A(X)h\in F_4\). Its Gaussian \(q\)-pools vanish by the genuine grade-four product and the degree-four cardinals on **nonzero-weight labels**, since these are exactly the five Gaussians; the dirty sites have weight zero. Its \(K\)-pools vanish at every label by definition of \(A\). The two rows given by \(q,K\) on each Gaussian clean pair are independent: \(q\)'s sum is its positive pool, while the \(K\)'s are nonzero opposites. Thus \(J=0\) individually on all ten clean Gaussian rows. The two \(J\)-reads at \(\alpha\) agree because its two \(K\)'s are nonzero opposites. These are actual pair equations, including a possibly zero individual Gaussian weight.
+
+#### The two dirty rows force the exterior scalar comparison
+
+Write \(P_{\rm G}(X)=P(\gamma X)\) for the Gaussian hull. It is a true \(F_5\) column, by the five pure marks of the degree-five zero nodal polynomial. The clean bank \(h\mathcal P_2\) has dimension three by the five visible Gaussian labels and intersects the profiles supported on outsiders trivially. The three genuine \(F_5\) columns \(P_{\rm G},J,XJ\) are clean-exterior-only and constant on the doubled fibre. They span both clean exterior directions: \(J\) is nonzero on at least one of \(y,z\), since \(J(y)=J(z)=0\) at their original reads would give \(A(y)=A(z)=0\), and \(A=0\) contradicts \(j_4=A(v)h_4\ne0\). If \(J\) is not proportional to \(P_{\rm G}\) then they already give both directions. Otherwise \(J\) is a nonzero multiple and \(XJ\) separates the two distinct exterior labels. Thus the clean image of the six-dimensional \(F_5\) has rank five; its kernel is exactly \(\mathbb Rg\). In particular \(GE_3\subset F_5\) is dirty-supported and has rank one. Since \(gh\in GE_3\), the two dirty \(h\)'s agree and are \(1/2\).
+
+The two dirty \(j\)-reads must differ. The old paid separator is the six-row basis \((q\mathcal P_3(Y)+\operatorname{span}(K,KY))M\) of \(\operatorname{Ann}(E_4)\): the four pure preimages are independent modulo \(\operatorname{Ann}(E_6)\) by the Gaussian scalar Gram; the last two are independent by the nonzero distinct \(K\)-labels; \(M\) is invertible and the six inclusions are precisely the true degree-at-most-nine word pairings. Every preimage is zero on both dirty sites by \(qG=KG=0\). No nonzero annihilator can be supported on the dirty sites: multiplying that row by the lower-triangular \(M^{-1}\) at its last nonzero index gives a nonzero preimage entry there. Thus \(E_4\) distinguishes the two sites; its pure reads and \(g,h,Xh\) agree, leaving different \(j\). This uses the genuine \(F_4\), not a comparison between numerical labels with no tap identity.
+
+Choose affine \(r\) and scalar \(c\), not both zero, with \(rJ+cP_{\rm G}=0\) on \(y,z\). This vanishes on every clean row, including both \(\alpha\) copies, and belongs to \(F_5\). It is a multiple of \(g\). Subtract its two actual dirty reads: \(g,h,x\) agree and \(j\) differs, so \(r(1)=0\). Moreover \(r\ne0\) since \(P_{\rm G}\) is nonzero on the outsiders. Thus \(r\) is a nonzero multiple of \(X-1\); from \(J(y)=-A(y)h_y,\ J(z)=-A(z)h_z\) at the original outside reads,
+\[
+           P_{\rm G}(y) A(z) h_z(z-1)-P_{\rm G}(z) A(y)h_y(y-1)=0 .
+\]
+This cross uses no inverse of \(J\), even when one exterior read is zero.
+
+#### Literal fifth fit and exact guards
+
+AP has distinct clean Gaussian \(v,w\), both \(h\)'s nonzero, by the old literal binary fifth solve; use exactly its shared fifth \(j_5,h_5\) formula. STAR fifth is clean: if dirty, its \(x,g,h,d\) would match row one by the newly proved equality of the dirty \(h\)'s, and the actual \(V\) four-tap solve would copy a padded strict row. At Gaussian \(v\ne w\) the old true phase \(N_{54}(3v-2w-1)=0\) has nonzero second factor, including \(v=1\); the receipt also checks it. Therefore \(N_{54}=0\) and \(h_4,h_5=3m(v)/4,3m(w)/4\), \(j_4,j_5=-U(v)/2,-U(w)/2\) with the actual STAR \(U=(-X^2+4X-2)/2,\ m=\mu U\). For \(v=w\ne1\) the phase still earns \(N_{54}=0\), yielding a padded strict duplicate. For \(v=w=1\) the actual \(h,j\) rows have determinant \(5N_{54}/32\). If the tap is zero the rows are a duplicate; otherwise the determinant contradicts the Gaussian pair identity \(j=A(1)h\) on both sites. Thus \(v,w\) are distinct and the true affine polynomial \(A\) is the interpolation of \(j_4/h_4,j_5/h_5\) at \(v,w\). No presumed relation on other Gaussian reads is used to determine these two physical ratios.
+
+At the split simple Gaussian place 211 both real conjugate AP or STAR orientations are represented by the existing unramified quadratic algebra \(s^2=2\). The actual roles use all five nonzero Gaussian diagonals and their ordered distinct \(v,w\), including \(1\). The monic Gaussian polynomial after unit-leading normalization has five distinct reductions, so each actual triple of Gauss roles reduces to a tested triple at one common place. The nonzero \(U\), fourth/fifth fit denominators and \(h\), clock differences, and STAR phase are units wherever inverted; the code checks inverses in that quadratic algebra, plus the explicit nonzero hull and phase. The displayed exterior scalar has 100 AP and 100 STAR nonzero multiplication norms. Thus it cannot vanish at an actual role without any integrality premise on an unknown stage weight, tap, or \(h\)-pool.
+
+### Exact reproduction
+
+```sh
+python -B sdirk10-five-gauss-width15.py --double-single-outsider-both-early-star-repeat
+python -B sdirk10-five-gauss-width15.py --double-single-outsider-both-early-ap-repeat
+python -B sdirk10-five-gauss-width15.py --double-single-outsider-dead-binary-ap-zero-kh
+python -B sdirk10-five-gauss-width15.py --double-single-outsider-dead-binary-nonzero-kh-two-dirty
+```
+
+The nonzero-\(\kappa\) tests separate the two possible repeat positions and retain the actual local rank-drop branches. The dead-pair modes use the same AP coefficient provider. The first dead-pair mode checks 200 norms at split prime 211 with products 99/124/178/142/125. The second checks 100 AP and 100 STAR norms at the same prime, with products 38/107/105/27/36 and 103/154/96/201/113. All 37 earlier modes preserve stdout, stderr, and exit status; the three initially integrated new modes also preserve their outputs when the fourth is added. These are exact arithmetic tests supporting written proofs, not Lean certificates.

@@ -1488,3 +1488,61 @@ In the seeded case \(\ell(a),f(a)\ne0\) by \(D(a)\ne0\), so the second compariso
  G=\frac{\ell\Phi+Q_3 f}{P_R}.
 \]
 This is a polynomial of degree at most four by the four genuine fits, and can be reduced modulo the actual complementary moving cubic \(P_\sigma/P_R\). The first mismatch already puts \(a\) on the affine quotient \(B_2/(X-y)\); thus only a degree-at-most-two versus affine comparison remains in the seeded role once the old profile is known. If the fresh role is seedless, the tracked single-clock localization of \(d^{\odot2}\) and \(d\odot Z\) leaves \(a=t\): when \(t\ne u\) all dirty carried \(u\)-copies have zero \(z\), and no other clock can have a passive seed zero. This is the same forward-axis concentration as the existing proof, not a new product after similarity. No unit of the moving parameter algebra or further exclusion is asserted.
+
+
+## No seedless forward row eight over the reverse degree-75 Xi base
+
+**Scope and result.** Real ordinary order-fourteen, width-twenty DIRK in the unpinned one-exterior, twelve-dead chart. Use the earned forward nonalias slot-five fit, with the **entire first seven actually matched**, and the actual reverse one-block cubic with true fifth rank three. The first forward mismatch, physical eight, cannot have a **zero carried seed**. Its nonzero actual carried fourth read is assumed only as earned by the existing row-eight theorem. Seeded row eight, the physical-seven first mismatch, and other reverse ranks are not excluded here. No new numerical tableau or unrestricted stage count is claimed.
+
+The existing conditional reverse typed test puts the genuine reverse ordered third-passive role on \(\Xi^-=0\). Use its normalized degree-75 polynomial \(n_-\) and exact finite-free base over \(\mathbb Z_{(1013)}\), with its unit leading coefficient, endpoint clock values, and moving discriminant. The genuine moving clock algebra is the monic degree-seven algebra for the proper reflected labels \(Y\); the actual forward clock of interest is \(a=1-Y\), not a fixed specialization. The latest extra reverse physical-fourteen probe is not needed in this proof.
+
+### The actual corner and the scalar contact parametrization
+
+The tracked [forward row-eight theorem](DIRK14-ONE-EXTERIOR.md#the-actual-eighth-row-is-the-first-nonalias-mismatch-when-all-first-seven-match) gives a proper dead mismatch at physical eight, actual diagonal zero, and nonzero fourth \(z_8\). It also earns a nonzero genuine seventh leaking commutator that clears the entire cut through eight. Thus \(F_7^+\) restricts to that cut with rank exactly six: the six dead seventh directions already inject on first seven, but the additional genuine seventh has the stated zero cut. There is an annihilator supported through physical eight with a nonzero read at eight. Carry it back to original coordinates by the transpose dual of the original-to-carried coordinate change; support and the nonzero corner are preserved by triangularity. Using \((F_7^+)^\perp=E_6^-\oplus\mathbb R e_1\), subtract its remote literal-axis part. The result \(\lambda\in E_6^-\) is an actual unnormalized left word ending at eight and has the same nonzero corner. The actual original right fourth \(h\) starts at eight. This pays a proper anchored \((4,6)\) contact with precisely three available advances, since \(4+6+3=13\).
+
+Write \(p\) for the right model, \(J\) for integration from zero, and
+\(m_i=\int_0^1 X^iH(1-X)\,dX\) for the left-model moments. The [finite contact bank](DIRK-MATCHED-FINITE-BANK.md#a-reusable-finite-bank) forces all four coefficients of the anchored quartic \(p\) nonzero. Its two-step descendant dimension is exactly five: the two independent opposite first advances annihilate it, the ambient weighted Gram against anchored sextics has zero kernel, and the primitive Vandermonde earns dimension at least five. The [contact recurrence](DIRK-MATCHED-FINITE-BANK.md#a-recurrence-whenever-the-two-step-span-has-dimension-five), at actual forward clock \(a\), therefore gives, after \(p_1=1\),
+\[
+(p_1,p_2,p_3,p_4)=
+\left(1,-\frac{3(t+1)}{2a},\frac{(t+1)(t+2)}{2a^2},-\frac{(t+1)(t+2)(t+3)}{24a^3}\right).
+\]
+In particular \(a(t+1)(t+2)(t+3)\ne0\). With \(u=p_2,\ \rho=p_3/u^2\), scale \(m_4=-4/35\) using the nonzero top-shift Vandermonde kernel. The true scalar rows give
+\[
+(m_2,m_3,m_4,m_5,m_6,m_7)=
+\left(-\frac{2(3\rho-1)(9\rho-4)}{315}u^2,-\frac{9\rho-4}{105}u,-\frac4{35},
+\frac6{7u},-\frac{12}{7\rho u^2},\frac{18}{\rho(9\rho-1)u^3}\right).
+\]
+Indeed the shift-three primitive rows give \((p_i m_{i+3})_{i=1}^4=(-4/35,6/7,-12/7,1)\); shifts two and one then give \(m_3,m_2\). These are the single-contact formulas in [the quartic bank](DIRK14-TEN-CLOCK-BB.md#3-the-placements-and-the-two-pair-arithmetic), not any of that article's paired chronology. For \(m_0,m_1\), interpolate \(\prod_{j=1}^7(n+j)m_n\) on \(n=2,\ldots,7\): this moment numerator has degree at most five because \(H\) is an anchored sextic. The denominators in this computation are paid.
+
+### The seedless corner dictates a quartic factor
+
+Put \(\Lambda(X^i)=m_i\). The four actual old passive clocks \(R=\{v,w,x,y\}\) all match. The true affine primitive multiplier \(\ell\) gives
+\[
+                 Jp-\ell p=\kappa X P_R,\qquad \kappa\ne0.
+\]
+The nonzero multiple is the old fitted-word fact: otherwise \(Jp=\ell p\) would force the excised monomial, contradictory to the existing nonzero quadratic selector. In carried coordinates the two axes have zero \(\lambda\)-reads by the \(K\)-annihilator, and the zero seed at the mismatch contributes no scalar moment. The exterior scalar pool of \(\lambda\) is also zero: its scalar model is output-weighted, and its pure sixth part has zero exterior total by the exact reconstruction. Thus the actual scalar moments through seven are supported at \(R\). In particular \(\Lambda((X-a)P_R)=0\). The marked and unmarked single advances at the actual contact give \(\Lambda(Jp)=\Lambda((X-a)p)=0\). Substituting the displayed identity gives
+\[
+ aL_2+\ell(0)L_1=0,\qquad L_1=\Lambda((X-a)p/X),\quad L_2=\Lambda(Jp/X).
+\]
+The literal row-eight primitive read is zero by triangularity and the actual zero diagonal. Since the carried seed is zero and \(z_8\ne0\), it gives the true \(\ell(a)=0\).
+
+Set \(U=1400 a^3(t+1)(t+2)(t+3)L_1\) and \(V=1400 a^3(t+1)(t+2)(t+3)L_2\). These are the two explicit polynomials evaluated by the holder. Their \(t\)-degrees are seven and six; the exact resultant in \(t\) has degree 42 in \(a\), with an origin factor \(a^{19}\) and primitive residual degree 23. Its residual is a multiplication unit at \(a=1-Y\) on the complete degree-75 moving algebra by its checked residue. Hence \(L_1\ne0\): otherwise the actual relation would force \(L_2=0\) as well. Now \(\ell=(L_2/L_1)(X-a)\), so the predicted quartic
+\[
+             Q(X)=a^3[\,U\,Jp/X-V(X-a)p/X\,]
+\]
+is a genuine nonzero scalar multiple of \(P_R\). It must divide the actual monic complementary sextic \(C(X)=\widehat P_\sigma(X)/(X-a)\), with \(\widehat P_\sigma\) the monic forward moving polynomial. No ordering of the four old clocks is guessed.
+
+### The degree-27 exact lift
+
+The holder uses three pseudo-division steps of the monic sextic by the degree-four \(Q\). Write \(q_i=[X^i]Q,\ C_i=[X^i]C\), putting \(q_i=0\) for negative \(i\). The four resulting coefficients are
+\[
+ R_i=C_iq_4^3-q_4^2q_{i-2}-q_4(C_5q_4-q_3)q_{i-1}
+ -(C_4q_4^2-q_4q_2-C_5q_4q_3+q_3^2)q_i,\quad 0\le i\le3 .
+\]
+Actual divisibility forces every \(R_i=0\). These coefficients have the **exact universal factor** \((t+1)^2(t+2)\): \(q_2,q_3,q_4\) are divisible by \(t+1\), and \(q_3,q_4\) by \(t+2\), as seen directly from the paid contact coefficients. These are actual nonzero factors, so their removal is valid on an actual tableau. The degrees \(\deg_t q_i\le i+6\) and \([t^{10}]q_4=-1/24\) give \(\deg_t R_0=30\) with leader \(C_0(-1/24)^3\), a unit because the actual monic moving polynomial and \(a\) have nonzero origin evaluation there. Hence \(R_0/[(t+1)^2(t+2)]\), made monic, gives an actual finite-free degree-27 algebra over the degree-\(75\cdot7=525\) base and moving-clock algebra. This degree is earned before reduction, not inferred from residual factor degrees.
+
+At \(1013\) the degree-75 parameter norm has residue factor degrees \([5,8,8,18,36]\). Using all linear and quadratic moving factors, the remaining factor of degree 3 or 4, when nonconstant, is irreducible because no smaller factors remain. The holder checks the entire monic product in each field; the twenty-four fibres have total dimension 525. It verifies the exact origin-residual resultant unit and that the four divided remainders have gcd one on **each** moving fibre. Thus their ideal is the unit ideal in the residue of the finite-free rank-\(525\cdot27=14175\) algebra. It is already the unit ideal before reduction: its quotient is a finite module over \(\mathbb Z_{(1013)}\) and has zero reduction, so Nakayama applies. An actual parameter/clock/profile would give an evaluation of this quotient into a characteristic-zero field, impossible. There is no selection of an actual tableau's rationals modulo \(1013\), assumed match of characteristic-zero factors, discovered-factor saturation, or ordered old-clock sweep.
+
+The replay is `DIRK14-REVERSE-XI-SEEDLESS-FORWARD-ROW8-REPLAY.py` supplied beside this note. Run it from the repository root with sole argument `ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py` (`85cdf916e0d130e1350ba80f910f553c10897539e80997f29acae269d04f45cd`). It executes the exact supplier in a non-main namespace, changes no existing runner or historical stdout, and checks the actual denominator, paid factor, monic lift dimensions and residual gcds.
+
+From the repository root, run `python -B ai-generated/research/dirk14-reverse-xi-seedless-forward-row8-replay.py ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py`. The independent exact replay checked all 24 moving-clock factors, with residual gcd 1 after the paid factor removal in every case (combined quotient rank 14,175).

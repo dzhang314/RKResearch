@@ -7537,3 +7537,102 @@ Indeed the right side is \(L^2 h_8(v_8-v_9)^2\). Thus \(U\) is determined by the
 Here \(MU-L=h_8 U\ne0\), and the final denominator is the already paid nonzero literal \(\phi_8\). A literal2 at the same numerical clock stays \(h\)-quiet and contributes to none of these pools.
 
 The only second moment used is the existing \(hv^2\) pool; its earlier payment uses \(vP_3\subset E_6\) and \(\sigma=hv\). The on-fibre matrix uses the true localized fifth's \(h,\sigma\)-neutrality, and all new read equations are for \(A\phi\in E_5\). There is no extra rooted grade, unknown scalar-tap division, or claim that the three whole pools are themselves fixed from clock labels. No new checker.
+
+## Proper raw 8/9 overlap: a calibrated ordinary measurement of the retap
+
+**Exact scope.** Keep the published real strict width-19 ordinary ERK12 aligned proper nonlocal/no-local-\(L_6\), invariant core \(U_{\rm core}=F_2=\mathbb R d_0\), wholly raw \(F_5\), full raw \(F_6\), original active raw15/living16, and \(\sigma=h\odot v,\ v=Ad_0\). Both numerical measures are nonzero. First proper living is actual13 in the usual distinct-raw11/12 cut. There are three exterior raw doubles, precisely one on the preterminal grid, at a proper forward label \(j\), with actual exterior raws 8 and 9 there. Raw7 does not repeat raw6. The published proper-overlap proof supplies the genuine fourth \(\phi\), \(p'(0)\ne0\) for the supported fifth \(f\), and \(U=(A\phi)_9=A_{9,8}\phi_8\ne0\). This proof recovers the cut variables from the remaining actual clock data and gives one independent ordinary scalar condition on those clocks. It does **not** determine the early clocks, assert an additional exclusion, or require an exact checker.
+
+Let \(q=C_3,\ b=2q,\ x=C_6,\ y=C_7,\ s=C_{10},\ t=A_{9,8}\). Thus \(q,b,x,y,j\) are distinct nonzero clocks from the tracked proper-retap proof. The genuine \(\phi\) clears through7 and its scalar model is \(F(X)=X^2(X-b)^2\), so \((A\phi)_8=0\). The 4/5 pair at \(b\) has equal \(w=W(b)\ne0\) and unequal \(v\)-reads; the 8/9 pair has \(\det((v_8,w_8),(v_9,w_9))\ne0\). The actual raw10 clock is off-grid, so \(s\ne j\).
+
+### The actual sixth defect
+
+Restriction of \(F_6=\mathbb R d_0+vP_3+wP_1\) through9 is injective here. For \(d_0\xi+vR_3(C)+wL_1(C)\) vanishing there, the real 4/5 pair gives \(R_3(b)=L_1(b)=0\). The real 8/9 pair gives \(R_3(j)=L_1(j)=0\) by its head determinant. Thus \(L_1=0\); the actual nonzero reads at \(q,x,y\) and the fourth root \(b\) kill \(R_3\). Literal2 kills the remaining \(d_0\)-coefficient. No claim of detection already through8.
+
+Put \(D_+=AC-CA+A^2=-D\) for the manuscript's reflected \(D=AY-YA-A^2\). This carries a true fourth to \(F_6\): its scalar model is \(J_{\rm fwd}(XF)-XJ_{\rm fwd}F+J_{\rm fwd}^2F=0\). By strictness, \(D_+\phi\) clears through8. At 9 the direct difference vanishes because \(C_8=C_9\), and the two-step read is zero because \((A\phi)_8=0\). Sixth detection gives \(D_+\phi=0\) throughout, in particular the real equation
+\[
+ (j-s)(A_{10,8}\phi_8+A_{10,9}\phi_9)+A_{10,9}U=0. \tag{1}
+\]
+The second term is the actual two-step contribution; it is not set to zero.
+
+### A nonzero ordinary read pays the coefficient
+
+Write \(K=VA^2\) for the already calibrated row, supported through10 in the usual cut, hence \(KA\) is supported through9. The true cost-ten ordinary read is
+\[
+ I:=KA\phi=K(A\phi)=\beta\,M(Y)(A\phi)
+   =\int_0^1 Y\,M(Y)\,J_{\rm fwd}F(1-Y)\,dY>0 .
+\]
+The equality uses \(K-\beta M\in\operatorname{Ann} E_6\), \(A\phi\in E_5\), and the ordinary rooted pairing of cost \(1+4+5=10\). Here \(M(Y)=Y^2(6Y^2-15aY+10a^2)/120\), \(a=Y_{15}\ne0\); the displayed quadratic has negative discriminant \(-15a^2\) and positive leader. Also \(J_{\rm fwd}F(1-Y)>0\) for \(0<Y<1\). Thus the sign uses no positivity of the physical \(h\)-weights.
+
+By literal strict support,
+\[
+ (KA)_8=K_9t+K_{10}A_{10,8},\qquad (KA)_9=K_{10}A_{10,9},\qquad
+ I=(KA)_8\phi_8+(KA)_9\phi_9 .
+\]
+Multiply (1) by \(K_{10}\) and substitute these three equations. This gives
+\[
+ (j-s) I=\bigl[(j-s)K_9-(KA)_9\bigr]U,
+ \qquad
+ A_{9,8}=\frac{(j-s)I}{\phi_8\bigl[(j-s)K_9-(KA)_9\bigr]} . \tag{2}
+\]
+There is no division by \(K_{10}\); the bracket is nonzero because \(s\ne j\) and \(I>0\).
+
+### The pooled numerator is calibrated by the early singleton cubic
+
+Retain forward \(q=C_3,\ b=2q,\ x=C_6,\ y=C_7,\ j=C_8=C_9\), and \(\rho=C_2/(4q)\ne0\). Normalize \(z=v/\rho\); the three true \(z\)-reads at \(q,x,y\) equal \(X^2(X-b)\). Use reflected \(Y=1-C\) for the pooled hull, with \(r=1-j\). Let \(P_R\) be the eight-raw-label hull, \(G\) the nonzero constant \(\sigma\)-numerator, \(L_h\) the numerical \(h\)-numerator on the union hull, and \(P_m\) the missing preterminal hull. If \(k\) is the number of all preterminal labels also occurring on exterior raws, the actual inlet label \(a=Y_{15}\) is distinct from \(r\) and belongs to those overlaps. The degree bound \(\deg L_h\le3-k\) and \(L_h\ne0\) give \(k=2\) or \(3\). Set
+\[
+ \Lambda(Y)=\rho L_h(Y)/G .
+\]
+At every foreign singleton the actual normalized head is \(z_i=P_m(Y_i)/\Lambda(Y_i)\), because \(h_i\ne0\) and the pool there is its own literal raw read.
+
+There is no additional placement search in calibrating \(\Lambda\). The already completed early pairs are 4/5 at \(b\) and 8/9 at \(j\), and raw15 at \(a\) is an exterior singleton (another double there would be a second on-grid double). The remaining exterior slots are the early triple 3,6,7 at distinct \(q,x,y\), and the late triple 10,11,12 at distinct off-grid clocks. Thus the third double splits the triples. Exactly two of \(q,x,y\) are exterior singletons in either case: no distinct labels within either triple can form the remaining double, and none of these six slots can be a third occurrence of \(b,j\) or a second occurrence of the single raw at \(a\). For \(k=2\) both early singletons are foreign, since \(a,r\) already exhaust the overlap. For \(k=3\) at most one early singleton can be on-grid in addition to \(a,r\), and at least one is foreign. An actual early foreign singleton \(X\) gives
+\[
+                 \Lambda(1-X)=P_m(1-X)/[X^2(X-b)].
+\]
+These are two distinct samples if \(\deg\Lambda\le1\) (\(k=2\)) and at least one if it is constant (\(k=3\)); all denominators are nonzero. This recovers the whole \(\Lambda\), given the actual clocks and their overlap labels, without assigning or solving any new clock. Also at least one of actual11/12 is a foreign singleton. Its genuine \(K_i=0\) gives \(s_* v_i=N(Y_i)\), where \(N=-R_{\rm ad}\) is the established \(K\)-cofactor. Hence the relative accessory normalization is
+\[
+            \lambda:=s_*\rho=N(Y_i)\Lambda(Y_i)/P_m(Y_i).
+\]
+In particular no division by the raw10 affine coefficient \(Q(Y_{10})\) is needed.
+
+### The actual earlier read and the three local pools
+
+Write the two true fifths \(f=p+zR_f+\eta_f w\) and \(A\phi=J_F+zR_A+\eta_A w\) off literal2. Here \(f\) clears through10 and \(p\) is the normalized scalar from the fixed first13 pair; \(J_F=J_{\rm fwd}(X^2(X-b)^2)\). For each fifth its actual earlier 4/5 zeros give its constant \(w\)-coefficient \(-p(b)/W(b)\) or \(-J_F(b)/W(b)\), and \(R(b)=0\); the true \(q,x\) fits determine the quadratic. If \(\eta_f=0\), the actual two j-zeros and unequal \(z\)-reads give \(p(j)=R_f(j)=0\). Then \(R_f=c(X-b)(X-j)\). The polynomial \(p+c X^2(X-b)^2(X-j)\) has degree at most five and vanishes at the six distinct actual labels \(0,q,b,x,y,j\), contradicting \(p'(0)\ne0\). Thus \(\eta_f\ne0\); also \(p(j)\ne0\) by the real \(z,w\) determinant on the pair.
+
+On the two actual raws \(A\phi=\nu+\mu z\), where \(\nu=J_F(j)-\eta_Ap(j)/\eta_f\) and \(\mu=R_A(j)-\eta_AR_f(j)/\eta_f\), by their genuine \(f=0\) reads. As \(A\phi\) reads \(0,U\ne0\) there, \(\mu\ne0\), \(z_8=-\nu/\mu\), \(U=\mu(z_9-z_8)\). This is a literal earlier head measurement, including \(z_8=0\) if that occurs.
+
+At the same fibre let \(H,\bar\Sigma,\bar\Theta\) pool \(h,hz,hz^2\), and let \(h_\ell\) be its living \(h\)-read. The latter is fixed by the actual living \(K_\ell=0\) at \(r\), with \(v_\ell=0\), the calibrated cofactor \(R_{\rm ad}(r)\) and the usual ordinary weight at that proper node. Put
+\[
+ \alpha=W(j)+p(j)/\eta_f,\quad \delta=R_f(j)/\eta_f,\quad T=P_m(r)\ne0 .
+\]
+The localizer \(g=W-w\) reads \(\alpha+\delta z_i\) on the two raws and \(W(j)\) on the living site. Its actual \(h,\sigma\) neutralities give
+\[
+ \alpha H+\delta\bar\Sigma=(\alpha-W(j))h_\ell,\qquad
+ \alpha\bar\Sigma+\delta\bar\Theta=0,\qquad
+ T H=\Lambda(r)\bar\Sigma .
+\]
+The last identity is the genuine two pooled numerators, not a replacement of either raw by a mean. Here \(\bar\Sigma\ne0\) by \(G\ne0\) and the simple raw hull, and the first right side is nonzero. Therefore \(\delta\ne0\) and \(D_0=\alpha\Lambda(r)+\delta T\ne0\). Explicitly,
+\[
+ \bar\Sigma=(\alpha-W(j))h_\ell T/D_0,\quad H=\Lambda(r)\bar\Sigma/T,\quad
+ \bar\Theta=-\alpha\bar\Sigma/\delta .
+\]
+Consequently with \(M_0=H-h_\ell\) the literal late normalized head and retap are
+\[
+ z_9=\frac{\bar\Theta-z_8\bar\Sigma}{\bar\Sigma-z_8M_0},
+ \qquad
+ A_{9,8}=\frac{\mu(z_9-z_8)}{\phi_8}.
+\]
+The first denominator is exactly \(h_9(z_9-z_8)\ne0\), the second the already paid literal nonzero. No individual \(z_i\), or \(H\), has to be nonzero.
+
+### The calibrated scalar compatibility
+
+Use the same established row models \(K=\beta M+hR_{\rm ad}+s_*\sigma\) with \(R_{\rm ad}=-N\), and \(KA=\beta\mathcal I M+hL_4+s_*Q\sigma\). Put \(d=j-s\), \(P=J_F(j)+\eta_AW(j)\), and keep \(I>0\) from the true cost-ten read above. The two old whole-moment marks, in the present normalization, are
+\[
+ L=HP+\bar\Sigma R_A(j)-h_\ell J_F(j)=h_9U,\qquad
+ \bar V=\bar\Sigma P+\bar\Theta R_A(j)=h_9 z_9U .
+\]
+Actual raw9 has \(\beta_9=0\), so the independent ordinary equation (2) is
+\[
+ dI=\bigl[dR_{\rm ad}(r)-L_4(r)\bigr]L
+           +\lambda\,[d-Q(r)]\,\bar V .
+\]
+Everything on the right is now recovered by the preceding calibrations given the remaining actual clock data, including the overlap labels and the split mate. There is no free retap, signed pool or accessory scale in this necessary scalar equation. Its derivation introduces no third whole moment or new candidate inventory.

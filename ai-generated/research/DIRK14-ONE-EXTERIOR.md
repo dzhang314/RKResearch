@@ -1433,3 +1433,58 @@ On every actual passive row the true \(Nq\)-read is \(g S-(M-a\ell)z\). Both \(D
 At the matched \(k\) above, \(z_k=g_k p(c_k)\), so \(r_k=g_k D(c_k)\ne0\). This shows \(g_k\ne0\), \(c_k\notin\{0\}\cup R\); then \(Nq_k=0\) forces \(T(c_k)=0\). On the other hand at the **first actual nonzero** \(r_i\) before \(j\), \(\mathcal Lr_i=-N_{ii}^2r_i=0\) and \(Nr=(C-a)r\) force \(c_i=a\). This row need not be matched. Its true \(r_i=-\ell(a)z_i\ne0\) since \(f(a)=0\), so \(z_i\ne0\) and \(\ell(a)\ne0\). In particular \(a\notin R\), by the actual earlier fits and \(p(a)\ne0\). Its zero \(Nq_i\)-read and \(S(a)=0\) give \((M-a\ell)(a)=0\), hence \(T(a)=0\). Thus the nonzero affine-or-constant quotient has two distinct roots \(a,c_k\), contradiction.
 
 This subsumes the matched-interposer relay exclusion and the later rank-three-only refinement, without needing either original rooted rank bands or an exterior census. The clean-seven and quadratic selector remain independent prerequisites and retain their broader scopes.
+
+
+## The actual eighth row is the first nonalias mismatch when all first seven match
+
+**Result.** Use the carried nonalias slot-five fit of the real ordinary width-twenty unpinned, one-exterior DIRK14 chart. Suppose the **entire actual first seven match** that fit. The first mismatch is exactly **physical eight**, which is dead and at a **new proper clock** \(a\in U\setminus R\) with nonzero carried \(z_a\). Here \(R=\{v,w,x,y\}\) are the four real old passive clocks and \(U\) is the seven moving proper live label set. The actual clock, seed, and \(z\)-read obey the seventh equations below. This needs no opposite fourth rank or new arithmetic. It leaves the physical-seven first mismatch and the indicated new proper dead case open. In particular it does not assert that physical eight is dead when the first mismatch was already physical seven.
+
+Use the true carried data in [the tracked first-live word argument](DIRK14-ONE-EXTERIOR.md#the-first-nonalias-slot-five-mismatch-cannot-be-live), commit `97317219e`. Thus \(h=p(C)g-z-\alpha d\), \(r=Nh\), \(f=Jp\), \(g_2=J(Xp)=Xf-Jf\), and \(\mathcal L=CN-NC-N^2\); \(\ell,M\) are the affine and quadratic-or-less multipliers of the actual primitive fits. Those fits give \(f=\ell p,\ g_2=Mp\) on all of \(R\), since all four genuine old passives now match with \(p|_R\ne0\). The first mismatch has actual diagonal zero by \(\mathcal Lh=0\); hence \(r=N(Ch)=0\) through that row. The genuine dead seventh \(H=K+z\mathcal P_3\) injects on the actual first seven.
+
+### If the first seven match, physical eight is the mismatch
+
+Write \(P_R=\prod_{s\in R}(X-s)\) and \(D=f-\ell p\). The true four fits and anchor give \(D=\kappa X P_R\). Here \(\kappa\ne0\): if \(D=0\), comparing origin orders forces \(\ell(0)=0\), then \(Jp=\ell p\) forces \(p=cX^m\) and \(\ell=X/(m+1)\). The four \(M\)-fits now give \(M=X^2/(m+2)\), contradicting \(B_2\ne0\). In particular \(\ell(0)\ne0\), since otherwise \(D\) would have a double origin.
+
+Suppose physical eight also matches. Then \(h_8=r_8=0\), so \(z_8=g_8p(c_8)\) and \(g_8D(c_8)=0\). If \(g_8=0\), its entire \(E_6\) read is zero: at this passive row both the scalar seed and \(z_8\) are zero, and the true \(K\)-axes are confined to 2 and 5. Otherwise \(c_8\in\{0\}\cup R\), and its entire \(E_6\) state equals that of the actual earlier passive at the same clock, multiplied by the ratio \(\rho\) of their nonzero seeds. Indeed every such state is a scalar model times \(g\) plus an actual sixth in \(K+z\mathcal P_2\), and the two matched reads have the same \(z/g=p(c_8)\). The literal zero is included, with its actual nonzero seed.
+
+In this second case subtract \(\rho\) times the earlier passive row from row eight, by the corresponding elementary similarity of \(N\) and the accompanying change of seed. It is invertible and causal, commutes with \(C\), and fixes the two axis columns since the donor and receiver are passive. It transports all actual word spaces and scalar-model quotients and keeps all twenty coordinates; no row or tap is deleted. In the first case no subtraction is needed. The resulting row eight has zero seed and zero \(E_6\) read. On the first seven physical rows the actual \(E_5\) restriction has rank seven: the powers through degree four have independent reads on the five passive labels \(\{0,v,w,x,y\}\) by Vandermonde with their actual nonzero seeds; the genuine fifth coordinate axes fill the two remaining rows. The subtraction did not change this strict prefix. Since \(NE_5\subset E_6\), the new row eight kills all earlier seven inputs, with every current \(E_5\) read zero. All its strict taps are zero. A zero seed and no strict taps give an identically zero word read, contrary to full width-twenty \(E_{11}\). Thus the first mismatch is **physical eight**. The prior tracked live exclusion makes it dead in this branch only.
+
+### An escaping mismatch must leak at grade seven
+
+Use \(a\) also for the first mismatch's clock and put \(q=(C-a)h\). Both \(\mathcal Lq,\mathcal Lr\) are true seventh pures, zero through the first mismatch. Suppose both had zero live trace, and thus were zero by the actual injection of \(H\). Take the first later mismatch \(j\) at clock \(c_j\ne a\); it exists because \(p\) is nonzero on more than one proper live label. Now \(q=0\) strictly before \(j\) and \(q_j\ne0\), so \(\mathcal Lq=0\) forces \(N_{jj}=0\) and \(Nq=0\) through \(j\). Hence \(N(Ch)=a r,\ Nr=(C-a)r\) on this cut.
+
+There must be a strict nonzero \(r_k\) with \(c_k\ne a\) before \(j\). Otherwise the zero strict cut of \(Nr\) and the genuine \(N_{jj}=0\) give \(0=(\mathcal Lr)_j=(c_j-a)^2r_j\), so both primitives vanish at that mismatch. The old selector \(B_2\) satisfies \(B_2\propto(X-y)(X-a)\): the four genuine old fits give \(B_2(y)=0\), and the first mismatch gives \(B_2(a)=0\). At \(a=y\) both genuine multipliers and primitive values vanish at the first mismatch by its earlier fit, so the numerator really has the extra double root there. For any mismatch with both primitive reads zero the same selector argument applies (a zero seed forces both multipliers zero, and an old or zero clock pays the extra numerator factor). Thus \(c_j\ne a\) with both primitives zero must be \(y\). But the earlier \(y\)-fit and nonzero mismatch at \(j\) then force both multipliers *and* primitives zero at \(y\), giving \(B_2\) a double root there, impossible when \(y\ne a\). The strict \(k\) therefore exists, and it is matched by the choice of \(j\).
+
+At the first actual nonzero \(r_i\) before \(j\), the diagonal equation \(\mathcal Lr_i=-N_{ii}^2r_i=0\) and \(Nr=(C-a)r\) give \(c_i=a\). If \(a=0\) or \(a\in R\), the first mismatch and the anchor or the actual earlier fit give \(f(a)=\ell(a)=0\), contrary to that nonzero read. Otherwise set
+\[
+ S=J((X-a)p),\quad T=S-(M-a\ell)p,\qquad D=f-\ell p .
+\]
+The literal \(Nq\)-read is \(g S-(M-a\ell)z\). The two actual pairs \((g_a,z_a)\) and \((g_i,z_i)\) at this same clock are independent: the first pair is nonzero since \(h_a\ne0\), and the linear functional \(f(a)g-\ell(a)z\) is zero on the first but nonzero on the second. The \(Nq\)-functional is zero on both, so \(S(a)=(M-a\ell)(a)=0\), and \(T(a)=0\). At the matched off-clock \(k\), \(r_k=g_k D(c_k)\ne0\) gives \(c_k\notin\{0\}\cup R\), and \(Nq_k=g_k T(c_k)=0\) gives a second distinct root. But \(XP_R\) divides \(T\), and \(T/(XP_R)\) is affine-or-constant and nonzero: if \(T=0\), then \(S/p=M-a\ell\) has a simple origin and a double root at \(a\ne0\). The double root follows from \(S(a)=0,\ S'=(X-a)p\), *even if \(p(a)=0\)*. Contradiction. Thus at least one true commutator has nonzero seventh live trace.
+
+### Use the genuine terminal-axis seventh on that row
+
+Numerical zero cannot be the first mismatch: \(h=-z\ne0\) and the true zero \(r\)-read there would force \(\ell(0)=0\), which was excluded above.
+
+Let \(\Phi=\sigma X D_6\), \(D_6=L_7'/56\), the tracked scalar model of the true forward terminal axis. The carried \(W=\Phi(C)g-e_{20}\) is a genuine pure seventh. The carry is clock-commuting and fixes the terminal axis, and the proper moving roots satisfy \(\Phi=(\sigma-1)L_7\ne0\) there. Thus \(W\) supplies the actual only extra seventh modulo \(H\). At any nonaxis nonterminal row of a proper clock \(x\), a true seventh pure has read \(L(x)z_i+\eta\Phi(x)g_i\) with \(\deg L\le3\), where \(\eta=0\) exactly when its live trace is zero. (At axis rows the additional \(K\)-components are not discarded.) If the first proper dead mismatch has \(z_a=0\), then \(h_a\ne0\) gives \(g_a\ne0\), and the zero \(\mathcal Lq,\mathcal Lr\) reads there force both \(\eta=0\), impossible. If it shares a clock with any earlier genuinely seeded off-axis passive, that earlier row matched \(z_i=g_i p(a)\). The two actual pairs \((g_i,z_i),(g_a,z_a)\) are independent because their determinant is \(-g_i h_a\ne0\). Zero commutator reads at both give both leakage coefficients zero, again impossible. This pays the fresh-role removal even if the current row has seed zero. The tracked live exclusion handles any live mismatch and the terminal; no artificial terminal role is added.
+
+For the remaining actual fresh proper dead row choose a nonzero-leaking commutator and divide by its nonzero coefficient on \(W\). Its zero reads on the four genuine old passives prescribe the unique cubic
+\[
+ Q_3(s)=-\Phi(s)/p(s)\quad (s\in R).
+\]
+Its zero read at the mismatch, together with the two true zero primitive reads, gives
+\[
+    Q_3(a)z_a+\Phi(a)g_a=0,\qquad
+    \ell(a)z_a=f(a)g_a,\qquad M(a)z_a=g_2(a)g_a .
+\]
+In a seed-zero role this forces \(Q_3(a)=\ell(a)=M(a)=0\). In a seeded role \(Q_3(a)\ne0\), and eliminating the nonzero actual ratio gives
+\[
+ \ell(a)\Phi(a)+f(a)Q_3(a)=0,\qquad
+ M(a)\Phi(a)+g_2(a)Q_3(a)=0 .
+\]
+These are actual seventh necessities on at most the three proper labels outside \(R\), not an exclusion by a new norm.
+
+In the seeded case \(\ell(a),f(a)\ne0\) by \(D(a)\ne0\), so the second comparison follows from the first and \(B_2(a)=0\). A convenient single polynomial for the remaining role is
+\[
+ G=\frac{\ell\Phi+Q_3 f}{P_R}.
+\]
+This is a polynomial of degree at most four by the four genuine fits, and can be reduced modulo the actual complementary moving cubic \(P_\sigma/P_R\). The first mismatch already puts \(a\) on the affine quotient \(B_2/(X-y)\); thus only a degree-at-most-two versus affine comparison remains in the seeded role once the old profile is known. If the fresh role is seedless, the tracked single-clock localization of \(d^{\odot2}\) and \(d\odot Z\) leaves \(a=t\): when \(t\ne u\) all dirty carried \(u\)-copies have zero \(z\), and no other clock can have a passive seed zero. This is the same forward-axis concentration as the existing proof, not a new product after similarity. No unit of the moving parameter algebra or further exclusion is asserted.

@@ -563,3 +563,78 @@ The \(20,16,16\) frame counts use the existing exact early-head producer. For AP
 ### Reproducibility
 
 The shared checker [shared checker](sdirk10-four-outsiders-dirty-gaussian-shared-clean-cross-check.py) SHA-256 `37b5f88ebcb84df5e9e57f43fccbb4c62c8f80c2959a1b532520c56b07ebe4f4` is a strict additive successor to the independently audited `bb6c7197cbfc9e80914180162b79ad9bd7d252f5b8c8087836e8af7518af59d6`; its one refactor exposes the identical two-clean-read scalar cross to both clients. Pass the unchanged shared runner (SHA-256 `399c4e74368752202fffe2d3c17c29f84fdf9df830bd5eea0bc88da7055f7409`) as its first path argument. Default stdout is byte-identical to the earlier \(r=1\) proof (`7becea5557eeb2450a63283544c1469199504942fecdc3403955cbb2f96b6ec1`). With `--two-dirty-one-clean-pair` the old output is the unchanged prefix of exact stdout SHA-256 `c32e0a2d667c1965460e0fc6aacaaad266fe2be941a8270002ff064588b0bfb8`; the new three-line suffix is SHA-256 `e551b0e5b7ca73089892004e786c0b5929493e6a67439680aa41003589f0fbda`. Assertions enabled, Python 3 and SymPy, exit zero, no stderr. The prior tracked small-exits replay and canonical multi-mode runner were not changed. This is an independently reviewed written proof with exact replay, not a new Lean theorem.
+
+## Both dirty exterior pairs: a Gaussian endpoint forces an early dead row
+
+**Result.** Let a real strict fifteen-stage SDIRK tableau have ordinary rooted order at least ten, five nonzero pooled Gaussian abscissae, four physical outsiders in two active dirty cancelling pairs, and exactly two weighted-dirty Gaussian labels. If the diagonal \(\gamma\) is Gaussian (equivalently both physical end clocks are Gaussian), at least one of the first four individual weights is zero. In fact at most one exterior appears in the actual first three original stages, and each dirty Gaussian has one common nonzero defect value on all its weighted dirty stages. If both end heads are mixed and use the same physical exterior label, both original Gaussian sites in that mixed head are dead. The Gaussian-endpoint chart with an early dead row, outside endpoints, and \(qG=0\) are not excluded in general. This is not a new stage bound.
+
+Write \(L=A/\gamma,\ x=c/\gamma,\ X=\operatorname{diag}x,\ N=L-I,\ g=Lx-x^2/2,\ G=\operatorname{diag}g\), with \(K=qM=\nu qG,\ \nu\ne0\), and \(\lambda=1/\gamma\). The common nonzero reflected defect scale is genuine on the active suffix. The earlier raw tests pay the first four active reverse rows; \(\widehat\kappa\ne0\) because \(K\) is supported on four different labels. The original first three are literal distinct STAR or AP; the reverse first three are also literal distinct, with the same diagonal and reflected physical clocks. Both exterior pairs have identical \(g\) within the pair, and all four exterior sites are individually active. No Gaussian preweight is presumed nonzero except where explicitly stated.
+
+### One mixed head pays its other exterior at fourth
+
+Call a three-row head **mixed** if it contains one exterior and two Gaussian labels, and **full** if it contains both exterior labels. The actual reverse head is mixed or full: an all-Gaussian head would be the centered Gauss AP with three distinct dirty active stages, impossible for two weighted-dirty Gaussian labels.
+
+In a mixed head both Gaussian reads are genuinely dirty, even on the original side with dead weights. The first two defects are nonzero; if the third were clean, the AP would force the irreducible \(D_3(u)=4u^3-12u^2+3u+2\) in the Gauss splitting field (the two Gauss clocks determine the spacing affinely), and STAR already gives equal nonzero second and third defects. At all fixed mixed head frames, the literal fourth scalar \(m(v)=(J-I)U(v)\) is nonzero on every Gaussian clock by the shared 260-unit Gaussian fourth test in the immediately preceding proof. Here \(U\) is the actual three-row defect interpolant and \(B(v)g_4=m(v)\) its actual fourth equation.
+
+Suppose the two Gaussian clocks in a mixed head are the two numerical weighted-dirty Gaussian labels and fourth is active. This is automatic for an actual mixed reverse head, and holds for an original mixed head if its first four are all active. Then the fourth is the other exterior. Indeed a fresh Gaussian other than those two would be clean and violate \(m(v)\ne0\). A repeat of either older Gaussian has the same actual defect, since the older fourth fit at that clock and \(m(v)\ne0\) imply the same nonzero \(B(v)\). Any repeat of the older exterior also has its same weighted dirty defect. The first-three pure Vandermonde makes each repeat with equal actual defect a padded duplicate from the three strict targets \(N1,Nx,Nx^2\). In reverse a padded duplicate violates full \(D_8\); forward it contracts below the unconditional fifteen-stage floor.
+
+For both directions let \(\gamma\) be the first physical clock in the coordinates of that direction. If the other Gaussian clock in a mixed head is \(\delta\), its exterior in the direction's physical coordinates is
+\[
+ f(\gamma,\delta)\in\left\{4\gamma-\delta,\;(\gamma+\delta)/2,\;2\delta-\gamma\right\},
+\]
+in STAR, AP with exterior second, or AP with exterior third. The STAR order is interchangeable for all these scalar fourth fits: \(U=2X-1-X^2/2\) and \(\kappa\) is unchanged under swapping its two successors.
+
+### A mixed head against a full head: one actual ratio
+
+Name the mixed direction first; this only labels the two physical heads and assumes no reflected ordinary-order theorem. Let \(\alpha=f(\gamma,\delta)\) be its exterior, \(\beta\) the other exterior in its coordinates. The full opposite head sees \(1-\alpha,1-\beta\); its three true shapes force respectively
+\[
+ \beta=2-4\gamma-\alpha,\qquad
+ \beta=2\alpha+\gamma-1,\qquad
+ \beta=(1+\alpha-\gamma)/2
+\]
+(the AP alternatives refer to \(\alpha\) as original exterior second or third in that opposite head). This is the same fixed 148-role set as in the audited one-early proof, omitting only literal equality to a Gaussian or equality of the two exterior values. If the mixed direction has its other exterior at fourth as just earned, set \(v=\beta/\gamma\). Write \(g_\alpha\) for the true early mixed defect and \(r_\alpha,r_\beta\) for the true opposite defects. The actual fourth equation and the common exterior ratio give
+\[
+                    B(v)g_\alpha r_\beta-m(v)r_\alpha=0 .
+\]
+No inverse of \(B(v)\) and no Gaussian weight comparison is used. At split prime 1579, the 148 fixed values are units, product 804, in all literal STAR/AP roles. The check uses the same affine role generator as the previous result. In particular, original full with reverse mixed is excluded even if the original first row is dead, because the needed mixed fourth is reverse and active.
+
+### Two mixed heads
+
+If their initial exterior is the **same** physical label, the shared-clock equation \(f(\gamma,\delta)+f'(\gamma,\delta')=1\) is the exact earlier two-mixed-head test. Rational independence of the two noncentral Gauss magnitudes and 1 forces \(\gamma=1/2\), AP in the same slot, and opposite gaps \(u,-u\). The other Gaussian sites in the two directions have the same original label because \(\delta'=1-\delta\).
+
+If both initial Gaussian rows in the original mixed head are active, one of their two weighted-dirty Gaussian labels has a common active nonzero defect value (only one label can have multiple values by the signed site count). If just one of these original rows is active, both dirty Gaussian labels have common active values by that same count, since a multiple-value label would force every weight to be active. Thus if **either** original Gaussian row is active, compare the common value of one such active Gaussian label with the genuine exterior defect. On the center this fixes scale one from the two endpoint defects, contradicting equality of the shared exterior \(k(u)/2\) in AP-second or the already certified \(G_3(u)-G_3(-u)\) quartic cut in AP-third. At the other Gaussian label, comparing its actual proportional pair together with the exterior pair gives \(D_3(u)/H(u)=D_3(-u)/H(-u)\), excluded by the same two Gauss quartics. Hence both original Gaussian rows would have to be dead. No fourth-row assertion is used in this same-label branch.
+
+If the mixed heads have **different** initial exteriors, suppose the two Gaussian labels in each head are exactly the two weighted-dirty labels and each fourth is active. Both fourths then read their other exterior. For \(\gamma\ne1/2\) the original pair of Gauss labels is \(\{\gamma,1-\gamma\}\), and the other Gaussian in both physical head coordinates equals \(1-\gamma\). At \(\gamma=1/2\) the original other \(\delta\) is one of four noncentral Gauss values, and the reverse other is \(1-\delta\). Choose the actual head types and put their two initial exterior values at \(\alpha\) and \(1-\beta\) in their respective coordinates using \(f\). Omit only actual Gauss coincidences or \(\alpha=\beta\). This gives 44 fixed roles, with the three-by-three STAR/AP-second/AP-third matrix \((8,4,8),(4,0,4),(8,4,4)\).
+
+Let the genuine exterior defects in the initial rows be \(g_\alpha\) and \(r_\beta\), with the two fourth fits \(m_F=B_F g_\beta\) and \(m_R=B_R r_\alpha\) at their actual other-exterior clocks. The same exterior scale in both pairs gives
+\[
+                 m_Fm_R-B_FB_Rg_\alpha r_\beta=0.
+\]
+This again has no fourth-pivot division. All 44 scalar values are units at split 1579, product 928. Both finite role loops use exact affine coordinates on \(1,a,b\); reducing at the coefficient place loses no required distinctness or denominator. They do not remove residue-equal values as if they were equal physical clocks.
+
+### Two full heads: only one finite true fifth bank remains
+
+Both heads have first clock \(1\) in normalized coordinates and the two exterior abscissae shared by \(X\mapsto\lambda-X\), with their actual proportional defect ratios. The established endpoint comparison for this geometry used no Gaussian weight in its head ratio equations:
+- Two STAR sums force \(\lambda=4\), not a Gauss diagonal.
+- With one AP gap \(u\) and one STAR, the shared exterior ratio forces \(D_3(u)+H(u)=u(u-2)(3u-2)=0\); those are respectively a repeat, a non-Gaussian diagonal, or a zero AP tap.
+- Two AP heads in opposite exterior order satisfy \(\lambda=2+3u\) and \(D_3(u)=\pm H(u)\); the center gives \(u=0\), and otherwise the degree-four gap from the Gauss diagonal cannot solve the nonzero cubic.
+- Same-order AP forces \(\gamma=1/2\) and gaps \(u,-u\). The shared exterior ratio gives \(C(u)=2u^4+9u^2-4=0\) after the nonzero gap.
+
+The original fourth in this last case cannot repeat an exterior: such a row would carry the same actual \(g\), whether or not the first Gaussian weight is nonzero, since both exterior pairs are active. It cannot repeat the center: \(B(1)\) is nonzero at these \(C\)-roots by the previously paid exact gcd (also for the opposite sign, since \(C\) is even), so its actual defect would be the same as row one and duplicate. Hence the fourth is a fresh noncentral Gaussian, potentially dead. The actual forward fifth bank has its full \(V_4\) and four nonzero defects verified below. At fifth, a repeated exterior again has the same \(g\), and the four strict targets now copy the earlier padded row. So the fifth must be Gaussian; its actual defect is not prescribed.
+
+At split prime 211 the quartic \(C\) has four simple roots \(62,104,107,149\), the five Gauss values split simply, and all four normalized head pairs remain outside the Gauss mesh. Run the unchanged genuine centered AP \(V_4\) and padded fifth provider on these four gaps, the four fresh Gauss fourth labels, and all five Gauss fifth labels. The coefficient-place assertions verify all necessary inverses, true first-four \(V_4\) and defect units, and full Sylvester degrees, with duplicate deflation only at repeated literal Gauss values. If a fifth Gaussian stage repeats the fourth clock with the same defect, the same four strict targets force duplicate rows; this justifies the linear deflation at a literal repeated clock. All 80 determinants are units, product 64. No modulus is imposed on an actual unknown fifth defect. This eliminates two full heads without any first-four individual weight requirement.
+
+### Causal consequence
+
+The original first three cannot be full: opposite full is excluded by the 80 fifth cuts; opposite mixed is automatically qualified and its actual fourth pays the 148 ratio cuts. If the original first four weights were active, original first three could not all be Gaussian, because this would spend three distinct active dirty Gaussian labels. It would be a qualified mixed head. An opposite full head is impossible by the same 148 cuts; an opposite mixed head is excluded by the shared-exterior result or the 44 scalar comparisons. Hence some first-four weight is zero. The signed site count already proved that a Gaussian with multiple nonzero active defects would make all fifteen weights nonzero; therefore neither weighted-dirty Gaussian has multiple active dirty values here.
+
+### Exact combined receipt
+
+The compatible shared checker successor is [shared checker](sdirk10-four-outsiders-dirty-gaussian-shared-heads-check.py), SHA-256 `49e51827c906a416ef77a16cd9777116260e2658b02f137326fdcf16a01a668a`. The two preceding providers are unchanged historical bytes (`bb6c7197cbfc9e80914180162b79ad9bd7d252f5b8c8087836e8af7518af59d6` and `37b5f88ebcb84df5e9e57f43fccbb4c62c8f80c2959a1b532520c56b07ebe4f4`). The only shared refactors are the single mixed/full affine role iterator and the same-slot Gaussian ratio guard; the same exact old modes and the canonical multi-mode runner are preserved. Use assertion-enabled Python 3 and SymPy, with the unchanged runner (SHA-256 `399c4e74368752202fffe2d3c17c29f84fdf9df830bd5eea0bc88da7055f7409`) as the first path argument, and respective option flags after it. All four exact invocations exited zero with empty stderr:
+
+- Default: `7becea5557eeb2450a63283544c1469199504942fecdc3403955cbb2f96b6ec1` (unchanged).
+- `--two-dirty-one-clean-pair`: `c32e0a2d667c1965460e0fc6aacaaad266fe2be941a8270002ff064588b0bfb8` (unchanged).
+- `--both-dirty-gaussian-ends`: `313add4c74393082d3100a6bead795fd4e20c3830da456f1f399cc1421feb569`.
+- Both options: `ddf00295824a58413283f280c77993838e813c0c74dc68d22fbd4c13eca3bddb`.
+
+The new option's three printed lines have SHA-256 `1863f30afde76d982ce4c1ed746d684a40cd812083f4b33c7d107656eb53d832`. The four invocations were reproduced independently. These are written and exact arithmetic results, not Lean certifications.

@@ -4267,3 +4267,287 @@ numerator and denominator of (1) dominate and give
 This uses actual characteristic-zero row identities and
 one common extending place; no late unit or orientation
 was preassigned.
+
+## A first proper ninth stage permits only one completed exterior double
+
+**Exact scope.** Keep the real strict aligned width-19 ordinary
+ERK12, proper nonlocal/no-local-\(L_6\), active mixed 15/16,
+wholly raw fifth and full raw rank-seven sixth, \(U=F_2=\mathbb
+R d_0\), and original \(\sigma=h\odot v,\ v=Ad_0\), as in
+the preceding eight-raw-label census. All numerical \(h\)-pools are zero and some
+numerical \(\sigma\)-pool is nonzero. This excludes a first
+proper living at physical9 with **exactly two completed exterior
+raw doubles and no numerical-zero exterior raw through8**.
+The \(e=0\) omitted case was already proved in the omitted-origin proof above;
+the new cases allow an actual on-grid exceptional double.
+This does not exclude the earlier one-double inventory or
+a numerical-zero raw predecessor. No replay is needed.
+
+### 1. The true inner hull and the early dispositions
+
+Use the real 3,4/5,6 front and no return to raw3 at physical7 of
+the preceding three-doubles proof. Put \(q=c_3\ne0,\ X=C/q,\ L=c_9,\ k=L/q\).
+The prefix has four different nonzero exterior raw labels
+plus literal origin and the literal core. \(P_4\), \(d_0\),
+and the two actual \(v,Xv\)-contrast reads at the completed
+double labels fill its actual \(E_4\) restriction. Thus the true
+inner adjoint aligns. Its last tap is nonzero by the legal
+8/9 swap and tracked one-core first-eight veto; hence
+raw8 has the proper living clock \(L\).
+
+When raw8 is a singleton, both doubles are completed through7.
+The only possible second completion is the fresh-sixth repeat
+at 7. When raw8 completes a double it is the on-grid double
+at the proper exceptional \(e=L\); raw7 is fresh. If \(k\ne1\),
+let \(x\) be the remaining fourth nonzero normalized donor label
+besides \(1,2,k\). Actual scalar degree-five integration on the
+preceding numeric hull gives
+\[
+   \int_0^k X(X-1)(X-2)(X-k)(X-x)\,dX=0,\qquad
+   x/k=\mathcal F(k):=\frac{2k^2-9k+10}{3k^2-15k+20}.           \tag{1}
+\]
+The core2 tap is literally zero by \(v_9=0\).
+The quadratic denominator has negative discriminant.
+When \(k=1\), the two other labels \(r/q,s/q\) satisfy, by
+integrating the same true hull to 1,
+\[
+               15rs -7q(r+s)+4q^2=0 .                         \tag{2}
+\]
+
+If an exceptional on-grid double exists but **both completed
+doubles are off-grid**, all the off-grid double labels are
+already those completed at 4/5 and 6/7. Thus \(q\), distinct
+from both, is a proper label. In the genuine \(BF\) comparison
+of the preceding three-doubles proof, \(F=X^2(X-2)^2\), the two completed pair
+contrasts kill the \(v\)-multiplier. The normalized head
+therefore gives
+\[
+    16 G_5(qx)=x^3(3x^2-15x+20)G_5(2q),
+\]
+as in the omitted-origin proof above, now with the actual singleton hull \(G_5\).
+Since \(q,L\) are proper, \(k\equiv1\) and \(x\equiv1\) at a
+place above 5 by (1). Proper roots reduce to \(3\), so
+\(G_5(qx)\) reduces to zero and \(G_5(2q)\) to a nonzero value
+(the only singleton reductions are 3 and possibly 0).
+Contradiction. Thus we may take \(e\) proper and **one completed
+double is \(e\)**. The grid double at literal origin cannot
+itself be completed in the nonzero prefix.
+
+### 2. Common proper-root and actual tail tests
+
+Work at a common place over 5, with \(v_5(5)=1\). For each proper
+forward root \(R\), put \(t_R=2R-1\). These obey
+\(t_R(33t_R^4-30t_R^2+5)=0\).
+Let \(\pi^4=5\). Choose the unramified Teichmüller-type
+lifts \(u_R\) of the normalized residue labels: \(u_R=0\)
+at the center and \(33u_R^4=-1\) at the other four.
+Their residues are all five elements of one scaled
+\(\mathbb F_5\). Hensel expansion gives
+\[
+ t_R=\pi u_R+\pi^3 v_R+O(\pi^5),\qquad
+ v_R=1/(22u_R)\ \ (u_R\ne0),\quad v_R=0\ \ (u_R=0).
+ \tag{3}
+\]
+Indeed the noncentral equation for \(t_R/\pi\) is
+\(33y^4-6\pi^2y^2+1=0\) with simple nonzero residue roots.
+Thus in residues \(v_R\) is a common nonzero multiple of
+\(u_R^3\), also at the center. The constant coefficients in
+these lifts are unramified, so a vanishing first residue
+coefficient cannot pollute the subsequent \(\pi^3\) coefficient.
+
+**Three proper clocks in (1) or (2).**
+If \(q,L,S=qx\) are distinct proper clocks, (1) makes
+\(3S-2L-q\) divisible by 5 by reducing the homogeneous
+equation (the factor \(L^2\) is a unit). By (3) both
+\(3u_S-2u_L-u_q\) and its cubed-value counterpart vanish in
+residues. Put \(d=u_L-u_q\ne0\); these give
+\(u_S=u_q-d\) and \(3u_qd^2=0\). Thus \(q=1/2\) is the
+literal central proper root and \(S=1-L\) by the opposite
+simple residue labels. The exact homogeneous equation with
+these values is \(-5(L-1)^3=0\), impossible.
+Likewise if \(q,r,s\) in (2) are three distinct proper clocks,
+then \(r+s-2q\) is divisible by 5. Its first and cubed-value
+residues force \(u_q=0\) and opposite \(u_r,u_s\).
+Thus \(q=1/2,\ s=1-r\); (2) gives \(rs=1/6\), inconsistent
+with \(t_r^2\) satisfying \(33(t_r^2)^2-30t_r^2+5=0\)
+(\(rs=1/6\) would give \(t_r^2=1/3\)).
+
+**The genuine late off-grid singleton.**
+Besides the completed \(2q\) off-grid double, the remaining
+off-grid clock below will be a single represented exterior
+raw, whose only mate is late. First proper9 leaves only one
+proper live before the original 16–18 proper lives, so 13/14
+cannot both live. They cannot both raw by the original
+adjacent-tail gate. If they are distinct, their one raw is
+the calibrated reflected \(q_*\), and must therefore be the
+remaining mate of that off-grid clock. Use proper forward
+\(A,U_*,T_*\) for the original inlet and last two lives.
+The corresponding forward clock is
+\[
+ 1-q_* = A+\frac{(1-A)(A-U_*)(A-T_*)}
+                         {(A-U_*)(A-T_*)+(1-U_*)(1-T_*)}.
+ \tag{4}
+\]
+In particular it is integral and congruent to 3. More
+precisely if \(A=1/2+\epsilon u_A+O(\pi^3)\) with
+\(\epsilon=\pi/2\), its second coefficient is
+\(2m\ne0\) in residues, where
+\(m=(u_A-u_{U_*})(u_A-u_{T_*})\):
+the three proper labels are distinct simple residues in (3).
+
+For (1) near \(k=1\), write \(d=u_L-u_A\).
+In residues the first Taylor coefficients of
+\(\mathcal F(1+\delta)\) are \(1+3\delta+2\delta^2\).
+If \(q=1-q_*\), then
+\(k=L/q=1+2\epsilon d-4\epsilon^2(u_A d+m)+O(\pi^3)\).
+Thus \(L\mathcal F(k)\) has quadratic residue coefficient
+\(-m\ne0\), and cannot be a proper target \(S\) of (1).
+If instead \(q,L\) are proper and its target \(S\) is the
+remaining off-grid clock, the same expansion with \(m=0\)
+gives zero quadratic coefficient for \(S=L\mathcal F(k)\).
+It cannot equal (4). Likewise for (2) with \(q,r\) proper
+and \(s\) the remaining off-grid clock,
+\(s=q(7r-4q)/(15r-7q)\equiv2q-r\) through order \(\pi^2\);
+its quadratic coefficient is zero. These comparisons only
+use actual preterminal proper roots and the real late cutoff.
+
+**If 13/14 repeat.**
+Both the repeated proper label and the original inlet are
+singletons: their raw mates are after12, whereas the two
+exceptional \(e\)-raws are already completed through8.
+Use their true zero \(Z\)-pools as in the omitted-origin proof above, with
+\(Z=[V(Y-c)]A\) stopping through11. For reflected proper
+inlet \(a\) and repeated label \(c\), the genuine proper
+factor in the pool equation is now
+\[
+ H(r)=(r-1)\beta_r M(r)D_5'(r).
+\]
+The factor \(r-1\) is essential: the raw label hull now
+includes **all six** preterminal labels (including literal
+origin at reflected 1), and just two exterior off-grid
+labels. For their forward clocks \(s_1,s_2\), the equation is
+\[
+       \frac{H(c)}{H(a)}
+                 =\prod_{i=1}^2\frac{s_i+a-1}{s_i+c-1}.
+ \tag{5}
+\]
+The left difference from one, divided by \(c-a\), is a unit
+reducing to \(3\). By the same true Legendre ODE and Lobatto
+weights as the omitted-origin proof above, \(H(r)\) has, up to a fixed nonzero
+scale, the shape \(M(r)/\mathcal L_6(2r-1)\).
+On the proper roots
+\(\mathcal L_6(T)/5=(-1+14T^2-21T^4)/16\).
+After removing the fixed common scale, the only linear
+\(T\)-term of the ratio is the \(4T\) from \(r^4\), because
+\[
+ M(r)=\frac{r^4}{20}
+              [1-5a/(2r)+5a^2/(3r^2)] .
+\]
+Thus the relative slope is \(8\equiv3\); all omitted
+differences after division by \(c-a\) have positive
+valuation. At the right of (5), a single factor with
+\(s_i\equiv3\) and the other denominator a unit instead
+produces a strictly smaller-valued difference; two
+nonintegral \(s_i\) produce a strictly larger-valued one.
+We will also use the direct unit slopes when both
+denominators are units.
+
+### 3. Finish the early dispositions
+
+If raw8 is a singleton, the completed doubles are
+\(2q,qx\) by the first part. If \(2q=e\) is proper, \(q\)
+has residue 4, \(k\equiv2\), and \(x\equiv0\) by (1).
+The two off-grid labels are \(q,qx\) of residues \(4,0\).
+The late mate of \(q\) cannot be (4); hence 13/14 repeat.
+The right slope of (5) divided by \(c-a\) reduces to
+\(-1/(4+2)-1/(0+2)=1\), not 3. If instead \(qx=e\) is
+proper, the target of (1) is proper. If \(q\) is proper
+the three-proper test excludes it. If \(q\) is off-grid it
+is the remaining single represented off-grid clock, with
+\(2q\) the completed off-grid double; invoke the next paragraph.
+
+If raw8 completes \(e=L\) and \(q\ne L\), then \(x\) is
+the other fresh label normalized by \(q\), and (1) is
+unchanged. If both \(q,qx\) are proper use the three-proper
+test. If \(q\) is off-grid, then \(qx\) is proper (there
+are only two off-grid labels including \(2q\)); the source
+of (1) is the remaining mate clock. In this source-off-grid
+case \(x/k\) must be a unit reducing to 1. If \(q\) has
+positive valuation, \(k\) is nonintegral and \(\mathcal F(k)\)
+reduces to \(2/3\ne1\). If \(q\) is nonintegral, (4) is
+impossible and (5) has both \(q,2q\) nonintegral, impossible.
+If \(q\) is a unit, \(k\) is a unit and (1) gives \(k\equiv1\)
+and \(q\equiv3\). The repeated tail is impossible by (5)
+because \(q+c-1\) is a nonunit and \(2q+c-1\) is a unit;
+the distinct tail is impossible by the proper-target
+quadratic comparison after (4).
+In the remaining target-off-grid case \(q,L\) are proper
+and \(S=qx\) is the one remaining mate clock. Then
+\(k\equiv1,\ S\equiv3\), so again the \(S,2q\) repeat
+equation (5) is impossible. The distinct placement is
+excluded by the off-grid-target quadratic comparison.
+
+Finally if raw8 completes \(e=L=q\), use (2).
+At least one of the other fresh labels \(r,s\) is proper,
+as \(2q\) is already off-grid and there are only two such
+labels total. If both are proper use the symmetric
+three-proper test. Otherwise \(s\) is the remaining
+off-grid mate clock and reduces to 3. Repeat is impossible
+by (5) on \(s,2q\); distinct is impossible by the
+second-order comparison for (2).
+
+All place arguments apply to the actual algebraic clocks.
+In the above dispositions the \(Z\)-pool proper labels are
+original algebraic Lobatto nodes. Whenever the mate is
+in the distinct case it is explicitly (4); a proper
+target of (1) makes the source algebraic because
+\(\mathcal F\) is nonconstant, and a proper source makes
+the target algebraic directly. Equation (2) solves for
+its off-grid target with unit denominator \(15r-7q\).
+No unknown tableau tap is reduced.
+
+### Numerical-zero predecessor in the two-completed-doubles first-nine case
+
+Use the exact zero-numerical-\(h\), nonzero-\(\sigma\)-pool,
+normalized accessory one-core ERK12 scope and eight-label
+census above. Suppose the first proper living is actual9
+and exactly two exterior raw doubles are completed through8.
+If any exterior raw through8 has numerical forward clock zero,
+then the six exterior raw reads give four labels, of which
+exactly three are nonzero. By the genuine fresh-sixth front
+of proof above, those three are \(q,2q,qx\), where
+\(q=c_3\ne0\) and \(x=c_6/q\). The scalar input hull for this
+actual first living is therefore the same as in the
+all-three-completed proof: a numerical-zero exterior donor
+merely pools with literal origin in scalar quadrature.
+Its literal core tap is zero by \(v_9=0\). The two exact
+primitive tests \(J P_4(k)=J(XP_4)(k)=0\), \(k=c_9/q\),
+give
+\[
+ 6k^4-60k^3+225k^2-360k+200=0,\qquad
+ x=\frac{k(12k^2-45k+40)}{15(k-2)^2}
+\]
+as in proof above. At a place above 5, \(v_5(k)=1/3\)
+or 1, the proper \(c_9\) is a unit reducing to 3, and
+\(x/k\) has negative valuation or residue \(-1\),
+respectively. Thus all three \(q,2q,qx\) are off the
+preterminal grid: for the first two use the negative valuation,
+and for the third its ratio to \(c_9\) is not an integral
+unit reducing to \(1\), as any proper ratio must be.
+
+However the eight-label census permits **only two off-grid
+raw labels** whenever an actual numerical-zero exterior raw
+exists. If the omitted singleton label \(e\) is proper, it
+has its genuine on-grid double by the live-read test of
+above; if \(e\) is origin and an exterior zero is
+present, that label instead has the on-grid double.
+All six preterminal labels are then represented. This
+contradicts the three actual off-grid labels above.
+
+This no-runner addition closes only the zero-prefix half
+of the two-completed-doubles chart. Together with
+the nonzero-prefix argument and the already checked three-double
+proof above, a first proper9 in this exact branch can
+have only the critical double at 4/5 completed through8.
+It does not exclude that one-double remainder or any
+different first proper ordinal.

@@ -565,3 +565,105 @@ The true seventh kernel through10 is at most a line. The genuine bank \(F_7=U+wP
 In particular true \(D\phi\in F_7\) and its strict zero through11 give \(D\phi=0\). A raw12 has a different clock from raw11, so its adjacent \(D\phi\)-read forces the **actual** \(A_{12,11}=0\) because \(\phi_{11}\ne0\). This makes \(\Omega_{12}=0\). Both these fresh exterior raw zeros of \(\Omega\) thus force \(L\) to vanish at two distinct clocks, in contradiction to the preceding \(L\ne0\) proof. No read after actual12 is used.
 
 Exact coefficient guard: `python -B erk12-maximal-nine-fresh-two-raw-replay.py` prints `19 (6, 7, 0)`. The two resultant degrees are preserved at the split prime and the gcd has degree zero. This replay checks the scalar argument, not the entire tableaux implication in Lean.
+
+## With living stages nine and ten, the next raw stage cannot repeat either of them
+
+Under the same maximal-nine, literal-third assumptions with first living stage nine and nonzero marker there, suppose stage ten also lives and stage eleven is raw. Stage eleven must have an abscissa distinct from both earlier living abscissae, and stage twelve must live. The [fresh raw proof above](#first-nonzero-tau-living9-a-fresh-raw11-and-raw12-cannot-follow-living10) handles the case with a fresh stage eleven and another raw. The following two arguments exclude a repeated stage eleven with either status at stage twelve. They retain the actual same-abscissa tap.
+
+### First live9 and living10: the equal-clock raw11 cannot be followed by raw12
+
+**Exact scope.** Use the audited real strict aligned width-19 order-twelve ERK12 proper nonlocal/full-fourth length-three maximal-nine chart with active mixed 15/16 inlet and literal \(F_3=U\) at 2,3. Keep actual first nonliteral living at physical9 with \(\tau_9\ne0\), and actual living10. Suppose physical11 is raw and repeats one of those two living clocks. This excludes **raw physical12** in either repeated order. It uses the actual equal-clock retap at 11, keeps the actual nonzero 12←11 retap, and says nothing about a living12. Together with the independently audited fresh raw11/12 result, it rules out both raw11/12 whenever 10 lives in this exact chart.
+
+#### Actual repeated and adjacent reads
+
+Use the genuine columns \(u=X(P-w)+U,\ \phi=Au,\ \Omega=A\phi\), with \(X=C\), \(D=AX-XA+A^2\). The complete cubic head \(P\), the early five exterior raw hull \(H_5\), and the true relations \(Du=0,\ \phi|_{\mathrm{raw}}=\kappa H_5\) with \(\kappa\ne0\), \(\Omega|_{\mathrm{raw}}=H_5 L\) with \(L\) affine nonzero, are exactly those of the checked fresh-raw proof \(\texttt{805555d0}\). Those columns satisfy \(\phi=0\) through10, \(\Omega=0\) through11. Write \(x\) for the actual repeated forward clock of 11 and \(y\) for the other earlier living clock; both are distinct and nonzero.
+
+At 11 the actual \(Du=0\) cuts only the off-clock tap from living \(y\), since \(u_y\ne0\) and there is no \(A^2u\)-read. The genuine \(\phi_{11}=\kappa H_5(x)\ne0\) instead pays the nonzero retap from the living \(x\), \(\phi_{11}/(x P(x))\). The true \(\Omega_{11}=0\) gives \(L(x)=0\). If 12 is raw, its clock \(r\) is new among exterior raws, so \(r\ne x\) and \(H_5(r)L(r)\ne0\). But \(\Omega_{12}=A_{12,11}\phi_{11}\) is the actual sole advance. Thus the adjacent \(D\phi_{12}=(x-r)\Omega_{12}\ne0\), with no \(A^2\phi\)-path. The genuine \(D\phi\in F_7\) clears through11, so it is a nonzero vector in the true seventh kernel through10, whose dimension is at most one by the five early raw heads and the two independent living trace reads at 9/10. In particular this argument neither assumes detection through11 nor sets the 12←11 tap to zero.
+
+#### The first scalar gate and the actual seventh determinant
+
+Let \(f=J(XP)\) and \(F_0=XD_5,\ Jq(X)=\int_0^X q\). The genuine scalar fits are
+\[
+ f+P M_2=\kappa H_5,\qquad Jf+\lambda F_0+P N_3=H_5 L .
+\]
+Their head-adjusted difference has three roots at the actual \(0,x,y\), because both genuine living reads of \(\phi,\Omega\) vanish and \(P\ne0\) there. Since \(L/\kappa=\ell(X-x)\), the resulting true identity is
+\[
+         Jf+\lambda F_0=\ell(X-x) f+\mu (X-x)(X-y) f'.
+\]
+The coefficient \(\lambda\ne0\): if zero, \(Jf\) would have a triple origin zero and double zeros at \(x,y\), by its actual zeros and \(f(x)=f(y)=0\), beyond degree six. Scale \(f=X^2(X-x)(X-y)(1+R X)\) using its nonzero quadratic coefficient. The linear coefficient gives \(\lambda=-2\mu(xy)^2\), so \(\mu\ne0\). Write \(h=\ell/\mu,\ t=1/\mu\). Hence in the original physical variable
+\[
+ (X-x)(X-y) f'+h(X-x) f+2(xy)^2 F_0-tJf=0 .                  \tag{1}
+\]
+
+Now use the normalized coordinate \(T=X/x,\ j=y/x,\ k=Rx\); \(j\ne0,1\) and \(k\ne0\). For the last guard, the nonzero genuine raw \(\phi\)-fit has five roots, hence degree five (its degree is at most \(\deg P+2\)); consequently \(P\) is exactly cubic and \(f\) exactly quintic. Use \(f_*=T^2(T-1)(T-j)(1+kT)\) and \(P_*=f_*'/T\). The polynomial
+\[
+   F=(T-1)(T-j) f_*'+h(T-1)f_* - tJ f_*
+\]
+is a nonzero multiple of \(F_0(xT)\) by (1), and \(P_*\) is a nonzero multiple of the actual cubic head as a polynomial in \(T\). The genuine seventh scalar trace is in the span of \(F,TF,JF\), from the actual terminal primitive alias and true seventh bank. Its two earlier living zeros at \(1,j\) determine the trace up to scale. A representative is
+\[
+ K=(j-1)F(1)F(j)\,JF -
+      \bigl[(j-T)JF(1)F(j)+(T-1)JF(j)F(1)\bigr]\,F .
+\]
+It is nonzero: at least one \(F(1),F(j)\) is nonzero by \(\tau_9\ne0\); if the other is zero its \(JF\)-read is nonzero at the nonzero \(D_5\)-root. If both are nonzero, the three polynomials \(F,TF,JF\) are independent (test \(JF\) at a proper \(D_5\)-root). The true \(D\phi\)'s trace is a nonzero multiple of \(K\): vanishing scalar trace would make it \(U+wP_4\), already detected by the five early heads and cores.
+
+Write the actual raw polynomial of \(D\phi\), after this nonzero scaling, as \(K+P_*Q_4\), with \(\deg Q_4\le4\). Its true repeated read at actual raw11 is zero at \(T=1\), where \(K(1)=0\) and its actual head is nonzero, so \(Q_4(1)=0\). The same polynomial vanishes at the five preceding exterior raw clocks. Therefore \(K+P_*Q_4\) is divisible by \((T-1)\) times their monic degree-five hull in \(T\), with an affine quotient. By the genuine \(\phi\)-fit that raw hull is proportional to \(f_*\) modulo \(P_*\). In particular the three remainders of
+\[
+            (T-1)f_*,\quad T(T-1)f_*,\quad K
+                \pmod {P_*}
+\]
+have zero determinant in the degree-two coefficient basis. There is no assumption of a scalar seventh fit beyond the actual trace and raw head polynomial; the repeated physical 11 read is essential to this divisibility.
+
+#### Small exact projections
+
+With the displayed order of the three columns, direct polynomial remainder and factorization give this determinant as
+\[
+ \frac{j^7 t^2(j-1)^4(k+1)(jk+1)(h+t-2)\,S(j,k)}
+             {118125000\,k^4},
+\]
+where
+\[
+ \begin{split}
+ S(j,k)={}&j^3(9k^4+31k^3+31k^2+k)
+          +j^2(-6k^4+6k^3+57k^2+64k-1)\\
+          &+j(-16k^3-27k^2+14k+41)-10k^2-28k-22 .
+ \end{split}
+\]
+The factors \(j,t,j-1,k\) are genuinely nonzero. None of the four remaining alternatives is discarded without a check.
+
+In (1) the second and third coefficients solve for \(h,t\) using \(x\ne0\) and \(xy\ne0\); the derivative at the actual repeated clock \(X=x\) gives
+\[
+                      (k+1)(j-1)^2+2j^2 F_0'(x)=0 .
+\]
+This legitimately eliminates \(k\) because \(j\ne1\). Substitute \(y=jx,\ R=k/x\) and these expressions into the fourth and fifth coefficient numerators of (1), yielding two polynomials \(A,B\) in \(x,j\) (remove only powers of \(x,j,j-1\) when present). Their exact \(x\)-resultant, after deleting the guarded \(j^{120}(j-1)^{90}\) and nonzero rational content, has degree 60 in \(j\).
+
+For each of the four factors \(k+1,jk+1,h+t-2,S\), substitute the same expressions and clear the same guarded denominators; compare its exact \(x\)-resultant with \(A\). After removing only powers of \(j,j-1\) and scalar contents, the residual degrees are \(15,15,30,75\), respectively, and their four exact characteristic-zero gcds with the degree-60 base are all one. These are necessary padded resultants even if a leading coefficient drops at the actual root; the proof never divides by an unearned polynomial leading coefficient or assumes integral unknown tableau clocks. The companion constructs and checks the determinant identity and these exact small pair projections.
+
+This contradiction excludes equal-clock raw11 followed by raw12, with the original nonzero retaps at both 11 and 12. It does not exclude the same raw11 when actual12 lives.
+
+### Equal-clock raw11: the true seventh detector also excludes living12
+
+**Scope.** Same exact real aligned proper nonlocal maximal-anchored-nine full-fourth length-three literal-third chart and first living9 with nonzero \(\tau_9\), living10, as in the preceding proof. Suppose raw11 repeats earlier living \(x\), with the other living clock \(y\). This addendum shows that the checked characteristic-zero determinant in that proof can be used **before reading physical12**, and then rules out living12 as well. It keeps the original raw12 packet/replay unchanged and adds no arithmetic. This is an exclusion of equal-clock raw11 in this particular earlier chronology, not a conclusion for distinct-clock raw11/living12, raw10, or other charts.
+
+The actual off-clock tap at 11 is zero by \(Du=0\); the same-clock tap is genuinely \(\phi_{11}/u_x\ne0\). Define \(\phi=Au,\ \Omega=A\phi\), and use the true raw fits and living scalar model from the repeated-abscissa proof above. The true \(\Omega=0\) through11 makes \(L(x)=0\); the resulting scalar identity is
+\[
+ g=J f+\lambda F_0=\ell(X-x)f+\mu(X-x)(X-y) f',
+ \qquad \mu\ne0,\quad f'=XP ,
+\]
+where \(g\) is the true \(\Omega\)-read at nonterminal living sites.
+
+**The conditional seventh test only needs a genuine vector through11.** Suppose a nonzero \(v_7\in F_7\) clears through11. In the exact seventh bank, if its true scalar trace were zero it would be in \(U+wP_4\), already detected by the cores and five earlier raw heads. Otherwise the two original living zero reads at \(x,y\) fix its scalar trace as a nonzero multiple of \(K\) in the proof above. In the normalized coordinate \(T=X/x\), its actual raw polynomial is \(K+P_*Q_4\) after scaling. Since the earlier living and actual raw11 have the same \(T=1\), and the actual raw11 head is nonzero, \(Q_4(1)=0\). The five earlier true raw zeros give the other five distinct factors. Thus the exact same degree-seven divisibility gives the same three-column remainder determinant and the same already replayed impossible projections. None of these steps uses the physical12 status or a particular source of \(v_7\). It follows that the actual \(F_7\) is detected through11.
+
+Both \(D\phi\) and \(D(Xu)\) are true \(F_7\) and clear through11. For \(D\phi\) this is strictness since \(\phi\) clears through10. For \(D(Xu)\), its physical11 direct \(D\)-terms are zero from the actual off-clock tap and the repeated donor's zero clock difference. Its two-step term is zero because \(A(Xu)=X\phi-\Omega\) already clears through10. Hence
+\[
+                          D\phi=D(Xu)=0.
+\]
+
+**Read actual living12.** Its clock \(r\) differs from the earlier living \(0,x,y\). The true \(D\phi\)-read at 12 has only its adjacent possible donor, and no square term because \(\Omega\) clears through11. Thus \((x-r)A_{12,11}\phi_{11}=0\) genuinely pays \(A_{12,11}=0\), and \(\Omega_{12}=g(r)=0\). But \(\mu(r-x)(r-y)f'(r)\ne0\) since \(r\ne0,x,y\) and the actual complete head polynomial satisfies \(P(r)\ne0\). The scalar identity thus implies \(f(r)\ne0\).
+
+For the two actual weighted taps \(\xi_x=A_{12,\mathrm{living}\ x}u_x,\ \xi_y=A_{12,\mathrm{living}\ y}u_y\), their sum is the genuine \(\phi_{12}=f(r)\). Yet \(Du=0\) and \(\Omega_{12}=0\) give \((x-r)\xi_x+(y-r)\xi_y=0\). The true \(D(Xu)\)-read gives \(x(x-r)\xi_x+y(y-r)\xi_y=0\) as well: \(A^2(Xu)_{12}=0\) because \(A(Xu)=X\phi-\Omega\) clears through10 and the only later possible donor is 11, whose actual tap was just killed. The two distinct nonzero clock differences and \(x\ne y\) now force both weighted taps zero, contrary to \(f(r)\ne0\).
+
+Thus neither physical12 status is possible (the separate raw12 route is already in the proof above). The original same-clock 11 tap was retained throughout. No higher column, new clock-place test, or assumption on the retaps beyond physical12 is needed.
+
+### Exact coefficient check
+
+From this directory run `python -B erk12-maximal-nine-equal-eleven-replay.py`. It verifies the seventh determinant factorization, the degree-60 projection after removal of the guarded factors, and coprimality with each of the four factor projections of degrees 15, 15, 30 and 75. The living-stage-twelve deduction uses the same guard and no new arithmetic. Neither argument excludes a fresh raw followed by a living stage, a living stage eleven, or unrestricted real width 19.

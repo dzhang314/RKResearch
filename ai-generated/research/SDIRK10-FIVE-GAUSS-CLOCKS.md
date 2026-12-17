@@ -247,7 +247,42 @@ The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be
   positions are split between rows 2/3 and rows 4/5.
 
 - [Both outsiders in rows 4 and 5 in the progressed opening](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md)
-  are excluded when the first-three parameter is nonzero, whether either quadratic defect is zero or nonzero. Both outsiders in rows 2 and 3 remain separate.
+  are excluded when the first-three parameter is nonzero, whether either quadratic defect is zero or nonzero.
 
 - [Zero-parameter progression at rows 2 and 3](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-AP.md) is excluded in both the binary and nonbinary cases.
 - [Nonzero-parameter progression at rows 2 and 3](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP.md) is excluded in every fresh, repeated, zero-defect, and lost-degree case.
+
+## At least three physical outsider stages at width fifteen
+
+**Scoped consequence.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten with exactly five nonzero pooled numerical abscissae would have at least **three physical stages** whose abscissae are outside those five. The five pooled labels are the shifted five-point Gauss nodes. This is a statement about physical rows, including rows with zero individual weight and repetitions; it is not a lower bound of three extra *distinct* labels. It leaves width sixteen, more than five nonzero pooled labels, and the unrestricted real 15–17 interval unchanged.
+
+### Physical versus pooled clocks
+
+Pool \(b_i\) at each numerical abscissa. Scalar order ten is exact through degree nine. With exactly five nonzero pools the nodal quintic is orthogonal to degrees zero through four, so it is the shifted Gauss quintic. Each pool is positive by testing the square of its degree-four cardinal. An outside physical stage is one whose label has zero pool; if that label occurs once its individual weight is zero, but if two outside stages share a label their opposite weights need not individually vanish. Handle the latter possibility before assuming any individual zero or \(qG=0\).
+
+1. **Zero outside stages.** The existing first-five Gaussian theorem excludes this. Its proof actually rules out a width-fifteen tableau whose initial five physical rows are all Gauss, regardless of later clocks. It uses the literal saturated \(E_3,E_4\) and exact forty-resultant rows; forbidden duplicate contraction uses the unconditional fifteen-stage floor, not preservation of five physical labels. The strengthened local reading is already explicit in the one-outsider note.
+2. **Exactly one outside stage.** Use the [full single-physical-outsider proof](SDIRK10-FIVE-GAUSS-UNIQUE-OUTSIDER.md) (head, tail, and both late slots in the first five); no extra chronology assumption.
+3. **Exactly two, at the same numerical outside label.** Split \(qG=0\) from \(qG\ne0\) before touching their individual weights. The [clean-output proof](SDIRK10-FIVE-GAUSS-CLEAN-SAME-OUTSIDER.md) covers the former and proves any individual zero it uses. In the nonzero weighted-defect branch the [reflected-window theorem](SDIRK10-FIVE-GAUSS-COMMON-REFLECTED-OUTSIDER.md) covers the latter: the first-five forward and last-five weighted adjoint cuts each demand an outsider, so under exactly two occurrences there is exactly one in each boundary window; the shared numerical clock is excluded. Do not use the distinct-singleton reasoning here.
+4. **Exactly two, at different labels.** Both are physical singletons, so both individual weights vanish. The five positive pools now give exactly five individually weighted labels, and the dirty five-active-label theorem forces \(qG=0\). At least one outsider is in the first five by item 1. If exactly one is early, use the [twice-strict corollary](SDIRK10-FIVE-GAUSS-TWICE-STRICT.md#why-it-applies-to-two-distinct-outsiders-one-early): with seven physical labels the \(K\)-cardinals cost degree six, and its actual last-four raw argument pays the required Gaussian suffix even if the other outsider is near the end. No condition on actual rows six and seven is added. So assume both outsiders are in the initial five. The last individual weight is nonzero by literal deletion; \(qL=qY\) makes its clock \(1-\gamma\), hence the first clock \(\gamma\) is Gaussian by reflection. The only physical placements are \(\{2,3\},\{2,4\},\{2,5\},\{3,4\},\{3,5\},\{4,5\}\). Now the actual last four are Gaussian automatically; the standard \(K\)-clean count used by the local proofs applies.
+
+### Complete split with both distinct outsiders early
+
+Normalize \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ u=x_2-1,\ \kappa=1+2u-u^2\). The true second stage cannot repeat the first or it is a padded duplicate. For \(y=1+u,z=x_3,t=L_{32}\) the paid third-row equation is
+\[
+          3d_3-2z g_3-2h_3=-2tu(z-1-2u)=0.
+\]
+This is the literal substitution in \(d=\tfrac23(Xg+h)\) from \([L,M]\mathbf1=0\), not an extra assumption about chronological order by clock. When \(t\ne0\), \(z=2y-1\), the progression. When \(t=0\), \(z=1\) and \(z=y\) are padded duplicates. Otherwise the true \((X-I)g=\kappa Ng\) at the third gives \(g_3=g_2\) and the zero-mutual-tap reads give \(z=4-y\), STAR. These alternatives hold also when \(\kappa=0\).
+
+**Zero \(\kappa\) forces placement \(\{2,3\}\).** The second normalized clock is \(2\pm\sqrt2\); the third is \(2\mp\sqrt2\) in STAR and \(3\pm2\sqrt2\) in AP. None is a Gaussian ratio. At the existing simple split place 211 all Gaussian physical nodes are distinct nonzero elements of the prime field, so all their ratios reduce into that field. But \(2\) is nonsquare there (\(211\equiv3\bmod 8\)); the displayed equalities would put a root of \(\theta^2=2\) in the prime field. This uses the same coefficient place with \(\sqrt2\) adjoined and no reduction of an unknown outsider. Thus the [exact zero-\(\kappa\) STAR](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-BINARY-STAR.md) and [zero-\(\kappa\) AP](SDIRK10-FIVE-GAUSS-ZERO-KAPPA-AP.md) packets, both nonbinary and binary, meet their intended placement. STAR's binary proof consists of \(\ge3\) dirty, unequal-/equal-\(h\) two dirty, and sole dirty; \(g_1=1/2\) makes zero dirty impossible.
+
+**All-Gauss first three imply the centered nonzero-\(\kappa\) progression.** For the \(\{4,5\}\) placement the first three are Gauss and distinct. The already tracked Gauss triple lemma precludes STAR. Equivalently at the split place 211 the deviations from 106 are \(0,\pm24,\pm51\). A STAR sum \(a+b=4\gamma\) would force a sum of two different deviations to be \(1+4d_\gamma\bmod211\), none of which occurs: \(1,\pm96+1,-6,8\) are outside the possible pair sums modulo 211. For a three-term progression the two-end deviation sum is twice the midpoint deviation, and the distinct pairs give only the reflected pairs about 0. The actual centered Gauss progression follows by simple split preservation of distinctness. Its \(\kappa\ne0\) follows by the same nonsquare guard. This is the fixed regular first-three Gaussian model of the four both-late AP proofs, not an assumption about \(g_4,g_5\).
+
+For the remaining nonzero-\(\kappa\) split use the actual placement:
+
+| Physical outsiders | Zero-mutual-tap STAR | Nonzero mutual tap AP |
+| --- | --- | --- |
+| \(\{2,3\}\) | [two-early STAR proof](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-STAR.md) | [complete division ledger](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP.md) |
+| One of \(\{2,3\}\), one of \(\{4,5\}\) | [mixed STAR proof](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-MIXED-STAR.md) | [mixed AP proof](SDIRK10-FIVE-GAUSS-TWO-DISTINCT-MIXED-AP.md), including clean fourth/fifth and repeated old fifth, exact fixed 16+16 initial frames |
+| \(\{4,5\}\) | impossible by the actual first-three Gaussian cut just stated | [both-late AP pieces](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md) partition \(g_4,g_5\) as nonzero/nonzero, nonzero/zero, zero/nonzero, zero/zero; all four have peer acceptance |
+
+The [complete nonzero-parameter progression for rows 2 and 3](SDIRK10-FIVE-GAUSS-BOTH-EARLY-AP.md) supplies the remaining cases, including actual first-four rank before the conditional clean-fifth test. This argument uses written proofs and exact replays, not a new Lean certificate for the whole census.

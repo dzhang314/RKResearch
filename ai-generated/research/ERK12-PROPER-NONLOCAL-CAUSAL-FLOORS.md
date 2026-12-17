@@ -5960,3 +5960,305 @@ Run the [final replay](erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted
 Together with the earlier complete first-nine floor,
 first-ten repeated check and two-off-grid distinct check,
 this proves the stated scoped floor eleven.
+
+
+## Common first-eleven early-fifth and actual twelve-retap cut
+
+**Scope.** Real strict aligned width-19 ordinary ERK12, proper
+nonlocal/no-local-\(L_6\), original active mixed 15/16, wholly raw
+\(F_5\), full raw rank-seven \(F_6\), \(U=F_2=\mathbb R d_0\), true
+\(\sigma=h\odot v,\ v=Ad_0\), zero numerical \(h\)-pools and some
+nonzero numerical \(\sigma\)-pool. Assume first proper living at
+actual11 and 13/14 genuinely mixed (either order). We exclude:
+(i) every repeated 13/14 checkpoint; (ii) distinct 13/14 with
+exceptional label \(e=0\) represented by two exterior zero raws;
+(iii) distinct 13/14 with \(e=0\) omitted and actual raw12 proper.
+The remaining distinct charts with \(e\) proper, or with \(e=0\)
+omitted and raw12 the third off-grid label, are not excluded.
+There is no new first-proper ordinal floor or unrestricted bound.
+
+Write \(Y=1-C\), with proper reflected \(a\) at the inlet,
+\(c\) at the living 13/14 read, \(u,t\) at 17/18, and \(b=Y_{11}\).
+The actual raw at 12 has clock \(x_*=Y_{12}\). Since only five
+proper sites live and 16–18 are fixed, this is always raw under
+the first11 and mixed hypotheses. All of 3–10 are actual
+exterior raws. We use the established eight-label gauge: one
+preterminal label \(e\) is not a singleton; in forward notation
+the critical pair at 4/5 has clock \(z=2q,\ q=c_3\ne0\).
+Let \(J,G\) denote the old reflected density functions only
+when used in the distinct-checkpoint compensation.
+
+## One paid early scalar test, with both true zero/repeat reads
+
+The previous first-ten omitted-origin proof paid two genuine
+fourths clearing through actual6, and their two strict fifth
+advances clear through actual7. This is an early-cut identity
+independent of the first proper ordinal. We use it only when
+\(z\) is **off-grid**. Put \(x=c_6,y=c_7\) in physical forward
+coordinates, \(F(X)=X^2(X-2q)^2\) and \(P(X)=X(X-q)(X-2q)(X-x)\).
+With \(Z=C/q\) and \(v'=v/(\gamma q^2)\), \(\gamma=c_2\ne0\),
+the ordinary fourths are the normalized \(F\)-polynomial minus
+\(4(Z-2)v'\), and the normalized \(P\)-polynomial, each with its
+literal2 correction. Their cleared actual reads at 3 and 6 use
+\(v'_3=-1/4,\ v'_6=(x/q)^2(x/q-2)/4\). Raw6 is fresh and
+nonzero. The tracked row-seven two-primitive veto forbids
+return to raw3; a second raw at \(2q\) is also impossible.
+A repeat of raw6 is considered below, not discarded.
+
+Let \(w\) be the gauged true fifth and \(W\) its exterior reads
+in any common nonzero scale; when \(e=0\) these are \(D_5\) on
+the actual nonzero exterior labels. The two exterior reads at
+\(z\) are equal and nonzero. The real unequal \(v\)-reads at
+4/5 force the quadratic correction of each fifth to have root
+2 in \(Z\), and pay its \(w\)-coefficient. In physical
+coordinates let \(J_i\) be 60 times the primitives of \(F,P\),
+respectively. Put
+\[
+ L_i(s)=W(2q)J_i(s)-J_i(2q)W(s),\quad
+ T_i(y)=(x-y)F(x)L_i(q)+(y-q)q^4L_i(x).
+\]
+These are the same prior scalar and affine refunds, scaled
+without any variable division: \(T_i\) comes from interpolating
+\(L_i/F\) at \(q,x\), with a common cleared denominator.
+For distinct nonzero \(y\) the two real zero fifths at raw7
+give \(L_1(y)T_2(y)-L_2(y)T_1(y)=0\), eliminating the same
+actual \(v'_7\). If \(y=x\) belongs to the other early
+off-grid double, its two unequal \(v'\)-reads and the same
+literal \(W(x)\) instead give **both \(L_i(x)=0\)**.
+
+If raw7 is numerical zero in the represented \(e=0\) case, its
+actual \(w_7\ne0\): zero total \(hw\) on the two exterior zero
+raws would make both vanish if either did, contradicting the
+nonzero \(\sigma w\)-pool there. Both primitives are zero at
+zero. The two actual fifth equations therefore still give the
+same determinant at \(y=0\) with a **formal** \(W(0)=D_5(0)\ne0\):
+using any nonzero replacement for the common row factor \(w_7\)
+only scales that determinant. No actual zero-raw value is
+identified with \(D_5(0)\). If \(e\) is proper and raw7 is
+numerical zero, this is its singleton. Its actual \(w_7=0\)
+and \(v'_7\ne0\) by the nonzero \(\sigma\)-pool, so both
+\(T_i(0)=0\). These are true row7 conditions with no padded
+physical evaluation.
+
+## The shared whole-\(K\)-pool cofactor
+
+Use the established \(U_A=VA,\ K=U_AA\) and
+\(K=\beta M+hR_3+s_*\sigma\), with
+\(M(Y)=Y^2(6Y^2-15aY+10a^2)/120\) and \(s_*\ne0\).
+For a proper singleton \(r\) with both its actual \(K\)-reads
+zero, zero total \(h\) gives
+\[
+ s_*\,\bar\sigma(r)=-\beta_r M(r).
+\]
+All eight nonzero numerical \(\sigma\)-pools are barycentric on
+the reflected exterior hull. Put \(E_y=(1-y)\mathcal L_6(2y-1)\)
+when forward zero is absent from that hull and
+\(E_y=\mathcal L_6(2y-1)\) otherwise; \(\mathcal L_6\) is the
+standard Legendre polynomial. The extra hull factor \(Y-1\)
+in the latter case cancels \(1-y\) in the previously paid
+\(\beta_yD_5'(y)=-1/[42(1-y)\mathcal L_6(2y-1)]\).
+For the off-grid forward labels \(v\) put
+\(\mathcal D(y)=\prod_v(v+y-1)\). If both \(a,r\) are the
+stated whole zero pools, the true comparison is
+\[
+                 M(r)E_a\mathcal D(r)-M(a)E_r\mathcal D(a)=0. \tag{1}
+\]
+This does not identify a raw \(K\)-zero alone with a whole
+pool. A later same-clock case will change (1).
+
+## Repeated 13/14, with the actual raw12 tap retained if necessary
+
+The original proper calibration supplies \(VD=0\),
+\(D=AY-YA-A^2\), \(V\) stopping through14, and the h-neutral
+\(v_0\) at \(a\) with \(Dv_0=0\). At real same-clock mixed
+13/14, the other h-neutral carrier on those two adjacent
+coordinates has \(Dv_c=0\): it clears through14 by strictness
+and equal clocks; the four paid ordinary moments kill
+16–19, and \(hD\) kills raw15. For the fourth moment the
+accessory dies on \(Dv_0\). As in the tracked repeated
+proof, \(K=0\) on both actual 13/14 sites gives
+\(\beta v_c,\sigma v_c\ne0\) from the active raw and
+\(M(c)\ne0\). These arguments do not swap the actual raw and
+living member. Both \(H=VYD\) and \(U_AD\) therefore lose
+their affine accessory, and their \(hP_4\) rows vanish at
+\(a,c,u,t\).
+
+Actual raw12 cannot be at \(a,c\): each already has its
+real late raw, and if one is the exceptional proper double
+its other member must precede first proper living by the
+tracked nonzero \(g\)-advance. Nor is \(x_*=u,t\):
+the actual adjacent \((U_AD)_{12}=(x_*-c)K_{12}
+=(x_*-c)^2(U_A)_{12}\) would be nonzero at such a root.
+Both later \(V\)-taps at 13/14 have clock \(c\), so
+\(H_{12}=c(VD)_{12}=0\). Thus \(H=0\). Let
+\(S=V(Y-c),\ Z=SA=U_A(Y-c)-K\). We have \(SD=0\), \(S\)
+stops through12, and
+\(S_{12}=h_{12}(x_*-c)(x_*-a)\theta\ne0\),
+\(\theta=1-a/(2t)\).
+
+Use the already verified two true sixth rows
+\(R^1=ZA,\ R^2=[U_A(Y-c)]A\), their affines \(\Lambda_i\)
+and compensated rows \(R^i-\Lambda_i Z=\beta B_i+hN_i\).
+They are the density provider of the first-ten repeated
+proof, calibrated on the real \(v_0,v_c\). Both \(R^i\)
+and \(Z\) are supported through11 even before any
+\(12\leftarrow11\) claim. Hence each \(N_i\) vanishes at the
+actual raw12 and at the real late active raws at \(a,c\).
+
+* If \(x_*=b\), keep the actual \(g=A_{12,11}\).
+  At living11, \(Z_{11}=S_{12}g,\ R^1_{11}=0\), and
+  \(R^2_{11}=(R_1(b)/\theta)Z_{11}\), where \(R_1\)
+  is the calibrated affine in \(U_A\). The \(\beta_b B_i(b)\)
+  terms are not dropped: \(N_i(b)=0\) from the actual raw12.
+  Eliminating \(Z_{11}\) gives
+  \(B_1(b)(\Lambda_2(b)-R_1(b)/\theta)-B_2(b)\Lambda_1(b)=0\).
+  No division by \(g\) or \(Z_{11}\) is made. The 60 fixed
+  density comparisons fail.
+* If \(x_*\ne b\), the real \(SD_{11}=0\) gives
+  \(A_{12,11}=0\). Thus \(Z,R^1,R^2\) vanish at living11.
+  This is exactly the old first-ten repeated clock-affine
+  test (1) with its three raw spline roots \(a,c,x_*\) and
+  the living test \(b\): it only needs these zeros and the
+  true \(u,t\) density reads, not two raws at \(x_*\).
+  Its existing leader and \(Y=1\) guards fix \(x_*\) by that
+  affine and exclude numerical forward zero. Since \(x_*\)
+  also avoids all five proper labels, \(d_*=1-x_*\) is a true
+  off-grid label, with one member after first proper11.
+
+Close the latter inventory as follows. If \(e=0\) is omitted,
+\(a,c\) have two true late zero \(K\)-reads each, and the
+early exterior labels are the two entire off-grid doubles
+\(z,s\) and four singleton reads \(d_*,1-b,1-u,1-t\). Apply
+(1) for \(r=c\), and the early fifth test. If \(e=0\) is
+represented, replace \(s\) by the **complete** exterior
+zero pair; the fixed early nonzero set apart from \(z\)
+is then \(d_*,1-b,1-u,1-t\). Again use the single early
+fifth test, allowing actual raw7 at zero.
+
+If \(e\) is proper outside \(a,c\), both are still
+whole zero pools. The two off-grid labels are known: if
+\(z\) is off-grid they are \(z,d_*\), and \(q\) is one of
+\(1-b,1-u,1-t,d_*\). If \(z\) is the proper exceptional
+label, then \(q=z/2\) is off-grid by the old mod-five
+Lobatto distinction. In this case the affine clock
+evaluated at \(x_*=1-q=(1+Y_e)/2\) is a checked unit;
+thus the two off-grid labels are \(q,d_*\). The whole
+cofactor (1) alone excludes these fixed cases.
+
+Finally let \(E\in\{a,c\}\) be the exceptional proper
+reflected label and \(m\) the other. The sole early raw
+at \(E\) is earned by the old nonzero \(g\)-advance; the
+other raw and its living mate are late and have \(K=0\).
+The critical completed \(z\) is off-grid. Apart from that
+double, the actual earlier labels are
+\(1-b,1-u,1-t,1-E,d_*,0\); zero is a singleton.
+For the early \(E\)-raw, the existing two late zero
+\(K\)-reads and the two true pooled products of
+\(g=G_5(C)\mathbf1-w/\nu-\xi d_0\) give
+\((s_*\bar\sigma(E)+\beta_E M(E))g_i=\beta_E M(E)G_5(1-E)\).
+Anchor \(s_*\bar\sigma(m)=-\beta_m M(m)\) by its whole
+late zero pool. Put \(U=\beta_E M(E)P'_{\rm raw}(E)\),
+\(V_*=\beta_m M(m)P'_{\rm raw}(m)\), where \(P_{\rm raw}\)
+is the full reflected exterior hull. We obtain the real
+early \(w_i/\nu=-V_*G_5(1-E)/(U-V_*)\).
+The denominator is nonzero since the right side of the
+earlier \(g_i\)-equation is nonzero. In the replay use
+the homogeneous scale \(U-V_*\): \(W=(U-V_*)G_5\) except
+at the early \(E\)-raw, where \(W=-V_*G_5(1-E)\). The old
+gauge is real at every other exterior. Apply the same
+early fifth tester with this paid \(W\), including its
+singleton-zero rule at raw7. This needs **no** scalar tap
+cardinal at first proper11.
+
+## Distinct 13/14: a fixed split and a co-clock weighted fold
+
+The actual \(VD=0\) cuts \(A_{14,13}=0\) and gives the
+calibrated off-grid raw \(d=q_*\) at 13/14, with \(K\)
+stopping through11. At raw12, \(K_{12}=0\), so it cannot
+be a second actual \(d\)-raw: their equal \(K/h=0\) would
+give equal \(v\), contrary to the true double contrast.
+It cannot be at \(a\) in the \(e=0\) cases under review
+because that is the proper singleton raw15. Write
+\(d_f=1-d\). The other \(d\)-raw therefore occurs before11.
+
+If \(e=0\) is represented, the eight raw labels are the
+five proper singletons, numerical origin and the off-grid
+\(z,d_f\). After removing the actual \(a\)-raw, the late
+\(d\)-raw and raw12, the early donors apart from the
+completed \(z\)-pair are on the fixed labels \(d_f,0\) and
+the proper labels excluding \(1-a\) and excluding the
+raw12 label if proper. The zero pair is completed early
+unless one member is raw12. In either case raw6 is
+nonzero so cannot repeat at 7; all other nonzero labels
+besides \(z\) occur only once through10. The early fifth
+test covers both raw12 role types.
+
+If \(e=0\) is omitted and raw12 has proper reflected
+label \(r\), the early labels are the entire doubles
+\(z,s\) (the third off-grid label is \(s\)), plus
+\(d_f\) and the three proper labels other than \(a,r\).
+If \(r\ne b\) its living site is after12, so (1) applies.
+If \(r=b\) the real \(A_{12,11}\) is kept. Put
+\[
+ D_*=(b-c)(b-d),\quad
+ T_* = D_*\theta/R_1(b)+2b-c-d,\quad
+ B_b=\beta_b M(b),\quad K_b=K_{11}.
+\]
+Here \(R_1(b)\ne0\) since its only root is off-grid \(d\).
+By the genuine two-step \(H=VYD\) expansion from the
+first-nine distinct-tail proof, on the actual two \(b\)
+sites
+\[
+                 \bar H(b)=D_*\beta_b L(b)-T_*K_b .
+\]
+Indeed \(K_b=(U_A)_{12} A_{12,11}\), and the weighted
+sum of \(U_A\) on the pair is \(\beta_b L(b)\) since its
+\(h\)-pool is zero. The literal extra terms from 12 are
+\(-D_* V_{12} A_{12,11}-(2b-c-d)K_b\); the first uses
+\(V_{12}/(U_A)_{12}=\theta/R_1(b)\). This is not a
+cancelled same-clock retap. The actual raw12 comparison
+is \(J(b)=\lambda G(b)\); the full accessory-compensated
+row has at this zero \(h\)-pool
+\(\bar H(b)=\lambda(b-a)(K_b-B_b)\).
+Together with \(K_b=B_b+s_*\bar\sigma(b)\) and the actual
+whole anchor \(s_*\bar\sigma(a)=-\beta_a M(a)\), this gives
+\[
+ G(b)\big[D_*\beta_b L(b)-T_*(B_b-\beta_a M(a)
+                      P'_{\rm raw}(a)/P'_{\rm raw}(b))\big]
+  +J(b)(b-a)\beta_a M(a)P'_{\rm raw}(a)/P'_{\rm raw}(b)=0 .
+\]
+Clearing the known factors gives a different linear
+combination of the same two off-grid hull products as
+(1). It uses no vanishing \(K_{11}\) or vanished physical
+tap.
+
+In either omitted-origin case these pool equations have
+degree at most one in \(s\) when \(q\) is fixed and at
+most two when \(q=s\), \(z=2s\). Test the early primitive in
+the resulting monic linear/quadratic algebra. In the
+distinct case if none of actual q,6,7 uses \(s\), the
+previous 1800 fixed \(d_f+\)four-proper tests already
+apply to this subset. In the repeat case that fixed test
+is redone only with its different earned \(d_*\). When
+actual6/7 repeat, it must be at \(s\), which is split
+earlier and complete by 7; use the two \(L_i\) zeros
+instead of the distinct third read.
+
+### Exact replay
+
+The single companion reuses the audited density/affine and
+Lobatto providers, and keeps the entire first-ten transcript.
+It uses only fixed proper roles at 239 and 283 (the second
+prime for the specified quadratic/reverse distinct groups),
+or their previously valid simultaneous proper complement.
+A nonzero guarded coefficient makes each clock extension
+monic; an exact quadratic quotient tests the multiplication
+norm of the same polynomial early-row kernel. For any exact
+real role, these are identities among its known algebraic
+proper clocks and its earned rational or monic root
+extensions. Nonzero norms in the selected residue place
+therefore exclude an exact zero; no tableau coefficient or
+literal unknown state is reduced. Each printed triple is
+(count, unit product, complement count). Run the [shared replay](erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py) with the tracked first-ten omitted-origin final replay as the first argument and its unchanged nine provider arguments. An independent replay returned the same 1,416-byte transcript (SHA-256 `22ae5ef6bcb42d6bb992cb93a272045c0e2dd105e8f52d167f03cbdd69353886`).
+No assertion is made about either of the remaining distinct
+branches.

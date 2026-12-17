@@ -307,6 +307,61 @@ order-21 output weights and rounding each once to nearest binary53
 of the output weights. It says nothing about rounding the stage
 matrix, arithmetic inside a step, or accuracy of an ODE solve.
 
+### Exact stability is independent of the head grid
+
+**Claim.** The original and centered heads give the same exact rational stability function at every order \(p\) in the retained-block construction, including any common block cap. More generally the two instantiations may use any admissible head grids with the same scalar moment functional through degree \(t\) at each target \(t\), common pins and block partition, and common decoder-bank choices. Within each block all literal or virtual head rows must use the same frozen decoder that is used in the weighted lift. This is a written algebraic identity, not an inference from sampled amplifications or a statement about rounded or nonlinear methods.
+
+
+**Single-lift moment transfer.**
+
+Work over the paid coefficient ring with formal \(v=z/(1-z)\). For a diagonal-one tableau define the scaled scalar stages \(y=(I-v(A-I))^{-1}\mathbf1\); this is a finite polynomial vector. The stability function is \(R(z)=1+v\,b^{\mathsf T}y\), so the desired assertion is the invariance of the \(f=1\) read in the following moment family:
+\[
+    \mu(f)=\sum_i b_i f(c_i)y_i .
+\]
+An append does not affect earlier entries of \(y\), independently of any change to output weights.
+
+At one lift of target \(t\) use decoder length \(q\), and write \(a=t-q-1\). Let \(y_0,\mu_0\) denote the actual old scaled stages and actual old output moments, with any already appended zero-output probes included. On the new head and pin coordinates, before folding, write \(U\) for the corrected old feed, \(S=B-I\) for the strict new block, and \(L_f=(w_i f(c_i))_i\). Thus
+\[
+    y_+=\mathbf1+v U y_0+v S y_+,\qquad
+    \mu_+(f)=L_fy_+ .
+\]
+Put \(P_j=\prod_{k=1}^j(X-\eta_k)\), \(P_0=1\). The actual adjoints are
+\[
+     L_{P_j}S=-L_{P_{j+1}}/(j+1),\quad
+     L_{P_j}U y_0=\mu_0(h(P_j)),\qquad 0\le j<a,
+\]
+where \(h(P_j)=J^*P_j-G(P_j)\), \(\deg h(P_j)\le j-1\), and \(h(P_0)=0\). Here \(G\) and \(h\) depend only on the common pins. These adjoints immediately give the descending recurrence
+\[
+ \mu_+(P_j)=\mathcal I_t(P_j)
+      +v\,\mu_0(h(P_j))-\frac{v}{j+1}\,\mu_+(P_{j+1}),\qquad j<a,
+\]
+where \(\mathcal I_t\) is the scalar quadrature functional through degree \(t\): \(\mathcal I_t(X^i)=1/(i+1)\) for \(i<t\) and \(\mathcal I_t(X^t)=0\). Equivalently, \(L_{P_i}S^k=(-1)^k i!L_{P_{i+k}}/(i+k)!\) for \(i+k\le a\), then zero.
+
+The two terminal readouts are \(f=P_a\) and \(f=XP_a\). Both vanish on every pin, and \(S\) has only pin rows, so \(L_fS=0\). Each head's uncorrected strict feed is exactly \(E_x(J-\mathrm{id})D\), with one common decoder \(D\) of length \(q\), padded by zero on coordinates outside its frozen prefix. The pin-only correction of \(U\) does not change this. A previously retained head has this same strict feed because it was originally born from that very \(D\); its virtual copy preserves the feed and uses its own identical diagonal. Define the polynomial \(F(X)=\sum_{k=0}^{q-1}(D y_0)_k X^k\), with coefficients in the formal \(v\)-polynomial ring. Then
+\[
+     \mu_+(f)= \mathcal I_t(f)+v\,\mathcal I_t(f(J-\mathrm{id})F)
+                   \qquad(f=P_a,\ XP_a).
+\]
+In the second formula the product has degree at most \(a+1+q=t\), not \(t-1\). The specified top moment therefore matters, and no moment above degree \(t\) is used. The first formula is paid through degree \(t-1\). There is no head–pin separation assumption; a coincident pin contributes zero to either formula because of its \(P_a\) factor.
+
+Consequently \(\mu_+\) on all \(f\) of degree \(\le a+1\) is determined by \(\mathcal I_t\), the pins, \(D y_0\), and the old \(\mu_0\) through degree \(a-2\) (no such reads if \(a\le1\)). Indeed \(P_0,\ldots,P_a, XP_a\) are a monic basis. If \(a=0\), the adjoint recurrence is empty and the two terminal formulas still hold. Each virtual head and its actual representative have the same clock and scaled response \(1+v E_x(J-\mathrm{id})D y_0\). Redirecting pin taps and transferring output to these representatives thus preserves every new \(\mu_+(f)\); the old weight vector is not retained as part of this new output. Equality of this moment family is an equality of polynomial responses, not equality of the two physical weight vectors or of their supports.
+
+**Chronological induction, including odd parity.**
+
+Let \(t_n=2n+\epsilon\). The common seeds at orders one/two give the start. At a block starting at \(m\) of length \(B\), the incoming order is \(P=2m+\epsilon-2\), and preparation starts from the Hilbert decoder of length \(d_0=m-1+\epsilon\). Its action on the scaled stages is a fixed Hilbert inversion of the actual incoming \(\mu_0(X^j)\), \(j\le d_0-1\). At each upgrade to depth \(d_0+k\) the newly appended zero-output probes have responses
+\[
+      1+v E_x(J-\mathrm{id})F_{\rm prev},
+\]
+where \(F_{\rm prev}\) is formed from the previous decoder's action. The enlarged old moment family has not changed. The upgraded decoder's action is the same prescribed linear combination of these probe responses and the old moments through \(P-(d_0+k)=m-1-k\), which is at most \(d_0-1\). Therefore all prepared decoder actions are head-grid invariant if the entering moment range has been earned. This uses the common exact matrix/left-inverse recipe; there is no assertion that differently chosen banks give the same decoder action.
+
+Within the block \(q=d_0+B\) is fixed, is the length used for both lift and heads, and \(a_n=2n-m-B\ge m-B\ge1\) by the actual guard \(B\le m-1\). This increases by two on each step. The new recurrence's old moments through \(a_n-2\) are therefore already available. The polynomial \(F\) is **fixed within the block** because \(D\) reads its fixed closed prefix, whose scaled stage entries cannot change under appending or folding. Conversely \(\mu_0\) in the lower adjoints uses the **actual previous weighted output**, which does change with the lift.
+
+At the last step \(n=m+B-1\), \(q=n+\epsilon\) and \(a_n=n-1\). Thus the outgoing range includes degree \(n\), which pays the next Hilbert action through \(n+\epsilon-1\) in both parities. In particular the extra \(XP_a\) read is needed to justify the odd case at this interface: relying only on \(P_0,\ldots,P_a\) would stop one degree too early. At the first step of the next block, its possible lower-adjoint old degree \(a_{n+1}-2\) is at most \(n-2\), since the new length is at least \(n+1+\epsilon\). This is also inside the range.
+
+For a bootstrap lift \(n<5\), \(q=n-1+\epsilon\) and \(a_n=n\ge1\); all head rows are fresh and use that same \(q\)-decoder. The preceding bootstrap range \(a_{n-1}+1=n\) pays both the Hilbert action through \(n-2+\epsilon\) and the old adjoints through \(n-2\). The first bootstrap uses the literally identical seeds. The last bootstrap, if there is a main block, supplies at least the just-stated next block ranges. For \(p=1,2\) there is no lift and equality is immediate.
+
+Induction now proves exact agreement of \(\mu(1)\) and hence \(R(z)\) for all matched orders and common caps. Nothing compares different block schedules, promises stability or small roundoff, or covers a different construction whose head donors come from different decoders or whose fresh feed has length greater than \(q\). No numerical checks are required for the identity.
+
 ### What centering does not fix
 
 The [scalar one-step check](one_step_storage.py) compares the two

@@ -3021,7 +3021,8 @@ if {'--physical-ten-both-six-closure',
     '--physical-eleven-four-varied-unequal',
     '--physical-eleven-four-varied-uniform',
     '--physical-twelve-unique-global-active',
-    '--physical-twelve-repeated-both-six-unequal'} & set(__import__('sys').argv[1:]):
+    '--physical-twelve-repeated-both-six-unequal',
+    '--physical-twelve-reverse-five'} & set(__import__('sys').argv[1:]):
     def check_physical_fifteen_profiles(run_both,run_five):
         from itertools import combinations
 
@@ -3186,6 +3187,9 @@ if {'--physical-ten-both-six-closure',
         twelve_count=0; twelve_unit=1
         run_repeat_twelve='--physical-twelve-repeated-both-six-unequal' in __import__('sys').argv[1:]
         repeat_counts=[0]*4; repeat_units=[1]*4
+        run_twelve_five='--physical-twelve-reverse-five' in __import__('sys').argv[1:]
+        five_twelve_counts=[0,0]; five_twelve_units=[[1,1],[1,1]]
+        five_twelve_lead=1
 
         def remove_monomial_profiles(P,X,h):
             r,s=X[:2]
@@ -3230,6 +3234,7 @@ if {'--physical-ten-both-six-closure',
                     repeat_units[k]=repeat_units[k]*u%p
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
+            nonlocal five_twelve_lead
             sc=lambda value,poly:trim([(value*z)%p for z in poly])
             sumq=lambda objs: __import__('functools').reduce(add,objs,[])
             sub=lambda f,g:add(f,neg(g))
@@ -3281,6 +3286,42 @@ if {'--physical-ten-both-six-closure',
                 for i in range(d):
                     for j,v in enumerate(G):M[i+e][i+j]=v
                 return detq(M)
+            if run_twelve_five:
+                r0=1-a
+                DL={i:card([0,*X],i) for i in X}
+                JQ={(z,i):J(DL[i],z) for z in (*X,r0) for i in X}
+                pp={i:ev(DL[i],r0) for i in X}
+                hh={i:([[],[1]] if i==y else [h[i],[]]) for i in X}
+                for R in combinations(X,2):
+                    t,s0=R
+                    case=int(y not in R)
+                    Q={i:((i-t)*(i-s0))%p for i in X}
+                    def fit(row):
+                        return [sumq(sc(Q[i]*row[i],hh[i][j]) for i in X)
+                                for j in range(2)]
+                    T={z:[sc(BW[1-z]*inv(WW[a,1-z]),v)
+                          for v in fit({i:JQ[z,i] for i in X})] for z in (*R,r0)}
+                    row=lambda z:[sc(r0-z,v) for v in T[z]]
+                    zz=bsub(bprod(bsub(T[t],T[r0]),row(s0)),
+                            bprod(row(t),bsub(T[s0],T[r0])))
+                    assert not any(zz[2*case+1:])
+                    det0=norm(P,resq(sy,zz[:2*case+1]))
+                    c0,c1=fit(pp)
+                    if case:
+                        assert len(c1)==1 and c1[0]
+                        five_twelve_lead=five_twelve_lead*c1[0]%p
+                        H=sc(-inv(c1[0]),c0)
+                        F=[]
+                        for v in reversed(sy):F=add(times(F,H),v)
+                        det1=norm(P,F)
+                    else:
+                        assert not c1
+                        det1=norm(P,c0)
+                    assert det0 and det1,(X,R)
+                    five_twelve_counts[case]+=1
+                    five_twelve_units[0][case]=five_twelve_units[0][case]*det0%p
+                    five_twelve_units[1][case]=five_twelve_units[1][case]*det1%p
+
             if run_uniform:
                 h5=sumq(sc(ev(card(X[:4],i),y),h[i]) for i in X[:4])
                 assert not add(qcols[1][0],sc(y,h5))
@@ -3377,9 +3418,9 @@ if {'--physical-ten-both-six-closure',
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
-            if run_five or run_four or run_uniform:
+            if run_five or run_four or run_uniform or run_twelve_five:
                 five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
-            if run_five or run_uniform:
+            if run_five or run_uniform or run_twelve_five:
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
@@ -3487,6 +3528,14 @@ if {'--physical-ten-both-six-closure',
             assert profile_units==[4609,20377,33433,39154,1,1,99990,65470]
             print("physical twelve unique current, inherited both-six profile:",p,twelve_count,scalar_guards,profile_units)
             print("physical twelve unique current, same-clock pure sixth:",p,twelve_count,twelve_unit)
+
+        if run_twelve_five:
+            assert five_units==[4609,20377,33433,1,1,99990]
+            assert five_twelve_counts==[2880,4320]
+            assert five_twelve_units==[[21140,56988],[35397,37592]]
+            assert five_twelve_lead==50106
+            print("physical twelve reverse-five inherited:",p,720,scalar_guards,five_units)
+            print("physical twelve reverse-five diagonals:",p,five_twelve_counts,five_twelve_units,[five_twelve_lead])
 
         if run_five:
             assert five_units==[4609,20377,33433,1,1,99990]

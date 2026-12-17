@@ -18062,6 +18062,107 @@ With the preceding same-clock case and the uniform argument, this
 excludes six cubic labels in both orientations at physical twelve.
 Five or fewer labels in either orientation are not covered here.
 
+<a id="physical-twelve-six-forward-five-reflected"></a>
+
+### Physical twelve: six forward and five reflected cubic labels
+
+Keep the exact physical-twelve §18 mask, with six actual global forward
+cubic labels and five reflected. The receiver-free bank of §§18.13/17
+and the two-raw ingress just used again give five active proper seeds
+followed by the two actual raws in reverse; the omitted reflected
+clock is \(r=1-a\). There is no remote unit seed in this cut. The true
+mixed sixth \(w\) has cofactor \(\rho/P'_S\), \(\rho\ne0\), and
+\[
+ F_6^-=v\mathcal P_3+\mathbb Rw,\qquad
+ F_7^-=v\mathcal P_4+w\mathcal P_1 .
+\]
+The genuine ranks are five and seven. The corresponding true forward
+sixth is \(d\mathcal P_3+\mathbb R e_\theta\) by the actual two \(w\)
+tests of §18.17. All fibres are doubled with \(\theta=a\), or \(a\)
+is a singleton and \(\theta\) a selected triple. The true rooted
+square makes all nonzero cubes outside \(\theta\) uniform.
+
+**Actual distinct active raws.** If the first raw is \(v\)-silent,
+its five scalar moments leave a nonzero cofactor on the six earlier
+seeded slots \(0,I\). Its zero \(Nv,N(Yv)\) reads make the actual
+seed-divided fit \(h\) an anchored cubic. The five leading read ratios
+make \(Jh\) an affine multiple of \(h\) as a polynomial, hence \(h\)
+is a monomial. As in the preceding scalar veto, the true fourth and
+fifth give incompatible diagonals at the first nonzero read of
+\(h(Y)g_--v\); this column is nonzero at the omitted weighted \(r\).
+If the second raw is silent, it has nonzero \(w\): otherwise sixth
+cleanliness kills the six seed taps and \(Nv\) kills the first raw
+tap. If two active raws share a clock, their \((v,w)\) reads must
+have rank two, else a causal same-clock raw subtraction gives the
+same sixth-clean contradiction. In either case the two masks
+\(Q_j=(Y-t)Y^j\), \(j=0,1\), of the sole active raw clock \(t\)
+have true compensated sixths zero on both actual raws. This kills
+their \(w\)-coefficient and the §18.48 sole-active pure mask excludes
+them. Only distinct active raw clocks \(\tau,\sigma\in I\) remain.
+
+At each of these clocks the actual weighted and raw \(w/v\) ratios
+differ. On an ordinary double, the late raw is forward-cubic-silent
+and the actual strict active cube gives a nonzero old \(w\)-read.
+Equal ratios would kill that read by the total reverse pool. For a
+selected triple with one late raw, its two old \(e_\theta\)-reads
+cannot agree: their nonzero \(\beta_a\)-tap sum would make both
+zero, so its literal late axis would kill the actual active \(v\).
+Equal \(w/v\) ratios would let the difference \(w-\lambda v\) vanish
+at raw and weighted sites. Its old two reads then sum to zero and
+kill the nonzero old \(e_\theta\) contrast; both vanish, contrary to
+the mixed cofactor. Thus the five weighted seeds and the two
+distinct active raws detect the entire seventh: the ratio
+differences kill the affine \(w\)-coefficient at two clocks and the
+five weighted seeds then kill the cyclic polynomial.
+
+**Actual diagonal tests.** Use \(Q=(Y-\tau)(Y-\sigma)\), its
+degree-five fit \(p\) on \(0,I\) and the true sixth
+\(U=N(Qv/c)-\Delta^-p\) as in the preceding proof. It is zero on
+both masked raws. Its \(w\)-coefficient \(\lambda\) is nonzero by
+the §18.48 two-active pure mask. If \(\delta\ne0\), the actual
+commutator kills the \(E_5^-\) input \(Qv/c-p(Y)g_-\) at \(r\)
+by true seventh detection and the actual diagonal square.
+Since \(v(r)=0\), this gives \(p(r)=0\).
+
+If \(\delta=0\), the actual current \(U\)-read is \(b_a(Jp)(r)\),
+independently of any current input mismatch. At each of the three
+forward clocks \(j=a,1-\tau,1-\sigma\), the old reads of \(U\) are
+proportional to the real old \(\beta_a\)-taps. This is automatic
+for a singleton; on a two-site old block both kill the nonzero old
+\(e_\theta\) (the late \(U\)-read, if present, is zero).
+The old tap sum is \(\omega_{aj}\), including \(a\) because
+\(\delta=0\). The old \(U\)-sum is minus its weighted read by the
+true zero total pool. Thus \(M(j)T_j=-\lambda\rho\ne0\), where
+\(T_j=b_j(Jp)(1-j)/\omega_{aj}\) by the actual mixed cofactor.
+For \(x=1-\tau,z=1-\sigma\), the two homogeneous affine-\(M\)
+equations give
+\[
+ (z-x)T_xT_z+(x-a)T_xT_a+(a-z)T_zT_a=0 .
+\]
+Neither test assumes a nonzero \(M\)-value or divides by a raw tap.
+
+The [shared replay](dirk14-six-proper-current-repeat-replay.py)
+mode \(\texttt{--physical-twelve-reverse-five}\) uses the unchanged
+degree-twelve first-four bank and the actual dense fifth quadratic
+of §18.44 with free fifth cube \(H\). If its clock is masked, the
+two tests are constant in \(H\). Otherwise \(p(r)=0\) fixes \(H\)
+with nonzero cardinal leader \(Q(y_5)L_{y_5}(r)\); check the norm
+of the dense fifth at that forced value. For zero diagonal use
+the constant norm or the padded quadratic Sylvester with the dense
+fifth. At 100931 the two role counts are \([2880,4320]\), the norm
+products are \([21140,56988]\) (zero diagonal) and \([35397,37592]\)
+(nonzero), and the affine leader product is \(50106\). The
+inherited §18.44 guards are unchanged.
+
+Consequently six global forward cubic labels are impossible at
+physical twelve in this exact mask: the receiver-free minimum
+leaves only five or six reflected labels, both now excluded.
+The unique-current union above forces a repeated current, and
+§18.50b excludes exactly five global forward labels then. Thus
+a physical-twelve survivor must have at most four global forward
+cubic labels and \(M=0\) (a nonzero affine \(M\) has at least five
+nonzero proper pools). The lower-support cases are separate.
+
 ### 18.52. A saturated seedless old current is fourth-clean and late
 
 Keep the exact twelve-dead, six-proper, live-literal-origin width-twenty

@@ -732,6 +732,63 @@ The precise alternatives are:
 
 These normal forms are architecture-free necessary conditions for the **visible** sparse branch. They do not put it into the exact twelve-dead §18 mask (where \(h=5\) and the forward cubic is invisible), do not force the scalar family's terminal pin, and do not apply the four-power conclusion to later grades.
 
+#### A single negative weight gives the cancelling-cube normal form
+
+Let \(f\in F_j\) be a genuine forward zero-model column in a real
+ordinary order-\(p\) Runge–Kutta tableau. Let \(R\) be the \(r\)
+distinct clocks at which some negative-weight coordinate of \(f\) is
+nonzero, and \(P_R\) their monic hull. If \(2j+2r\le p-1\), the
+genuine rooted square gives
+\[
+                  \sum_i b_i[P_R(c_i)f_i]^2=0 .
+\]
+Every negative-weight term vanishes by choice of \(R\). Hence every
+nonzero live \(f\)-read is at a clock in \(R\). This uses actual
+negative coordinates, not negative scalar pools, and places no rank
+or triangularity assumption on the tableau.
+
+**Real ordinary width-twenty DIRK14.** Suppose there is exactly one
+negative output weight and the true forward cubic \(d\) is visible.
+Its negative coordinate is nonzero by the paid \(b d^{\odot2}=0\);
+write its clock as \(x\) and its nonzero cube as \(\eta\). The paid
+square of \(d\odot(d-\eta\mathbf1)\) has grade twelve and zero
+negative term, so every nonzero live cube equals \(\eta\). The
+first test with \(P_R=X-x\) puts all of these reads on clock \(x\).
+The linear cubic test says their weights sum to zero.
+
+The restriction of \(F_6^+\) to the live coordinates is totally
+isotropic for their weighted diagonal form, by the genuine \(6+6\)
+pairing. That form has negative index one, hence maximal totally
+isotropic dimension one. Visibility of \(d\) makes its restricted
+dimension exactly one. Thus \(h=\dim(F_6^+\cap\ker B)=4\), and every
+live \(E_6^+\) read is a clock polynomial plus a multiple of the
+same cubic profile.
+
+The audited causal weighted averaging of equal \((\text{clock},d)\)
+classes now applies, with no lower bound on the number of dead
+weights. Concentrate each zero-cube class (all positive) to its
+latest original weighted site. On the cancelling nonzero-cube class
+keep the latest original weighted site, and concentrate the earlier
+class at its own latest weighted site: its subtotal is opposite to
+the nonzero last weight. Thus there is exactly one same-clock
+opposite-weight nonzero-cube pair plus one positive zero-cube
+representative of each nonzero scalar pool.
+
+The tight terminal is nonzero-weighted, at clock one, and
+\(d_{20}=0\). Thus its positive zero-cube class has positive subtotal;
+there is no cancellation of the unit scalar pool. The active pair's
+clock is nonunit: the genuine reflected cubic is a nonzero multiple
+of \(Bd\), and the first nonzero reflected clock with nonzero seed
+has nonzero cube by the quadratic primitive identity. (Earlier
+physical entries of \(Yg_-,Y^2g_-\) vanish even at a nonzero-clock
+zero-weight raw.) Therefore the concentrated tableau has just its
+literal terminal weighted at unit. There are at least eight
+effective scalar pools by the \((1-X)\)-times-square quadrature test.
+
+This is a necessary normal form only for one negative weight and
+a visible cubic at width twenty. It does not treat the nonvisible
+cubic or \(h=5\) branches, and is not a stage-count improvement.
+
 ### The reflected terminal and the real weight signs
 
 With no dead weights \(BF_6^+=F_6^-\). All forward pures vanish

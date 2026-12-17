@@ -668,6 +668,66 @@ strict edit with \(bv\ne0\), changed tall-tree reads on a live stage,
 and all of these preservation claims over \(\mathbb Z/25\mathbb Z\).
 It does not certify a reflected-rank drop.
 
+## Causal averaging with one grade of pooled rather than pointwise cleanliness
+
+**Claim.** Let an ordinary RK tableau over a field have order \(p=2r+1\) or
+\(2r+2\), with \(r\ge2\), and assume every true \(F_{r-1}\) read
+vanishes on all live sites. Assume every true \(F_r\) column has
+zero \(b\)-pool separately at every numerical live clock; its
+individual live reads need not vanish. Assume each live clock has
+nonzero scalar weight pool. In the even case also assume
+\(b^{\mathsf T}A=b^{\mathsf T}(I-C)\). Then concentrate the weights
+at each clock to its latest original living site by a causal
+clock-commuting triangular similarity. This preserves ordinary
+order \(p\), and the true new \(F_r\) vanishes on the concentrated
+live support. It uses no positivity or sparsity hypothesis.
+
+For a live class with scalar weight \(\omega\ne0\), let its new row
+of \(T\) be the average with coefficients \(b_i/\omega\) over that
+class, keeping all other rows unchanged. The chosen pivot has its
+original individual weight nonzero; thus \(T\) is invertible,
+\(T\mathbf1=\mathbf1\), and \(TC=CT\).
+Set \(A'=TAT^{-1},\ b'^{\mathsf T}=b^{\mathsf T}T^{-1}\).
+The actual clock and lower triangularity are preserved. The new
+weight at the pivot is \(\omega\), the other weights on that class
+are zero, and alignment is preserved when assumed. All true
+stage profiles of grade at most \(r-1\) have class-constant
+original reads. A true grade-\(r\) profile splits into its scalar
+model and a true pure whose \(T\)-read is zero at every pivot.
+
+**The actual rooted products.** A root factor is the advanced profile of a child, of grade equal to the size of that child. Below grade \(2r\), at most one
+root factor has grade \(r\) or greater, so each low factor is
+constant on the entire averaging class. Induction on the true
+rooted profiles therefore gives exactly the \(T\)-transformed
+original profile throughout these grades, using conjugacy for
+each primitive. In particular the asserted grade-\(r\) purity
+passes to the new tableau.
+
+At grade \(2r\), only a product of two grade-\(r\) factors can
+differ from its \(T\)-image. The scalar-model terms still
+commute with \(T\). For their genuine pure parts \(u,v\in F_r\)
+the discrepancy is
+\[
+                 (Tu)\odot(Tv)-T(u\odot v).
+\]
+It is supported only at averaging pivots, where the first term
+is zero. Pairing with \(b'\) gives \(-b^{\mathsf T}(u\odot v)=0\).
+In the even case pairing with \(b'^{\mathsf T}C\) also gives zero,
+by the original paid grade-\((2r+1)\) product.
+
+Only the even case uses grade \(2r+1\). If the root is a single
+factor of this grade, its advance of the grade-\(2r\) discrepancy
+pairs to zero by \(b'^{\mathsf T}A'=b'^{\mathsf T}(I-C)\).
+Otherwise every root factor already has its genuine \(T\)-read
+by applying \(A'\) to a profile of grade at most \(2r-1\). A
+discrepancy needs two high factors: either grades \(r,r\) with
+one extra scalar clock factor, or grades \(r,r+1\). In the first
+case the paid grade-\((2r+1)\) clock-marked square pairing just
+used kills the discrepancy. In the second the same calculation
+uses a true pure \(u\in F_r,\ v\in F_{r+1}\); \(Tu\) vanishes
+at the pivots, and \(b^{\mathsf T}(u\odot v)=0\) is paid. Thus
+every necessary rooted output follows from the original order.
+
 ## Preserve the needed diagonals in one field image
 
 The [field-image lemma](lean/RKCert/ReviewedNative/FieldAvoidance.lean)

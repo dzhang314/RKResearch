@@ -789,6 +789,77 @@ This is a necessary normal form only for one negative weight and
 a visible cubic at width twenty. It does not treat the nonvisible
 cubic or \(h=5\) branches, and is not a stage-count improvement.
 
+#### Invariant live sixth image: a signed dead-weight floor
+
+In a real ordinary width-twenty DIRK14 tableau let \(Z=\ker B\),
+\(z=\dim Z\), and \(r=\operatorname{rank}(BF_6^+)\). If the
+live image of \(F_6^+\) is clock invariant, then
+\[
+                              z+r\ge7.
+\]
+Indeed \(K_0=Z+F_6^+\) is clock invariant and has dimension \(z+r\).
+The true \(F_6^++CF_6^+\) has dimension at least six by sixth
+noninvariance, and lies in \(K_0\cap F_7^+\). If \(\dim K_0\le6\),
+this forces equality of all these six-dimensional spaces and
+would put \(F_6^+\subset K_0\subset F_7^+\) with \(K_0\)
+clock invariant, contradicting the existing three-detector
+invariant-enlargement cap.
+
+**Cap, written directly.** For an invariant \(K\) with
+\(F_6^+\subset K\subset F_7^+\), each nonzero clock with
+nonzero weighted seed pool is eventually detected on its
+own clock block: \(K\) is pure, and an invariant subspace
+splits into blocks. There are at least three such clocks
+by the paid positive integral of \(X\) times the square
+of a hull of at most two. Order the first three detected nonzero physical clock fibres,
+including any whose scalar pool is zero, and call their clocks \(a,b,c\). At each, a block row
+supported up to that time annihilates \(K\) and reads its
+seed as one. Given \(P=X(X-a)(X-b)(X-c)Q\), \(\deg Q\le2\),
+the mark \(P(C)\mathbf1\) matches some \(u\in K\) through
+the third detection: on the three detected clock blocks
+and zero it vanishes, and every other block is undetected
+through the cut. Causality then makes the three reads of
+\(\Delta P-Au\in F_7^++AK\) equal to
+\(-JP(a),-JP(b),-JP(c)\). They have rank three as \(Q\)
+varies, since a zero primitive would have four double
+roots in degree at most seven. But the quotient by \(K\)
+has dimension at most
+\[
+          (7-\dim K)+(\dim K-5)=2
+\]
+because the rank of \(AK\) modulo \(F_7^+\) is at most \(\dim K-5\) by \(AF_6^+\subset F_7^+\). This is the tracked
+ordered detector, with no origin/weight architecture.
+
+**Two real sign consequences.** For nonnegative weights every
+true live sixth is zero by its paid square, so \(r=0\) and
+necessarily \(z\ge7\). With at most one negative and \(z\le5\),
+one necessarily has \(z=4\) or \(5\), exactly one negative, and
+\(r=1\). The upper bound \(r\le1\) is the isotropic rank of
+the weighted live diagonal form, and \(z\ge4\) is forced by the
+dimension of its kernel in \(F_6^+\). Rank zero would violate the
+invariant live floor. If any genuine \(F_5^+\) read were visible,
+its paid square after the clock mark \(C-c_q\), where \(q\) is
+the negative index, would make the rank-one live image supported
+only on clock \(c_q\). This invariant image would give \(z+1\ge7\),
+impossible. Every true fifth is therefore live-silent. For the
+visible sixth, the true degree-thirteen scalar equality of
+\(b(C-c_q)f^2\) now forces two positive reads strictly straddling
+the negative clock, because support only at it was just excluded.
+
+These are necessary restrictions, not a sign-only width-twenty exclusion or an unrestricted bound.
+
+#### Eight live clocks in the one-negative straddle case
+
+Keep real width twenty and order fourteen, with four or five zero weights and at most one negative weight. The preceding sign restriction gives a unique negative stage \(q\), sixth-space live rank one, and pointwise live silence through grade five. Suppose exactly eight distinct clocks carry individually nonzero weights. The eight scalar marks of every true sixth pure column vanish by the order conditions, so its weighted sum on each of those eight clocks is zero.
+
+In fact all eight scalar weight pools are positive. Choose a visible sixth pure \(\mathbf f\), and put \(x=c_q\), \(\eta=f_q\ne0\), and \(\omega_x=\sum_{c_i=x}b_i\). The local linear sum and the global square sum give
+\[
+ \eta^2\omega_x=\sum_{c_i=x}b_i(f_i-\eta)^2+\sum_{c_i\ne x}b_i f_i^2>0 .
+\]
+The negative term in the first sum is zero, and the straddle restriction makes the second sum strictly positive. The other pools involve only positive weights.
+
+The tight border gives alignment \(\mathbf b^{\mathsf T}A=\mathbf b^{\mathsf T}(I-C)\). The [pooled-grade averaging lemma](../PROOF-CORE.md#causal-averaging-with-one-grade-of-pooled-rather-than-pointwise-cleanliness) now gives an ordinary order-fourteen DIRK tableau with the same clocks, exactly twelve zero weights, and pointwise sixth silence on the new positive weighted sites. If, in addition, there are no dead-only clock labels and the literal endpoints are physically unique, the [existing eight-clock exclusion](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md#a-conditional-reduction-to-the-exact-six-proper-dirk14-mask) applies to this new tableau. Without those extra clock hypotheses the averaging is only a reduction, not an exclusion.
+
 ### The reflected terminal and the real weight signs
 
 With no dead weights \(BF_6^+=F_6^-\). All forward pures vanish

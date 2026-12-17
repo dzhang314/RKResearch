@@ -25,10 +25,12 @@ If the large expression is a primitive advance and its child is still large, mov
 Take the other profile to be the seed to obtain all mixed scalar outputs, and use only \(N\) to obtain ordinary reflected order. This replaces the through-\(p-1\) equality assumption in the earlier abstract transfer; there is no corresponding new assumption on the high formal-pair kernels.
 
 The [abstract pairing induction](../lean/RKCert/ReviewedNative/HalfGradePairPeeling.lean)
-is checked by Lean 4.34.1 and 4.36.0. It takes the low-grade and terminal
-pairing rules as hypotheses. The RK-specific rules, including paid low-grade
-model identification and the terminal opposite-word pairing, are not yet
-assembled into a Lean proof of the theorem above.
+and the [paid low-model uniqueness lemma](../lean/RKCert/ReviewedNative/PaidRingLowModel.lean)
+are checked by Lean 4.34.1 and 4.36.0. The latter proves uniqueness over
+the coefficient ring itself, including rings with nilpotents, from the
+paid moment equations for the same stage column. The full theorem still
+needs the connection from rooted-order data to these moment equations
+and the terminal opposite-word pairing.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

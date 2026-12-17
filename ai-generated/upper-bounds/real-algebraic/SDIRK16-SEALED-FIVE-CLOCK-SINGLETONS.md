@@ -137,6 +137,10 @@ Therefore the genuine five-label hull, up to the nonzero scalar \(\Delta H\), is
 \]
 Its two scalar moments with marks \(1,X\) vanish, since it vanishes at all the actual groups regardless of pooled weights. As polynomials in \(r\) these two scalar tests have degree at most three: \(E,H,T\) are affine in \(r\) and each of the three nonconstant hull factors contributes at most one. At both values of \(y\) the exact padded \(6\times6\) Sylvester determinants separate. Thus they cannot share a finite root; no chronological permutation or leading-degree branch is omitted.
 
+## Lean-checked conditional tools
+
+The [causal polynomial cut](../../lean/RKCert/ReviewedNative/CausalPureFaceCut.lean) turns an actual cut with a paid primitive-read identity into a vanishing scalar moment. The [fraction-free elimination](../../lean/RKCert/ReviewedNative/CausalPureFaceElimination.lean) combines the two one-repeat faces without requiring full cubic degrees. The [symbolic audits](../../lean/AuditSDIRK16CausalPureFaces.lean) check both branch interfaces on Lean 4.34.1 and 4.36.0. The actual sealed-stage paid bank, copy geometry, enclosing mixed read, and numerical nonzero guards remain hypotheses of these Lean checks; they are supplied only by the written proof and exact replay above.
+
 ## Exact replay
 
 Run `python -B sdirk16-five-clock-early-singleton-complete.py` in this directory. The [fixed head provider](sdirk16-triple-port.py) supplies the original sealed head, with no new fit. The outward interval replay verifies the four positive Hankel leaders and three archived nonzero weights (minima greater than \(2^{-17}\) and \(2^{-9}\)), then all four four-pool and four five-pool determinants (minima greater than \(2^{-11}\) and \(2^{-8}\)). This is a written proof with exact interval checks, not a Lean certificate. The unrestricted real strict SDIRK10 stage interval remains **15–17**.

@@ -21,7 +21,9 @@ private theorem sumSubtypeOfOutside {I R : Type*} [Fintype I] [AddCommMonoid R]
   intro i hi hn
   exact outside i (fun h => hn (Finset.mem_filter.mpr ⟨hi, h⟩))
 
-private theorem dot_mulVec_eq_zero_of_cut {I R : Type*} [Fintype I] [LinearOrder I]
+/-- Cut boundary: a source vanishing strictly before the cut cannot reach a read
+vanishing strictly after it when the only boundary self tap is zero. -/
+theorem dot_mulVec_eq_zero_of_cut {I R : Type*} [Fintype I] [LinearOrder I]
     [Semiring R] {M : Matrix I I R} {w v : I → R} {j : I}
     (lower : ∀ r c, r < c → M r c = 0) (diag : M j j = 0)
     (ends : ∀ i, j < i → w i = 0) (starts : ∀ i, i < j → v i = 0) :

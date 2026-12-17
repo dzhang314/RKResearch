@@ -57,10 +57,11 @@ formalizes this over a field, without any RK hypotheses.
 An [adjoint reflection theorem](research/RK-ROOTED-REFLECTION-FROM-NUMERICAL-FILTRATIONS.md)
 gives a way to reuse ordinary rooted-tree conditions in the reverse
 direction. It suffices to prove equality of the numerical rooted and
-reflected word spans grade by grade, together with the stated adjoint
-alignment and unit assumptions. The proof does not require equality
-of polynomial models: exact moment tests identify only the part of
-each model needed by the remaining order budget. This is a written
+reflected word spans only through grade `floor((p - 1)/2)`, together
+with the stated adjoint alignment and unit assumptions. Low-grade
+moments identify the models; above that grade, the order budget
+allows at most one high-grade factor, so adjoint pairing handles it
+without matching high-grade spans or models. This is a written
 result, not yet a Lean theorem.
 
 ## 2. How many clock directions linear tests distinguish

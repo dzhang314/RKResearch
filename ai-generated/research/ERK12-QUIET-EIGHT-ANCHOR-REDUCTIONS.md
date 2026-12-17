@@ -981,3 +981,162 @@ Run the [exact checker](erk12-quiet-eight-anchor-repeated-checkpoint-equal-both-
 \[
                 \texttt{quiet eight repeated equal both raws [1/2, -1/3] [12, 12] gcd 1}.
 \]
+
+## The repeated checkpoint forces physical stage 12 to be active living
+
+In the same exact repeated 13/14 chart, the preceding both-raw exclusion and the following two cases rule out raw12. The check on the living12 branch then forces the actual coupling from stage 12 into stage 13 to be nonzero. No argument deletes the original nonzero entry from stage 13 into stage 14. These are scoped reductions, not an exclusion of the repeated checkpoint itself or a new unrestricted stage lower bound.
+
+The [shared exact checker](erk12-quiet-eight-anchor-repeated-checkpoint-raw12-check.py), invoked with `python -B`, uses the pinned ordinary provider once and does not modify it. It checks the two new raw12 exclusions: first the equal-clock quadratic, then the primitive detector and its all-places argument. The both-raw argument above keeps its separate rational checker (it does not use the ordinary provider).
+
+### Quiet eight, repeated 13/14: the equal quiet-living11/raw12 slice
+
+**Exact scope.** Keep the real strict aligned order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three ERK chart with wholly raw fifth and true terminal spill, \(n=8,s=3\), original quiet living15/active raw16 at \(a\). The checkpoint is the actual **repeated** quiet living13/active raw14 at \(x=q_*\), with its nonzero \(A_{14,13}\). Here 11/12 are the actual **quiet living11 and active raw12 at their common clock \(y\)**, with the already earned nonzero \(A_{12,11}\). This excludes exactly that mixed orientation. It uses the tracked repeated-tail cut and the ordinary moment matrix already used for the two-active-anchor chart. Neither the old distinct-checkpoint equal mixed proof nor the equal both-raw density comparison is transferred by assertion.
+
+#### A true living read replaces two quiet-raw zeros
+
+Use reflected \(Y=1-C_{\rm tableau}\), \(\beta=b_{\rm out}Y\), \(V_x=V(Y-x)\), \(Z=V_xA=S(Y-x)-K\), and \(Q=(Y-x)L-M\), with \(L(Y)=Y(Y-a)^2/4\), \(M(Y)=Y^2(6Y^2-15aY+10a^2)/120\). The repeated-tail cut gives \(V_x\) through12 and \(Z\) through11, without altering either retained tap. Put
+\[
+ R^{(1)}=ZA,\qquad R^{(2)}=[S(Y-x)]A .
+\]
+Their true cost-six scalar densities are \(\phi_1=\mathcal I Q,\ \phi_2=\mathcal I[(Y-x)L]\), with \(\mathcal I q(Y)=Y^{-1}\int_0^Y t q(t)\,dt\). Precisely as in the tracked two-density construction, the genuine quiet13/15 zeros fix the affine accessory cancellation: \(R^{(i)}-\Lambda_i Z=\beta(\phi_i-\Lambda_i Q)+hN_i\), where \(\Lambda_i\) interpolates \(\phi_i/Q\) at \(x,a\). The two \(Q\)-values are \(-M(x),-M(a)\ne0\). This step uses the actual \((Y-x)\)-mask at the repeated checkpoint, not a zero \(A_{14,13}\).
+
+At literal 11, \(R^{(1)}_{11}=0\); \(R^{(2)}_{11}=(y-x)S_{12}A_{12,11}\), and \(Z_{11}=(V_x)_{12}A_{12,11}\ne0\). The actual \(S_{12}/V_{12}=R_1(y)/\theta=(y-x)/[4(m-1)]\), \(m=x/a\), by the old inlet ratio \(\theta/\kappa_R=4(m-1)\). Therefore with \(k=(y-x)/[4(m-1)]\) and \(d=Z_{11}/\beta_{11}\), the **true ordinary** living11 read, \(h_{11}=0,\ \beta_{11}\ne0\), gives
+\[
+ \phi_1(y)=\Lambda_1(y)[Q(y)-d],\qquad
+ \phi_2(y)=kd+\Lambda_2(y)[Q(y)-d].
+\]
+In particular neither \(\Lambda_1(y)=0\) nor \(\Lambda_2(y)=k\) follows as it would at a quiet **raw**. Eliminate the retained density \(d\) without dividing by either affine:
+\[
+       \Lambda_1(y)[\phi_2(y)-kQ(y)]-[\Lambda_2(y)-k]\phi_1(y)=0 .
+\]
+Normalize the scalar formulas by \(a\ne0\), with \(z=y/a\); \(Q,\phi_i,\Lambda_i,k\) scale by \(a^4,a^5,a,a\), respectively. The displayed left side then factors as
+\[
+ \frac{z(z-m)^2(z-1)}{48(m-1)(6m^2-15m+10)}
+ \left[(6m^2-4m-4)z^2+(-18m^3+29m^2-14m+5)z+3m(m-1)(6m-5)\right].
+\]
+Every removed factor is nonzero on the actual real roles: \(y\) is proper, distinct from living13/15, \(m\ne1\), and the last denominator quadratic has negative discriminant. Thus the actual \(y\) is a root of the true quadratic candidate
+\[
+     F^\flat(Y)=(6m^2-4m-4)Y^2+a(-18m^3+29m^2-14m+5)Y
+                        +3a^2m(m-1)(6m-5).
+\]
+Do not infer any leading coefficient is nonzero. This is the residual from the two real read equations; it is not the fixed clock ratio of the equal both-raw case.
+
+#### One padded determinant in the old ordinary bank
+
+The tracked two-active-anchor proof's *ordinary portion only* applies: \(a,x,u,t\) are four actual proper living clocks (in particular \(x\) is actual living13), and the remaining two proper living clocks are \(y,b\), with \(b\) the earlier remaining living clock. The true inlet gives \(u+t=3a/[2(2-m)]\), \(ut=a^2m/[2(2-m)]\), \(m\notin\{0,1,2\}\). Thus the old integer \(4\times3\) moment matrix \(B\) from the known quartic
+\[
+ (Y-a)(Y-ma)\,[2(2-m)Y^2-3aY+a^2m]
+\]
+annihilates the actual coefficient vector of \((Y-y)(Y-b)\). Only ordinary quadrature of degree at most eleven is used here; the old forward first-living condition and its active census are not hypotheses. The four minors \(C_i\) vanish, so the same exact projection gives \(G_{90}(m)=0\) after the known \(m,m-2\) factors. Its leader and values at 0 and 2 are units at 101. The true \(m\) is then integral at a place over 101 with reduction off 0 and 2, and the old \(a\)-leader \(116424m^6\) of \(C_0\) makes the actual \(a\) integral at an extended place. No \(y,b\) or tableau entry is reduced.
+
+Let \(Q_*(Y)\) use the three real coefficients of \(B_0\times B_3\), where \(B_0,B_3\) denote the two *rows* of the ordinary matrix. Either this cross product is zero or \(Q_*\) is proportional to the actual \((Y-y)(Y-b)\). In either case the **padded \(4\times4\) degree-\((2,2)\) Sylvester determinant** of \(Q_*,F^\flat\) vanishes at the actual \((a,m)\); a shared physical root suffices and no leading-coefficient division is made. Modulo the same tracked ideal \((G_{90},C_0,\ldots,C_3)\) at 101, the exact determinant has 59 terms in normal form. Adjoining it gives Gröbner basis \([1]\). This contradicts the true ordinary data and the literal quiet living read.
+
+The literal sibling is \(\texttt{python -B -}\) with sole argument \(\texttt{ai-generated/research/erk12-quiet-eight-anchor-two-active-exclusion.py}\), pinned SHA \(\texttt{480b578a}\ldots\). It reuses the ordinary matrix, reduction and row cross product and preserves that checker's output. Exact new line:
+\[
+               \texttt{quiet eight repeated equal quiet living11 101 59 unit}.
+\]
+
+### Quiet eight, repeated checkpoint: active living11 cannot precede raw12
+
+**Exact scope.** Real strict aligned order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three ERK, wholly raw fifth, true terminal spill, eight anchors and three active preterminal anchors. Keep the original quiet living15/active raw16 at \(a\) and the actual **repeated** quiet living13/active raw14 at \(x=q_*\), with its original nonzero \(A_{14,13}\). This excludes **active living11 \(g\) followed by raw12 \(r\)**, the latter necessarily active by the tracked repeated-tail cut. It does not address living12, a different tail, or unrestricted width. It uses no withdrawn equal-mask claim.
+
+#### The actual sixth model and the earlier zero
+
+The true \(g,r\) are distinct (active anchor versus active raw), so the paid \(V_xD=0\) read with \((V_x)_{12}\ne0\) gives \(A_{12,11}=0\). Write \(Y=1-C_{\rm tableau}\) and let \(b\) be the other earlier proper living clock, through10. The three active preterminal anchors are now \(g,u,t\), so every quiet raw is through10. A true nonzero \(f\in E_5\) clearing through10 exists. The actual \(Af\) and \(Df\) clear through12; the genuine \(F_7\) detector of the repeated tail gives \(Df=0\). (Its five ordinary suffix reads are \(x,a,u,t,T\), and its only raw reads are at \(x,a\).)
+
+The six \(hf\)-pools on \(g,r,x,a,u,t\) have one barycentric numerator by \(hP_4 f=0\). If it vanished, the only possible reads would be the quiet lives \(x,a\) and terminal. The actual \(K\) through12 then gives \(Kf=KYf=0\); the \(\beta M\) compensation on true \(f,Yf\in E_6\) separates \(x,a\), both proper with nonzero \(M\)-weights. This leaves only \(T\notin E_5\), impossible. Thus \(f_g,f_r\ne0\).
+
+On the actual \(h\)-active labels the \(f,Af\) models have degrees at most five and six, since \(w=P(Y)\) there for the cubic head \(P\). They share the five earlier active raw roots. Their true affine ratio has zeros at **both** \(g,r\), since \(Af\) clears12 while \(f\) reads nonzero at these two distinct labels. Thus \(Af\) has zero \(h\)-active reads and is supported only at quiet13 \(x\), quiet15 \(a\) and terminal. Its read at 13 is genuinely nonzero: \(K_{12}=(r-x)S_{12}=S_{13}A_{13,12}\) earns \(A_{13,12}\ne0\), and the true \(Df_{13}=0\), with \(A^2f\) zero there, says
+\[
+               (g-x)(Af)_{13}+(r-g)A_{13,12}f_r=0.
+\]
+This forces the read and uses neither a zero nor a change of the actual \(A_{14,13}\).
+
+Use the exact \(E_6=P_6\mathbf1+U+wP_3+\mathbb RT\) model. Since all eleven distinct \(h\)-active labels see zero, the scalar plus head polynomial of degree at most six vanishes identically. Hence \(Af=(P-w)q_3+v_U+\gamma_TT\), \(\deg q_3\le3\). Literal origin 1 and earlier quiet living \(b\) give two roots of \(q_3\). At the sole quiet-raw quotient clock \(e\), all actual \(Af\)-reads already vanish; the nonzero actual \(\sigma(P-w)\)-pool and the clock-local \(\sigma\)-neutrality of \(U\) give the third root \(e\). The three labels are distinct, and \(q_3\ne0\) by the real \(Af_{13}\ne0\). Therefore the true scalar primitive of the genuine \(f\) is
+\[
+ Jp_f(Y)=c_*(Y-1)(Y-b)(Y-e)P(Y)+\gamma (Y-1)D_5(Y),\qquad c_*\ne0.
+\]
+The second polynomial is the genuine terminal model from \(\tau\in F_6\), not an unearned raw sixth. Since \(p_f(1)=p_f(b)=0\) and \((Jp_f)'=-p_f\), take the derivatives at both actual zeros and eliminate \(\gamma\), using \(D_5(1)=1\). This gives
+\[
+       (b-e)P(b)+(1-e)P(1)\big[D_5(b)+(b-1)D_5'(b)\big]=0.   \tag{1}
+\]
+Here \(b\ne1\) is a genuine nonendpoint earlier life. No reduction or integrality of \(b\) is used.
+
+#### One padded detector over the existing ordinary projection
+
+As in the tracked ordinary two-active-anchor provider, the four known living clocks \(a,x,u,t\) give its exact matrix \(B\), four minors \(C_i\), and the degree-90 projection \(G_{90}(m)\) with actual \(m=x/a\notin\{0,1,2\}\). The two remaining ordinary living clocks are \(b,g\). Let \(q_0,q_1,q_2\) be the coefficients of the old row0–row3 cross product. They are either all zero or proportional to the actual coefficients of \((Y-b)(Y-g)\). Write \(H_2=2(2-m)J_2\) for the old tail quadratic and take \(P=(Y-g)J_2\) up to nonzero scale. The true quiet \(x,a\) marker gives \(\,(x-e)M(x)/D_5(x)=(a-e)M(a)/D_5(a)\). Set
+\[
+ d=M(x)D_5(a)-M(a)D_5(x),\qquad n=xM(x)D_5(a)-aM(a)D_5(x).
+\]
+The true \(d\ne0\) since otherwise its two nonzero summands agree and \(x=a\) would follow; \(de=n\). Clearing (1) uses only the polynomial at the actual root:
+\[
+ \begin{aligned}
+ \mathcal T(Y)={}&(Yd-n)(2Yq_2+q_1)H_2(Y)\\
+ &+(d-n)((1+Y)q_2+q_1)H_2(1)\,[D_5(Y)+(Y-1)D_5'(Y)] .
+ \end{aligned}
+\]
+Thus the **padded degree-\((2,6)\)** determinant of \(q_2Y^2+q_1Y+q_0\) and \(\mathcal T\) vanishes. It is also zero when the row cross product vanishes. In particular there is no assumption its leading coefficient, or the leading coefficient of \(\mathcal T\), stays nonzero at a finite place. At 101 the exact determinant has normal form with 59 terms modulo the old \((G_{90},C_0,\dots,C_3)\). The augmented ideal has the exact Gröbner basis
+\[
+                         [\,a-18,\ m+23\,].
+\]
+
+#### Why the lone modular residue is impossible, rather than merely singular
+
+Let \(m\) be the actual algebraic root of \(G_{90}\). For **each** place of \(\mathbb Q(m)\) over 101, the unit leader of \(G_{90}\) makes \(m\) integral and its two unit values at 0 and 2 exclude those reductions. The true \(C_0\) has \(a\)-leader \(116424m^6\), a unit at every such place. The actual \(a\) is algebraic over \(\mathbb Q(m)\); extend the chosen place to \(\mathbb Q(m,a)\), where its equation makes \(a\) integral. The genuine minors and padded determinant therefore reduce to the above ideal in **every** residue extension, forcing \(m=78\bmod101\) in every such place. This never requires \(b,g\) or the forward coefficients to be integral.
+
+The checker factors the characteristic-zero primitive \(G_{90}\) exactly in \(\mathbb Q[m]\) into irreducibles of degrees \(1,29,60\), once each; it pins their full coefficient vectors. At 101 all leaders retain degree and the evaluations at 78 are \(54,0,0\). The last two derivatives at 78 are \(86,10\), so those two components have 78 as a **simple** residue and each has another irreducible residue factor (possibly of degree greater than one). The degree-one component already contradicts the required residue. If the actual \(m\) lies on either larger irreducible component, its leading coefficient is a unit at 101, so \(\mathbb Z_{(101)}[m]\) is finite there; any irreducible factor of its reduced minimal polynomial gives a place in the integral closure above it. Choose the factor other than \(m-78\). Extending this place to the actual \(a\)-field as above contradicts the same required residue. This is an all-places contradiction at a **single prime**, not an inference of a characteristic-zero point from one rational residue. In particular the apparent singular ordinary cross product at \((18,78)\) is never divided out.
+
+### Quiet eight anchors, repeated checkpoint: genuine live-12 tap
+
+**Exact scope.** Keep the tracked real strict aligned order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, eight anchors, three active preterminal anchors, quiet literal origin, and the original quiet living15 / active raw16 at reflected \(a\). The actual repeated checkpoint is quiet living13 / active raw14 at \(x=q_*\), with its original nonzero \(A_{14,13}\). Take physical12 to be **living**, necessarily \(h\)-active by the tracked repeated-tail cut. Write \(g=Y_{12}\), \(c=Y_{11}\), \(j=A_{12,11}\), and \(u,t\) for 17/18. Then
+\[
+ S_{12}\ne0,\qquad A_{13,12}=(g-x)S_{12}/S_{13}\ne0 .
+\]
+This is a necessary tap and status reduction, not a living12 exclusion. It uses neither the raw12 exact exclusions nor any pending determinant.
+
+#### The actual masks and the first eleven reads
+
+Use \(Y=1-C,\ D=AY-YA-A^2,\ \beta=b_{\rm out}Y,\ S=VA,\ K=SA\). The tracked repeated-tail section gives \(VD=0,\ De_{13}=De_{15}=0\), the genuine \(F_7\) detector through12, and the calibrated \(V,S,K\) supported through14,13,12. The true \(H=VYD\in L_6=hP_4+\sigma P_1\) loses its affine accessory on the quiet axes 13 and 15. Its four strict active zeros at \(x,a,u,t\) are joined by the literal \(H_{12}=x(VD)_{12}=0\), since only 13 and 14 can contribute and both have clock \(x\). The five distinct active zeros give \(H=0\). Thus
+\[
+ V_x=V(Y-x),\qquad V_xD=0,\qquad V_xA=S(Y-x)-K ,
+\]
+with \(V_x\) supported through12. In particular \(K_{12}=(g-x)S_{12}\) and \((g-x)V_{12}(c-g)j=0\). Neither identity erases a tap. Also, for \(m=x/a\) and \(J_2=(Y-u)(Y-t)\), the actual calibration gives
+\[
+ (g-x)V_{12}-4(m-1)S_{12}
+       =\beta_{12}(2-m)(g-a)J_2(g)\ne0.
+\]
+Indeed subtract the \(h\)-terms using \(\theta/\kappa_R=4(m-1)\), then use the known sum and product of \(u,t\). All ordinary clocks here are nonendpoint, and \(g\) differs from \(x,a,u,t\).
+
+The genuine \(E_5\) restriction through physical11 is injective. If \(f\in E_5\) clears through11, its scalar plus head polynomial on the active reads has degree at most five, using \(E_5=P_5\mathbf1+U+wP_2\) and the true \(h\odot w=hP\). It vanishes on the six distinct earlier active raws (the other two active raws are literal14 and16), so all active reads clear. Only the quiet lives 13 and 15, and \(T=e_{19}\), could remain. The actual \(Kf=KYf=0\) by its support through12, and \(K-\beta M\in W\) on the true \(f,Yf\in E_6\), kill the two quiet reads, since \(\beta_xM(x),\beta_aM(a)\) are nonzero and \(x\ne a\). Finally \(T\notin E_5\). As \(\dim E_5=11\), choose a true nonzero \(f\) clearing through10, with \(f_{11}\ne0\).
+
+If 11 is a quiet raw, \(\sigma_{11}\) cannot vanish. Otherwise its literal unit axis is in \(U\) by the tracked quiet-raw fibre test. Its genuine advance lies in \(F_5=U+wP_2\); the six earlier nonzero active heads kill its quadratic head correction. No quiet raw occurs after11, so the remaining \(U\)-advance is zero and the unused raw stage could be deleted, contradicting the width-eighteen floor. Thus quiet raw11 has clock \(e\), the visible quotient label, distinct from the quiet living \(x\). In every status \(c\ne x\): for a living11 this is ordinary distinctness and for an active raw11 it is active-raw distinctness.
+
+#### The single genuine detector
+
+Suppose \(S_{12}=0\). Then \(K_{12}=0\), so \(K_{12}=S_{13}A_{13,12}\) first kills \(A_{13,12}\), and the literal \(S_{12}=V_{13}A_{13,12}+V_{14}A_{14,12}\) next kills \(A_{14,12}\). The pivots \(S_{13}=\beta_{13}L(x)\) and \(V_{14}\) are nonzero. The calibration above gives \(V_{12}\ne0\), so the actual \(V_xD\) read forces \((c-g)j=0\). Thus the true \(Df\in F_7\) is zero through12 even if \(c=g\) with a retained tap: its actual 12-read is \((c-g)j f_{11}\). The tracked detector gives \(Df=0\). At 13 this gives \((c-x)A_{13,11}f_{11}=0\). At 14 it then gives \((c-x)A_{14,11}f_{11}=0\): the actual 13 tap is multiplied either by the equal-clock difference or by the already zero \((Af)_{13}\). Thus \(A_{13,11}=A_{14,11}=0\). If 11 is quiet raw, now \(K_{11}=S_{12}j+S_{13}A_{13,11}=0\) contradicts \(s_*\sigma_{11}\ne0\). Otherwise \(c\ne g\) (distinct lives or active raw/active anchor separation), so \(j=0\) and \(S_{11}=0\), contradicting the nonzero actual quiet-living or active-raw \(S_{11}\). This proves the displayed tap statement.
+
+The same literal tests distinguish the surviving 11 statuses:
+* **Quiet living11:** \(j\ne0\) and \(V_{12}=0\). Indeed the six earlier active raws are all through10, so the same degree-five argument on \(f\) gives \(f_{12}=0\). If \(j=0\), genuine \(Df=0\) follows again. Its 13 and then 14 reads kill \(A_{13,11},A_{14,11}\) as above, now because \(f_{12}=(Af)_{12}=0\), without cutting either tap from 12. That contradicts \(S_{11}\ne0\). As \(c\ne g\), the actual \(V_xD\) read then gives \(V_{12}=0\).
+* **Quiet raw11:** \(c=g=e\) and \(V_{12}j\ne0\). At actual11, \((V_xA)_{11}=-K_{11}=-s_*\sigma_{11}\ne0\) since \(S_{11}=0\). Its other expression \((g-x)V_{12}j\) pays both pivots; then \(V_xD\) gives equality of clocks.
+* **Active raw11:** \(c\ne g\) and \(V_{12}j=0\). The tap gate alone does not choose either zero.
+
+Here all applications of the true \(F_7\) detector use five ordinary suffix labels \(x,a,u,t,19\) and the two distinct raw reads \(x,a\), rather than assuming a wholly raw sixth or a zero \(A_{14,13}\).
+
+### Repeated quiet-eight checkpoint: reverse active order, zero-tap reuse
+
+**Corollary.** Keep the exact quiet-origin proper nonlocal full-fourth length-three width-19 real ERK12 hypotheses of the live-12 tap gate above: wholly raw fifth, true terminal spill, \(n=8,s=3\), quiet living15 / active raw16 at \(a\), and actual repeated quiet living13 / active raw14 at \(x=q_*\) with \(A_{14,13}\ne0\). Suppose 11 is **active raw** at \(c\), 12 is **active living** at \(g\), and the actual \(j=A_{12,11}\) vanishes. This supplies every input to the unchanged active living11/raw12 head-primitive detector \(\texttt{587668de}/\texttt{17560839}\). Conditional on that exact detector, this opposite zero-tap order is also excluded; an active raw11 would then have \(j\ne0,\ V_{12}=0\). No quiet-11 status is part of the corollary.
+
+Take the genuine \(f\in E_5\) clearing through10 with \(f_{11}\ne0\) from the live-12 gate. The actual \(Af\) and \(Df\) clear through12 by \(j=0\), so the same \(F_7\) detector gives \(Df=0\); the five ordinary suffix labels and two active raw suffix labels are unchanged. The six active pools of \(hf\) on \(c,g,x,a,u,t\) have one barycentric numerator by \(hP_4 f=0\). It is nonzero by \(h_{11}f_{11}\ne0\), so in particular \(f_{12}\ne0\). There are exactly five active raws through10; the sixth, seventh and eighth are the actual 11,14,16. Both active models of \(f,Af\) vanish at those same five earlier raw clocks and have degrees at most five and six. Their ratio after cancelling that five-clock hull is thus affine, with its two distinct zeros at \(c,g\) paid by \(Af=0\) through12 and the nonzero \(f\)-reads. It follows that \(Af\) has zero active reads. It is supported on quiet13, quiet15 and \(T\).
+
+The true \(A_{13,12}\ne0\) from the live-12 gate replaces the old proof of this tap for raw12. The actual \(Df\)-read at quiet13, where \(A^2 f\) already clears, says
+\[
+        (c-x)(Af)_{13}+(g-c)A_{13,12}f_{12}=0 .
+\]
+Thus \((Af)_{13}\ne0\) since the three actual labels are distinct. Nothing here uses a change or a zero of \(A_{14,13}\).
+
+Exactly as in the old detector, the genuine \(E_6\) decomposition therefore gives \(Af=(P-w)q_3+U\text{-part}+\gamma_TT\). Its earlier quiet ordinary clock \(b\) is through10, since the other five proper lives are \(g,x,a,u,t\); all three quiet nonorigin raws are also through10. Strictness gives the literal \(1,b\) roots of \(q_3\); vanishing on the quiet-raw fibre gives the root \(e\) by the nonzero \(\sigma(P-w)\)-pool and \(U\)-neutrality (including if \(e\) coincides with another active label). Thus \(q_3\) is a nonzero multiple of \((Y-1)(Y-b)(Y-e)\). The true scalar primitive is consequently \(Jp_f=k(Y-1)(Y-b)(Y-e)P+\gamma(Y-1)D_5(Y)\), with \(k\ne0\) and the same terminal model as before. The two \(p_f\)-zeros at \(1,b\) pay the same derivative condition
+\[
+ (b-e)P(b)+(1-e)P(1)\,[D_5(b)+(b-1)D_5'(b)]=0 .
+\]
+
+Only \(b,g\) are the unordered unknown ordinary living roots in the existing hull, and \(P\) still has roots \(g,u,t\). The quiet \(x,a\) marker uses the same actual \(K_{13}=K_{15}=0\), quiet \(\sigma\)-reads, and ordinary \(\beta\tau\)-pools; its expression for \(e\) is unchanged. Thus the old padded detector and its characteristic-zero component/place test apply verbatim, with no integrality or residue hypothesis on the raw clock \(c\), the living labels \(b,g\), or the tableau entries. There is no new checker or replay.

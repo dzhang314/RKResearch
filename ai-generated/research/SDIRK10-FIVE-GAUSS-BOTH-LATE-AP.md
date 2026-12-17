@@ -1,7 +1,5 @@
 # Both outsiders in rows four and five in the progression case
 
-> **Verification hold.** The all-dirty result below relies on the historical `--ap-both-late-regular` check, which used the wrong sign in the scalar model. Do not use that exclusion until the corrected replay is verified.
-
 
 ## Both late outsiders in the progressing first five: the all-dirty SDIRK10 case
 
@@ -77,7 +75,7 @@ For every old \(a=x_i\) in the \(\Phi=\mu_s\) chart, the affine equation \(\ell_
 
 ### Exact replay and limit
 
-The [shared replay](sdirk10-five-gauss-width15.py) preserves earlier modes. Run --ap-both-late-regular stdout SHA 2ad4b4511223a8bbc4a188f1a5244dd91a739ded397a350ff4d8472e5c777dc9, exit zero with assertions, no stderr. Single split/simple place \(10079\) with the same five Gaussian roots. The exact per-diagonal products (20/400/80 causal norms overall and 60 old-root retentions) are (4724,2114,6896,4777), (2290,1192,6498,5836), (5232,10057,8729,8236), (6821,7601,2434,1235); all 160 live dirty ideal checks pass. No outside roots are enumerated. The first-zero-defect \(g_4=0\) and \(g_5=0\) are outside this section; the clean fifth is treated below.
+Run the [corrected shared replay](SDIRK10-PAID-MODEL-SIGN-CORRECTION.md) with `--ap-paid-model-sign-corrected`. Its 20/400/80 causal norms, 60 old-root retentions and 160 live-dirty checks pass at the split prime 10079; no outside roots are enumerated. The historical `--ap-both-late-regular` output is not evidence for this result. The cases with a zero fourth or fifth defect are outside this section.
 
 ## Both late AP outsiders, dirty fourth and clean fifth: a paid quartic
 

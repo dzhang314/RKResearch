@@ -1,7 +1,5 @@
 # Strict SDIRK10 at five distinct abscissae
 
-> **Verification hold.** The regular both-late proof for two distinct outside stages has a sign error in its historical verification script ([affected subcase](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md)). Treat summaries that use this subcase as provisional pending corrected verification.
-
 
 **Theorem.** Let a real strict SDIRK tableau have ordinary rooted order at least ten and exactly five distinct physical abscissae. There is no stage-count, head, or decoder hypothesis. Its second row cannot lie on a singleton abscissa.
 

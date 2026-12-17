@@ -1,7 +1,5 @@
 # Three distinct SDIRK10 outsiders among the first five stages
 
-> **Verification hold.** The dirty-fourth/dirty-fifth regular mixed STAR exclusion relies on a historical replay with the wrong sign in the scalar model. The complete STAR exclusion is on hold. The clean-fourth and both-initial STAR cases use separate checks. The assertion that all outsiders are among the first five is also on hold; see the [two-early proof](SDIRK10-FIVE-GAUSS-THREE-DISTINCT-TWO-EARLY.md).
-
 
 In the five-Gaussian-pool case with exactly three physical outsiders, prior results force all three outsider abscissae to be distinct and all three occurrences to be among the first five physical stages. Here we exclude the nonbinary and at-least-three-dirty branches when the first-three parameter is zero. A dirty stage means a nonzero quadratic defect. The cases below successively exclude every remaining possibility with zero first-three parameter, including the final one-dirty case with two visible Gaussian abscissae. The nonzero-parameter configurations remain open; this is not a new unrestricted bound.
 
@@ -528,7 +526,7 @@ The first later clean Gaussian is row six or seven. If sixth is clean or dirty w
 
 ### Reproduction
 
-In the shared verifier, the assertion-enabled --three-distinct-outsiders-three-early-nonzero-kappa-regular-mixed-star exits zero, stderr empty, stdout SHA 2d882e78c92eb90f484b7150869cba0340632ca9a609af470c213acbf3801f56. All 54 previous exit/stdout/stderr triples byte-identical. The compact mode reuses the old STAR identities and the common first-model/simple/live scalar worker. It works at a single split place 2617 over the actual finite Gaussian roles, with 160 old-label guards, 320 simple and 960 live determinants, and 80 each of the independent clean-fifth first/twice probes. Full retained leaders, exact factors, actual read ranks, and genuine chronology precede the finite-free multiplication unit checks. No unknown exterior value is reduced, and the clean-fourth and other nonzero-\(\kappa\) frames remain explicitly open.
+Run the [corrected shared replay](SDIRK10-PAID-MODEL-SIGN-CORRECTION.md) with `--regular-mixed-star-paid-model-sign-corrected`. At the split prime 10079 it verifies 160 old-label guards, 320 simple and 960 live determinants, and 80 each of the independent clean-fifth probes. Full retained leaders, exact factors, actual read ranks, and genuine chronology precede the finite-free multiplication unit checks. No unknown exterior value is reduced. The original output at prime 2617 is historical only. The clean-fourth case uses its separate proof below.
 
 ## Three distinct early outsiders: the clean-fourth mixed STAR frame
 

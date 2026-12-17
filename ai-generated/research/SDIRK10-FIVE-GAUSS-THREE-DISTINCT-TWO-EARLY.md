@@ -1,7 +1,5 @@
 # Three distinct singleton outsiders: exactly two early
 
-> **Verification hold.** The all-dirty AP subcase with both early outsiders in rows 4 and 5 relies on a historical replay with the wrong sign in the scalar model. The combined exactly-two-early exclusion is on hold pending corrected verification.
-
 
 **Result.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten, with five nonzero pooled Gaussian abscissae and exactly three physical outsiders on three **distinct** numerical abscissae, cannot have exactly two outsiders among the first five physical stages and nonzero first-three \(\kappa\). Both STAR and AP use the old exact-two-early local providers. The third outside label is not a repeat and no tap or real value is prescribed for it. This does not exclude three early outsiders, any zero-\(\kappa\) placement, or any unrestricted stage count.
 
@@ -97,7 +95,7 @@ All Sylvester checks above assemble multiplication columns over the existing fin
 
 ## Exact reproduction
 
-Run `python -B sdirk10-five-gauss-width15.py --three-distinct-outsiders-two-early`. The common runner evaluates 80 regular padded 2-by-6 Sylvester determinants and 20 checks for each of the other three zero/nonzero defect patterns at split prime 10079. Both this mode and the separate nonbinary STAR mode preserve all 41 predecessor outputs. These are exact coefficient checks for the written proofs, not unrestricted or Lean stage bounds.
+Run `python -B sdirk10-five-gauss-width15.py --ap-paid-model-sign-corrected`. This is the [corrected shared replay](SDIRK10-PAID-MODEL-SIGN-CORRECTION.md); the earlier exactly-two-early flag remains historical only. The common runner evaluates 80 regular padded 2-by-6 Sylvester determinants and 20 checks for each of the other three zero/nonzero defect patterns at split prime 10079. Both this mode and the separate nonbinary STAR mode preserve all 41 predecessor outputs. These are exact coefficient checks for the written proofs, not unrestricted or Lean stage bounds.
 
 ## Three distinct singleton outsiders, two early, zero kappa: the single-dirty reduction
 

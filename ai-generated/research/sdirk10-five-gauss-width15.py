@@ -857,9 +857,10 @@ def star_mixed_early_outsiders():
     print("Width15 two early distinct outsiders, mixed STAR counts",counts)
     print("Exact cubic/graph, one-strict and twice-strict products at p2617",products)
 
-def three_distinct_three_early_mixed_star_regular():
+def three_distinct_three_early_mixed_star_regular(*,historical=False):
     star_fifth_identities()
-    place(2617,(41,1098,1309,1520,2577))
+    prime,mesh=(2617,(41,1098,1309,1520,2577)) if historical else (10079,(613,2326,5040,7754,9467))
+    place(prime,mesh)
     v=[0,1]
     w=[q(-half),q(3*half)]
     dw=sub(w,v)
@@ -896,7 +897,7 @@ def three_distinct_three_early_mixed_star_regular():
                 J=add(scale(R,f2),scale(mul(sub(cv,[1]),dw),G))
                 anchor,rem=divrem(sub(mul(mul(m,J),ellw),scale(mul(mul(B,R),anum),f2)),[-1,1])
                 assert not rem and len(anchor)==7 and anchor[-1]
-                p3,ell=late_ap_model(data,s,1)
+                p3,ell=late_ap_model(data,s,1,historical=historical)
                 for a in (1,r):
                     old.append(norm(ell(a),anchor))
                 for t in gs:
@@ -924,7 +925,7 @@ def three_distinct_three_early_mixed_star_regular():
                 clean_second.append(norm(twice_probe(p3,s),Q5))
         receipts.append((marks,)+tuple(prod_nonzero(A,k) for A,k in
                         ((old,40),(simple,80),(live,240),(clean_first,20),(clean_second,20))))
-    print("Width15 three early distinct outsiders, nonzero-kappa regular mixed STAR: p2617")
+    print(f"Width15 three early distinct outsiders, nonzero-kappa regular mixed STAR: p{prime}")
     print("Old-label 160, simple 320, live 960, clean-fifth first/twice 80 each:",receipts)
 
 
@@ -1232,7 +1233,7 @@ def late_ap_resultant(data,fit,s,power):
     assert len(R)==19
     return R,E,F
 
-def late_ap_model(data,s,power):
+def late_ap_model(data,s,power,*,historical=False):
     _,U,_,_,_,_,B,T,eta,_,_,_,_,_,_,_=data
     def phi(b):
         for _ in range(power):
@@ -1243,8 +1244,14 @@ def late_ap_model(data,s,power):
     a=add([h],scale(al,u0))
     b=add([0,h],scale(al,u1))
     R=[u1,q(-u0)]
-    p3=[sub(add(scale(b,(U+[0])[j]),scale(a,-U[j-1] if j else 0)),scale(R,T[j]))
+    # True F=-R*T+ell*(g-U), so the scalar model is -R*T-ell*U.
+    # This historical branch preserves archived stdout only; it is not that model.
+    sign=1 if historical else -1
+    p3=[sub(scale(sub(scale(b,(U+[0])[j]),scale(a,U[j-1] if j else 0)),sign),scale(R,T[j]))
         for j in range(4)]
+    if not historical:
+        assert power in (1,2)
+        assert not (probe_at(p3,s,0) if power==1 else twice_probe(p3,s))
     return p3,lambda t:sub(b,scale(a,t))
 
 def eval_model(p3,t):
@@ -1318,7 +1325,7 @@ def double_single_alpha_early_repeat_fifth():
           tuple(prod_nonzero(a,n) for a,n in zip(cuts,(56,56,280))))
 
 
-def ap_both_late_regular():
+def ap_both_late_regular(*,historical=False):
     place(10079,(613,2326,5040,7754,9467))
     receipt=[]
     for ga in nodes:
@@ -1333,8 +1340,8 @@ def ap_both_late_regular():
         for s in gs:
             R,E,F=late_ap_resultant(data,fit,s,1)
             R2,_,_=late_ap_resultant(data,fit,s,2)
-            p1,ell=late_ap_model(data,s,1)
-            p2,_=late_ap_model(data,s,2)
+            p1,ell=late_ap_model(data,s,1,historical=historical)
+            p2,_=late_ap_model(data,s,2,historical=historical)
             S=twice_probe(p1,s)
             assert len(S)==2
             fullclean.append(norm(R,S))
@@ -1638,7 +1645,7 @@ def ap_distinct_clean_sixth_cuts(arith,f,Pg,roots,gs,pair=None):
     return guards+(first,prod_nonzero(reads,5),prod_nonzero(cert,5))
 
 
-def ap_distinct_regular_live_cuts(data,ga):
+def ap_distinct_regular_live_cuts(data,ga,*,historical=False):
     x,U,m,gs,_,_,_,T,*_=data
     fit=ap_paid_model(data)
     quotient,remainder=divrem([q(c*ga**i) for i,c in enumerate(P)],T)
@@ -1648,7 +1655,7 @@ def ap_distinct_regular_live_cuts(data,ga):
     r_guard,w_guard,lead,cuts=[],[],[],[]
     for s in gs:
         R,E,F=late_ap_resultant(data,fit,s,1)
-        p3,ell=late_ap_model(data,s,1)
+        p3,ell=late_ap_model(data,s,1,historical=historical)
         r=[q(ev(mu([0]+U),s)),q(-ev(mu(U),s))]
         old=(m,*(ell(z) for z in x))
         r_guard.extend(norm(r,x) for x in old)
@@ -2717,7 +2724,7 @@ def three_distinct_zero_kappa_nonbinary_star():
     print("B1-root payment, then 5 hull leads / 5 repeat / 20 fresh seventh:",guard,receipt)
 
 
-def ap_three_distinct_two_early_both_late():
+def ap_three_distinct_two_early_both_late(*,historical=False):
     place(10079,(613,2326,5040,7754,9467))
     regular,clean_fourth,clean_fifth,both_clean=[],[],[],[]
     for ga in nodes:
@@ -2725,7 +2732,7 @@ def ap_three_distinct_two_early_both_late():
             continue
         data=late_model(ga)
         _,U,m,gs,*_=data
-        regular.append(ap_distinct_regular_live_cuts(data,ga))
+        regular.append(ap_distinct_regular_live_cuts(data,ga,historical=historical))
         p0=[[q(-U[j-1]) if j else 0,(U+[0])[j]] for j in range(4)]
         clean_fourth.append(prod_nonzero([norm(twice_probe(p0,s),m) for s in gs],5))
         Q,_,f=late_ap_clean_fifth_model(data)
@@ -4435,7 +4442,14 @@ def double_single_clean_fourth_beta():
     print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
 
 
-if "--double-single-outsider-zero-kappa-live-alpha" in argv[1:]:
+if "--regular-mixed-star-paid-model-sign-corrected" in argv[1:]:
+    print("Corrected actual scalar model F=-R*T+ell*(g-U): p=-R*T-ell*U")
+    three_distinct_three_early_mixed_star_regular()
+elif "--ap-paid-model-sign-corrected" in argv[1:]:
+    print("Corrected actual scalar model F=-R*T+ell*(g-U): p=-R*T-ell*U")
+    ap_both_late_regular()
+    ap_three_distinct_two_early_both_late()
+elif "--double-single-outsider-zero-kappa-live-alpha" in argv[1:]:
     double_single_zero_kappa_live_alpha()
 elif "--double-single-outsider-clean-fourth-beta" in argv[1:]:
     double_single_clean_fourth_beta()
@@ -4490,7 +4504,7 @@ elif "--three-distinct-outsiders-three-early-nonzero-kappa-both-initial-star" in
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-clean-fourth-mixed-star" in argv[1:]:
     three_distinct_three_early_mixed_star_clean_fourth()
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-regular-mixed-star" in argv[1:]:
-    three_distinct_three_early_mixed_star_regular()
+    three_distinct_three_early_mixed_star_regular(historical=True)
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-two-visible" in argv[1:]:
     three_distinct_three_early_binary_one_dirty_two_visible()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-high" in argv[1:]:
@@ -4508,7 +4522,7 @@ elif "--three-distinct-outsiders-zero-kappa-binary-one-dirty" in argv[1:]:
 elif "--three-distinct-outsiders-zero-kappa-nonbinary-star" in argv[1:]:
     three_distinct_zero_kappa_nonbinary_star()
 elif "--three-distinct-outsiders-two-early" in argv[1:]:
-    ap_three_distinct_two_early_both_late()
+    ap_three_distinct_two_early_both_late(historical=True)
 elif "--ap-both-late-clean-clean" in argv[1:]:
     ap_both_late_clean_clean()
 elif "--zero-kappa-star-binary-equal-h" in argv[1:]:
@@ -4520,7 +4534,7 @@ elif "--zero-kappa-star-binary-two-dirty" in argv[1:]:
 elif "--ap-both-late-clean-fifth" in argv[1:]:
     ap_both_late_clean_fifth()
 elif "--ap-both-late-regular" in argv[1:]:
-    ap_both_late_regular()
+    ap_both_late_regular(historical=True)
 elif "--ap-mixed-early-outsiders" in argv[1:]:
     ap_mixed_early_outsiders()
 elif "--zero-kappa-star-rank-three" in argv[1:]:

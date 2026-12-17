@@ -18,7 +18,7 @@ The arithmetic checks the theoretical degrees 4, 3, 6 with nonzero leading coeff
 
 ## Two actual clean-row probes
 
-Let \(\Delta_4=g_4-U(v)\ne0,\ \Delta_5=a-U(w)\). The first five evaluations of the six-column \(E_3\) bank \((1,x,x^2,g,x^3,xg)\) have rank five. The first four clocks are distinct and the actual \(V=(1,x,x^2,g)\) there is invertible. If the fifth repeats a clock it has different \(g\) from that row (otherwise the literal four-tap solve gives a duplicate), adding an evaluation independent of the first-four pure cubic columns. If all five clocks differ, a rank drop would make both \(g\) and \(xg\) pure cubic interpolants on all five. Since the first-four \(g\) cubic has nonzero leading coefficient by invertible \(V\), its product with \(x\) cannot agree with a cubic at five distinct points. Hence this too is impossible.
+Let \(\Delta_4=g_4-U(v)\ne0,\ \Delta_5=a-U(w)\). The first four clocks are distinct and \(V=(1,x,x^2,g)\) is invertible. A fifth repeat cannot have the old defect by the literal four-tap duplicate check. The [paid first-five gate](SDIRK10-FIVE-GAUSS-TWICE-STRICT.md#paid-probes-after-the-first-five) gives first-five \(E_3\) rank five.
 
 Construct the real genuine grade-three columns
 \[
@@ -32,13 +32,7 @@ The first two columns span the two-dimensional kernel of reading the first four 
 \]
 This is exactly \(d_4d_5 p_3\), as follows by expanding the fifth reads of \(R_3,S_3\). Both scalar factors are units from the graph guards. Let \(\mu=J-I\).
 
-**Row six.** If clean, its true grade-four vector \(Lf-Jp_3(X)\) has zero read there because \(F_4=GE_2\). All its earlier reads of \(f\) are zero, and the unit diagonal gives \((Lf)_6=f_6=p_3(x_6)\) at a clean row. Necessarily \((\mu p_3)(x_6)=0\). The 140 literal tests (five Gaussian row-six clocks for each of the 28 modules) certify this impossible, by multiplication determinants of \((\mu p'_3)(x_6)\).
-
-**Row seven.** Row six is now dirty; the global dirty budget makes row seven clean. If \(f_6=0\), exactly the clean-row-six calculation now applies to row seven and uses the same Gaussian nonzero tests. If \(f_6\ne0\), first-six \(E_3\) reads have rank six because \(f\) spans the kernel of the first five. They are all dirty, so \(GE_3\) has full rank six and equals \(F_5\) by saturation and the genuine rooted product. The actual grade-four column \(u=(X-x_6)f\) vanishes at all first six rows, regardless of the magnitude of the sixth defect. Its true primitive defect \(Lu-J((X-x_6)p_3)(X)\) has grade five and is zero in model, so the clean row seven annihilates it. Its diagonal gives \((Lu)_7=u_7=(x_7-x_6)p_3(x_7)\). Thus
-\[
-                 \mu(Xp_3)(x_7)-x_6\,\mu p_3(x_7)=0 .
-\]
-All 700 products for real chronological choices of the two literal Gauss roles are certified nonzero by the same multiplication test on \(p'_3\). There is no projection involving the sixth defect, no unproved global reverse order, and no reliance on a nonintegral candidate reducing to a chosen field root. This gives the contradiction.
+Use the [paid first-five gate](SDIRK10-FIVE-GAUSS-TWICE-STRICT.md#paid-probes-after-the-first-five) with \(p=p_3\), \(F_4=GE_2\), \(GE_3\subseteq F_5\) and the saturated six-dimensional \(E_3,F_5\). The 140 Gaussian one-step tests on \(p'_3\) exclude a clean sixth, and also the clean seventh if \(f_6=0\). The dirty budget gives that clean seventh. If \(f_6\ne0\), use the gate's **marked** alternative \(\mu((X-x_6)p_3)(x_7)=0\), not the twice-strict polynomial. All 700 products for Gauss/Gauss physical clock roles are nonzero by the same multiplication test on \(p'_3\). No sixth defect or tap is tested.
 
 ## Exact immutable replay
 

@@ -19,12 +19,12 @@ Put \(v=x_4,\ w=x_5,\ a=g_5,\ T=\prod_{i=1}^3(X-x_i)\), \(m=\mu U\), and \(B=H_1
 \]
 makes \(V=(1,x,x^2,g)\) invertible on the first four rows. When \(v\) is Gaussian, \(m(v)\ne0\) by the fixed frame checks. If \(w\) repeats a first-three clock then \(a=U(w)\) would be an exact duplicate by the invertible four-tap solve, so \(a-U(w)\ne0\).
 
-We will exclude \(g_4=0\) and \(g_5=0\) separately below. With all first five dirty, \(F_4=GE_2\) by the first-four matrix \(V\) and dimension four. First-five evaluation of \(E_3\) has rank five: at a repeated clock, pure cubics resolve the four numerical sites and the unequal defect separates the repeat; for five distinct clocks either \(g\) adds rank or \(g\) is represented by a genuine cubic (otherwise \(V\) would be singular), in which case \(Xg\) adds rank. Choose the true \(E_3\) kernel \(f=p_3(x)+g\ell_1(x)\) on the first five rows. At least one functional
+The zero defects \(g_4=0\) or \(g_5=0\) are treated separately below. With all first five dirty, the true first-four \(V\) gives \(F_4=GE_2\). The [paid first-five gate](SDIRK10-FIVE-GAUSS-TWICE-STRICT.md#paid-probes-after-the-first-five) gives first-five rank five, since any fifth repeat with old defect is an exact padded duplicate. Its other rank inputs are the saturated \(\dim E_3=\dim F_5=6\) and genuine \(GE_3\subseteq F_5\). Thus for the actual kernel \(f=p_3(x)+g\ell_1(x)\), one needs
 \[
               \Phi p_3=0,\qquad \Phi p=(\mu^r p)(t),
-         \quad r\in\{1,2\},\quad t\text{ a normalized Gaussian clock}
+         \quad r\in\{1,2\},\quad t\text{ a normalized Gaussian clock}.
 \]
-is necessary. If row six is clean, strict causality and the exact grade-four zero-model read yield \(\mu p_3(x_6)=0\). Otherwise row seven is clean by the nine-stage count. If \(f_6=0\) the same first probe works at row seven; if not, the first six dirty rows give rank six on \(E_3\) and hence \(F_5=GE_3\). Then \(N^2 f\) is zero through row seven, and its model is \(\mu^2 p_3\), exact there by \(F_5=GE_3\). The row six and seven clocks are Gaussian. This proves the disjunction without using any higher-row unknowns.
+Indeed at least one of rows six and seven is clean by the dirty budget, and both are Gaussian. This is the only disjunction used by the scalar factor below.
 
 ## The compact paid factor, before specialization
 

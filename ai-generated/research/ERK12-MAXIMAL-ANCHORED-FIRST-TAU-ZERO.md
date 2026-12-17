@@ -717,3 +717,92 @@ For any physical row form the pooled numbers \(\sum_{j<i:c_j=z}D_{ij}\phi_j\). E
 At actual18 and19 these marked equations separate the singleton physical17 and18 donor pools wherever present. In particular \(D_{19,18}\phi_{18}=0\) forces \(\phi_{18}=0\): \(D_{19,18}=(t_*-1)A_{19,18}\ne0\) by strict adjacency and the original alignment \(b_{19}A_{19,18}=\beta_{18}\). Also \(D_{18,17}\phi_{17}=D_{19,17}\phi_{17}=0\). If \(\phi_{17}\ne0\), then \(A_{18,17}=0\) by distinct adjacent clocks, and \((u_*-1)A_{19,17}=0\) by the only possible square path in the actual \(D_{19,17}\). Alignment then gives \((1-u_*)\beta_{17}=0\), and \(h_{17}=2\beta_{18}A_{18,17}-\beta_{17}(1-u_*)=0\), impossible even if 17 is a numerical unit. Hence \(\phi_{17}=0\) too.
 
 The actual true fifth scalar \(f\) now vanishes at the two distinct \(u_*,t_*\), both distinct from its earlier two nonzero roots \(a,b\). Together with the double origin this exceeds degree five. The two mixed fibres through14 are therefore impossible, with all actual retaps and the optional preterminal unit handled.
+
+## Maximal anchored nine: a real stage-13 tap cut and three scalar moments
+
+**Scope.** Keep the exact real strict width-19 ordinary order-12 aligned proper nonlocal/full-fourth length-three chart, maximal nine anchored sites, actual active mixed proper 15/16 inlet, wholly raw fifth and literal \(F_3=U\) at 2,3. Use first nonliteral living at actual9 with \(\tau_9\ne0\), living10, fresh exterior raw11, and living12. Suppose \(r=c_{11}\ne s=c_{12}\), 13 is raw at \(x=c_{13}\ne s\), and \(c_{14}\ne x\). Actual raw uniqueness gives \(x\ne r\). These hypotheses are impossible. The cases \(r=s\), \(x=s\), repeated 13/14, and living13 are not transferred. No earlier core, calibration, or unrestricted width conclusion is added.
+
+### The actual eighth-grade use of stage 13
+
+Write \(X=C\), \(D=AX-XA+A^2\), and \(Jp(X)=\int_0^X p\) for scalar polynomials. Use the true fresh-raw11 proof and the eighth kernel in the tracked `ERK12-MAXIMAL-ANCHORED-FIRST-TAU-ZERO.md`. Let the first two nonorigin living clocks be \(a,b\) and set \(Q=(X-a)(X-b)\). The true fourth \(u=X(P-w)+u_0\) with its literal core correction is supported on the anchors, with scalar model \(XP\). Put \(\phi=Au,\ \Omega=A\phi,\ f=J(XP)\) and \(N=D(Xu)\). The actual equations give \(Du=D\phi=0\), \(\phi=0\) through10 and \(\Omega=0\) through11. On exterior raws the true fits are \(\phi=\kappa H_5\), \(\Omega=H_5 L_{\rm raw}\), where \(H_5\) is the five early raw hull, \(\kappa\ne0\) and \(L_{\rm raw}\) is nonzero affine with its unique root \(r\). The first fit forces \(P\) to be cubic: otherwise \(f+P M_2\) has degree at most four. On the preterminal living sites \(f\) is the actual \(\phi\)-read and
+\[
+g=Jf+\lambda F_0=\rho f+\mu Q f',\qquad
+F_0=XD_5,\quad \rho=L_{\rm raw}/\kappa,\quad \mu\ne0
+\tag{1}
+\]
+is the actual \(\Omega\)-read. For the scalar identity, the two genuine raw fits give \(g-\rho f=P(\rho M_2-N_3)\) as polynomials, by degree at most six and eight distinct exterior raw clocks. Its three zeros at \(0,a,b\), with \(P\) nonzero there, give \(\mu Q f'\). If \(\lambda=0\), \(Jf\) would have a triple origin zero and double zeros at \(a,b\), impossible for degree at most six. The coefficient of \(X\) then makes \(\mu\ne0\).
+
+The distinct actual 12 read of \(D\phi\) earns \(A_{12,11}=0\), so \(\Omega=0\) through12, \(g(s)=0\), and \(f(s)\ne0\) by (1). The true \(N_{12}=-Q(s)f(s)\ne0\) follows on the two original living donors since that intervening tap is zero. The first two independent living tests on the true seventh trace at \(a,b\), and this third trace test with \(N\), give the tracked bound \(\dim\ker(F_8|_{\le12})\le1\): \(E_8\) has rank 17, maps onto the nine anchored reads, and its eight-dimensional anchored-zero kernel \(U+wP_5\) is detected by the literal core and six early actual raw heads. This kernel consists of genuine pure columns. The upper bound \(\dim F_8\le12\) is from the four ordinary \(bP_3\) moments and the literal origin, independent already on scalar \(P_4\).
+
+Both \(D(X\phi)\) and \(D\Omega\) are actual \(F_8\) and clear through12. Since \(A(X\phi)=X\Omega-A\Omega\) clears through12, the true \(D(X\phi)\) read at raw13 has no square term. The two donor clocks \(r,s\), with zero first \(D\phi\) moment, give
+\[
+ (D(X\phi))_{13}=-(x-r)(x-s)\Omega_{13}\ne0 .
+\]
+Here \(\Omega_{13}=H_5(x)L_{\rm raw}(x)\ne0\) by distinct exterior raw clocks. But \(D\Omega\) clears through13 since \(\Omega\) does clear through12. The true eighth kernel therefore gives \(D\Omega=0\) globally. Now the actual adjacent \(D\Omega\) read at 14 is \((x-c_{14})A_{14,13}\Omega_{13}=0\), paying **literal** \(A_{14,13}=0\). None of the taps used at raw13 is silently erased.
+
+### The three genuine ordinary moments
+
+The exterior raw census (five early, 11, 13, and the inlet raw) forces actual14,17,18 to live. Let \(Y=I-C,\ \beta=bY\) and let \(p=Y_{15}=Y_{16}\ne0\) be the reflected inlet. Write \(u_*=Y_{17}, t_*=Y_{18}\); they are distinct off \(p\) and \(t_*\ne0\). The original inlet neutral column \(v_0\) on 15/16 has \(hv_0=0,\ \beta v_0\ne0,\ Dv_0=0\), and its three actual tail moments are \(\beta Y^j Av_0=(\beta v_0)p^{j+1}/(j+2)\) for \(j=0,1,2\). On the three distinct active \(h\)-reads \(p,u_*,t_*\) at 16–18 the \(h\)-weights of \(Av_0\) are barycentric (the clock-local \(h\)-neutral \(v_0\) belongs to \(E_7\), so \(Av_0\) kills \(hP_1\); its physical16 read is nonzero). The literal last read gives \(\beta_{18}/h_{18}=-1/t_*\). Applying the two quadratic other-node masks to those three genuine \(\beta\)-moments yields
+\[
+ \frac{\beta_{17}}{h_{17}}=\frac{2t_*-p}{t_*(p-2u_*)},\qquad p-2u_*\ne0 .
+\]
+In fact the common nonzero barycentric scale is \(t_*(\beta v_0)p^2(p-2u_*)/12\). This also allows \(u_*=0\).
+
+Consequently \(V=(Y-p)[\beta(Y-p/2)+h(1-p/(2t_*))]\) vanishes after14, without an assumption on which inlet member is raw, the reflected unit status of 17, or \(F_6\) being wholly raw. Put \(S=VA,\ K=VAA\). True weighted integration gives
+\[
+ S-\beta L\in hP_2=\operatorname{Ann} E_7,\qquad K-\beta M\in W=\operatorname{Ann} E_6,\qquad
+ L(Y)=Y(Y-p)^2/4,\quad M(Y)=Y^2(6Y^2-15pY+10p^2)/120 .
+\]
+For the first statement, \(hP_1\) kills the actual \(AE_7\subset E_8\), and the scalar backward primitive of \(Y(Y-p)(Y-p/2)\) is \(YL\). For the second use \(AE_6\subset E_7\) and the scalar primitive of \(YL\), which is \(YM\). All ordinary degrees are at most eleven; also \(Y(S-\beta L)\in hP_3\subset W\). Because the actual \(A_{14,13}=0\), \(S\) stops through12 and \(K\) through11. Pair \(S,YS,K\) with the actual \(\Omega=0\) through12. Its true scalar model is \(Jf\), with its \(F_6\) correction not identified with literal scalar reads. The resulting three exact moments are
+\[
+        \int_0^1 W_i(1-X)\,Jf(X)\,dX=0,\qquad
+        (W_1,W_2,W_3)=(YL,Y^2L,YM).
+\tag{2}
+\]
+
+### Univariate elimination without a clock scan
+
+Write \(f=X^2 F(X)\). Form the three-by-four coefficient matrix of (2) using \(J(X^{i+2})=X^{i+3}/(i+3)\). The four signed minors have the common nonzero rational scale times \(p^2\), with primitive residual coefficient vector in ascending \(X\)-degree
+\[
+\begin{split}
+c_0&=-6(55p^3-55p^2+15p-1),\\
+c_1&=10(297p^3-308p^2+87p-6),\\
+c_2&=-165(3p-1)(15p^2-11p+1),\\
+c_3&=33(165p^3-180p^2+54p-4).
+\end{split}
+\]
+Their polynomial gcd is one. Since \(p\ne0\), the actual matrix has rank three, and \(F=\sum_i c_i X^i\) after harmless common normalization of \(f\). Its true degree three was proved above, so \(c_3\ne0\).
+
+Let \(B=q_0+q_1X+q_2X^2=\mu Q\). The coefficient of \(X\) in (1) is \(\lambda=-2c_0q_0\). Consequently, on dividing (1) by \(X^2\) and taking remainder modulo \(F\), the actual \(q_i\) solve the three-by-three system with columns the remainders of
+\[
+     (f'+2c_0F_0)/X^2,\qquad f'/X,\qquad f'
+\]
+and right side the remainder of \(Jf/X^2\). The removed \(\rho f/X^2\) is an actual multiple of \(F\). The four polynomials have degree at most four; one may use remainders multiplied throughout by \(c_3^2\), with no variable division. The common polynomial factor of the determinant and three Cramer numerators is \(p^2c_3^4\) up to rational scale, which is nonzero at the actual real role. The residual determinant \(\delta\) and first augmented numerator have degree twelve and gcd one. Therefore the actual consistent system has \(\delta\ne0\), including the singular-residue possibility without having chosen a residue clock.
+
+Write \(n_0,n_1,n_2\) for the three residual Cramer numerators. Since \(q_2=\mu\ne0\), \(n_2\ne0\) at the actual role. The known distinct actual roots \(a,b\) of \(f\) are nonzero, so \(Q\) divides \(F\). The constant and linear coefficients of the cleared remainder of \(F\) modulo \(n_2X^2+n_1X+n_0\) must thus vanish:
+\[
+ c_0n_2^2-c_2n_0n_2+c_3n_0n_1=0,\qquad
+ c_1n_2^2-c_2n_1n_2+c_3(n_1^2-n_0n_2)=0 .
+\]
+They are degree 27 and coprime over \(\mathbb Q\). The small independent degree-preserved check at 13 yields the same two gcds of degree zero. The companion exact script takes no arguments and prints `13 3 (12, 12, 27, 27) (0, 0)`. No unknown clock, weight, or ordering is reduced; the true weighted and eighth-grade cuts precede all arithmetic.
+
+## Maximal nine, distinct first pair: raw13 can also repeat living12
+
+Keep the exact hypotheses and all notation of
+the immediately preceding three-moment argument,
+except now \(x=c_{13}=s=c_{12}\) rather than \(x\ne s\).
+The first pair remains \(r=c_{11}\ne s\), with raw11 fresh and 12 living.
+Actual14 cannot share the clock \(s\), since it lives and the preterminal anchored clocks are distinct. Thus this addendum concerns the distinct actual 13/14 continuation. No computation or changed replay.
+
+The raw11/12 argument still earns \(A_{12,11}=0\), \(\Omega=0\) through12, \(N_{11}=-Q(r)\phi_{11}\ne0\), \(N_{12}=-Q(s)f(s)\ne0\), and the actual \(F_8\) kernel bound through12. Now use the other genuine eighth probe already established in the tracked crossed mixed-fibre proof:
+\[
+ e_8=(X-s)N-\kappa_* wH_5+u_*,\qquad
+ \kappa_*=\frac{(r-s)N_{11}}{w_{11}H_5(r)}\ne0 .
+\]
+Here \(u_*\in U\) corrects literal core reads. This vector is true \(F_8\) and clears through12. Indeed \((X-s)N\) clears through10 and at 12, the head hull term clears the five earlier exterior raw reads and all living reads, and the chosen scale clears the actual raw11. At raw13 at \(s\) its read is \(-\kappa_*w_{13}H_5(s)\ne0\), since \(s\) is a new exterior raw clock, distinct from all five earlier exterior raws and from \(r\). This detects the one-dimensional kernel at the actual 13 read, without any later mixed-fibre requirement.
+
+The true \(D\Omega\in F_8\) clears through13 because \(\Omega\) clears through12; hence \(D\Omega=0\). At actual raw13, \(\Omega_{13}=H_5(s)L_{\rm raw}(s)\ne0\), as \(L_{\rm raw}\) has its unique root \(r\ne s\). The genuine adjacent \(D\Omega\)-read at 14 with \(c_{14}\ne s\) gives \(A_{14,13}=0\). Everything in the three ordinary moments and the univariate elimination in the original proof now applies verbatim: the same raw census places 17/18 living, the same true \(S=VA\) and \(K=VAA\) stop through12 and 11, and the same \(\Omega=0\) through12 pays all three scalar moments.
+
+Together the original and this addendum exclude **any raw13 with a distinct living14** after the distinct fresh raw11/living12 pair in the measured first-\(\tau_9\ne0\), living10, literal-third maximal-nine chart. It does not cover same-clock 11/12, living13, or the genuine raw13/living14 repeat.
+
+Replay the shared scalar elimination from this directory with `python -B erk12-maximal-nine-distinct-three-moments-replay.py`; exact receipt: `13 3 (12, 12, 27, 27) (0, 0)`. The union excludes a raw stage 13 followed by a living stage 14 at a different abscissa, in the stated fresh raw 11 / living 12 branch with distinct abscissae at 11 and 12. It does not exclude a different stage-status pattern.

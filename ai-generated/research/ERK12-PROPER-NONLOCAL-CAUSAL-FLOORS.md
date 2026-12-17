@@ -332,6 +332,54 @@ scope closure. No assumption that a dirty raw, a clean
 raw, and a living site must have mutually disjoint
 numerical labels was used.
 
+## Zero total dual weights: the second proper living stage is at least twelve
+
+**Scope.** Keep the actual real strict width-19 ordinary aligned ERK12 proper nonlocal mixed 15/16 inlet, whole raw fifth space with rank-seven full sixth spread, and zero clock core. Assume all total numerical h-pools are zero. Use the independently checked dirty-tap kernel in `64d990e247fe`: the original six dirties \(x_j\) are distinct and carry \(d_j=R_2(x_j)\ne0\); the six clean raw peers read the six preterminal Lobatto clocks, with first proper living row preceded by at least two distinct nonzero clean raws. The five proper living clocks are distinct, physical 16–18 are proper, and the two earlier proper lives are before physical raw15. We prove that the second earlier proper living row is **at least physical 12**. More sharply, if the first has just two earlier nonzero clean raw labels, at least two of its three absent proper clean labels acquire an actual strictly preceding clean coordinate by the second. This does not exclude the entire zero-total branch and does not use the separate eleven-total-pool alternative.
+
+### A true missing-donor row, including a dirty co-clock
+
+Let \(F_0=XD_5\) be the tracked nonmonic terminal polynomial and \(P_D=\prod_j(X-x_j)\). The actual terminal marker is \(\tau=dQ_4(C)\) by the zero-total-h proof, so
+\[
+ F_0-R_2Q_4=kP_D
+\]
+as polynomials (both sides before subtracting have degree at most six, and agree at the six distinct actual dirty sites). On any original nonorigin living row \(i\) the paid kernel is
+\[
+ A_{ij}=\sigma_j\lambda_i Q_i(x_j),\qquad
+ Q_i(X)=A_0+B_0(1-c_i)+SX,\qquad
+ \sigma_jd_j=\gamma/P_D'(x_j),\qquad
+ \lambda_i=JF_0(c_i)\ne0 .
+\]
+Here \(Q_i\) is divided by the actual nonzero \(\lambda_i\) relative to the earlier kernel proof. For a proper Lobatto root \(\xi\) for which **no clean physical input at its clock is strictly before this living row**, use \(G_\xi=F_0/(X-\xi)\). It is degree five, so its genuine primitive is exact at the living row. All strictly earlier clean inputs are killed. Writing only the actual dirty inputs, with future taps literally zero, gives
+\[
+ JG_\xi(c_i)/\lambda_i=\sum_j\sigma_j Q_i(x_j)G_\xi(x_j).
+\]
+If \(\xi\) is not a dirty clock, the right side is
+\(-\gamma Q_i(\xi)Q_4(\xi)/P_D(\xi)\), by partial fractions or Lagrange interpolation of \(Q_iQ_4\) of degree at most five. Multiply by \(R_2(\xi)\) and use the displayed polynomial identity. If instead \(\xi=x_j\) at an actual dirty input, \(Q_4(\xi)=0\) since \(R_2(x_j)\ne0\). Divide \(Q_4\) by \(X-\xi\); the corresponding regular interpolation sum is zero (degree at most four), and at that one actual dirty column \(F_0'(\xi)=R_2(\xi)Q_4'(\xi)+kP_D'(\xi)\) contributes its exact derivative surplus. Thus both cases give
+\[
+  R_2(\xi)\frac{JG_\xi(c_i)}{JF_0(c_i)}
+      =I_i+S_*\xi,\qquad
+  I_i=\gamma k[A_0+B_0(1-c_i)],\quad S_*=\gamma kS . \tag{1}
+\]
+The equality has no division by \(k\), \(R_2(\xi)\), or a vanishing dirty hull value; a same-clock dirty is not mistaken for a clean donor.
+
+### The two living rows and the fixed six-by-six determinant
+
+Suppose the first earlier proper living clock \(c\) has just two earlier nonzero clean raw labels \(q_1,q_2\), in that physical order. Its missing proper clean labels are the other three proper grid roots, denoted by \(\mathcal O\). The first nonzero clean row is \(q_1\), and the true low-grade compensation in `7c85a334` gives \(J(XR_2)(q_1)=0\). If the second earlier proper living clock \(e\ne c\) still misses two labels \(u,v\) from \(\mathcal O\), they are distinct and not \(c\) (the first living row is now an actual earlier clean site). A current living diagonal is zero and so causes no exception. At the two true living rows, use (1) for the three first-row labels and the two second-row labels, with shared slope. With \(T_x(t)=JG_t(x)/JF_0(x)\), the six equations on the coefficients of \(R_2\) and the two intercepts/shared slope have rows
+\[
+ (q_1^2/2,q_1^3/3,q_1^4/4,0,0,0),
+ \quad
+ (T_c(t),tT_c(t),t^2T_c(t),-1,0,-t)\ (t\in\mathcal O),
+ \quad
+ (T_e(t),tT_e(t),t^2T_e(t),0,-1,-t)\ (t=u,v).
+\]
+The determinant is nonzero at every actual grid role. Use the split prime 113 and its five proper residues \([7,21,57,93,107]\), all simple and nonzero. The genuine primitive ratios reduce with unit denominators by `64d990e247fe`; using the monic rooted hull \(X\prod_t(X-t)\) instead of the displayed nonmonic \(F_0\) leaves every ratio unchanged.
+
+Pair each role \((q_1,q_2,c,e,u,v)\), with \(u<v\) in residue order, with the simultaneous complement \(x\mapsto 1-x\), reordering its last pair. This is a genuine algebraic conjugation: the proper roots are \(1/2\) and \((1\pm\sqrt{a})/2,(1\pm\sqrt{b})/2\), \(a,b=(15\pm2\sqrt{15})/33\); neither is square in \(\mathbb Q(\sqrt{15})\) because the norm \(ab=5/33\) is not a rational square. The common sign flip exists whether the two nonsquare square classes agree or are independent. Thus an exact vanishing would vanish at both complementary roles. There are 120 and 240 such pairs (according as \(c\in\mathcal O\) or not). The [companion replay](erk12-zero-total-two-living-omissions.py) takes the numerically lexicographically smaller residue tuple first and falls back to its complement if needed, giving counts \([120,240]\), products \([3,107]\), and fallback counts \([2,1]\) modulo 113. The three complement determinants are \(65,83,104\). These are only fixed six-by-six determinants, with no variable tableau or dirty-clock search.
+
+The nonzero determinant would force \(R_2=0\), contradiction. Consequently two of the three proper labels omitted at the first must gain actual strictly preceding clean coordinates by the second. At most one comes from the first living site itself, so at least three distinct nonzero clean raws precede the second. If the first started with at least three, this is immediate without the determinant. The original kernel already gives all six dirties before the second; adding those six, the three clean raws, literal origin and first proper living uses eleven distinct earlier physical slots. Therefore the second earlier proper living is at least physical 12. If the first started with two and its clock was one of those two labels, neither new input is supplied by that living site: the second then has at least four earlier nonzero clean raws and is at least physical 13.
+
+Replay from this directory: `python -B erk12-zero-total-two-living-omissions.py`.
+
 ## Full-fourth length three with literal third core: first living row is after eight
 
 **Scope.** Use the [proper nonlocal full-fourth length-three transpose gate](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md), and assume the actual \(F_6\) wholly raw and \(F_3=U\). The gate gives two literal raw \(U\) axes; the low-grade detection through physical 3 places them at 2,3. The actual ordinary living grid is the seven-node Lobatto grid with literal origin living (a later numerical zero would give the excluded local contrast). This is a necessary cutoff, not exclusion of later living reads or of the full length-three chart. It does not include a noncore \(F_3\).

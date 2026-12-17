@@ -934,3 +934,52 @@ python -B sdirk10-five-gauss-width15.py --double-single-outsider-dead-binary-non
 ```
 
 The nonzero-\(\kappa\) tests separate the two possible repeat positions and retain the actual local rank-drop branches. The dead-pair modes use the same AP coefficient provider. The first dead-pair mode checks 200 norms at split prime 211 with products 99/124/178/142/125. The second checks 100 AP and 100 STAR norms at the same prime, with products 38/107/105/27/36 and 103/154/96/201/113. All 37 earlier modes preserve stdout, stderr, and exit status; the three initially integrated new modes also preserve their outputs when the fourth is added. These are exact arithmetic tests supporting written proofs, not Lean certificates.
+
+## Nonbinary zero-kappa STAR with a dead doubled outsider: nonzero Kh
+
+**Result.** In real strict width fifteen, ordinary rooted order at least ten, with exactly five nonzero Gaussian pools and three physical outsiders at a doubled label \(\alpha\) and a singleton \(\beta\), the remaining nonbinary \(\kappa=0\) STAR chart with a dead doubled pair and nonzero pooled \(Kh\) at \(\alpha\) is impossible. This proof concerns the already reduced nonbinary rank-two shape, not binary one-dirty, an AP extrapolation, or an unrestricted stage bound.
+
+Use \(L=A/\gamma,\ N=L-I,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ M=XL-LX-L^2=-I+[X,N]-2N-N^2\), \(K=qM,\ g=Lx-x^2/2,\ h=Lg,\ \mu=J-I\), with \(J\) integrating scalar polynomials from zero. The proved zero-\(\kappa\) census has literal rows 2,3 at \(y,z=2\pm\sqrt2\), the mate after row five, all three exterior weights individually zero, Gaussian \(\gamma\), and \(qG=KG=0\). The prior nonbinary rank-two STAR reduction gives row 1 at \(1\) with \(g_1=h_1=1/2\), row 4 at \(1\) with \(g_4=c\notin\{0,1/2\}\), \(h_4=2c-1/2\), and row 5 clean at \(1\) with \(h_5=-5/16\). The earlier exterior reads are \(h_y=(y-1)/2,\ h_z=(z-1)/2\).
+
+Let \(W=g^2-g/2\). Its genuine \(F_4\) bank is \(g,W,h,Xh\), and \(g,W\) are independent on rows 1,4. The degree-six cardinals give zero pooled \(K\), including zero at the literal singleton. The five pure marks of \(K\operatorname{diag}h\in\operatorname{Ann}(E_4)\) imply, from its nonzero \(\alpha\)-pool, that all five Gaussian \(Kh\)-pools are nonzero. Each Gaussian label needs at least two clean sites with nonzero \(K\), by \(KG=0\) and its zero pooled \(K\). There are twelve Gaussian physical sites, with rows 1,4 already dirty, so these are the only dirty rows. Each Gaussian label has a clean nonzero \(h\)-read. The two \(K\)'s at \(\alpha\) are nonzero opposites and its two actual \(h\)'s are different. The genuine \(F_5=ME_3\) has dimension six and contains the independent dirty-supported \(g,W\). Its clean restriction therefore has dimension four and equals
+\[
+        h\mathcal P_2(x)+\mathbb R P_{\rm G}(X)\mathbf1,\qquad P_{\rm G}(X)=P(\gamma X).
+\]
+These four columns really are independent: three of the five \(h\)-visible Gaussian labels determine the degree-at-most-two coefficient of \(h\), and \(P_{\rm G}\) vanishes there but not at either outsider. The Gaussian hull is a true \(F_5\) column by its five zero pure marks, not a zero-order surrogate.
+
+### The actual first six and the clean-row phase
+
+Put \(U=(-X^2+4X-2)/2,\ T=(X-1)(X^2-4X+2),\ m=\mu U,\ f=g-U(X)\mathbf1,\ r=h-g-(X-1)\mathbf1/2\). Continue the true nonbinary \(Mf=-W/c,\ Nr=(W/c-f)/2\). From the actual \(Nf=-m(X)\mathbf1+4h/3-8g/3\) and \(Xg=g\) we have \(Nf=(X-5I)f/3+4r/3\) and \(Xf=f+T(X)\mathbf1/2\). Applying \(N\), then using the literal formula for \(Mf\), eliminates \(N^2 f\) and gives
+\[
+ NT(X)\mathbf1=(3X-5I)Nf/2-f/2+W/(2c).
+\]
+Indeed \(N^2f=NT/6-4Nf/3+2W/(3c)-2f/3\), whereas \(Mf=(X-3I)Nf-NT/2-f-N^2 f\). In particular on every clean row,
+\[
+                     (NT)_i=(\mu T)(x_i)+B_1(x_i)h_i,\qquad B_1(X)=2X-10/3 .
+\]
+The scalar identity used here is \(\mu T=U/2+(5-3X)m/2\). All pure polynomial inputs in operator equations denote their actual evaluated columns.
+
+The first-five \(E_3=\mathcal P_3(x)+\operatorname{span}(g,h)\) evaluation has rank five: pure reads detect the three different labels \(1,y,z\), and the three actual reads of \((1,g,h)\) at clock \(1\) are independent because the two dirty \(g\)'s differ and the fifth clean point \((0,-5/16)\) is off the line \(h=2g-1/2\). The first five \(T\)-reads are zero, so the true strict \((NT)_6\) is zero. If row 6 were the outside mate, equality of the numerical \(x\) and nonzero \(B_1(y),B_1(z)\) would force its \(h\) to equal the original outside read, contrary to nonzero pooled \(Kh\). If it were at Gaussian \(1\), it would have the same clean \(h_5\) by that same formula at \(1\) (where \(B_1(1)=-4/3\)). Then the true \(F_4\) bank \(g,W,h,Xh\) and all pure \(E_4\) reads agree with row 5. The true \(N E_3\) targets agree, and the actual first-five rank-five solve gives a padded strict duplicate, forbidden by contraction against the unconditional width-fifteen floor. Thus \(t=x_6\) is Gaussian and different from \(1\). Its actual \(h_t=-(\mu T)(t)/B_1(t)\) is nonzero by the paid scale units. Since the genuine \(T\in E_3\) is zero on the first five and nonzero at \(t\), the literal first-six \(E_3\) evaluation is now invertible (dimension six).
+
+### Two genuine fits at the seventh
+
+Set \(S_t=(X-t)T\). Its actual reads are zero through six, so \(N S_t\) reads zero at row seven as well. The true \(F_5\) columns \(MT\) and \(NS_t-(\mu S_t)(X)\mathbf1\) have clean restrictions \(h\mathcal A_t+c_A P_{\rm G}\) and \(h\mathcal B_t+c_B P_{\rm G}\), respectively, with \(\mathcal A_t,\mathcal B_t\) quadratic or lower. Determine the actual fits at the four clean roles \(y,z,1,t\), using their true \(h\)'s. The \(MT\) values are \(0,0,0,-T(t)\), by the first nonzero \(T\)-read and the actual negative diagonal of \(M\). The values of the second column are \(-\mu S_t\) at the same four roles, by strictness. These determine both fits uniquely: interpolate the two exterior ratios and solve the remaining two Gaussian equations in the coefficient of \(Q=(X-y)(X-z)\) and that of \(P_{\rm G}\); the proved nonzero determinant is replayed on every \(t\). No assumption is made about the actual seventh defect or taps.
+
+If row seven has label \(y,z,1,t\), compare \(N S_t=0\) there and at the earlier actual clean row at that label. It gives \(\mathcal B_t(x_7)(h_7-h_{\rm old})=0\). All 80 norms of these coefficients are nonzero. At an outside repeat this contradicts the \(\alpha\)-contrast. At either Gaussian repeat the clean \(F_4\) profile and the pure profiles agree, so the shared \(N E_3\) targets and the actual first-six rank-six solve give a forbidden padded strict duplicate.
+
+Otherwise \(s=x_7\) is a fresh Gaussian label different from \(1,t\). The only possible strict predecessor read of \(T\) is at row six, and \(N^2T\) is zero through seven. Consequently the actual strict commutator gives
+\[
+          (MT)_7=(s-t-2)(NT)_7-T(s).
+\]
+The sign and \(-2\) are from \(XN-NX\) on the single actual predecessor \(t\) and the \(-2N\) in \(M\). With \(P_{\rm G}(s)=0\), the two fits require
+\[
+ \begin{split}
+  h_7\big(\mathcal A_t(s)-(s-t-2)B_1(s)\big)&=(s-t-2)(\mu T)(s)-T(s),\\
+  h_7\mathcal B_t(s)&=-(\mu S_t)(s).
+ \end{split}
+\]
+Cross without dividing by either coefficient or \(h_7\). The required cross is nonzero in all 60 exact norms. This exhausts every actual seventh role, including a dead mate in row seven.
+
+### Exact reproduction
+
+Run `python -B sdirk10-five-gauss-width15.py --double-single-outsider-dead-nonbinary-star-nonzero-kh`. The shared runner checks 20 scale units, 20 fit units, 80 repeats, and 60 fresh seventh-stage comparisons at split prime 211. This removes only the nonbinary high-pool STAR branch stated above.

@@ -1326,7 +1326,199 @@ def ap_clean_pair_algebra(data):
         return det(matrix)
     return unit,reduce,plus,times,smul,get_norm
 
-def ap_both_late_clean_clean():
+def ap_distinct_outer_polynomials(arith):
+    plus,times,sc,nm,basis,flatten=arith
+    def ap(A,B):
+        n=max(len(A),len(B))
+        return [plus(a,b) for a,b in zip(A+[[]]*(n-len(A)),B+[[]]*(n-len(B)))]
+    def ps(A,a):
+        return [times(c,a) for c in A]
+    def neg(A):
+        return [sc(c,-1) for c in A]
+    def pm(A,B):
+        C=[[]]*(len(A)+len(B)-1)
+        for i,a in enumerate(A):
+            for j,b in enumerate(B):
+                C[i+j]=plus(C[i+j],times(a,b))
+        return C
+    def pe(A,a):
+        t=[]
+        for c in reversed(A):
+            t=plus(c,times(t,a))
+        return t
+    def strict(A):
+        return ap([[]]+[sc(a,inv(i+1)) for i,a in enumerate(A)],neg(A))
+    def strip(A,roots):
+        for a in roots:
+            C=list(A)
+            for j in range(len(C)-2,-1,-1):
+                C[j]=plus(C[j],times(a,C[j+1]))
+            assert not C[0]  # exact chronological root, not a residue-only degree drop
+            A=C[1:]
+        return A
+    def syl(A,B,d,e):
+        assert len(A)<=d+1 and len(B)<=e+1
+        mat=[]
+        for pol,n in ((A,e),(B,d)):
+            for i in range(n):
+                for b in basis:
+                    row=[[]]*i+ps(pol,b)
+                    row+=[[]]*(d+e-len(row))
+                    mat.append([x for a in row for x in flatten(a)])
+        return det(mat)
+    return ap,ps,neg,pm,pe,strict,strip,syl
+
+
+def ap_distinct_clean_sixth_cuts(arith,f,Pg,roots,gs,pair=None):
+    plus,times,sc,nm,basis,_=arith
+    ap,ps,neg,pm,pe,strict,strip,syl=ap_distinct_outer_polynomials(arith)
+    R=strict(f)
+    S=strict(R)
+    w=roots[-1]
+    Pw,Sw=pe(Pg,w),pe(S,w)
+    if pair is None:
+        assert len(roots)==1 and not pe(f,w) and not pe(R,w)
+        C=Pw
+        F=R
+        H=ap(ps(S,sc(Pw,-1)),ps(Pg,Sw))
+        guards=(nm(Pw),)
+        de=(3,5)
+    else:
+        assert len(roots)==2
+        v=roots[0]
+        Jv,Jw=pair
+        Pv,Sv,Rv=pe(Pg,v),pe(S,v),pe(R,v)
+        assert not pe(f,v) and not pe(f,w)
+        assert times(Jw,Rv)==times(Jv,pe(R,w))
+        D=plus(times(Pv,Jw),sc(times(Pw,Jv),-1))
+        theta=plus(times(times(w,Pv),Jw),sc(times(times(v,Pw),Jv),-1))
+        nu=times(plus(v,sc(w,-1)),times(Jv,Jw))
+        A=plus(times(Sw,Jv),sc(times(Sv,Jw),-1))
+        B=plus(times(Pw,Sv),sc(times(Pv,Sw),-1))
+        C=times(D,Rv)
+        F=ap(ps(pm([sc(theta,-1),D],R),Jv),ps(Pg,sc(times(nu,Rv),-1)))
+        H=ap(ap(ps(S,sc(C,-1)),ps(Pg,sc(times(A,Rv),-1))),ps(R,sc(times(B,Jv),-1)))
+        guards=(nm(D),nm(Rv))
+        de=(3,4)
+    assert all(guards)
+    F=strip(F,roots)
+    first=nm(F[-1])
+    assert first
+    # Negative of Mf(s) as a polynomial in the literal sixth clock.
+    reads,cert=[],[]
+    for s in gs:
+        def at(A):
+            return pe(A,sc(basis[0],s))
+        Rs,Ss,fs=at(R),at(S),at(f)
+        assert nm(Rs) and nm(Ss)
+        minus_Ms=[plus(fs,sc(Rs,2-s)),Rs]
+        Q=strip(ap(ps(f,times(C,Ss)),pm(H,minus_Ms)),roots)
+        reads.append(nm(Q[-1]))
+        cert.append(syl(F,Q,*de))
+    return guards+(first,prod_nonzero(reads,5),prod_nonzero(cert,5))
+
+
+def ap_distinct_regular_live_cuts(data,ga):
+    x,U,m,gs,_,_,_,T,*_=data
+    fit=ap_paid_model(data)
+    quotient,remainder=divrem([q(c*ga**i) for i,c in enumerate(P)],T)
+    assert not remainder and len(quotient)==3
+    interp=[[q(i**j) for j in range(7)] for i in range(7)]
+    icoeff=trans([solve(interp,[int(i==j) for i in range(7)]) for j in range(7)])
+    r_guard,w_guard,lead,cuts=[],[],[],[]
+    for s in gs:
+        R,E,F=late_ap_resultant(data,fit,s,1)
+        p3,ell=late_ap_model(data,s,1)
+        r=[q(ev(mu([0]+U),s)),q(-ev(mu(U),s))]
+        old=(m,*(ell(z) for z in x))
+        r_guard.extend(norm(r,x) for x in old)
+        assert r[-1]
+        C=R
+        for factor in (m,*old,r):
+            C,remainder=divrem(C,factor)
+            assert not remainder
+        assert len(C)==9
+        def red(a):
+            return divrem(a,C)[1]
+        def plus(a,b):
+            return red(add(a,b))
+        def times(a,b):
+            return red(mul(a,b)) if a and b else []
+        def sc(a,b):
+            return red(scale(a,b))
+        def flatten(a):
+            return (a+[0]*8)[:8]
+        basis=[[0]*i+[1] for i in range(8)]
+        def nm(a):
+            return norm(a,C)
+        arith=(plus,times,sc,nm,basis,flatten)
+        ap,ps,neg,pm,pe,_,strip,syl=ap_distinct_outer_polynomials(arith)
+        d=red(sub(mul(E[2],F[1]),mul(F[2],E[1])))
+        n=red(sub(mul(F[2],E[0]),mul(E[2],F[0])))
+        w_guard.append(nm(d))
+        assert w_guard[-1]
+        inv_d=solve(trans([flatten(times(d,b)) for b in basis]),flatten([1]))
+        v,w=[0,1],times(n,inv_d)
+        p3r=list(map(red,p3))
+        L=[red(ell(0)),red(sub(ell(1),ell(0)))]
+        S=pm([[a] if a else [] for a in quotient],pm(L,L))
+        Dv,Dw=times(r,pe(p3r,v)),times(r,pe(p3r,w))
+        Nv,Nw=sc(pe(S,v),-1),sc(pe(S,w),-1)
+        A=ap(ps([w,[-1]],times(Nv,Dw)),ps([sc(v,-1),[1]],times(Nw,Dv)))
+        hull=strip(ap(ps(S,times(plus(w,sc(v,-1)),times(Dv,Dw))),ps(pm(p3r,A),r)),(v,w))
+        assert len(hull)==3
+        lead.append(nm(hull[-1]))
+        for t in gs:
+            if t==s:
+                continue
+            vals=[]
+            for a in range(7):
+                j,k=late_ap_live(data,p3,ell,s,a,t)
+                vals.append(plus(red(j),times(w,red(k))))
+            live=[]
+            for row in icoeff:
+                b=[]
+                for c,a in zip(row,vals):
+                    b=plus(b,sc(a,c))
+                live.append(b)
+            cuts.append(syl(hull,live,2,6))
+    return tuple(prod_nonzero(a,n) for a,n in ((r_guard,20),(w_guard,5),(lead,5),(cuts,20)))
+
+
+def ap_three_distinct_two_early_both_late():
+    place(10079,(613,2326,5040,7754,9467))
+    regular,clean_fourth,clean_fifth,both_clean=[],[],[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        data=late_model(ga)
+        _,U,m,gs,*_=data
+        regular.append(ap_distinct_regular_live_cuts(data,ga))
+        p0=[[q(-U[j-1]) if j else 0,(U+[0])[j]] for j in range(4)]
+        clean_fourth.append(prod_nonzero([norm(twice_probe(p0,s),m) for s in gs],5))
+        Q,_,f=late_ap_clean_fifth_model(data)
+        unit=norm(m,Q)
+        assert unit
+        def red(a):
+            return divrem(a,Q)[1]
+        arith=(lambda a,b:red(add(a,b)),lambda a,b:red(mul(a,b)) if a and b else [],
+               lambda a,s:red(scale(a,s)),lambda a:norm(a,Q),
+               [[0]*i+[1] for i in range(4)],lambda a:(a+[0]*4)[:4])
+        Pg=[[q(c*ga**i)] if q(c*ga**i) else [] for i,c in enumerate(P)]
+        cuts=ap_distinct_clean_sixth_cuts(arith,[red(c) for c in f],Pg,([0,1],),gs)
+        clean_fifth.append((unit,)+cuts)
+    def nested(arith,f,Pg,roots,gs,pair):
+        both_clean.append(ap_distinct_clean_sixth_cuts(arith,f,Pg,roots,gs,pair))
+    ap_both_late_clean_clean(nested)
+    assert len(regular)==len(clean_fourth)==len(clean_fifth)==len(both_clean)==4
+    print("Width15 exactly three distinct outsiders, exactly two early in rows 4 and 5: p10079")
+    print("80 regular degree-2/6 Sylvesters (old-factor coprime, graph, hull lead, cross):",regular)
+    print("20 clean-fourth twice-strict probes:",clean_fourth)
+    print("20 clean-fifth degree-3/5 Sylvesters (graph, hull, both leads, cross):",clean_fifth)
+    print("20 both-clean degree-3/4 Sylvesters (contrast, first read, both leads, cross):",both_clean)
+
+
+def ap_both_late_clean_clean(consume=None):
     place(10079,(613,2326,5040,7754,9467))
     receipt=[]
     for ga in nodes:
@@ -1367,6 +1559,13 @@ def ap_both_late_clean_clean():
         def contrast(s):
             return plus(mul_w(mul_w(Pv,Jw),plus(w,scalar(-s))),
                         sc(mul_w(mul_w(Pw,Jv),plus(v,scalar(-s))),-1))
+        if consume is not None:
+            assert unit and nm(C0) and nm(mv)
+            basis=[red([[]]*j+[[0]*i+[1]]) for j in range(3) for i in range(3)]
+            def flatten(a):
+                return [(c+[0,0,0])[k] for c in (a+[[],[],[]])[:3] for k in range(3)]
+            consume((plus,mul_w,sc,nm,basis,flatten),f,G,(v,w),gs,(Jv,Jw))
+            continue
         first,second,exterior,shifted,affine=[],[],[],[],[]
         for s in gs:
             ms=evaluate(mf,scalar(s))
@@ -1397,6 +1596,8 @@ def ap_both_late_clean_clean():
         receipt.append(tuple(guards)+tuple(prod_nonzero(z,n) for z,n in
                                           ((first,5),(second,5),(exterior,5),
                                            (shifted,20),(affine,20))))
+    if consume is not None:
+        return
     assert len(receipt)==4
     print("Width15 both-late AP, both outsiders clean: degree-nine nested norms at p10079")
     print("4 graph/4 outside/4 first-pay guards, 20/20/20/80/80 exact probes")
@@ -1689,6 +1890,73 @@ def sqrt2_exact_coefficients():
     def shift(A,b):
         return [plus(a,times(d,scalar(-b))) for a,d in zip([zero]+A,A+[zero])]
     return scalar,plus,minus,times,nm,recip,evaluate,strict,affine,shift
+
+def clean_f5_h_quadratic(K,y,z,hy,hz,Q,G,v,w,hv,hw,left):
+    # Read h R_2 + c P_G on the two outsiders and two clean Gaussian reads.
+    s,a,d,m,n,iv,evk,nk,lnk,shift=K
+    extern=lnk(y,m(left[0],iv(hy)),z,m(left[1],iv(hz)))
+    card=lnk(y,m(evk(G,y),iv(hy)),z,m(evk(G,z),iv(hz)))
+    fv,fw=d(m(left[2],iv(hv)),evk(extern,v)),d(m(left[3],iv(hw)),evk(extern,w))
+    Qv,Qw=evk(Q,v),evk(Q,w)
+    Bv,Bw=evk(card,v),evk(card,w)
+    det=d(m(Qw,Bv),m(Qv,Bw))
+    di=iv(det)
+    b=m(d(m(fw,Bv),m(fv,Bw)),di)
+    c=m(d(m(Qv,fw),m(Qw,fv)),di)
+    L,R=extern+[s(0)],card+[s(0)]
+    fit=[d(a(g,m(b,q0)),m(c,r)) for g,q0,r in zip(L,Q,R)]
+    for x,h,f in zip((y,z,v,w),(hy,hz,hv,hw),left):
+        assert a(m(h,evk(fit,x)),m(c,evk(G,x)))==f
+    return fit,n(det)
+
+
+def double_single_dead_nonbinary_star_nonzero_kh():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,evk,nk,lnk,shift=K
+    y,z=(2,1),(2,q(-1))
+    hy,hz=(half,half),(half,q(-half))
+    one=s(1)
+    Q=[s(2),s(-4),one]
+    T=shift(Q,1)
+    mT=nk(T)
+    slope=lambda x:d(m(s(2),x),s(10*inv(3)))
+    h1=s(-5*inv(16))
+    receipt=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        G=[s(c*ga**i) for i,c in enumerate(P)]
+        assert n(evk(G,y)) and n(evk(G,z))
+        scale_units,rank,repeat,fresh=[],[],[],[]
+        for t in gs:
+            if t==1:
+                continue
+            tt=s(t)
+            mt=evk(mT,tt)
+            ht=m(s(-1),mt,iv(slope(tt)))
+            scale_units.append(n(m(mt,slope(tt),evk(T,tt))))
+            mS=nk(shift(T,t))
+            AM,e=clean_f5_h_quadratic(K,y,z,hy,hz,Q,G,one,tt,h1,ht,
+                                      [s(0)]*3+[m(s(-1),evk(T,tt))])
+            BN,f=clean_f5_h_quadratic(K,y,z,hy,hz,Q,G,one,tt,h1,ht,
+                                      [m(s(-1),evk(mS,x)) for x in (y,z,one,tt)])
+            assert e==f
+            rank.append(e)
+            repeat.extend(n(evk(BN,x)) for x in (y,z,one,tt))
+            for w in gs:
+                if w in (1,t):
+                    continue
+                ww=s(w)
+                beta=s(w-t-2)
+                U=d(m(beta,evk(mT,ww)),evk(T,ww))
+                V=d(evk(AM,ww),m(beta,slope(ww)))
+                fresh.append(n(a(m(U,evk(BN,ww)),m(evk(mS,ww),V))))
+        receipt.append(tuple(prod_nonzero(xs,nr) for xs,nr in
+                             ((scale_units,4),(rank,4),(repeat,16),(fresh,12))))
+    assert len(receipt)==5
+    print("Width15 dead nonbinary STAR double/single with nonzero pooled Kh: p211")
+    print("20/20 scale and fit units, 80 repeats, 60 fresh seventh cuts:",receipt)
+
 
 def zero_kappa_ap_models(K):
     s,a,d,m,n,invk,evk,nk,lnk,shift=K
@@ -2731,6 +2999,8 @@ elif "--ap-both-early-drop-guards" in argv[1:]:
     ap_both_early_drop_guards()
 elif "--double-single-outsider-zero-kappa-repeat-fifth" in argv[1:]:
     double_single_zero_kappa_repeat_fifth()
+elif "--double-single-outsider-dead-nonbinary-star-nonzero-kh" in argv[1:]:
+    double_single_dead_nonbinary_star_nonzero_kh()
 elif "--double-single-outsider-dead-binary-nonzero-kh-two-dirty" in argv[1:]:
     double_single_dead_binary_nonzero_kh_two_dirty()
 elif "--double-single-outsider-dead-binary-ap-zero-kh" in argv[1:]:
@@ -2743,6 +3013,8 @@ elif "--ap-both-early-regular-fresh" in argv[1:]:
     ap_both_early_regular_fresh()
 elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
+elif "--three-distinct-outsiders-two-early" in argv[1:]:
+    ap_three_distinct_two_early_both_late()
 elif "--ap-both-late-clean-clean" in argv[1:]:
     ap_both_late_clean_clean()
 elif "--zero-kappa-star-binary-equal-h" in argv[1:]:

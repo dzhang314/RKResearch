@@ -68,3 +68,102 @@ In this retained branch at least one of the two outsiders later than row five mu
 If \(s\) is the sole \(j\)-visible Gaussian, the three independent clean directions \(P_{\rm G},(X-s)j,j\) exhaust the clean \(F_5\) image, so it vanishes at \(t\). The true input \((X-s)f\) vanishes at every predecessor of \(t\); its strict read therefore gives the old forbidden \(\mu((X-s)p)(t)=0\). If two or more Gaussian labels are visible, the clean \(F_5\) basis is \(P_{\rm G},j,Xj\). The old two actual lifts with scalar models \(p_1=(X-v)(X-w)(X-s)\) and \(p_2=Xp_1\) still exist: decompose each model \(p_*=T\ell_*+U r_*\) using its values divided by \(U\) on the first three dirty labels, \(\deg r_*\le2,\deg\ell_*\le1\), where \(T\) is their cubic. The actual column \(T\ell_*-(g-U)r_*\) vanishes at **all** dirty copies and reads \(p_*\) on clean sites. Its literal strict reads at \(v,w,s,t\) are zero for the same predecessor reason. The existing both-clean affine determinant now applies with exactly the same \(v,w,s,t,J_v,J_w,p\) and no extra branch: its 80 conserved norms are nonzero on the actual nine-dimensional local module. This earns the stated intervening-outsider chronology, not a conclusion for continuations with an early intervening outsider.
 
 No new exact runner, modular census, or repository edit is needed. The proofs use only already tracked local guards and the specified support hypotheses. In particular individual silence is not inferred for repeated outsider labels, and neither the raw dirty fourth nor a clean branch with more early outsiders has been eliminated in general.
+
+## Four dirty stages and two Gaussian Kj pools: the two later outsiders cannot both precede the first clean Gaussian
+
+**Result.** Continue §2 above: real strict SDIRK of width fifteen and ordinary order at least ten, five nonzero Gaussian pools, four distinct singleton outsiders, nonzero \(K\)-cofactor, \(KG=0\), and forward \(\kappa\ne0\). If there are exactly two nonzero Gaussian \(Kj\)-pools and four dirty stages, the two later outsiders cannot both precede the first quadratic-clean Gaussian stage. This does not exclude the three-dirty or three-pool branches, an earlier clean Gaussian, or unrestricted width fifteen.
+
+### Shared clean and dirty coordinates
+
+Use the normalized \(L,N,X,Y,M,K=qM\), true rooted \(E_i,F_i\) and clean sites of the support proof. Put \(P=P_{\rm G}\), the monic Gaussian hull, and let \(\mu=J-I\), with \(J\) the normalized primitive from zero. By §2 the first three sites are the distinct dirty Gaussian head and the two actual clean outsiders \(v,w\) are at rows 4,5. Write \(\alpha,\beta\) for the two later outsiders in physical order, and \(T\) for the cubic of the three head clocks. From the [literal both-clean AP entrance](SDIRK10-FIVE-GAUSS-BOTH-LATE-AP.md#both-late-ap-outsiders-both-clean-complete-width-fifteen-exclusion) use the true quadratic \(U\), \(j=M(g-U(X)\mathbf1)\), \(J_v=j_v=U(v)\ne0,\ J_w=j_w\), and the actual first-five null \(f\in E_3\) with scalar model \(p\). The local nested cubic over a cubic, the clean \(F_4\) line through \(j\), and the units \(C_r=P(v)(w-r)J_w-P(w)(v-r)J_v\), \((\mu p)(v)\), and \((\mu^2p)(r)\) for the five Gaussian \(r\) are those of that entrance. They make no assumption on later exterior positions. In particular \(F_4=GE_2+\mathbb Rj\), \(GE_2=\operatorname{span}(g,Xg,X^2g)\), and \(\operatorname{rank}(GE_3)=3\). The singleton outsiders have zero weights, so the five-individually-weighted-label result used above gives \(qG=0\). The dirty sites all have one of the three old clocks and actual defect \(U\) there, so their \(E_3\)-reads are determined by the label and \(f\) vanishes at every dirty copy.
+
+Let \(s,t\) be the two Gaussian labels with nonzero pooled \(Kj\), let \(D=(X-s)(X-t)\), and set \(H=P/D\). For the true degree-four polynomial \(B\), the pooled row \(K\operatorname{diag}j\) at \(x\) is \(\lambda B(x)/D_9'(x)\), where \(K_{\rm pool}(x)=\lambda/D_9'(x)\), \(\lambda\ne0\), and \(D_9\) is the monic hull of the nine physical labels. It vanishes at the other three Gaussians, so \(B=H\ell\) with \(\ell\) affine. At every singleton outsider, \(B\) is the actual \(j\)-read, so \(\ell\) is determined by \(J_v/H(v),J_w/H(w)\). Equivalently put
+\[
+ T_\ell=(w-v)H(v)H(w),\qquad
+ \bar B(X)=H(X)\big[J_vH(w)(w-X)+J_wH(v)(X-v)\big]=T_\ell B(X).
+\]
+The \(K\)-pool here is not an ordinary scalar model and is not being substituted for a physical Gaussian read.
+
+Every Gaussian \(qj\)-pool is zero by the ordinary cardinal marks, since \(q\) vanishes on outsiders and \(j\) has zero model at grade four. Each of \(s,t\) needs two clean sites: a sole clean site would carry the positive pool, so its \(j\) would be zero, and \(KG=0\) leaves no dirty \(K\)-contribution. There are exactly seven clean Gaussian sites, since all four outsiders are clean and there are four dirty sites. Thus there are two clean pairs at \(s,t\) and three clean singleton fibres. The latter have \(j=0\) on their clean sites. The true grade-eight \(j^2\) tests with pure marks \(1,X\) now kill the two remaining Gaussian \(qj^2\)-pools. On each pair, zero \(qj,qj^2\) and positive pooled mass force zero \(j\) at every active site: with two nonzero weights and a nonzero active \(j\), the two equations force equal \(j\)'s and then force zero. The nonzero \(Kj\)-pool requires a dead nonzero \(j\) on each pair. Hence exactly one site per Gaussian label has nonzero output weight, equal to the true Gaussian pool. Also \(j,Xj\) are independent on clean Gaussians, and \(P(X)\mathbf1\in F_5\) adds a clean exterior direction. The clean \(F_5\) image is therefore exactly \(\operatorname{span}(P,j,Xj)\), with clean-zero kernel exactly \(GE_3\), by the paid dimensions \(6\) and \(3\). On all four singleton outsiders this image reads \(H\mathcal P_2\): the three polynomials after dividing by \(H\) are \(D,\ell,X\ell\). Indeed \(\ell(s)\ell(t)\ne0\) from the nonzero pools, and the first polynomial is not a quadratic multiple of a nonconstant \(\ell\) (the constant case is immediate).
+
+Let \(i_d\) be the unique later dirty site and \(i_0\in\{1,2,3\}\) the initial dirty site at its clock \(d\). Then \(j_{i_0}=0,\ j_{i_d}\ne0\). For the second assertion, the six rows obtained by right multiplying
+\[
+                    q,\ qY,\ qY^2,\ qY^3,\ K,\ KY
+\]
+by \(M\) form \(\operatorname{Ann}(E_4)\). Their annihilation follows from the actual zero-model \(M\) and grades \(i+2+4\le9\) for the first four, and \(M E_4\subset E_6\), \(K\in\operatorname{Ann}(E_7)\) for the last two. The pure rows are independent modulo \(\operatorname{Ann}(E_6)\) by the positive scalar Gram through degree three, while \(K,KY\) are independent by nonzero \(K\) on distinct outsider labels. Invertibility of \(M\) and \(\dim E_4=9\) give the claim. These six preimage rows vanish at every dirty coordinate by \(qG=KG=0\). A nonzero annihilator row supported on the dirty sites would retain a nonzero coefficient at its last supported index after multiplication by the lower triangular \(M^{-1}\), impossible. Thus \(E_4\) separates \(i_d\) from \(i_0\); the pure and \(GE_2\) reads already agree, so the nonzero contrast is in \(j\). Likewise, a genuine \(F_5\) column with clean fit \(cP+(b_0+b_1X)j\) has actual dirty contrast \((b_0+b_1d)j_{i_d}\), since the clean-zero kernel \(GE_3\) agrees on the same-clock dirty sites.
+
+### First-later comparison and the before-both ordering
+
+The genuine strict \(F_4\) fit is
+\[
+ Nf=(\mu p)(X)\mathbf1+G A_2(X)\mathbf1+\rho j,\qquad
+ \rho=-(\mu p)(v)/J_v\ne0,\qquad \deg A_2\le2.
+\]
+The coefficient \(\rho\) comes from the literal fourth's zero strict read. At \(i_d\) the pure and \(G A_2\) parts cancel exactly as at \(i_0\), hence \((Nf)_{i_d}=\rho j_{i_d}\ne0\). If \(i_d\) precedes both \(\alpha,\beta\) under the stated first-clean-Gaussian hypothesis, all its predecessors have zero \(f\), an immediate contradiction.
+
+Also \(Nf\) vanishes at the actual \(\alpha\), since its predecessors are the first-five-null prefix or dirty copies. Its exterior \(j\)-read is \(B(\alpha)\). The true first-later polynomial is therefore
+\[
+ A(X)=\frac{T_\ell J_v(\mu p)(X)-(\mu p)(v)\bar B(X)}{(X-v)(X-w)},\qquad A(\alpha)=0 .
+\]
+The actual old strict reads at \(v,w\) give **exact** monic factors, and \(\deg A\le2\). No leading coefficient assumption about a real candidate is used.
+
+### Between: a genuine row-seven dirty contrast
+
+If \(\alpha<i_d<\beta\) in physical order, these are precisely rows 6,7,8. Apply the shared contrast to \(N^2f-(\mu^2p)(X)\mathbf1\in F_5\). The strict \(N^2f\)-reads at \(i_0,i_d\) are zero, because \(Nf\) is zero through row 6. Thus \(b_0+b_1d=0\). The strict reads also vanish at the three clean outsiders \(v,w,\alpha\). It follows that
+\[
+ Z(X)=\det
+ \begin{pmatrix}
+ P(v)&(v-d)\bar B(v)&(\mu^2p)(v)\\
+ P(w)&(w-d)\bar B(w)&(\mu^2p)(w)\\
+ P(X)&(X-d)\bar B(X)&(\mu^2p)(X)
+ \end{pmatrix}
+\]
+vanishes at \(\alpha\). The formal equal-row factors \(X-v,X-w\) leave degree at most three. The old \(C_d\) and Gaussian \(\mu^2p\) units make this a genuine companion. Neither this zero read nor the contrast refers to the outgoing tap into row 8.
+
+### After both: terminal cofactor and a genuine primitive
+
+If \(i_d\) follows \(\beta\), these later outsiders are exactly rows 6,7. The last four physical sites are Gaussian, and the [actual Gaussian terminal bank](SDIRK10-FIVE-GAUSS-KERNEL-RANK.md#the-four-separate-terminal-coefficients) gives four distinct active labels and \(k_x=K_x=-2q_x\widehat g(1/\gamma-x)\) at them. Its reverse first three are the centered progression and \(m/B_0\) is the literal fourth defect at the corresponding Gaussian ratio. At least two of the terminal labels have a single clean site, since only \(s,t\) have clean pairs. Choose the first two such labels \(a,b\) in reverse order, and let \(e\) be the other root of \(H\). Because \(KG=0\) the individual \(k_a,k_b\) are their full \(K\)-pools. With
+\[
+ c_x=k_x P'(x)(x-v)(x-w),\quad
+ L_{\rm den}=(b-a)c_a c_b,\quad \bar L(X)=c_b(b-X)+c_a(X-a),\quad
+ Q_0(X)=(X-a)(X-b),
+\]
+the two literal cofactor equations give the actual monic later hull
+\[
+                         Q_\lambda(X)=(X-\alpha)(X-\beta)
+                                      =Q_0(X)+\lambda\bar L(X)/L_{\rm den}.
+\]
+All divisions here are by proved nonzero factors. The true terminal \(q_x\) in \(k_x\) is the positive Gaussian pool earned above, not an arbitrary active member of a many-weight fibre.
+
+Lift \(B\) to an actual \(E_4\) column \(\widetilde B\) reading \(B\) at clean sites and zero at dirty sites: interpolate \(B/U\) on the three old dirty labels by a quadratic \(r_*\), write \(B=T\ell_*+Ur_*\), and take \(T(X)\ell_*(X)\mathbf1-(g-U(X)\mathbf1)r_*(X)\). This is genuine of grade at most four, and the same dirty labels cover all copies. Then \(j-\widetilde B\) vanishes through \(\beta\): its dirty reads so far are the first three, and its exterior reads cancel by the true singleton \(Kj\)-projection. Its strict primitive has zero reads at all four outsiders, so \(\mu B\) there is in \(H\mathcal P_2\), by the actual clean \(F_5\) image. Equivalently the third divided difference of \(\mu B/H\) across the four outsiders is zero. Applying the top-coefficient Lagrange equality on the seven distinct roots of \(H(X)(X-v)(X-w)Q_\lambda(X)\) converts this to
+\[
+        \sum_{h\in\{a,b,e\}}
+       \frac{(JB)(h)}{H'(h)(h-v)(h-w)Q_\lambda(h)}=0 ,
+\]
+using \((\mu B)(h)=(JB)(h)\). This uses the actual ordering \(i_d>\beta\); it is not a claimed zero primitive across an intervening dirty read.
+
+Define the cleared coefficients
+\[
+ \begin{split}
+ C&=H'(e)(e-v)(e-w)
+    [k_a D(a)(J\bar B)(a)+k_b D(b)(J\bar B)(b)],\\
+ Z_e&=(J\bar B)(e),\qquad S=C\bar L(e)+L_{\rm den} Z_e .
+ \end{split}
+\]
+Substitution of the two singleton cofactor equations in the genuine primitive comparison gives \(S\lambda+C L_{\rm den}Q_0(e)=0\). Hence \(\alpha\) is also a root of
+\[
+                         W(X)=S Q_0(X)-C Q_0(e)\bar L(X).
+\]
+This retains the entire possible zero-slope case: neither \(S\), \(C\), nor the actual \(\lambda\) was solved for in forming \(W\).
+
+### Exact reproduction of the two retained companion tests
+
+The [single additive checker](sdirk10-four-clean-outsiders-both-before-check.py) uses the same monic rank-nine local algebra as the tracked both-clean proof for \(v,w\), at the split place \(1000033\) with five simple nonzero Gauss reductions. It rechecks the head module's two monic leading units there. In the after-both branch the actual four-row reverse head and normalized pure Vandermonde give the two known \(k\)'s; their denominators are reduced units. All remaining calculations above are coefficient algebra and exact monic deflation, with no inverse at an unknown later root. The padded Sylvester maps of degrees \((2,3)\) for \(A,Z/[(X-v)(X-w)]\) and \((2,2)\) for \(A,W\) have nonzero determinant after reduction:
+- **Between:** four diagonals, ten unordered \(s,t\) pairs, three old dirty labels; 120 products, grouped by diagonal as \(785072,871840,387319,652933\).
+- **After both:** four diagonals, ten unordered \(s,t\) pairs, two possible literal reverse fourths; 80 products, grouped as \(595950,466082,264687,749273\).
+
+These are finite free coefficient maps, not evaluations at an unknown real clock. The exact characteristic-zero head relations are monic over the split local place, and the nonzero determinant reductions certify invertibility over the coefficient field. Any real common root under the actual head specialization would give a nonzero evaluation functional killing every row of the corresponding padded map, irrespective of lower specialized degrees. This yields both contradictions.
+
+Run assertion-enabled `python3 -B ai-generated/research/sdirk10-four-clean-outsiders-both-before-check.py`. The checker pins the existing five-Gauss runner (`399c4e74368752202fffe2d3c17c29f84fdf9df830bd5eea0bc88da7055f7409\)) and verifies its isolated in-memory postimage (`35771636823cd4def70a09df9a937802748704263d685cf53a7e024258818adb`) before any new selector. No canonical runner bytes change. Exact default stdout is 418 bytes, SHA-256 `37db12171bd5d0e270e91de1981d36d0aad7bd1b56493952f3437afd81117351`; `--after-both` reproduces its 211-byte stream `716114891bdd60a92b412b2f24f08560d882a6eb0ecd6ed0863b3cbf9d14f9ad`, and `--middle-dirty` its 207-byte stream `17b5228550be14ff31b41475e6a74d25e9d5975f5b8504b7a2a98dcc7d261c21`. All exit zero with empty stderr.
+
+The single later dirty site is physically before, between, or after the two later outsiders. These are the three cases above; all are excluded under exactly the stated hypotheses.

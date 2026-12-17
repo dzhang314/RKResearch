@@ -691,6 +691,12 @@ pooling these equations also kills every individual tap.
 With mixed signs and repeated clocks neither the linear nor
 the quadratic tests justify replacing their pools by raw taps.
 
+### Causal support of the reflected cubic
+
+At real width twenty and order fourteen the word spans \(E_{11}^+\) and \(E_{11}^-\) are both full for every tableau in the class. Thus every direction belongs to the original rooted \(E_{11}\), and fullness of the reflected span is not an extra assumption on one tableau. The opposite seam identifies the annihilator of \(E_{10}^+\) with the line through the reflected cubic row. Let \(t\) be the last nonzero coordinate of that row in forward order. By the [order-preserving causal perturbation](../PROOF-CORE.md#order-preserving-causal-rank-one-perturbations) with \(j=11\), if a same-clock \(\mathbf v\) has zero weighted sum and pairs nontrivially with the reflected cubic, then \((A-aI)\mathbf v\) has a nonzero coordinate strictly before \(t\) for every \(a\). Otherwise the normalized reflected cubic row gives a lower triangular perturbation, while the full reflected word span forbids the resulting invisible direction.
+
+Taking \(\mathbf v=\mathbf e_t\) if \(b_t=0\) shows that \(b_t\ne0\). Taking \(\mathbf v=b_q\mathbf e_t-b_t\mathbf e_q\) for any later same-clock \(q\) with \(b_q\ne0\) shows that there can be no such \(q\): both cases would have no nonzero coordinates before \(t\) by triangularity. If such a \(\mathbf v\) is supported on precisely \(u,t\) with \(u<t\), take \(a=a_{uu}\). The nonzero coordinate of \((A-aI)\mathbf v\) strictly between \(u\) and \(t\) then comes from an actual nonzero entry \(a_{iu}\) for some \(u<i<t\). These support restrictions do not assume that all stage clocks are distinct or that the weights have one sign. They do not give an unrestricted exclusion.
+
 ### The reflected terminal and the real weight signs
 
 With no dead weights \(BF_6^+=F_6^-\). All forward pures vanish

@@ -561,6 +561,37 @@ The [order-eight strict SDIRK proof](research/SDIRK8-SINGLE-QUADRATIC-TEST-BOUND
 
 The [limit of the matrix window argument](research/RK-DISPLACEMENT-WINDOW-LIMITS.md) is sharp for cut ranks and the displacement rank alone, even with cyclic nilpotence. The sharp example fails the primitive residual budget. In a genuine band the two residuals already constrain the number of nonzero retained diagonals; the sharper triangular lemma uses that shared structure and the next coefficient. The counterexample to using only the cut ranks and displacement still applies.
 
+## Order-preserving causal rank-one perturbations
+
+A rank-one change can preserve every rooted order condition while making a direction invisible to the output. This gives a support restriction whenever the order and width force the backward word span to be full.
+
+**Theorem.** Let \(A,\mathbf b\) have order at least \(p\) over a field in which \(p!\ne0\). Let \(E_j\) be the span of its original Butcher weight vectors of stage grade at most \(j\), with stage grade \(|t|-1\). Suppose \(1\le j\le p-1\), \(0\ne\mathbf v\in E_j\), \(C\mathbf v=\lambda\mathbf v\), \(\mathbf b^\top\mathbf v=0\), and a row \(\boldsymbol r^\top\) annihilates \(E_{j-1}\) with \(\boldsymbol r^\top\mathbf v=1\). For any scalar \(a\), define
+\begin{equation}
+ \mathbf d\coloneqq(A-aI)\mathbf v,\qquad
+ A'\coloneqq A-\mathbf d\boldsymbol r^\top .
+\end{equation}
+Then \(A'\) has the same clocks, and \(A',\mathbf b\) still has order at least \(p\). Moreover \(A'\mathbf v=a\mathbf v\). If the correction is lower triangular, it preserves lower triangularity; if it is strictly lower triangular, it also preserves the original diagonal.
+
+**Proof.** First show that the original output annihilates every one-hole context on \(\mathbf d\) whose additional cost is at most \(p-j-2\). A context is built by applying \(A\) or multiplying entrywise by original Butcher weight vectors; the cost counts one per application of \(A\) and adds the stage grades of the side vectors. Choose any representation of \(\mathbf v\) by trees through grade \(j\), and let \(P\) be its scalar model. Transpose the scalar operations in a context \(\mathcal T\) of cost \(k\) against the test polynomial \(1\): multiplication transposes unchanged and the lower primitive transposes to \(q\mapsto\int_x^1 q(t)\,dt\). This gives a polynomial \(Q\) of degree at most \(k\), with
+\[
+ \mathbf b^\top\mathcal T(\mathbf v)
+ = \int_0^1 P(x)Q(x)\,dx
+ = \mathbf b^\top Q(C)\mathbf v
+ \qquad (j+k\le p-1).
+\]
+The first equality uses order on the filled context; the second uses order on the products with the bushy-tree weight vectors. Both use the same linear combination of original trees, so no uniqueness of the scalar model is needed. The transpose identities are monomial identities with denominators at most \(p\) in the stated grade range. Inserting \(\mathbf d\) instead of \(\mathbf v\) adds one inner advance in the first summand and subtracts \(a\) times the old context. The corresponding polynomial still evaluates to zero on \(\mathbf v\) after weighting, since \(C\mathbf v=\lambda\mathbf v\) and \(\mathbf b^\top\mathbf v=0\).
+
+Next show that every change in a weight vector of grade \(g\) is a linear combination of these contexts on \(\mathbf d\), with cost at most \(g-j-1\). First, by induction the edited vectors of grade \(g\) still belong to the original \(E_g\). Products add grades. When \(A'\) acts on an edited child \(\mathbf u'\in E_{g-1}\), its correction vanishes for \(g-1<j\); otherwise \(\mathbf d\in E_{j+1}\subseteq E_g\). In particular \(A'\mathbf1=A\mathbf1\).
+
+Now induct on the difference of the new and old weight vectors. In a product, telescope the difference, taking one changed factor at a time. Every possibly edited side factor can be expanded in original weight vectors by the first induction. For a single advance use
+\[
+ A'\mathbf u'-A\mathbf u=A(\mathbf u'-\mathbf u)-\mathbf d(\boldsymbol r^\top\mathbf u').
+\]
+The first term extends an original context; the second inserts \(\mathbf d\) at cost zero, and vanishes if that stage grade is less than \(j+1\). Thus the induction allows both nested changes and changes on multiple branches. The first part annihilates the entire difference through grade \(p-1\), giving the order claim. The two eigenvector identities follow directly. \(\square\)
+
+**Causal consequence.** Suppose the class containing the edited tableau cannot have a nonzero common eigenvector of \(A',C\) killed by \(\mathbf b^\top\), for example because every tableau in that class has full reflected word span. Then \(\mathbf d\ne0\). If \(h\) is its first nonzero coordinate, the restriction of \(\mathbf v\) to the first \(h\) coordinates belongs to the corresponding restriction of \(E_{j-1}\) in the DIRK case. Otherwise a separating row supported there makes the correction lower triangular. In the strictly explicit case the corresponding prefix ends at \(h-1\), so the correction is strictly lower triangular. This conclusion needs fullness for the **edited** class, not just the original tableau. See the [real DIRK14 support application](research/DIRK-EVEN-TIGHT-BORDERS.md#causal-support-of-the-reflected-cubic). This is a written proof, not a Lean certificate.
+
+
 ## Refund a strict unit column by paid contexts
 
 For a real strictly explicit ordinary order-twelve tableau with

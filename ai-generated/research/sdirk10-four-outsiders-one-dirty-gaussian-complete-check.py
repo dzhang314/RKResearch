@@ -1,0 +1,209 @@
+"""Complete r=1 with two dirty exterior pairs; three shared head cuts."""
+from fractions import Fraction as Qf
+from itertools import permutations
+from pathlib import Path
+from sys import argv
+from sympy import Poly, QQ, Rational, cancel, expand, fraction, integrate, symbols
+
+u,w,x,b,c=symbols("u w x b c")
+P=lambda f,t=u:Poly(f,t,domain=QQ)
+num=lambda f:fraction(cancel(f))[0]
+k=lambda t:1+2*t-t*t
+H=lambda t:-2+t+4*t*t-t**3
+D=lambda t:4*t**3-12*t*t+3*t+2
+G=lambda t:-k(t)*D(t)/(2*H(t))
+Q=lambda c:252*c**5-630*c**4+560*c**3-210*c*c+30*c-1
+Q4=lambda c:63*(2*c-1)**4-70*(2*c-1)**2+15
+M=lambda h:(lambda U: integrate(U,x)-U)(
+    H(h)*(2*x-1-x*x/2)+(3*h-2)*(x-1)*(x-1-h))
+R=P(Poly(M(u).subs(x,(2+2*u)*c),c).resultant(Poly(Q4(c),c)))
+B=P((u-1)*(u**5-9*u**4+14*u**3+16*u*u-6*u-4))
+
+# Both initial heads contain both outsiders, and the endpoints are outside.
+for a in (k(w)**2-1,num(2*k(w)*G(w/2)-1)):
+    for key,g,s in (("STAR",(c+1)/5,P(1,c)),("AP2",(2-c)/3,P(c-Rational(1,2),c))):
+        D0=P(num(a.subs(w,1/g-2)),c)
+        assert D0.gcd(P(Q(c),c))==s
+for sign in (-1,1):
+    F=P(num(G(u)-Rational(sign,2)))
+    assert F.gcd(B).degree()==F.gcd(R).degree()==0
+
+# Outside endpoints, forward first three have two different Gauss reads.
+gamma=1/(2*(1+u))
+dd=Poly(Q(b)-Q(c),b).exquo(Poly(b-c,b)).as_expr()
+guard=P(u*(u+1)*num(Q(gamma)))
+def remove(F,G):
+    while (r:=F.gcd(G)).degree()>0:
+        F=F.exquo(r)
+    return F
+for key,z,n,B0 in (("STAR",4*gamma-c,20,P(u-1)),
+                   ("AP",2*c-gamma,16,P(1))):
+    V=P(Poly(Q(c),c).resultant(Poly(num(dd.subs(b,z)),c)))
+    W=remove(V,guard)
+    assert V.degree()==20 and W.degree()==n
+    assert W.gcd(R).degree()==0 and W.gcd(B)==B0
+
+# Both forward/reverse first-three contain both outsiders, Gaussian endpoints;
+# the only nontrivial shared-head shape is AP/AP, both in the same order.
+C=P(2*u**4+9*u*u-4)
+R0=P(Poly(M(-u),x).resultant(Poly(Q4(x/2),x)))
+assert C.gcd(P((u+2)*(4*u*u-u-2))).degree()==C.gcd(R0).degree()==0
+
+# Exceptional u=1 in the outside-end forward STAR / reverse AP3 case.
+src=Path(argv[1]).read_text()
+cut=src.index('\nif "--three-distinct-outsiders-three-early-ap-regular-repeated-gauss-fourth" in argv[1:]:')
+A={}
+exec(compile(src[:cut],argv[1],"exec"),A)
+A["place"](211,(55,82,106,130,157))
+q,inv,ev=(A[k] for k in ("q","inv","ev"))
+counts=[0,0]
+products=[1,1]
+for a in A["nodes"]:
+    if a==inv(2):
+        continue
+    triple=(inv(4),a,q(1-a))
+    _,_,_,U,m,_,_,h,d=A["three_frame"](triple,False)
+    assert all(q(x*inv(4)) not in A["nodes"] for x in (1,3))
+    B3=q(h(3)-1-U[1]-U[2]*d(3))
+    D=q(B3*inv(6)-ev(m,3))
+    assert D
+    counts[0]+=1
+    products[0]=q(products[0]*D)
+    frames=A["fifth_rows"](triple,False,[3])
+    assert len(frames)==3
+    for _,_,values in frames:
+        assert len(values)==1
+        counts[1]+=1
+        products[1]=q(products[1]*values[0])
+assert counts==[4,12] and products==[103,105]
+print("One dirty Gaussian, two dirty exterior pairs: exact head gcds and 4/12 units 103/105")
+
+# Gaussian ends, one exterior in the literal original first three.
+bank=A
+bank["place"](1579,(403,772,790,808,1177))
+q,inv,ev=(bank[k] for k in ("q","inv","ev"))
+nodes=bank["nodes"]
+
+one=(1,0,0)
+gauss=[(Qf(1,2),a,b) for a,b in ((-1,0),(0,-1),(0,0),(0,1),(1,0))]
+def lin(*terms):
+    return tuple(sum(k*x[i] for k,x in terms) for i in range(3))
+
+def at(v):
+    basis=(1,q(nodes[4]-inv(2)),q(nodes[3]-inv(2)))
+    return q(sum(Qf(c).numerator*inv(Qf(c).denominator)*b for c,b in zip(v,basis)))
+assert list(map(at,gauss))==list(nodes)
+
+count=[[0]*3 for _ in range(3)]
+repeat,fresh=1,1
+for g,d in permutations(gauss,2):
+    for i,a in enumerate((lin((4,g),(-1,d)),
+                          lin((Qf(1,2),g),(Qf(1,2),d)),
+                          lin((2,d),(-1,g)))):
+        if a in gauss:
+            continue # literal equality, not accidental equality at the place
+        for j,b in enumerate((lin((2,one),(-4,g),(-1,a)),
+                              lin((2,a),(1,g),(-1,one)),
+                              lin((Qf(1,2),one),(Qf(-1,2),g),(Qf(1,2),a)))):
+            if b in gauss or b==a:
+                continue # literal inadmissible exterior geometry
+            gamma=at(g)
+            y,z=q(1-at(a)),q(1-at(b))
+            if j==2:
+                y,z=z,y
+            _,_,_,U,m,_,mesh,h,D=bank["three_frame"]((gamma,y,z),j!=0)
+            r=q(h(1)-1-U[1]-U[2]*D(1))
+            ee=[q(ev(m,x)) for x in mesh if x!=1]
+            assert r and len(ee)==4 and all(ee)
+            count[i][j]+=1
+            repeat=q(repeat*r)
+            for e in ee:
+                fresh=q(fresh*e)
+assert count==[[20,20,20],[16,12,16],[16,16,12]] and (repeat,fresh)==(820,1255)
+print("One early exterior, both endpoints Gaussian: reverse fourth-read units")
+print("Exact role counts (STAR, AP second, AP third):",count)
+print("Repeated/fresh units:",sum(map(sum,count)),4*sum(map(sum,count)),
+      "; products",repeat,fresh)
+
+# Last chart: literal original first three all Gaussian.
+place,q,inv=(bank[k] for k in ("place","q","inv"))
+
+u,x,v,w=symbols("u x v w")
+U0=2*x-1-x*x/2
+H=-2+u+4*u*u-u**3
+kap=1+2*u-u*u
+T=expand((x-1)*(x-1-u)*(x-1-2*u))
+U=expand(H*U0+(3*u-2)*(x-1)*(x-1-u))
+U1,U2=(Poly(U,x).nth(i) for i in (1,2))
+mu=lambda f:integrate(f,x)-f
+Lh=1+(x-1)/kap
+B=Lh-1-U1/H-2*U2*(x+Lh)/(3*H)
+assert cancel(B.subs(x,1)-(u-2)*(4*u*u+u-2)/(3*H))==0
+eta=-u**3*(u-2)*(u-1)**2/(3*kap*H**2)
+assert cancel((mu(U)-B*U)/H-eta*T)==0
+
+# A repeated dirty reverse fourth, theta has two unequal active dirty defects.
+place(379,(75,143,190,237,305))
+assert [i for i in range(379) if q(4*i*i+i-2)==0]==[301,362]
+dirty=[]
+for g in bank["nodes"]:
+    if g==inv(2):
+        continue
+    for gap in (2,301,362):
+        ab=[q(1-g*(1+j*gap)) for j in (1,2)]
+        mesh=[q(s*inv(g)) for s in (*bank["nodes"],*ab)]
+        assert len(set(mesh))==7
+        rows=bank["fifth_rows"]((g,inv(2),q(1-g)),True,mesh,mesh[-2:])
+        assert len(rows)==2 and all(len(vals)==7 for _,_,vals in rows)
+        dirty.extend(t for _,_,vals in rows for t in vals)
+total=bank["prod_nonzero"](dirty,168)
+assert total==325
+
+# A clean reverse fourth and fifth. U and Pf carry the paid H factor.
+Pf=expand(x*U-U2*T)
+assert Poly(Pf,x).degree()<=2
+m,E,F=map(mu,(U,T,Pf))
+ev=lambda f,r:expand(f.subs(x,r))
+C=expand(ev(E,v)*(ev(F,w)*ev(U,v)-ev(m,w)*ev(Pf,v))-
+         ev(F,v)*(ev(E,w)*ev(U,v)-ev(m,w)*ev(T,v)))
+assert (Poly(m,u).degree(),Poly(C,u).degree())==(3,8)
+place(1579,(403,772,790,808,1177))
+def red(f):
+    return Poly.from_dict({k:q(c.p*inv(c.q)) for k,c in Poly(f,u,domain=QQ).terms()},
+                          u,modulus=1579)
+star,ap=[],[]
+for g in bank["nodes"]:
+    if g==inv(2):
+        continue
+    mesh=[q(t*inv(g)) for t in bank["nodes"]]
+    for a in mesh:
+        if a==1:
+            continue
+        star.append(int(red(ev(mu(U0),a)).nth(0))%1579)
+        M=red(ev(m,a))
+        for b in mesh:
+            if b==a:
+                continue
+            R=red(C.subs({v:a,w:b}))
+            assert (M.degree(),R.degree())==(3,8)
+            ap.append(int(M.resultant(R))%1579)
+p0,p1=(bank["prod_nonzero"](xs,n) for xs,n in ((star,16),(ap,64)))
+assert (p0,p1)==(828,803)
+print("Original first three Gaussian, one dirty Gaussian pool, both exterior pairs dirty")
+print("Multiple active dirty defects at theta: p379, 168 fifth-read units,",total)
+print("One active dirty defect at theta: p1579, 16 STAR / 64 AP units,",p0,p1)
+# The clean fourth can repeat theta with g=0; then m(1)=0, hence AP B(1)=0.
+place(379,(75,143,190,237,305))
+fixed=[]
+for g in bank["nodes"]:
+    if g==inv(2):
+        continue
+    for gap in (2,301,362):
+        for c in bank["nodes"]:
+            if c==g:
+                continue
+            c0=C.subs({u:gap,v:1,w:q(c*inv(g))})
+            fixed.append(q(c0.p*inv(c0.q)))
+p2=bank["prod_nonzero"](fixed,48)
+assert p2==372
+print("Clean reverse fourth repeats theta: p379, 48 additional units,",p2)

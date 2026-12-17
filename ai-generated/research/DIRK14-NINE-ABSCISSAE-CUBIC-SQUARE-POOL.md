@@ -284,25 +284,11 @@ If the right fourth pivot set were singleton, the right grade-four kernel would 
 
 The preceding conditional terminal-trace result for two singleton fourths is therefore not a surviving configuration. Its proof is retained to distinguish the terminal trace from weaker endpoint conditions.
 
-## Exact-eight Schur rank two is excluded in the square-leak carrier
+## A separated sixth bounds the fourth and fifth pivot counts
 
-**Result.** In the real ordinary width-twenty DIRK14 nine-clock cubic-square-pool leak carrier, exactly eight zero diagonals and interior Schur rank two are incompatible. The preceding singleton exclusion and prefix dominance force both fourth sets to have size two. The obstruction is a separated actual fourth/sixth pair, independently of either terminal trace. Other Schur ranks and zero counts are not covered. No new replay is needed.
+**Result.** In the real ordinary width-twenty DIRK14 nine-clock cubic-square-pool leak carrier, each fifth pivot set has at least three members. The interior Schur rank is at most the number of zero diagonals minus eight. In particular exactly eight zero diagonals require Schur rank zero. This leaves that rank-zero case open and is not an unrestricted width-twenty exclusion. No new replay is needed.
 
 Use original physical coordinates, \(B=\operatorname{diag}(b)\), \(N=B^{-1}A^{\mathsf T}B\), \(L=CA-AC-A^2\); opposite spaces are weight-normalized. The square-leak bank has all weights live, two unequal nonzero cubes at every clock, \(F_j=d\mathcal P_{j-3}\) for \(j=4,5\), \(F_6=d\mathcal P_3+\mathbb R d^2\), \(F_7=d\mathcal P_4+d^2\mathcal P_1\), and \(E_j=\mathcal P_j+F_j\) through seven. Always \(d_i^2-\Sigma(x)d_i+\Pi(x)=0\) on the active pair at \(x\), with \(\deg\Sigma\le3,\ \deg\Pi\le6\). The scalar primitive \(J\) is anchored at zero.
-
-### The actual two separated fourth/sixth cuts
-
-In the six interior zero positions \(r_1<\cdots<r_6\), the strict fifth order and rank two give two fifths per orientation and four true interior pivots per orientation. Thus \(P_4=P_5\) in either direction. Write \(A_5,B_5\) for the right and left fifth sets, with \(A_5<B_5\). The earlier true-pivot prefix dominance puts the extra two left true pivots through the last member of \(A_5\), one being \(r_1\). Every true left interior pivot except at most one is visible through sixth: the kernel annihilates the rank-six \(LE_5\subset F_7\), a codimension-one restriction in the seventh, and \(\operatorname{Ann}_B F_7=E_6+\mathbb R e_1\); remove the literal remote kernel axis when taking a pivot. Mirror for the right.
-
-For any right third pivot \(a\), the known separated \((3,6)\) veto and the actual cubic mark at a match give \(a<P_6^-\). Hence the lost left pivot is \(r_1\), and the other extra left pivot \(e\) is strictly after \(a\) and no later than the second right fifth. It cannot belong to \(P_4^+\), by the true \(4+6+3=13\) cubic mark at a match. Therefore \(a\) is the first right fifth and \(e\) is a spare strictly between the two right fifths. Mirror for the other third and spare. Since these consume both spare positions, the exact table is
-\[
-\begin{array}{c|cccc}
- &P_3&P_4=P_5&P_6&T\\ \hline
- +&1&13&135&1356\\
- -&6&46&246&1246 .
-\end{array}
-\]
-The digits are indices in the interior zero list. In particular take the actual \(u\in E_4\cap\ker L\) starting at \(r_3\) and \(w\in E_6\cap\ker L^\ast\) ending at \(r_2\); their causal supports are separated. The mirror gives the other cut.
 
 ### The strict cut earns the primitive identity before any terminal test
 
@@ -345,3 +331,11 @@ Now \(L(Cu)\) is a true seventh and, by causality, vanishes through \(a\) since 
          A(Cu)=C^2u/(m+2),\qquad A(C^2u)=C^3u/(m+3).
 \]
 The actual \(Cu\) is nonzero: its scalar output is \(\int_0^1 XG(X)\,dX=k/(m+2)\ne0\) by the original scalar moments and zero local cubic pools. At its first actual nonzero read, both strict inputs in the two displayed primitive equations are zero. They force the same actual diagonal to equal \(c/(m+2)\) and \(c/(m+3)\) at a nonzero clock. This contradiction proves the separation veto.
+
+### Counting the pivots
+
+Every forward fourth pivot precedes every opposite sixth pivot. For fourths already present at grade three this is the earlier separated \((3,6)\) obstruction; for novel fourths it is the obstruction just proved. Equality is impossible: the paid \(3+4+6=13\) pairing of \(d\odot u\) with the normalized opposite sixth \(w\) would have a single nonzero contribution at the matched pivot. Reflect for the other orientation.
+
+Write \(\ell_+=|P_5^+|\). Since \(\dim E_5^+=9\) and the kernel at fifth consists of the seed and \(\ell_+\) interior directions, \(\dim LE_5^+=8-\ell_+\). The anchored opposite kernel annihilates this subspace of the rank-seven \(F_7^+\). Its pairing with \(F_7^+\) therefore has rank at most \(\ell_+-1\). The zero part lies in \(E_6^-+\mathbb R e_1\) by the paid annihilator relation; subtracting the actual remote kernel axis \(e_1\) preserves each interior last pivot. Thus at most \(\ell_+-1\) true opposite pivots are missing at grade six.
+
+Through the last forward fourth pivot, true prefix dominance gives at least \(|P_4^+|\) true opposite pivots. All are missing at sixth by the strict ordering. Hence \(|P_4^+|\le\ell_+-1\); the reflected inequality follows in the same way. The preceding singleton exclusion gives at least two fourths in either direction, so each fifth set has at least three. Strict fifth ordering requires at least six true interior directions. With two literal zero diagonals, the interior Schur rank is therefore at most the number of zero diagonals minus eight. At exactly eight zeros both fifth sets have size three, both fourth sets have size two, and the interior Schur complement has rank zero.

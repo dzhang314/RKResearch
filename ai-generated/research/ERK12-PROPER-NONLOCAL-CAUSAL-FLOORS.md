@@ -2629,6 +2629,8 @@ To replay from this directory, run `python -B erk12-one-core-earlier-pivot-repla
 
 ## One core, normalized accessory and two zero total measures: distinct 13/14
 
+The [shorter row-five obstruction](#one-core-erk12-the-actual-two-donor-hull-forces-critical-physical5) now excludes the entire normalized two-zero-total case. The distinct-tail proof and its replay below are retained as an independent historical check.
+
 **Scope.** Real aligned strict width-19 ordinary ERK12 in the exact
 proper nonlocal active mixed 15/16 and no-local-\(L_6\) chart, wholly
 raw \(F_5\), full rank-seven raw sixth spread, \(U=F_2=\mathbb Rd_0\).
@@ -2786,3 +2788,132 @@ determinant. Each has 30 unordered-role rows, products 47 and
 same-clock suite remain exactly as tracked. Actual clock roots
 reduce separately in the original Lobatto splitting field;
 every new divisor is a nonzero rational unit at 113.
+
+## One-core ERK12: the actual two-donor hull forces critical physical5
+
+**Result.** In the real strict aligned proper nonlocal width-19
+ordinary ERK12 one-core full-spread chart with wholly raw \(F_5\),
+\(F_6=F_5+CF_5\) of rank seven, no local \(L_6\), and the established
+literal first-four front, the original clocks obey
+\[
+                 c_4=c_5=2c_3 .
+\]
+In particular the **normalized accessory branch with zero total
+numerical \(h\)- and \(\sigma\)-pools is impossible**, including
+its last same-clock repeat tail. This does not claim a closure of
+pointwise \(h v=0\), of nonzero-total variants, or of unrestricted
+width 19. No exact runner is needed.
+
+### The second true row-five equation
+
+Keep the original forward clock \(X=C\), \(q=c_3\ne0\),
+\(z=c_4\ne0,q\), \(\gamma=c_2\ne0\), and \(d_0=Ac-c^2/2\),
+\(v=A d_0\), as in the independently checked first-four front
+\(3dc8fef0\). Within physical1–4 the only nonzero \(d_0\)-read
+is \(d_{0,2}=-\gamma^2/2\); \(v_1=v_2=0\).
+The true banks \(F_3=\mathbb Rd_0+\mathbb Rv\) and
+\(F_4=\mathbb Rd_0+vP_1\), and the original rows, give
+\[
+ \frac{v_3}{\gamma}=-\frac{q^2}{4},\qquad
+ \frac{v_4}{\gamma}=\frac{z^2(2z-3q)}{4q},\qquad
+ A_{43}=\frac{z^2(z-q)}{q^2},\qquad
+ Av=\frac{q}{3q-2z}(C-q)v.
+\]
+Here \(2z-3q\ne0\). Physical5 is clean, by the same true
+early donor comparison: a dirty5 would have \(v_5=0\),
+\(A_{52}=0\), and its zero \(Ac,Ac^2\) reads would kill
+\(A_{53},A_{54}\), duplicating row2. Let \(x=c_5\) and
+\(U_5=v_5/\gamma\).
+
+For an actual clean row through5 of clock \(x\), write
+\(U_x=v_i/\gamma\) and set aside **only** its literal2 tap
+\(A_{i,2}=-2U_x/\gamma\). The three true scalar equations
+at that row, summed over its actual strict clean donors
+of nonzero clock, are
+\[
+ m_1=\tfrac12x^2+2U_x,\quad
+ m_2=\tfrac13x^3+\tfrac{4q}{3}U_x,\quad
+ m_3=\tfrac14x^4+T(x)U_x .
+\]
+Here \(m_j\) is the actual sum of \(A\)-taps times the
+\(j\)-th clock power. The second formula uses the earned
+\(Ac^2=c^3/3+(2\gamma/3)d_0+(-2+4q/(3\gamma))v\).
+For the third, the \(F_4\) bank gives one affine \(T\);
+its actual reads at 3 and 4 determine it. Indeed
+\(m_3(q)=0,\ m_3(z)=A_{43}q^3\), so
+\[
+ T(q)=q^2,\quad T(z)=-q(z-2q)^2/(2z-3q),\quad
+ T(X)=-q(4q^2-qX-3qz+Xz)/(2z-3q).
+\]
+No later tap or fitted donor has been used.
+
+On the actual clean donors \(q,z\) the polynomial
+\(R_0(X)=X^2(X-3q/2)/(2q)\) fits their \(v/\gamma\) values.
+Thus at physical5 the true \(Av\) equation is exactly
+\(-3m_2/4+m_3/(2q)=q(x-q)U_5/(3q-2z)\). Define
+\(B(x)=(z-3q)x+qz\). The resulting first relation is the
+old affine probe, written without division by \(B\):
+\[
+             B(x)U_5=(2z-3q)x^3(x-2q)/(4q).                    \tag{1}
+\]
+The additional fact is that **there are only two actual
+nonzero clean donors**, at \(q,z\). Therefore the
+polynomial \(X(X-q)(X-z)\) kills each of them individually,
+and the very same literal three moments satisfy
+\[
+\begin{split}
+ 0&=m_3-(q+z)m_2+qz\,m_1\\
+  &=\mathcal P(x)+K(x)U_5,\\
+ \mathcal P(x)&=x^4/4-(q+z)x^3/3+qzx^2/2,\\
+ K(x)&=T(x)-(q+z)4q/3+2qz .
+\end{split}                                                     \tag{2}
+\]
+This is a strict-prior donor hull, not a claimed zero at
+the current clock. The literal2 input was already fully
+removed from the three actual sums. Combining (1) and (2)
+gives the elementary polynomial identity
+\[
+ 0=B(x)\mathcal P(x)
+   +\frac{(2z-3q)x^3(x-2q)}{4q}K(x)
+   =-\frac q2\,x^2(x-q)(x-z)^2 .
+\]
+The calculation requires no division by \(B(x)\), by a
+physical retap, or by \(v_5\).
+
+Thus \(x=0,q,z\). In the zero case (1) gives \(U_5=0\)
+since \(qz\ne0\); the literal2 tap is zero, and the first two
+moments at the two distinct nonzero donors kill both
+remaining taps, duplicating the origin. At \(q\), \(B(q)\ne0\)
+and (1) gives \(v_5=v_3\). At \(z\ne 2q\), \(B(z)\ne0\)
+and it gives \(v_5=v_4\). In either case subtract the real
+earlier row: the equal \(v\) fixes the literal2 tap, the
+two scalar moments separate taps at \(q,z\), and the row
+sum fixes the origin tap. This would be an exact
+same-clock duplicate forbidden by no local \(L_6\).
+Only \(x=z=2q\) remains; no claim is made that the actual
+same-clock retap vanishes.
+
+### The two-zero-measure corollary
+
+In the established normalized \(\sigma=h\odot v\)
+two-zero-total chart, the active raws occupy exactly the
+six preterminal Lobatto labels (five unequal nonzero-\(v\)
+raw doubles and one zero-\(v\) singleton, each label with a
+living mate). For completeness the four actual
+\(\sigma vP_3\) moments force five such double pools;
+the zero \(h,\sigma\) totals force a living mate on each
+double, and the singleton needs one by zero \(h\)-pool.
+This is the already reviewed six-label inventory of
+\(9b24c3b15\), not any tail restriction. Since physical3/4
+are nonzero raw and not literal2, their forward \(q,z\)
+are proper roots of
+\[
+       D_5(X)=132X^5-330X^4+300X^3-120X^2+20X-1.
+\]
+At any place above 5 the leading coefficient is a unit
+and \(D_5(X)\equiv 2(X-3)^5\). Thus both these algebraic
+roots are integral and reduce to 3, whereas \(2q\)
+reduces to 1. This forbids \(z=2q\) and closes the exact
+two-zero-measure normalized branch at the original fifth
+row. It is independent of all later 11–14 tests; their
+recorded exact receipts remain historical.

@@ -870,3 +870,75 @@ All 48 degree-three multiplication norms are nonzero. No norm reduces an unknown
 ### Frozen exact receipt
 
 Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-nonzero-kappa-ap-lost-degree` from the repository root. Two independent replays with assertions enabled exited zero with empty stderr. The 450-byte stdout SHA-256 is `da6af87f13b3acbae4f2fa7cb188db14b7216f5aa7ec11d2f52a073f50b5ad5e`. The same split prime 10079 and its Gaussian roles are used. Earlier modes remain unchanged. The regular opening with nonzero cubic coefficient is not tested.
+
+
+## Three distinct early outsiders: regular both-initial AP with a fresh Gaussian fourth
+
+**Result.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten with five nonzero Gaussian pools and exactly three distinct singleton exterior stages, all among the first five, is impossible under these additional hypotheses: the literal second and third are outside; the literal fourth is Gaussian and different from row one; the literal fifth is the third outsider; the head is AP with \(\kappa\eta\ne0\); and all first five actual quadratic defects are nonzero. The fourth is therefore fresh relative to all three predecessors. This is **not** the regular fixed-Gaussian-fifth, repeated-one fourth, or any zero-defect case. No unrestricted width claim.
+
+### Genuine dirty kernel and the first paid equation
+
+Use the proved distinct-singleton ingress, the actual saturated rooted flags \(E_j,F_j\), \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g\), and \(\mu=J-I\). The Gaussian diagonal \(\gamma\) is noncentral. Individually exterior \(q,K=qM\) are zero; \(qG=KG=0\). The last five physical clocks are Gaussian and the last four active distinct \(K\)-reads give at least nine clean Gaussian stages. There are twelve Gaussian stages; number one and fourth are dirty Gaussian, so at most one later dirty stage remains.
+
+The first three clocks are \(1,y=1+u,z=1+2u\). Keep the earlier exact AP data \(T=(X-1)(X-y)(X-z)\), its actual quadratic interpolant \(U\) of \(g\), \(m=\mu U,\ m-BU=\eta T\), \(H=-2+u+4u^2-u^3\), \(D_3=4u^3-12u^2+3u+2\), \(W=(u-2)(u-1)^2\), \(\varepsilon=-u^3W\), \(\eta=\varepsilon/(3\kappa H^2)\). All \(u,H,D_3,\kappa,\varepsilon\) are nonzero by the actual AP and dirty third hypotheses. Write \(v=x_4\) and \(w=x_5\). Both differ from each other and all old clocks. The true relation \(B(v)g_4=m(v)\) and \(\eta T(v)\ne0\) earn \(B(v),m(v),\Delta=g_4-U(v)\ne0\) and the invertible first-four physical \(V=(1,x,x^2,g)\). Hence \(F_4=GE_2\). As before the first-five \(E_3=\mathcal P_3(x)+g\mathcal P_1(x)\) read has rank five: either \(g\) fails the cubic fit, or that fit has degree exactly three by the first-four \(V\), when \(Xg\) fails the cubic fit.
+
+If \(\rho=\dim GE_3=6\), there must be a sixth dirty stage. The nine clean Gaussian stages then consist of precisely the four signed terminal pairs and one singleton, and \(F_5=GE_3\) vanishes there. The eleven-dimensional \(E_5=\mathcal P_4(x)+F_5\) would equal the \(X\)-invariant eleven-dimensional equal-read space for the four disjoint equal-clock pairs, impossible by the true terminal-five gate. Thus \(\rho=5\), and the unique first-five \(E_3\) null vanishes on all dirty stages. At first later clean Gaussian \(s\) it has zero strict read, so its true scalar model \(p\) pays \(\Phi p=\mu p(s)=0\).
+
+For clarity use \(\delta=g_5-U(w)\), \(R_0=\Phi U,\ R_1=\Phi(XU),\ H_T=\Phi T,\ R=R_1-vR_0,\ \alpha=B(v)/\eta\). The two first-four nulls \(\Delta T(X)\mathbf1-T(v)(g-U(X)\mathbf1)\) and \((X-vI)(g-U(X)\mathbf1)\) give the literal fifth relation
+\[
+ T(w)R+D\delta=0,\quad D=(w-v)H_T+\alpha(wR_0-R_1),
+ \qquad B(w)R+\eta D=(w-v)C_*,\quad C_*=\Phi m .
+\]
+Thus the singular \(D=0\) case would give \(R=C_*=0\). The full cubics \(HR,HC_*\) are coprime in the fixed Gaussian roles; this is an actual branch, not a generic \(\eta\)-unit argument. In the other case \(D\ne0\) the actual null and corrected scalar model are
+\[
+ F=-R T(X)\mathbf1+\ell(X)(g-U(X)\mathbf1),\quad
+ \ell=\alpha R-(H_T+\alpha R_0)(X-v),\quad
+ p=-R T-\ell U .
+\]
+They have first-five nulls since \(\ell(w)=-D\) and the paid fifth relation, and \(F\ne0\) by that fifth multiplier. The corrected sign is verified by \(\Phi p=0\) in the full free \(u\)-coefficient ring.
+
+### Exact original paid polynomials and old clock fibres
+
+Use the existing cleared nonzero-\(\eta\) AP fifth polynomials in the shared runner, with the true \(\Phi=\mu_s\), **not** a fit outside the actual first five. In the old notation they multiply the physical \(\mathcal E,\mathcal Z\) by \(9H D_3\varepsilon^2,\ 9H D_3 u^6W\), respectively. These are nonzero on the actual chart. They use the literal \(e=Lx^3-x^4/4,\ z_{\rm def}=L(Xg)\), the exact first-three \(P_e,P_z\), and \(\delta,\Lambda=B(w)\delta-\eta T(w)\). Each is a polynomial of \(w\)-degree at most three, and has the exact \(w-v\) factor by the previous formal AP identity (the \(Z_i\) are affine and \(C_i\) are at most quadratic). Let \(E,F_*\) be those **quotient** polynomials, of \(w\)-degree at most two, necessarily zero at the actual fifth. Their padded \((2,2)\) resultant in \(w\) is \(\mathcal R\).
+
+For the explicit free \(u\) coefficient scalings, put \(U_n=HU,\ B_n=3\kappa H B,\ m_n=Hm,\ r_n=HR,\ \ell_n=\varepsilon\ell,\ p_n=H\varepsilon p\). The source builds
+\(\ell_n(X)=B_n(v)r_n-(\varepsilon H_T+B_n(v)\Phi U_n)(X-v)\) and \(p_n=-\varepsilon r_nT-\ell_nU_n\). No hidden \(D\)-denominator remains. The actual parameters exclude the following four old equations:
+\[
+ r_n=0,\quad L_1=\ell_n(1)/\kappa=0,\quad
+ L_y=\ell_n(y)=0,\quad L_z=\ell_n(z)/H=0 .
+\]
+These are exact polynomials, of degrees \(3,6,9,6\). For each in turn use the Old-Fibre pair \((b,P)=(v,r_n),(1,L_1),(y,L_y),(z,L_z)\). In the exact old-locus coefficient algebra modulo \(P\), each of \(E,F_*\) has the monic \(w-b\) factor. This is checked in characteristic zero; the two quotients of degree at most one then have a unit padded resultant on that algebra. The actual fifth is not any \(b\) by the distinct physical clocks. Thus these four factors are nonzero on the actual chart even if an earlier clock is exterior. In particular a dirty site at \(1\) or \(v\) with \(F=0\) has the same \(g\) as its old literal stage (\(\ell(v)=\alpha R\ne0\)); \(NF-\mu p(X)\mathbf1\in GE_2\) has identical reads at an identical \((x,g)\), and the old \(NF=0\) there. Such a dirty site cannot be live.
+
+The exact characteristic-zero resultant is of degree 78, and successive exact quotients give degree 50 and then degree 26:
+\[
+ \mathcal R
+ =\big[\kappa^2D_3^2u^9(u-1)^2(u-2)m_n(v)^2\big]\,
+   r_n L_1L_yL_z\, S_{26}.
+\]
+The first bracket is a product of proved nonzero physical guards, not a residue-supported deletion. The latter four are the just-excluded old fibres. Thus an actual fourth/fifth frame must have \(S_{26}(u)=0\). Exact factor/degree checks use the rational Gaussian splitting field with roots \(0,\pm\tau,\pm\upsilon\) in centered coordinates, \(\tau^2=(35+2\sqrt{70})/63,\ \upsilon^2=(35-2\sqrt{70})/63\). The noncentral polynomial \(63t^4-70t^2+15\) is irreducible over \(\mathbb Q\), and this splitting field contains all roots. It suffices to check exactly the twenty normalized \(v\ne1,s\) roles with reference diagonal \((1+\tau)/2\); every other noncentral diagonal is conjugate. The existing normalized worker is evaluated with a formal \(w\), tests both exact \(w-v\) divisions, verifies the four exact old-locus remainder equations and all exact resultant divisions. Residue \(10079\) independently verifies the full retained leading degrees and the old-fibre/singular norms in the actual role enumeration.
+
+### Simple second read
+
+Let \(t\) be the first later clean Gaussian label different from \(s\). If no intervening dirty stage has \(NF\ne0\), the literal strict \(N^2F,N((X-sI)F)\) reads at \(s,t\) vanish: the dirty \(F\)-reads are zero; all intervening clean reads are at \(s\), where \(NF=\mu p(s)=0\); and before \(s\) all dirty have zero strict \(NF\). Their actual grade-five errors in the clean image of rank at most \(6-\rho=1\) yield the old second scalar determinant of \(\mu^2p\) and \(\mu((X-s)p)\) at \(s,t\). At fixed \(v\) the cleared \(p_n\) does not depend on \(w\). The 320 tested multiplication norms of this determinant in the degree-26 algebra are nonzero.
+
+### A live dirty stage: the six-clock hull, no decoded late taps
+
+If a later dirty Gaussian \(a\) between those clean reads is live, the old fibre comparison above forces \(a\ne1,v\). Thus there are **six distinct dirty clocks**, precisely the initial five and that \(a\); the three outsiders are all dirty. The true pure Gaussian hull \(P_{\rm G}=P(\gamma X)\mathbf1\in F_5\) is supported on dirty sites; the paid \(F_5\cap\operatorname{im}G=GE_3\) gives \(P_{\rm G}=Gh\) for a true \(h=q_3(X)\mathbf1+\ell_1(X)g\in E_3\). On each dirty site \(\ell(X)h\) agrees with the pure polynomial \(\ell q_3-p\ell_1\) of degree at most four, since \(F=0\). It vanishes on the three distinct Gaussian dirty clocks \(1,v,a\). Consequently it is a multiple of \(T_{\rm G}=(X-1)(X-v)(X-a)\) by a single affine \(A(X)\). Put \(P_{\rm rest}=P_{\rm G}/T_{\rm G}\), a genuine quadratic in the **scalar** variable. At the actual old outsiders \(y,z\), where \(g=U\ne0\), the exact affine values are
+\[
+        A(b)=P_{\rm rest}(b)\ell(b)/U(b)\qquad(b=y,z).
+\]
+This only uses \(h_b=P_{\rm G}(b)/U(b)\) and the nonzero \(T_{\rm G}(b)\). It does not divide by \(\ell(y)\) or \(\ell(z)\). At the fifth \(w\), the true \(F_w=0\) and \(g_wh_w=P_{\rm G}(w)\) imply \(P_{\rm rest}(w)\ell(w)^2+p(w)A(w)=0\). The common cleared polynomial in a formal \(w\) is therefore
+\[
+ \begin{aligned}
+ \mathcal H(w)={}&(z-y)U_n(y)U_n(z)P_{\rm rest}(w)\ell_n(w)^2\\
+ &+p_n(w)\big[(z-w)U_n(z)P_{\rm rest}(y)\ell_n(y)
+                +(w-y)U_n(y)P_{\rm rest}(z)\ell_n(z)\big].
+ \end{aligned}
+\]
+This has degree at most four in \(w\). It has **both exact monic factors** \(w-y,w-z\), because \(p_n(b)=-\ell_n(b)U_n(b)\) at the two formal old roots of \(T\). The second factor survives after the first division by the integral-domain identity \(z-y=u\) not identically zero. The physical outside singleton fifth differs from both. Thus \(Q_{\rm hull}=\mathcal H/[(w-y)(w-z)]\) is another genuine quadratic condition. Neither the sixth dirty's tap nor \(NF_a\) is reconstructed; being live only pays the new numerical clock. In every actual role the two padded resultants \(\operatorname{Res}_w(E,Q_{\rm hull})\), \(\operatorname{Res}_w(F_*,Q_{\rm hull})\) generate the unit ideal in the retained \(S_{26}\) algebra at the one split place. This joint test is required, not two unrelated pointwise norms. The full leading degree makes the normalized algebra finite free; residue rank proves the corresponding characteristic-zero unit ideal. Therefore no such actual \(u,w\) exist, without reducing either unknown.
+
+### Exact receipt and scope
+
+Run `--three-distinct-outsiders-three-early-ap-regular-gauss-fourth` on the common runner, with assertions and the opt-in SymPy exact-field dependency. It checks 20 characteristic-zero roles and the following \(10079\) noncentral Gaussian-place counts: 80 singular \(D\) comparisons; 320 old-fibre padded comparisons; 320 simple determinants; 240 six-clock joint hull tests. The common shared runner is unchanged for every older selector, including the standard-library-only default. This is a regular **all-five-dirty** result for the fresh **Gaussian fourth**, not for Gaussian fifth, repeated fourth, or a drop of any quadratic defect.
+
+The independent replay exited zero with empty stderr. Its 295-byte stdout SHA-256 is `b568058cfccf69a0ac50b92e7c2865d804d16dbdcb3902b18ea2711125c21024`. The previous modes retain their original outputs. Per Gaussian diagonal, the singular/old/simple/live products are (7080,7250,5480,957), (1411,725,1706,1638), (743,9953,5352,4027), and (6666,5677,398,7657).

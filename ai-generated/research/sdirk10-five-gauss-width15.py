@@ -3198,6 +3198,179 @@ def ap_early_exact_degree_identities():
     finally:
         q,inv=qr,ir
 
+def _ap_three_early_fixed_fourth_model(data,v,s):
+    # All polynomial coefficients below except the fixed roles are in the free spacing u.
+    H,k,D,_,e,U,T,m,B,*_=data
+    phi=lambda A:u_eval(u_mu(A),[s])
+    R0,R1,Ht=phi(U),phi([[]]+U),phi(T)
+    R=sub(R1,scale(R0,v))
+    Bv,Mv=u_eval(B,[v]),u_eval(m,[v])
+    L=add(mul(e,Ht),mul(Bv,R0))
+    ell=[add(mul(Bv,R),scale(L,v)),scale(L,-1)]
+    pn=u_sub(u_scale(T,scale(mul(e,R),-1)),u_mul(ell,U))
+    assert not phi(pn)  # the true scalar model has the negative defect term
+    def strip(F,G):
+        P,r=divrem(F,G)
+        assert not r
+        return P
+    y,z=[1,1],[1,2]
+    old=(([v],R),([1],strip(u_eval(ell,[1]),k)),
+         (y,u_eval(ell,y)),(z,strip(u_eval(ell,z),H)))
+    guard=[1]
+    for C in (k,k,D,D,[0]*9+[1],[-1,1],[-1,1],[-2,1],Mv,Mv):
+        guard=mul(guard,C)
+    return phi,pn,ell,old,guard
+
+
+def _ap_w_padded_resultant(E,F,pm=mul,ps=sub):
+    h=ps(pm(E[2],F[0]),pm(F[2],E[0]))
+    j=ps(pm(E[2],F[1]),pm(F[2],E[1]))
+    k=ps(pm(E[1],F[0]),pm(F[1],E[0]))
+    return ps(pm(h,h),pm(j,k))
+
+
+def _ap_three_early_fixed_fourth_exact():
+    # Exact characteristic-zero degree and factor checks before finite-place arithmetic.
+    # All noncentral Gaussian diagonals are conjugate; each v,s is enumerated at one.
+    from sympy import Poly, QQ, Symbol, sqrt
+    from sympy.polys.rings import ring
+    global q,inv
+    qa,ia=q,inv
+    try:
+        q=lambda a:a
+        inv=lambda a:Fraction(1,a)
+        data=ap_early_u_frame(True)
+        t=Symbol("t")
+        assert Poly(63*t**4-70*t*t+15,t,domain=QQ).is_irreducible
+        ta=sqrt((35+2*sqrt(70))/63)
+        tb=sqrt((35-2*sqrt(70))/63)
+        K=QQ.algebraic_field(ta,tb)
+        ta,tb=K.convert(ta),K.convert(tb)
+        gs=tuple((K.one+x)/(K.one+ta) for x in (ta,-ta,tb,-tb,K.zero))
+        A,ww=ring("w",K)
+        U,u=ring("u",K)
+        q=lambda a:A(a)
+        def inv(a):
+            f=A(a)
+            assert f.degree(ww)==0
+            return A(K.one/f.LC)
+        def exact_u(coeffs):
+            return U.from_dict({(i,):A(x).LC for i,x in enumerate(coeffs) if x})
+        def lower(E,v):
+            coeffs=[A(x).exquo(ww-v) for x in E]
+            assert all(x.degree(ww)<=2 for x in coeffs)
+            return [U.from_dict({(i,):x[(j,)] for i,x in enumerate(coeffs) if (j,) in x})
+                    for j in range(3)]
+        checks=0
+        for v in gs[1:]:
+            for s in gs:
+                vv,ss=A(v),A(s)
+                phi,_,_,old,guard=_ap_three_early_fixed_fourth_model(data,vv,ss)
+                e,f,_,_=ap_early_univariate(data,vv,ww,phi)
+                E,F=lower(e,vv),lower(f,vv)
+                res=_ap_w_padded_resultant(E,F,lambda a,b:a*b,lambda a,b:a-b)
+                assert res.degree(u)==78
+                retained=res.exquo(exact_u(guard))
+                assert retained.degree(u)==50
+                for (a,fac),degree in zip(old,(3,6,9,6)):
+                    a,fac=exact_u(a),exact_u(fac)
+                    assert fac.degree(u)==degree
+                    for P in (E,F):
+                        assert not (P[0]+a*P[1]+a*a*P[2]).rem(fac)
+                    retained=retained.exquo(fac)
+                assert retained.degree(u)==26
+                checks+=1
+        assert checks==20
+    finally:
+        q,inv=qa,ia
+
+
+def ap_three_early_fixed_fourth_regular():
+    _ap_three_early_fixed_fourth_exact()
+    place(10079,(613,2326,5040,7754,9467))
+    data=ap_early_u_frame()
+    _,_,_,_,_,U,_,m,*_=data
+    interp=trans([solve([[q(w**j) for j in range(4)] for w in range(4)],
+                       [int(i==j) for j in range(4)]) for i in range(4)])
+    def interpolate(values):
+        C=[]
+        for row in interp:
+            z=[]
+            for c,v in zip(row,values):
+                z=add(z,scale(v,c))
+            C.append(z)
+        return C
+    y,z=[1,1],[1,2]
+    Uy,Uz=u_eval(U,y),u_eval(U,z)
+    products=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        singular,old_cuts,simple,hull=[],[],[],[]
+        for v in gs:
+            if v==1:
+                continue
+            for s in gs:
+                phi,pn,ell,old,guard=_ap_three_early_fixed_fourth_model(data,v,s)
+                Cstar=phi(m)
+                frames=[ap_early_univariate(data,v,w,phi) for w in range(4)]
+                E,F=[u_quotient(interpolate([r[i] for r in frames]),[[q(-v)],[1]])
+                     for i in (0,1)]
+                R=old[0][1]
+                assert len(Cstar)==len(R)==4
+                singular.append(norm(Cstar,R))
+                res=_ap_w_padded_resultant(E,F)
+                assert len(res)==79 and len(guard)==29
+                S,rem=divrem(res,guard)
+                assert not rem and len(S)==51
+                for (a,P),n in zip(old,(3,6,9,6)):
+                    assert len(P)==n+1
+                    def affine(P0):
+                        l=add(P0[1],mul(a,P0[2]))
+                        assert not divrem(add(P0[0],mul(a,l)),P)[1]
+                        return divrem(l,P)[1],divrem(P0[2],P)[1]
+                    e0,e1=affine(E)
+                    f0,f1=affine(F)
+                    old_cuts.append(norm(sub(mul(e1,f0),mul(f1,e0)),P))
+                    S,rem=divrem(S,P)
+                    assert not rem
+                assert len(S)==27
+                M2=u_mu(u_mu(pn))
+                U1=u_mu(u_mul([[q(-s)],[1]],pn))
+                for t in gs:
+                    if t!=s:
+                        cut=sub(mul(u_eval(M2,[s]),u_eval(U1,[t])),
+                                mul(u_eval(U1,[s]),u_eval(M2,[t])))
+                        simple.append(norm(cut,S))
+                for a in gs:
+                    if a in (1,v):
+                        continue
+                    Rg=[1]
+                    for b in gs:
+                        if b not in (1,v,a):
+                            Rg=mul(Rg,[q(-b),1])
+                    Rg=[[c] for c in Rg]
+                    Y=mul(mul(Uz,u_eval(Rg,y)),u_eval(ell,y))
+                    Z=mul(mul(Uy,u_eval(Rg,z)),u_eval(ell,z))
+                    A=[sub(mul(z,Y),mul(y,Z)),sub(Z,Y)]
+                    Hpoly=u_add(u_scale(u_mul(Rg,u_mul(ell,ell)),mul([0,1],mul(Uy,Uz))),
+                                u_mul(pn,A))
+                    Hpoly=u_quotient(u_quotient(Hpoly,[scale(y,-1),[1]]),[scale(z,-1),[1]])
+                    assert len(Hpoly)<=3
+                    Hpoly+=[[]]*(3-len(Hpoly))
+                    test=gcd_poly(gcd_poly(S,_ap_w_padded_resultant(E,Hpoly)),
+                                  _ap_w_padded_resultant(F,Hpoly))
+                    assert len(test)==1
+                    hull.append(test[0])
+        products.append(tuple(prod_nonzero(A,n) for A,n in
+            ((singular,20),(old_cuts,80),(simple,80),(hull,60))))
+    assert len(products)==4
+    print("Width15 three early distinct outsiders, regular AP, dirty fresh Gaussian fourth")
+    print("20 exact characteristic-zero roles: resultant 78/50/26")
+    print("p10079: singular/old/simple/six-clock hull 80/320/320/240:",products)
+
+
 def ap_both_early_regular_fresh():
     ap_early_exact_degree_identities()
     place(1000033,(264181,457184,500017,542850,735853))
@@ -4691,7 +4864,9 @@ def double_single_clean_fourth_beta():
     print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
 
 
-if "--three-distinct-outsiders-three-early-nonzero-kappa-ap-lost-degree" in argv[1:]:
+if "--three-distinct-outsiders-three-early-ap-regular-gauss-fourth" in argv[1:]:
+    ap_three_early_fixed_fourth_regular()
+elif "--three-distinct-outsiders-three-early-nonzero-kappa-ap-lost-degree" in argv[1:]:
     ap_three_distinct_lost_degree()
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-mixed-ap" in argv[1:]:
     ap_three_distinct_three_early_mixed()

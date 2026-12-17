@@ -89,6 +89,26 @@ If equality holds, \(\sigma^{-1}(F)\) is the whole scalar kernel. There is no ne
 - The [square ERK separator](lean/RKCert/ReviewedNative/GradedSeparation.lean) and the [rectangular ERK separator](lean/RKCert/ReviewedNative/Chronological/GradedStep.lean) share one proof using the zero stage and a Cauchy matrix at \(d=r=q\). For defects through grade \(j\), the two order budgets are \(2q\le p\) and \(j+q\le p\); the square case sets \(j=q\).
 - In the [strict SDIRK10 proof](research/sdirk-ten-fifteen-singleton-row-ten/README.md), a clean receiver gives exact evaluation through grade five, which is more than vanishing quadratic defect. Its first two primitive evaluations on cubics are the integrals against \(1\) and \(a-x\), up to nonzero scale. The saturated six-stage prefix attains equality in (3) for \(d=3,r=2\). The one-dimensional scalar kernel is spanned by \((x-a)(x^2-\tfrac45 ax+\tfrac1{10}a^2)\). Hence the evaluated cubic lies in the restricted defect space directly, without first choosing a global vector in the restriction kernel.
 
+### Paired-clock dimensions and an invisible plateau
+
+When opposite reads have zero total at a clock with one balancing
+live site, the live read is minus the sum of the dead reads. The
+dead pairing is therefore perfect. On a block of dead dimension
+\(n_x\), mutually annihilating test spaces of dimensions \(u_x,v_x\)
+cost \(u_x+v_x\le n_x\). An actual \(f\notin B\) gives a nonzero
+evaluation on the opposite annihilator of a blockwise test span \(B\).
+If \((C-\theta)f\in B\), this evaluation is an eigenfunctional,
+so its kernel has codimension one and is clock-invariant.
+
+For adjacent spaces \(S\subset T\) and a clock-equivariant readout
+\(R\), rank-nullity says the gain in dimension is the sum of the
+observed gain and the gain inside \(\ker R\). If the observed gain
+spends the whole step and \(CS\subseteq T\), then
+\(S\cap\ker R=T\cap\ker R\) is invariant. The [DIRK14 cubic
+counts](research/DIRK14-SEVEN-SHARED-BOTH-SIX.md#support-counts-from-the-uniform-cubic-ingress)
+pay the zero totals, local tests and clock advances separately;
+the no-invariant-enlargement guard is a separate causal argument.
+
 Together these arguments separate two jobs: use order conditions to obtain actual linear tests and defect identities, then use stage chronology and rank to turn those identities into constraints. They do not by themselves classify possible tableaux. In particular, the clean-receiver hypothesis, the weighted reversal when it is used, and the construction of new tableaux are separate problems.
 
 The [direct-caller replay receipt](PROOF-CORE-REPLAY.json) records the shared separator and triangular helper checks on Lean 4.34.1 and 4.36.0. No earlier theorem statement changed.

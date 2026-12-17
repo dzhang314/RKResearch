@@ -2,31 +2,77 @@
 
 **Result.** A real width-20 ordinary DIRK14 tableau with the live literal forward origin, the pinned twelve-dead mask with seven shared labels, and exactly six actual cubic support labels in both directions cannot exist. This does not require a nonzero weighted read at every reflected active label or a hypothesis on the diagonal at the first proper weighted row. Other origin, support and width regimes are not covered.
 
-## The common proof with actual weighted detection
-
-**Scope.** Real ordinary width-twenty DIRK14, twelve dead positions, a live literal forward origin, and all seven nonterminal live Lobatto labels shared by dead positions (\(m=e=7\)). Suppose the forward and reflected cubic supports each have six numerical labels, and the actual reflected cube is nonzero at the unique weighted site of each of its six active labels (including forward numerical zero if it belongs to that support). This chart is impossible, independently of the receiver positions and diagonals. In particular, six forward active labels and six nonzero **proper weighted** reflected cubes already suffice, as the census below then earns exactly six reflected labels.
+<a name="the-common-proof-with-actual-weighted-detection"></a>
 
 ## Cubic carrier and the actual zero rows
 
-Let \(S\) be the six proper labels, \(\Lambda=\{0\}\cup S\), and \(d,v\) the true forward and reflected cubic defects. By §15.1 every reflected cubic block has zero total, the forward sixth is dead, and there is no dead unit. The actual local tests \(\langle d_x,v_x\rangle=0\) and \(\langle d_x^2,v_x\rangle=0\) are paid: all seven moments separate the linear pools, and five moments separate the square pools once only the five common support labels can contribute.
+Let \(S\) be the six proper labels, \(\Lambda=\{0\}\cup S\), and
+\(d,v\) the true forward and reflected cubic defects. By §15.1
+every reflected block has zero total, with one live mate per
+nonterminal label; the forward sixth is dead and there is no dead
+unit. The [paired-clock budget](../PROOF-CORE.md#paired-clock-dimensions-and-an-invisible-plateau)
+then counts a nonzero reflected block by its dead restriction,
+even if its weighted read vanishes.
 
-Indeed every common label with an active weighted \(v\)-read costs one extra dead site, since a dead singleton's sole \(v\)-read would vanish by the linear test and then kill the weighted read. There are just five extra dead sites. The supports therefore have exactly five common labels, each a dead double, and their exclusive labels are singletons. In each common double two equal nonzero \(d\)'s would kill the weighted \(v\) by the linear test and zero total; two unequal nonzero \(d\)'s would do so by the two local tests. Hence each such double has one nonzero \(d\) and one zero \(d\). The forward-exclusive singleton is active, and the reflected-exclusive singleton silent. If all six proper weighted \(v\)-reads are nonzero, five common proper labels already spend all extras (six would be impossible); the only other forward-active label is zero, its dead block is singleton, and its linear test and total force \(v_0=0\) on that whole block. This proves the stated proper corollary.
+Seven paid moments give \(\langle d_x,v_x\rangle=0\) at every
+label. Each common active label therefore costs a dead dimension
+beyond its first. There are exactly five common labels and only
+five extras, so the common blocks are dead doubles and the two
+exclusive blocks singletons. Five paid square moments now separate
+\(\langle d_x^{\odot2},v_x\rangle=0\) on the common labels. On a
+common double two unequal nonzero \(d\)-values would give two
+independent forward tests against the nonzero reverse line,
+which would cost a third dead site. Thus the nonzero original
+cubes are uniform within every block; an equal active pair is
+allowed. If the common block's weighted \(v\)-read is nonzero,
+equal nonzero forward values would kill the total dead \(v\)-read
+by the linear test, so that block has one active forward cube.
 
-Write \(D_0=\bigoplus_{d_x\ne0}\mathbb R d_x\) in the twelve dead coordinates. The six actual block components of \(v\) are in the genuine eighth, by \(v\mathcal P_5(Y)\), and their dead restrictions each are nonzero. Their dead annihilator has dimension six and equals \(D_0\) by the local linear tests. The actual \(5+8\) pairings put \(F_5^+\) in \(D_0\). The intersection \(F_6^+\cap D_0\) is exactly \(d\mathcal P_3(C)\): if the entire sixth were in \(D_0\), its clock enlargement would fill that invariant six-space inside the seventh, contrary to §3 (an invariant sixth is already barred). Clock advancement within these bands on six active labels then gives \(F_5^+=d\mathcal P_2(C)\), \(F_4^+=d\mathcal P_1(C)\). The **original** rooted square is in \(D_0\), so
-\[
-                      d^{\odot 2}=d\,h(C),\qquad \deg h\le3 .
-\]
-The nonzero physical value on each active label is \(h(x)\). There are at most one dirty and at most one silent additional site at numerical zero; \(h(0)\ne0\) if the dirty one exists.
+Put \(D_0=\bigoplus_{d_x\ne0}\mathbb R d_x\) on the dead sites.
+The six genuine block components of \(v\) come from
+\(v\mathcal P_5(Y)\) at grade eight. Their six independent dead
+tests have annihilator \(D_0\) by dimension and the local linear
+tests. The actual \(5+8\) pairings put \(F_5^+\) in \(D_0\).
+If \(F_6^+\subset D_0\), its first clock advance would fill
+invariant \(D_0\) in \(F_7^+\), contrary to §3 (an already
+invariant sixth is also forbidden). So \(F_6^+\cap D_0=d\mathcal P_3\);
+the preceding clock advances give \(F_5^+=d\mathcal P_2\) and
+\(F_4^+=d\mathcal P_1\). The original rooted square is in \(D_0\),
+giving \(d^{\odot2}=d\,h(C)\), \(\deg h\le3\). In particular
+\(h(0)\ne0\) if a nonliteral zero has nonzero cube.
 
-Seek the first five distinct active proper rows. Before the first actual numerical-zero anomaly, a first new proper silent row is excluded by the short/840/720 first-clean tests used in §§18.44 and 18.50a. A first silent proper repeat subtracts its earlier active same-clock row, becoming the first active seedless tied raw; the actual tied cases of §18.23 exclude it before the fifth seed. This uses only the stated true cyclic fourth/fifth, the earlier distinct proper seeds and literal zero, not the global §18.23 endpoint conclusion. There cannot be a repeated active proper clock, by the census.
+Seek the first five distinct active proper rows, and stop at the
+first deviation from that sequence after literal zero. A new
+proper silent row is excluded by the short/840/720 tests in
+§§18.44 and 18.50a. At a proper repeat subtract the earlier
+original same-clock row: a silent repeat becomes an active
+seedless raw tied to an earlier proper seed, excluded by the
+actual tied §18.23 tests; an equal active repeat becomes
+fifth-clean and seedless. At a nonliteral zero subtract literal
+row one, which clears its seed and leaves its cube unchanged.
 
-At a nonliteral zero row subtract the literal row one by a unit lower triangular similarity commuting with \(C\). This removes only its seed, leaves earlier rows and the actual diagonal unchanged, preserves the word flags and paid scalar identities by the contragredient output change, and leaves its cubic unchanged because the literal cube is zero. The rooted equation above was proved in the original coordinates, not assumed after the shear. If this raw is silent and before the fifth distinct proper seed, the true fifth is zero there. Its scalar moments in degrees zero through four kill every earlier seeded tap (at most four distinct proper seeds and literal zero). If a sole earlier dirty zero raw exists, the genuine \(Ad\) zero kills its remaining tap. There is no other preceding raw in the cut where this is invoked. The zero-seed row would vanish in every word by causality, contrary to full \(E_{11}^+\).
+A fifth-clean seedless row before the fifth proper seed has
+its taps to the literal origin and at most four distinct proper
+seeds killed by scalar moments of degrees zero through four.
+If the cut has a sole preceding active zero raw, the actual
+\(Ad\) zero kills that last tap. With zero seed and no earlier
+tap, every word vanishes at this row, contrary to full
+\(E_{11}^+\).
+
+For two equally dirty zero copies \(j<k\), use the simultaneous
+shear \(I-E_{j,1}-E_{k,j}\): the second subtraction is from
+the **original** row \(j\). This gives both seeds zero and cubes
+\(d_j,0\). With a silent second zero, subtract literal row one
+at that row instead. All these changes are causal, clock-commuting
+word similarities with contragredient outputs; they preserve the
+diagonals. No rooted product is taken after a shear. The proper
+seeded rows and their original \(h\)-values are unchanged.
 
 ## The active raw at numerical zero
 
 Assume this raw interrupts the first five proper seeds, after \(k<5\) distinct earlier active proper rows and no earlier raw. At most one prior proper seed cannot produce the nonzero degree-two discrepancy, by the first scalar moment. Normalize the proper cubes by \(c=r^3/6\) at the first proper row \(r\); \(H_r=1\). The true ratios \(E=\Delta(X^3)/d\), \(D=\Delta(X^4)/d\), and \(T=A(Cd)/d\) on active reads are affine, quadratic and quadratic, respectively.
 
-* **Two earlier, \(r,s\).** At the actual raw zero, \(E(0)=r+s\), \(D(0)=r^2+rs+s^2\), by the first two moments on the two proper donors. An intervening proper repeat before the third distinct proper row would be a second active raw at a different clock after subtraction of its earlier mate. Its identical \(E\)-read would make \(E\) constant, incompatible with \(E(r)=3r/2\) and the checked \(2s\ne r\). A silent zero between these rows is excluded by the previous moment and \(Ad\) argument. At the next distinct proper clock \(w\), the actual \(-J[XP_{\{r,s,w\}}](w)\ne0\) in the fifth makes it active. Put \(K=XP_{\{r,s\}}\). The fourth \(\Delta K/d\) vanishes at zero; its two seeded readings give \(H_s=r(JK)(s)/(s(JK)(r))\). The raw's two donor taps divided by its actual \(d\) are \([X^2]L_i^{0,r,s}\), \(i=r,s\), giving \(T(0)=c\sum iH_i[X^2]L_i^{0,r,s}\); its own \(Cd\)-read is zero. Thus \(D,T\) are fixed by \(0,r,s\). The genuine degree-one through degree-three moments uniquely solve the actual scalar taps at \(w\), including its diagonal, on \(r,s,w\). The unknown \(H_w\) must satisfy the affine \(D(w)\) and quadratic \(T(w)\) comparisons. The homogeneous resultant is nonzero without cutting on the affine coefficient.
+* **Two earlier, \(r,s\).** At the actual raw zero, \(E(0)=r+s\), \(D(0)=r^2+rs+s^2\), by the first two moments on the two proper donors. At the first intervening row before the next distinct proper seed, another zero or an equal proper repeat is fifth-clean after the above shear, with just the original active zero raw to kill by \(Ad\). A silent proper repeat becomes a second active raw at a different clock; it has the same \(E=r+s\) from the two seeded donors, making \(E\) constant against \(E(r)=3r/2\) and the checked \(2s\ne r\). Thus no intervening row is possible. At the next distinct proper clock \(w\), the actual \(-J[XP_{\{r,s,w\}}](w)\ne0\) in the fifth makes it active. Put \(K=XP_{\{r,s\}}\). The fourth \(\Delta K/d\) vanishes at zero; its two seeded readings give \(H_s=r(JK)(s)/(s(JK)(r))\). The raw's two donor taps divided by its actual \(d\) are \([X^2]L_i^{0,r,s}\), \(i=r,s\), giving \(T(0)=c\sum iH_i[X^2]L_i^{0,r,s}\); its own \(Cd\)-read is zero. Thus \(D,T\) are fixed by \(0,r,s\). The genuine degree-one through degree-three moments uniquely solve the actual scalar taps at \(w\), including its diagonal, on \(r,s,w\). The unknown \(H_w\) must satisfy the affine \(D(w)\) and quadratic \(T(w)\) comparisons. The homogeneous resultant is nonzero without cutting on the affine coefficient.
 
 * **Three earlier, \(R=\{r,s,w\}\).** Let \(\bar h\) interpolate their normalized cubes in degree two. Through the raw, \(X\bar h(C)g=Cd/c\), including the masked current zero. Both \(\Delta(XP_R)\) and \(A(Cd)/c-\Delta(X\bar h)\) are true fifths, with zero at the raw. Their seeded ratios, interpolated quadratically at zero, give two equations. The first is \(b_r UV+b_s V+b_w U=0\), with \(U=H_s,V=H_w\), and checked \(b_w\ne0\). Substitute \(V=-b_w U/(b_s+b_r U)\), whose denominator cannot vanish at an actual \(U\ne0\). The actual first-three cubic and the second ratio equation are each homogeneous cubic before \(H_r=1\), with no single-variable cube, hence coordinate degrees at most two. After clearing the square denominator each has degree at most four in \(U\) and an exact factor \(U\). Divide only this actual nonzero factor. The padded cubic Sylvester excludes both equations.
 
@@ -38,28 +84,20 @@ Thus the first five proper rows are active, distinct, with only the literal orig
 
 The accompanying replay adds the numerical-zero tests to the pinned §18.50 implementation, sharing its first-four and scalar fifth provider. At \(100931\), after two and three there are 120 ordered roles each, with products \([12509,12509,65988,40904,41254]\) and \([6309,82097,51850,78567]\); after four the 360 roles give \(79170\). The old 720 marked-fifth roles are unchanged, including \([13439,37925,40197]\). The fixed polynomial degrees, exact \(U\) divisions and §13 split lift precede reduction.
 
-In particular the no-late six-proper-weighted-active **six-forward-label** case is now excluded without the earlier separate nonzero-diagonal determinant. That determinant still applies under its own broader forward-count and dead-label hypotheses; it should not be reprinted for the both-six overlap. The extension below drops weighted detection in the fully shared live-origin case. No unrestricted width claim is made.
+If the forward support has six labels and all six **proper weighted**
+reverse reads are nonzero, then the reverse support has six or seven
+labels. Seven would force six common blocks and exceed the five
+extras already by the linear test. Thus this corollary, in particular
+the no-late case, needs no diagonal condition. The [separate
+nonzero-diagonal determinant](DIRK14-NO-LATE-SIX-WEIGHTED-NONZERO-DIAGONAL.md)
+retains its broader forward-count and dead-label hypotheses.
+No unrestricted width claim is made.
 
 ## Removing the weighted-detection assumption
 
-Keep real ordinary width-twenty DIRK14, twelve dead rows, **live literal forward origin**, and \(m=e=7\), as in the proof above. Now assume only that each of the two actual global cubic supports has six numerical labels. The chart is impossible, even if a nonzero reflected block vanishes at its weighted site. This supplement uses the identical 120/120/360 and inherited uniform marked-fifth replay, with no new evaluation roles.
-
-**The same carrier.** At a common label a sole dead read of \(v\) would be killed by the nonzero \(d\)-read, then its unique weighted read would be killed by total zero. This contradicts the *numerical block* being active, without a weighted detection hypothesis. The same extra-site count gives precisely five common doubles and two exclusive singletons. In a common double two unequal nonzero \(d\)-values make the two actual linear and square pairings independent and therefore kill both dead \(v\)-reads, again impossible. Thus any nonzero \(d\)-values within a block agree; a common double can, however, have two equal nonzero values. Since every active \(v\)-block has nonzero dead restriction by its total zero, the \(5+8\) annihilator and sixth intersection are unchanged:
-\[
- F_4^+=d\mathcal P_1,\qquad F_5^+=d\mathcal P_2,\qquad
- F_6^+\cap D_0=d\mathcal P_3 .
-\]
-The original coordinatewise rooted square still belongs to \(D_0\) even on an equal pair, so it supplies the same cubic \(h\). No rooted product will be taken after a shear.
-
-**One clean-row argument, including two dirty zero copies.** At an equal active proper repeat, subtract the earlier original same-clock row. The target becomes a seedless fifth-clean row because the actual transformed \(d\)-read is zero. Before the fifth distinct proper seed, degrees zero through four kill every earlier seeded tap, with literal zero and at most four proper seeds; if a sole earlier active zero raw exists, the actual \(Ad\) zero kills that remaining tap. There is no other earlier seedless row at the first offending cut where this test is used. Its own diagonal multiplies the zero seed, so inductively all actual words vanish there, contradicting full rank.
-
-There are at most two dead copies at numerical zero. For two equally dirty copies \(j<k\), use simultaneously
-\[
-                   T=I-E_{j,1}-E_{k,j}.
-\]
-Here the second subtraction uses the earlier **original** row. The two carried seeds become \(0,0\) and the transformed cubes are \(d_j,0\), since the literal cube is zero. A silent zero is instead subtracted against literal row one. These are causal lower triangular clock-commuting changes with the genuine word seed and contragredient output; they preserve word spaces and the diagonals. The rooted interpolation is retained only for the original values, and for the proper seeded rows which these changes do not touch.
-
-Thus before the first five distinct proper seeds an initial silent zero or equal proper repeat is impossible by the clean-row argument. If the first deviation is an active zero raw, stop at that raw in the after-three/four tests. In the after-two argument consider the first intervening row before the next distinct proper seed if one exists: a second zero or an equal proper repeat is seedless fifth-clean by the above shears and is killed by the true \(Ad\) test on the earlier lone dirty zero. A silent proper repeat becomes a second **active** raw at \(r\) or \(s\), different from zero, forcing the same \(E=r+s\) at two different clocks and contradicting the already checked \(2s\ne r\). The next distinct proper seed and both actual moments of its comparison are therefore unchanged. The k=0/1, k=3/4 and final cubic marked-fifth proofs in e972fc4a remain literal. This drops only weighted detection; it does not assert the dead-literal-origin transfer or any broader width bound.
+The proof above uses the dead restriction of each active reverse
+block, not a nonzero weighted read; it includes equal active repeats
+and the simultaneous zero shears. The exact replay is unchanged.
 
 From the repository root, run `python3 -B ai-generated/research/dirk14-seven-shared-both-six-replay.py ai-generated/research/dirk14-six-proper-current-repeat-replay.py`.
 

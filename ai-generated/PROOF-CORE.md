@@ -47,7 +47,22 @@ applies that calculation to the physical stage order. At successive proper
 matched sites of grades four through six, the forward grades increase and
 the reflected grades decrease, so at most two such sites can occur.
 
+The same first-nonzero-coordinate argument also separates the kernel and
+range of a product of an invertible lower-triangular matrix inverse and a
+diagonal matrix. This lets a proof identify the part of a stage-profile
+image supported on the nonzero diagonal coordinates. The
+[triangular-diagonal lemma](lean/RKCert/ReviewedNative/TriangularDiagonal.lean)
+formalizes this over a field, without any RK hypotheses.
+
 ## 2. How many clock directions linear tests distinguish
+
+A [relative rank-nullity lemma](lean/RKCert/ReviewedNative/SubspaceRankDebit.lean)
+counts two contributions in a common finite-dimensional space: one
+subspace is invisible to a restriction map, while the other supplies a
+visible rank. The [SDIRK10 outsider argument](research/SDIRK10-FIVE-GAUSS-KERNEL-RANK.md#the-outside-pulse-and-the-rank-debit)
+uses a nodal polynomial for the invisible contribution and the quadratic
+stage defect for the visible one. Lean checks the coordinate algebra with
+the two rooted inclusions as hypotheses.
 
 Let \(P_d\) be the polynomials of degree at most \(d\) over a field, let \(a\ne0\), and choose one endpoint of \([0,a]\). Evaluation at that endpoint together with the \(r\) moments against \(1,x,\ldots,x^{r-1}\) has rank \(\min(d+1,r+1)\). Use formal integration and assume the integers through \(d+r\) are units if \(r>0\); for \(r=0\) only evaluation is used.
 

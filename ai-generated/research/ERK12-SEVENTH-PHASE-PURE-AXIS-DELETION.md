@@ -286,6 +286,44 @@ For **raw11 followed by same-clock living12**, the actual sole-donor relation gi
 
 The [shared exact mode](erk12-seventh-phase-six-label-lobatto.py) `--proper-nonlocal-lobatto-equal-live10` checks all these guards in one split place, with no distinctness of reduced roots required. Both-live, both-raw, mixed distinct in either physical order, and each mixed equal order exhaust the measured same-clock living10 inventory. Together with the literal swap this excludes **living10 after raw9** in this measured phase. Raw10 and unrestricted real width nineteen remain outside this result.
 
+## Proper nonlocal terminal spill: two raw reads at 9/10 and the next both-living case
+
+Keep the measured real strict width-19 aligned ordinary order-12 proper nonlocal chart above, with the actual wholly raw length-two flag and literal core, nine living sites including the literal origin and terminal, and the proper mixed 15/16 inlet. Use the earned three-head Lobatto prefix through first nonorigin living8 at \(z\). This section assumes **both 9 and 10 raw**. It earns the actual next-read cutoff and excludes **both 11/12 living**. Mixed 11/12 remain outside this result.
+
+**A real cutoff after the two raw reads.** At raw9 the genuine \(Dv_f=0\) comparison already proved above does not assume the status of 10. The raw labels \(d,e\) at 9/10 are distinct, so \(A_{10,9}=0\) and both heads are the paid \(W_*\); \(d,e\notin\{0,x,y,1,1/2\}\). In normalized \(X=C/z\) use \(h_*=1/2,\ F=F_0(zX),\ B=X^2(X-1)^2,\ Q=5X^2-5X+1\). The actual \(v=5Av_f/z\) models \(p_1=B(X-h_*)\) and clears through 10. Its sixth advance is \(Av/z=H-wT_2\), \(H=Jp_1-\kappa F\), \(Jp_1=X^3(X-1)^3/6\), and \(T_2\) has factor \(X-1\) by the raw7 read. If \(\kappa=0\), the four paid head comparisons at \(x,y,d,e\) give \((X-h_*)T_2/(X-1)=(\delta/60)X(X-1)\) as quadratics, impossible at \(h_*\). Thus \(H-W_*T_2\) has exactly the six distinct known zeros \(0,1,x,y,d,e\) (its derivative at zero is \(\kappa z\ne0\)).
+
+A true seventh kernel column through 10 has no \(JF_0\) coefficient by living8. Its remaining trace \(L\tau\) and raw cubic \(S_3\) satisfy
+\[
+ (X-h_*)[\kappa S_3+L T_2]=(\delta/60)L X(X-1)^2
+\]
+at the four earlier active labels and raw7 at 1, hence identically. This uses the true \(H=wT_2\) and \(w=W_*\) at those four actual raws. Thus \(L(h_*)=0\) and the kernel is at most one line (the wholly raw bank is detected by the core and the earlier raw heads). With \(L=X-h_*\) its read at living11 is nonzero: \(h_*\) would be a seventh zero of \(H-W_*T_2\), and the actual \(\tau_{11}\ne0\). At nonzero raw11 its read is \(\delta\,t(t-1)^2[W_*(t)-w_t]/(60\kappa)\ne0\), by that same true raw fit.
+
+If raw11 has numerical zero, its actual zero advance and nonzero head give \(T_2(0)=0\). Write \(\bar F+b_*(X-h_*)=\operatorname{rem}_Q F\); the earlier two raw fits yield
+\[
+ (10/\delta)T_2=(X-1)[-25\kappa b_*+(-2/3-500\kappa\bar F)(X-h_*)] .
+\]
+Thus \(\kappa=-1/[75(10\bar F-b_*)]\). Put \(\Phi=(H-W_*T_2)/[X(X-1)Q]\), the true quadratic factor for \(d,e\). The marked \(Xv\) also has zero advance at raw11. Its primitive \(N=J(Xp_1)-[J(Xp_1)(1)/JF(1)]JF\) uses living8, and the true raw cubic \(R_3\) in \(N=L F+wR_3\) has both roots 0,1, paid by raw11 and raw7. Eliminate \(F\) at \(x,y,d,e\) using \(H=wT_2\). Dividing by \(X(X-1)\) and canceling \(X-h_*\) against \(W_*\) gives
+\[
+ \frac{\kappa\delta}{10}\frac{N}{X^3(X-1)^2}
+   =\frac{\delta}{60}L(X-1)+(X-h_*)\frac{\kappa R_3-L T_2}{X(X-1)}
+\]
+on the four distinct real labels. The right side is quadratic at most. Yet the actual cubic coefficient of \(N/[X^3(X-1)^2]\bmod Q\Phi\) is a unit in each of the five p113 reductions. All degrees and inverse guards are checked. So raw11 cannot be numerical zero. This proves actual \(F_7\) detection through 11 in either status, \(Dv=0\), and \(v_{11}\ne0\) (the known scalar fit on a live, or \(5\ell_f(t)[W_*(t)-w_t]\ne0\) on a raw). Thus distinct 11/12 give \(A_{12,11}=0\).
+
+**Both 11 and 12 living.** The two distinct new lives see zero advances of \(v,Xv\). If 13/14 repeat, the raw count makes that pair mixed. The actual \(Av\in E_6\) and \(hP_3\) isolate the four possible later pools after12, so its singleton living17/18 reads vanish. The six roots of \(H\) are now paid by living \(0,1,11,12,17,18\) in normalized scope. The same [three ordinary Hankel moments](#proper-nonlocal-terminal-spill-the-remaining-mixed-taps-after-living-9) on their hull times terminal factor and unknown pole/checkpoint quadratic cancel \(\kappa F_0\), and give exactly the previously checked nonsingular matrix of weight \(X^3(1-X)(z-X)^3\) in forward coordinates. Thus equal checkpoints are excluded.
+
+For distinct checkpoints, retain \(N\) above; \(N,N'\) vanish at 0,1 so \(n=N/B\) is cubic. At the four old raw heads the true marked fits give the polynomial identity
+\[
+ (\kappa\delta/10)n=(\delta/60)L X(X-1)+(X-h_*)\frac{\kappa R_3-L T_2}{X-1},
+\]
+where here only \(R_3(1)=0\) is needed. Hence the actual affine coefficient has \(L(h_*)=-24\kappa n(h_*)\): no living half-clock is required. Let \(W=[6n+24n(h_*)X(X-1)]/(X-h_*)=u_2X^2+u_1X+u_0\). On either living zero of \(H\), its slope divided by \(\kappa\) is \(W/[X(X-1)]\). Equality at the two distinct live roots implies \(P_l=f(1-S_l)\) for their product/sum and \(f=u_0/(u_2+u_1)\). Their quadratic quotient then has \(X(X-1)=(S_l-1)(X+f)\), with \(S_l\ne1\) since neither root is 0. Since \(H/[X(X-1)]=B/6-\kappa F/[X(X-1)]\), the remainder determinant of \((X+f)^2,F/[X(X-1)]\) modulo their quadratic vanishes. It is affine in \(S_l\); its coefficients on \(X^j,\ j=0,\ldots,4\), are
+\[
+ S_l+2f,\ -f(S_l+f-1),\ f^2(S_l-2),\
+ -f^2(fS_l-f+1),\ -f^2(2fS_l+S_l-2f).
+\]
+The unit leading and linear remainder solve \(S_l,P_l,\kappa\) in the known \(z\)-field. The earlier raw pair \(d,e\) has monic hull from \(\Phi\). The actual scaled degree-four head polynomial \(P=(\delta/10)w\) on the raw heads is \(X^2(X-1)(X-h_*)+Q\Phi/[10\Phi(1)]\): the first term matches \(x,y,d,e\), and the actual scaled head at 1 is \(1/10\).
+
+Apply the [distinct-checkpoint true moment cut](#proper-nonlocal-terminal-spill-mixed-taps-with-distinct-checkpoints) with its two earlier live factors now this known living pair in reflected clocks. Here no early raw root of \(VAA\) is used; the true suffix cubic roots are just pole and the one suffix raw, as in the earlier reverse-equal use. The three actual Jacobi moments give the degree-three pole determinant and its first-two-row Cramer reconstruction of the suffix quartet after the checked minor. The true \(E_8\) scalar hull is the product of \(X(X-1)(X^2-S_l X+P_l)\) with that reflected quartet in forward coordinates. Its remainder modulo the actual \(P\) must belong to the span of \(G_6,XG_6,X^2G_6\), where \(G_6=Q(X)(X-1)\Phi(X)(X-(1-a)/z)\) is the six known raw factors; only the one unknown suffix raw remains. The actual four-column determinant has gcd one, together with the Cramer minor, against the degree-three pole polynomial at all five p113 reductions. The exact leading and denominator guards are checked by the [same replay](erk12-seventh-phase-six-label-lobatto.py) `--proper-nonlocal-lobatto-both-raw-early`, which also checks the numerical-zero read. No early mixed order is inferred.
+
 ## Two clock escapes: the terminal pure has a nonzero head if it belongs to the clock spread
 
 Return to the original four-core two-escape phase, **without** the five-label assumption. Suppose \(\tau\in U\). From \(Cw\notin F_5\) and \(CF_4\subset F_5\) we have \(F_4\subset U\); the genuine low invariant-intermediate gains give \(f_3=2,f_4=3\) as in the [original calibration](erk12-nineteen-aligned-earlier-localized-reconstruction/FOUR-CORE-CALIBRATION.md). Here \(F_2\ne0\) since the second row would otherwise duplicate literal origin, a stall at grade three or four would make the preceding pure room invariant, and \(F_4=U\) would give an invariant room with only one next direction.

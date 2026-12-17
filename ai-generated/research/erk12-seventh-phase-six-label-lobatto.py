@@ -3081,3 +3081,125 @@ def proper_nonlocal_lobatto_equal_live10():
 
 if '--proper-nonlocal-lobatto-equal-live10' in args:
     proper_nonlocal_lobatto_equal_live10()
+
+
+
+def proper_nonlocal_lobatto_both_raw_early():
+    """Exact raw-zero guard and both-live read after actual raw9/raw10."""
+    from sympy import GF, Poly, symbols
+    from sympy.polys.rings import ring
+    from itertools import permutations
+    X,a=symbols('X a')
+    D=lambda z:132*z**5-330*z**4+300*z**3-120*z*z+20*z-1
+    p=113; inv=lambda t:pow(int(t)%p,-1,p)
+    P=lambda f:Poly(f,X,modulus=p)
+    m=lambda a,b:int(a)*inv(b)%p
+    h=inv(2)
+    Q=P(5*X**2-5*X+1); B=P(X*X*(X-1)**2)
+    J=lambda f:P(sum(int(c)*inv(i[0]+1)*X**(i[0]+1) for i,c in f.terms()))
+    p1=B*P(X-h); p2=P(X)*p1
+    W0=P(X*X*(X-1)*(X-h))
+    res=[]
+    zs=[u for u in range(p) if D(u)%p==0]
+    assert zs==[7,21,57,93,107] and 132%p
+    for z in zs:
+        F=P(z*X*D(z*X))
+        f=F.rem(Q); fb=int(f.eval(h)); b=int(f.nth(1))
+        k=m(-1,75*(10*fb-b))
+        T=P(X-1)*(P(-25*k*b)+P(m(-2,3)-500*k*fb)*P(X-h))
+        assert T.nth(0)==0
+        H=J(p1)-k*F
+        dd=(H-W0*T).exquo(P(X*(X-1))*Q)
+        N=J(p2)-m(J(p2).eval(1),J(F).eval(1))*J(F)
+        G=dd*Q
+        assert G.degree()==4 and G.gcd(P(X*(X-1)*(X-h))).degree()==0
+        R=(N*P(X**3*(X-1)**2).invert(G)).rem(G)
+        res.append((z,int(k)%p,dd.degree(),int(R.nth(3))%p))
+    assert res==[(7,32,2,103),(21,37,2,4),(57,60,2,77),(93,35,2,38),(107,25,2,64)]
+    print("both raw9/10: numerical-zero raw11 is incompatible with the true seventh fit",res)
+
+    T,av=ring('a',GF(p))
+    def ypadd(f,g):
+        r0=[(f[i] if i<len(f) else T.zero)+(g[i] if i<len(g) else T.zero) for i in range(max(len(f),len(g)))]
+        while r0 and not r0[-1]: r0.pop()
+        return r0
+    def ypsc(k,p):return ypadd([],[k*q for q in p])
+    def ypmul(f,g):
+        if not f or not g:return []
+        r0=[T.zero]*(len(f)+len(g)-1)
+        for i,w in enumerate(f):
+            for j,v in enumerate(g):r0[i+j]+=w*v
+        return ypadd([],r0)
+    def ypval(f,g):
+        r0=[]
+        for a in f[::-1]:r0=ypadd(ypmul(r0,g),[a])
+        return r0
+    def coeff(g):return [T(int(g.nth(i))) for i in range(g.degree()+1)]
+    def gcd(a,b):
+        while b:a,b=b,a.rem(b)
+        return a.monic() if a else a
+    res=[]
+    roots=[u for u in range(p) if D(u)%p==0]
+    assert roots==[7,21,57,93,107] and 132%p
+    for z in roots:
+        F=P(z*X*D(z*X)); f=F.rem(Q); fb=int(f.eval(h)); b=int(f.nth(1))
+        n=(J(p2)-int(J(p2).eval(1))*inv(J(F).eval(1))*J(F)).exquo(B)
+        W=(6*n+24*int(n.eval(h))*P(X*(X-1))).exquo(P(X-h))
+        u2,u1,u0=[int(W.nth(i))%p for i in (2,1,0)]
+        fr=u0*inv(u2+u1)%p
+        F4=F.exquo(P(X*(X-1)))
+        eq=Poly(sum(int(F4.nth(i))*x for i,x in enumerate(
+                                [a+2*fr,-fr*(a+fr-1),fr**2*(a-2),-fr**2*(a*fr-fr+1),-fr**2*(2*a*fr+a-2*fr)])),a,modulus=p)
+        assert eq.degree()==1
+        ss= -int(eq.nth(0))*inv(eq.LC())%p
+        pp=fr*(1-ss)%p
+        assert ss!=1 and pp
+        L=P(X*X-ss*X+pp)
+        qfr=F4.rem(L)
+        kr=(ss-1)**2*(ss+2*fr)*inv(6*int(qfr.nth(1)))%p
+        assert kr and (B-6*kr*F4).rem(L).is_zero
+        T2=P(X-1)*(P(-25*kr*b)+P(-2*inv(3)-500*kr*fb)*P(X-h))
+        K2=(J(p1)-kr*F-W0*T2).exquo(P(X*(X-1))*Q)
+        assert K2.degree()==2
+        K2=K2.monic()
+        Ph=W0+inv(10*int(K2.eval(1)))*Q*K2
+        assert Ph.degree()==4
+        # Three tail moments and the actual E8 minor; this time both early roots are living.
+        Ly=P(X*X+(z*ss-2)*X+(1-z*ss+z*z*pp))
+        wt=P(X*(1-X)*(X-1+z))*Ly
+        II=[sum((T(int(c))*inv(i+j+1) for (i,),c in wt.terms()),T.zero) for j in range(7)]
+        Acols=[II[j+4]*inv(5)-av*II[j+3]*inv(2)+av*av*II[j+2]*inv(3) for j in range(3)]
+        Bcols=[II[j+3]-av*II[j+2] for j in range(3)]
+        Ccols=[II[j+2]-av*II[j+1] for j in range(3)]
+        det2=lambda U,V,i,j:U[i]*V[j]-U[j]*V[i]
+        H=Acols[0]*det2(Bcols,Ccols,1,2)-Bcols[0]*det2(Acols,Ccols,1,2)+Ccols[0]*det2(Acols,Bcols,1,2)
+        de=det2(Bcols,Ccols,0,1); bb=det2(Acols,Ccols,0,1); cc=det2(Bcols,Acols,0,1)
+        assert H.degree()==3
+        DStar=P(D(X)).exquo(P(X-1+z))
+        Dsa=sum((T(int(c))*av**i for (i,),c in DStar.terms()),T.zero)
+        ma=[T.zero,T.zero,av*av*inv(12),-av*inv(8),T(inv(20))]
+        late=ypadd(ypsc(4*de*Dsa,ma),ypsc(-4*de*av**4*inv(120),coeff(DStar)))
+        late=ypadd(late,ypsc(-Dsa,ypmul(ypmul([T.zero,T.one],[-av,T.one]),[cc,bb])))
+        S8=ypmul(coeff(P(X*(X-1))*L),ypval(late,[T.one,T(-z)]))
+        G6=ypmul(coeff(Q*P(X-1)*K2),[(av-1)*inv(z),T.one])
+        PL=coeff(Ph); ii=inv(Ph.LC())
+        def ry(f):
+            r0=f[:]
+            while len(r0)>=5:r0=ypadd(r0,ypsc(-r0[-1]*ii,[T.zero]*(len(r0)-5)+PL))
+            return [r0[i] if i<len(r0) else T.zero for i in range(4)]
+        C4=[ry(q) for q in (S8,G6,[T.zero]+G6,[T.zero,T.zero]+G6)]
+        D8=T.zero
+        for perm in permutations(range(4)):
+            term=T((-1)**sum(perm[i]>perm[j] for i in range(4) for j in range(i+1,4)))
+            for j,i in enumerate(perm):term*=C4[j][i]
+            D8+=term
+        gg=gcd(H,de*D8)
+        res.append((z,fr,int(eq.LC())%p,ss,pp,kr,Ph.degree(),H.degree(),D8.degree(),gg.degree()))
+    assert res==[(7,60,80,79,66,73,4,3,10,0),(21,85,34,21,108,22,4,3,10,0),
+                                                        (57,35,77,58,39,54,4,3,10,0),(93,68,105,111,91,76,4,3,10,0),
+                                                        (107,84,53,49,36,62,4,3,10,0)]
+    print("both raw9/10, both live11/12: exact early pair and degree-three pole gcds",res)
+
+
+if '--proper-nonlocal-lobatto-both-raw-early' in args:
+    proper_nonlocal_lobatto_both_raw_early()

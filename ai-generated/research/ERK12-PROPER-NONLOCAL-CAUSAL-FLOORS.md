@@ -440,11 +440,64 @@ from \(K=\beta M+hR_3+s_*\sigma\), (1), and the matched pair at \(a\). If instea
 \]
 These follow from the pool itself, not individual values of \(\sigma\) or the degree of a ratio fitted on clean raws.
 
-**Both 13 and 14 live.** Put \(d=Y_{13}\ne c\), so \(U_A\) stops through 12, \(K\) through 11, and raw12 is clean (otherwise \(K_{12}=s_*\sigma_{12}\ne0\)). Write \(x=Y_{12}\ne a\). If \(x\) is proper, \(U_AD\in L_6\) has accessory \(\sigma Q_1\) with \(Q_1(a)=0\) by \(v_0\). It vanishes on the whole actual pair at \(x\) (both indices at least 12), so (1) forces \(Q_1(x)=0\); its resulting \(hP_4\) part has all five proper living roots and is zero. Hence \(U_AD=0\). At raw11, if its clock differs from \(x\), the actual adjacent tap \(A_{12,11}\) is zero since \((U_A)_{12}\ne0\). This makes \(K_{11}=0\) and excludes a distinct-clock dirty11. If raw11 is clean proper at a different label \(y\), equations (2) at \(x,y\) plus the first-clean integral are inconsistent: the fixed three-by-three determinant in \((r'(a),[Y^2]r,1)\) is nonzero. The first-clean reflected label differs from \(a,x,y\): four nonzero clean raws precede first living 13 in this case, and \(x,y\) are at physical12/11.
+#### Both 13 and 14 live
 
-If \(x=c\) or \(d\), the account is complete. The true \(VYD\in L_6\) again loses its accessory at \(a\); \((VYD)_{12}=(x-c)(x-d)(U_A)_{12}=0\) because \(VD_{13}=0\) paid \(A_{14,13}=0\) and the two actual taps are at \(c,d\). Its zero pair at \(x\) now makes the whole row zero by the five living roots. If raw11 is dirty at \(x\), its \(e_{11}\) is true \(F_7\); \(D e_{11}\) clears through12 by the actual same-clock adjacency. The rows \(VD,VYD=0\) separate its 13/14 reads (two nonzero \(V\)-reads at distinct clocks), and four actual moments \(bY^mD e_{11}=0,\ m\le3\), kill 16–19. For the fourth moment use \(bY^3D\in W\), with no accessory by \(v_0\); the lower three are paid by the true ninth grade. The remaining raw15 is killed by \(hD\in L_4=hP_2\). Thus \(D e_{11}=0\). Yet \(K_{11}=(U_A)_{12}A_{12,11}=s_*\sigma_{11}\ne0\), and the actual same-clock \(D e_{11}\)-read at the matched early living then gives its tap from 12 zero (also use \(A_{14,13}=0\) at 14). The two-tap equation \(VD_{12}=0\) kills the other tap, contradicting \((U_A)_{12}\ne0\).
+Assume physical 13 and 14 are the two earlier proper lives. Write \(d=Y_{13}, c=Y_{14}\) for their distinct reflected clocks; \(a,u,t\) are the original distinct proper reflected clocks at living16–18. Use the original \(V,U_A=VA,K=U_AA,D,L,M,R_1,s_*,\sigma\) of the pooled-tail proof. In particular the actual \(VD=0\), \(U_A\) clears every proper living site, \(K=\beta M+hR_3+s_*\sigma\), and \(s_*\ne0\). No individual clean \(\sigma/h\) ratios are prescribed.
 
-The only other untreated label for clean raw11 here is reflected 1. Actual \(E_5\) restricts bijectively to the first eleven: literal zero and clean raw zero kill the \(w\)-coefficient of a cleared input, all six dirties give \(P=-R_2 B_3\) for its scalar \(P\) and dirty multiplier \(B_3\), and the four distinct clean labels including zero force \(B_3=0\) by \(R_2\ne0\). Choose its genuine column \(v\) clearing through10 with \(v_{11}=1\). The already paid \(A_{12,11}=0\) gives \(Dv\) zero through12. The actual \(VD,VYD\) pair separates \(Dv_{13},Dv_{14}\) as above. At these two rows \(D\) has zero entry in column12 (the same-clock tap, or the other tap zero from \(VD_{12}=0\), with \(A_{14,13}=0\)). Thus the actual \(Dv\)-reads and \(Y_{11}=1\notin\{c,d\}\) force \(A_{13,11}=A_{14,11}=0\). Then \((U_A)_{11}=0\), impossible at the active clean zero. This proves the claimed full no-repeat slice \(x=c,d\), and does not treat a rawzero12.
+#### The actual support makes the two adaptive rows proportional
+
+The only strictly later \(V\)-read for column13 is at 14. Since \(VD=0\), \(c\ne d\) and \(V_{14}\ne0\), the actual \(A_{14,13}=0\). Thus \(U_A\) stops through 12 and \(K\) through 11. Raw12 must be clean: at a dirty raw \(K_{12}=s_*\sigma_{12}\ne0\) would contradict support. Its clock \(x=Y_{12}\) is not \(a\) (raw15 already has that clean label), and \((U_A)_{12}=h_{12}(x-a)R_1(x)\ne0\) by the old proper/zero root guard.
+
+The true \(H=VYD\) and \(U_AD\) belong to \(L_6=hP_4+\sigma P_1\). Their affine accessories both vanish at \(a\) by \(Dv_0=0,\ hv_0=0,\ \sigma v_0\ne0\). Each row vanishes at all five proper living sites by its support (physical13 and later). The two physical \(V\)-taps at 13/14, with \(A_{14,13}=0\) and \(VD_{12}=0\), give
+\[
+                       H_{12}=(x-c)(x-d)(U_A)_{12}.                  \tag{4}
+\]
+If \(x=c\) or \(d\), the \(U_AD\)-pool at \(x\) is zero (both clean raw12 and the living mate are beyond its support). The actual nonzero two-coordinate \(\bar\sigma(x)\) from old (1) kills its accessory there as well as at \(a\); the remaining \(hP_4\) row vanishes at five distinct proper active labels, so \(U_AD=0\). If \(x\notin\{c,d\}\), (4) is nonzero and \(H\) has nonzero accessory since otherwise its five roots would make \(H=0\). Subtract the multiple of \(H\) from \(U_AD\) which cancels its accessory. The difference is a five-root \(hP_4\) and is zero; the read at raw12 makes that multiple zero since \((U_AD)_{12}=0\) but \(H_{12}\ne0\). Therefore \(U_AD=0\) for **every** allowed \(x\), including reflected 1.
+
+At raw11 of clock \(y\ne x\) that identity is the genuine adjacent read
+\[
+        0=(U_A)_{12}(y-x)A_{12,11}.
+\]
+Thus \(A_{12,11}=K_{11}=0\) there. The only dirty11 possibility left is a same-clock dirty at \(x\). For distinct **clean** 11/12 the literal two-tap calculation (4) also applies to column11, because the intermediate tap \(A_{12,11}\) and \(A_{14,13}\) are both zero.
+
+#### An intrinsic interpolation with no unknown clean accessory ratios
+
+Write the actual \(H=hS_4+\sigma\,\ell(Y-a)\), let \(\lambda=\ell/s_*\), and put
+\[
+ \begin{split}
+ \Pi(y)&=(y-c)(y-d)(y-u)(y-t),\\
+ J_*(y)&=(y-c)(y-d)(y-a)R_1(y),\\
+ G_*(y)&=-4R_1(y) M(y)/y+
+             \frac{4R_1(a)M(a)}{a\Pi(a)}\,\Pi(y).
+ \end{split}
+\]
+Here \(M(y)/y\) is polynomial, and \(a\Pi(a)\ne0\). At the five later proper living sites \(K=H=U_A=0\). Subtracting \(\lambda(Y-a)\) times the \(K\)-equation from the \(H\)-equation determines the polynomial \(S_4-\lambda(Y-a)R_3\) there. It is zero at \(a\). At each \(y=c,d,u,t\) the \(U_A\)-equation gives \(\beta/h=-4 R_1(y)/[y(y-a)]\), so the polynomial reads \(-4\lambda R_1(y)M(y)/y\). The degree-four interpolant is exactly \(\lambda G_*\). This uses the five **actual** nonzero living \(h\)-reads and never evaluates an inferred clean \(\sigma/h\) polynomial.
+
+At either clean raw with actual \(K=0\) (always 12, and a distinct clean 11), subtracting the same \(\lambda(Y-a)\) combination now gives \(H=h\lambda G_*\), since \(\beta=0\) there. Use its true two-tap expression and its nonzero \(h\) to obtain
+\[
+                            J_*(x)=\lambda G_*(x)                  \tag{5}
+\]
+and the identical equation at a distinct clean clock \(y\) for raw11.
+
+#### Exhaustive physical 11 census
+
+**Dirty at the same clock \(x\).** On raw11, \((U_A)_{11}=0\) and \(K_{11}=s_*\sigma_{11}=(U_A)_{12}A_{12,11}\). The literal two-tap calculation including the now present two-step through raw12 gives
+\[
+                   H_{11}=(c+d-2x)K_{11}.
+\]
+Indeed for \(i=13,14\), \(D_{i,11}=(x-Y_i)A_{i,11}-A_{i,12}A_{12,11}\), with no step through 13 because \(A_{14,13}=0\). The direct two \(V\)-terms in \(H_{11}\) sum to \((x-c)(x-d)(U_A)_{11}+(c+d-x)K_{11}\), by \(VD_{11}=0\); the step through 12 contributes \(-xK_{11}\) by \(VD_{12}=0\). Since \(h_{11}=0\) and \(\sigma_{11}\ne0\), this says \(\lambda(x-a)=c+d-2x\). If \(x=c\) or \(d\), (5) and \(G_*(x)=-4R_1(x)M(x)/x\ne0\) give \(\lambda=0\), contradiction. Otherwise (5) requires
+\[
+            (x-a)J_*(x)-(c+d-2x)G_*(x)=0 .
+\]
+The two fixed possibilities \(x=u,t\) or \(x=1\) both fail the exact root checks below. A different-clock dirty11 was already excluded by \(K_{11}=0\).
+
+**Clean at a different clock.** The two clean raw clocks must differ and neither is \(a\). If both are proper, retain the already verified two \(K\)-pools (2) and first-clean moment, the fixed three-by-three exclusion. Otherwise one is reflected 1 and the other is a proper \(y\ne a\). The two instances of (5) require
+\[
+                   J_*(1)G_*(y)-J_*(y)G_*(1)=0 .
+\]
+All fixed role pairs fail below, in either physical orientation of the zero. This is the entire actual raw11 census, as no other proper life is before 13.
+
+**Exact fixed grid.** Use the same 239 split proper residues and checksummed old provider at `f506bf8`, `ai-generated/research/erk12-zero-total-pooled-tail-replay.py`. The shared successor `python -B erk12-zero-total-distinct-tail-replay.py erk12-zero-total-pooled-tail-replay.py` checks its SHA and reproduces the old receipts. It uses \(R_1=y(a-u)(a-t)+(y-a)ut\) with arbitrary common nonzero scale, and multiplies \(J_*,G_*\) by 120. The new products are \(60/25\) for dirty proper, \(30/10\) for dirty zero, and \(120/216\) for zero/proper clean. For the last group one modular role \((61,120,179,99)\) has zero first residue and nonzero complementary residue 167, with the same genuine simultaneous sign conjugation already proved in the tracked two-living floor. No other arithmetic or unknown coefficient reduction is used.
 
 **Raw13 repeats living14.** Mark \(S=V(Y-c)\), supported through 12, and \(Z=SA=U_A(Y-c)-K\) by \(VD=0\), supported through11. A raw12 must be clean: a dirty has \(U_A=0\) and would give \(Z_{12}=-s_*\sigma_{12}\ne0\). Its proper label \(x=u\) or \(t\) is excluded by (2) at \(c\), (3) at \(x\) (both actual pair reads are after 11), and the first-clean integral, another fixed three-by-three. The same gate applies whenever the last active clean raw on one of \(u,t\) has its actual \(Z\)-read zero: in particular in the next paragraph if that raw is physical11. The first-clean role differs from \(a,c,x\) in both uses.
 
@@ -465,7 +518,7 @@ There is also a common simple strict veto when **raw12 is \(x=d\) or \(x=1\)**, 
 
 In either situation, if \(Y_{11}\) differs from **both** \(x,c\), the actual \(Dv\) entries at 12,13,14 force \(A_{12,11}=A_{13,11}=A_{14,11}=0\): use \(v_{12}=0\), no \(D_{14,13}\) at the same-clock adjacency, and the two-step terms killed in that order. Both \(U_A,K\) then vanish at 11, contradicting its clean-nonpole or dirty read. In the second situation, dirty11 at \(c\) is also out: \(Dv\) pays \(A_{12,11}=0\) because \(c\ne1\), so \(T_*A\) at 11 is zero even though \(T_*\) can read 12. This again forces \(\Lambda(c)=0\) despite the known nonzero pooled read at \(c\).
 
-**Open events in this packet.** For distinct living 13/14, raw12 may still be numerical zero, or may be on \(u\) or \(t\) with raw11 either the clean numerical zero or dirty at that same clock. For raw13/living14 equal \(c\): (i) living12 leaves the clean numerical zero at raw11; (ii) clean raw12 at the earlier living clock \(d\) leaves the clean numerical zero at raw11 with the living \(d\) before 11; (iii) clean numerical zero at raw12 leaves an active \(d\) at physical11 (living or its clean raw) or a dirty numerical zero at raw11. No other \(h\)-pool totals or full-width claims follow.
+**Open events in this packet.** For raw13/living14 equal \(c\): (i) living12 leaves the clean numerical zero at raw11; (ii) clean raw12 at the earlier living clock \(d\) leaves the clean numerical zero at raw11 with the living \(d\) before 11; (iii) clean numerical zero at raw12 leaves an active \(d\) at physical11 (living or its clean raw) or a dirty numerical zero at raw11. No other \(h\)-pool totals or full-width claims follow.
 
 ### Fixed exact receipts
 

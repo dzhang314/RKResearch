@@ -438,3 +438,15 @@ In the same chart, suppose \(r_3=10\) and the eight active rows strictly before 
 The two distinct cubic values at each pair force both reduced polynomials of a prefix-zero column to vanish at the four labels. The polynomial multiplying \(d\) has degree at most two for the fifth and at most three for a sixth, so it is zero in either case. Thus the anchored fifth is \(u=G(C)\mathbf1\) with \(G(0)=0\) and \(G\ne0\), and \(Au\) reads \(JG-\alpha\Pi\) on the active rows. It vanishes at the four paired labels and at \(r_3\), the latter because the current diagonal is zero. A zero abscissa in either place would give \(\alpha=0\) by \(JG(0)=0\) and \(\Pi(0)\ne0\). Then the four paired labels would be double roots of \(JG\), since \(G\) vanishes at them too. This is impossible in degree at most six.
 
 Finally, the genuine sixth starting at \(r_4\) is also prefix-zero, so its active reads agree within each pair. If \(c_{r_3}=c_{r_4}\), its nonzero read at \(r_4\) would equal its zero read at \(r_3\).
+
+### The two fifths at a common central abscissa
+
+Suppose the two middle pivots are adjacent, at physical \(10,11\), and have the same abscissa \(\xi\). Take the anchored forward fifth \(u\) starting at 10 and the normalized opposite fifth \(w\) ending at 11. Write their active reads as \(G+d p\) and \(H+d q\), respectively, with scalar degrees at most five and \(d\)-coefficients of degree at most two. Then
+\[
+                      Gq+Hp+\Sigma pq=0
+\]
+identically. In particular \(u_{10}w_{10}=u_{11}w_{11}\), even though the two cubic values there differ.
+
+Indeed, their pointwise product is zero except possibly on the one pair at \(\xi\). On each of the other eight pairs its reduction modulo \(d^2-\Sigma d+\Pi\) has zero coefficient of \(d\), by the two different cubic values. That coefficient has degree at most seven, so it vanishes identically. This uses the common fifth's degree bound and actual support, not a vanishing diagonal pairing of order fourteen.
+
+Of the other eight abscissae, call a pair split if one row lies in \(2,\ldots,9\) and one in \(12,\ldots,19\). If there are exactly two split pairs, the three complete left pairs force \(p=0\) and the three complete right pairs force \(q=0\). Now \(G\) vanishes at the five labels represented on the left and at the literal abscissa 0. Since \(G\ne0\) and has degree at most five, 0 must be one of those five labels. Likewise 1 must be represented on the right. Thus a common central abscissa requires either at least four split pairs, or two split pairs with these specified endpoint occurrences; the zero-split case was excluded above.

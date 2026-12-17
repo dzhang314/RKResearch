@@ -132,3 +132,95 @@ The attached exact SymPy replay reduces only \(a,m\). Over \(\mathbb F_{101}\), 
   \texttt{quiet eight/two 101 135 90 [18, 52, 34, 72, 23] 60 unit}.
 \]
 The residue contradiction excludes exactly the bank stated above. It uses no separate forward four-pair proof or broad clock search.
+
+
+## Quiet eight anchors, third active away from origin: the actual two late quiet lives
+
+**Scope and result.** Real strict aligned width-19 ordinary-order-12 ERK in the proper nonlocal/two-escape full-fourth length-three wholly raw fifth chart, true terminal spill, and quiet living15 / active raw16, exactly eight anchors and three active preterminal anchors, with quiet literal origin. Keep the exact census and marker of the preceding sections. Here assume a **distinct** actual 13/14 checkpoint (active living \(g\), active raw \(x=q_*\), either physical order) and the earlier two quiet proper lives at actual **11,12**, with reflected clocks \(b,c\). Write \(a,u,t\) for 15/16,17,18. All six nonliteral living clocks and the endpoints are distinct; the raw \(x\) initially need not avoid \(b,c\). This excludes the measured distinct subcase only. No repeated-checkpoint commutator is used; other physical positions of the two early lives stay open.
+
+### The two actual cuts
+
+Write \(Y=1-C,\ \beta=b_{\rm out}Y,\ D=AY-YA-A^2,\ S=VA,\ K=SA\) (the original output row is \(b_{\rm out}\)). The paid distinct tail gives \(VD=0\) and the literal \(A_{14,13}=0\); \(S\) stops through12. In the true cost-six \(SD\in L_6=hP_4+\sigma P_1\), the affine accessory vanishes at \(a\) by \(Dv_0=0,\ hv_0=0,\ \sigma v_0\ne0\). At quiet physical12 the strictly supported \((SD)_{12}=0\) and \(\sigma_{12}\ne0\) pay its second root \(c\ne a\). Thus \(SD\in hP_4\); its five active zero reads at \(a,g,x,u,t\) give \(SD=0\). The actual adjacent read at 11 gives
+\[
+         0=(b-c)S_{12}A_{12,11},\qquad S_{12}=\beta_c L(c)\ne0,\quad
+         L(Y)=Y(Y-a)^2/4 .
+\]
+Consequently \(A_{12,11}=0\) and **\(K\) stops through10**. This argument does not divide by a coefficient at raw \(x\), or exclude \(c=x\) in advance.
+
+Let \(e\) be the unique quiet-raw quotient label in the actual census, \(P\) the true pointwise head \(h\odot w=hP\). Thus \(P\) is a nonzero scale times \((Y-g)J_2(Y)\), \(J_2(Y)=(Y-u)(Y-t)\). Choose the genuine fourth \(v=(Y-e)[P(Y)\mathbf1-w]+v_U\) clearing all nonorigin raws: the mark clears the entire exceptional quiet fibre, and all other quiet raw axes belong to actual \(U\). Set \(\chi=(Y-1)v\in E_5\). Its only possible support is the genuine lives \(b,c,a\) and inert terminal. Hence \(A\chi\) vanishes at actual 11,12 by strictness and the paid adjacent zero. So does \(D\chi\in F_7\): the only possible contribution to the physical12 read would be the same actual adjacent tap, with no two-step path. The living trace of every true \(F_7\) column lies in \(\tau P_1\). Indeed the five actual ordinary moments annihilate its reads on the seven possible living sites excluding literal origin (six nonendpoint and literal terminal), and \(\tau,Y\tau\) are already independent members with nonzero \(\tau\) at every nonliteral preterminal life. Since \(D\chi\) is zero at the distinct \(b,c\), it clears *all* living reads. Its remaining support, after12, is only the two active raws at \(x,a\), which the two genuine \(h,hY\) moments kill. Thus **\(D\chi=0\)** numerically.
+
+At the actual checkpoint living \(g\), the earned zero \(A_{14,13}\) and \(A_{12,11}=0\) give
+\[
+  (b-g)(A\chi)_g=(b-c)A_{g,12}\chi_c,\qquad
+  A_{g,12}=\frac{(c-x)S_{12}}{(g-x)V_g}.
+\]
+The first equality expands \(D\chi\) on the two actual earlier inputs; the second solves the literal two equations \(S_{12}=V_g A_{g,12}+V_x A_{x,12}\) and \((VD)_{12}=0\). These apply in either physical 13/14 order, since the possible checkpoint retap really vanished. No other \(A\)-tap is presumed zero.
+
+### Two small scalar consequences of those cuts
+
+Use the true inlet and finite calibrated root:
+\[
+  m=x/a,\quad u+t=3a/[2(2-m)],\quad ut=a^2m/[2(2-m)],\quad m\notin\{0,1,2\}.
+\]
+Let \(Q_3=(Y-a)J_2\) and \(\mathcal I Q(s)=s^{-1}\int_0^s YQ(Y)\,dY\). The true scalar support formulas give
+\[
+  \frac{(g-x)V_g}{\beta_g}=(2-m)Q_3(g),\qquad
+  \mathcal I Q_3(Y)-M_0(Y)\frac{\mathcal I Q_3(a)}{M_0(a)}
+      =\frac{(Y-x)L(Y)}{2-m},
+  \quad M_0(Y)=Y^2(6Y^2-15aY+10a^2)/120 .
+\]
+For the first identity substitute \(S_g=0\) in \(V_g/\beta_g\); the quadratic remaining after removing \(g-a\) is a multiple of \(J_2(g)\) by its known \(u,t\) zeros, and its value at zero is \(ax/2\), giving the displayed constant. The second is direct integration. These divisions use only distinct nonendpoint clocks (or \(M_0\ne0\) by its negative-discriminant quadratic).
+
+The real preterminal trace \(\mathcal R=(Y-e)\sigma-hN\) from the quiet-anchor census above is nonzero barycentric on the seven preterminal anchors. Each of \(a,b,c\) has actual \(K_i=0,\ h_i=0\), so \(\mathcal R_i=-(i-e)\beta_i M_0(i)/s_*\). Cancelling the actual head and the \((Y-1)\) mark against the full preterminal hull gives one common **nonzero** scale in
+\[
+   \beta_i\chi_i\ \propto\ \frac{1}{M_0(i)B_3'(i)},\qquad
+   B_3(Y)=(Y-a)(Y-b)(Y-c),\quad i=a,b,c.                         \tag{*}
+\]
+No exceptional quotient read is silently set to zero without its mark.
+
+For \(\deg Q\le4\) the true sixth scalar model of \(A\chi\) and true fifth scalar model of \(\chi\) give by Fubini
+\[
+      \beta Q A\chi=\sum_{i=a,b,c}\beta_i\chi_i\,\mathcal I Q(i).
+\]
+Both costs are at most eleven (\(6+1+\deg Q\) and \(5+2+\deg Q\)); reflected zero at the inert terminal contributes neither outer nor summed-input term.
+
+First \(K A\chi=0\) by the *actual* cutoff through10 and the strict prefix of \(A\chi\). Since \(K=\beta M_0+hR_3+s_*\sigma\), \(A\chi\in E_6\) kills the genuine \(W\) correction. Thus the above Fubini identity at \(Q=M_0\) has zero left side. By (*) this is the affine interpolation condition on \((\mathcal I M_0)/M_0\) at \(a,b,c\). Normalize the scalar clocks by \(a\ne0\), putting \(B=b/a,\ C=c/a,\ G=g/a,\ k=BC\), and \(H(Z)=6Z^2-15Z+10\). After subtracting the read at \(a\) and dividing by the distinct-node difference, the normalized comparison is equality of \((Z^2-5Z+5)/H(Z)\) at \(B,C\). Its cross-product divided by \(B-C\) is \(5[3BC-4(B+C)+5]\). Hence
+\[
+                         B+C=(3k+5)/4 .                       \tag{1}
+\]
+This has no exceptional \(m=1/2\) case. It uses the true \(K\)-cut once, after the genuine support cut, not a new clock-order hypothesis.
+
+Next take \(Q=Q_3\): only the actual \(g\)-read survives on the left. Substitute the already earned \(A_{g,12}\) and \((A\chi)_g\), and use (*) and the two displayed calibrated scalar identities. The result, before normalizing, is
+\[
+ \frac{(b-g)(b-x)L(b)}{M_0(b)(b-a)}
+       =\frac{(c-g)(c-x)L(c)}{M_0(c)(c-a)} .
+\]
+Thus \(f(Z)=(Z-G)(Z-m)(Z-1)/(Z H(Z))\) has equal values at \(B,C\); in particular \(b,c\ne x\), since otherwise equality forces the other distinct site to use \(x\) too. Reduce numerator and denominator modulo the actual monic \(Z^2-(3k+5)Z/4+k\) from (1). Their two-row cross-product is
+\(- (3k-5)[G(3km-4k+m)-4k(m-1)]/8\).
+The exceptional \(k=5/3\) is impossible over the reals: the two-clock discriminant is \((k-1)(9k-25)/16<0\) there. Thus
+\[
+                         G=\frac{4k(m-1)}{3km-4k+m}.             \tag{2}
+\]
+Its denominator cannot vanish since \(k(m-1)\ne0\).
+
+### Ordinary moment conic, exact no-tableau certificate
+
+Only \(a,m,k\) remain. With \(H_2(Y)=2(2-m)J_2(Y)\) and \(D_*=3km-4k+m\), the true six-nonendpoint hull is proportional to
+\[
+ H_6(Y)=(Y-a)H_2(Y)\,[4Y^2-a(3k+5)Y+4a^2 k]\,[D_*Y-4ak(m-1)] .
+\]
+Its coefficients are quadratic in \(k\). Ordinary order12, multiplying the full hull by the two endpoint factors, says
+\(\int_0^1 Y(1-Y)Y^i H_6(Y)\,dY=0,\ i=0,\ldots,3\).
+Collect the coefficients in \(1,k,k^2\) of these four equations (multiply by 27720 to work over the integers). This is an explicit \(4\)-by-\(3\) matrix \(B_*\) in \(a,m\) with actual kernel vector \((1,k,k^2)\). Strip the genuine nonzero factor \(a^3m(m-1)\) from every maximal minor and take primitive integral parts \(C_i\) in row-subset order. Their three \(a\)-resultants paired with \(C_0\) have degrees 96; their common projection has, up to scalar, the factorization
+\[
+   m^9(m-2)^9(15m-13)(6m-5)^2F_{48}(m).
+\]
+For the two rational candidates \(13/15,5/6\) the exact specialized gcds of all four \(a\)-polynomials are respectively \(a,1\), excluding both since \(a\ne0\). In the remaining degree-48 case, the leading coefficient and the values at \(0,2\) of \(F_{48}\) reduce to \(102,109,48\) at 113. The \(a\)-leader of \(C_0\) is \(582120m^3(6m-5)\). Its reduction is coprime to \(F_{48}\), as is the constant \(-280(m-2)^3(15m-13)\). Hence the actual algebraic \(m\) is integral at a place over 113, and so is the actual \(a\) at an extended place, from that unit leading coefficient. This argument does not reduce \(k\) or need any algebraicity of a tableau entry.
+
+For every cross product \(v=(v_0,v_1,v_2)\) of two rows of \(B_*\), \(v_1^2-v_0v_2=0\) at the actual point: either the cross vanishes, or it is proportional to the true kernel vector. Thus the arithmetic uses only these padded conic relations, with no normalization of a cross product. In the degree-48 branch at 113, adjoining all six to \((F_{48},C_0,\ldots,C_3)\) gives Gröbner basis \([1]\). The exact SymPy source on stdin with \(\texttt{python -B -}\), no arguments, reports
+\[
+ \texttt{quiet eight/three distinct live11/12 113 48 [a, 1] [102, 109, 48] 6 unit}.
+\]
+This excludes only the actual measured 11/12 quiet living pair in the distinct \(s=3\) inlet. It does not exclude a raw 11 or 12 elsewhere or use any property of the separate repeated-checkpoint case.
+
+Run the [exact replay](erk12-quiet-eight-anchor-distinct-two-late-quiet-lives-excluded.py) with `python -B` and no arguments. An independent run reproduced `quiet eight/three distinct live11/12 113 48 [a, 1] [102, 109, 48] 6 unit`.

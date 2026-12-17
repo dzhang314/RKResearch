@@ -223,3 +223,10 @@ For a retained frame both \(\kappa\) and, in the progression case, \(H\) are cer
 At the split prime 1579 the quintic has full degree and the five simple nonzero roots \(403,772,790,808,1177\). Distinct actual Gauss labels therefore reduce injectively, and reduction of the unique center and reflection map is faithful. At this one place every retained outside candidate is distinct modulo 1579 from **all** five Gauss roots, and its first physical clock is a unit, including when that first clock is the outside value. This excludes false repeats before deflation. The replay checks the two early denominators, all three early defects, the fourth \(B,(J-I)U\) at all five clocks, the actual prefix read identities and \(V\), the two padded leading coefficients, and both exact repeat factors in residue, before the Sylvester cuts. Vandermonde distinctness holds for the three physical prefix clocks; the denominators \(2,3,4\) are units. There is no integrality requirement on a hypothetical fifth defect: a nonzero scalar resultant has no common root over characteristic zero.
 
 The [shared replay](sdirk10-five-gauss-width15.py), SHA `c5b1d37d884c669c183c5be9c3bf1a6ba0ef5d1a311aa9fc8aa10222670a4715`, retains the original five-Gauss test as its default path. Run without arguments for the original 8/40 receipt, exact stdout SHA f35ed300a399ed2a102b7db2495373380b50d89dedb79569a56c0f93139e6c3b, unchanged. Run with `--early-outsider` for 108 triples and 1,620 determinants (972 repeated and 648 new fifth clocks), exact stdout SHA cefb8d779c8ded52c07e0be1060f853d9303803ba5395d30653e1d6ab78b4566. The six zero-tap/progression slot products are 1566, 1518, 1518, 1550, 552, 1487.
+
+## Further restrictions with non-Gauss physical stages
+
+- [Finitely many first-five blocks for one outsider](SDIRK10-FIVE-GAUSS-LATE-OUTSIDER.md): the linked
+  exact guards also force all five quadratic defects to be nonzero.
+- [Rank bound from the Gaussian nodal polynomial](SDIRK10-FIVE-GAUSS-KERNEL-RANK.md): a structural
+  restriction on dirty Gaussian rows and arbitrary physical outsiders.

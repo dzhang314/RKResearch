@@ -450,3 +450,11 @@ identically. In particular \(u_{10}w_{10}=u_{11}w_{11}\), even though the two cu
 Indeed, their pointwise product is zero except possibly on the one pair at \(\xi\). On each of the other eight pairs its reduction modulo \(d^2-\Sigma d+\Pi\) has zero coefficient of \(d\), by the two different cubic values. That coefficient has degree at most seven, so it vanishes identically. This uses the common fifth's degree bound and actual support, not a vanishing diagonal pairing of order fourteen.
 
 Of the other eight abscissae, call a pair split if one row lies in \(2,\ldots,9\) and one in \(12,\ldots,19\). If there are exactly two split pairs, the three complete left pairs force \(p=0\) and the three complete right pairs force \(q=0\). Now \(G\) vanishes at the five labels represented on the left and at the literal abscissa 0. Since \(G\ne0\) and has degree at most five, 0 must be one of those five labels. Likewise 1 must be represented on the right. Thus a common central abscissa requires either at least four split pairs, or two split pairs with these specified endpoint occurrences; the zero-split case was excluded above.
+
+If at least four pairs are split, neither \(p\) nor \(q\) can be zero. The polynomial identity would otherwise force both to vanish, but a pure \(G\) would have at least six distinct zero labels from the left side alone. When exactly four pairs are split, each side has two complete pairs. Thus \(p\) is a nonzero constant times the hull of the two complete left labels, and \(q\) is a nonzero constant times the hull of the two complete right labels. The same hulls divide \(G\) and \(H\), respectively. The functions
+\[
+                         h=-G/p,\qquad h^\ast=-H/q
+\]
+are therefore polynomials of degree at most three, and the identity above gives \(h+h^\ast=\Sigma\). At every split label \(t\) the left and right actual cubic values are \(h(t)\) and \(h^\ast(t)\), because the two fifths vanish there on their respective sides and their denominators are nonzero. In particular all four split labels are roots of \(h h^\ast-\Pi\), of degree at most six.
+
+Neither 0 nor 1 can be split in this four-split case. At a split 0 the forward anchor \(G(0)=0\) would give \(h(0)=0\), contrary to \(\Pi(0)\ne0\). At a split 1 the opposite anchor \(H(1)=0\) gives the same contradiction.

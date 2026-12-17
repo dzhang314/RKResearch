@@ -1366,3 +1366,327 @@ identity. Its value at 0 forces \(x=0\), while its value at \(a\)
 forces \(x=a\), since \(a,e,a-e\) are nonzero. This is impossible.
 No division at either 0 or \(a\), and no projection of a later
 raw tap, is involved.
+
+## Closing the full-spread zero-core case with nonzero totals
+
+The [cutoff](#nonzero-total-u0-the-actual-1214-cutoff-and-clean-pencil) and [degree-six argument](#nonzero-total-u0-one-true-degree-six-row-rules-out-two-physical-12-cases) reduce this case to an active, nonunit clean stage 12. The [dirty stage-11 cut](#nonzero-total-u0-physical-stage-11-cannot-be-dirty) makes stage 11 clean. There are two remaining inventories. If 13 and 14 are both living, [the quiet stage-11 case](#nonzero-total-u0-the-quiet-clean-11-is-impossible-when-both-13-and-14-live) has already been excluded; the first argument below handles active stage 11. The second argument handles the inventory where stage 13 or 14 is the off-grid root \(q_*\). Both use the same exact determinant for the first three clean raw stages.
+
+### Nonzero-total U0: active clean 11 with both 13/14 living
+
+**Exact scope.** Keep the real width-19 aligned strict ERK12 full
+sixth spread, wholly raw fifth, zero invariant core, active proper
+mixed 15/16, no-local-\(L_6\), and nonzero total \(h\) from the [actual late cutoff](#nonzero-total-u0-the-actual-1214-cutoff-and-clean-pencil) and [degree-six cut](#nonzero-total-u0-one-true-degree-six-row-rules-out-two-physical-12-cases). Suppose actual
+13 and 14 both live at the proper reflected clocks \(c,d\), and
+actual 11 and 12 are distinct active clean raws, at \(y,x\)
+respectively. This is just the remaining both-living inventory
+after the separately checked dirty11 and quiet11 cuts. In
+particular this note does not cover the \(q_*\)-raw at 13/14.
+
+Use \(e=q_*\) for the off-grid root of \(R_1\), and
+\[
+ \Pi(Y)=\prod_{r=c,d,u,t}(Y-r),\qquad
+ G(Y)=F_0(1-Y)/(a-Y)=132(1-Y)\Pi(Y),\qquad
+ B=-(1-Y)G'-5G .
+\]
+Both \(x,y\ne a,e\); \(x\ne0\) by the previous degree-six cut.
+Write \(H_4\) for the four clean labels through10 and
+\(H_6=(Y-x)(Y-y)H_4\). All six dirties are through10. The same
+actual total-\(h\) hull and four \(U_A=0\) reads as in the quiet
+cut `45fabddd` give \(H_6=(b_0+b_1Y)G+k(Y-e)B,\ k\ne0\).
+
+#### 1. The two actual clocks become one prescribed pair
+
+In the genuine \(E_5\) pivot \(v\) clearing through10 with
+\(v_{11}=1\), let \(p\) be the scalar part. Then
+\(p+\eta G=H_4\ell\) for an affine \(\ell\). The true adjacent
+\(U_AD=0\) gives \(K_{11}=0\) since \(x\ne y\), and then
+\(A_{12,11}=0\) since \(K_{11}=(U_A)_{12}A_{12,11}\).
+The paid primitive calculation of `45fabddd` up to its final
+quiet cancellation applies unchanged: \(Av\) clears through12
+and its effective sixth scalar is \(Jp+G\ell_1=sH_6\) by the six
+distinct clean labels. The same true \(E_6\) terminal-only
+kernel through13 proves \(s\ne0\) (if zero then \(Av\) also
+clears actual living13/14, both with \(G=0\)). After scaling,
+\(W=Jp/(sk)=L(Y)G+(Y-e)B\). Literal-origin \(p(1)=0\) gives
+\(L(1)=4(1-e)\); \(K A\,v=0\) and the true cost-six
+\(\int Y(\mathcal I M)p=0\) give \(L(a)=-1+7a-6e\) by the same
+weighted integration by parts. None of these steps uses \(y=e\).
+
+Consequently, using the same shifted Legendre logarithmic
+derivative at the four actual proper \(r=c,d,u,t\),
+\[
+ \frac{p(r)}{2skB(r)}
+   =\frac{T(r)}{r(r-a)},\qquad
+ T(Y)=\frac{1-e}{1-a}Y(Y-a)+(a-2e)Y+ae .
+\]
+At those reads \(G(r)=0\) and
+\(H_4(r)=k(r-e)B(r)/[(r-x)(r-y)]\). Thus the fifth effective
+affine implies a true polynomial identity
+\[
+ (Y-x)(Y-y)T(Y)-\ell_*(Y)Y(Y-a)(Y-e)=\omega\Pi(Y)                 \tag{1}
+\]
+for an affine \(\ell_*\): the quartic difference vanishes at four
+actual distinct proper clocks.
+
+Use also the true row \(Z=\theta H\) of the degree-six cut,
+\(\theta=x(x-a)/[6(x-c)(x-d)]\).
+At actual clean11, \(H_{11}=(y-c)(y-d)(U_A)_{11}\).
+Indeed the only direct \(V\)-taps are the 13/14 ones,
+\(A_{12,11}=A_{14,13}=0\) removes every two-step, and \(VD=0\)
+gives the second weighted sum of those same taps. No \(V\)-tap
+at 13/14 is assumed zero. Thus the actual \(Z\)-read gives
+\(\theta=y(y-a)/[6(y-c)(y-d)]\). Writing \(P_0=xy,\ S_0=x+y\)
+and removing the genuine \(x-y\) yields
+\[
+                         S_0=a+\frac{c+d-a}{cd}P_0 .
+\]
+Equation (1) at \(a\) shows \(\omega\ne0\), hence at zero
+\(\omega=P_0ae/(cdut)\) and \(P_0\ne0\). Evaluate at \(e\):
+\[
+ P_0\left[T(e)\left(1-\frac{e(c+d-a)}{cd}\right)
+                         -\frac{ae\,\Pi(e)}{cdut}\right]
+                    =-T(e)e(e-a).                               \tag{2}
+\]
+This is linear in \(P_0\), with nonzero coefficient as checked
+below. No ordering of the late raw pair is chosen.
+
+Set \(Q_2=Y^2-S_0Y+P_0\). To recover the earlier clean cubic
+in reflected coordinates, normalize the real monic hull by
+\[
+ \frac{H_6}{\mathrm{const.}\,(1-Y)}
+       =(Y+b)\Pi+k_* R,\qquad
+ R=(Y-e)[-4\Pi-(1-Y)\Pi'] .
+\]
+Here \(\deg R\le4\), so the coefficient of \(Y\Pi\) is indeed a
+nonzero normalization. The two linear equations modulo the
+**actual** \(Q_2\) determine \(b,k_*\). Their determinant is
+nonzero: at the distinct \(x,y\) with \(\Pi(x)\Pi(y)\ne0\), a
+singular coefficient pair would give the same normalized left
+side at \(x,y\) while the two right sides are \(-x,-y\).
+Thus the quotient \(((Y+b)\Pi+k_*R)/Q_2\) is the true monic
+nonorigin clean cubic through10. Its forward monic hull is
+\(H_3(X)\), obtained by reflection and a minus sign.
+
+#### 2. Three actual early clean receivers
+
+Let \(q_1,q_2,q_3\) be the roots of \(H_3\) in their **actual
+physical order**, in forward clocks \(X\). These are the only
+three nonorigin clean reads through10, all raw, distinct and
+nonzero. On the six dirties the actual defect has values
+\(R_2(X)\) for a nonzero quadratic-or-less \(R_2\); at any clean
+it is zero. The actual head at these early raws is proportional
+to \(G_f(X)=F_0(X)/(X-(1-a))\), nonzero there.
+
+* \(Xd\) advances into true \(F_4\), hence reads zero at the
+  first clean \(q_1\). It agrees strictly before that row with
+  \(X R_2\), and the scalar advance of this degree-three input
+  is exact at a clean row. Thus \(J(XR_2)(q_1)=0\).
+* \(X(X-q_1)d\) and \(X(X-q_1)R_2\) have the same literal
+  predecessor reads for both \(q_1,q_2\). The true grade-five
+  difference of their advances has on clean sites only one
+  head coefficient, so \(J[X(X-q_1)R_2]/G_f\) has equal values
+  at \(q_1,q_2\).
+* \(X(X-q_1)(X-q_2)d\) and its scalar \(R_2\) counterpart
+  agree strictly before all three \(q_i\); no other clean
+  predecessor is present except the literal zero. Their actual
+  grade-six advance difference has clean head times an affine.
+  Thus \(J[X(X-q_1)(X-q_2)R_2]/G_f\) is affine on those three
+  real clean reads.
+
+These compensated primitive rows are homogeneous linear in the
+three coefficients of \(R_2\). The replay clears only the
+nonzero actual \(q_1\), \(G_f(q_i)\) and clean differences, and
+certifies their determinant is nonzero for every ordered pair
+\(q_1,q_2\), with \(q_3\) the third root. In particular no
+assumption on original dirty taps or on the ordering of the clean
+roots was used in writing the rows.
+
+#### 3. One exact split, one six-dimensional norm
+
+The companion checks the five simple split proper residues
+\(69,106,142,178,215\) at prime \(283\). There are 30 symmetric
+roles: \(c,d\) and \(u,t\) are separately unordered. They give
+products \([273,260,171,246]\) for the \(q_*\) denominator,
+the coefficient in (2), the \(2\times2\) hull-determination
+pivot, and the following determinant norm. After the exact
+coefficient reconstruction, use
+\(R_3=\mathbb F_{283}[q_1]/H_3(q_1)\), and adjoin \(q_2\) by
+\[
+       \frac{H_3(T)-H_3(q_1)}{T-q_1}.
+\]
+The second polynomial is monic quadratic; set
+\(q_3=-[X^2]H_3-q_1-q_2\). This is finite free of rank six,
+not an assumed product of six rational fields. The multiplication
+determinant of the cleared \(3\times3\) row determinant is a unit
+in all roles. All reconstructed coefficients are integral at
+the place by the explicit nonzero denominators; the two monic
+root equations then admit the actual root reduction at an
+extension. A cleared determinant zero there would contradict
+the norm. No unknown tableau or variable scan is involved.
+
+Thus the active clean11 branch is excluded. Together with the
+separate dirty and quiet cuts this closes both-13/14-living in
+the stated nonzero-total U0 chart only.
+
+### Nonzero-total U0: the actual q* raw at 13/14
+
+**Scope.** Use the same real strict aligned width-19 ordinary
+ERK12 proper nonlocal active mixed inlet with no local \(L_6\),
+wholly raw fifth, full sixth spread, zero clock core and a
+nonzero total \(h\)-pool. Use the same late cutoff, degree-six argument and dirty stage-11 exclusion.
+Here one actual 13/14 is the off-grid clean raw \(q_*\) and
+the other the proper living \(c\). The other earlier proper
+\(d\) is at 12 or earlier. The true \((U_A)_{12}\ne0\) and
+both 11 and 12 are clean. No premise that \((U_A)_{11}\ne0\).
+This closes that remaining 13/14 inventory, not any different
+zero-core chart or an unrestricted width bound.
+
+#### 1. An earned first proper life at 11 or 12
+
+Use the same \(v\in E_5\) clearing through10 with \(v_{11}=1\),
+and \(p\) its scalar profile in reflected \(Y\).
+Both 11 and 12 are clean at distinct clocks: two clean raws
+cannot repeat, and none can share a preterminal living clock
+except the original pair 15/16. The true adjacent \(U_AD=0\)
+gives \(K_{11}=0\), hence \(A_{12,11}=0\) as
+\(K_{11}=(U_A)_{12}A_{12,11}\). So \(Av\) clears through12.
+There are six clean labels through12 (all six dirties are
+through10). Let \(H_6=(Y-x)(Y-y)H_4\) be their hull with
+\(H_4\) the hull through10, and \(x=Y_{12},y=Y_{11}\).
+The true projected scalar sixth fit \(Jp+G\ell_1\) is \(sH_6\).
+The normalization \(s\ne0\) holds here too: if \(s=0\), it
+vanishes at the actual clean raw \(q_*\) by the clean fit and
+at the actual earlier living \(c\) since \(G(c)=0\).
+Thus \(Av\) clears through14; the \(E_6\) terminal-only
+kernel through13, the double forward-origin zero and all
+five proper zeros of \(Jp\), and the true early fifth detector
+give \(p=0,\ v=0\), contrary to \(v_{11}=1\).
+
+The **actual** total-\(h\) hull is
+\(H_6(Y-q_*)\Pi_{\{a,c,u,t\}}\), since \(d\) is already in
+\(H_6\). The q*-case hull calculation in the [dirty stage-11 proof](#nonzero-total-u0-physical-stage-11-cannot-be-dirty) uses
+only this hull and \(U_A=0\) at \(c,u,t\); it gives
+\[
+ H_6=(b_0+b_1Y)G+k(Y-d)B,\quad k\ne0,\qquad
+ G=132(1-Y)\Pi_{\{c,d,u,t\}},\quad B=-(1-Y)G'-5G .
+\]
+This calculation does not use the dirty status of 11 in
+that earlier proof. The same primitive normalization from
+`45fabddd` applies now with \(e=d\):
+\(Jp/(sk)=L(Y)G+(Y-d)B\). The genuine \(p(1)=0\) and
+\(K A v=0\) give \(L(1)=4(1-d)\),
+\(L(a)=-1+7a-6d\). Its actual derivative at each of the four
+proper \(r=c,d,u,t\) is therefore
+\[
+ \frac{p(r)}{2skB(r)}
+       =\rho(r):=\frac{1-d}{1-a}-\frac{d}{r}
+                                      +\frac{a-d}{r-a}.
+\]
+In particular \(p(d)\ne0\), since
+\(\rho(d)=(2a-d-1)/(1-a)\) and the fixed proper-pair
+guard below excludes \(2a=d+1\). If the actual living
+\(d\) were through10, \(v_d=0\) would imply \(p(d)=0\)
+because the true fifth defect is wholly raw. Thus \(d\)
+is exactly physical 11 or 12. Write \(z\) for the other,
+necessarily off-grid clean raw clock among 11/12.
+Now
+\[
+                      H_6=(Y-d)(Y-z)H_4.
+\]
+In particular the first ten contain the literal origin and
+**three** actual nonorigin clean raws (and the six dirties),
+with no earlier proper live.
+
+#### 2. Earn the actual \(d\)-derivative term and reconstruct the early cubic
+
+The true \(p+\eta G=H_4\ell\) (\(\ell\) affine) follows from
+the four clean zeros through10. At \(r=c,u,t\),
+\(H_4(r)=k B(r)/(r-z)\). Hence with \(\ell_*=\ell/(2s)\),
+\[
+          (r-z)\rho(r)=\ell_*(r).
+\]
+Put \(T_d(Y)=\frac{1-d}{1-a}Y(Y-a)+(a-2d)Y+ad\).
+The cubic difference \((Y-z)T_d(Y)-\ell_*(Y)Y(Y-a)\)
+vanishes at those three **actual proper** nodes. Comparing
+its values at 0 and \(a\) via their common \(\Pi_{\{c,u,t\}}\)
+multiple gives
+\[
+ z=\frac{a(a-d)c u t}
+          {d(a-c)(a-u)(a-t)+(a-d)c u t}.                           \tag{1}
+\]
+The numerator is nonzero at the actual roles. The affine
+\(\ell_*\) is then determined by its real \(c,u\) values.
+
+Normalize the hull as
+\[
+ \frac{H_6}{\mathrm{const.}\,(1-Y)}
+           =(Y+b)\Pi + k_* R,\quad \Pi=\Pi_{\{c,d,u,t\}},\quad
+ R=(Y-d)\bigl[-4\Pi-(1-Y)\Pi'\bigr].
+\]
+The coefficient of \(Y\Pi\) is nonzero by monicity and
+\(\deg R\le4\). In this normalization the two original
+hull equations for \(b,k_*\) are
+\[
+ \begin{split}
+ \Pi(z)b + R(z) k_* &= -z\,\Pi(z),\\
+ \ell_*(d)b
+     +(1-d)\bigl((d-z)\rho(d)-\ell_*(d)\bigr)k_*
+       &= -d\,\ell_*(d).
+ \end{split}                                                       \tag{2}
+\]
+The first is the actual raw root. For the second,
+\(G(d)=0\), \(G'(d)/B(d)=-1/(1-d)\), and the actual
+\(H_4(d)=H_6'(d)/(d-z)\) retains **both** the affine-\(G\)
+derivative and the \(k_* B(d)\) contribution. Read
+\(p+\eta G=H_4\ell\) at \(d\) and use
+\(p(d)/(2sk_*B(d))=\rho(d)\) in the same normalization
+(of \(s\) as the inverse hull scale). Clearing \((d-z)\)
+gives exactly the second row. This does not assume a projected
+value at a fake extra clean site: \(d\) is the actual 11 or
+12 proper live, and \(d-z\ne0\) in either orientation.
+
+The quotient of the resulting monic degree-five numerator
+by \((Y-d)(Y-z)\), then reflected with a minus sign, is the
+actual monic forward cubic \(H_3\) of the three early nonzero
+clean raws. They have precisely the same actual three-grade
+chronology as in the both-living proof above: \(J(X R_2)=0\) at the first,
+\(J[X(X-q_1)R_2]/G_f\) equal at the first two, and
+\(J[X(X-q_1)(X-q_2)R_2]/G_f\) affine at all three.
+The first comparison is truly exact at the first clean,
+the second uses the true fifth head, and the third the
+sixth affine head. No different early tableau conditions
+are used in reusing the same determinant.
+
+#### 3. Exact reuse
+
+The companion uses the same finite-free rank-six norm as in the both-living proof, with the same exact receipts. At the same good split
+prime 283, with the five proper roots \(69,106,142,178,215\),
+the \(2a-d-1\) proper-pair product over twenty roles is 18.
+For the 60 roles here (only \(u,t\) interchanged), the
+products of \(2a-d-1\), the denominator in (1), the true
+pivot in (2), and the early determinant multiplication norm
+are \([172,29,58,32]\). All reconstructed cubic coefficients
+are integral at the chosen place by the paid unit denominators.
+The actual ordered roots of that monic cubic lift to the
+same finite-free root algebra test. The nonzero norm excludes
+their actual nonzero \(R_2\). This uses no reduction of an
+unknown tableau entry, and no arithmetic alternative for
+a same-clock tap.
+
+The above uses every remaining q*-tail arrangement after the
+carrier and dirty11 cuts. Together with the separately checked
+both-living 13/14 exclusion it finishes this exact nonzero-total
+U0 chart; the earlier zero-total U0 proof is separate. No
+consequence for the other clock cores, spread flags, or
+unrestricted ERK12 is asserted.
+
+### Exact reproduction
+
+From this directory run `python -B erk12-nonzero-total-early-clean-replay.py`. The two cases share one norm in the ordered-root algebra. The exact output at split prime 283 is:
+
+```text
+283 [69, 106, 142, 178, 215] 30 [273, 260, 171, 246]
+283 18 60 [172, 29, 58, 32]
+```
+
+Together with the [zero-total proof](#zero-total-u0-the-last-repeated-1314-events), this excludes the stated aligned full-spread, zero-core case for either total. It is a written proof with exact arithmetic checks, not a Lean proof or an exclusion of unrestricted width 19.

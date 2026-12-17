@@ -195,3 +195,81 @@ for a common known index \(i\). Both \(B_R^\#\) and \(m_R^\#\) at the actual rev
 The exact common-polynomial checks are all in \(\mathbb Q[u]\); a factor is removed only if it divides a paid nonzero guard, repeating to remove its supported multiplicity. The five nonconstant retained old polynomials have degrees \(2,5,3,3,3\) (AP then STAR). Each has 48 literal reverse orders and types for each of the two dead placements. For dead fourth the 240 outcomes are 54 geometry vetoes, 20 paid guard vetoes, 162 common crosses, and 4 true reverse-fourth crosses. For dead old these counts are 54,20,60, plus 4 reverse-fourth guard vetoes and 102 true reverse-fourth crosses. Every retained gcd is constant. In particular the argument has no modular lift or real-root selection.
 
 **Exact replay.** Run `python3 -B sdirk10-four-weighted-dirty-two-head-check.py --regular-forward-repeat` uses SymPy exact rational arithmetic and assertions; exit zero, empty stderr, stdout SHA256 6f6271e740be180f23c7084d20896c871894ae716f4ae50780c04d8dd72e56a3. The old default and `--lost-forward-ap` stdout digests ca10717d… and 86596a60… are unchanged. This is an optional short shared head continuation, not a fork of the five-Gauss replay.
+
+## Four weighted dirty labels: the sole dead stage is not fourth
+
+**Result.** In the audited real strict 15-stage, ordinary rooted order-at-least-ten chart with at least six nonzero pooled labels and exactly four weighted dirty labels whose common nonzero defects are not quadratic, the sole individually zero weight is among physical rows 1–3. This allows weighted cancelling labels. Use the already proved two-head census, the actual dirty at stage 5 or 6, and the full-rank regular fresh first four. No assertion about the remaining dead rows, quadratic defect values, fewer pools, width sixteen, or the unrestricted 15–17 interval.
+
+The proof first uses the reverse **first clean** to turn the sole surviving head orientation into a fixed quartic algebra. In that algebra the two actual forward chronologies use the same small pair of polynomials.
+
+### True first clean, with either orientation of the operator
+
+Use the established \(L=A/\gamma,\ X=\operatorname{diag}x,\ N=L-I,\ M=-I+[X,N]-2N-N^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ K=qM,\ Y=\lambda I-X,\ \lambda=1/\gamma\). Here \(J\) is integration from zero in the normalized scalar coordinate and \(\mu=J-I\). The genuine reflected clock is \(Y\) on the active suffix and its defect there is \(\widehat g_i=-K_i/(2q_i)\). The last four physical stages are active and dirty, with their four different numerical labels; stage 11 is clean and active. Each weighted dirty fibre is an equal-defect opposite-weight pair. The four components \(K_\alpha\) span \(\operatorname{Ann} E_5=D_2M\), while forward \(F_4=GE_2\) vanishes on clean sites. The supported components or their polynomial multiples are only used at their already paid grades, not as a reflected rooted-tree hypothesis.
+
+For the literal first four of either dirty head, let \(U\) interpolate its true first three defects, \(T\) be their monic nodal cubic, \(v\) its fourth clock, \(m=\mu U\), \(B\) the true affine row, and \(m-BU=\eta T\) the paid regular identity. The actual fourth defect is \(g_4=m(v)/B(v)\); both \(B(v)\) and \(m(v)\) are nonzero since \(\eta T(v)\ne0\) and \(g_4\ne0\). The cubics
+\[
+ C_3=U+(\eta/B(v))T,\qquad D_3=XU+v(\eta/B(v))T
+\]
+interpolate respectively the true \(g\) and \(xg\) of that quartet. If the first forward clean follows immediately (physical fifth), \(g-C_3(X)\mathbf1\) and \(Xg-D_3(X)\mathbf1\) are true grade-three columns vanishing through the first four. Their strict advances vanish at that clean row, and their grade-four discrepancies vanish there by \(F_4=GE_2\). Thus \(\mu C_3(s)=\mu D_3(s)=0\) at that clock \(s\).
+
+For the reverse (always applicable here) use the true dual rows
+\[
+ q C_3(Y)+K/2,\qquad q D_3(Y)+KY/2 .
+\]
+Both belong to \(D_3\) and are supported only on the six actual clean sites: on every weighted dirty copy the reflected \(g\)-read of its label is \(-K_i/(2q_i)\), and at the dead row both \(q_i,K_i\) are zero. Subtracting \(q(JC_3)(Y)\) or \(q(JD_3)(Y)\) after right multiplication by \(L\) gives rows in \(\operatorname{Ann} E_5\), by the paid degree-four adjoint primitive and the true \(KL,KYL\) zero-model rows. Consequently these discrepancies are zero at clean coordinates. At physical column 11 a clean-supported row times \(L\) reads solely the diagonal, because all later stages are dirty. Dividing by that actual nonzero clean weight gives the same two equations at \(s=\lambda-x_{11}\), without any inversion at the dead stage.
+
+In both cases subtract \(v\mu C_3\) from \(\mu D_3\), and combine with the affine \(B=\beta_0+\beta_1X\) and \(m-BU=\eta T\). This gives the useful small necessary equations
+\[
+ R(s):=\mu^2U(s)=0,\qquad \mu(XU)(s)-v m(s)=0 .
+\]
+Indeed \(\mu^2U=\beta_0m+\beta_1\mu(XU)+\eta\mu T\). Also \(\mu(XU)=(X-2)m-U-R\) by \(JX=XJ-J^2\). Hence whenever \(m(s)\) is a unit, \(v=s-2-U(s)/m(s)\). The exact certificate below pays this unit, rather than imposing it throughout the wider chart.
+
+### Dead fourth: the only remaining head is AP/AP mirror
+
+Now assume physical fourth has the sole dead weight. All three original old labels \(1,1+u,x_3\) are weighted dirty, and the fourth weighted label \(W\) is different from them; the physical dead clock is not used as \(W\). Choose each actual reverse triple among these four weighted labels. Its reflected clocks are \(1,1+a-b,1+a-c\) if its original ordered labels are \(a,b,c\); use its actual AP or STAR affine equation to solve for \(W\) when it occurs in the triple. Known shared old values pay their true proportional crosses. When the omitted reverse fourth is known, include its actual unsolved \(B_R g_R=m_R\) cross, using the already calibrated common scale. This is the prior head helper with the same guards: distinct weighted labels, dirty evaluations, \(\lambda=1+a\ne0\), the actual nonzero spacings and nonlost AP factors, plus the two fresh fourth numerators where used. Remove a gcd factor only on the support of a proved nonzero guard; a guard still involving unknown \(W\) is never used for a univariate division.
+
+The four ordered head-type rows AA, AS, SA, SS give respectively \((6,17,0,1),(0,22,2,0),(0,24,0,0),(0,24,0,0)\) in the columns forbidden geometry/guard, head crosses, reverse first-clean cut, mirror. The three nonconstant old gcds are all \(u^3-3u^2+1\). Both STAR survivors have actual reverse fourth \(\widehat v=1+2u\); the exact padded degree-four resultant in \(s\) of \(R(s)\) and \(\mu[(X-\widehat v)U](s)\) is coprime to the old cubic in each. There is no unknown-real-root reduction here.
+
+The sole AP/AP orientation puts the three original old labels in opposite order in reverse. Both spacings are \(u\), \(\lambda=2+2u\), and the common nonzero middle read gives reflected-to-forward scale one. The old end defects agree, so the actual model in both heads is
+\[
+ U(X)=\tfrac12+\frac{u-2}{2u}(X-1)(X-1-2u).
+\]
+For the first reverse clean \(s\) put \(V=\mu(XU)(s)/m(s)\), the actual reflected fourth, and thus
+\[
+ W=\lambda-V,\qquad d=g_W=m(V)/B(V),\qquad f_W=d-U(W),\qquad n_W=B(W)d-m(W).
+\]
+Only \(m(s)\) and \(B(V)\) are inverted, both certified in the full finite quotient below. In particular no assumption that \(W\) differs from the physical dead clock is needed.
+
+### Same two polynomial rows for dirty fifth or dirty sixth
+
+Use \(v=x_4\) for the actual dead clock and \(f=g-U(X)\mathbf1\). The true global \(Nf=B(X)g-m(X)\) vanishes through the fourth. Since \(Mf=-f_4\) at the fourth and zero at the first three, comparison in the genuine \(F_4=GE_2\) using its full dirty first-four detection gives \(Mf=-Gf/g_4\). Here \(f_4=\eta T(v)/B(v)\ne0\) and \(g_4=m(v)/B(v)\ne0\).
+
+Let \(Q_2\) be the quadratic interpolating \(R(x_i)/g_i\) at the literal first three. The true grade-four column \(N^2 f+R(X)\mathbf1\) has reads \(R(x_i)\) through the fourth. Again by full dirty first-four detection,
+\[
+ N^2 f+R(X)\mathbf1=G[Q_2(X)\mathbf1+\theta f],\qquad
+ \theta=\frac{B(v) Z(v)}{\eta m(v)},\qquad
+ Z=\frac{BR-mQ_2}{T}.
+\]
+The three exact \(T\)-factors in \(BR-mQ_2\) follow at the old clocks from \(m=B g,\ R=g Q_2\); \(\deg Z\le2\). No unknown root is discarded. Define the two polynomial rows
+\[
+\begin{split}
+ C(v)&=[-f_W+(W-v-2)n_W]\,m(v)+d f_W B(v),\\
+ H(v)&=[R(W)-dQ_2(W)]\eta m(v)-d f_W B(v)Z(v).
+\end{split}
+\]
+Their full degree caps are four and three, respectively.
+
+* **Dirty fifth.** Only the fourth can precede it with nonzero \(f\), and \(N^2 f_5=0\). The actual commutator and the actual \(N^2f\) fit give \(C(v)=H(v)=0\).
+* **Dirty sixth.** The clean fifth has clock \(b\), \(R(b)=0\), and the previous true first-clean equations give \(v=b-2-U(b)/m(b)\). Put \(k=N_{65}\), \(S=(N^2f)_6=-m(b)k\). Only the fourth and fifth can contribute to \(Nf\) at sixth. In the actual commutator the extra clean tap contributes \([(b-v)U(b)+m(b)]k=-(b-v-1)^2 S\), since \(U(b)=(b-v-2)m(b)\). Comparing \(Mf_6=-d f_W/g_4\) and using \(H(v)=-\eta m(v)S\) yields the single necessary cross
+\[
+                     \eta C(v)+(b-v-1)^2H(v)=0 .
+\]
+The fifth and sixth alternatives use only literal chronology and the true same \(F_4\) bank. They neither reconstruct a tableau nor select an arbitrary tap.
+
+### Exact residue certificate and receipt
+
+Localize at 19. The monic old cubic splits into three distinct roots 11, 13, 17. The rational scalar formulas have their displayed old denominators invertible: the replay tests \(u,\kappa\) and the genuine old \(g_i\)/spacing denominators, and \(R\) has degree four with a unit lead in all three factors. The one- and two-quartic quotient algebras are therefore finite free, with bases from the old cubic and one or two monic quartics. In the one-quartic algebra \(m(s),B(V)\) are units by explicit quotient inverses in every residue factor. The same \(m\)-unit applies to the separate forward clean clock \(b\). No simplicity of either quartic and no assumption about how an unknown real root reduces is needed. Invertible residue multiplication matrices lift through their unit determinants.
+
+In the dirty-fifth case the padded \((4,3)\) Sylvester map over the one-quartic algebra has seven coefficient columns; use the four-element power basis to test the entire 28-by-28 map in each old component. In the clean-fifth case the cleared cross is checked by its full multiplication determinant in the 16-dimensional double-quartic component. The tuples \((u,\eta,[X^4]R,\det_{28},\det_{16})\) are \((11,6,5,12,18),(13,4,18,12,4),(17,11,8,4,4)\). These are unit-ideal certificates in each actual finite module before arbitrary specialization. In particular, a finite common real root in either chronology would contradict a lifted exact identity; no claim is made about other locations of the dead stage.
+
+Run `python3 -B sdirk10-four-weighted-dirty-two-head-check.py --regular-dead-fourth` exits zero with empty stderr, stdout fed0bada9e382b26c898d957954ba86c8c7507348dfd419057518d9570a20f07. Default, lost-forward-AP and regular-forward-repeat all retain their exact exit/stdout/stderr triples ca10717d…, 86596a60…, 6f6271e7…. No five-Gauss runner change.

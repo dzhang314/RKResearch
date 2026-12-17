@@ -995,6 +995,88 @@ def three_distinct_three_early_mixed_star_clean_fourth():
     print("Dirty fifth 60/240; both clean 720/720, weighted line/basis/cross 180/180/720:",receipts)
 
 
+def three_distinct_three_early_both_initial_star():
+    star_fifth_identities()
+    place(5113,(79,1986,2557,3128,5035))
+    U=[q(-1),2,q(-half)]
+    m=mu(U)
+    m2=mu(m)
+    E=mu([q(-1),1])
+    receipts=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(g*inv(ga)) for g in nodes]
+        old=prod_nonzero([q(ev(P,s)) for P in (m,m2) for s in gs],10)
+        clean4,clean5,leads,early,simple,live=[],[],[],[],[],[]
+        for g0 in gs:
+            if g0==1:
+                continue
+            pairs=((g0,q((3*g0-1)*half)),(q((2*g0+1)*inv(3)),g0))
+            for v,w in pairs:
+                mv=q(ev(m,v))
+                clean4.append(mv)
+                clean5.append(q(2*ev(E,w)+(v-5)*ev(m,w)))
+                A=[q(2*(v-1)),q(half*(v-5))]
+                for s in gs:
+                    R0,R1=q(ev(m,s)),q(ev(mu([0]+U),s))
+                    R=q(R1-v*R0)
+                    Gam=q(ev(m2,s))
+                    L=[q(2*(w-1)*R),q(A[1]*R-(ev(E,s)+A[1]*R0)*(w-v))]
+                    a1=q(ev(U,w)*L[1]+R*(w-1))
+                    Z=q(half*R-(v-5)*(w-v)*Gam*inv(4))
+                    # The dirty fifth polynomial has the exact old kappa factor.
+                    F=sub(scale(L,q(mv*Z)),scale(A,q(R*a1*inv(3))))
+                    assert len(F)==2 and F[1]
+                    leads.append(F[1])
+                    k=q(-F[0]*inv(F[1]))
+                    T=[q(-k-2),q(k+6),q(-5),1]
+                    alpha=q(ev(A,k))
+                    assert q(k*(k-1)*(w-v)*alpha*mv*ev(T,v)*ev(T,w))
+                    eta=q(2*inv(3*k))
+                    d=q(ev(mu(T),s)+alpha*R0)
+                    ell=[q(alpha*R+v*d),q(-d)]
+                    p3=sub(scale(T,-R),mul(ell,U))
+                    M1=mu(p3)
+                    M2=mu(M1)
+                    assert q(ev(M1,s))==0
+                    early.append(q(k*(k-1)*ev(ell,1)*ev(ell,g0)*ev(ell,w)))
+                    assert early[-1]
+                    gv=q(mv*inv(eta*alpha))
+                    gw=q(-ev(p3,w)*inv(ev(ell,w)))
+                    # The full four true E4 nulls, symmetric in the two early outside labels.
+                    bank=[]
+                    for g,C in (([1],0),([0,1],0),([0,0,1],0),([],1)):
+                        _,pold=divrem(scale(add(mul(U,g),scale(mul(U,U),C)),-1),T)
+                        pv=q((-gv*ev(g,v)-C*gv*gv-ev(pold,v))*inv(ev(T,v)))
+                        pw=q((-gw*ev(g,w)-C*gw*gw-ev(pold,w))*inv(ev(T,w)))
+                        b=q((pw-pv)*inv(w-v))
+                        profile=add(pold,mul(T,[q(pv-v*b),b]))
+                        bank.append((g,C,profile,mu(profile)))
+                    chain=mu(mul([-s,1],p3))
+                    Us,Ss=q(ev(chain,s)),q(ev(M2,s))
+                    Ps=[q(ev(F,s)) for _,_,F,_ in bank]
+                    Rs=[q(ev(Q,s)) for _,_,_,Q in bank]
+                    observations=[]
+                    for a in gs:
+                        if a in (1,g0):
+                            continue
+                        d=q(ev(ell,a))
+                        assert d
+                        qa=q(-ev(p3,a)*inv(d))
+                        observations.append([q(ev(F,a)+qa*ev(g,a)+C*qa*qa) for g,C,F,_ in bank])
+                    for t in gs:
+                        if t==s:
+                            continue
+                        simple.append(q(Ss*ev(chain,t)-Us*ev(M2,t)))
+                        Rt=[q(ev(Q,t)) for _,_,_,Q in bank]
+                        live.extend(det([Ps,A0,Rs,Rt]) for A0 in observations)
+        receipts.append((old,)+tuple(prod_nonzero(F,k) for F,k in
+                        ((clean4,8),(clean5,8),(leads,40),(early,40),(simple,160),(live,480))))
+    print("Width15 three early distinct outsiders, nonzero-kappa both-initial STAR: p5113")
+    print("Clean fourth/fifth 32/32, affine kappa 160, simple 640, full-null live 1920:",receipts)
+
+
 def zero_kappa_star_rank_three():
     place(211,(55,82,106,130,157))
     assert pow(2,(p-1)//2,p)==p-1
@@ -4403,6 +4485,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-nonzero-kappa-both-initial-star" in argv[1:]:
+    three_distinct_three_early_both_initial_star()
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-clean-fourth-mixed-star" in argv[1:]:
     three_distinct_three_early_mixed_star_clean_fourth()
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-regular-mixed-star" in argv[1:]:

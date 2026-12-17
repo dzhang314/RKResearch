@@ -225,3 +225,238 @@ def repeated_forward_fourth():
 
 if __import__("sys").argv[1:] == ["--regular-forward-repeat"]:
     repeated_forward_fourth()
+
+
+def _dead_fourth_clean_residue(p):
+    inv=lambda a:pow(a%p,-1,p)
+    den=lambda j,k:j*inv(k)%p
+    def R(A):
+        A=[a%p for a in A]
+        while A and not A[-1]: A.pop()
+        return A
+    def ap(A,B):
+        n=max(len(A),len(B))
+        return R([(A+[0]*(n-len(A)))[i]+(B+[0]*(n-len(B)))[i] for i in range(n)])
+    ng=lambda A:R([-a for a in A])
+    sc=lambda A,c:R([a*c for a in A])
+    def pm(A,B):
+        if not A or not B:return []
+        C=[0]*(len(A)+len(B)-1)
+        for i,a in enumerate(A):
+            for j,b in enumerate(B): C[i+j]=(C[i+j]+a*b)%p
+        return R(C)
+    def div(A,B):
+        A=R(A)
+        h=inv(B[-1])
+        q=[0]*max(0,len(A)-len(B)+1)
+        while len(A)>=len(B):
+            i=len(A)-len(B)
+            q[i]=A[-1]*h%p
+            A=ap(A,[0]*i+sc(B,-q[i]))
+        return R(q),A
+    def det(columns):
+        A=[list(v) for v in zip(*columns)]
+        n=len(A)
+        assert len(columns)==n and all(len(v)==n for v in columns)
+        d=1
+        for j in range(n):
+            i=next((i for i in range(j,n) if A[i][j]),None)
+            if i is None: return 0
+            if i!=j: A[j],A[i]=A[i],A[j]; d=-d
+            d=d*A[j][j]%p
+            X=inv(A[j][j]); A[j]=[v*X%p for v in A[j]]
+            for i in range(j+1,n):
+                X=A[i][j]
+                if X: A[i]=[(b-X*a)%p for a,b in zip(A[j],A[i])]
+        return d%p
+    mu=lambda A:ap([0]+[den(a,i+1) for i,a in enumerate(A)],ng(A))
+    def ev(A,x):
+        ans=0
+        for a in reversed(A): ans=(a+x*ans)%p
+        return ans
+    roots=[u for u in range(p) if (u**3-3*u*u+1)%p==0]
+    assert roots==[11,13,17]
+    records=[]
+    for u in roots:
+        z=(1+2*u)%p;y=(1+u)%p;lam=(z+1)%p
+        k=(1+2*u-u*u)%p
+        U=ap([inv(2)],sc(pm([-1,1],[-z,1]),den(u-2,2*u)))
+        H1=[1-inv(k),inv(k)]
+        B=ap(H1,ap([-1-U[1]],sc(ap([0,1],H1),den(-2*U[2],3))))
+        m=mu(U); H=mu(m); A=mu([0]+U)
+        T=pm(pm([-1,1],[-y,1]),[-z,1])
+        eta,e=div(ap(m,ng(pm(B,U))),T)
+        assert len(eta)==1 and not e and len(H)==5
+        eta=eta[0]
+        Q=[]
+        for x in (1,y,z):
+            L=[1];d=ev(U,x)
+            for i in (1,y,z):
+                if i!=x: L=pm(L,[-i,1]);d=d*(x-i)%p
+            Q=ap(Q,sc(L,den(ev(H,x),d)))
+        Z,e=div(ap(pm(B,H),ng(pm(m,Q))),T)
+        assert not e and len(Z)<=3
+        pad=lambda A:A+[0]*(4-len(A))
+        sr=lambda A:div(A,H)[1]
+        sm=lambda A,B:sr(pm(A,B))
+        def si(A):
+            X,Y=H,sr(A); v,w=[],[1]
+            while Y:
+                Q0,R0=div(X,Y); X,Y=Y,R0;v,w=w,ap(v,ng(sm(Q0,w)))
+            if len(X)!=1: raise ArithmeticError(("unit",A,X))
+            return sc(v,inv(X[0]))
+        def se(P,X):
+            f=[]
+            for a in reversed(P): f=ap(sm(f,X),[a])
+            return f
+        s=[0,1]
+        V=sm(A,si(m))  # first true reverse clean s selects reverse fourth V
+        W=ap([lam],ng(V))
+        d=sm(se(m,V),si(se(B,V)))
+        f=ap(d,ng(se(U,W)))
+        n=ap(sm(se(B,W),d),ng(se(m,W)))
+        W0=ap(se(H,W),ng(sm(d,se(Q,W))))
+        fD=sm(d,f)
+        def polynomial_ring_mul(F,G,ab=ap,mb=sm):
+            if not F or not G:return []
+            D=[[]]*(len(F)+len(G)-1)
+            for i,a in enumerate(F):
+                for j,b in enumerate(G):
+                    D[i+j]=ab(D[i+j],mb(a,b))
+            return D
+        def polynomial_ring_add(F,G):
+            N=max(len(F),len(G)); F=F+[[]]*(N-len(F)); G=G+[[]]*(N-len(G))
+            return [ap(a,b) for a,b in zip(F,G)]
+        Bv=[[a] for a in B]; mv=[[a] for a in m]; Zv=[[a] for a in Z]
+        # C(v) = m(v)(-f+(W-v-2)n)+d f B(v)
+        L0=ap(ng(f),sm(ap(W,[-2]),n))
+        C=polynomial_ring_add(polynomial_ring_mul(mv,[L0,ng(n)]),
+                              [sc(fD,b) for b in B])
+        # P(v)= (R(W)-d Q(W))*eta*m(v)-d f B(v) Z(v)
+        P=polynomial_ring_add([sc(W0,eta*a) for a in m],
+            [ng(sm(fD,t)) for t in polynomial_ring_mul(Bv,Zv)])
+        e5=[]
+        for F,k0 in ((C,3),(P,4)):
+            for j in range(k0):
+                for i in range(4):
+                    out=[[]]*j+[sr([0]*i+a) for a in F]
+                    assert len(out)<=7
+                    out+=[[]]*(7-len(out))
+                    e5.append([c for Z0 in out for c in pad(Z0)])
+        a5=det(e5)
+        def trim2(A):
+            A=[sr(x) for x in A]
+            while A and not A[-1]: A.pop()
+            return A
+        def dr(A):
+            A=trim2(A); lc=inv(H[-1])
+            while len(A)>4:
+                j=len(A)-5
+                A=trim2(polynomial_ring_add(A,[[]]*j+[sc(A[-1],-a*lc) for a in H]))
+            return A
+        da=lambda A,B:trim2(polynomial_ring_add(A,B))
+        dm=lambda A,B:dr(polynomial_ring_mul(A,B))
+        ds=lambda A,s0:trim2([sc(a,s0) for a in A])
+        def de(P,X):
+            f=[]
+            for a in reversed(P): f=da(dm(f,X),[a])
+            return f
+        vb=[[a] for a in V] # same quartic cotower: forward dead v from first forward clean b
+        Rb=da([[-1],[1]],ds(vb,-1))  # b-v-1
+        A6=da(ds(de(C,vb),eta),dm(dm(Rb,Rb),de(P,vb)))
+        E6=[]
+        for j in range(4):
+            for i in range(4):
+                col=dm([[]]*j+[[0]*i+[1]],A6)
+                E6.append([c for Z0 in col+[[]]*(4-len(col)) for c in pad(Z0)])
+        a6=det(E6)
+        assert a5 and a6
+        records.append((u,eta,H[-1],a5,a6))
+
+    return records
+
+
+def regular_dead_fourth():
+    """Regular fresh first four, exactly one dead, literal fourth dead."""
+    from sympy import resultant
+    X=Symbol("X")
+    def mu(A):
+        f=Poly(A,X)
+        return expand(sum(f.nth(i)*X**(i+1)/Rational(i+1)
+                          for i in range(f.degree()+1))-A)
+    def model(kind,d):
+        h=-2+d+4*d*d-d**3 if kind=="A" else 1
+        t=3*d-2 if kind=="A" else 0
+        return expand(h*(-2+4*X-X*X)+2*t*(X-1)*(X-1-d))
+    def strip(F,guards):
+        for g in guards:
+            if expand(g).has(v): continue
+            h=p(g)
+            assert not h.is_zero
+            while F.degree()>0:
+                d=gcd(F,h)
+                if d.degree()==0: break
+                F=F.exquo(d)
+        return F.monic()
+    cubic=p(u**3-3*u*u+1)
+    counts=[]
+    for af,ar in product("AS",repeat=2):
+        C=[0]*4
+        hf,f,df,_=head(af,u)
+        for pi in permutations(range(4),3):
+            x=[1,1+u,1+2*u if af=="A" else 3-u,v]
+            a,b,c=(x[i] for i in pi)
+            r=expand(c-2*b+a if ar=="A" else b+c-2*a+2)
+            if r.coeff(v):
+                x[3]=-r.subs(v,0)/r.coeff(v)
+                a,b,c=(x[i] for i in pi)
+                r=0
+            d=a-b
+            hr,g,dr,rev=head(ar,d)
+            gr=dict(zip(pi,g))
+            known=[i for i in pi if i!=3]
+            i=known[0]
+            j,=set(range(4)).difference(pi)
+            V=a+1-x[j]
+            guards=[a+1,*df,*dr,*f,*g,*(x[k]-x[l] for k,l in combinations(range(4),2))]
+            rows=[r,*[f[i]*gr[k]-f[k]*gr[i] for k in known[1:]]]
+            if j!=3:
+                B,m=rev(V)
+                guards.extend((B,m))
+                rows.append(B*gr[i]*f[j]-2*hr*m*f[i])
+            if any(expand(g0)==0 for g0 in guards):
+                C[0]+=1
+                continue
+            F=p(0)
+            for row in rows: F=gcd(F,p(row))
+            assert not F.is_zero
+            F=strip(F,guards)
+            if F.degree()==0:
+                C[1]+=1
+                continue
+            assert F==cubic and af=="A"
+            if ar=="S":
+                assert pi in ((2,1,3),(2,3,1))
+                U=model(ar,d) # common known multiplier 2*h
+                P=mu(mu(U)); Q=mu((X-V)*U)
+                assert not Q.has(v) and Poly(P,X).degree()==Poly(Q,X).degree()==4
+                assert gcd(F,p(resultant(P,Q,X))).degree()==0
+                C[2]+=1
+            else:
+                assert pi==(2,1,0) and expand(d-u)==0 and expand(a-1-2*u)==0
+                assert expand(gr[1]-f[1])==0
+                # Under the old cubic the two known end reads coincide.
+                assert p(gr[0]-f[0]).rem(cubic).is_zero
+                C[3]+=1
+        counts.append(C)
+    assert counts==[[6,17,0,1],[0,22,2,0],[0,24,0,0],[0,24,0,0]]
+    # Verify the symmetric, divided old model used in the residue frames.
+    num=u*model("A",u)-(-2+u+4*u*u-u**3)*(u+(u-2)*(X-1)*(X-1-2*u))
+    assert all(p(a).rem(cubic).is_zero for a in Poly(num,X).all_coeffs())
+    receipts=_dead_fourth_clean_residue(19)
+    print("Regular fresh, dead physical fourth, reverse orders (guard, head, first-clean, mirror):",counts)
+    print("Mirror mod 19 (old root, eta, quartic lead, dirty-fifth Sylvester, clean-fifth norm):",receipts)
+
+
+if __import__("sys").argv[1:] == ["--regular-dead-fourth"]:
+    regular_dead_fourth()

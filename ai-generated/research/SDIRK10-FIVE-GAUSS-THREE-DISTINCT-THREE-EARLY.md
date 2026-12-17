@@ -606,3 +606,69 @@ It is the very same four-minor cross as in the one-visible high case, with the t
 In the shared verifier, the assertion-enabled --three-distinct-outsiders-three-early-nonzero-kappa-clean-fourth-mixed-star exits zero, empty stderr, stdout SHA f25af03e4edde32fb3bf68432a8ab93689537c9a27298563378c724f4dc0c3dc. All 55 prior stdout/stderr/exit triples are unchanged. The common four-minor worker supplies the high cross without a second implementation.
 
 At the common split prime 2203 the five Gaussian roles are simple and the actual cubic \(m\) has three checked distinct roots, with its full monic product retained. The distinct-root quadratic over this cubic is therefore exactly the two complementary residues at each possible fourth, while in the fixed phase the value is the actual affine formula. Testing all three or all six components as appropriate proves the residue multiplication units of the characteristic-zero monic algebras; no real fourth label is reduced. There are 60 dirty-fifth first and 240 shifted checks, 720/720 both-clean first/twice checks, and 180/180/720 head, full basis, and different-label cross checks. The identities and degree/monic factors are paid independently of their finite evaluation. The full mixed STAR footprint is now closed, but the different all-early STAR frame and all-early AP are not addressed.
+
+## Three distinct early outsiders: the both-initial STAR frame
+
+**Result.** A real strict width-fifteen SDIRK of ordinary rooted order at least ten with five nonzero Gaussian pools and three physical outsiders on distinct labels, all among the first five, cannot have STAR with \(\kappa\ne0\) and both rows 2,3 outside. The fifth and fourth defect-zero subcases and both possible late positions are covered. Together with the audited mixed STAR case and the zero-\(\kappa\) result, this excludes the entire all-early three-distinct STAR chart. The nonzero-\(\kappa\) AP chart remains, and no unrestricted stage-count bound is asserted.
+
+Use the genuine singleton ingress, with \(L=A/\gamma,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ \mu=J-I\), and \(K=qM\). Stage one is Gaussian, \(\gamma\) noncentral by the actual centered reverse ingress, all exterior \(q,K\) individually vanish, \(qG=KG=0\), and four actual active terminal Gaussian labels force nine clean Gaussian sites by their pair minimum plus the fifth nonzero pool. There are twelve physical Gaussian stages. The first three clocks \(1,y,z\) are distinct, with \(y+z=4,\ yz=\kappa+2\), first-three true defects \(1/2,\kappa/2,\kappa/2\), all nonzero. Set
+\[
+ U=2X-1-X^2/2,\quad m=\mu U,\quad T=(X-1)(X^2-4X+\kappa+2),\quad
+ B=[4(X-1)+\kappa(X-5)]/(3\kappa),\quad \eta=2/(3\kappa),
+ \quad f_0=g-U(X)\mathbf1 .
+\]
+Then \(m-BU=\eta T\), and the genuine \(Nf_0=B(X)g-m(X)\mathbf1\) is zero through fourth. Of \(v=x_4,w=x_5\), exactly one is Gaussian. Write \(a=g_5,\ \Lambda=B(w)a-m(w)=(Nf_0)_5\). The genuine local STAR phase is \((3v-2w-1)\Lambda=0\); it applies in the regular fourth case by the old fifth identity, and in the clean fourth case by the same genuine proportional \(F_4\) line proved in the mixed chart. In particular it does not require either \(v\) or \(w\) to be a specified outside value.
+
+### Zero fourth, zero fifth, and zero tap
+
+If fourth is Gaussian, \(m(v)\ne0\) by the shared Gaussian guards. If fourth is exterior and \(g_4=0\), then \(m(v)=0\) and \(w\) is Gaussian. A nonzero \(\Lambda\) forces \(v=(2w+1)/3\), impossible for \(w=1\) and otherwise excluded by the finite \(m((2w+1)/3)\) units. For \(\Lambda=0\), the true clean-fourth gate gives \(g^2=gU\): as in the mixed chart the full literal \(V=(1,x,x^2,g)\) follows from \(U(v)\ne0\) at \(m(v)=0\), and yields the injection of \(F_4=ME_2\) on that prefix. Thus \(a\) is either zero or \(U(w)\). The zero read is impossible at \(m(w)\ne0\); with \(a=U(w)\), \(T(w)=0\) by the fourth/fifth identity, whence \(w=1\). The actual fifth strict tap into fourth is zero since \(\Lambda=0\) and \((f_0)_4=-U(v)\ne0\). The true \(N1,Nx,Nx^2\) targets at \(w=1,a=1/2\) are zero (the actual \(h=(1+(x-1)/\kappa)g\) and cubic defect are the same as row one). The three distinct earlier clocks \(1,y,z\) determine that padded strict row, so it duplicates row one. This is impossible by the width floor. Hence \(g_4\ne0\).
+
+A Gaussian fourth repeat at \(1\) also duplicates row one by its true \(B(1)g_4=m(1)\), with \(B(1)\ne0\), and the same actual three predecessor targets. Otherwise fourth is fresh, \(B(v),m(v),T(v)\ne0\), \(g_4-U(v)=\eta T(v)/B(v)\ne0\); the literal first-four \(V\) is invertible and \(F_4=GE_2\). If \(\Lambda=0\), then \(a=0\) would give \(m(w)=f_{\mathrm d0}(w)=0\), where \(f_{\mathrm d0}=m+(\kappa/2)\mu(X-1)\); their previous exact remainder excludes this independently of which clock is Gaussian. If \(a\ne0\) and \(w=1\), the same zero fourth tap yields the actual padded duplicate of row one. Otherwise both late clocks are distinct from all earlier ones, and all first five are dirty. The true \(Nf_0\) is then their nonzero \(E_3\) null with scalar model \(-m\). The same actual rank-five signed transfer as in the mixed regular proof makes it zero on **all** dirty sites: a sixth independent dirty read would make \(GE_3=F_5\) and the actual \(E_5\) the invariant four-pair-equality space. At the first subsequent clean Gaussian \(s\), its true strict \(N\)-read vanishes, so \(\mu m(s)=0\) since \(F_4=GE_2\), impossible by the old Gaussian units.
+
+It remains \(\Lambda\ne0\), so \(w=(3v-1)/2\) and \(v,w\ne1\). Both are now explicitly fixed by whichever is the known Gaussian role. With \(a=0\) the genuine regular fifth equation is \(f_{\mathrm d0}(w)-c_v m(w)=0\), \(c_v=v-B(v)/(2\eta)=1-\kappa(v-5)/4\). Its exact simplified form is
+\[
+                 \frac{\kappa}{4}\,[2\mu(X-1)(w)+(v-5)m(w)]=0 .
+\]
+The inner expression is nonzero in both of the finite actual Gaussian/derived-exterior orientations. Thus \(a\ne0\) and all first five are dirty, with all five literal numerical labels distinct and rank-five actual \(E_3\) by the paid first-four \(V\). They include exactly two dirty Gaussians, so at most one additional Gaussian dirty site remains. No outsiders remain after the first five.
+
+### The exact affine kappa anchor
+
+Use the same signed rank-five transfer: the actual first-five \(E_3\) null is zero on all dirty sites and its scalar model \(p\) has \(\mu p(s)=0\) at the first subsequent clean Gaussian \(s\). Define \(R_0=\mu U(s), R_1=\mu(XU)(s), R=R_1-vR_0,\ \Gamma=\mu m(s)\ne0,\ H=\mu T(s)\), and \(\alpha=B(v)/\eta\). The true null of the mixed regular proof is
+\[
+     F=-RT(X)\mathbf1+\ell(X)f_0,\quad p=-RT-\ell U,\qquad
+     \ell(X)=\alpha R-(H+\alpha R_0)(X-v).
+\]
+Exactly as there, \(\Gamma\ne0\) pays a nonzero direction in the actual first-four/null-and-first-primitive system, \(\ell(w)\ne0\) by the physical fifth null and distinctness, and \(a=-p(w)/\ell(w)\). The genuine fifth equation after the previously proved simplification \(C_f=f_2-B,\ f_{\mathrm d0}+UC_f=\eta T\), where \(f_2=\kappa/2\), is
+\[
+      m(v)\,[R f_2+(c_v-1)(w-v)\Gamma]\,\ell(w)
+        -B(v) f_2 R[U(w)\ell(w)+R\,T(w)]=0 .
+\]
+No actual division by \(R\) or \(B(w)\) is used. Here \(v,w,s\) are literal fixed algebraic roles and \(\kappa\) is the only unknown. Set
+\[
+ A(\kappa)=2(v-1)+\frac{\kappa}{2}(v-5)=\alpha,\quad
+ \ell(w)=L_0+\kappa L_1,\quad Z=\frac{R}{2}-\frac{(v-5)(w-v)\Gamma}{4}.
+\]
+At formal \(\kappa=0\), \(T_0=-2(X-1)U\), \(\mu T_0(s)=-2(R_1-R_0)\), and \(L_0=2(w-1)R\). Thus the fifth numerator \(U(w)\ell(w)+R T(w)\) has the **exact** factor \(\kappa\), with quotient \(a_1=U(w)L_1+R(w-1)\). Using \(B(v)f_2=\alpha/3\), the actual \(\kappa\ne0\) equation becomes
+\[
+             m(v) Z (L_0+\kappa L_1)-A(\kappa) R a_1/3=0 .
+\]
+It has degree at most one and all its leaders are paid nonzero at the common split place. This determines the actual \(\kappa\) over the finite Gaussian-role algebra. It is not a scan in either initial outsider or the terminal parameter.
+
+### Same simple gate; a full genuine grade-four live gate
+
+Let \(t\) be the first later clean Gaussian different from \(s\). If there is no intervening dirty site with actual \(NF\ne0\), use the ordinary two actual zero strict outputs \(N^2F,\ N((X-sI)F)\) at \(s,t\), since \(F=0\) on all dirty sites and scalar \(NF=\mu p(s)=0\) on previous clean \(s\)-copies. Their grade-five errors on the clean restriction are dependent (\(\dim GE_3=5\)). The same simple determinant gives the contradiction in all finite roles.
+
+Otherwise the sole possible later dirty Gaussian \(a_*\) is an actual live interposed row with \(NF\ne0\), and \(s\) is physical sixth. At either early Gaussian label \(1\) or the Gaussian of \(v,w\), the exact \(\ell\)-guard is nonzero, so \(F=0\) would reproduce the old actual defect on that label. Then \(NF-\mu p\in GE_2\) and \(NF\) itself have the same read as on the old literal first-five copy, impossible. Thus \(a_*\) is one of the other three Gaussian labels; \(\ell(a_*)\ne0\) (if zero then \(RT(a_*)=0\), \(R=0\), and the paid \(\Gamma\ne0\) would give \(a_*=v\)). Its actual read is \(g_*=-p(a_*)/\ell(a_*)\).
+
+For this footprint one **cannot** simply reuse the smaller mixed-frame choice of four live inputs: it can be degenerate when \(s=w\) is the numerical Gaussian of fifth. Instead use the true full grade-four null bank. For each mark \(g,\ Xg,\ X^2g,\ g^2\), write it as \(gA_2(X)+c g^2\), and add its uniquely prescribed pure quartic \(P_4(X)\) to make the genuine input vanish on the literal first five. There is a convenient entirely symmetric description of this fit: begin with the remainder of \(-U A_2-c U^2\) modulo the true cubic \(T\) of the first three; add \(T\) times the affine fit to the two needed remaining corrections divided by \(T(v),T(w)\) at the **literal** fourth/fifth. Those two true \(g\) values are \(m(v)/B(v)\) and \(-p(w)/\ell(w)\), and \(T(v),T(w),w-v\ne0\). Thus no arithmetic selector for \(y,z\) or reduction of a hypothetical root is used. These are genuine stage-grade-four inputs since \(g^2\) and \(g\mathcal P_2\) are actual rooted profiles. Their scalar models are the four interpolated \(P_4\)'s.
+
+Write \(\mathbf p\) for their model row and \(\mathbf R=\mu\mathbf p\). At \(s\) and every earlier copy of that clean label before \(t\), the four inputs are at their pure row \(\mathbf p(s)\), since \(F_4=GE_2\). At actual live dirty \(a_*\), they have the actual row \(\mathbf u(a_*)\) evaluated using \(g_*\) just paid. These are the only two possible vectors that strict \(N\) can tap at \(t\) after the first five. Since \(s\) is physical sixth, the strict \(N\)-read there is zero on all four inputs, giving the actual grade-five clean error row \(-\mathbf R(s)\). The clean \(F_5\) image has dimension at most one, so if this row is nonzero the error row at \(t\) is proportional to it. If it is zero the determinant below is already zero. Consequently the determinant with rows
+\[
+                        \mathbf p(s),\quad \mathbf u(a_*),\quad
+                        \mathbf R(s),\quad \mathbf R(t)
+\]
+must vanish. This is the real two-donor strict-prefix cut; no putative late tap or reflected rooted product enters. All full determinants are nonzero on the finite normalized role algebra, including \(s=w\).
+
+### Exact shared replay
+
+In the shared verifier, the assertion-enabled mode --three-distinct-outsiders-three-early-nonzero-kappa-both-initial-star has exact exit zero, empty stderr, stdout SHA f49e36fc09fe51fa4d0b36c8481b8ec13356ad5c8621689c436b324dd8e88a74. All 56 older exit/stdout/stderr triples are identical. The split 5113 test retains all five simple Gaussian roots, both late roles, and all Gaussian choices for \(s,t,a_*\). Counts are 32/32 clean-fourth/fifth scalar guards, 160 actual affine \(\kappa\)-leaders and old-label guards, 640 simple and 1920 true full-null live determinants. All nonzero denominators and exact scope above precede specialization, including the proven \(\kappa\)-factor; only the fixed Gaussian-role coefficients and their affine solution are evaluated. This settles the all-early STAR case when combined with the mixed results, not the nonzero-\(\kappa\) AP cases or a general width claim.

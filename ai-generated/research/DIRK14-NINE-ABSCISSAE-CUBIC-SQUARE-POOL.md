@@ -118,3 +118,64 @@ For \(8\le j\le11\), the scalar span is the entire nine-dimensional clock-consta
 * For the zero-square-pool bank, \(d\mathcal P_{j-3}\) is the full span of the six local active axes. Its intersection with the scalar space is exactly the \(\tau\)-indicator (only that active fibre has no cube-zero mate). The scalar-plus-cubic bank has rank fourteen. A nonzero \(fq(C)\) cannot lie there: it would have equal values on both members of every equal-cube pair, forcing \(q\) zero at all six active labels; its degree \(j-6\le5\). The new rank is \(14+(j-5)=j+9\).
 
 The paid opposite pure spaces at grades \(13-j=5,4,3,2\) have ranks \(3,2,1,0\) in both word orientations, so the corresponding actual numerical upper bounds are \(17,18,19,20\). These upper bounds apply also to the **original rooted** flag, since the ordinary forward profiles pair with the genuine opposite word pures. Thus every indicated numerical space equals \(\mathcal W_j\); from grade eleven onward all are full. This proves numerical equality of the original rooted and normalized reflected word flags through grade thirteen without identifying high formal model kernels.
+
+
+## A nine-clock cubic-square leak needs eight zero diagonals
+
+**Written result.** A real ordinary order-fourteen DIRK tableau of width twenty and exactly nine numerical abscissae whose true original cubic \(d=\Delta X^2\) has a nonzero weighted square pool at a clock has **at least eight zero primitive diagonals**. In fact neither of its anchored fifth commutator-kernel pivot sets can be a singleton, at any zero count. This strengthens the exact-six cubic-mark consequence in this specific carrier; it does not exclude nine abscissae or width twenty. The new argument is written, with only ten rational sign tests displayed below.
+
+Use the square-leak census and common low flags above. Every weight is nonzero. Each of the nine numerical clocks has two nonliteral physical reads with unequal nonzero values of \(d\). The only other sites are the literal endpoints, with \(d=0\). On the active pair at \(x\), the two values solve
+\[
+d_i^2-\Sigma(x)d_i+\Pi(x)=0,\qquad
+\deg\Sigma\le3,\quad \Pi=\eta D,\quad \eta\ne0,\quad D=L_7'/56,\quad D(0)=D(1)=1 .
+\]
+The fourth and fifth pure spaces are \(d\mathcal P_1,d\mathcal P_2\), and the sixth is \(d\mathcal P_3+\mathbb R d^2\). The normalized reflected spaces through six and their scalar models agree in the forward variable \(X\): the numeric spaces are the common low flags, and the models are unique by the paid low moment Gram. The normalized reflected cubic is proportional to \(d\). The [native nine-clock reflection application](../lean/RKCert/ReviewedNative/DIRKAutomaticFifthRank14.lean) pays ordinary reflected order in this carrier. Thus the proof can be reflected; the reflected square of its own cubic has the same nonzero pool up to clock reversal and a nonzero constant square. The products used below are genuine in the selected forward orientation.
+
+### A singleton fifth is impossible, independently of the number of zeros
+
+Use the true interior Schur pivot sets \(T^\pm\), the grade-filtered anchored sets \(P_j^\pm\), and the square/contact/visibility rules of the [preceding pivot proof](DIRK14-NO-PROPER-FIVE-FIVE-CONTACT.md). If \(P_5^+=\{a\}\), its grade-three pivot is \(a\) and the fifth image fills \(F_7^+\). Every true left interior pivot is then visible at grade six. The grade-three square contact excludes \(a\in T^-\). In particular the earliest interior zero diagonal \(r_1\), always in \(T^-\), satisfies \(r_1<a\). Choose a grade-three right column \(u\) starting at \(a\), and a genuine normalized left sixth \(w\) ending at \(r_1\). Both models are nonzero: for \(u\) use the actual leading-clock read of \(Ld\); for \(w\) use the [localized disjoint pure test](DIRK14-TEN-CLOCK-BB.md#2-three-facts-about-matched-pivots). The preceding disjoint \((3,6)\) scalar bank now gives, after rescaling, the models \(X^m\), \(1\le m\le3\), and \(H(X)=(1-X)Q_m(X)/Q_m(0)\), with \(Q_m\) the degree-five Jacobi polynomial for \(X^m(1-X)\). In particular \(H(0)=1\), \(H(1)=0\).
+
+Write \(u=X^m(C)\mathbf1+\gamma d\) and \(w=H(C)\mathbf1+d\,q(C)+\alpha d^2\), where \(\deg q\le3\). On nonliteral sites put \(R=H-\alpha\Pi,\ S=q+\alpha\Sigma\), so \(w_i=R(x)+S(x)d_i\). If \(\gamma=0\), disjoint support gives \(R=S=0\) on the eight nonzero clocks, hence identically. The only resulting column is \(\alpha\eta(e_1+e_{20})\), impossible for the anchored nonzero \(w\). With \(\gamma\ne0\), reduce the pointwise product \(uw=0\) on each pair by its quadratic relation. Two distinct values of \(d_i\) separate the constant and linear terms. The linear coefficient has degree at most six and vanishes on nine labels, so \(R=-S(\Sigma+X^m/\gamma)\) identically. The constant coefficient then gives \(SM=0\) on the nine labels, with
+\[
+M=(X^m/\gamma)^2+\Sigma X^m/\gamma+\Pi .
+\]
+Here \(M(0)=\eta\ne0\); also \(S\) is nonzero, since \(R=S=0\) is the impossible endpoint-only column. The bounds \(\deg S\le3,\deg M\le6\) must be exact, their roots are simple, and their root sets partition the nine labels.
+
+At each of the six roots \(t\) of \(M\), exactly one of the two active values is \(d_i=-t^m/\gamma\), the other being \(\Sigma(t)+t^m/\gamma\). Thus exactly the active row where \(u=0\) has \(w\ne0\). At the three roots of \(S\), neither active site has \(u=0\). The **entire nonliteral zero support of \(u\)** therefore consists of the six measured rows of \(w\), at distinct nonzero clocks \(\mathcal D\). All are at or before \(r_1<a\), and every interior row before \(a\) has \(u=0\). Consequently \(r_1=7\) and \(a=8\) in physical order, with no intervening or extra rows in the cut. Also \(S(0)=0\) gives \(\alpha\eta=1\), so \(R=H-D\); \(R(1)=-1\) gives \(S(1)\ne0\), hence \(1\in\mathcal D\).
+
+Let \(y=c_{r_1}\) and \(K=X\prod_{t\in\mathcal D\setminus\{y\}}(X-t)\). This degree-six input vanishes on the entire strict physical cut and the actual diagonal at \(r_1\) is zero. Thus \(\Delta K=-JK(C)\mathbf1\) through \(r_1\), with \(J\) the anchored primitive. The true \(7+6\) pairing with \(w\) is zero. Meanwhile the five actual marks \(d C^i\), \(0\le i\le4\), pair to zero with \(w\) at grades \(3+i+6\le13\). All six products \(b_i w_i d_i\) are nonzero and form the degree-four cofactor on \(\mathcal D\). At those sites \(d_i=-t^m/\gamma\). The literal origin term has \(JK(0)=0\). It follows that
+\[
+0=\sum_{t\in\mathcal D}\frac{JK(t)}{t^m P_{\mathcal D}'(t)} .
+\]
+For \(m=2\) the quotient \(JK/X^2\) is a quintic with leading coefficient \(1/7\), so the sum is \(1/7\). For \(m=3\) it is a polynomial of degree at most four plus \(P_{\mathcal D\setminus\{y\}}(0)/(2X)\), giving \(1/(2y)\) by the partial fraction formula for \(1/P_{\mathcal D}\). For \(m=1\) the sum is \((7y-\sum\mathcal D)/42\).
+
+For \(m=1\), the root \(1\) and \(R=-S(\Sigma+X/\gamma)\) give
+\[
+M/\eta=D-X\,P_{\mathcal R}(X)/P_{\mathcal R}(1),
+\]
+where \(P_{\mathcal R}\) is the monic cubic proportional to \(R/S\). Its roots are three of the five nonzero roots of \(R\), since \(S(0)=0\). The correction has degree four; the top two coefficients of \(M/\eta\) are those of \(D\), so \(\sum\mathcal D=3\) and \(y=3/7\). To check the remaining condition without a resultant, Rodrigues gives
+\[
+R=-X(297X^5-825X^4+855X^3-405X^2+85X-6).
+\]
+At the successive pairs of numerators \((139,140),(343,344),(574,575),(785,786),(934,935)\), divided by 1000, the quintic signs are \((-,+),(+,-),(-,+),(+,-),(-,+)\). These isolate its five roots \(v_1<\cdots<v_5\). Set \(y=3/7\); \(D(y)=-4499/117649\), of magnitude strictly between \(1/30\) and \(1/10\). For \(P_{\mathcal R}\), only triples \(123,124,125,345\) give a negative \(yP_{\mathcal R}(y)/P_{\mathcal R}(1)\), because two of the five \(v_i\) are below \(y\). The isolations give
+\[
+  \frac13<\left|\frac{y-v_1}{1-v_1}\right|<\frac{17}{50},\quad
+  \frac18<\left|\frac{y-v_2}{1-v_2}\right|<\frac2{15},\quad
+  \frac13<\left|\frac{y-v_3}{1-v_3}\right|<\frac7{20},\quad
+  \frac32<\left|\frac{y-v_4}{1-v_4}\right|<\frac{17}{10},\quad
+  \left|\frac{y-v_5}{1-v_5}\right|>7.
+\]
+The first two triples have magnitude below \(1/30\); the other two have magnitude above \(1/10\). So \(M(y)\ne0\), the final contradiction. Reflection excludes a left singleton as well.
+
+### Five interior zero diagonals then cannot suffice
+
+First, every \(P_4^+\) position precedes every \(P_5^-\) position, and every \(P_5^+\) position precedes every \(P_4^-\) position. The cubic mark excludes a match. For a disjoint grade-four/fifth pair, if the fourth is nonpure, the old scalar disjoint and localized pure tests rule it out whether or not the fifth is pure. If the fourth is pure, its \(d\)-affine form can vanish on at most two nonliteral sites on its pickup side, because only one root clock can be omitted. A disjoint opposite fifth would be supported on at most those two sites and the literal endpoint. But \(P(C)+dQ(C)\), with \(\deg P\le5,\deg Q\le2\), cannot be nonzero with that support: all but at most two of the nine active pairs have both entries zero, forcing both polynomials to vanish.
+
+Suppose there are five interior zero diagonals \(r_1<\cdots<r_5\). Denote the complements of \(T^\pm\) in this set by \(O^\pm\), of common size \(r=\operatorname{rank}K_{\rm Schur}\). The sorted omissions satisfy \(O_i^+<O_i^-\): \(O^+\) greedily selects independent Schur columns from the right and \(O^-\) independent rows from the left. Their square minor is invertible, and a nonzero term in its determinant matches each strictly earlier column to a later row. Hence \(T^+\) has at most as many members as \(T^-\) in every chronological prefix, and at least as many in each suffix.
+
+Write \(\ell_\pm=|P_5^\pm|\), and take grade-three pivots \(a,b\) so that \(P_5^+<b,\ a<P_5^-\). In particular \(r_1\notin P_5^-\), \(r_5\notin P_5^+\). By the cubic marker, the two fifth sets are disjoint, and grade six cannot match opposite grade four. The same visibility argument loses at most \(\ell_\mp-1\) true pivots at grade six, so \(|T^\mp\cap P_4^\pm|\le\ell_\pm-1\). If a fourth set is singleton, its image fills the sixth, making its grade-three pivot forbidden in the opposite true set by the \((3,7)\) contact. Thus for either \(\ell_\pm=2\), its fifth set contains an opposite omission: for a singleton fourth use the grade-three pivot, and for a two-element fourth use the grade-six count.
+
+* For sizes \((2,3)\), orient with size two on the right. The five positions are partitioned, so the right set contains \(r_1\); the left true set has at least four positions (including \(r_1\)), but omits a member of the right fifth. Thus \(r=1\). The unique omitted left pivot is the second member of the right fifth. With singleton right fourth it equals \(a\) and must precede the three left fifths, forcing \(r_2\). With two right fourth pivots the entire right fifth precedes the left fifth, again making the omitted left pivot \(r_2\). The omitted right pivot would have to be \(r_1\), which is in the right fifth.
+* For sizes \((2,2)\), both opposite omissions are required. At rank one the omitted right \(e\) is in the left fifth and the omitted left \(f\) in the right fifth, with \(e<f\). The strict fourth/fifth order implies neither is in its corresponding fourth (\(e\notin P_4^-\), \(f\notin P_4^+\)). Then the right fourth is a singleton, forcing the missing left \(f\) to be that right grade-three pivot, a contradiction. At rank two, \(T^+=P_5^+\cup\{r_5\}\), \(T^-=P_5^-\cup\{r_1\}\); higher rank is impossible by these inclusions. Compare the true prefix counts through the last right fourth pivot: no left fifth occurs there, so the right fourth is singleton. Mirror using suffix counts for the left. Then \(a\in O^-\), \(b\in O^+\). The ordered omissions require one omitted right before \(a\) and one omitted left after \(b\). Such positions belong to neither fifth set, so both would be the unique spare position, contrary to \(a<b\).
+
+The previous cubic mark excludes six or fewer zero diagonals in this carrier. Five interior zeros, or seven total, have now been excluded as well. The argument does not exclude six or more interior zeros.

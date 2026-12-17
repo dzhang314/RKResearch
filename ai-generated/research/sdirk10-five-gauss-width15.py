@@ -1103,7 +1103,54 @@ def zero_kappa_star_binary_two_dirty():
     print("Width15 binary zero-kappa STAR, two dirty with unequal h: p211")
     print("60/30/60 true first-clean probes:",products)
 
-if "--zero-kappa-star-binary-two-dirty" in argv[1:]:
+
+def ap_both_late_clean_fourth_dirty_fifth():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        _,U,m,gs,_,_,_,_,_,_,_,_,_,_,_,_=late_model(ga)
+        # Actual scalar model of (X-v)(g-U), with v taken modulo the full cubic m.
+        p3=[[q(-U[j-1]) if j else 0,(U+[0])[j]] for j in range(4)]
+        first=[norm(probe_at(p3,t,0),m) for t in gs]
+        second=[norm(shifted_probe(p3,s,t),m) for s in gs for t in gs if s!=t]
+        receipt.append((prod_nonzero(first,5),prod_nonzero(second,20)))
+    assert len(receipt)==4
+    print("Width15 both-late AP, clean fourth/dirty fifth: 20/80 cubic probes at p10079")
+    print("Exact first and shifted products by Gaussian diagonal:",receipt)
+
+
+def zero_kappa_star_binary_equal_h():
+    place(211,(55,82,106,130,157))
+    T=[-2,6,-5,1]
+    cuts=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        for b in gs:
+            if b==1:
+                continue
+            tb,jb=q(ev(T,b)),q(ev(mu(T),b))
+            assert tb and jb
+            p1=mul(T,[-b,1])
+            p2=sub(scale(T,q((b-1)**2)),scale([1,-2,1],tb))
+            m1,m2=mu(p1),mu(p2)
+            for t in gs:
+                if t in (1,b):
+                    continue
+                def read(m):
+                    return q(ev(m,t)),q(5*(t-1)*ev(m,b)-12*(b-t)*jb*ev(m,1))
+                a,c=read(m1)
+                d,e=read(m2)
+                cuts.append(q(a*e-d*c))
+    print("Width15 binary zero-kappa STAR, the equal-h two-dirty gate: p211")
+    print("60 paid first/second Gaussian reads:",prod_nonzero(cuts,60))
+
+if "--zero-kappa-star-binary-equal-h" in argv[1:]:
+    zero_kappa_star_binary_equal_h()
+elif "--ap-both-late-clean-fourth-dirty-fifth" in argv[1:]:
+    ap_both_late_clean_fourth_dirty_fifth()
+elif "--zero-kappa-star-binary-two-dirty" in argv[1:]:
     zero_kappa_star_binary_two_dirty()
 elif "--ap-both-late-clean-fifth" in argv[1:]:
     ap_both_late_clean_fifth()

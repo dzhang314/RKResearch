@@ -406,3 +406,27 @@ If \(r_1=6,r_2=7\), the earlier first-cut theorem forces \(\gamma=0\). Normalize
                    A_{76}=\frac{\alpha x(d_7-d_6)}{K(x)}\ne0 .
 \]
 This follows by subtracting the zero read at row 6 from \(JK+d q_1\) at row 7 and using the first actual nonzero \(u_1\)-entry at 6 and the zero current diagonal. Both assertions reflect in the paid normalized opposite direction.
+
+## The middle interior pivots straddle the tenth stage
+
+**Result.** In the same real width-twenty nine-clock square-leak case with exactly eight zero diagonals and Schur rank zero, \(r_3\le10<r_4\). This is a necessary condition, not an exclusion of the rank-zero case. No arithmetic certificate is needed.
+
+The obstruction is that a forward fifth starting at stage 11 or later leaves too little freedom for the genuine sixths with the same zero prefix. The two active rows at each abscissa count separately, even when their abscissae coincide.
+
+Suppose \(r_3\ge11\), and take the actual \(u\in E_5\cap\ker L\) starting at \(r_3\) from the six-pivot flag. Its reads are \(G(C)\mathbf1+d\,p(C)\), with \(\deg G\le5,\deg p\le2\). The strict prefix of \(u\) contains at least nine active rows. Any actual \(z\in E_6\) vanishing on that prefix has reduced active reads \(R+dS\), of degrees at most \(6,3\), using \(d^2=\Sigma d-\Pi\). At each prefix clock \(GS-pR=0\). If both active rows at a clock belong to the prefix, then \(G,p,R,S\) all vanish there by the unequal reads, so the root has multiplicity at least two. Thus the determinant, of degree at most eight, is identically zero.
+
+Divide \((G,p)\) by its polynomial gcd to get a relatively prime pair. It is nonzero, since the fifth is determined by its active reads. Every \((R,S)\) is a polynomial multiple of this pair. On the strict prefix each clock at which the pair fails to vanish at some actual row forces one linear factor of the multiplier, and these factors suffice. Multiply the relatively prime pair by their product to obtain \((G_*,p_*)\). All reduced pairs of prefix-zero sixths are polynomial multiples of \((G_*,p_*)\). Put
+\[
+ t=\max\{\deg G_*,\,3+\deg p_*\},
+\]
+omitting a zero component from the maximum. Since the original fifth is such a multiple, \(t\le5\).
+
+If \(t\le4\), the polynomial \(G_*^2+\Sigma G_*p_*+\Pi p_*^2\) has degree at most eight. It vanishes on the prefix abscissae, with a double root when both active rows occur there, by the same two-read argument. It is identically zero, so \(p_*\ne0\) and \(h=-G_*/p_*\) is a polynomial: a rational root of the monic equation \(h^2-\Sigma h+\Pi=0\) lies in \(\mathbb R[X]\). Its complementary factor is \(\Sigma-h\). Their product is \(\Pi=\eta D_6\) of degree six and their sum has degree at most three, so both have degree three. In particular \(h\) has three distinct roots in \((0,1)\).
+
+Now \(G=-hp\). The actual \(Au\) also vanishes on the prefix and belongs to \(E_6\), and its active scalar part after reduction is \(R=JG-\alpha\Pi\) for some \(\alpha\in\mathbb R\). The proportionality forces \(R=-hS\), so \(h\) divides \(JG\). The anchored \(JG\) vanishes at zero and at the three proper roots of \(h\). Rolle's theorem gives a zero of \(G=-hp\) in each of the three open intervening intervals, with no zero of \(h\) there. This contradicts \(\deg p\le2\): \(p\ne0\) in this case.
+
+Hence \(t=5\), and the reduced pair for any such sixth is an affine multiple of the reduced pair for \(u\). The full vector is the same affine multiple of \(u\): both sides vanish at the initial literal row, and the terminal axis alone is not in \(E_6\). For the latter fact, any \(E_6\) column supported only at the literal endpoints has zero reduced pair by the nine distinct abscissae and two unequal reads. Its model is then a multiple of \(\Pi\), whose initial value is nonzero unless the multiple is zero.
+
+In particular \(Au=(\alpha+\beta C)u\). Its scalar model is \(JG=(\alpha+\beta X)G\). Here \(G(0)=0\) and \(G\ne0\); a pure \(d\,p(C)\) clearing nine active rows would have at least five distinct roots of \(p\). Comparison of the lowest power and then all coefficients forces \(G=kX^n\) and \(Au=Cu/(n+1)\). The actual diagonal at \(r_3\) is zero, so \(c_{r_3}=0\). The vector \(Cu\) is nonzero by its scalar model but vanishes through \(r_3\). The genuine sixth starting at \(r_4\) is in \(\operatorname{span}(u,Cu)\) by the same prefix argument. Its read at \(r_3\) is zero, so it is a nonzero multiple of \(Cu\).
+
+Finally \(Lu=0\) and the formula for \(Au\) give \(A(Cu)=C^2u/(n+2)\). At the first nonzero coordinate of \(Cu\), now \(r_4\), lower triangularity forces \(A_{r_4r_4}=c_{r_4}/(n+2)\ne0\), contrary to the pivot being a zero diagonal. Reflection gives \(r_4\ge11\).

@@ -737,3 +737,87 @@ For either choice of \(\xi\), make the exact strict row variation
  b_{18}\eta_t=\frac{b_{15}(u-a)}{t-u}.
 \]
 It satisfies \(b\Delta=\beta\Delta=0\). The variation \(A+\varepsilon\Delta\) preserves the clocks and all actual elementary columns through \(E_6\) by \(\Delta E_5=0\) and the rooted recursion. It preserves \(bA,\beta A,h\) and the earlier \(V,S,K,VD,H,SD\) fits: their defining left rows \(V,S,VY\) and earlier advances stop through14. The real \(Dv_0\) read is unchanged since \(v_0\) is supported on literal15 and \(Av_0\) strictly after it, outside the columns of \(\Delta\). With the first choice of row this can vary both checkpoint taps independently; with the second it fixes those taps and varies only the free preceding direction. The coefficient of this latter variation in \(Df_{15}\) is \(F[\eta+(c-r)G]\ne0\), with \((G,-F)\) normalization. This is a row-variation witness, **not** an order-12 tableau: it separates the earlier fits and rank from the newly paid grade-seven/eight conditions.
+
+## Quiet eight, different mixed 11/12: stage-ten tap ratio and the quiet unit
+
+**Exact scope.** Keep the real strict aligned order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three chart with wholly raw fifth, true terminal spill, original quiet living15/active raw16, \(n=8,s=3\), and actual distinct mixed 13/14 (active living \(g\), active raw \(x=q_*\), either order). Use the proved different-clock mixed 11/12 swap and its remaining canonical **quiet living11 at \(c\), active raw12 at \(r\ne c\)**, with physical10 clock \(s\notin\{c,r\}\) and both actual taps nonzero. This excludes the slice **physical10 is an \(h\)-quiet raw at reflected zero** (numerical forward unit). The tap comparison and the primitive identity below hold more generally as stated; ordinary quiet nonunit, active raw10, living10, and the separate equal both-raw chart are not excluded. No use of the withdrawn one-mask proof.
+
+### The two real taps and one square moment
+
+Write \(a=Y_{15}=Y_{16}\), \(S=VA,\ K=SA,\ H=VYD\), \(D=AY-YA-A^2\), \(\beta=b_{\mathrm{out}}Y\). The actual \(A_{12,11}=A_{14,13}=0\) and \(SD=0\) are paid by the swap reduction. The true \(K\) stops through10; \(KA\) through9. At 10, the actual \(K=SA\) and \(SD=0\) give
+\[
+ S_{11}A_{11,10}=K_{10}\frac{r-s}{r-c},\qquad
+ S_{12}A_{12,10}=K_{10}\frac{s-c}{r-c}.
+\]
+In particular \(K_{10}\ne0\). For the four actual later taps \(i=c,r,g,x\), let \(\omega_i=V_i A_{i,10}\). Their moments in \(s-i\) of degrees zero and one are \(S_{10},K_{10}\) by \(VD=0\). The degree-two moment is \(-H_{10}\): \(VYA=SY-K\) gives \((VYA^2)_{10}=(SYA-KA)_{10}=sK_{10}\) by the real \(SD\)-read and the strict \(KA\)-cut. Testing \(q(Y)=(Y-g)(Y-x)\) now yields
+\[
+ H_{10}=q(s)S_{10}-\mathcal B(s)K_{10},\qquad
+ \mathcal B(Y)=q'(Y)+q(c)\frac{V_{11}}{S_{11}}\frac{r-Y}{r-c}
+                         +q(r)\frac{V_{12}}{S_{12}}\frac{Y-c}{r-c}.
+\]
+No adjacent tap of this four-input test is suppressed. If actual10 is quiet raw, then \(\beta_{10}=h_{10}=0\) and \(K_{10}=s_*\sigma_{10}\ne0\), so \(s\) is the sole quiet-raw quotient clock \(e\). Consequently the genuine calibrated interpolant
+\[
+ H=\lambda(Y-a)\big[K-\beta M+\kappa_R h(Y-x)\mathcal N(Y)/30\big]
+\]
+gives the **actual** constraint \(\mathcal B(e)+\lambda(e-a)=0\).
+
+### Genuine affine ratio and a quiet-raw primitive
+
+For the true nonzero \(f\in E_5\) clearing through10, \(f_{11}\ne0,\ Df=0\), and \(Af,A^2f\) clear through12,14. The common numerator \(\rho\) of its six \(hf\)-pools at \(r,x,a,g,u,t\) is nonzero: otherwise only \(c,a,T\) could remain, and the two true \(Kf=KYf=0\) reads, with \(K-\beta M\) annihilating \(f,Yf\) in \(E_6\), kill both nonzero ordinary \(M\)-weights. In particular \(f_r\ne0\). On the \(h\)-active reads the genuine \(f,Af\) polynomials (degrees at most five and six) share the five earlier raw roots and give one affine \(\Lambda\) with \(\Lambda(r)=0\).
+
+For \(i=g,x\), the true \(Df_i=0\) reads
+\[
+ (i-c)(Af)_i=(r-c)A_{i,12}f_r .
+\]
+The true \(S_j,VD_j=0\) for \(j=11,12\), with the two adjacent zeros, give \(A_{g,j}=(Y_j-x)S_j/[(g-x)V_g]\) and \(A_{x,j}=(g-Y_j)S_j/[(g-x)V_x]\). In particular \(c\ne x\): otherwise \(A_{g,11}=0\) but \((r-g)A_{g,12}f_r\ne0\) in \(Df_g=0\). With \(J_2(Y)=(Y-u)(Y-t)\), the six actual cardinals give
+\[
+ \Lambda(g)=\frac{(r-c)(r-x)g(g-a)}{4(2-m)(g-c)J_2(r)},\qquad
+ \Lambda(x)=\frac{(r-c)(x-r)J_2(x)}{4(m-1)(x-c)J_2(r)},\qquad m=x/a .
+\]
+Here \(V_g/h_g=-4(2-m)\kappa_R J_2(g)/g\), \(V_x/h_x=(x-a)\theta\), \(\theta/\kappa_R=4(m-1)\), and \(S_{12} f_r=\kappa_R\rho/[(r-g)J_2(r)]\). Equating their slopes from the zero at \(r\), using \(J_2(am)=-a^2m(m-1)^2/(2-m)\), gives in normalized \(C=c/a,G=g/a,R=r/a,E=e/a\)
+\[
+ (R-m)(C-m)G(G-1)=m(m-1)(G-C)(G-R),\qquad
+ R=\frac{Gm(C-1)}{CG+Cm-C-Gm}.
+\]
+The linear coefficient before cancelling \(G-m\) cannot vanish: writing the equation as \(A_1(R-m)=B_1(G-R)\), both \(A_1,B_1\) are nonzero and \(G\ne m\).
+
+Suppose now physical10 is quiet raw. There is a true \(\psi\in E_5\) clearing through9 with \(\psi_{10}\ne0\), since the kernel through10 is a line and \(\dim E_5=11\). Its \(h\)-active polynomial vanishes at the same five earlier active raws as \(f\) (all are now through9). Subtract a multiple of \(f\) to clear all \(h\)-active reads, keeping the literal \(\psi_{10}\). The remaining support is \(10,c,a,T\). The two actual \(K,KY\)-reads, using the \(\beta M\) compensation on \(\psi,Y\psi\in E_6\), give
+\[
+ \frac{\beta_a M(a)\psi_a}{\beta_c M(c)\psi_c}
+       =-\frac{c-e}{a-e}.
+\]
+Both numerator and denominator are nonzero: \(K\psi=K_{10}\psi_{10}\ne0\) and \(e\) misses the quiet anchors \(a,c\). Independently, \(KA\psi=0\) by strict support, with \(A\psi\in E_6\). The true weighted primitive \(\mathcal I M(Y)=Y^{-1}\int_0^Y tM(t)\,dt\) therefore gives \(\beta\mathcal I M\,\psi=0\). Since \(\mathcal I M(a)/M(a)=a/2\), this is exactly
+\[
+ \frac{C(2C^2-6C+5)}{6C^2-15C+10}=\frac{C-E}{1-E}.
+\]
+Also the actual anchor trace \((Y-e)\sigma-hN\) has the common preterminal barycentric scale, while the six nonendpoint \(\beta\tau\)-reads have their genuine barycentric scale. Evaluating at the quiet \(a,c\), where \(K=0\), cancels their hull derivatives and gives
+\[
+ \frac{(c-e)M(c)}{D_5(c)}=\frac{(a-e)M(a)}{D_5(a)}.
+\]
+Here \(D_5(a)D_5(c)\ne0\) is the proved eight-anchor marker, not a proper-grid assumption. Combining the two scalar identities gives
+\[
+ D_5(aC)=C^3(2C^2-6C+5)D_5(a).
+\]
+
+### The small quiet-unit contradiction
+
+If \(e=0\), the true primitive comparison and \(C\ne0,1\) force \(C=5/4\), whence \(512D_5(5a/4)-625D_5(a)=0\). Normalize \(J(Z)=Z^2-(3Z-m)/[2(2-m)]\), \(P(Z)=(Z-G)J(Z)\), \(\ell(Z)=Z(Z-1)^2/4\), \(\bar M(Z)=Z^2(6Z^2-15Z+10)/120\), \(q_0(Z)=(Z-G)(Z-m)\), and \(n(Z)=-6Z^2+9Z-1+[P(1)-P(Z)]/[(1-Z)P(1)]\). The genuine \(H_{11}=q(c)S_{11},\ H_{12}=q(r)S_{12}\) yield
+\[
+ \lambda=-q_0(C)\ell(C)/[(C-1)\bar M(C)],\qquad
+ n(R)q_0(C)+30(C-1)\bar M(C)q_0(R)/\ell(C)=0 .
+\]
+The normalized column10 condition is \(B_0(E)+\lambda(E-1)=0\), with
+\[
+ B_0(E)=2E-G-m+
+ \frac{q_0(C)(C-1)(C-1/2)(R-E)/\ell(C)+4(m-1)(R-G)(E-C)}{R-C}.
+\]
+At \(C=5/4,E=0\), put in the proved rational \(R\). Removing only actual units \(G,m,G-C,m-C,G-1,m-1\) and the already nonzero denominators of \(R,R-C\), the two numerators are quadratics in \(G\). Their exact padded resultant is
+\[
+ -100m^2(m-1)^2(4m-5)(17m-20)(517m^2+30m-775).
+\]
+The first three factors in \(m\) are forbidden. The rational case \(m=20/17\) and both residues of the unit-leading quadratic can be tested at 73; the latter reduces to \(6(m-16)(m-52)\). The old exact ordinary Cramer \(a\)-curve \(\mathcal A(a,m)=0\) has unit \(a\)-leaders \(20,20,63\) at \(m=57,16,52\), respectively, so the actual \(a\) is integral at any extended place and must reduce to a common zero with \(512D_5(5a/4)-625D_5(a)\). The three exact gcds are 1. This does not reduce any unknown output or tableau coefficient and does not infer exclusion merely from a missing rational residue.
+
+Run [the exact checker](erk12-quiet-eight-anchor-mixed-distinct-stage-ten-quiet-unit-replay.py) with `python -B` and sole argument [the shared affine-norm checker](erk12-quiet-eight-anchor-raw11-equal-living12-affine-norm-closure-replay.py). It uses only the ordinary Cramer setup, not either heavy replay mode. Independent replay reproduced:
+\[
+\texttt{quiet eight distinct mixed10 quiet unit 73 [57, 16, 52] [20, 20, 63] [0, 0, 0]}.
+\]

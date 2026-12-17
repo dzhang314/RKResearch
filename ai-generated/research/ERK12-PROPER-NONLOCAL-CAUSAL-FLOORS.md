@@ -7232,3 +7232,56 @@ python -B ai-generated/research/erk12-one-core-two-nonzero-pools-first-thirteen-
 ```
 
 Source SHA-256 `aa71ca1d8bd6976227cfc15097d1bac832ae6caec825986dc48caaaa9156c520`. Exact exit0 stdout 2209 bytes SHA-256 `4a8a33c81d817649809a58dd9e18372335df60df4299a2a0486f432e541c7400`, unchanged 2127-byte d3 prefix `c7b81cb16d000a484ee5190bcf994ed4be49f78d971f5321b802b58791e04384`. The only new line is `first13 common actual raw10 usual 283 [(30, 102, 1), (30, 145, 2), (120, 161, 4)]`.
+
+## Three doubles and one proper overlap: a forced marker root and one split-sixth exclusion
+
+**Scope.** Real aligned width-19 ordinary ERK12, proper nonlocal/no-local-\(L_6\) one-core full raw sixth spread, wholly raw \(F_5\), active raw15/living16, \(U=F_2=\mathbb R d_0,\ v=Ad_0,\ \sigma=h\odot v\). Both numerical pool measures are nonzero, there are exactly three exterior raw doubles, and exactly one of the **doubled** labels overlaps the preterminal Lobatto labels, at a proper clock \(j\). The contrast below is structural. The concrete exclusion assumes first proper living at actual13, the usual distinct-raw11/12 cut \(S_{12}\ne0\), and \(j=a=Y_{15}=Y_{16}\). It rules out physical3 and7 occupying the two proper checkpoint labels in either order, with physical6 repeating at 11 or12. No claim about a different split, zero overlaps, a numerical-origin overlap, or an earlier first proper.
+
+### A genuine fifth, not a projected contrast
+
+In reflected \(Y=1-C\), let \(P_R\) be the hull of the eight exterior raw labels, \(F_\circ\) the monic six-preterminal hull, \(P_o=\gcd(P_R,F_\circ)\), \(P_m=F_\circ/P_o\). On the actual numerical raw pools write the \(\sigma\)- and \(h w\)-numerators over \(P_R'\) as \(G,B_0\). The seven genuine \(\sigma\) moments make \(G\) a nonzero constant. The five \(h w\) moments make \(\deg B_0\le2\). In particular
+\[
+                  B=G w-B_0(Y)v+\xi d_0
+\]
+is a **true \(F_5\)** column, corrected at literal2; it is nonzero by the actual \(F_5=\mathbb R d_0+vP_2+\mathbb Rw\) basis. On each raw singleton the two pooled numerators are its own actual reads (\(v,w\) vanish on any living mate), so \(B\) clears that raw. At each double the actual \(h B\)-pool vanishes by the same numerator cancellation. The true \(\sigma B=\sigma YB=0\), from \(B\in F_5,YB\in F_6\), imply that \(B\) meets **all three** doubled fibres. Otherwise at most two \(\sigma B\)-pools are supported, and the two moments kill each; at each double the two literal equations \(hB=0,hvB=0\) restricted to that fibre force both reads zero by the unequal-\(v\) contrast. No use of a mathematical mean as an individual raw value is made.
+
+Write the real sixth terminal marker \(\tau=F_\circ(Y)\mathbf1-F_\circ(0)T\) as \(\eta d_0+vR_\tau(Y)+wL_\tau(Y)\), where \(T=e_{19}\), \(\deg R_\tau\le3,\ \deg L_\tau\le1\). The actual pooled marker identity is \(L_h P_o=G R_\tau+B_0 L_\tau\), with \(L_h\) the \(h\)-numerator on the union hull. At \(j\) this identity and the two literal zero marker reads give \(L_\tau(j)B_i=0\) on both actual raws. Since \(B\) meets that pair, \(L_\tau(j)=0\). Also \(L_\tau\ne0\): at an off-grid double, two unequal \(v\)-reads of a marker \(vR_\tau\) would force \(R_\tau=0\) at that clock and then contradict the nonzero literal \(F_\circ\)-value. Thus \(L_\tau=\alpha(Y-j)\), \(\alpha\ne0\), and the unequal pair at \(j\) also pays \(R_\tau(j)=0\).
+
+Now \(\zeta=v(R_\tau/(Y-j))+\alpha w\) is an actual \(F_5\) head. At **every exterior raw off \(j\)**, it reads \(F_\circ(Y)/(Y-j)\). In forward coordinates \(X=C\), the genuine gauged head \(w^\sharp=-\zeta\) therefore reads the monic forward divided hull
+\[
+                        W(X)=\prod_{r\ne j}\big(X-(1-r)\big)
+\]
+at each such raw, with the product over the other five preterminal labels. This gauge retains a nonzero \(w\)-coefficient. Equivalently \(W(C)\mathbf1-w^\sharp\), after its literal2 correction and subtraction of its inert terminal read, is a localized fifth supported on the actual \(j\) fibre. Only the head is claimed in \(F_5\); the latter supported probe is in \(E_5+\mathbb RT\). At a proper \(j\) its living read is \(W(1-j)\ne0\); the actual \(KA\)-test, which stops through9 in the first13 cut, sees its nonzero ordinary read \(\beta_j\mathcal I M(j)W(1-j)\). In particular when \(j=a\) the earlier exterior \(a\)-raw is through9. This last observation does not assert any value of the early gauged head on that raw.
+
+### One off-grid split completed at 11 or 12
+
+Take \(j=a\). Let the real forward clocks \(q=C_{33},x=C_{66},y=C_{77}\) be as specified: \(q,y\) are \(1-c,1-d\) in either order, and raw6 shares the clock of one of real raw11/12. The genuine critical double at 4/5 has forward \(2q\). It is off the preterminal grid (the proper roots reduce to 3 over 5, but \(2q\) reduces to 1), so \(W(2q)\ne0\). In the usual first13 cut, use only V2's actual pair recovery and \(W_2(1)\) guard: raw11/12 are off the preterminal grid, and \(x=1-Z\) for a root \(Z\) of the fixed monic reflected pair \(W_2\). Thus all genuine exterior reads 3–7 are off \(a\), and their \(w^\sharp\)-values are **exactly** \(W(2q),W(q)=0,W(x),W(y)=0\) at the four relevant labels. A seventh-at-zero or a 6/7 repeat cannot occur in this specified placement. There is no assumption that the two actual late raws share a \(v\)-read.
+
+Apply the existing two strict early fifth probes: fourth scalar polynomials \(F(X)=X^2(X-2q)^2,\ P(X)=X(X-q)(X-2q)(X-x)\), with the already paid \(v\)-correction to \(F\) and literal2 clears, vanish through actual6, and their real advances vanish through actual7. For their primitives \(J_i=60J_{\rm fwd}(F,P)_i\), put \(L_i(z)=W(2q)J_i(z)-J_i(2q)W(z)\). The unequal \(v\)-values of the real 4/5 raws and the **common literal** \(w^\sharp=W(2q)\) force the \(v\)-quadratic's factor \(X-2q\) and pay the coefficient of \(w^\sharp\). At actual 3 and 6 the true \(v\)-reads have \(v(z)(z-2q)=(\gamma/4q)F(z)\) with \(\gamma=C_{22}\ne0\). Their two fits to the remaining affine give the two cleared values
+\[
+ T_i(y)=(x-y)F(x)L_i(q)+(y-q)q^4 L_i(x).
+\]
+The actual row7 fit eliminates its common \(v_7\) in \(L_1(y)T_2(y)-L_2(y)T_1(y)=0\). This is the existing early-five consumer with a genuinely earned \(W\), not its old zero-numerical-\(h\) gauge.
+
+The checker calls that same consumer with the four real head reads on the quadratic quotient of \(W_2\), using \(x=1-Z\). Its multiplication norm checks **both** choices of the late mate at once. In the old \(283\) split there are 30 proper roles and two explicit checkpoint orders, giving 60 units, product 26, no proper-complement fallback. The fixed \(W(2q)\) guard and all prior pair pivots are checked. No unknown clock coefficient, tableau entry, or residue choice of a particular late mate is reduced.
+
+The immutable sibling checker pins the existing distinct V2 source and reuses its full argv. Execute literally from the checkout root:
+
+```sh
+python -B ai-generated/research/erk12-one-core-two-nonzero-pools-d3-one-proper-overlap-split-sixth-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-thirteen-distinct-raw-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-twelve-complete-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-eleven-shared-probe-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-distinct-no-second-q-star-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-ten-repeated-checkpoint-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-final-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-omitted-origin-reduction-replay.py \
+ ai-generated/research/erk12-one-core-zero-h-nonzero-accessory-first-nine-proper-critical-replay.py \
+ ai-generated/research/erk12-zero-total-repeat-tail-replay.py \
+ ai-generated/research/erk12-zero-total-two-living-omissions.py \
+ ai-generated/research/erk12-zero-total-distinct-tail-replay.py \
+ ai-generated/research/erk12-zero-total-pooled-tail-replay.py
+```
+
+Source SHA-256 `4d6c683b277d958696210197236fc2cd94f65983d46b00692d4fc7e7ba817864`; exact exit0 stdout 2108 bytes SHA-256 `7e0051f62b58753e1d5b41a468efc03ba8588da419f9c5639fde992f2d7910cf` with the unchanged V2 2053-byte prefix `74f8129974cb8fd4fbb774a9cb4288dc8ea91313025dc5a87ac5f720e8a162ee`. The only new line is `one proper overlap a, d3 split sixth 283 [(60, 26, 0)]`.

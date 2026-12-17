@@ -1062,3 +1062,214 @@ The nonzero duplicate/early-zero and last-zero vetoes in the same tracked file (
 Apply the [all-distinct two-probe proof](#the-all-distinct-physical-nine-first-living-case-is-impossible) through genuine \(F_6\) detection. Its normalization, supported live moments, two actual fourth probes and full sixth detection likewise involve no read from a removed stage. In its notation \(v\) clears through8, \(u\) clears through7 with \(u_8\ne0\), and both true commutators \(Dv,Du\) vanish. If the real living stage is not 9, use the actual raw9, whose normalized clock is \(d\ne1\) by the full raw8/living fibre. The literal \(Du\)-read at raw9 is \((1-d)B_{9,8}u_8\), with no two-step donor because raw8 immediately precedes it. Hence that one actual tap is zero, and \(Bv,Bu\) both vanish at raw9. The very same two fifth-fit equations at this read give an impossible headless numerical zero or a proportional repeat of an old nonunit head. If the real living stage is 9, the original proof uses physical10 and its two literal taps, without alteration. This proves the output-support veto without assuming the new inner prefix is a physical projection.
 
 For physical10 the support veto yields \(b'_9\ne0\); the already earned \(\beta'_9=0\) then gives \(X_9=1\), as claimed. The normalized earlier repeats/zeros and all remaining physical-ten continuation cases stay open.
+
+## Nonzero-total U0: physical stage 11 cannot be dirty
+
+Use the [actual late cutoff](#nonzero-total-u0-the-actual-1214-cutoff-and-clean-pencil) and [degree-six cut](#nonzero-total-u0-one-true-degree-six-row-rules-out-two-physical-12-cases). Keep exactly real aligned strict width-19 ERK12, proper active mixed
+15/16, no local \(L_6\), full sixth spread, wholly raw fifth, zero
+invariant core, and nonzero numerical total \(h\). The remaining
+\((U_A)_{12}\ne0,\ x=Y_{12}\ne0,a\) split is assumed. We exclude
+dirty physical11, not either of its clean statuses.
+
+We use the original \(V,U_A=VA,K=U_AA,H=VYD\), the actual
+\(D=AY-YA-A^2\), and \(q_*\), the sole root of the true affine \(R_1\).
+There are exactly five proper reflected living clocks \(a,c,d,u,t\).
+The fixed late reads are 15/16 at \(a\) and living17/18 at \(u,t\).
+If 13/14 both live, call their clocks \(c,d\) in either order; then
+12 is clean raw. Otherwise one of 13/14 is the clean raw \(q_*\)
+and the other proper living \(c\), and the remaining earlier proper
+\(d\) is at 12 or earlier. If 12 is clean raw in this case and 11
+is dirty, \(d\) is through10. Always \(A_{14,13}=0\), and the two
+distinct clocks at 13/14 will be denoted \(p_{13},p_{14}\). The true
+\(K\) stops through11 and \(K A\) through10. On every dirty physical
+site \(U_A=V=0\), \(K=s_*\sigma\ne0\); all six dirties are through11.
+
+### 1. A real sixth input and its two earlier living advances
+
+Assume dirty11. The true adjacent \(U_AD=0\) at 11 is
+\((Y_{11}-x)K_{11}=0\), with
+\(K_{11}=(U_A)_{12}A_{12,11}\ne0\). Thus \(Y_{11}=x\). Use the true
+\(E_5\) bijection through11 to take a genuine \(v\in E_5\) clearing
+through10 with \(v_{11}=1\). Let \(p\) be its scalar fifth polynomial
+in reflected coordinates, and put
+\[
+ G(Y)=F_0(1-Y)/(a-Y),\qquad
+ B(Y)=-(1-Y)G'(Y)-5G(Y),\qquad
+ J(P)(y)=\int_0^{1-y}P(1-X)\,dX,\qquad \lambda_y=J(F_0(1-Y))(y).
+\]
+There are five clean coordinates through10 (the six dirties include
+11); their labels are distinct. Call their monic reflected hull
+\(H_5\), and set \(H_6=(Y-x)H_5\). The original fifth clean model
+before15 gives \(p=\kappa H_5-\eta G\): on those five coordinates
+the effective scalar is \(p+\eta G\), where \(\eta\) is the constant
+head coefficient divided by the original nonzero head scale.
+The real \(K A\) read on \(v\) is zero by support, so, with
+\[
+ I(P)=\int_0^1 y(\mathcal I M)(y)P(y)\,dy,\qquad
+ \mathcal I M(y)=y^3(2y^2-6ay+5a^2)/240,
+\]
+its paid cost-six scalar pairing gives
+\(\kappa I(H_5)=\eta I(G)\). This uses \(5+6=11\). By ordinary
+Lobatto quadrature \(I(G)=\beta_a(\mathcal I M)(a)G(a)\ne0\).
+If \(\kappa=0\), then \(\eta=0\) and \(v\in dP_3\) in the true
+forward fifth bank (here the vector \(d=Ac-c^{\odot2}/2\)
+is the forward defect, not the clock); its zeros at the five distinct earlier dirties
+would force \(v=0\). Thus \(\kappa\ne0\).
+
+The true \(\psi=(Y-x)v\in E_6\) clears through12 by **both real
+same-clock reads**. Actual \(A\psi\) clears through14, including
+the 14←13 step by the true zero tap. Its genuine scalar primitive
+is \(J((Y-x)p)\) modulo the one-dimensional **living trace of true
+\(F_7\)**, spanned by \(\lambda\). Hence the difference \(\Delta\)
+of \(J((Y-x)p)/\lambda\) at the two actual earlier proper lives
+\(c,d\) is zero. The inherited exact guards say
+\(\Delta JG\ne0\) and each \(\lambda\ne0\) on these roles
+(here \(\Delta JP\) denotes the difference of the normalized
+\(JP\)-reads).
+
+### 2. The exact scalar equation
+
+Both cases have
+\[
+ H_6=(b_0+b_1Y)G+k(Y-e)B,\qquad k\ne0,
+ \quad
+ (e,\mathcal R)=
+ \begin{cases}
+ (q_*,\{c,d,u,t\}), &13/14\text{ both living},\\
+ (d,\{c,u,t\}), &13/14\text{ contains }q_*\text{ raw}.
+ \end{cases}                                                     \tag{1}
+\]
+Here is the original \(h\)-pool proof of (1). Write
+\(\Pi_S(Y)=\prod_{r\in S}(Y-r)\). In the first case the full
+eleven-pool hull is \(H_6\Pi_{\{a,c,d,u,t\}}\). In the second
+case it is \(H_6(Y-q_*)\Pi_{\{a,c,u,t\}}\) since \(H_6\) already
+contains the real proper node \(d\), at 12 or earlier. Use the actual
+barycentric total-\(h\) row and the proper five-vector
+\(\beta_y\lambda_y\propto1/\Pi_{\{a,c,d,u,t\}}'(y)\). At each
+\(r\in\mathcal R\), the real \(U_A=0\) gives
+\(\beta_r/h_r=-4R_1(r)/[r(r-a)]\). Consequently, using
+\(\lambda_r=-132\, r(1-r)^2\Pi_{\{a,c,d,u,t\}}'(r)/42\),
+the two cases give respectively
+\[
+ \begin{split}
+ H_6(r)&\propto (1-r)^2(r-q_*)\Pi_{\mathcal R}'(r),\\
+ H_6(r)&\propto (1-r)^2(r-d)^2\Pi_{\mathcal R}'(r).
+ \end{split}
+\]
+Each proportionality is shared and nonzero across its own roles.
+Divide respectively by \(Y-1\), or by \((Y-1)(Y-d)\).
+Interpolation at \(\mathcal R\) now leaves a multiple of
+\(\Pi_{\mathcal R}\) with an affine coefficient. Substituting
+\(G=132(1-Y)\Pi_{\{c,d,u,t\}}\) and its derivative gives (1).
+This does not divide by an \(h\)-pool at a dirty clock.
+
+At each of the four proper clocks other than \(a\), \(G=0\).
+Integration by parts gives \(\Delta J(YG)=a\Delta JG\),
+\(\Delta JB=-6\Delta JG\), and
+\(\Delta J(YB)=(1-7a)\Delta JG\); explicitly
+\(J((Y-a)G)=-\lambda\),
+\(JB=XG-6JG\), and \(J(YB)=XYG+JG-7J(YG)\) evaluated at
+\(X=1-Y\). Thus \(\Delta JH_6=b_\alpha\Delta JG\) with
+\(b_\alpha=b_0+b_1a+k(1-7a+6e)\).
+The actual \(\psi\)-read of §1 yields
+\[
+                 (a-x) I(H_5)=b_\alpha I(G).                    \tag{2}
+\]
+At \(a\), \(B(a)/G(a)=1/a-6\): the shifted Legendre equation for
+\(D_5=P_6'/42\) gives the forward logarithmic derivative of \(G\)
+at \(1-a\) equal to \(1/a\). Hence
+\(H_6(a)-b_\alpha G(a)=k(a^2-e)G(a)/a\).
+
+For \(x\) an off-grid raw, (2) evaluated on the genuine Lobatto
+quadrature is exactly
+\[
+    (a-x)\sum_{r\in\mathcal R}
+      W_r\,\frac{(r-e)B(r)}{r-x}
+       +W_a(a^2-e)G(a)/a=0,\qquad W_y=\beta_y(\mathcal I M)(y).
+                                                                    \tag{3}
+\]
+The \(d\)-term in the second case is zero when \(x\ne d\); the
+origin hull factor and terminal \(Y=0\) remove both endpoint terms.
+Multiply (3) by \(\Pi_{\mathcal R}(x)\) to get the polynomial
+of degree at most four or three, respectively. For \(x=d\) an
+actual living 12, the second case instead retains its real term:
+\[
+ a(a-d)W_d\,\frac{H_5(d)}{k}
+  =-a(a-d)\sum_{r=c,u,t}W_r B(r)-W_a(a^2-d)G(a).                      \tag{4}
+\]
+Here \(W_d\ne0\) over the reals since \(d>0\), \(\beta_d\ne0\),
+and \(2d^2-6ad+5a^2>0\).
+
+### 3. The independent literal dirty-11 tap comparison
+
+Write \(P_x=(x-p_{13})(x-p_{14})\). The true \(VD=0\) at 11,
+\(A_{14,13}=0\), and \(U_{A,11}=0\) give the exact original
+weighted \(H=VYD\) read
+\[
+ \frac{H_{11}}{K_{11}}=
+     p_{13}+p_{14}-2x-P_x\,\frac{V_{12}}{(U_A)_{12}}.                \tag{5}
+\]
+In detail, the two direct \(V\)-taps at 13/14 contribute
+\(P_x(-V_{12} A_{12,11})+(p_{13}+p_{14}-x)K_{11}\).
+The two-step term through 12 is
+\(- (VYA)_{12}A_{12,11}=-xK_{11}\) by true \(VD=0\) and \(K_{12}=0\).
+Thus neither later tap nor the same-clock 12←11 tap was erased.
+
+The actual \(Z=\theta H\) of the degree-six cut, with
+\(\theta=x(x-a)/(6P_x)\), reads
+\[
+  3(2x-a)P_x+x(x-a)
+       \left[p_{13}+p_{14}-2x-P_x\,\frac{V_{12}}{(U_A)_{12}}\right]=0. \tag{6}
+\]
+Indeed \(K A\) and \(U_A\) both have zero read at dirty11. If 12 is
+raw, \(V_{12}/(U_A)_{12}=\gamma/(x-q_*)\), where
+\(\gamma=(1-a/(2t))/[Y]R_1=4-2a q_*/(ut)\).
+The last equality follows by comparing the constant and leading
+coefficients of
+\((Y-q_*)(Y-a/2)-\gamma Y(Y-a)/4\), whose two true roots are \(u,t\)
+from \((Y-q_*)V-\gamma U_A\) at those lives. In the both-living
+case multiply (6) by \(x-q_*\); in the single-\(q_*\) case cancel
+this factor in \(P_x\) first. Thus the polynomial degrees are four
+and three, respectively, with no division at an actual forbidden root.
+
+If 12 lives at \(x=d\), its ratio is **not** the raw formula.
+Use \(H_6=(Y-d)H_5\) in the same total-\(h\) hull. Relative to the
+three real \(U_A=0\) sites \(r=c,u,t\), with
+\(\lambda_r/B(r)=r(r-a)/42\), its true ratio is
+\[
+ b_d^*=\frac{\beta_d/h_d}{[Y]R_1}
+  =-\frac{2H_5(d)}{21k}\frac{d-q_*}{\lambda_d},
+ \qquad
+ \frac{V_{12}}{(U_A)_{12}}=
+ \frac{b_d^*(d-a/2)+\gamma}{b_d^*d(d-a)/4+d-q_*}.
+                                                                    \tag{7}
+\]
+Indeed \(\beta_d/h_d\) uses the derivative of the total hull at
+the included \(d\) root, hence \(H_5(d)(d-q_*)/\lambda_d\) up to
+a common scale; at \(r=c,u,t\) that scale times \(k\) is
+\(-4[Y]R_1/42\) by \(H_6(r)=k(r-d)B(r)\).
+The denominator in the actual last ratio is nonzero by the
+nonzero \(U_A\)-read. Substitute the numerator and denominator
+from (4) **without dividing** in (7), then clear them in (6).
+
+### 4. Bounded exact checks
+
+Run the companion against the pinned existing
+`ai-generated/research/erk12-zero-total-two-living-omissions.py`.
+It retains that script's receipt, simple five split roots at 113,
+and proper normalized ratios. All \(W_y\) are scaled together using
+\(\beta_y\lambda_y\propto1/\Pi_{\{a,c,d,u,t\}}'(y)\).
+For (3),(6) the two common-root tests, with symmetric roles counted
+once, give 30 quartic pairs and 60 cubic pairs. Leading products
+are respectively \([103,36]\) and \([1,53]\) and nonzero resultant
+products are 55 and 78. The \(q_*\)-denominator products are 69 and
+15. Thus both clock polynomials retain their degrees, so any
+hypothetical actual raw \(x\) is integral at a good extension place;
+the nonzero resultants exclude it. In the living case (4),(6),(7)
+give 60 nonzero cleared values, product 30. The clearing does not
+invert \((\mathcal I M)(d)\) in the residue field. All divisions in
+the actual living formula were paid in characteristic zero and all
+reduced arithmetic depends only on the fixed proper roles.
+No variable tableau reduction or numerical scan is involved.
+
+From this directory: `python -B erk12-nonzero-total-dirty-eleven.py erk12-zero-total-two-living-omissions.py`. The exact provider is pinned by the replay. This is not a full Lean proof.

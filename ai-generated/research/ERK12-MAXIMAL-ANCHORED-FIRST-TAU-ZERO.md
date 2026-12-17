@@ -413,3 +413,77 @@ It also retains \(\gcd(C_L,S_f)=1\). Both \(d,f\) are integral at the chosen pla
 So **both distinct orders at 9/10 are excluded** in this precise first-\(\tau\)-zero maximal anchored-nine literal-third chart. Together with the separate audited same-half and same-\(d\) exclusions this finishes that first-\(\tau\)-zero branch only. The first nonliteral living with nonzero \(\tau\), other flags and censuses, and the unrestricted width bound are not claimed.
 
 Exact replay: `node erk12-max-anchor-distinct-mixed-closure-replay.js` in this directory.
+
+## Maximal anchored nine, literal third: the first nonliteral living read is at least eight
+
+**Result and scope.** Use the exact real strict aligned width-19 order-12 proper nonlocal/full-fourth length-three chart, active mixed 15/16 inlet, nine anchored sites, and literal \(F_3=U\) at physical 2,3. As above, the eight exterior raw sites have distinct clocks and nonzero heads, the literal-origin and preterminal living clocks are distinct, and \(w=P(C)\) on exterior raws with \(\deg P\le3\). Also \(F_4=U+wP_1,\ F_5=U+wP_2\) are wholly raw and \(F_6=U+wP_3+\mathbb R\tau\). Suppose the first nonliteral living read has \(\tau\ne0\). We exclude only physical7 or earlier, leaving physical8 or 9 by the tracked cubic-head upper cutoff. No assumption that the sixth space is wholly raw; nothing is asserted for a different census or third flag.
+
+At the first nonliteral living row \(j\) use \(X=C/z,\ B=A/z\) with its actual nonzero clock \(z\). The strict first \(j-1\) stages and the output \(b'_i=B_{ji}\) have exact scalar quadrature through degree four, by the genuine \(E_5\) and raw \(F_5\). The true core columns \(Ae_2,Ae_3\in F_4\) give \(b'_2=b'_3=0\), and the genuine \(Aw,ACw\in F_5\) give \(b'w=b'Xw=0\). Thus with at most two exterior raws, their two marked moments kill every raw donor (actual distinct clocks and nonzero heads), leaving only literal origin, impossible by the scalar first moment. If \(j=7\), the three exterior raw reads at 4,5,6 are distinct, and their products \(b'_i w_i\) are a nonzero three-point barycentric measure. After scaling the genuine \(w\), take \(b'_i w_i=1/G'(X_i)\) there for the monic three-head hull \(G\). All three \(b'_i\) are nonzero. The first two exterior raw clocks are nonzero by the genuine first-two probe proof in \(\texttt{ERK12-PROPER-NONLOCAL-CAUSAL-FLOORS.md}\), “The first two exterior raw clocks”; that proof uses only \(F_2,F_3,F_4\) and strictness, not its enclosing wholly raw \(F_6\) hypothesis. Thus the only possible numerical zero among the three heads is raw6.
+
+### Physical7 with no raw-zero predecessor
+
+The inner row \(b'B-b'(I-X)\) kills the actual \(E_3\) prefix: on \(F_3\) both advances are in \(F_4\), and on scalar \(P_3\) the pairing is exactly integration by parts using degree-four quadrature and actual \(F_4\) cancellation. The prefix rank is six since the core axes and \(P_3\) at the four distinct exterior clocks including zero fill it. Hence this row is zero. Its last read gives \(X_6=1\) since \(b'_6\ne0\).
+
+Let \(r,s\) be the original normalized clocks at raw4,5, write \(\Sigma=r+s,\ p=rs,\ k=6-5\Sigma,\ Q_2=X^2-\Sigma X+p\). The scalar fourth-degree hull \(X(X-1)Q_2\) has zero integral, so \(p=\Sigma/2-3/10=(3-k)/10\). In particular \(k\ne3\). The ordinary literal cardinals give
+\[
+ b'_r=\frac{2s-1}{12r(r-s)(r-1)},\quad
+ b'_s=\frac{2r-1}{12s(s-r)(s-1)},\quad
+ b'_6=\frac{k}{60(1-r)(1-s)}.
+\]
+Thus \(k\ne0\). Since \((2r-1)(2s-1)=-1/5\), the actual barycentric heads are \(w=60X(1-2X)\) at \(r,s\) and \(w_6=60/k\) at \(1\).
+
+With literal core corrections (and taking \(w\) zero there), put
+\[
+ q_f=X(X-1)Q_2,\quad q_g=(60/k)X(10X^2-12X+3),\quad
+ v_f=q_f+u_f,\quad v_g=q_g-w+u_g,\quad v_h=(X-1)v_g .
+\]
+Both \(v_f,v_h\) are genuine \(E_4\), since \(q_g\) is cubic, \(Xw\in F_4\) and \(XU\subset U\). They clear through live7: \(q_g=w\) at raw \(r,s,1\), and \(v_h=0\) at the first living label \(1\). Therefore \(Bv_f,Bv_h\) clear through8. Their exact genuine fifth fits outside the core are
+\[
+ \begin{split}
+ Bv_f&=J_f-w(X-1)L_f,
+ & J_f&=X^2(X-1)^2(k+4X-3)/20,\\
+ Bv_h&=J_h-w(X-1)L_h,
+ & J_h&=30 X^2(X-1)^2(4X-3)/k,\\
+ L_f&=(5k^2+24kX-22k-24X+21)/12000,\qquad
+ & L_h&=(4kX-7k-24X+21)/(20k).
+ \end{split}
+\]
+For example both degree-two head multipliers first have the factor \(X-1\) by the actual zero at raw6 of both advances and both primitives. The remaining affine factors are uniquely fixed by the zero advances at \(r,s\). To verify the displayed expressions, reduce \(J_f/[60X(1-2X)(X-1)]\) and \(J_h/[60X(1-2X)(X-1)]\) at \(Q_2\)'s two roots; all denominators are nonzero there. The two primitives are the integrals from zero of \(q_f,(X-1)q_g\).
+
+At living8 the two primitive zeros would need \(X=(3-k)/4\) and \(X=3/4\), impossible since \(k\ne0\) and the old live clocks \(0,1\) cannot recur. At an exterior raw8, the clocks \(r,s,1\) cannot recur. The zero clock is impossible since \(L_h(0)=-7(k-3)/(20k)\ne0\) and its actual head is nonzero. Any other raw8 is impossible by the exact cross-product
+\[
+              J_hL_f-J_fL_h=X^2(X-1)^2Q_2/5 .
+\]
+It would have to vanish at that actual new clock. This argument for the all-nonzero predecessors did not need any sixth living scalar fit.
+
+### Physical7 with numerical-zero raw6
+
+Scalar quadrature is now on \(0,r,s\) (the two actual zero clocks only pool for scalar quadrature). Testing \(XQ_2,X^2Q_2\) gives the true left Radau polynomial \(Q_2=X^2-6X/5+3/10\). In the same barycentric head scale as above,
+\[
+       w_r=6/(3r-8/5),\qquad w_s=6/(3s-8/5),
+\]
+because the actual scalar cardinals give \(b'_r=(2-3s)/[6r(r-s)]\) and the analogous \(s\)-formula.
+
+Use \(q=XQ_2,\ v=q+u,\ v_f=(X-1)v,\ q_f=(X-1)q\) with a literal core correction. These are genuine \(E_4\), clear through6, and \(v_7=1/10,\ v_{f,7}=0\). Write \(\chi=Bv,\ \phi=Bv_f,\ \Omega=B\chi\). The exact genuine fifth fits outside core are
+\[
+ \chi=J_q+Xw/800,\qquad \phi=J_f+(8X-7)Xw/4000,\qquad
+ J_q=X^2(X-1)(5X-3)/20,\quad J_f=X^2(X-1)^2(4X-3)/20.
+\]
+At rawzero6 both true advances and primitives vanish and \(w_6\ne0\), so their quadratic head corrections are divisible by \(X\); the remaining affine coefficients are fixed by the true zero advances at \(r,s\). For a direct check multiply \(J_q/X,J_f/X\) by \((3X-8/5)/6\) and reduce modulo \(Q_2\); the results are \(-1/800,-(8X-7)/4000\).
+
+The genuine \(D=BX-XB+B^2:E_4\to F_6\) gives \(Dv,Dv_f\) vanishing through7. The actual \(F_6\)-kernel there is exactly the wholly raw line \(wXQ_2\): the nonzero \(\tau\)-read at live7 kills its coefficient, and the two cores and the three extant distinct nonzero head reads fix the raw multiplier to a multiple of \(XQ_2\). If actual8 were living, \(Dv\) would vanish there, so its literal adjacent read \((1-X_8)B_{8,7}/10\) would force \(B_{8,7}=0\). Then \(\chi_8=\phi_8=0\); their two living primitives have no common root except \(0,1\), which cannot recur. Thus 8 is raw at \(d\). It cannot repeat an exterior raw, and the genuine \(\phi_8=0\) forbids \(d=1\) or \(7/8\) by its displayed fit and the nonzero head. Therefore raw8 detects the actual sixth kernel; since \(Dv_f\) clears through8, \(Dv_f=0\). For a fixed \(\eta\) we have \(Dv=\eta w XQ_2\), and the exact global operator relation is
+\[
+      \Omega=(X-1)\chi-\phi+\eta Xw Q_2 .
+\]
+In particular the actual living model of \(\Omega\) is \(X^3(X-1)^2/20\), not an extrapolated arbitrary sixth fit.
+
+At any newly used exterior raw \(x\notin\{0,r,s,1,7/8\}\) with actual \(\phi=0\), substitution in the genuine fits gives
+\[
+ \chi=\frac{xq_f(x)}{8x-7},\qquad
+ \Omega=\frac{x^2(x-1)^2Q_2(x)}{8x-7}\,[1-200\eta(4x-3)] .
+\]
+At raw8, \(\Omega_8=0\) by strictness since \(\chi\) clears through7; thus the nonzero prefactor forces the bracket at \(d\) to vanish.
+
+If \(X_9\ne d\), the true adjacent \(Dv_f=0\) kills \(B_{9,8}\) since \(v_{f,8}=q_f(d)\ne0\) and \(\phi\) clears through8. Then \(\phi_9=\Omega_9=0\). A living9 at a new clock is incompatible with its exact \(\Omega\) model. A raw9 cannot have clock \(1\) or \(7/8\) because \(\phi_9=0\); the other exceptional clocks \(0,r,s\) and the used \(d\) are excluded by raw distinctness. So raw9 forces the same affine bracket at a different \(x\), impossible. If \(X_9=d\), 9 must instead live, and one keeps its literal tap: \(\phi_9=B_{9,8}q_f(d)\), \(\Omega_9=B_{9,8}\chi_8\). Substituting the two genuine living values and the already derived \(\chi_8\), and cancelling the nonzero \(d^3(d-1)^2/20\), gives \((4d-3)/(8d-7)=1\), which forces the forbidden \(d=1\). Thus physical7 is impossible in this inventory too. This part only uses the proved \(\tau_7\ne0\), not a scalar sixth model at another living stage.
+
+This proves the scoped lower floor eight. The first nonliteral living at actual 8 or 9 with nonzero \(\tau\) remains open. All polynomial identities and guarded comparisons above are exact rational or real identities and require no runner.

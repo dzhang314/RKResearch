@@ -524,3 +524,44 @@ If \(X_9=1\), actual9 must be raw by the distinct preterminal living labels. The
 The affine multiplier must have zero constant term by the order at the origin. It is then a nonzero multiple of \(X\); differentiating gives \(XK'=\gamma K\), so \(K\) is a monomial. This cannot vanish at 1. This is the contradiction in every actual physical9 inventory, including a new exterior raw at numerical zero and the real same-clock retap.
 
 Together with the separate first-through-seven floor, this leaves only actual first living9 with nonzero \(\tau\) in the stated maximal-anchor literal-third chart. It makes no claim at physical9 itself, for other third flags, or about the unrestricted real width.
+
+## First nonzero-\(\tau\) living9: a fresh raw11 and raw12 cannot follow living10
+
+**Scope.** Use the real aligned strict width-19 order-twelve ERK12 proper nonlocal/full-fourth length-three maximal-nine chart, active mixed 15/16 inlet, literal \(F_3=U\) at 2,3 and the tracked complete cubic head on the eight distinct exterior raws, with first nonliteral living at **actual9**, \(\tau_9\ne0\). This rules out only the continuation where **actual10 lives, actual11 is raw at a clock distinct from both 9 and 10, and actual12 is raw**. The no-affine-zero result below holds whenever 10 lives. A raw11 repeating one of the first live clocks, a living11, and a raw10 are not excluded.
+
+Use original forward clocks \(X=C\), the actual \(D=AX-XA+A^2\), \(F_0=XD_5\), and \(JQ(x)=\int_0^x Q\). Write \(P\) for the actual cubic head on exterior raws and \(H_5\) for the monic hull of the five distinct exterior raws at 4–8. Use the genuine fourth column \(u=XP-Xw+u_0\) with a literal core correction and its scalar \(q=XP\). It is zero on all raw and literal-origin coordinates. The true \(F_6\) is detected through actual9: the nonzero \(\tau_9\) loses its coefficient and the two literal cores and the early five distinct nonzero heads detect the rest. Therefore \(Du=0\) by strictness. Put \(\phi=Au,\ \Omega=A\phi\) and \(f=J(XP)\). The actual fifth model of \(\phi\) is \(f\) at living sites; on exterior raws its fit \(f+P M_2\), \(\deg M_2\le2\), equals \(\kappa H_5\) with \(\kappa\ne0\), by the five true earlier zeros. If this fit were identically zero, the double origin zero of \(f\) would force \(M_2\propto X^2\) since \(P(0)\ne0\). But at the actual first live \(a=c_9\ne0\), \(f(a)=0\) while \(P(a)\ne0\); then \(M_2=0\), impossible.
+
+### A true affine raw fit cannot vanish identically
+
+Let actual10 live at \(b\ne a,0\). The actual adjacent \(Du\)-read kills \(A_{10,9}\), since \(u_9=aP(a)\ne0\) and \(\phi\) clears through9. Thus \(\phi\) clears through10 and \(\Omega\) through11. The genuine living model of \(\Omega\) at nonterminal living sites is
+\[
+              g=Jf+\lambda F_0
+\]
+because the true sixth correction is \(U+wP_3+\mathbb R\tau\). Its exterior raw fit is \(g+P N_3\) for \(\deg N_3\le3\). The true five earlier raw zeros make this fit \(H_5 L\) for an affine \(L\).
+
+Suppose \(L=0\). Since \(g(0)=g(a)=g(b)=0\) and \(P\) is nonzero at these three actual anchored clocks, \(N_3\) is a multiple of \(X(X-a)(X-b)\). Hence
+\[
+       Jf+\lambda F_0=\mu (X-a)(X-b)f',
+       \qquad f'=XP .
+\]
+Here \(\lambda\ne0\): otherwise the actual zeros \(f(a)=f(b)=Jf(a)=Jf(b)=0\) and the triple origin zero would give at least seven zeros with multiplicity of the nonzero degree-at-most-six primitive \(Jf\). In particular \(\mu\ne0\) by the linear coefficient on each side.
+
+Put \(p=ab\ne0,\ s=a+b\). Scale \(f\) so
+\[
+        f=X^2Q(X)(1+R X),\qquad Q(X)=X^2-sX+p.
+\]
+This is possible because \(f'=XP\) gives exact multiplicity two at zero. The linear coefficient of the displayed primitive identity gives \(\lambda=-2\mu p^2\) in this scale, and the quadratic coefficient gives \(R=(5s-40p)/(3p)\). Set \(u_*=s/p,\ t_*=1/\mu\); coefficient three gives \(t_*=18-p(720-280u_*+26u_*^2)\). The remaining coefficients of
+\[
+            Q f'+2p^2 F_0-t_*Jf=0
+\]
+give one affine and two quadratic polynomials in \(p\), with coefficients in \(\mathbb Z[u_*]\). Their padded pair resultants with the affine have degrees six and seven in \(u_*\) after removal of the nonzero rational contents. Their preserved leaders and gcd one at the prime 19 prove that they have no common algebraic or real root. There is no reduction of a variable tableau, nor any division by a potentially vanishing affine leading coefficient: the two exact resultant identities are necessary before reducing. The short companion derives the coefficients, verifies the exact resultants, and checks the good place. Hence \(L\ne0\).
+
+### Earning the two raw roots of the affine
+
+Assume actual11 is raw at \(x\ne a,b\). Its five earlier exterior raw clocks cannot recur, so the true \(\phi_{11}=\kappa H_5(x)\ne0\). Also \(\Omega_{11}=0\) by its true support. The actual \(D(Xu)\in F_7\) vanishes through10. Its physical11 read is nonzero: the only two possible \(u\)-donors are the first two living sites, and the actual \(A(Xu)=X\phi-\Omega\) clears through10. Write the original weighted taps as \(\xi_a=A_{11,9}u_9,\ \xi_b=A_{11,10}u_{10}\). Their sum is the nonzero \(\phi_{11}\); \(Du=0\) gives \((a-x)\xi_a+(b-x)\xi_b=0\). Both are nonzero because \(x\ne a,b\). Therefore \(D(Xu)_{11}=a(a-x)\xi_a+b(b-x)\xi_b\ne0\).
+
+The true seventh kernel through10 is at most a line. The genuine bank \(F_7=U+wP_4+\langle\tau,X\tau,JF_0(C)\mathbf1\rangle\) follows from \(E_7=E_6+CE_6\) and the true terminal primitive alias, as in the tracked first-\(\tau\)-zero graph. Its two original living read conditions are independent: \(\tau(a)\ne0\), and either \(\tau(b)\ne0\) at the distinct \(b\) or \(JF_0(b)\ne0\) at a nonzero \(D_5\)-root. The latter follows from the shifted Legendre relation \(JF_0(X)=X[L_6(X)+(1-X)D_5(X)]/42\) and coprimality of \(L_6,D_5\). The early five distinct actual raw heads then fix the degree-four multiplier, and the cores fix the other terms. Thus the real \(D(Xu)\)-read earns \(F_7\) detection through11 (no assumption that any further sixth scalar read is exact).
+
+In particular true \(D\phi\in F_7\) and its strict zero through11 give \(D\phi=0\). A raw12 has a different clock from raw11, so its adjacent \(D\phi\)-read forces the **actual** \(A_{12,11}=0\) because \(\phi_{11}\ne0\). This makes \(\Omega_{12}=0\). Both these fresh exterior raw zeros of \(\Omega\) thus force \(L\) to vanish at two distinct clocks, in contradiction to the preceding \(L\ne0\) proof. No read after actual12 is used.
+
+Exact coefficient guard: `python -B erk12-maximal-nine-fresh-two-raw-replay.py` prints `19 (6, 7, 0)`. The two resultant degrees are preserved at the split prime and the gcd has degree zero. This replay checks the scalar argument, not the entire tableaux implication in Lean.

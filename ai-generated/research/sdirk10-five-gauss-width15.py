@@ -1336,7 +1336,319 @@ def zero_kappa_star_binary_one_dirty():
     print("150 three-visible rank and 25 true sixth tests:",
           (prod_nonzero(third,150),prod_nonzero(row6,25)))
 
-if "--zero-kappa-star-binary-one-dirty" in argv[1:]:
+
+def u_add(a,b):
+    return [add(x,y) for x,y in zip(a+[[]]*max(0,len(b)-len(a)),
+                                   b+[[]]*max(0,len(a)-len(b)))]
+
+def u_scale(a,b):
+    return [mul(x,b) for x in a]
+
+def u_sub(a,b):
+    return u_add(a,u_scale(b,[-1]))
+
+def u_mul(a,b):
+    c=[[] for _ in range(len(a)+len(b)-1)]
+    for i,x in enumerate(a):
+        for j,y in enumerate(b):
+            c[i+j]=add(c[i+j],mul(x,y))
+    return c
+
+def u_mu(a):
+    return u_sub([[]]+[scale(c,inv(j+1)) for j,c in enumerate(a)],a)
+
+def u_eval(a,x):
+    y=[]
+    for c in reversed(a):
+        y=add(mul(y,x),c)
+    return y
+
+def u_trim(a):
+    a=a[:]
+    while a and not a[-1]:
+        a.pop()
+    return a
+
+def u_quotient(a,b):
+    a,b=u_trim(a),u_trim(b)
+    assert b[-1]==[1]
+    out=[[]]*max(0,len(a)-len(b)+1)
+    while len(a)>=len(b):
+        k=len(a)-len(b)
+        out[k]=a[-1]
+        a=u_trim(u_sub(a,[[]]*k+u_scale(b,a[-1])))
+    assert not a
+    return out
+
+def ap_early_u_frame(exact_first_reads=False):
+    H,k,D,W=[-2,1,4,-1],[1,2,-1],[2,3,-12,4],[-2,5,-4,1]
+    e=scale([0,0,0]+W,-1)
+    d0,m0,tau=mul(k,D),mul(H,k),[-2,3]
+    old=([1],[1,1],[1,2])
+    T=[[1]]
+    for x in old:
+        T=u_mul(T,[scale(x,-1),[1]])
+    U=u_add(u_scale([[-1],[2],[-inv(2)]],H),
+            u_scale(u_mul([[-1],[1]],[scale(old[1],-1),[1]]),tau))
+    m=u_mu(U)
+    dn=[scale(sub(k,[1]),2),scale(add(k,[1]),2)]
+    B=u_sub(u_sub(u_scale([[-1],[1]],scale(H,3)),[scale(mul(k,U[1]),3)]),
+            u_scale(dn,U[2]))
+    assert u_trim(u_sub(u_sub(u_scale(m,scale(m0,3)),u_mul(B,U)),u_scale(T,e)))==[]
+    Pe=[scale(d0,3*inv(2)),[6,15,-27,-31,26,-4],scale([6,9,-24,-19,20,-4],inv(2))]
+    Pf=[d0,[4,8,-21,-11,17,-4],scale(mul(k,tau),-1)]
+    def unshift(P):
+        return u_add([P[0]],u_add(u_scale([[-1],[1]],P[1]),u_scale([[1],[-2],[1]],P[2])))
+    Pe,Pf=unshift(Pe),unshift(Pf)
+    if exact_first_reads:
+        t0=scale([0]+tau,2)
+        L=((H,[],[]),( [0]+H,H,[]),(sub(scale([0]+H,2),t0),t0,H))
+        g=[u_eval(U,x) for x in old]
+        xg=[mul(x,b) for x,b in zip(old,g)]
+        x3=[mul(x,mul(x,x)) for x in old]
+        def act(row,col):
+            y=[]
+            for a,b in zip(row,col):y=add(y,mul(a,b))
+            return y
+        for j,x in enumerate(old):
+            E=sub(act(L[j],x3),scale(mul(H,mul(x,x3[j])),inv(4)))
+            F=act(L[j],xg)
+            assert mul(g[j],u_eval(Pe,x))==mul(d0,E)
+            assert mul(mul(H,g[j]),u_eval(Pf,x))==mul(d0,F)
+    Se=u_trim(u_sub([[],[],[],[1]],T))
+    Sf=u_trim(u_sub([[]]+U,u_scale(T,U[2])))
+    E0=u_scale(u_mu(T),[-1])
+    F0=u_mu(Sf)
+    d3=scale(d0,3)
+    h3=mul(H,d3)
+    Ce=u_sub(u_add([mul(d3,Se[1])],u_scale(dn,mul(D,Se[2]))),u_scale(Pe,[3]))
+    Cf=u_sub(u_add([mul(d3,Sf[1]),h3],u_scale(dn,mul(D,Sf[2]))),u_scale(Pf,scale(H,3)))
+    Ze=u_quotient(u_add(u_scale(E0,h3),u_mul(U,Ce)),T)
+    Zf=u_quotient(u_add(u_scale(F0,h3),u_mul(U,Cf)),T)
+    e2=u_quotient(u_scale(u_add(u_mul(m,Ce),u_mul(u_scale(B,D),E0)),[3]),T)
+    f2=u_quotient(u_scale(u_add(u_mul(m,Cf),u_mul(u_scale(B,D),F0)),[3]),T)
+    return H,k,D,W,e,U,T,m,B,Ce,Cf,Ze,Zf,e2,f2
+
+def ap_early_univariate(data,v,w,F):
+    H,k,D,W,e,U,T,m,B,Ce,Cf,Ze,Zf,e2,f2=data
+    V,W0=[v],[w]
+    r0,r1,hh=F(U),F([[]]+U),F(T)
+    bv,mv=u_eval(B,V),u_eval(m,V)
+    R=sub(r1,scale(r0,v))
+    d=add(scale(mul(e,hh),w-v),mul(bv,sub(scale(r0,w),r1)))
+    C=add(mul(e,hh),add(mul(B[0],r0),mul(B[1],r1)))
+    S=sub(mul(u_eval(U,W0),d),mul(mul(e,u_eval(T,W0)),R))
+    def commit(c,z,gg,t0,factor):
+        A=sub(mul(u_eval(z,W0),mul(d,d)),mul(mul(mul(e,R),u_eval(c,W0)),d))
+        A=sub(A,scale(mul(mul(mul(t0,C),d),D),w-v))
+        A=add(scale(mul(mv,A),3),mul(mul(mul(bv,u_eval(gg,V)),R),S))
+        Q,rem=divrem(A,factor)
+        assert not rem
+        return add(Q,[])
+    kH=mul(k,H)
+    E=commit(Ce,Ze,e2,bv,kH)
+    F0=commit(Cf,Zf,f2,add(scale(e,v),mul(U[2],bv)),mul(kH,mul(H,W)))
+    return E,F0,d,R
+
+def ap_early_exact_degree_identities():
+    global q,inv
+    qr,ir=q,inv
+    q=lambda a:a
+    inv=lambda a:Fraction(1,a)
+    cap=(22,19,8,3)
+    try:
+        data=ap_early_u_frame(True)
+        tested=0
+        for v in range(2,9):
+            for w in range(9,13):
+                for j in range(4):
+                    for i in range(j+1):
+                        def phi(a):
+                            def coeff(k):return a[k] if k<len(a) else []
+                            return coeff(i) if i==j else add(coeff(i),coeff(j))
+                        o=ap_early_univariate(data,v,w,phi)
+                        assert all(len(c)<=d+1 for c,d in zip(o,cap))
+                        tested+=1
+        assert tested==280
+    finally:
+        q,inv=qr,ir
+
+def ap_both_early_regular_fresh():
+    ap_early_exact_degree_identities()
+    place(1000033,(264181,457184,500017,542850,735853))
+    udata=ap_early_u_frame()
+    receipts=[]
+    for ga in nodes:
+        gs=[q(a*inv(ga)) for a in nodes]
+        Er,Dr=[],[]
+        for v in gs:
+            if v==1:
+                continue
+            for w in gs:
+                if w in (1,v):
+                    continue
+                for s in gs:
+                    for m in (1,2):
+                        def phi(a):
+                            for _ in range(m):
+                                a=u_mu(a)
+                            return u_eval(a,[s])
+                        E,F,D,R=ap_early_univariate(udata,v,w,phi)
+                        assert tuple(map(len,(E,F,D,R)))==(23,20,9,4),(ga,v,w,s,m,tuple(map(len,(E,F,D,R))))
+                        Eg,Dg=gcd_poly(E,F),gcd_poly(D,R)
+                        assert len(Eg)==len(Dg)==1,(ga,v,w,s,m,Eg,Dg)
+                        Er.append(Eg[0])
+                        Dr.append(Dg[0])
+        receipts.append((prod_nonzero(Er,120),prod_nonzero(Dr,120)))
+    assert len(receipts)==5
+    print("Width15 both-early fresh Gaussian AP, first five dirty: 280 exact degree identities")
+    print("600/600 full-degree paid coprimalities at p1000033:",receipts)
+
+
+def sqrt2_exact_coefficients():
+    assert pow(2,(p-1)//2,p)==p-1
+    zero,one=(0,0),(1,0)
+    scalar=lambda x:(q(x),0)
+    def plus(a,b):
+        return q(a[0]+b[0]),q(a[1]+b[1])
+    def minus(a,b):
+        return q(a[0]-b[0]),q(a[1]-b[1])
+    def times(*terms):
+        x,y=one
+        for a,b in terms:
+            x,y=q(x*a+2*y*b),q(x*b+y*a)
+        return x,y
+    def nm(a):
+        return q(a[0]**2-2*a[1]**2)
+    def recip(a):
+        d=inv(nm(a))
+        return q(a[0]*d),q(-a[1]*d)
+    def evaluate(A,t):
+        v=zero
+        for a in reversed(A):
+            v=plus(times(v,t),a)
+        return v
+    def strict(A):
+        J=[zero]+[times(a,scalar(inv(j+1))) for j,a in enumerate(A)]
+        return [minus(a,b) for a,b in zip(J,A+[zero])]
+    def affine(x,u,y,v):
+        L=times(minus(v,u),recip(minus(y,x)))
+        return [minus(u,times(x,L)),L]
+    def shift(A,b):
+        return [plus(a,times(d,scalar(-b))) for a,d in zip([zero]+A,A+[zero])]
+    return scalar,plus,minus,times,nm,recip,evaluate,strict,affine,shift
+
+def zero_kappa_ap_models(K):
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    y,z=(2,1),(3,2)
+    hy,hz=(half,half),(q(3*inv(4)),inv(4))
+    Q=[m(y,z),d(s(0),a(y,z)),s(1)]
+    U2=m(invk(evk(Q,s(1))),s(half))
+    U=[m(U2,v) for v in Q]
+    bh=d(s(1),m(s(2*inv(3)),U2))
+    mm,mm2=nk(U),nk(nk(U))
+    B=lnk(y,m(evk(mm2,y),invk(hy)),z,m(evk(mm2,z),invk(hz)))
+    assert n(bh)
+    return y,z,hy,hz,Q,U,bh,mm,mm2,B,shift(Q,1)
+
+def zero_kappa_ap_nonbinary():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    y,z,hy,hz,Q,U,bh,mm,mm2,B,T=zero_kappa_ap_models(K)
+    cross,first,second,clean=[],[],[],[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        G=[s(c*ga**j) for j,c in enumerate(P)]
+        Py,Pz=evk(G,y),evk(G,z)
+        assert n(Py) and n(Pz)
+        for i,v in enumerate(gs):
+            t=s(v)
+            clean.append(n(d(m(s(v-3),bh,evk(mm2,t)),
+                           m(evk(B,t),d(m(s(v-3),evk(mm,t)),evk(U,t))))))
+            for w in gs[:i]:
+                cross.append(n(d(m(Py,hz,d(z,t),d(z,s(w))),
+                                 m(Pz,hy,d(y,t),d(y,s(w))))))
+            if v==1:
+                continue
+            first.append(n(evk(nk(T),t)))
+            for w in gs:
+                if w not in (1,v):
+                    second.append(n(evk(nk(shift(T,v)),s(w))))
+    print("Width15 two early distinct outsiders, zero-kappa AP nonbinary: p211")
+    print("50/20/60 clean-rank and 25 actual clean-fifth tests:",
+          tuple(prod_nonzero(v,c) for v,c in zip((cross,first,second,clean),(50,20,60,25))))
+
+
+def zero_kappa_ap_binary():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,invk,evk,nk,lnk,shift=K
+    y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+    bh1=invk(bh)
+    H=lnk(y,hy,z,hz)
+    rows,clean,six,quartic,third=[],[],[],[],[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        G=[s(c*ga**i) for i,c in enumerate(P)]
+        B_G=lnk(y,m(evk(G,y),invk(hy)),z,m(evk(G,z),invk(hz)))
+        Ct={}
+        for v in gs:
+            t=s(v)
+            Ct[v]=m(d(m(evk(B,t),evk(mm,t),bh1),evk(mm2,t)),
+                    invk(evk(U,t)))
+        for i,v in enumerate(gs):
+            vv=s(v)
+            h4,j4=m(evk(mm,vv),bh1),d(s(0),evk(U,vv))
+            assert n(h4)
+            Qv,bv=evk(Q,vv),evk(B_G,vv)
+            assert n(Qv)
+            Jv=m(j4,invk(h4))
+            for j,w in enumerate(gs):
+                ww=s(w)
+                k=d(m(evk(B,ww),bh1),m(Ct[v],s(w-v-2)))
+                rows.append(n(k))
+                g=m(evk(U,ww),d(Ct[v],Ct[w]),invk(k))
+                h5=m(a(g,evk(mm,ww)),bh1)
+                clean.append(n(h5))
+                assert n(h5)
+                if w==v:
+                    continue
+                j5=d(d(s(0),evk(U,ww)),m(s(w-v-2),g))
+                Qw,bw=evk(Q,ww),evk(B_G,ww)
+                Jw=m(j5,invk(h5))
+                ell=lnk(vv,m(d(h4,evk(H,vv)),invk(Qv)),
+                        ww,m(d(h5,evk(H,ww)),invk(Qw)))
+                R=[s(0)]*4
+                for u,x in enumerate(Q):
+                    for k,y0 in enumerate(ell):
+                        R[u+k]=a(R[u+k],m(x,y0))
+                for k,y0 in enumerate(H):
+                    R[k]=a(R[k],y0)
+                mR,mp=nk(R),nk(shift(shift(Q,v),w))
+                for t in gs:
+                    tt=s(t)
+                    six.append(n(evk(mR,tt)))
+                    if t in (v,w):
+                        continue
+                    if j<i:
+                        quartic.append(n(evk(mp,tt)))
+                    Qt,bt=evk(Q,tt),evk(B_G,tt)
+                    A=d(m(Qt,bw),m(bt,Qw))
+                    C=d(m(Qv,bt),m(bv,Qt))
+                    third.append(n(a(m(Jv,s(v-t),A),m(Jw,s(w-t),C))))
+    print("Width15 two early distinct outsiders, zero-kappa AP binary: p211")
+    print("125/125 fifth, 500 sixth, 150 quartic and 300 three-visible:",
+          tuple(prod_nonzero(v,c) for v,c in
+                zip((rows,clean,six,quartic,third),(125,125,500,150,300))))
+
+if "--zero-kappa-ap-binary" in argv[1:]:
+    zero_kappa_ap_binary()
+elif "--zero-kappa-ap-nonbinary" in argv[1:]:
+    zero_kappa_ap_nonbinary()
+elif "--ap-both-early-regular-fresh" in argv[1:]:
+    ap_both_early_regular_fresh()
+elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--ap-both-late-clean-clean" in argv[1:]:
     ap_both_late_clean_clean()

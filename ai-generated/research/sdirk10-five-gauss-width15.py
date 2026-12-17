@@ -1485,6 +1485,252 @@ def ap_distinct_regular_live_cuts(data,ga):
     return tuple(prod_nonzero(a,n) for a,n in ((r_guard,20),(w_guard,5),(lead,5),(cuts,20)))
 
 
+def binary_distinct_polynomials(K):
+    s,a,d,m,n,iv,*_=K
+    zero=s(0)
+    def raw(x):
+        return x if x else zero
+    def box(x):
+        return x if x!=zero else []
+    def plus(x,y):
+        return box(a(raw(x),raw(y)))
+    def times(x,y):
+        return box(m(raw(x),raw(y)))
+    def sc(x,y):
+        return times(x,s(y))
+    def nm(x):
+        return n(raw(x))
+    arith=(plus,times,sc,nm,[s(1),(0,1)],raw)
+    ap,ps,neg,pm,pe,strict,strip,_=ap_distinct_outer_polynomials(arith)
+    def trim(A):
+        A=[box(raw(x)) for x in A]
+        while A and not A[-1]:
+            A.pop()
+        return A
+    def remainder(A,B):
+        B=trim(B)
+        v=iv(B[-1])
+        A=trim(A)
+        while len(A)>=len(B):
+            i=len(A)-len(B)
+            A=trim(ap(A,[[]]*i+neg(ps(B,times(A[-1],v)))))
+        return A
+    def ideal(A,degree,*others):
+        # Full leading degree of the characteristic-zero anchor is paid.
+        A=trim(A)
+        assert len(A)==degree+1 and nm(A[-1])
+        receipt=nm(A[-1])
+        for B in others:
+            B=remainder(B,A)
+            while B:
+                A,B=B,remainder(A,B)
+        assert len(A)==1
+        return receipt
+    def interp(roles,values):
+        ans=[]
+        for x,v in zip(roles,values):
+            a0,c=[s(1)],s(1)
+            for y in roles:
+                if x!=y:
+                    a0=pm(a0,[sc(y,-1),s(1)])
+                    c=times(c,plus(x,sc(y,-1)))
+            ans=ap(ans,ps(a0,times(v,iv(c))))
+        return ans
+    def minors(A,B,C):
+        out=[]
+        for i,j in ((1,2),(1,3),(2,3)):
+            result=[]
+            for k,u,v in ((0,i,j),(i,j,0),(j,0,i)):
+                result=ap(result,pm(A[k],ap(pm(B[u],C[v]),neg(pm(B[v],C[u])))))
+            out.append(result)
+        return out
+    return raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,minors
+
+
+def three_distinct_binary_two_visible():
+    place(1579,(403,772,790,808,1177))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,evk,nk,lnk,_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,_=binary_distinct_polynomials(K)
+    receipts=[]
+    for is_ap in (True,False):
+        if is_ap:
+            y,z,hy,hz,Q,U,bh,mm,mm2,B,_=zero_kappa_ap_models(K)
+            bh1=iv(bh)
+        else:
+            y,z=(2,1),(2,q(-1))
+            hy,hz=(half,half),(half,q(-half))
+            Q=[s(2),s(-4),s(1)]
+            U,mm=ps(Q,s(-half)),strict(ps(Q,s(-half)))
+            bh1=s(3*inv(4))
+        by_diag=[]
+        for ga in nodes:
+            gs=[q(x*inv(ga)) for x in nodes]
+            Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+            Py=raw(pe(Pg,y))
+            assert n(Py) and nm(pe(Pg,z))
+            if is_ap:
+                Ct={v:ap0_binary_fourth_coeff(K,U,bh1,mm,mm2,B,v) for v in gs}
+            guards,repeat,fresh=[],[],[]
+            for vv in gs:
+                v=s(vv)
+                hv=m(raw(pe(mm,v)),bh1)
+                jv=m(raw(pe(U,v)),s(-1 if is_ap else -half))
+                for ww in gs:
+                    if ww==vv:
+                        continue
+                    w=s(ww)
+                    if is_ap:
+                        _,hw,jw=ap0_binary_gaussian_fifth(K,U,bh1,mm,B,Ct,vv,ww)
+                    else:
+                        assert q(3*vv-2*ww-1)
+                        hw,jw=m(raw(pe(mm,w)),bh1),m(raw(pe(U,w)),s(-half))
+                    roles=(y,z,v,w)
+                    heights=(hy,hz,hv,hw)
+                    def fit(values):
+                        arr=[raw(x) for x in values]
+                        F,_=clean_f5_h_quadratic(K,y,z,hy,hz,Q,[raw(x) for x in Pg],v,w,hv,hw,arr)
+                        c=m(d(arr[0],m(hy,raw(pe(F,y)))),iv(Py))
+                        return F,box(c)
+                    A,c=fit([[],[],jv,jw])
+                    C,d0=fit([[],[],m(v,jv),m(w,jw)])
+                    p0=neg(interp(roles,heights) if is_ap else mm)
+                    b0=s(1 if is_ap else 4*inv(3))
+                    R,S= strict(p0),strict(strict(p0))
+                    Rx=strict([[]]+p0)
+                    ra,rb=[m(d(s(0),raw(pe(R,x))),iv(h)) for x,h in zip(roles[:2],heights[:2])]
+                    L0=lnk(y,ra,z,rb)
+                    dj=m(d(d(s(0),raw(pe(R,v))),m(hv,raw(pe(L0,v)))),iv(jv))
+                    L=ap(L0,ps(A,dj))
+                    N0=neg(ap(R,ps(Pg,times(dj,c))))
+                    rel=strip(ap(pm(ap([[]]+A,neg(C)),N0),pm(pm([sc(d0,-1),c],Pg),L)),roles)
+                    f6=ap(ps(N0,b0),pm(p0,L))
+                    guards.extend((ideal(rel,3,L,N0),ideal(rel,3,f6)))
+                    D1,k1=fit([sc(pe(S,x),-1) for x in roles])
+                    D20,k20=fit([sc(pe(Rx,x),-1) for x in roles])
+                    D21,k21=fit([pe(R,x) for x in roles])
+                    B1=ap(pm(ap(S,ps(Pg,k1)),L),pm(N0,D1))
+                    B2=ap(pm(ap(ap(Rx,neg([[]]+R)),pm([k20,k21],Pg)),L),pm(N0,ap(D20,[[]]+D21)))
+                    for ss in gs:
+                        x=s(ss)
+                        rs=pe(R,x)
+                        assert nm(rs)
+                        ss0,rxs=pe(S,x),pe(Rx,x)
+                        M0=[plus(sc(rs,ss-2),sc(pe(p0,x),-1)),sc(rs,-1)]
+                        lx=pe(L,x)
+                        M1=[plus(sc(lx,ss-2),sc(b0,-1)),sc(lx,-1)]
+                        if ss in (vv,ww):
+                            f0=ap(ps(f6,pe(D1,x)),pm(B1,M1))
+                            g0=ap(pm(f6,[pe(D20,x),pe(D21,x)]),pm(B2,M1))
+                            repeat.append(ideal(rel,3,f0,g0))
+                        else:
+                            f0=ap(ps(f6,ss0),pm(B1,M0))
+                            g0=ap(pm(f6,[rxs,sc(rs,-1)]),pm(B2,M0))
+                            fresh.append(ideal(rel,3,f0,g0))
+            by_diag.append(tuple(prod_nonzero(v,nr) for v,nr in ((guards,40),(repeat,40),(fresh,60))))
+        receipts.append(by_diag)
+    print("Binary one-dirty with two h-visible Gauss clocks: p1579, AP and STAR")
+    print("200 anchors with 2 sixth guards, 400 repeat and 600 fresh roles:",receipts)
+
+
+def three_distinct_binary_one_visible():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,minors=binary_distinct_polynomials(K)
+    y,z,one=(2,1),(2,q(-1)),s(1)
+    roles=(y,z,one)
+    heights=(half,half),(half,q(-half)),s(-5*inv(16))
+    Q,X1=[s(2),s(-4),one],[s(-1),one]
+    T=pm(Q,X1)
+    R,Rx=strict(T),strict([[]]+T)
+    B=[s(-10*inv(3)),s(2)]
+    H0=ps(pm(X1,X1),s(half))
+    lam0=strip(neg(ap(pm(X1,R),pm(B,H0))),roles)
+    assert nm(pe(R,s(5*inv(3))))
+    def hfit(A):
+        return interp(roles,[times(sc(pe(A,x),-1),iv(h)) for x,h in zip(roles,heights)])
+    def transfer(pieces):
+        all_w,all_h=[],[]
+        for coef,poly in pieces:
+            all_w=ap(all_w,pm(coef,poly))
+            all_h=ap(all_h,pm(coef,hfit(poly)))
+        num=strip(ap(pm(B,all_w),neg(pm(R,all_h))),roles)
+        def at(x):
+            ans=[]
+            for coef,poly in pieces:
+                ans=ap(ans,ps(coef,pe(poly,x)))
+            return ans
+        return num,at
+    b1,W1=transfer([([one],Rx),([[],s(-1)],R)])
+    b2,W2=transfer([(neg(B),strict(H0)),(neg(lam0),R)])
+
+    U=ps(Q,s(-half))
+    ppsi=ap(ps(U,s(5*inv(6))),ps(X1,s(-2*inv(3))))
+    pvec=[T,[[]]+T,neg(H0),neg(ppsi)]
+    Wvec=list(map(strict,pvec))
+    Avec=list(map(hfit,Wvec))
+    dvec=[sc(pe(w,one),-12*inv(5)) for w in Wvec]
+    assert not any(ap(Avec[0],neg(B)))
+    receipts=[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+        D2=interp(roles,[times(pe(Pg,x),iv(h)) for x,h in zip(roles,heights)])
+        hull=strip(ap(pm(B,Pg),pm(R,D2)),roles)
+        low=[]
+        for u in gs:
+            if u!=1:
+                x=s(u)
+                cross=ap(pm(W1(x),b2),neg(pm(W2(x),b1)))
+                low.append(ideal(hull,3,cross))
+
+        H,D=strip(Pg,(one,)),strip(D2,(one,))
+        J=neg(ap(pm(R,D),pm(B,H)))
+        Kvec=[neg(ap(ap(pm(D,w),pm(H,ai)),ps(J,di))) for w,ai,di in zip(Wvec,Avec,dvec)]
+        jzero=ideal(strip(J,(y,z)),3,*(strip(k,(y,z)) for k in Kvec[1:]))
+        ad=[pm(D,T),[[]]+pm(D,T),ap(pm(D,pvec[2]),pm(X1,H)),
+            ap(ap(pm(D,pvec[3]),J),ps(H,s(-4*inv(3))))]
+        outside_first,gauss_first,gauss_repeat,gauss_fresh=[],[],[],[]
+        for ss in gs:
+            x=s(ss)
+            wb=[[pe(w,x)] for w in Wvec]
+            if ss==1:
+                b=strip(ap(ps(ad[0],wb[2][0]),neg(ps(ad[2],wb[0][0]))),roles)
+                c=strip(ap(ps(ad[0],wb[3][0]),neg(ps(ad[3],wb[0][0]))),roles)
+                one_repeat=ideal([wb[1][0],sc(wb[0][0],-1)],1,b,c)
+                continue
+            co=[ap(ps(pm(J,X1),di),ps(ki,s(ss-1))) for di,ki in zip(dvec,Kvec)]
+            f=[strip(v,roles+roles+(x,)) for v in minors(ad,wb,co)]
+            outside_first.append(ideal(f[0],4,*f[1:]))
+
+            jb=sc(pe(R,x),-1)
+            assert nm(jb) and nm(pe(T,x))
+            us=[[pe(T,x)],[times(x,pe(T,x))],[pe(pvec[2],x)],[plus(pe(pvec[3],x),jb)]]
+            cb=[]
+            for w,di in zip(Wvec,dvec):
+                slope=times(plus(sc(pe(w,x),-1),sc(times(di,jb),-1)),iv(times(jb,s(ss-1))))
+                cb.append([plus(di,sc(slope,-1)),slope])
+            f=[strip(v,roles+(x,)) for v in minors(us,[ap(pm(D,w),pm(H,a0)) for w,a0 in zip(Wvec,Avec)],cb)]
+            gauss_first.append(ideal(f[0],3,*f[1:]))
+            for rr in gs:
+                z1=s(rr)
+                if rr in (1,ss):
+                    gauss_repeat.append(nm(plus(pe(Wvec[1],z1),sc(pe(R,z1),-ss))))
+                else:
+                    f=minors(us,[[pe(w,z1)] for w in Wvec],[[pe(v,z1)] for v in cb])
+                    gauss_fresh.append(next((nm(v[0]) for v in f if v and nm(v[0])),0))
+        receipts.append((prod_nonzero(low,4),jzero,one_repeat)+tuple(prod_nonzero(v,nr)
+                         for v,nr in ((outside_first,4),(gauss_first,4),(gauss_repeat,8),(gauss_fresh,12))))
+    print("Binary one-dirty STAR with one h-visible Gauss clock: p211")
+    print("Low-Kj 20, high-Kj zero 5 / unit repeat 5 / each exterior border 20 / Gaussian 40,60:",receipts)
+
+
+def three_distinct_binary_one_dirty():
+    three_distinct_binary_two_visible()
+    three_distinct_binary_one_visible()
+
+
 def three_distinct_zero_kappa_nonbinary_star():
     place(211,(55,82,106,130,157))
     K=sqrt2_exact_coefficients()
@@ -3313,6 +3559,8 @@ elif "--ap-both-early-regular-fresh" in argv[1:]:
     ap_both_early_regular_fresh()
 elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
+elif "--three-distinct-outsiders-zero-kappa-binary-one-dirty" in argv[1:]:
+    three_distinct_binary_one_dirty()
 elif "--three-distinct-outsiders-zero-kappa-nonbinary-star" in argv[1:]:
     three_distinct_zero_kappa_nonbinary_star()
 elif "--three-distinct-outsiders-two-early" in argv[1:]:

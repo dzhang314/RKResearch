@@ -214,3 +214,59 @@ for R in combinations(ROOTS,4):
             two_unit=two_unit*u%P
 assert (two_count,two_unit,kr)==(840,21782,20920)
 print("moving four-passive with true fourth axes:",P,zero,one,(two_count,two_unit),kr)
+
+# The fifth-only second axis needs the other genuine fourth refunds.
+run(named_helper(repeat,"_one_active_simplex_rank"),E)
+refund=named_helper(repeat,"_one_active_fifth_refunds")
+skip="        if p != 100279:\n            continue\n"
+assert refund.count(skip)==1
+run(refund.replace(skip,""),E)
+fifth=E["_one_active_fifth_refunds"](P,ROOTS,(inv,hull,ev,card,J,det),
+                                    E["binary_ops"](P),E["binary_resultant"])
+assert fifth==[(35,[91593,52542,50444]),(210,[99815,28138,32155]),
+               (1680,[46362,93633,8662])]
+
+# With two actual exceptions their labels are 0 and the fifth-only axis t.
+def third_weight(T, x):
+    return inv(prod(x-y for y in T if y!=x))
+
+counts,units,guards=[0]*3,[1]*3,[1]*4
+def fifth_pay(i, value, role):
+    value%=P
+    assert value,(i,role)
+    counts[i]+=1
+    units[i]=units[i]*value%P
+
+for R in combinations(ROOTS,4):
+    K=hull([0,*R])
+    A={x:J(K,x) for x in R}
+    assert all(A.values())
+    guards[0]=guards[0]*prod(A.values())%P
+    for t in (t for t in ROOTS if t not in R):
+        r={x:x*(x-t)*inv(A[x])%P for x in R}
+        assert all(r.values())
+        guards[1]=guards[1]*prod(r.values())%P
+        h={x:inv(r[x]) for x in R}
+        for x,y in combinations(R,2):
+            Q=hull([0,x,y])
+            a,b=J(Q,x),J(Q,y)
+            assert a and b
+            guards[2]=guards[2]*a*b%P
+            fifth_pay(0,a*r[x]-b*r[y],(R,t,x,y))
+        for last in R:
+            T=[x for x in R if x!=last]
+            H=hull([0,*T])
+            W={x:third_weight(T,x) for x in T}
+            for nu in (0,t):
+                fifth_pay(2,sum((x-nu)*J(H,x)*W[x]*inv(A[x]) for x in T),(R,T,t,nu))
+            cards={x:card([0,*T,t],x) for x in [*T,t]}
+            for x in T:
+                Q=hull([0,x,t])
+                a,b=J(Q,t),J(Q,x)
+                assert a and b
+                guards[3]=guards[3]*a*b%P
+                vals={**h,t:a*inv(b)*h[x]%P}
+                fit=[sum(vals[y]*cards[y][j] for y in cards)%P for j in range(5)]
+                fifth_pay(1,sum(W[y]*r[y]*J(fit,y) for y in T),(R,T,t,x))
+assert (counts,units,guards)==([630,1260,840],[42367,74592,78375],[20920,25630,72173,95963])
+print("moving fifth-only refunds:",P,fifth,counts,units,guards)

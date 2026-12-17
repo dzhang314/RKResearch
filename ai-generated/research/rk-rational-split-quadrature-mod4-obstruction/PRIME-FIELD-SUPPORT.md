@@ -37,3 +37,29 @@ For the eight-pool \(\mathbb F_{11}\) solution, the mod-121 lift has nodes \((77
 
 
 Run `python -B verify-prime-field-support.py` from this directory. The replay uses exact integers only.
+
+## Quadratic stage defects on the eight-clock order-ten support
+
+An order-ten RK tableau over \(\mathbb F_{11}\) with at most 15 stages and exactly eight distinct abscissae among individually nonzero output weights has zero pooled quadratic-defect moments of powers 1 through 4 at every abscissa. This uses no triangularity. The hypothesis excludes extra abscissae carrying cancelling nonzero weights. For a characteristic-zero tableau the conclusion concerns its reduction, not its unreduced coefficients or the real stage bound.
+
+Put \(d_i=(A\mathbf c)_i-c_i^2/2\) and \(M_k(x)=\sum_{c_i=x}b_i d_i^k\). The order conditions give \(\sum_x x^j M_k(x)=0\) for \(0\le j\le9-2k\). For example, in the triangular test system \(t'=1,\ y'=t,\ z'=t^j(y-t^2/2)^k\) from zero initial data, the exact \(z\) is zero and one RK step gives this sum times the step size to the power \(1+j+2k\). This is a formal polynomial test of the rooted-tree identities, with factorials through order ten invertible.
+
+Ordinary quadrature fixes the eight weighted labels and their nonzero masses \(w_x=M_0(x)\) as above. The eight first-defect equations give \(M_1=0\) pointwise. A singleton then has zero defect. If \(M_2\ne0\), its six moments require at least seven contributing labels. The stage budget forces exactly seven double labels and one singleton. On the set \(I\) of double labels, put \(v_x=\prod_{y\in I\setminus\{x\}}(x-y)^{-1}\). The second and third moments give \(M_2=u v\) with \(u\ne0\), and \(M_3(x)=v_x P(x)\) with \(\deg P\le2\), by the Vandermonde nullspaces.
+
+On a double label the two defect values satisfy a quadratic. Their power recurrence with \(M_1=0\) gives \(M_4=M_3^2/M_2+M_2^2/w_x\). The first term summed over \(I\) is zero, because it is \(v_x P(x)^2/u\) and the degree is at most four. Hence the zeroth fourth moment would force \(\sum_{x\in I}v_x^2/w_x=0\). The eight omissions from the ordered support above give \(9,9,3,2,6,6,2,3\), all nonzero. This proves \(M_2=0\).
+
+After grouping nonzero defects by value at each abscissa, vanishing powers 1 through \(k-1\) require at least \(k\) distinct nonzero values of nonzero net weight if \(M_k\ne0\). This is the Vandermonde matrix on those distinct values multiplied by an invertible diagonal of the values themselves. At most three labels have three weighted stages and at most two have four, by the seven spare stages. Thus four moments force \(M_3=0\), and then two force \(M_4=0\). In particular every weighted stage at a singleton or double label has zero defect, since its mass \(w_x\) is nonzero. At a label with up to four weighted stages, any nonzero defect must cancel at its own value and there must be a zero-defect stage carrying weight. For strict SDIRK, if the first weight and common diagonal \(\gamma\) are nonzero, the first defect is \(\gamma^2/2\), so its abscissa must have at least three weighted stages. Either its defect cancels at that value or there are at least five distinct nonzero defects of nonzero net weight there.
+
+Exact replay of the eight residues, using the complementary product from the derivative of \(X^{11}-X\):
+
+~~~python
+from math import prod
+w = dict(zip((0, 1, 2, 3, 4, 8, 9, 10), (6, 6, 7, 5, 10, 10, 5, 7)))
+residues = []
+for omitted in w:
+    I = set(w) - {omitted}
+    v = {x: -prod(x-y for y in set(range(11)) - I) % 11 for x in I}
+    assert [sum(v[x]*x**j for x in I) % 11 for j in range(7)] == [0]*6 + [1]
+    residues.append(sum(v[x]**2*pow(w[x], -1, 11) for x in I) % 11)
+assert residues == [9, 9, 3, 2, 6, 6, 2, 3]
+~~~

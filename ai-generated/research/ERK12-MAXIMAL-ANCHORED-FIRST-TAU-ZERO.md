@@ -222,3 +222,108 @@ The five simple split residues of the proper \(z\)-polynomial at 113 are \(7,21,
 In each of the five residue roles all of \(\gcd(C_L,G),\gcd(C_L,E),\gcd(C_L,S_f)\) are constant. The unit leading in \(D_1\) fixes \(d\) in the local ring; the unit leading in \(H_R\) similarly fixes \(f\) for the distinct-raw branch, and \(1-d\) is a unit in every role. The unit cubic leading in \(C_L\) makes any actual algebraic \(e\) integral at an extension place. Thus the two exact equalities cannot hold simultaneously by reduction, regardless of which actual proper \(z\) occurs. The coefficients here depend only on the fixed algebraic grid \(z\) and the earned affine \(d\); no condition on unknown tableau or signed weights modulo 113 was used.
 
 Replay the fixed coefficient tests with `node erk12-max-anchor-distinct-mixed-raw12-replay.js` from this directory.
+
+## Maximal anchored nine: exclusion of the same-clock raw9 / living10 continuation
+
+**Result and exact scope.** Retain the real aligned proper nonlocal maximal **nine** anchored-site, active mixed inlet, full-fourth length-three chart and literal third of the first-terminal-root packet `1663fa5b9c16a881ed5e4d5bd13283340e97d446f5481a22708e3fe06dcbbbbd`. Its first nonliteral living stage is 8 at a proper \(D_5\)-root \(z\), with numerical zero raw6, raw7 at its clock, and the two true calibrated fourth probes. This rules out **only** the remaining actual raw9 / living10 at the same normalized clock \(d\). The distinct earlier orders, a nonzero first \(\tau\)-read, other third flags, other censuses, and unrestricted width are not closed by this section.
+
+Use \(X=C/z,\ B=A/z,\ D=BX-XB+B^2\). Put \(h_0=1/2,\ \delta=s-r,\ Q_2=(X-r)(X-s)=X^2-X+1/5\), and \(q_f=X(X-1)Q_2,\ q'_g=X(10X^2-12X+3)\). The actual core-corrected probes \(v_f,v_g\) are the preceding packet's, and \(J\) denotes integration from zero in normalized coordinates. Write
+\[
+ \phi=Bv_f,\quad \chi=\delta Bv_g,\quad G=\delta Dv_g,\quad \Psi=B\phi,\quad
+ \Gamma=(X-d)v_f .
+\]
+The checked cubic head is \(w=P(X)\) on all exterior raws, zero on anchored sites. Thus the eight original exterior raws have distinct clocks and nonzero heads, and \(P\) is nonzero at all preterminal anchors (including literal origin in either weight status). Define \(F(X)=F_0(zX)\), \(\bar P=\delta P,\ \bar L=\delta L\), where the actual unique fresh raw \(d\) obeys
+\[
+ \bar P(X)=10X(X-1)(X-h_0)+Q_2(X)\bar L(X),\qquad
+ \bar L(X)=5(X-d)/(1-d).
+\]
+This is precisely the old raw fit at the actual stage9; \(d\ne0,1,r,s,h_0\). Away from core, for the **actual** \(S=\delta Xw-10X^2(X-1)(X-h_0)\), the fifth fits and a useful exact identity are
+\[
+ \phi=-(X-1)S/50,\quad \chi=5Xq_f-(1-X)S/2,\quad
+                  G=(1-X)\chi+5(3-X)\phi+30\Psi .                    \tag{1}
+\]
+For (1), the two fits give \((X-1)\delta v_g+\chi-5(3-X)v_f=25\phi\); this also clears the literal cores. Advance it and use the already earned \(Dv_f=0\). We therefore have the genuine \(B\Gamma=(X-d)\phi-\Psi\).
+
+### The actual same \(d\)-read and the two short commutators
+
+The original \(V\) is detected by the first eight, and real \(Dv_g\) supplies the nonzero \(F_6\) kernel there. Thus \(G=\lambda(\tau-w X(X-1)K_1+U)\), with \(\lambda\ne0\). Here \(K_1\) is the true affine at the earlier \(r,s\) raw heads, \(K_1(r)=-5F(r),K_1(s)=5F(s)\). Put \(K=\delta K_1\); if \(F\bmod Q_2=A+B_1 X\) (this \(B_1\) is scalar), then \(K=5(2A+B_1)(X-h_0)+B_1/2\). The actual raw fit is \(G=\lambda q_f A_2\), where
+\[
+ A_0=\frac{F/[X(X-1)]-50X(X-1)(X-h_0)K}{Q_2},\qquad
+ A_2=A_0-\frac{25(X-d)K}{1-d}.
+\]
+All these are true polynomial divisions: the two early head reads clear \(Q_2\), and \(F\) clears 0 and 1.
+
+At raw9, \(\chi_9=5d q_f(d),\ \phi_9=0,\ G_9=(1-d)\chi_9\) by the sole donor at live8. At same \(d\) living10, \(\Psi_{10}=0\) and (1) gives \(G_{10}=-d^3(d-1)^3\). Their exact difference is \(4d^2(d-1)^2(d-h_0)^2\). Comparing the real same-clock marker reads, this gives
+\[
+  \lambda F(d)=-d^3(d-1)^3,\qquad
+  25\lambda K(d)=2(d-h_0),\qquad
+  Q_d(d)=0,\quad
+  Q_d(X)=\frac{(2X-1)F(X)+25X^3(X-1)^3K(X)}{X(X-1)Q_2(X)} .
+                                                                    \tag{2}
+\]
+The quotient is cubic: besides 0 and 1 it clears \(r,s\) by their actual \(K_1\)-fits and \(r(r-1)=s(s-1)=-1/5\). In particular \(\tau(d)=F(d)\ne0\). All these measured clocks are preterminal.
+
+The actual pure seventh is \(U+wP_4+\langle\tau,X\tau,JF_0(C)\mathbf1\rangle\), with \(JF_0\) in original clocks, by the true \(E_7=E_6+CE_6\) bank. Equivalently use the previously checked seventh detector up to this decomposition only: the two new scalar primitives are genuine from \(AT=0\), and dimension is paid by the five ordinary moments and literal-origin anchor. A pure seventh clearing through10 loses its \(JF_0\) term at live8 (\(\tau=0,\ JF_0(z)\ne0\)), and its affine \(\tau\) multiplier is zero at actual live10 by \(F(d)\ne0\). The five genuine raw heads \(r,s,0,1,d\) fix the remaining quartic. Thus its kernel is exactly the line \((X-d)G\), which really clears through10 and has a nonzero affine \(\tau\) multiplier. In particular \(D\phi=\alpha(X-d)G\). Also \(\Gamma\) clears through10, so \(D\Gamma\) lies in that kernel and clears through11.
+
+Let \(e=X_{11}\ne d\) by the full actual \(d\)-fibre. If \(G_{11}=0\), the true adjacent \(D\phi\) read gives \(\Psi_{11}=0\) (the sole earlier \(\phi\) input is physical10, with \(\phi_{10}=Jq_f(d)\ne0\)). At living11, (1) would then give \(G_{11}=-e^3(e-1)^3\ne0\). At raw11, its true fit gives \(A_2(e)=0\), while (1) with \(\Psi_{11}=0\) gives
+\[
+ H(e)=0,\qquad
+ H(X)=5(1-d)X(X-1)+(2X-1)(X-d).
+\]
+The exact fixed selector below excludes this common root with \(N=(1-d)A_2\). This is a raw-read obstruction only and uses no unearned equality at living11. Thus \(G_{11}\ne0\); the kernel read at11 detects \(D\Gamma\), so \(D\Gamma=0\) identically.
+
+### A two-status cut for distinct clocks, used twice
+
+At any new physical read of clock \(x\ne d\) with the actually earned equations
+\[
+             \Psi=(x-d)\phi=-\alpha G,\qquad G\ne0,                 \tag{3}
+\]
+the following scalar comparison applies. At raw it follows from (1), the raw head fit and \(G=\lambda q_f A_2\) that \(x\) solves the quadratic
+\[
+ C_R(X)=2(d-h_0)N(X)-125(1-d)K(d)X(1-X)
+                    +25K(d)(5X-3d-1)(X-d) .
+\]
+Its known root \(d\) is from the true raw9 read, and the exact quotient \(H_R=C_R/(X-d)\) is affine with unit leading at the fixed selector. Thus only one new raw clock is possible. At living it follows from (1) and exact fifth \(\phi,\chi\) that \(x\) solves the genuine cubic
+\[
+ C_L(X)=\frac{2(d-h_0)F(X)-25K(d)X^2(X-1)^2T(X)}{X(X-1)(X-d)},
+ \qquad T(X)=5X^2-(2+6d)X+3d .
+\]
+The divided roots \(0,1,d\) are excluded new living clocks by the actual anchored census. Divisibility at \(d\) uses (2), not a projected fit. The selector shows \(C_L\) is coprime with \(Q_2\) and the half; thus any living read in (3) has both \(q_f,\phi\ne0\). The same holds at raw by the genuine distinct exterior raws and uniqueness of the raw polynomial head fit.
+
+There cannot be two such reads at **different** new clocks. Two raws violate the affine cutoff. For living \(x\), \(\alpha=-(x-d)(x-h_0)/(5T(x))\); for raw \(f\),
+\[
+ \alpha=\frac{(f-d)^2}{10D_R(f)},\qquad
+ D_R(X)=5(1-d)X(1-X)-(5X-3d-1)(X-d).
+\]
+Their denominators are nonzero from the actual \(G\)-read. Comparing two distinct lives \(e,f\) gives \((h_0-d)ef+h_0d(e+f-1)=0\). If \(C_L=a_3 X^3+a_2 X^2+a_1 X+a_0\), the third root, with multiplicity, must therefore kill the quadratic
+\[
+ (h_0-d)(a_3X^2+a_2X+a_1)-h_0d(a_2+a_3(X+1)).
+\]
+Comparing living \(e\) and the actual affine raw root \(f\) gives
+\[
+             (f-d)^2 T(e)+2D_R(f)(e-d)(e-h_0)=0 .
+\]
+Both exact comparisons are impossible at the fixed selector. Note that the raw normalization differs from the living normalization.
+
+At actual 11, \(B\Gamma_{11}=0\) by strictness and \(D\phi_{11}=(d-e)\Psi_{11}\), so (3) holds. Thus \(\Gamma_{11}=(e-d)q_f(e)\ne0,\ \phi_{11}\ne0\). If actual 12 has a different clock, the adjacent \(D\Gamma\) read pays \(B_{12,11}=0\). This gives \(B\Gamma_{12}=0\) and \(D\phi_{12}=(d-X_{12})\Psi_{12}\); hence it shares the same (3) and same \(\alpha\). If \(G_{12}=0\), those equations give \(\phi_{12}=\Psi_{12}=0\), already impossible by the \(G=0,\Psi=0\) raw/ordinary argument above. Thus the two-read comparison rules out distinct 11/12. Equal 11/12 is necessarily a second mixed pair at \(e\) (raw clocks distinct, anchored clocks distinct). We have not assumed an actual zero same-clock tap.
+
+### The actual eighth detector and the contradiction at 13
+
+Write \(t_*=B_{12,11},\ l=e-d,\ q=q_f(e)\ne0,\ u=\phi_{11},\ U_*=\phi_{12}\). The actual \(\Psi_{11}=lu\), and the genuine \(B\Gamma\) at 12 gives \(\Psi_{12}=l(U_*-t_*q)\). We need the true nonzero bracket
+\[
+                           U_*-u-t_*q\ne0.                          \tag{4}
+\]
+For verification the actual \(D\phi\)-read at same-clock 12, using \(Dv_f=0\) to eliminate the literal physical10 tap, is
+\(\alpha G_{12}=-\Psi_{12}+2t_*u\), with \(\alpha=-lu/G_{11}\). If (4) failed this would give \(2(U_*-u)G_{11}=-lq(G_{12}-G_{11})\). At the two actual same-clock reads, the raw-minus-living differences of \(\phi,G\) are \(-e(e-1)\bar P(e)/50\) and \(-5\lambda e(e-1)\bar P(e)K(e)\) respectively. Their common factor is nonzero. Thus \(G_{11}+125(e-d)q_f(e)\lambda K(e)=0\). For living11 this is \(F(e)+125(e-d)q_f(e)K(e)=0\) on \(C_L\); for raw11 it is \(A_2(e)+125(e-d)K(e)=0\) on \(H_R\). The fixed selector excludes both. No individual same-clock tap has been set to zero here.
+
+The true \(E_8=P_8(C)\mathbf1+U+wP_5(C)+\mathbb RT\) has rank seventeen by the actual \(hP_1\) annihilator (clock-mark the \(hP_2\) seventh bank, then use the matching ordinary grade limit). Its restriction to the nine anchored sites is onto by the eight distinct preterminal anchors and the final literal \(T\). Hence its raw kernel is exactly \(U+wP_5\) of dimension eight, and this kernel is detected through12 by the cores and the six actual exterior heads \(r,s,0,1,d,e\). The true pure eighth has dimension at most twelve by its four ordinary moments and literal origin, independent on scalar \(P_4\). Its anchored trace has dimension at most four. Our three true living reads at \(1,d,e\) on \(\tau,X\tau,JF_0(C)\mathbf1\) have rank three: \(\tau(d)\ne0,\ \tau(e)\ne0,\ JF_0(z)\ne0\), with \(\tau\) zero at first live8. If 11 is living, \(\tau(e)\ne0\) follows from \(G_{11}\ne0\); if 11 is raw, the same fixed affine raw-root check excludes \(F(e)=0\). Thus the \(F_8\)-kernel through12 has dimension at most one. It is supplied by the actual marked pure \((X-d)(X-e)G\). This column is nonzero: otherwise \(G\) would be supported on only those two numerical labels, impossible by its ordinary pure moments and the single nonzero weighted \(G\)-read at living \(d\) (the terminal is not at \(d\), as checked below).
+
+In particular \(D\Psi\in F_8\) is in that kernel, since \(\Psi\) first reads at 11 and the true adjacent same-clock \(D_{12,11}\) vanishes. If \(G_{13}=0\), then \(D\Psi_{13}=D\phi_{13}=0\). Let \(x=X_{13}\ne d,e\) by the two full fibres, and set \(a_*=B_{13,11}, b_*=B_{13,12}\). The actual \(D\Gamma_{13}=0\), divided by its nonzero equal reads \(lq\), is \((e-x)(a_*+b_*)+b_*t_*=0\). The actual \(D\Psi_{13}=0\), divided by \(l\), is \((e-x)[a_*u+b_*(U_*-t_*q)]+b_*t_*u=0\). Subtracting \(u\) times the first and using (4) kills \(b_*\), then \(a_*\). Now \(B\Gamma_{13}=0\) and the true \(D\phi_{13}=0\) kills the sole remaining physical10 donor of \(\Psi_{13}\), so \(\phi_{13}=\Psi_{13}=0\). A new raw read cannot have \(\phi_{13}=0\) by the original unique \(d\) zero of the raw fit; a new living read then must be the half, where (1) gives \(G_{13}=1/64\ne0\). Contradiction in either status. Thus the marked \(F_8\) kernel is detected through13 and \(D\Psi=0\) identically.
+
+Finally \(\Psi-(u/q)\Gamma\) is an actual \(E_6\) column, zero through11, nonzero at 12 by (4), and killed by \(D\). The literal distinct \(D_{13,12}\) read now gives \(B_{13,12}=0\) **unconditionally**. Then \(D\Gamma_{13}=0\) gives \(B_{13,11}=0\). Consequently \(B\Gamma_{13}=0\) and the actual \(D\phi_{13}=\alpha(X_{13}-d)G_{13}\) reads through only the physical10 donor of \(\Psi\). Thus actual 13 satisfies (3), with \(G_{13}\ne0\) and a different clock from actual 11. The exact two-read veto just proved is the contradiction. No read from any later stage is required.
+
+### Fixed residue checks
+
+The companion exact checker uses the existing split place 113, all five simple proper roots \(7,21,57,93,107\) of \(D_5\). Work in \(\mathbb F_{113}[D]/(Q_d(D))\) **without assuming the cubic irreducible**. Its degree-three leaders are \(17,21,94,88,47\); reducing at any extension place of the actual algebraic \(d\) is legitimate. The checker gives gcd one with \(Q_d\) for \(1-D,\ 7-5D,\ K(D),\ 1-zD\), the living cubic leading and its early-\(Q_2\)/half tests, the affine raw leaders, the two different-read Sylvester comparisons, the initial \(H,N\) resultant, both bracket failure tests, and \(F\) at the raw affine root. It uses only degree at most three (in \(D\)) residue vectors and tiny Sylvester determinants. In the living bracket test it first reduces the degree-six extra expression by the unit-leading living cubic; for affine raw tests one can use homogeneous evaluation to avoid division by an unproved leading. These are direct co-primality guards, not lifted/sampled resultant multiplicities. The unit leads just listed make every relevant real algebraic clock integral at a good extension place. In particular no unknown RK coefficient is reduced. The displayed actual cubic/linear reductions and all measured divisions precede this modular contradiction.
+
+Run `node erk12-max-anchor-same-clock-replay.js` for the exact fixed-role checks.

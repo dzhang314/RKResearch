@@ -592,6 +592,76 @@ Here “complement” is the simultaneous sign flip of both proper-root pairs in
 
 Replay from this directory: `python -B erk12-zero-total-pooled-tail-replay.py`.
 
+## Nonzero-total U0: the actual 12–14 cutoff and clean pencil
+
+**Scope.** Same real strict width-19 ordinary aligned ERK12 proper nonlocal active mixed 15/16 inlet, no local \(L_6\) row, wholly raw rank-five \(F_5\), full forward spread \(F_6=F_5+CF_5\) of rank seven and zero invariant clock core. Here assume **some numerical \(h\)-pool is nonzero**. This is a genuine tail census/detection result and a residual clean-clock pencil, not an exclusion, not a deletability theorem, and not an extension of the zero-total proof.
+
+#### The two actual support sets and an early fifth carrier
+
+Write \(X=C,\ Y=I-C,\ \beta=bY,\ h=2\beta A-\beta Y\). Use the tracked U0 erosion and causal floor: \(F_5=dP_3+w,\ F_6=dP_4+wP_1\), \(d^{\odot2}=dR_2(C)\), nonzero \(R_2\in P_2\), and \(h\odot d=0\). The actual seven distinct Lobatto living sites are literal origin, five proper lives, and literal terminal \(T=e_{19}\); 15 is the active clean raw of the proper pair and 16–18 the three proper tail lives. Write \(\alpha=c_{15}=c_{16}\), \(a=1-\alpha,\ u=Y_{17},t=Y_{18}\). The known \(F_0=XD_5\) gives \(\tau=F_0(C)\mathbf1-T\).
+
+Every dirty raw has an individual nonzero \(\sigma\)-read and there is at most one dirty at each clock (a local anchored raw \(W\)-neutral column would be genuine \(F_6\), then local \(F_5\) in the zero core). The five true \(\sigma C^j d\) tests, \(j\le4\), force at least six dirties. At raw15, \(w\ne0\) by the proper pair's actual local \(E_5+T\) rank; no second clean raw can share that mixed living fibre since its clean features are only \(1,w\). Thus \(h\odot w\) has a nonzero numerical pool there. Five true \(hC^j w=0\) moments force at least six different clean raw heads. Exactly twelve raws are available, so there are six pairwise distinct dirties and six pairwise distinct clean raws, and every clean raw has an actual nonzero \(h w\). The dirties satisfy \(\sigma_jd_j=\gamma/P_D'(x_j)\), where \(x_j\) are their forward clocks and \(P_D=\prod_j(X-x_j)\). A dirt can share a clean clock; these are **physical** support sets.
+
+Write \(\tau=dQ_4+wL_1\). Its zero at the clean proper raw15 gives \(L_1(\alpha)=0\). If \(L_1=0\), each clean raw clock is a preterminal Lobatto root, so the support of \(h\) has only six numerical labels and all total pools vanish. Thus \(L_1=\nu(X-\alpha)\), \(\nu\ne0\), and the five other clean raws are **off** the six preterminal living labels. The original \(hP_9\) scalar moment zeros then require exactly eleven nonzero numerical pools: the α-pair has nonzero total and all six preterminal living reads are individually active. Put \(G_\alpha=F_0/(X-\alpha)\). The genuine \(v=G_\alpha(C)\mathbf1-\nu w\in E_5\) vanishes on the five off-grid clean raws and on all nonterminal living sites except at α. At the α-pair it is \(h\)-neutral: if \(P_C\) is the six-clean-raw hull, \(h\)-total has the one-dimensional barycentric measure on \(P_CG_\alpha\); on the five off-grid clean raws \(w=G_\alpha/\nu\), so the \(h w\) barycentric pool at α is \((h_{15}+h_{16})F_0'(\alpha)/\nu\). Thus the pair in \(v\) is a nonzero multiple of the actual inlet \(v_0\), and \(\sigma(v|_{\rm pair})\ne0\). The terminal read is harmless (\(\sigma T=AT=0\)).
+
+Let \(R\) interpolate \(v_j/d_j\) at the six dirties, \(\deg R\le5\). The true \(\sigma v=0\) gives
+\[
+       \gamma[X^5]R=-\sigma(v|_{\rm pair})\ne0 .
+\]
+All early clean sites therefore have a simple projected model: in \(P(C)+dB(C)+w L(C)\), put \(\widetilde P=P+G_\alpha L/\nu\). Before 15 the clean read is \(\widetilde P(C)\), the dirty read is \(\widetilde P(x_j)+d_j(B(x_j)-R(x_j)L(x_j)/\nu)\).
+
+The actual dirty-to-living affine kernel of the tracked zero-total proof uses only these six dirty reads, not the zero-pool premise: the true living raw donor row is in \(L_6|_{\rm raw}\); the \(A C^4d\) living trace makes its affine slope a common multiple of \(\lambda_i=JF_0(c_i)\); the four actual \(bY^m A\) moments on dirty columns give the two modes \(\lambda_i,Y_i\lambda_i\). Thus
+\[
+        A_{ij}=\sigma_j\lambda_i(A_0+B_0Y_i+Sx_j)
+\]
+on all dirty columns of the original nonorigin living rows. At the two proper lives before 15 the true \(Av\)-read is \(JG_\alpha(c_i)\), with only dirty donors. The inherited fixed nonzero and distinct \(JG_\alpha(c_i)/\lambda_i\) ratios imply at least five dirties before the first and **all six before the second**: an affine cannot vanish at two future dirty clocks, and a common future zero with the same normalized slope would make the two normalized affines coincide. The first earlier proper has at least two preceding nonzero clean raws by the true U0 floor, so it is no earlier than 9.
+
+#### The real 13/14 host and exact forward detection
+
+Use only the true original proper-inlet tail calibration of the tracked pooled-tail proof, not a zero-pool or localized-accessory conclusion. In reflected variables \(D=AY-YA-A^2\), its actual rows \(V,U_A=VA,K=U_AA\) have \(V=0\) after 14 and
+\[
+ U_A=\beta L+h(Y-a)R_1,\quad K=\beta M+hR_3+s_*\sigma,\quad
+ L=y(y-a)^2/4,\quad M=y^2(6y^2-15ay+10a^2)/120.
+\]
+Here \(s_*\ne0\) by the actual \(Dv_0=0,\ hv_0=0,\ \beta v_0\sigma v_0\ne0\) inlet test. The affine \(R_1\) has known single off-grid root
+\[
+ q_*=\frac{aut}{(a-u)(a-t)+ut};
+\]
+the denominator is a unit mod 5, and the previously checked root guard excludes proper nodes and reflected 1 and 0. All dirties have \(K_j=s_*\sigma_j\ne0\). At 14, \(U_A=K=0\); hence it is proper living or the clean raw at \(q_*\). Its active new \(V\)-read is nonzero by the actual two-tail calibration. The true \(VD\in W\) loses its accessory by \(v_0\) and vanishes at four active labels \(a,u,t,Y_{14}\), so \(VD=0\). Physical13 cannot repeat 14: no more clean/live overlaps, no two clean raws at one label and no duplicate live proper. It cannot be dirty since \(K_{13}=0\). The adjacent \(VD\) read gives literal \(A_{14,13}=0\) and \(U_{A,13}=0\); its genuine \(V\)-read is also nonzero. Thus at most one of 13/14 is raw; if so it is \(q_*\). Now \(K\) stops through 11; all six dirties are through11, so 12 is clean or living, and the three physical clocks at 12–14 are distinct.
+
+Before 15 all clean labels are distinct. The projected model above proves:
+* \(E_5\) injects through 12: six clean zeros kill \(\widetilde P\) of degree at most five; the six dirties then kill \(B_3-sR/\nu\), and its true top forces \(s=0\).
+* \(E_6\) has restriction rank thirteen through 13: first prescribe the seven clean values by \(P_6\); varying the constant head while compensating \(P\) by \(G_\alpha\), the six dirty values are free because \(P_4+\mathbb RR=P_5\). Its kernel is just the actual \(T\).
+* \(E_7\) has restriction rank fourteen through 14. Indeed \(E_7=hP_2^\perp\) has rank sixteen, its raw kernel is the true \(dP_5+wP_2\) of rank nine (six individual dirty axes plus three independent clean head reads), and the remaining seven dimensions are genuine scalar \(P_6\). The projected \(P_6+G_\alpha P_2\) prescribe all eight clean values, with dirty axes filling the other six. Its kernel is exactly the actual \(T,v_0\) (both are in \(E_7\) and vanish through14). Two ordinary moments at the distinct clocks \(1,\alpha\) therefore detect \(F_7\) through14.
+
+#### When physical twelve has zero advance
+
+In this chart \(F_7\) is detected through11 **exactly when \((U_A)_{12}\ne0\)**. If the first proper living is already through11, any pure seventh supported after11 has only five weighted suffix sites and three distinct clean raws, killed by the five ordinary and three \(h\)-moments. In this inventory 12 is a clean raw different from the unique \(q_*\)-raw at 13 or14, so its \(U_A\ne0\).
+
+Otherwise all six nonorigin living sites are in the suffix, and the two clean raws there have labels \(a,x\) in reflected clocks. A nonzero pure seventh supported there must have its living trace proportional to \(\lambda=JF_0\). Compensating at the two clean raws to enter \(E_7=hP_2^\perp\) is possible exactly when \(\sum_{\rm living}h_i(Y_i-a)(Y_i-x)\lambda_i=0\); the two remaining moments uniquely fix the raw values. This actual column is pure by subtraction of the genuine seventh \(\lambda\)-alias and the true raw \(E_7\) kernel.
+* If both 13/14 live, \(x=Y_{12}\). The proper five-vector \(\beta_y\lambda_y\) is barycentric on its hull \(\Pi_5\), by its four ordinary \(\beta\)-moments. Using \(U_A=0\) at \(c,d,u,t\) and the zero \(L(a)\), the displayed sum is a nonzero constant times \(\sum_y L(y)(y-x)/(R_1(y)\Pi_5'(y))\). Divide the numerator by the affine \(R_1\): the cubic quotient dies and its remainder is a nonzero multiple of \(q_*-x\), by partial fractions and \(L(q_*)\ne0\). Thus failure of detection is precisely \(x=q_*\), which is precisely \(U_{A,12}=0\).
+* If 12 lives, one of 13/14 is the raw \(q_*\), so \(x=q_*\). The same five proper living tests use \(R_1\propto Y-q_*\): the sum is proportional to \(\sum_{\rm living}\lambda_i[(U_A)_i-\beta_i L(Y_i)]\). The latter density has its true \(\beta P_3\) moment zero; only physical12 can read \(U_A\) among the proper lives. Thus the test is zero exactly when \(U_{A,12}=0\).
+
+If \(U_{A,12}\ne0\), the support-six restriction of \(L_6\) after12 has rank six (five distinct active labels and the actual inlet accessory). The literal two-tap formula for \(VYD\) gives \((VYD)_{12}=(Y_{12}-Y_{13})(Y_{12}-Y_{14})(U_A)_{12}\ne0\). Both \(VYD,U_AD\) belong to \(L_6\), so the latter's earlier support makes \(U_AD=0\). A nonzero true fifth clearing through11 would read at 12 by the actual \(E_5\) detector above; its \(D\)-image clears through12, and the actual \(VD,VYD\) pair separates the 13/14 reads (the latter pairs to zero on \(E_5\)). The true seventh through14 detector then gives \(Dv=0\). Since the three clocks are distinct, the two literal subsequent reads kill \(A_{13,12},A_{14,12}\), contrary to \(U_{A,12}\ne0\). Thus \(E_5\) is already full through11 in this case, and its actual column clearing through10 with \(v_{11}=1\) pays \(A_{12,11}=0\) at distinct clocks by \(F_7\) through11. This branch has no currently earned fixed value of a general clean \(Y_{12}\).
+
+If \(U_{A,12}=0\), the two true \(VA,VD\) taps into 13/14 both vanish because the two labels differ and \(A_{14,13}=0\). Thus **all retaps within 12–14 are zero**. The unique pure seventh \(f\) supported after11 is **inert under \(A\)**: \(Af\) is true eighth, clears through14, and its four ordinary moments kill living16–19; \(hAf=0\) then kills raw15. This does not make \(f\) clock-local and does not give a deletion. Also \(E_5\) is full through11 even here: a true fifth \(v\) clearing there has \(Av\) clearing14 and hence \(Av\in\mathbb RT\) by the true early sixth detector. Its genuine scalar primitive vanishes on all five proper living sites and has a double origin zero, so the degree-six primitive is identically zero. Then \(v\) is pure fifth, detected by the preceding six dirties and clean heads. Thus a true \(L_6\) row supported through11 is zero, and \(VYD=0\) in this branch (it stops through12, with zero read at12). Now \(K\) stops through10, every dirty is through10, and raw11 is clean off-grid, distinct from \(q_*\).
+
+#### The residual pencil, one paid moment, and a warning
+
+In the zero-\(U_{A,12}\) branch the first-eleven clean reflected hull is \(H_5(Y)=(Y-1)Q_4(Y)\), where \(Q_4\) is the hull of the four other off-grid clean raws (the fifth, \(q_*\), is in 12–14). Put \(\Pi_4=\prod_{y=c,d,u,t}(Y-y)\), the four proper nodes other than \(a\). The genuine total-\(h\) barycentric weights on \(H_5(Y)(Y-q_*)\Pi_5(Y)\), and \(U_A=0\) at these four proper lives, imply \(H_5(y)/\lambda_y=k_0/[y(y-a)]\); here use \(\beta_y\lambda_y\propto1/\Pi_5'(y)\) and \(R_1\propto(Y-q_*)\). By the ordinary shifted Legendre relation \(JF_0(1-y)=(1-y)P_6(y)/42\) at a proper root and \(P_6(y)=-132\,y(1-y)\Pi_5'(y)\), the monic quartic obeys
+\[
+       Q_4=(1+4k)\Pi_4+k(1-Y)\Pi_4',\quad k\ne0 .
+\]
+In particular its four real roots interlace: one in each interior gap and the fourth exterior, since \(\sum_{y=c,d,u,t}(1-y)/(X-y)=-1/k\) is strictly decreasing on each complementary interval.
+
+There is a genuine scalar constraint on this pencil and the dirt cubic onset: let \(H_4\) be the *forward* hull of the four clean coordinates through10 (omit the raw11 root from the reflected \(H_5\), and change variable). On the actual \(K\)-support the scalar \(R_2 H_4\) reads \(d H_4\). Its degree-four dirty marked sum vanishes by \(\sigma_jd_j=\gamma/P_D'\), so the true \(5+6=11\) scalar pairing gives
+\[
+                 \int_0^1 Y M(Y) R_2(X) H_4(X)\,dX=0.
+\]
+This adds to the first-clean condition \(\int_0^{q} X R_2\,dX=0\).
+
+**Why two tempting early comparisons do not spend the pencil.** In forward coordinates the nonconstant pencil part of \(132 H_5(1-X)\) is \(B=XG_\alpha'-5G_\alpha\), with constant part \(-G_\alpha\). Let \(I_M(p)=\int_0^1 Y M(Y)p(X)\,dX\), and \(\Delta\) take the difference of normalized \(Jp/\lambda\) at the two earlier proper living rows. They have no retaps within 12–14. For \(H_5\) and the dirty-only early \(v\), the dirty affine kernel and the actual \(K\)-read give the comparison \(\Delta H_5/I_M(H_5)=\Delta G_\alpha/I_M(G_\alpha)\) in cross-multiplied form: \(s_*\sigma|_{\rm dirty}H_5=I_M(H_5)\) by support, and \(s_*\sigma|_{\rm dirty}v=\beta_a M(a)G_\alpha(\alpha)=I_M(G_\alpha)\) by the true inlet pair. But \(JB=XG_\alpha-6JG_\alpha\), and integration by parts gives \(I_M(B)=-6 I_M(G_\alpha)\), the extra integral of \(X Y L G_\alpha\) being zero by exact Lobatto quadrature. The marked comparison with \(YH_5,Yv\) likewise cancels the pure seventh trace by the normalized difference, but \(J(YB)=XYG_\alpha+JG_\alpha-7J(YG_\alpha)\), \(I_M(YB)=(1-7a)I_M(G_\alpha)\) by the same true quadrature, and \(\Delta(YG_\alpha)=a\,\Delta G_\alpha\) follows identically from \(J[(Y-a)G_\alpha]=-JF_0\). Thus neither exact comparison fixes \(k\). A quadratic mark needs true grade seven and the next living trace is no longer one-dimensional. No residual coefficient, root role or deletability is asserted.
+
 ## Full-fourth length three with literal third core: first living row is after eight
 
 **Scope.** Use the [proper nonlocal full-fourth length-three transpose gate](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md), and assume the actual \(F_6\) wholly raw and \(F_3=U\). The gate gives two literal raw \(U\) axes; the low-grade detection through physical 3 places them at 2,3. The actual ordinary living grid is the seven-node Lobatto grid with literal origin living (a later numerical zero would give the excluded local contrast). This is a necessary cutoff, not exclusion of later living reads or of the full length-three chart. It does not include a noncore \(F_3\).

@@ -1358,3 +1358,106 @@ In each repeat case, agreeing \(\mathbf r\) at the same clean label means agreei
 The coefficient place is the established split prime 1000033, simple shifted Gauss nodes (264181,457184,500017,542850,735853). The source checks the exact D3 old relation and monic v−z deflation over rational arithmetic, then works on its six-dimensional nested algebra (D3 and the retained quadratic). The full quadratic leading coefficient has an inverse on the residue old algebra. Every interpolation or fitting inverse used in the replay is checked by multiplication in the six-dimensional algebra, hence lifts as a unit. Polynomial norms specialize compatibly up to those paid leaders; no real unknown is itself reduced to the finite field. Exact products are reported for the endpoint, independent exterior, two clean visibility, rank-one actual primitive, late-dirty contrast/increment, and high-local repetition/primitive banks. No unstated generic/no-repeat assumption enters the rank-one branch.
 
 Run the [shared checker](sdirk10-five-gauss-width15.py) with `--three-distinct-outsiders-three-early-ap-double-clean-exterior-fourth`, assertions enabled, and SymPy. The independent replay exited zero with empty stderr; 690-byte stdout SHA `bdbcd347baf2d5b19541d74cb2b6352ab3f740cccc8d5457deb8e948c7d3865f`. There are 20+20 endpoint/pulse, 80+80 clean support, 240 rank-one primitive, 160/80/80 late-dirty, and 80/80/80/240 high-local tests. This is a written proof with exact arithmetic replay, not a Lean theorem or an unrestricted width result.
+
+
+## Regular both-initial AP: dirty exterior fourth and dirty repeated Gaussian fifth
+
+**Result.** A real strict fifteen-stage ordinary rooted order-at-least-ten SDIRK tableau with exactly five nonzero pooled Gaussian clocks and three distinct singleton exterior stages in physical rows \(2,3,4\) cannot have a literal AP head \(\kappa\eta\ne0\), all first-five defects nonzero, and the fifth physical clock equal to the first Gaussian clock. This closes only the **dirty repeated Gaussian fifth** on this opposite placement. The fresh dirty Gaussian fifth and the clean Gaussian fifth with all first four dirty remain separate. No unrestricted width or native result is claimed.
+
+Use the established singleton ingress and actual saturated flags: the original diagonal is noncentral Gaussian; every outside \(q,K\) vanishes individually; \(qG=KG=0\); the last five clocks are Gaussian, last four active and distinct with nonzero \(K\), hence at least nine physical Gaussian stages are clean. Normalize to \(L=A/\gamma,\ x=L\mathbf1,\ N=L-I,\ X=\operatorname{diag}x,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ \mu=J-I\). Let \(1,y=1+u,z=1+2u,v=x_4,w=1=x_5\). The true AP interpolant is \(U\), \(T=(X-1)(X-y)(X-z)\), \(m=\mu U,\ m-BU=\eta T\), and the scalar units are \(u,\kappa,H,D_3,W=(u-1)^2(u-2)\), with \(\varepsilon=3\kappa H^2\eta=-u^3W\). The first four have distinct clocks. Write \(c=g_4,\ a_5=g_5,\ f_0=g-U(X)\mathbf1,\ \Delta=c-U(v)=\eta T(v)/B(v)\). The true fourth relation \(B(v)c=m(v)\) makes \(B(v),m(v),\Delta\) nonzero. The actual \(V=(1,x,x^2,g)\) on the first four is invertible, so \(F_4=GE_2\). At the dirty fifth, \(a_5\ne U(1)=g_1\), else the literal four strict targets in \(V\) would copy row one. Four pure labels and this unequal-defect repeat give rank five in the actual first-five \(E_3\) reads.
+
+### True first clean graph and literal repeated fifth crossing
+
+By the terminal-five clean-pair split, \(\dim GE_3\le5\); the five actual dirty reads give equality. Its first-five null is therefore the actual kernel on all dirty sites. Use
+\[
+ F=(1-v)T(X)\mathbf1+\alpha(X-I)f_0,\qquad
+ p=(1-v)T-\alpha(X-1)U,\qquad \alpha=B(v)/\eta .
+\]
+It vanishes on the literal first five by \(f_{0,4}=\eta T(v)/B(v)\) and \(w=1\); it is nonzero as an \(E_3=\mathcal P_3+g\mathcal P_1\) column. Hence it vanishes on every dirty physical site. At the first later clean Gaussian \(s\), its strict \(NF\)-read is zero and \(F_4=GE_2\) pays \(\mu p(s)=0\). Define \(\Phi a=\mu a(s)\), \(U_n=HU,\ B_n=3\kappa H B\). The cleared graph is
+\[
+ D(v)=\varepsilon(1-v)\Phi T+B_n(v)[\Phi U_n-\Phi(XU_n)].
+\]
+This is exactly \(\varepsilon\Phi p\). The characteristic-zero affine coefficients divided by the paid \(\kappa\) have \(u\)-degree six at each fixed \(s\). Writing \(D/\kappa=d v-n\), the exact split-place comparison proves the pair \(n,d\) coprime, so the true graph is \(v=n/d\), \(d\ne0\).
+
+For the actual fifth repeated-clock comparison, use the old three literal fits \(P_e,P_z\) of \(e/g,z_{\rm d}/g\), where \(e=Lx^3-x^4/4,\ z_{\rm d}=L(Xg)\). As usual \(S_e=X^3-T,\ S_z=XU-U_2T,\ e_0=-\mu T,\ z_0=\mu S_z\); the functions \(C_e=(S_e)_1+D_1(S_e)_2-P_e,\ C_z=X+(S_z)_1+D_1(S_z)_2-P_z\) use \(D_1=2(X+H_1)/3\). The two actual fitted F4 defects are multiples of \(g f_0\), since they vanish on the first three and \(F_4=GE_2\). Their fourth reads are \(e_0(v)+c C_e(v),\ z_0(v)+c C_z(v)\). Their fifth reads are
+\[
+ e_0(1)+a_5 C_e(1)+ N_{54}T(v),\qquad
+ z_0(1)+a_5 C_z(1)+\Lambda[v+U_2T(v)/\Delta],
+ \quad \Lambda=B(1)(a_5-U(1)),\quad N_{54}=\Lambda/\Delta .
+\]
+The last relation is the true \(Nf_0\) read. The coefficient \(v\Lambda\) in the second fitted defect uses the actual \(L(Xf_0)\) primitive. Cancel the nonzero \(a_5-U(1)\) using the two old fitted equalities at physical row one. Cross the two literal rows; after multiplying by paid factors it gives
+\[
+ \mathcal C=
+ [B(v)z_0(v)+m(v)C_z(v)]\,[\eta C_e(1)+B(v)B(1)]
+ -[B(v)e_0(v)+m(v)C_e(v)]\,
+             [\eta C_z(1)+B(1)(\eta v+U_2B(v))]=0 .
+\]
+This computation never divides by \(B(1)\). The common exact AP worker computes its normalized polynomial (only paid scalars removed), of \(v\)-degree three and coefficient \(u\)-degree at most eight. Exact homogeneous substitution by \(v=n/d\) has \(u\)-degree 26 in the free first-clean \(s\) parameter. Its exact quotient by \(u^3\kappa(u-1)^2(u-2)^2 Q_2\) has degree 15, \(Q_2=4u^2+u-2\). The extra formal factor is paid because \(Q_2\mid n-d\) exactly and physical \(v\ne1\); the other factors are regular old units. Thus actual \(u\) is retained, with \(d\) also a unit on the exact old algebra.
+
+### Second clean window without decoding the live dirty tap
+
+The physical prefix already uses two dirty Gaussian sites, so by the nine-clean split there is at most one more. Let \(t\) be the first clean Gaussian at a different clock from \(s\). If no dirty between the two clean reads has \(NF\ne0\), then the true \(N^2F,N((X-s)F)\) are zero at the two reads: \(F=0\) at every dirty site, and at intervening clean \(s\)-copies \(NF=\mu p(s)=0\). Thus in the at-most-one-dimensional clean \(F_5\) error image the actual two-column determinant of \((\mu^2p,\ \mu[(X-s)p])\) at \(s,t\) vanishes. The simple bank excludes it. If \(s=1\) then \(p(1)=0\) as well, so no intervening dirty can have a nonzero \(NF\)-read at all.
+
+In a live case \(s\ne1\), let the actual intervening dirty Gaussian label be \(a\).
+* If \(a=1\), use \(Z=(X-v)T(X)\mathbf1\). The actual inputs \(F,(X-s)F,Z\) are zero at the live site and through the first five. At \(s\) their strict reads are zero. At \(t\), only clean \(s\)-copies contribute and their read vector is \((p(s),0,Z(s))\). The model of \(NF\) is exact on clean by \(F_4=GE_2\), and the remaining two error columns are true \(F_5\) ones. Consequently
+\[
+ \det\left[
+ (p(s),0,Z(s)),\
+ (0,\mu[(X-s)p](s),\mu Z(s)),\
+ (\mu p(t),\mu[(X-s)p](t),\mu Z(t))
+ \right]=0 .
+\]
+The actual same-label bank excludes this without a value of \(NF\) at the intervening dirty copy.
+* If \(a\ne1\), the pure Gaussian nodal column \(P_{\rm G}\) lies in \(F_5\cap\operatorname{im}G=GE_3\). The equality is paid because \(GE_3\) has dimension five and the terminal clean-pair split gives a nonzero clean \(F_5\) restriction. Write \(P_{\rm G}=G h\) with \(h=q_3(X)\mathbf1+\ell_1(X)g\) in true \(E_3\). The two actual dirty rows at \(1\) have unequal nonzero defects and both \(P_{\rm G}=0\), so \(q_3,\ell_1\) are both divisible by \(X-1\). At a dirty label \(b\ne1\) the true \(F=0\) makes \(g\) equal to the scalar quadratic \(U+(v-1)(X-y)(X-z)/\alpha\). Thus \(h/(X-1)\) agrees on these dirty labels with a scalar quadratic. This quadratic vanishes at \(a\), since \(P_{\rm G}(a)=0\) and \(g(a)\ne0\), and its quotient by \(X-a\) is affine. Put \(\mathcal P=P_{\rm G}/[(X-1)(X-a)]\). At the two old exterior labels the affine function has actual values \(\mathcal P(y)/U(y),\mathcal P(z)/U(z)\), and at \(v\) it must satisfy \(m(v)Q_1(v)=B(v)\mathcal P(v)\). The exact replay uses the same equation in the cleared coordinates, **with scale \(3\kappa H\)** on \(m_n Q_{1,n}\) for the interpolation with \(U_n\), since \(Q_1=H Q_{1,n}\). The new-label hull bank excludes it. Neither future tap nor a root at the live Gaussian label is reduced.
+
+### Exact replay
+
+At split prime 1000033 the five simple shifted Gauss nodes are 264181, 457184, 500017, 542850, 735853. The free \((u,s)\) characteristic-zero coefficient construction proves the affine division and all exact old removals; full degree and coefficient units are tested at every actual fixed Gauss role. The old algebra is thus finite free at the coefficient place, and nonzero multiplication norms lift without reducing the unknown actual \(u,v\). The first graph pivot and the old pivot norms count 20 each. The simple, same-label-live and new-label-live banks count 80,64,64, products (240111,660385,357832,430404,34684), including the first two pivot products.
+
+Run the [shared checker](sdirk10-five-gauss-width15.py) with `--three-distinct-outsiders-three-early-ap-dirty-repeated-gauss-fifth`, assertions enabled, and SymPy. Independent exact replay exited zero with empty stderr and reproduced the expected stdout (SHA-256 `3a3331a5bb405a9d95d5d1141a587f9115b12d5ad5179ef1103dc9fd426c24ed`). This is a written proof with an exact replay, not a Lean theorem or a new unrestricted bound.
+
+## Regular both-initial AP: singular first clean with a dirty fresh Gaussian fifth
+
+**Result.** In the real strict fifteen-stage ordinary rooted order-at-least-ten chart with exactly five nonzero pooled Gaussian clocks, exactly three distinct singleton exterior stages in physical rows \(2,3,4\), literal regular AP \(\kappa\eta\ne0\), and all first-five defects nonzero, suppose the physical fifth Gaussian clock is different from the first. Write \(s\) for the first later clean Gaussian, \(U\) the actual first-three quadratic fit, \(m=\mu U\), and \(m_n=Hm\) in the established AP clearing. Then \((\mu m_n)(s)\ne0\). This excludes the whole singular old \(C_0=0\) branch, **both** \(R=0\) and \(R\ne0\). The regular \(C_0\ne0\) branch and clean Gaussian fifth remain open here. No unrestricted count.
+
+Use actual singleton ingress and terminal clean-pair split, \(L=A/\gamma,\ x=L\mathbf1,\ N=L-I,\ X=\operatorname{diag}x,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ \mu=J-I\), literal head \(1,y=1+u,z=1+2u,v=x_4,w=x_5\), and \(T=(X-1)(X-y)(X-z)\), \(m-BU=\eta T\). Here \(v\) is exterior; \(w\) is Gaussian and distinct from all first four clocks. The true \(B(v)c=m(v)\), \(c=g_4\ne0\), gives \(B(v),m(v),\Delta=c-U(v)=\eta T(v)/B(v)\ne0\), hence literal invertible \(V=(1,x,x^2,g)\) and \(F_4=GE_2\). The first-five \(E_3=\mathcal P_3+g\mathcal P_1\) read has rank five: if \(g\) fits a cubic on five distinct labels its cubic coefficient is nonzero by \(V\), so \(Xg\) adds the missing rank. The terminal clean-pair gate gives \(\dim GE_3=5\), and the actual first-five null vanishes at all dirty sites. At first clean \(s\) the actual strict read of that null is zero, and \(F_4=GE_2\) pays the model strict read.
+
+Put \(\Phi=\mu_s,\ \alpha=B(v)/\eta,\ \beta=v+U_2\alpha,\ R=\Phi(XU)-v\Phi U,\ D=(w-v)\Phi T+\alpha(w\Phi U-\Phi(XU))\), and \(\delta=g_5-U(w)\). The two first-four nulls \(T-\alpha(g-U)\), \((X-v)(g-U)\) and that paid strict read give
+\[
+        T(w)R+D\delta=0,\qquad
+        B(w)R+\eta D=(w-v)\Phi m .
+\]
+These are the true fifth and scalar equations before any division by \(D\). Suppose \(C_0=\Phi m_n=0\), which is equivalent to \(\Phi m=0\) since \(H\ne0\).
+
+### Direct fifth cuts when \(R=0\)
+
+In this case \(D=0\). The actual \(v=\Phi(XU_n)/\Phi U_n\) lies in the old cubic \(\Phi m_n=0\). The exact residue pivot on this cubic pays \(\Phi U_n\) nonzero. If \(s=1\), its exact polynomial is \(-(u+1)(15u^2-27u+10)/24\); the root \(u=-1\) gives \(v=1\) by the two direct primitive evaluations, impossible for the fourth exterior clock. Only that formal factor is removed.
+
+Use the actual fitted grade-four errors \(e=e_{\rm act}-g P_e(x)\), \(z_{\rm d}=L(Xg)-gP_z(x)\), where \(e_{\rm act}=Lx^3-x^4/4\) and \(P_e,P_z\) fit the three old dirty reads of each defect divided by \(g\). Their scalar functions, as in the exact AP provider, are \(e_0=-\mu T,\ z_0=\mu(XU-U_2T)\) and \(C_e,C_z\) with
+\[
+ e_0+U C_e=T Z_e,\qquad z_0+U C_z=T Z_z.
+\]
+They are genuine model-zero \(F_4\) columns, zero on the literal old three. Thus each is a multiple of the true \(g(g-U)\) by the literal \(V\) basis. Let \(e_v=e_0(v)+c C_e(v),\ z_v=z_0(v)+c C_z(v)\) be its fourth read. The true fifth tap \(N_{54}=\Lambda/\Delta\), \(\Lambda=B(w)\delta-\eta T(w)\), gives the actual quadratic equations in \(\delta\)
+\[
+\begin{aligned}
+ 0&=c\Delta\,[Z_e(w)T(w)+\delta C_e(w)+\alpha\Lambda]
+                       -(U(w)+\delta)\delta e_v,\\
+ 0&=c\Delta\,[Z_z(w)T(w)+\delta C_z(w)+\beta\Lambda]
+                       -(U(w)+\delta)\delta z_v.
+\end{aligned}
+\]
+The coefficient \(\beta\Lambda\) includes the actual \(v\Lambda\) input of \(L(X(g-U))\). These equations preserve the mixed original tap and do not use a spurious nonzero fifth graph denominator.
+
+If \(s=w\ne1\), the identities \(R=\Phi m=0\) give \(\mu T(w)=-\alpha m(w)\) and \(\mu(XU)(w)=v m(w)\). The formal \(g_5=0\) root \(\delta=-U(w)\) therefore zeros both displayed quadratics by exact substitution: their bracket values reduce to \(e_0(w)-\alpha m(w)\) and \(z_0(w)-\beta m(w)\). Cancel only this common linear factor, paid by the actual **dirty** fifth. The two padded affine quotients have a unit Sylvester complement; the replay evaluates it as \(e_2 z_1-z_2 e_1\) for the original quadratic coefficients. For \(s\ne w\), instead use the full pair of padded quadratics. The separate \(s=1\) norm uses exactly the retained old quadratic above.
+
+### The actual zero-tap case when \(R\ne0\)
+
+Now \(D=-B(w)R/\eta\), so the actual first equation gives \(B(w)\delta=\eta T(w)\), \(B(w)g_5=m(w)\), and \(\Lambda=0\). Since \(T(w)\ne0\), both \(B(w),m(w)\) are nonzero. In particular the actual fifth has zero strict tap from the fourth, without assuming a copy of any row.
+
+Define \(\mathfrak e=[B e_0+m C_e]/T,\ \mathfrak z=[B z_0+m C_z]/T\); these are polynomial by the three literal old fits. The true two fitted-error multiples of \(g(g-U)\) at \(v,w\) have ratios \(B\mathfrak e/(\eta m)\), \(B\mathfrak z/(\eta m)\), since \(B(g-U)=\eta T\) on both dirty sites now. Thus the two actual conditions are \(B(v)\mathfrak e(v)m(w)-B(w)\mathfrak e(w)m(v)=0\), and the same with \(\mathfrak z\). The existing normalized \(e_2,f_2\) provider scales \(\mathfrak e,\mathfrak z\) separately by old nonzero scalars, so each condition is checked using \(B_n,m_n,e_2,f_2\). The scalar \(\mathfrak e,\mathfrak z\) degrees are at most two because the numerator has degree at most five before dividing its exact cubic \(T\). Strip only the exact monic \(v-w\) factor in the crossed conditions; the actual clocks differ. The two retained padded quadratics in \(v\) have a unit resultant on the whole old cubic, including when \(s=1\). This excludes \(R\ne0\) without requiring a nonzero \(\Phi U_n\) at a zero of \(R\).
+
+### Exact replay
+
+The coefficients are at the established split place 1000033 (five simple Gaussian residue roots \(264181,457184,500017,542850,735853\)); exact old degree three and its retained quadratic are paid before normalization, and every inversion in the cubic quotient is verified in the residue algebra. The padded degrees at most two/one are exact characteristic-zero caps, so a finite simultaneous root would vanish on the norm cuts even if leading terms drop. The replay gives 16/16/48 cuts in the respective direct cases, and 80 nonzero-\(R\) quotients, products \((223130,303160,625977,178094)\). No hypothetical real parameters are reduced. Regular \(C_0\ne0\) is explicitly outside the result.
+
+Run the [shared checker](sdirk10-five-gauss-width15.py) with `--three-distinct-outsiders-three-early-ap-dirty-fresh-gauss-fifth-singular`, assertions enabled, and SymPy. Independent exact replay exited zero with empty stderr and reproduced the expected 219-byte stdout (SHA-256 `4c074c8f8974df513953eeefeae5323ff1236442f2d8f15136536b9fdce4b2f5`). This is a written proof with an exact replay, not a Lean theorem or a new unrestricted bound.

@@ -3787,6 +3787,200 @@ def ap_three_early_exterior_fourth_double_clean():
     print("Exact products by noncentral diagonal:",receipts)
 
 
+def ap_three_early_dirty_repeated_gaussian_fifth():
+    from sympy import QQ
+    from sympy.polys.rings import ring
+    global q,inv
+    qa,ia=q,inv
+    try:
+        q=lambda a:a
+        inv=lambda a:Fraction(1,a)
+        data=ap_early_u_frame(True)
+        _,k,*_=data
+        A,v,s=ring("v,s",QQ)
+        R,u,t=ring("u,s",QQ)
+        q=lambda a:A(a)
+        def inv(a):
+            f=A(a)
+            assert f.degree(v)==f.degree(s)==0
+            return A(QQ.one/f.LC)
+        def box(F,j):
+            return R.from_dict({(i,l):c for i,a in enumerate(F)
+                                for (k,l),c in A(a).items() if k==j})
+        F0,D0=ap_three_early_repeat5_forms(data,v,0,lambda F:u_eval(u_mu(F),[s]))
+        assert all(A(a).degree(v)<=3 for a in F0) and all(A(a).degree(v)<=1 for a in D0)
+        K=box(k,0)
+        d=box(D0,1).exquo(K)
+        n=-box(D0,0).exquo(K)
+        Q2=4*u*u+u-2
+        assert not (n-d).rem(Q2)
+        assert d.degree(u)==n.degree(u)==6
+        old=sum((box(F0,i)*n**i*d**(3-i) for i in range(4)),R.zero)
+        assert old.degree(u)==26
+        old=old.exquo(u**3*K*(u-1)**2*(u-2)**2*Q2)
+        assert old.degree(u)==15
+    finally:
+        q,inv=qa,ia
+
+    place(1000033,(264181,457184,500017,542850,735853))
+    H,k,D,W,e,U,T,m,B,*_=ap_early_u_frame()
+    def scalar(F,s,deg):
+        out=[0]*(deg+1)
+        for (i,),a in F.evaluate(t,s).items():
+            assert a.denominator%p
+            out[i]=q(a.numerator*inv(a.denominator))
+        assert out[-1]
+        return out
+    def hom(F,n,d):
+        ans=[]
+        D=[1]
+        for a in F[::-1]:
+            ans=add(mul(ans,n),mul(D,a))
+            D=mul(D,d)
+        return ans
+    def evsimple(F,a):return u_eval(F,[a])
+    y,z=[1,1],[1,2]
+    Uy,Uz=u_eval(U,y),u_eval(U,z)
+    guard=mul(mul(Uy,Uz),sub(z,y))
+    unit0,unit1,smpl,local,hull=[],[],[],[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        for s in gs:
+            N,D,S=scalar(n,s,6),scalar(d,s,6),scalar(old,s,15)
+            unit0.append(norm(N,D))
+            unit1.append(norm(D,S))
+            bv=hom(B,N,D)
+            p0=u_sub(u_scale(T,mul(e,sub(D,N))),
+                     u_scale(u_mul([[-1],[1]],U),bv))
+            pa=u_mu(p0)
+            assert not evsimple(pa,s)
+            paa=u_mu(pa)
+            pb=u_mu(u_mul([[q(-s)],[1]],p0))
+            Z=u_mul([scale(N,-1),D],T)
+            muZ=u_mu(Z)
+            As,Bs=evsimple(paa,s),evsimple(pb,s)
+            for t0 in gs:
+                if t0==s:
+                    continue
+                At,Bt=evsimple(paa,t0),evsimple(pb,t0)
+                smpl.append(norm(sub(mul(As,Bt),mul(Bs,At)),S))
+                if s==1:
+                    continue
+                det0=sub(mul(evsimple(p0,s),
+                             sub(mul(Bs,evsimple(muZ,t0)),mul(evsimple(muZ,s),Bt))),
+                         mul(mul(evsimple(Z,s),Bs),evsimple(pa,t0)))
+                local.append(norm(det0,S))
+            if s==1:
+                continue
+            for a in gs:
+                if a==1:
+                    continue
+                Q,rem=divrem([q(c*ga**i) for i,c in enumerate(P)],mul([-1,1],[q(-a),1]))
+                assert len(Q)==4 and not rem
+                A0=mul(mul(sub(mul(D,z),N),Uz),compose(Q,y))
+                A1=mul(mul(sub(N,mul(D,y)),Uy),compose(Q,z))
+                EQ=sub(mul(mul(scale(mul(k,H),3),hom(m,N,D)),add(A0,A1)),
+                       mul(mul(bv,hom([[a] for a in Q],N,D)),guard))
+                hull.append(norm(EQ,S))
+    print("Width15 three early distinct outsiders, AP dirty repeated Gaussian fifth")
+    print("Exact old graph degree 6, retained 26 to 15; p1000033 20/20 pivots, 80/64/64 simple/same-label/new-label:")
+    print(tuple(prod_nonzero(x,n) for x,n in zip((unit0,unit1,smpl,local,hull),(20,20,80,64,64))))
+
+
+def ap_three_early_dirty_fresh_gaussian_fifth_singular():
+    global q,inv
+    qa,ia=q,inv
+    try:
+        q=lambda a:a
+        inv=lambda a:Fraction(1,a)
+        _,_,_,_,_,U,_,m,_,_,_,_,_,e2,f2=ap_early_u_frame(True)
+        assert len(e2)<=3 and len(f2)<=3
+        Q=u_eval(u_mu(m),[1])
+        assert scale(Q,-24)==mul([1,1],[10,-27,15])
+        assert ev(u_eval(u_mu(U),[1]),-1)==ev(u_eval(u_mu([[]]+U),[1]),-1)
+        assert ev(u_eval(u_mu(U),[1]),-1)
+    finally:
+        q,inv=qa,ia
+    place(1000033,(264181,457184,500017,542850,735853))
+    H,k,D,W,e,U,T,m,B,Ce,Cf,Ze,Zf,e2,f2=ap_early_u_frame()
+    E0=u_scale(u_mu(T),[-1])
+    Sf=u_trim(u_sub([[]]+U,u_scale(T,U[2])))
+    F0=u_mu(Sf)
+    unit,alias,regular,notzero=[],[],[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        for s0 in gs:
+            phi=lambda F:u_eval(u_mu(F),[s0])
+            Q=phi(m)
+            assert len(Q)==4 and Q[-1]
+            s,a,d,b,ii,ev0,red,*_=q3_drop_ring(Q)
+            v=b(red(phi([[]]+U)),ii(red(phi(U))))
+            ih,ik,id3=[ii(red(c)) for c in (H,k,D)]
+            U0=[b(ih,red(c)) for c in U]
+            B0=[b(s(inv(3)),ih,ik,red(c)) for c in B]
+            hit=lambda F,x:ev0([red(c) for c in F],x)
+            Bv=ev0(B0,v)
+            c=b(ih,hit(m,v),ii(Bv))
+            eta=b(s(inv(3)),red(e),ik,ih,ih)
+            al=b(Bv,ii(eta))
+            be=a(v,b(U0[2],al))
+            cd=b(c,d(c,ev0(U0,v)))
+            unit0=b(s(inv(3)),ik,id3)
+            unit1=b(unit0,ih)
+            h0=lambda F,x:b(unit0,hit(F,x))
+            h1=lambda F,x:b(unit1,hit(F,x))
+            def pm(A,B):
+                C=[[]]*(len(A)+len(B)-1)
+                for i,f in enumerate(A):
+                    for j,g in enumerate(B):
+                        C[i+j]=a(C[i+j],b(f,g))
+                return C
+            M=[red(c) for c in m]
+            Be=pm([red(c) for c in B],[red(c) for c in e2])
+            Bf=pm([red(c) for c in B],[red(c) for c in f2])
+            def Qold(P,w):
+                # [P(v) M(w)-P(w) M(v)]/(v-w), padded to degree two.
+                p0,m0=ev0(P,w),ev0(M,w)
+                F=[d(b(x,m0),b(y,p0)) for x,y in zip((P+[[]]*4)[:4],(M+[[]]*4)[:4])]
+                h=F[3]
+                g=a(F[2],b(w,h))
+                f=a(F[1],b(w,g))
+                assert not a(F[0],b(w,f))
+                return f,g,h
+            def crosses(E,F):
+                A=d(b(E[2],F[0]),b(F[2],E[0]))
+                B0=d(b(E[2],F[1]),b(F[2],E[1]))
+                C=d(b(E[1],F[0]),b(F[1],E[0]))
+                return B0,d(b(A,A),b(B0,C))
+            E4=a(hit(E0,v),b(c,h0(Ce,v)))
+            F4=a(b(ih,hit(F0,v)),b(c,h1(Cf,v)))
+            for w0 in gs:
+                if w0==1:
+                    continue
+                w=s(w0)
+                Uw,Tw,Bw=ev0(U0,w),hit(T,w),ev0(B0,w)
+                notzero.append(norm(crosses(Qold(Be,w),Qold(Bf,w))[1],Q))
+                E=[b(cd,Tw,d(h1(Ze,w),Bv)),
+                   d(b(cd,a(h0(Ce,w),b(al,Bw))),b(Uw,E4)),b(s(-1),E4)]
+                F=[b(cd,Tw,d(b(ih,h1(Zf,w)),b(be,eta))),
+                   d(b(cd,a(h1(Cf,w),b(be,Bw))),b(Uw,F4)),b(s(-1),F4)]
+                J,cross=crosses(E,F)
+                if w0==s0:
+                    # In characteristic zero this common old root is a_5=0,
+                    # and the actual repeated clean label has dirty physical fifth.
+                    assert not ev0(E,b(s(-1),Uw)) and not ev0(F,b(s(-1),Uw))
+                    alias.append(norm(J,Q))
+                else:
+                    (unit if s0==1 else regular).append(norm(cross,[10,-27,15] if s0==1 else Q))
+    print("Width15 three early distinct outsiders, AP dirty fresh fifth: singular C0")
+    print("p1000033: 16 unit-clean-clock, 16 repeated clean-clock, 48 distinct quadratic cuts; 80 nonzero-R old quotients:",
+          tuple(prod_nonzero(z,n) for z,n in zip((unit,alias,regular,notzero),(16,16,48,80))))
+
+
 def five_dirty_pairs_quadratic_clean_bank():
     from functools import reduce
     from itertools import permutations
@@ -6138,6 +6332,8 @@ elif "--five-dirty-pairs-nonquadratic-clean-rank" in argv[1:]:
     five_dirty_pairs_nonquadratic_clean_rank()
 elif "--seven-weighted-dirty-one-clean-head" in argv[1:]:
     seven_weighted_dirty_one_clean_head()
+elif "--three-distinct-outsiders-three-early-ap-dirty-repeated-gauss-fifth" in argv[1:]:
+    ap_three_early_dirty_repeated_gaussian_fifth()
 elif "--three-distinct-outsiders-three-early-ap-double-clean-exterior-fourth" in argv[1:]:
     ap_three_early_exterior_fourth_double_clean()
 elif "--three-distinct-outsiders-three-early-ap-clean-third-exterior-fourth" in argv[1:]:
@@ -6146,5 +6342,7 @@ elif "--three-distinct-outsiders-three-early-ap-clean-exterior-fourth" in argv[1
     ap_three_early_exterior_clean_fourth()
 elif "--seven-weighted-dirty-central-one-split" in argv[1:]:
     seven_weighted_dirty_central_one_split()
+elif "--three-distinct-outsiders-three-early-ap-dirty-fresh-gauss-fifth-singular" in argv[1:]:
+    ap_three_early_dirty_fresh_gaussian_fifth_singular()
 else:
     five_gauss()

@@ -437,7 +437,7 @@ arguments and exact arithmetic replays, not new Lean theorems.
 
 ## Exactly one missing old defect: literal second-old zero
 
-**Result.** Keep the real ordinary-order-ten width-sixteen causal six-group three-port chart, with its sealed protected seven-row head, actual feed and redirects, weighted adjoint, old-before-fresh primitive, three distinct old labels, and six distinct live groups off the protected hull with nonzero pooled masses and fresh shares. Suppose \(M\mathbf g=0\) and the literal old values satisfy \(g_2=0,\ g_3\ne0\). This chart is impossible. The converse one-missing orientation \(g_2\ne0,\ g_3=0\) is not covered in general. There is no new unrestricted stage bound.
+**Result.** Keep the real ordinary-order-ten width-sixteen causal six-group three-port chart, with its sealed protected seven-row head, actual feed and redirects, weighted adjoint, old-before-fresh primitive, three distinct old labels, and six distinct live groups off the protected hull with nonzero pooled masses and fresh shares. Suppose \(M\mathbf g=0\) and the literal old values satisfy \(g_2=0,\ g_3\ne0\). This chart is impossible. The converse one-missing orientation \(g_2\ne0,\ g_3=0\) is handled by the separate anchored and terminal arguments below. There is no new unrestricted stage bound.
 
 ### The one-label transport without a sparse source
 
@@ -1116,7 +1116,7 @@ Run the [same shared replay](sdirk16-weak-mean-late-missing-old-clock.py) with `
 
 ## Residual terminal missing-third chart: the zero-correction branch
 
-**Result.** Retain the guarded real strict ordinary-order-ten width-sixteen causal six-group sealed head, exact feed, protected isolation, redirects, weighted adjoint, distinct old rows before fresh rows, nonzero pooled weights and fresh shares, and the zero-mean unique missing literal third old defect \(c=b\). Keep the residual paid one-label transport and actual terminal \(T=c\). If \(y,z,w\) are the actual first three live clocks, the branch \(\eta=0\) defined below is impossible for every order of the other clocks. This is not a general terminal-\(c\) exclusion. In particular the nonzero-\(\eta\) regular and common-factor charts are separate.
+**Result.** Retain the guarded real strict ordinary-order-ten width-sixteen causal six-group sealed head, exact feed, protected isolation, redirects, weighted adjoint, distinct old rows before fresh rows, nonzero pooled weights and fresh shares, and the zero-mean unique missing literal third old defect \(c=b\). Keep the residual paid one-label transport and actual terminal \(T=c\). If \(y,z,w\) are the actual first three live clocks, the branch \(\eta=0\) defined below is impossible for every order of the other clocks. This is the separate zero-\(\eta\) exclusion. The nonzero-\(\eta\) orders, including the common-factor case, are covered below.
 
 ### A paid terminal divisor
 
@@ -1197,7 +1197,7 @@ Run the [shared late missing-third replay](sdirk16-weak-mean-late-missing-old-cl
 
 ## Residual terminal missing-third chart: the regular nonzero-correction orders
 
-**Result.** In the same guarded real strict ordinary-order-ten width-sixteen causal six-group sealed head, keep \(M\mathbf g=0\), only the literal third old defect \(c=b\) missing, and actual terminal \(T=c\). Let \(y,z,w,v,\tau,c\) be the actual order. The earlier anchors exclude literal \(1\) at \(y,z,\tau\), so either \(w=1\) or \(v=1\). The two projections below exclude both orders when \(\eta\ne0\), \(V_c(c)\Phi(R_c)\ne0\), and the actual affine \(D\) is either nonconstant and coprime to \(R_c\), or constant with quartic \(R_c\). The quantities \(D,\eta\) are those from the terminal zero-correction proof above. The remaining affine common-factor chart is not classified here, and there is no unrestricted bound.
+**Result.** In the same guarded real strict ordinary-order-ten width-sixteen causal six-group sealed head, keep \(M\mathbf g=0\), only the literal third old defect \(c=b\) missing, and actual terminal \(T=c\). Let \(y,z,w,v,\tau,c\) be the actual order. The earlier anchors exclude literal \(1\) at \(y,z,\tau\), so either \(w=1\) or \(v=1\). The two exact projections below exclude both orders when \(\eta\ne0\) and \(V_c(c)\Phi(R_c)\ne0\), including when the actual affine \(D\) shares a root with \(R_c\). The quantities \(D,\eta\) are those from the terminal zero-correction proof above. There is no unrestricted bound.
 
 ### The true rank relation and actual cofactor model
 
@@ -1209,18 +1209,32 @@ The actual strict primitive of \(F(K)\) vanishes at the first **four** clocks (t
 \[
  D\mu K-Rh_K=\omega(X-c)(X-v)Q_3.
 \]
-The multiplication never divides by a response. Eliminate \(Q_3\) to get
+The multiplication never divides by a response. Eliminating \(Q_3\) and setting \(\beta_0=\omega/\eta\) and \(L_0=h_K-\beta_0(X-v)\) gives
 \[
- D\bigl(\eta\mu K-\omega(X-v)K\bigr)
-       =R\bigl(\eta h_K-\omega(X-v)\bigr).
+ D(\mu K-\beta_0(X-v)K)=R L_0 .
 \]
-If \(D\) is nonconstant and coprime to \(R\), it divides the affine bracket, so the quotient is constant. If \(D\) is constant and \(R\) has degree four, degree comparison again makes the quotient constant. Since \(\eta\ne0\), in either case
+If \(D\) is nonconstant and coprime to \(R\), it divides \(L_0\). If \(D\) is constant, \(\eta\ne0\) forces \(\deg R=4\) in the first identity, so degree comparison makes \(L_0\) constant.
+
+The same conclusion holds for a common factor. Let \(r\) be the root of the nonconstant \(D\), and suppose \(D\mid R\). Then \(H=R/D\) is a cubic-or-lower polynomial, \(H(c)=1\), and \(H(x)=\kappa_x\) at every off-terminal clock except possibly \(r\). If \(r\notin\{y,z,w\}\), or if \(H(r)=\kappa_r\) there, then \(K=H\) by interpolation and \(\eta=0\). Thus \(r\) is one of the first three actual live clocks and its response differs from \(H(r)\).
+
+On \(\mathcal P_4\) let \(\Psi(F)=\mathcal M((X-c)(X-\tau)F)\). The terminal moments give \(\Psi(R)=0\), and the actual support of the strict primitive on \(\tau,c\) gives \(\Psi(\mu K)=0\). The scalar quadrature through degree six and the four paid zero moments of \(\kappa\) also give
+\[
+ \begin{aligned}
+ \Psi((X-v)K)
+ &=\sum_x q_x (x-c)(x-\tau)(x-v)\kappa_x=0,\\
+ \Psi(H)
+ &=q_r(r-c)(r-\tau)\bigl(H(r)-\kappa_r\bigr)\ne0.
+ \end{aligned}
+\]
+The first line uses \(K=\kappa\) on the first three clocks and the zeros of the three marks on the other clocks. The second subtracts a zero quadratic moment of \(\kappa\), leaving only the active difference at \(r\); here \(q_r\ne0\) and \(r\notin\{c,\tau\}\). Therefore cancellation of \(D\) in the polynomial identity gives \(0=\Psi(HL_0)=L_0(r)\Psi(H)\), since \((X-r)H\) is proportional to \(R\). Hence \(L_0(r)=0\), so \(D\mid L_0\) without any root simplicity or leading-degree assumption.
+
+In every case the quotient \(L_0/D\) is constant. Thus
 \[
                     \mu K\in\operatorname{span}(R,(X-v)K). \tag{1}
 \]
 Here \(\mu K\ne0\); \(\Phi(\mu K)=0\) and \(\Phi(R)\ne0\) show the coefficient of \((X-v)K\) in (1) is nonzero.
 
-Let \(\Psi(F)=\mathcal M((X-c)(X-\tau)F)\), \(\Lambda(F)=\mathcal M((X-c)\mu F)\) on \(\mathcal P_4\). They annihilate \(R\) by the true terminal moments and \(\mu K\) by the actual strict primitive's support on \(\tau,c\), using the paid ordinary and primitive rows. The only potential strict destination of that supported input is \(c\). Consequently they annihilate \((X-v)K\) by (1), valid for both physical orders below.
+The paid primitive functional \(\Lambda(F)=\mathcal M((X-c)\mu F)\) kills \(R\) by the terminal moments and kills \(\mu K\) because \(c\) is the only possible strict destination from the support \(\{\tau,c\}\). Thus \(\Psi,\Lambda\) both kill \((X-v)K\), valid for the two physical orders and with no further restriction on \(D\).
 
 The normalized penultimate model lies in \(R_\tau+\beta V_c\). It must vanish at \(c\) by its true group read and \(1-\kappa_c\ne0\). Thus for \(v_c=V_c(c)\ne0\) it equals \(P/v_c\) with
 \[
@@ -1264,7 +1278,7 @@ These exact divisions take place before any arithmetic lift. No physical old \(A
 
 ### Ordered early read at the literal third clock
 
-In both fields a padded \(\tau\)-leader among the three true minors is a unit and the common divisor in \(\tau\) is linear. Hence the actual \(\tau\) is integral with the recovered residue. Write \(k_c=K_*(c)\), \(k_1=K_*(1)\); both and \(R(1),R(c)\) are units on those two lifts. In the actual chart \(D(1)K(1)=R(1)\) because \(w=1\), so \(D\) is recovered without dividing the polynomial:
+In both fields a padded \(\tau\)-leader among the three true minors is a unit and the common divisor in \(\tau\) is linear. Hence the actual \(\tau\) is integral with the recovered residue. Write \(k_c=K_*(c)\), \(k_1=K_*(1)\); both and \(R(1),R(c)\) are units on those two lifts. In the actual chart \(D(1)K(1)=R(1)\) because \(w=1\) is among the first three actual reads. This remains true in the common-factor case, and \(D\) is recovered without dividing the polynomial:
 \[
  D_*(X)=(1-c)A k_1+(X-c)(R(1)k_c-Ak_1)=(1-c)k_1D(X).
 \]
@@ -1275,8 +1289,14 @@ Consequently
 \]
 is exact. The quotient is formed monically, first at \(c\) then at 1; its quadratic leader is a unit on both fields. This makes the actual monic early hull \(X^2+bX+a\) integral. Its gcd with the true first-two pure \(P_5(c,y,-b-y)\) is one on both fields. Both chronological orders and any coincident reductions are kept by the monic gcd test. No tap, orientation guess, or residue collision filter is used.
 
-Run the [same shared replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-fourth-one-regular` or `--terminal-c-third-one-regular`. Both use the same sealed moment rows and cubic pencil; the previous eight modes keep exact stdout parity.
+Run the [same shared replay](sdirk16-weak-mean-late-missing-old-clock.py) with `--terminal-c-fourth-one-regular` or `--terminal-c-third-one-regular`. The historical selector names are unchanged: both verify the same sealed moment rows, cubic pencil and ordered lifts. No new replay is needed for the common-factor step.
 
 ### Scope ledger for the causal six-group head
 
-The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is closed separately. For zero grouped mean the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) covers \(ML\mathbf g=0\), and already reduces the case of all three nonzero old defects to that one. If both later old defects vanish, the [sparse independent means](sdirk16-ap-spacing.md#two-terminal-configurations-in-the-sparse-weak-mean-case), the sparse nonproportional dependent means above, and the [actual-proportional chart](SDIRK16-WEAK-MEAN-DEPENDENT.md#no-missing-label-can-be-fourth-live) cover the remaining sparse alternatives. The result just proved covers the unique missing literal second old defect. The anchored companion covers the indicated placements of the unique missing literal third old defect. Its residual late placements now have finitely many possible missing old clocks; the literal matching-terminal, penultimate-one pairing, the literal second-clock-one slice, and all actual fourth and fifth placements of the missing clock are excluded. The terminal zero-η branch, three named old fibres, and guarded regular nonzero-η orders are also excluded. The remaining affine common-factor chart is not classified. Other physical charts and the unrestricted stage question remain open.
+**Theorem.** A real strict SDIRK tableau of ordinary order ten cannot have sixteen stages in this sealed causal six-group design. Keep the designated protected seven-row head, actual feed and redirects, protected isolation, weighted adjoint, three old rows preceding all fresh rows in the unit reverse primitive, and six distinct live groups off the protected hull with nonzero pooled masses and fresh shares. The old clocks \(1,a,b\) are pairwise distinct among those groups, and literal clocks agree within each group. No numerical ordering of the clocks, prescribed decoder, invertible old frame, or link between the old and live chronologies is assumed.
+
+* The [nonzero grouped mean](SDIRK16-THIRD-OLD-KERNEL.md#completion-of-the-fixed-head-nonzero-mean-chart) is already excluded, with or without a paid short kernel.
+* If \(M\mathbf g=0\), the [decoder-free theorem](sdirk16-ap-spacing.md#a-formulation-without-prescribing-a-decoder) excludes \(ML\mathbf g=0\) and reduces the all-nonzero old defects to it. When both later old defects vanish and \(ML\mathbf g\ne0\), the [independent-mean proof](sdirk16-ap-spacing.md#exclusion-of-the-final-both-missing-placements) applies unless \(M\mathbf d=\alpha ML\mathbf g\). In that case the [actual-proportional](SDIRK16-WEAK-MEAN-DEPENDENT.md#reproduce-the-complete-both-missing-last-exclusion) and [nonproportional](#reproduction-and-scope) proofs separate whether \(\mathbf d-\alpha L\mathbf g\) lies in \(\mathbb R\mathbf g\), exhausting the sparse alternatives.
+* The [literal second-old zero](#exactly-one-missing-old-defect-literal-second-old-zero) is excluded separately. When only the third old defect is missing, the [early anchors](#exactly-one-missing-old-defect-anchored-literal-third-old-zero) and the actual fourth and fifth exclusions force \(T=c=b\). The literal-one exclusions at the first, second and penultimate groups leave \(w=1\) or \(v=1\). The zero-correction and old-pole exits pay the remaining guards, and the two nonzero-correction projections above cover every affine \(D\) by (1). Finiteness of the old parameter alone is not used as a census.
+
+These conclusions apply to one protected head and its stated causal architecture, not to other heads, interleaved old and fresh reverse rows, repeated or zero-mass live groups, or unrestricted width sixteen. The real strict SDIRK10 interval remains **15–17**. The final common-factor step is analytic and uses the existing exact replay unchanged; this is not a new Lean theorem.

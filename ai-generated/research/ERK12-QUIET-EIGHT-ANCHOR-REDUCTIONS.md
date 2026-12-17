@@ -1237,3 +1237,23 @@ degrees (20, 14) 90 135 270
 gcd degrees 60 0
 common gcd Poly(1, m, domain='ZZ')
 ```
+
+## Repeated checkpoint: an active raw at 11 satisfies a quadratic
+
+**Scope.** Keep the same repeated chart, now with active raw11 at \(c\) and active living12 at \(g\). The tap result and its zero-tap exclusion give \(V_{12}=0\) and \(A_{12,11}\ne0\). The following is a necessary polynomial equation for \(c\), not an exclusion. It needs no new resultant.
+
+Use \(Z=V(Y-x)A\), \(R^{(1)}=ZA\), and the first corrected scalar density \(B_1\) from the preceding proof. Write the actual corrected row as \(\beta B_1+hN_1\). The support of \(Z\) through 10 and of \(R^{(1)}\) through 9 is unchanged. At the three active raw stages 11, 14, 16 the actual corrected row has zero read, so \(N_1\) vanishes at their distinct abscissae \(c,x,a\). Also \(B_1\) vanishes at \(a,x\) by the two quiet living reads. Define the scalar polynomials
+\[
+ L_*(Y)=\frac{B_1(Y)}{(Y-x)(Y-a)},\qquad
+ N_*(Y)=\frac{N_1(Y)}{(Y-x)(Y-a)},\qquad
+ P_*(Y)=(Y-g)(Y-u)(Y-t).
+\]
+Their degrees are at most three, at most two, and exactly three, respectively, and \(N_*(c)=0\).
+
+Set \(k=a/2\). At the actual living stages with abscissae \(g,u,t\) we have both \(V_i=0\) and \((\beta B_1+hN_1)_i=0\). The known calibration \(V=(Y-a)[\beta(Y-k)+\theta h]\) with \(\theta\ne0\) gives \(\beta_i(Y_i-k)=-\theta h_i\). In particular none of these three abscissae is \(k\). Multiplying the corrected row by \(Y-k\) at each of these stages therefore shows that \((Y-k)N_*-\theta L_*\) vanishes at \(g,u,t\). It is a scalar multiple of \(P_*\) by its degree. Evaluation at \(k\) fixes that multiple, giving the polynomial identity
+\[
+ P_*(k)(Y-k)N_*(Y)=
+ \theta\big[P_*(k)L_*(Y)-L_*(k)P_*(Y)\big].
+\]
+Thus \(c\) is a root of the polynomial on the right after removing the factor \(Y-k\). This also holds when \(c=k\), since the factor is removed as a polynomial before evaluating at \(c\). It supplies a quadratic with coefficients depending only on the ordinary abscissae and the known first scalar density.
+The polynomial is nonzero: \(L_*\) has a root at zero, whereas \(P_*\) does not. The explicit \(B_1\) formula above gives \(L_*\) proportional to \(Y R(Y/a)\). The only allowed \(m\) at which the constant coefficient of \(R\) vanishes is \(5/6\), and its quadratic coefficient there is \(-8/3\). Thus \(L_*\ne0\), and it cannot be proportional to \(P_*\). In particular at most two real values of the active raw abscissa \(c\) survive for a fixed ordinary hull and fixed \(g\).

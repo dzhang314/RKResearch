@@ -12,6 +12,8 @@ A [separate written argument](research/rational-sdirk-two-order/universal-separa
 
 For strict SDIRK with a **nonzero but not necessarily unit** common diagonal, the domain matters. Every nonnilpotent diagonal survives in a fraction field of a prime quotient, so the same \(1/8\) leading constant holds in the unrestricted nonzero-diagonal class over every reduced paid ring. In a nonreduced paid ring the [nilpotent block conversion](research/moenius-nonreduced-sdirk/README.md) gives a different scale: strict SDIRK has \(\Theta(p^{3/2})\) stages by using a nonzero square-zero element. The conversion more generally preserves every rooted output at any prescribed nilpotent diagonal. These bounds are uniform whenever \(p!\) is a unit, not an assertion of unbounded admissible orders in fixed positive characteristic.
 
+**ERK12:** The [proper nonlocal nine-living case](research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#coverage-of-the-living-origin-proper-nonlocal-nine-living-phase) is excluded for the wholly zero-weight-supported length-two fifth space and the specified aligned inlet. A [separate count](research/ERK12-SEVENTH-PHASE-PURE-AXIS-DELETION.md#proper-nonlocal-length-two-maximal-anchored-census) forces the literal origin to carry nonzero weight whenever there are nine living stages in this bank. Lower living counts and other banks remain open; the unrestricted real interval is **19–20**.
+
 ## December 15: stronger DIRK lower bounds
 
 The [three-primitive ERK12 proof](research/erk12-nineteen-aligned-earlier-localized-reconstruction/EIGHT-GROUP-LIVING-FIRST.md)

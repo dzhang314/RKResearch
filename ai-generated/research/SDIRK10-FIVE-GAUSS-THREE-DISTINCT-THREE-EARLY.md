@@ -1,6 +1,6 @@
 # Three distinct SDIRK10 outsiders among the first five stages
 
-In the five-Gaussian-pool case with exactly three physical outsiders, prior results force all three outsider abscissae to be distinct and all three occurrences to be among the first five physical stages. Here we exclude the nonbinary and at-least-three-dirty branches when the first-three parameter is zero. A dirty stage means a nonzero quadratic defect. This does not exclude the remaining one- or two-dirty binary configurations, or give a new unrestricted bound.
+In the five-Gaussian-pool case with exactly three physical outsiders, prior results force all three outsider abscissae to be distinct and all three occurrences to be among the first five physical stages. Here we exclude the nonbinary and at-least-three-dirty branches when the first-three parameter is zero. A dirty stage means a nonzero quadratic defect. The last section also excludes the two-dirty binary configuration, leaving only one dirty stage when the first-three parameter is zero. This is not a new unrestricted bound.
 
 ## Three distinct early outsiders: the zero-kappa nonbinary exit
 
@@ -108,3 +108,105 @@ The degree-at-most-five expression has the exact \(Q\) factor: at the original \
 It has the exact \(T=(X-1)Q\) factor (same original exterior identities and both \(P_{\rm G},D_2\) zero at \(1\)). Both denominators \(Q(v),T(v)\) are nonzero since \(v\) is genuinely distinct and outside. The full cubic anchor \(F/Q\) and the degree-at-most-two \(H/T\) generate the unit ideal in each normalized Gaussian diagonal role. This rules out the final actual fifth case and finishes \(d\le2\).
 
 **Exact receipt.** In the shared runner, the assertion-enabled mode --three-distinct-outsiders-three-early-zero-kappa-binary-many-dirty exits zero with empty stderr, stdout SHA 631e92dfe55ca0c5a0be42b412b46afea4a553668a674cde53eb2db0a0bb7852. The five Gaussian STAR/AP/cubic-anchor products at split prime \(211\) are \((34,48,98),(143,160,98),(44,202,98),(188,38,98),(182,72,98)\). The AP ideal uses the full cubic leading unit (both signs in the irreducible quadratic coefficient algebra), and each of the five companion ideals is actually checked. All 48 predecessor stdout/stderr/exit triples are byte-identical. This is a narrow written theorem with exact replay; no additional binary \(d\le2\) branch is excluded here.
+
+## Three distinct early outsiders: no two dirty rows in binary zero kappa
+
+**Result.** For real strict width-fifteen SDIRK of ordinary rooted order at least ten with exactly five nonzero pooled Gaussian abscissae and exactly three physical outsiders at three distinct labels, all among the first five, the binary zero-\(\kappa\) chart cannot have exactly two dirty sites. This covers both true STAR and AP openings. With the previous nonbinary and three-dirty exclusions, this reduces all zero-\(\kappa\) three-early cases on distinct labels to the binary one-dirty case. It excludes neither that case nor nonzero-\(\kappa\) three-early or unrestricted width.
+
+Use the actual saturated \(E_i,F_i\), \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ K=qM,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ h=Lg,\ \mu=J-I\). Singleton ingress pays \(qG=KG=0\), all individual exterior \(q,K\) zero, Gaussian \(\gamma\) and the actual last-five non-invariance gate with four active terminal Gaussian \(K\) labels. Zero \(\kappa\) forces the initial exterior values \(y,z\) at rows 2,3. The third different outside label \(\zeta\) occurs at fourth or fifth; all three are clean because \((X-I)g=0\). Use \(v=x_4,w=x_5\), \(Q=(X-y)(X-z)\), \(T=(X-1)Q\), the actual interpolant \(U\) of \(g\) at \(1,y,z\) and \(m=\mu U\), and genuine \(f=g-U(X)\mathbf1\). The clean fourth and invertible first-four \(V=(1,x,x^2,g)\) are paid by the literal local identities, irrespective of its clock: a dirty repeat of \(1\) would give identical strict targets and a padded duplicate of row one, and otherwise \(f_4=-U(v)\ne0\). The true \(F_4=\operatorname{span}(g,h,Xh,j)\) uses \(j=N^2g\) in STAR and \(j=-Mf\) in AP, with \(j_y=j_z=0,\ j_4\ne0\). The pure hull \(P_{\rm G}=P(\gamma X)\) is in \(F_5\) by the five paid marks.
+
+The signed singleton count applies: \(q\operatorname{diag}h=0\) and pooled \(Kh,qh,qh^2,qj\) vanish. With ten clean Gaussian sites there is one extra above four terminal clean pairs and a clean nonterminal singleton. Thus at most one Gaussian label has any nonzero clean \(h\), which we call visible. If there is one, its extra is consumed. The nonterminal \(Kj\)-pool vanishes (minimum singleton with \(K=0\), or visible pair with a nonzero dead \(h\) whose \(K\), and then the other's \(K\), vanish). Four pure marks of the true \(K\operatorname{diag}j\in\operatorname{Ann}(E_3)\) give all Gaussian \(Kj\)-pools zero. Signed minimum-pair and one-extra-group arguments now make \(j\) proportional to \(h\) on the visible clean group and zero on all other clean Gaussians. If there is no visible \(h\), the Gaussian \(Kj\)-pools are either all zero or all nonzero (four marks on five distinct labels). These statements use the actual signed weights.
+
+The actual \(E_4\) dirty separator from the preceding three-dirty proof applies to the two dirty sites: \(\operatorname{Ann}(E_4)\) has the preimage \((q\mathcal P_3(Y)+\operatorname{span}(K,KY))M\), with preimages zero on dirty sites, so the negative-unit diagonal of \(M^{-1}\) at the last supported dirty index forbids a dirty-supported annihilator row. In particular if dirty \(h\)'s equal, they are \(1/2\) and the two dirty \(j\)'s differ. Whenever both dirty axes belong to \(F_5\), an \(X\)-invariant clean \(F_5\) space lifts to \(F_5\) and then to \(E_5=\mathcal P_4(x)+F_5\) using the hull. The actual terminal-five gate excludes it. All carriers below are spaces of actual clean restrictions, not assertions of an invariant global \(W\) absent a dimension payment.
+
+### Unequal dirty cubic defects
+
+The actual \(g,gh\) span both dirty axes, so the clean \(F_5\) space has dimension at most four. If there is a visible Gaussian, its single \(h\)-line plus the three distinct outside coordinate axes form an \(X\)-invariant clean carrier of dimension four. It contains \(h\mathcal P_2,P_{\rm G},j,Xj\). Here the actual \(h\mathcal P_2\) has rank three on the original \(y,z\) and the visible label. If the hull escapes that bank, the carrier is full and invariance contradicts the terminal gate. Otherwise \(P_{\rm G}=hD_2\) on clean, so the third outside \(h\) is nonzero too. If \(j=hA_2\) is in the bank, its quadratic coefficient vanishes at \(y,z\) and is nonzero by the true clean fourth \(j_4\ne0\). Hence \(XA_2\) cannot be quadratic on the four distinct \(h\)-support labels. Therefore either \(j\) or \(Xj\) escapes the rank-three bank, filling the forbidden carrier.
+
+If there is no visible \(h\), then \(h\mathcal P_2+P_{\rm G}\) spans all three clean exterior axes: if the third outside \(h\) is zero the hull adds its axis; otherwise the h-quadratics already span. If two distinct Gaussian labels have any clean nonzero \(j\), the added \(j,Xj\) give two independent directions modulo the exterior axes, exceeding rank four. If exactly one does, it adds a single eigendirection on that label, fills the clean rank-four image and contradicts invariance. Thus \(h=j=0\) on all clean Gaussians. The actual fourth is \(\zeta\) (a clean Gaussian fourth has \(h_4\ne0\)). Now the literal fifth comparisons from the preceding three-dirty proof apply with these same zero clean reads: a clean Gaussian fifth is impossible in STAR and AP, and a dirty STAR fifth at \(1\) duplicates row one since the same true phase has \(v\ne1\). Only AP dirty fifth is left. Its actual first-five fit requires
+\[
+    F(v)=0,\quad F=\big[B(1)U+(X+1)(B m-B_h\mu m)\big]/Q ,
+\]
+using \(B_h,B\) of the old AP profile, with full cubic lead as in that prior proof. The three exterior labels are already used and the sixth is clean Gaussian, since rows one and five consume both dirty sites. The true degree-three input \(S(X)\mathbf1-2S(1)g\), \(S=(X-v)Q\), has all five prior reads zero. The actual \(F_4\) error vanishes at the clean Gaussian sixth where \(h=j=0\), so \(\mu S(x_6)=0\). All twenty-five affine companions \(\mu(XQ)(s)-v\mu Q(s)\) are coprime with the paid cubic anchor. This completes unequal dirty \(h\).
+
+### Equal dirty cubic defects: clean carrier and low \(Kj\)
+
+In this branch both dirty \(h\)'s are \(1/2\). A dirty fifth would match actual \(g,h,x\) and \(d=2(g+h)/3\) of row one, so the true \(V\) tap comparison gives a padded duplicate. Thus fifth is clean. When there is a visible Gaussian it must be the Gaussian of rows four/five: a Gaussian fourth has \(h_4\ne0\); if fourth is outside and the Gaussian fifth had \(h=0\), the signed proportionality just proved also gives \(j=0\) at that fifth, contradicting the prior true clean-zero fifth tests. Denote the actual visible label by \(s\).
+
+On clean sites the \(X\)-invariant rank-four carrier now consists of the \(h\)-line at \(s\) and the three distinct outside axes. It contains \(h\mathcal P_2,P_{\rm G},j,Xj\). If either \(P_{\rm G}\) or \((X-I)j\) escapes the rank-three \(h\mathcal P_2\) bank, we get four independent clean spanning profiles all with equal dirty reads: \(h\) is equal on dirty at \(1\), the hull is zero there, and \((X-I)j\) is zero there. Subtract a fit of clean \(j\) to obtain a second dirty-only column from its true dirty difference. This pays both dirty axes, so the carrier would be the whole clean \(F_5\) image and invariant, contradiction. Hence there are actual clean identities
+\[
+           P_{\rm G}=hD,\qquad (X-I)j=h\,C Q .
+\]
+Here \(D\) is the quadratic interpolant of \(P_{\rm G}/h\) at the true \(y,z\) and zero at \(s\); \(h_\zeta\ne0\). The second quadratic vanishes at the two original outside \(j=0\) sites, and the scalar \(C=(s-1)j_s/(Q(s)h_s)\) is determined by the true visible fourth or fifth.
+
+**STAR with visible \(s\).** The actual phase is \(l(3v-2w-1)=0\) for \(l=N_{54}\), because \(N^2 f_5=0\) and its true sole possible f-defect source is fourth; no local assumption about the exterior numerical value enters. If \(s=1\), \(C=0\) forces \(j_\zeta=0\). Fourth outside would have \(j_4=-U(\zeta)/2\ne0\); fifth outside with \(v=1\) forces \(l=0\) and the same nonzero fifth ratio, contradiction. Thus \(s\ne1\). If \(l=0\) both actual early clean readings are \(h_a=3m(a)/4,\ j_a=-U(a)/2=Q(a)/4\). The two necessary polynomials are \( (X-1)m(s)-(s-1)m(X)\) and \( (4/3)P_{\rm G}-mD\). Cancel \(X-s\) in the former and \(Q(X-s)\) in the latter by the true initial/visible evaluations. The twenty retained quadratic comparisons are nonzero. If \(l\ne0\), one of \(v,w\) is the fixed \(s\) and the other is fixed by the literal factor. For outside fourth \(v=(2s+1)/3\), the hull at \(v\) already fails the twenty tests. For outside fifth \(w=(3s-1)/2\) and \(v=s\), put \(n=(Nf)_5\), \(b=4/3\). The actual \(h_w=(m(w)+n)/b,\ j_w=[-U(w)-(w-v-2)n]/2\) give the two affine constraints
+\[
+ \begin{split}
+ D(w)n&=bP_{\rm G}(w)-D(w)m(w),\\
+ [-b(w-1)(w-v-2)-2C Q(w)]n&=b(w-1)U(w)+2C Q(w)m(w).
+ \end{split}
+\]
+Their actual necessary cross is nonzero in all twenty roles. This does not choose a fifth \(n\) or presume either slope nonzero in the proof.
+
+**AP with visible \(s\).** Use the genuine \(Nf\) fit with \(B_h\) and \(B(X)\) as before. For any true clean fifth \(w\), with \(n=(Nf)_5\),
+\[
+ h_w=(m(w)+n)/B_h,\quad j_w=-U(w)-(w-v-2)n,\quad
+ (\mu m)(w)=B(w)h_w+C(v)j_w,\quad
+ C(v)=[B(v)m(v)-B_h(\mu m)(v)]/[B_h U(v)] .
+\]
+This is entirely supported by the actual first-four fit; \(U(v)\ne0\) irrespective of \(v\) being Gaussian.
+
+If fifth is outside, \(v=s\) and \(C\) is fixed. Substitute \(h_w=P_{\rm G}(w)/D(w),\ j_w=C Q(w)P_{\rm G}(w)/[(w-1)D(w)]\) into the actual commutator and \(\mu m\) fit. Clearing only the paid \(D(w)\) and \(w-1\), the two polynomials are
+\[
+\begin{split}
+ &(X-1)D\,\mu m-P_{\rm G}[(X-1)B+C(s)C Q],\\
+ &(X-1)D[U-(X-s-2)m]+P_{\rm G}[C Q+(X-1)(X-s-2)B_h].
+\end{split}
+\]
+They have degree at most seven. Both have the exact old \(Q\) factors by the original reads, the visible factor \(X-s\) by \(P_{\rm G}(s)=D(s)=0\), and the extra \(X-1\) by the explicit factor and \(P_{\rm G}(1)=0\). If \(s=1\), \(C=0\) and \(D(1)=P_{\rm G}(1)=0\) give the actual double factor. The retained cubics have unit-ideal test in all twenty-five roles.
+
+If fourth is outside, \(w=s\), the unknown is \(v\) and the hull gives \(H=B_hP_{\rm G}-mD=0\) at \(v\) with exact factor \(Q(X-s)\), leaving the full quadratic. At fourth \(h_v=m(v)/B_h,\ j_v=-U_2Q(v)\), so \(C=-(v-1)U_2B_h/m(v)\) with \(m(v)\ne0\) by the paid hull. At the actual \(s\) intersect the true two linear equations in \(n\): the \(\mu m\) fit multiplied by \(B_h U(v)\), and \((s-1)m(v)j_s=-(v-1)U_2B_h h_s Q(s)\), using the displayed actual response for \(j_s,h_s\). Their eliminated cross as a polynomial in \(v\) has exact \(Q(X-s)\) factors: at \(y,z\) the first cleared linear row vanishes by \(U=B m-B_h\mu m=0\), and at \(s\) both cleared equations have \(n=0\) by the genuine earlier formula. The retained true cross and quadratic hull are coprime in every one of the twenty-five roles. This completes all visible cases.
+
+**No visible \(h\), zero pooled \(Kj\).** Now \(h=0\) on clean Gaussians, and only the sole extra group can have any \(j\)-read. The fourth must be \(\zeta\); the clean Gaussian fifth must have \(j_5\ne0\), for the actual clean \(h=j=0\) tests already exclude it. If that group \(w\ne1\), \((X-I)j\) supplies a nonzero Gaussian \(j\)-line with zero dirty reads. Together with the three exterior axes from \(h\mathcal P_2+P_{\rm G}\) (equal dirty reads) this spans a carrier for all clean \(j\) and its own lifts; subtract the fit from \(j\) to give the independent second dirty-only axis and force forbidden invariance. Hence \(w=1\). STAR then has \(v\ne1\), so phase makes \(l=0\) and the Gaussian fifth \(h_5=3m(1)/4\ne0\), contradiction. In AP \(n=-m(1)\), \(j_5=-U(1)-(v+1)m(1)\), and the actual fifth yields
+\[
+          B_h U(v)(\mu m)(1)
+     -[B(v)m(v)-B_h(\mu m)(v)]\,[-U(1)-(v+1)m(1)]=0 .
+\]
+Divide the exact old \(Q\), obtaining a full cubic. Let \(R_3\) interpolate \(h_y,h_z,h_v=m(v)/B_h,0\) at \(y,z,v,1\). The true \(\phi=h-R_3(X)\mathbf1-g\) vanishes at both equal dirty sites, the three outsiders, and every clean unit-clock stage. Its first clean Gaussian at a different label has literal \(N\phi=0\) and zero \(F_4\) error there (only \(1\) can carry clean \(j\)). Thus \(\mu R_3(s)=0\). The twenty cleared cubic companions (interpolate at \(1,y,z\) then add a multiple of \(T\)) are coprime to the AP fifth anchor. This completes the low-\(Kj\) case.
+
+### Equal dirty \(h\), invisible clean \(h\), and all \(Kj\)-pools nonzero
+
+Every Gaussian group now needs at least two clean sites with nonzero \(K\); there are ten clean Gaussians, hence exactly five clean pairs. Their actual \(j\)-reads are different by nonzero pooled \(Kj\) and opposite \(K\). In particular some clean \(j\) is nonzero at every Gaussian label. With invisible \(h\), \(h\mathcal P_2+P_{\rm G}\) spans the three exterior axes, and has equal dirty reads on all its true lifts. The independent Gaussian affine \(j\)-directions of \(j,Xj\) give rank five altogether, therefore the full clean \(F_5\) image. Its actual dirty kernel is precisely \(\mathbb Rg\). For any true \(F_5\) profile whose clean Gaussian part is \(\ell(X)j\), the difference of its two dirty reads is exactly \(\ell(1)\Delta j\), with \(\Delta j\ne0\) paid by the \(E_4\) separator. This follows by subtracting the exterior fit and \(\ell(X)j\), leaving only a dirty-only multiple of \(g\); it is a real dirty comparison, not an assignment of a model to an unseen row.
+
+Again fourth is the outside \(v=\zeta\) and fifth is clean Gaussian \(w\); \(j_w\ne0\) because the true clean zero-\(h,j\) fifth tests exclude their simultaneous vanishing. In STAR \(l\ne0\) from \(h_w=0,m(w)\ne0\), so \(v=(2w+1)/3\) and \(w\ne1\). In AP \(h_w=0\) gives \(n=-m(w)\), and the required polynomial
+\[
+ \big([B m-B_h\mu m]\,j_w(v)-B_hU\,(\mu m)(w)\big)/Q=0,
+ \qquad j_w(v)=-U(w)+(w-v-2)m(w),
+\]
+has degree at most three, with exact \(Q\) at old \(y,z\) by the first-three fits. Its full leading term is paid at the split place. The same local formulas give \(h_v=m(v)/B_h,\ j_v=-U(v)\) in AP or \(h_v=3m(v)/4,\ j_v=-U(v)/2,\ j_w(v)=[-U(w)+(w-v-2)m(w)]/2\) in STAR.
+
+We use four literal first-five nulls \(u_i\in E_4\). Let \(P_4^*(X)=(X-y)(X-z)(X-v)(X-w)\); take its pure column minus \(2P_4^*(1)g\). The other three are the true \(h,Xh,j\) minus their unique cubic fits on the actual four clean labels \(y,z,v,w\), corrected by a multiple of \(g\) to kill the literal first row. Their scalar models \(p_i\) are \(P_4^*\) and the negatives of those cubics. We use all four with the same nonzero scale \(\Delta=(v-y)(v-z)(v-w)\), so their scalar coefficients are polynomials in \(v\) before reduction (the remaining denominators are differences of fixed known \(y,z,w\)). In the following let \(p(x_*)\) denote the row of four scalar reads at \(x_*\), and \(c\) the row of their \(j\)-coefficients, namely \((0,0,0,\Delta)\). On clean Gaussian \(x_*\), \(u(x_*)=p(x_*)+j_{x_*}c\) because \(h=0\); on the second dirty row, \(u(d)=j_d c\) because \(g,h,x\) match row one and the row-one \(j\) and inputs are zero.
+
+For each \(u_i\), the true clean Gaussian error of \(Nu_i\) has form \(\ell_i(X)j\) with \(\ell_i\) affine by the clean bank. On the second dirty site, \(Nu_i(d)=\ell_i(1)j_d\) by actual dirty difference (same model read at \(1\)). At the literal fifth \(w\), all strict reads are zero, so \(\ell(w)=-W/j_w\) where \(W=(\mu p)(w)\) is the vector of four models. In the exact checks \(W,c\) are independent. We distinguish the two true sixth roles.
+
+* **Sixth dirty.** Its actual \(Nu\)-row is zero by the five nulls, and \(j_d\ne0\), so \(\ell(1)=0\). If \(w=1\) this contradicts \(W\ne0\); otherwise \(\ell(s)=(s-1)W/[(1-w)j_w]\). At the clean Gaussian seventh \(s\) the strict read is a scalar times \(c\), since only predecessor six can have nonzero \(u\). Therefore \((\mu p)(s)+j_s\ell(s)\in\mathbb R c\). At \(s=w\) independence forces \(j_s=j_w\), impossible in the same clean Gaussian pair. For fresh \(s\) the three rows \((\mu p)(s),W,c\) have rank three by the exact tests, contradiction.
+
+* **Sixth clean Gaussian \(t\).** If it repeats \(w\), the literal zero strict read and \(W\ne0\) force the same \(j\), contradiction. Otherwise \(T_0=(\mu p)(t)\ne0\) by the exact checks, so \(j_t\ne0\) by the actual \(Nu_6=0\). The true affine fit is
+\[
+                 \ell(s)=\big[(s-t)W/j_w-(s-w)T_0/j_t\big]/(t-w).
+\]
+The four rows \(a=p(t), c,W,T_0\) are independent in every exact role. On a dirty seventh the actual \(Nu\)-row is \(j_d\ell(1)\) and also a scalar times \(a+j_t c\) (sole potentially nonzero predecessor six). This is impossible: \(\ell(1)\) is a nonzero vector in the other two-dimensional span because \(t\ne w\). On a clean Gaussian seventh \(s\), writing \(S_0=(\mu p)(s)\), the actual strict prefix gives
+\[
+                        S_0+j_s\ell(s)=\tau(a+j_t c)
+\]
+for one genuine tap \(\tau\), not selected in the arithmetic. A repeat at \(s=w,t\), by independence, forces respectively \(j_s=j_w,j_s=j_t\), impossible. Otherwise define \(D_a,D_c,D_W,D_T\) as the determinants obtained by replacing the indicated row of \((a,c,W,T_0)\) by \(S_0\). Coordinates in that actual basis imply \(D_c=j_tD_a\) and \(D_W(s-w)j_w+D_T(s-t)j_t=0\). The true necessary cross is
+\[
+                    D_W(s-w)j_w D_a+D_T(s-t)D_c=0 .
+\]
+It is excluded in every exact fresh choice. The deduction does not divide by \(D_a\) or by the seventh \(j_s\). This is the actual independent next-row comparison completing the two-dirty case.
+
+### Exact receipt
+
+Run `python3 -B sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-zero-kappa-binary-two-dirty` with assertions enabled: exit zero, empty stderr, stdout SHA 618c56b527fb3baf1160fe132af2f49dec30face36a46976c7b7dbdd15d6e487. All 49 prior stdout/stderr/exit triples are byte-identical.
+
+The carrier tests use split prime 211 and report four AP families of sizes 25, 20, 25, 25 across the five diagonals and three STAR families of twenty roles each. The paid anchor degrees are respectively cubic/cubic/cubic/quadratic and STAR quadratic (other STAR tests are explicit values). The high-\(Kj\) four-row tests use split 1579, with both quadratic signs retained at its nonsquare \(2\). Their AP full cubic anchors have unit leads; all companions are checked as a unit ideal after passage to that monic finite module, and STAR evaluates only at the actual forced affine \(v\). This is exact arithmetic with degree caps and literal factor identities as displayed, not a reduction of an unknown actual outsider or a Lean certificate. Only binary two-dirty zero-\(\kappa\) three-early is newly excluded.

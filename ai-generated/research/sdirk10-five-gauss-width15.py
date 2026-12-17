@@ -1784,6 +1784,195 @@ def three_distinct_three_early_zero_kappa_binary_many_dirty():
     print("25 STAR Gaussian fifth, 25 AP Gaussian fifth, 5 AP dirty fifth ideals:",receipt)
 
 
+def three_distinct_three_early_binary_two_dirty_carriers():
+    place(211,(55,82,106,130,157))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,_=binary_distinct_polynomials(K)
+    one=s(1)
+    X1=[s(-1),one]
+    receipts=[]
+    for is_ap in (True,False):
+        if is_ap:
+            y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
+            C0=ap(pm(B,m0),neg(ps(m2,bh)))
+            F=strip(ap(ps(U,pe(B,one)),pm([one,one],C0)),(y,z))
+            j5=ap([s(-half)],ps([one,one],sc(pe(m0,one),-1)))
+            F1=strip(ap(ps(U,times(bh,pe(m2,one))),neg(pm(C0,j5))),(y,z))
+            H2=interp((y,z,one),(hy,hz,[]))
+            MH,MT=strict(H2),strict(T)
+            MX,MQ=strict([[]]+Q),strict(Q)
+        else:
+            y,z,hy,hz=(2,1),(2,q(-1)),(half,half),(half,q(-half))
+            Q=[s(2),s(-4),one]; U=ps(Q,s(-half)); m0=strict(U); bh=s(4*inv(3))
+        rows=[]
+        for ga in nodes:
+            Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
+            Py,Pz=times(pe(Pg,y),iv(hy)),times(pe(Pg,z),iv(hz))
+            a0,a1,a2,a3=[],[],[],[]
+            for w in [q(x*inv(ga)) for x in nodes]:
+                b=s(w)
+                if is_ap:
+                    a0.append(ideal(F,3,[pe(MX,b),sc(pe(MQ,b),-1)]))
+                    if w!=1:
+                        a1.append(ideal(F1,3,ap(ps(T,times(bh,pe(MH,b))),
+                                                ps(ap(m0,neg(ps(H2,bh))),pe(MT,b)))))
+                elif w==1:
+                    continue
+                D=interp((y,z,b),(Py,Pz,[]))
+                h_s=times(pe(m0,b),iv(bh))
+                j_s=sc(pe(U,b),-1 if is_ap else -half)
+                k=times(sc(j_s,w-1),iv(raw(times(h_s,pe(Q,b)))))
+                hull=ap(ps(Pg,bh),neg(pm(m0,D)))
+                H=strip(hull,(y,z,b))
+                if is_ap:
+                    bs=[s(-w-2),one]
+                    Cv=times(pe(C0,b),iv(raw(times(bh,pe(U,b)))))
+                    a5=ap(pm(pm(X1,D),m2),neg(pm(Pg,ap(pm(X1,B),ps(Q,times(Cv,k))))))
+                    b5=ap(pm(pm(X1,D),ap(U,neg(pm(bs,m0)))),
+                          pm(Pg,ap(ps(Q,k),ps(pm(X1,bs),bh))))
+                    a2.append(ideal(strip(a5,(y,z,b,one)),3,strip(b5,(y,z,b,one))))
+                    bs0=[s(w-2),s(-1)]
+                    A4=ap(ps(U,pe(B,b)),neg(pm(bs0,C0)))
+                    B4=ap(ps(U,plus(times(bh,pe(m2,b)),sc(times(pe(B,b),pe(m0,b)),-1))),
+                          ps(C0,pe(U,b)))
+                    C4=ap(ps(pm(bs0,m0),s(1-w)),ps(X1,times(U[2],pe(Q,b))))
+                    D4=ap(ps(m0,sc(pe(U,b),w-1)),neg(ps(X1,times(U[2],times(pe(Q,b),pe(m0,b))))))
+                    a3.append(ideal(H,2,strip(ap(pm(A4,D4),neg(pm(B4,C4))),(y,z,b))))
+                else:
+                    zero_tap=strip(ap(ps(X1,pe(m0,b)),ps(m0,s(1-w))),(b,))
+                    a0.append(ideal(H,2,zero_tap))
+                    a1.append(nm(pe(hull,s((2*w+1)*inv(3)))))
+                    v=s((3*w-1)*half)
+                    Dv,mv,Uv,Qv=pe(D,v),pe(m0,v),pe(U,v),pe(Q,v)
+                    Jn=plus(sc(times(bh,times(plus(v,s(-1)),plus(v,s(-w-2)))),-1),
+                            sc(times(k,Qv),-2))
+                    J0=plus(times(bh,times(plus(v,s(-1)),Uv)),sc(times(k,times(Qv,mv)),2))
+                    n0=plus(times(bh,pe(Pg,v)),sc(times(Dv,mv),-1))
+                    a2.append(nm(plus(times(Jn,n0),sc(times(Dv,J0),-1))))
+            tests=((a0,5),(a1,4),(a2,5),(a3,5)) if is_ap else ((a0,4),(a1,4),(a2,4))
+            rows.append(tuple(prod_nonzero(r,nr) for r,nr in tests))
+        receipts.append(rows)
+    print("Binary two dirty and three distinct early: carrier cases at p211")
+    print("AP unequal-h / invisible zero-Kj / visible fifth / visible fourth; STAR visible three phases:",receipts)
+
+
+def three_distinct_three_early_binary_two_dirty_high_kj():
+    from itertools import combinations, permutations
+    place(1579,(403,772,790,808,1177))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,_=binary_distinct_polynomials(K)
+    one=s(1)
+    def prod(A):
+        r=[one]
+        for b in A:
+            r=pm(r,b)
+        return r
+    def poly_add(A,B):
+        nr=max(len(A),len(B))
+        return [ap(a,b) for a,b in zip(A+[[]]*(nr-len(A)),B+[[]]*(nr-len(B)))]
+    def poly_scale(A,b):
+        return [pm(a,b) for a in A]
+    def poly_eval(A,x):
+        r=[]
+        for a in reversed(A):
+            r=ap(a,ps(r,x))
+        return r
+    def poly_strict(A):
+        return poly_add([[]]+[ps(a,s(inv(i+1))) for i,a in enumerate(A)],[neg(a) for a in A])
+    def determinant(A):
+        nr=len(A)
+        val=[]
+        for perm in permutations(range(nr)):
+            odd=sum(perm[i]>perm[j] for i in range(nr) for j in range(i+1,nr))%2
+            entry=prod(A[i][j] for i,j in enumerate(perm))
+            val=ap(val,neg(entry) if odd else entry)
+        return val
+    receipts=[]
+    for is_ap in (True,False):
+        if is_ap:
+            y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
+            C0=ap(pm(B,m0),neg(ps(m2,bh)))
+        else:
+            y,z,hy,hz=(2,1),(2,q(-1)),(half,half),(half,q(-half))
+            Q=[s(2),s(-4),one]; U=ps(Q,s(-half)); m0=strict(U); bh=s(4*inv(3))
+        rows=[]
+        for ga in nodes:
+            gs=[q(x*inv(ga)) for x in nodes]
+            heads,dirty_sixth,clean_sixth,clean_fresh=[],[],[],[]
+            for w in gs:
+                if not is_ap and w==1:
+                    continue
+                b=s(w)
+                us,ms=pe(U,b),pe(m0,b)
+                jw=ps([plus(sc(ms,w-2),sc(us,-1)),sc(ms,-1)],s(1 if is_ap else half))
+                if is_ap:
+                    F=strip(ap(pm(C0,jw),neg(ps(U,times(bh,pe(m2,b))))),(y,z))
+                    def check(*B):
+                        return ideal(F,3,*B)
+                else:
+                    v=s((2*w+1)*inv(3))
+                    def check(*B):
+                        return next((nm(pe(A,v)) for A in B if nm(pe(A,v))),0)
+                roles=y,z,b
+                Delta=prod([sc(x,-1),one] for x in roles)
+                def X_minus_v(L0):
+                    return poly_add([[]]+[[x] for x in L0],[[[],sc(x,-1)] for x in L0])
+                def cleared_fit(values,moving):
+                    out=poly_scale([[a] for a in Delta],moving)
+                    for x,f in zip(roles,values):
+                        other=[a for a in roles if a!=x]
+                        small=prod([sc(a,-1),one] for a in other)
+                        den=times(plus(x,sc(other[0],-1)),plus(x,sc(other[1],-1)))
+                        coef=pm(ps(small,sc(iv(den),-1)),f)
+                        out=poly_add(out,poly_scale(X_minus_v(small),coef))
+                    return [neg(a) for a in out]
+                hv=ps(m0,iv(bh))
+                jv=ps(U,s(-1 if is_ap else -half))
+                models=[poly_scale(X_minus_v(Delta),Delta),
+                        cleared_fit(([hy],[hz],[]),hv),
+                        cleared_fit(([times(y,hy)],[times(z,hz)],[]),[[]]+hv),
+                        cleared_fit(([],[],jw),jv)]
+                prim=list(map(poly_strict,models))
+                c=[[],[],[],Delta]
+                W=[poly_eval(a,b) for a in prim]
+                heads.extend((check(jw),check(*W[:3])))
+                for t in gs:
+                    if t==w:
+                        continue
+                    x=s(t)
+                    T0=[poly_eval(p,x) for p in prim]
+                    dirty_rows=(W,c,T0)
+                    mr=[determinant([[row[i] for i in ix] for row in dirty_rows])
+                        for ix in combinations(range(4),3)]
+                    dirty_sixth.append(check(*mr))
+                    at=[poly_eval(p,x) for p in models]
+                    clean_sixth.append(check(*T0))
+                    clean_sixth.append(check(determinant([at,c,W,T0])))
+                    for ss in gs:
+                        if ss in (w,t):
+                            continue
+                        S=[poly_eval(p,s(ss)) for p in prim]
+                        Da=determinant([S,c,W,T0])
+                        Dc=determinant([at,S,W,T0])
+                        Dw=determinant([at,c,S,T0])
+                        Dt=determinant([at,c,W,S])
+                        G0=ap(ps(pm(pm(Dw,jw),Da),s(ss-w)),ps(pm(Dt,Dc),s(ss-t)))
+                        clean_fresh.append(check(G0))
+            nr=5 if is_ap else 4
+            rows.append(tuple(prod_nonzero(v,count) for v,count in
+                              ((heads,2*nr),(dirty_sixth,4*nr),(clean_sixth,8*nr),(clean_fresh,12*nr))))
+        receipts.append(rows)
+    print("Binary equal-h two dirty and no h-visible Gauss, nonzero Kj: p1579")
+    print("AP / STAR actual head, dirty-sixth, clean-sixth, fresh seventh:",receipts)
+
+
+def three_distinct_three_early_binary_two_dirty():
+    three_distinct_three_early_binary_two_dirty_carriers()
+    three_distinct_three_early_binary_two_dirty_high_kj()
+
+
 def three_distinct_binary_one_dirty():
     three_distinct_binary_two_visible()
     three_distinct_binary_one_visible()
@@ -3619,6 +3808,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-zero-kappa-binary-two-dirty" in argv[1:]:
+    three_distinct_three_early_binary_two_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-many-dirty" in argv[1:]:
     three_distinct_three_early_zero_kappa_binary_many_dirty()
 elif "--three-distinct-outsiders-zero-kappa-binary-one-dirty" in argv[1:]:

@@ -454,3 +454,85 @@ The dense uniform fifth has 1800 roles, inherited profile guards \([11877,11877,
 ### Separate averaging corollary
 
 Suppose instead an original real ordinary width-twenty DIRK14 tableau has at most eight distinct numerical clocks, exactly one physical unit before the literal terminal, and all genuine forward sixth pures vanish at every original nonzero-weight row. Then **at least seven distinct numerical clock labels are repeated physically**. Indeed the tracked latest-live averaging first forces exactly eight positive Lobatto pools, preserves all ordinary output identities and sixth silence, and leaves the numerical clocks unchanged. It assigns each nonzero pool to its last originally live coordinate (the literal unit terminal remains weighted). Thus the new twelve dead coordinates occupy exactly those clock labels with repeated physical occurrences. The unique nonliteral unit is now the sole exterior physical site; every other repeated label is shared with a nonterminal weighted mate. The result above rules out at most six such labels. Nonnegative weights guarantee the pre-averaging sixth silence by the true rooted square test. This is a necessary repetition count only; it does not exclude seven/eight repeated labels or say anything about more than one preterminal unit.
+
+## One actual cubic axis: a universal three-passive scalar relation
+
+**Scope.** In an actual real twenty-stage order-fourteen DIRK word in the tight stage-count case, suppose the true cubic \(d=\Delta X^2\) has one numerical block and the true fifth has rank three. The first two nonzero seeded head/observer clocks \(u,v\) are distinct; after concentrating \(d\) at its actual first head, \(v\) is the first nonzero seeded passive clock. Assume that three distinct nonzero seeded passive clocks \(v,w,x\) exist, and choose their first actual occurrences in this order. Then
+\[
+                 \Xi(x)=vw(v+w)+(v^2-4vw+w^2)x=0.
+\]
+Neither \(w=u\) nor \(x=u\) is excluded. No assumption on intervening unseeded sites, numerical-zero rows, repeats, current diagonals, weighted sites, or fixed knots is needed. This gives a common analytic replacement for the final typed local calculation in the fixed and moving consumers below.
+
+### Actual flags and the entire strict match
+
+Write \(C,N,g\) for the carried clock, primitive and seed, \(\Delta p=Np(C)g-(Jp)(C)g\), \(Jp(X)=\int_0^X p\). Concentrate the initial nonzero \(d\) at the first actual seeded \(u\) by causal same-clock subtraction at its later copies, and normalize surviving nonzero seeds. The strict early rank gains through the fifth grade give \(f_2=0,f_3=1,f_4=2\) in the rank-three-fifth case; this is the stage-rank input to the scalar second-order identity, not an assumption that arbitrary DIRK tableaux have stage order two. The clock-commuting similarities preserve word/exact scalar flags and all actual diagonals; no rooted product is transported. Earlier nonzero seeded clocks before the head can only be numerical zero, so its scalar \(X\)-moment gives \(N_{uu}=u/2\) and its cubic is \(u^3/6\ne0\). Before the first passive \(v\), the only seeded positive-power donor is the actual head \(u\). For \(Z=N e_u\), the actual first and second scalar moments at \(v\) give
+\[
+ Z_v=-v^3/[6u(u-v)],\qquad
+ \alpha=(\Delta X^3)_v/Z_v=u(u-v)(2u-v)/2 .
+\]
+Here and below the head subscript on a coordinate means the particular physical head row/column, not a numerical pool.
+
+The fourth contains \(d,Z\). A rank-three fourth would be invariant because it would equal the fifth; an invariant rank-two fourth is likewise excluded by the actual grade-four enlargement guard (gain one is below two, [dead-weight counts §3](DIRK14-DEAD-WEIGHT-CLOCK-COUNTS.md)). Thus \(F_4=\langle d,Z\rangle\) and \(F_5=\langle d,Z,CZ\rangle\). On every passive site \(\Delta X^3=\alpha Z\), and the genuine \(\Delta X^4,NZ\) have affine multipliers of \(Z\). Write \(T\) for the affine multiplier of \(NZ\).
+
+Set
+\[
+ a=u(u-v),\quad s=v+w,\quad m=vw,\quad \ell=v-2w,\quad r=2v-w,
+ \quad R=X^2-sX+m,\quad q=XR,\quad k=q(u)-\alpha=a\ell/2.
+\]
+Strictly before the actual \(x\), **every** seeded passive site has clock in \(\{0,v,w\}\) by the choice of the first three passive labels. The only possibly nonzero input of \(q(C)g\) is therefore its actual head mark, even if \(w=u\) (in which case this mark is zero). Its true degree-three discrepancy gives the single identity
+\[
+                kZ_i=g_i Jq(c_i)
+\]
+at every strict passive site. In particular \(kZ_w=Jq(w)=w^3 r/12\). If \(\ell=0\), then \(k=0\) but \(r\ne0\), a contradiction. If \(r=0\), then \(Z_w=0\), yet the true \(\Delta(Xq)\) at that same actual \(w\) would force \(J(Xq)(w)=w^4(5v-3w)/60=0\), which is false. Hence \(\ell r\ne0\) without a half-clock estimate. The anchored degree-two interpolant \(P\) of \(Z_v,Z_w\) on \(0,v,w\) now matches \(Z\) at **all strict passive sites** in the form \(g_iP(c_i)\): at numerical zero or seed zero the identity gives zero, and at repetitions it gives the same seed-divided read. This also covers arbitrary interspersed passive rows physically, with no deletion or assumption \(\alpha\ne0\).
+
+### Earn and eliminate the actual current reads
+
+Let \(L\) be the affine multiplier of the genuine \(\Delta(Xq)\) on passives: it is the multiplier of \(\Delta X^4\) minus \(s\alpha\). Put \(B=J(Xq)-XJq\), \(D(X)=(u-X)q(u)+X\alpha-L(X)\), and \(M=T-Z_u+P(u)\) (so \(Z_u=u/2\)). The genuine degree-three and fourth scalar inputs at the actual current \(x\), with its normalized seed one and diagonal \(\delta=N_{xx}\), give
+\[
+        kZ_x+\delta q(x)=Jq(x),\qquad D(x)Z_x=B(x).
+\]
+The latter is the other primitive equation minus \(x\) times the first; the current diagonal cancels. For \(NZ\), the scalar \(P\) matches the entire strict passive cut and has true scalar primitive \(JP(x)\) (degree at most two, \(d_x=0\)). The only differences are the actual head \(Z_u-P(u)\), whose tap is \(Z_x\), and the actual current \(Z_x-P(x)\), whose tap is its own diagonal. Hence
+\[
+                  \delta(Z_x-P(x))=M(x) Z_x-JP(x).
+\]
+The same paid reads at \(v,w\) give \(D(y)Z_y=B(y)\) and \(M(y)Z_y=JP(y)\), since \(P(y)=Z_y\). These identities do not assign the head correction to another physical copy at the same clock.
+
+For direct verification the three interpolants and factorization are
+\[
+\begin{split}
+P&=\frac{X[ms+(3m-s^2)X]}{6a\ell},\\
+D&=-\frac{a[ms+(4s^2-21m)X]}{10r},\\
+M&=\frac{s^3-3sm+3(s^2-6m)X}{6\ell r},\qquad \Xi=ms+(s^2-6m)X,\\
+DJq-kB&=-aX^2R\Xi/(20r),\\
+MB-DJP&=X^2R(s-3X)\Xi/(120\ell r),\\
+B-DP+qD(s-3X)/(6a\ell)&=X^2R\Xi/(10\ell r).
+\end{split}
+\]
+These follow by substituting \(Z_v=-v^3/(6a),Z_w=w^3r/(6a\ell)\), integrating \(q=X^3-sX^2+mX\), and using \(\ell r=2s^2-9m\). In particular the two true equations for \(\delta\) and \(D Z_x=B\) imply
+\[
+0=\left[(DJq-kB)(B-DP)-qD(MB-DJP)\right](x)
+ =-\frac{a x^4 (x-v)^2(x-w)^2\Xi(x)^2}{200\ell r^2}.
+\]
+No division by \(D(x),Z_x,\delta,\alpha\), or by a gap from \(x\) or \(w\) to \(u\) is used. The constants actually divided by have already been paid. This proves the claimed relation.
+
+### Fixed knots and the moving nonidentity without a new replay
+
+The six proper pinned Lobatto clocks are the roots of
+\(D_6(X)=1-27X+225X^2-825X^3+1485X^4-1287X^5+429X^6\).
+At a place above \(5\) write \(\pi^6=5\). The polynomial \(D_6(3+X)\) is Eisenstein at \(5\) up to its unit leader: every lower coefficient is divisible by five and its constant is \(99955\), not divisible by \(25\). All normalized roots \(\xi_y=(y-3)/\pi\) are integral units and have the six distinct reductions \(\mu_6\) in \(\mathbb F_{25}\): \(\pi^{-6}D_6(3+\pi X)\) reduces to \(4(X^6-1)\). In particular, for three distinct proper roots,
+\[
+      \Xi(x)=9\pi(\xi_v+\xi_w-2\xi_x)\pmod{\pi^2}.
+\]
+If \(b_v+b_w=2b_x\) for their reductions in \(\mu_6\), the fifth power gives \(b_v^{-1}+b_w^{-1}=2b_x^{-1}\), hence \(b_vb_w=b_x^2\) and \(b_v=b_w=b_x\), impossible. Thus \(\Xi\ne0\) on distinct proper triples. With one fixed unit and two proper roots, \(\Xi\equiv1\pmod5\) in each slot. With one zero it is also a unit (\(vw(v+w)\) if \(x=0\), and \(xw^2\) or \(xv^2\) otherwise). These statements concern numerical roles; no zero role is an admissible nonzero passive.
+
+Consequently any orientation whose first three distinct nonzero seeded passive knots lie in \(S\cup\{1\}\) excludes a one-axis rank-three fifth, once the above actual ingress is paid. For the unpinned forward one-exterior chart, the exterior clock is numerical zero, the seven distinct live moving knots are the roots of \(P_\sigma=\sigma XD_6+(1-\sigma)L_7\), and numerical unit is only terminal. The causal concentration changes seeds at only \(u\), so at least six untouched nonzero seeded moving labels are available before terminal; the leading-two-seed theorem gives the true \(u,v\) in physical 2,3. The scalar multiplication norm of \(\Xi\) on the finite-free ordered distinct triple algebra is nonidentically zero by the test specialization \(\sigma=1\), whose simple roots are \(0,S\), all checked analytically above. Form the algebra before removing \(\sigma=1\), inverting only the leading coefficient and discriminant; the actual unpinned domain then omits \(\sigma=1\). Outside the finite zeros of this norm (and its denominators), the same relation excludes \(k_+=1,f_5^+=3\). This is generic only, preserves every historical exact receipt, and neither excludes any exceptional parameter nor supplies a fifth-only axis.
+
+### Exact pinned singleton early consequence
+
+For a genuinely new singleton exterior in the pinned \(m=6\) mask, suppose \(k_+=1\), hence \(f_5^+=3\) by the prior singleton theorem. The actual first physical rows are \(0,u,v\) with \(u,v\) distinct nonzero. In carried coordinates physical four cannot be seedless: its first three scalar moments would kill every earlier tap on \(0,u,v\), so its entire word row vanishes. A seeded zero or \(v\)-copy similarly has its exact degree-two pools equal to that real earlier row; pool its actual diagonal with that mate and subtract the mate causally to get the same zero row. Thus physical four supplies the next genuinely seeded passive \(w\ne0,v\), possibly \(u\). For physical five the true degree-zero through degree-three typed system on the four earlier physical columns has determinant, up to sign, \(k\,vw(w-v)\), nonzero by the proved \(w\)-read: subtract the lower scalar rows from the cubic to obtain the \(q\)-row with only its head correction. A seedless current is therefore a zero word row. At a seeded \(0,v,w\) repeat, pooling the current diagonal at its actual earlier nonaxis mate gives exactly the mate's padded solution; uniqueness and causal subtraction again kill the word. Full \(E_{11}\) forbids all such zero rows. Thus the actual \(x\) is physical five. This reasoning does not treat a repeated head and a repeated passive \(u\) as the same typed column.
+
+If the exterior were outside physical 3–5, the three passive \(v,w,x\) would all be proper fixed Lobatto clocks (there is no second exterior unit), contrary to the fixed guard. Thus the singleton genuinely new exterior is at physical 3, 4, or 5, and its value is a root of the displayed relation with the other two passive labels fixed proper. This is linear in a free \(x\), quadratic in a free \(v\) or \(w\). All physical 2–5 are dead: the head and \(v,w\) are detected already; for \(x\), the following guards also give nonzero \(Z_x\).
+
+At \(\Xi(x)=0\), \(D(x)=0\) would imply \(s^2=5m,\ x=s\), because \(D=-a[\Xi+3(s^2-5m)X]/(10r)\). If \(x\) is free, fixed \(v,w\) have \(s^2\equiv1\pmod5\); otherwise the other fixed proper \(z\in\{v,w\}\) and fixed \(x\) would satisfy \(x^2-5xz+5z^2=0\), also impossible modulo five. So \(D(x)\ne0\), and the actual first displayed factorization gives \(D(x)\delta q(x)=0\), hence the **actual physical five diagonal is zero**. If \(Z_x=0\), the cubic equation forces \(Jq(x)=0\). Here \(\Xi=0\) has \(s\ne0\), \(m=s^2 x/(6x-s)\); substituting in \(12Jq(x)/x^2=3x^2-4s x+6m\) gives \((3x-2s)(6x-5s)=0\). The first case forces \(\{v,w\}=\{s/3,2s/3\}\), already forbidden. The second gives \(24m=5s^2\), impossible modulo five for fixed \(v,w\), or \(10z^2-12xz+3x^2=0\) for fixed \(z,x\), also impossible modulo five. Thus \(Z_x\ne0\). The actual fourth is dead by the sixth mask; the carried fourth still has zero weighted reads since the causal concentration used the original dead \(d\) and the seed normalization is diagonal.
+
+The last paragraph uses only this genuine singleton \(k_+=1\) mask; it does not rule out physical 3–5, assert a nonzero exterior tap, or change any unrestricted interval.

@@ -4551,3 +4551,206 @@ proof above, a first proper9 in this exact branch can
 have only the critical double at 4/5 completed through8.
 It does not exclude that one-double remainder or any
 different first proper ordinal.
+
+
+## First proper nine with one completed double: numerical zero cannot occur at stage seven
+
+**Scope.** Retain the real strict aligned width-19 ordinary ERK12,
+proper nonlocal/no-local-\(L_6\), active mixed 15/16 inlet, wholly
+raw fifth, full raw rank-seven sixth, \(U=F_2=\mathbb Rd_0\),
+and the true \(\sigma=h\odot v,\ v=Ad_0\) normalization. All numerical
+\(h\)-pools are zero, while some numerical \(\sigma\)-pool is nonzero.
+Use the exact eight-label census and fifth gauge of the eight-raw-label census above
+and the independently checked result that a first proper living
+at actual 9 has just the critical 4/5 double completed through 8.
+
+This excludes an exterior numerical zero at actual 7, and also
+any exterior zero through 8 with nonzero actual \(v\). The still
+open zero-prefix case has its zero at **physical 8**, with \(v_8=0\)
+at the on-grid exterior double \(e=0\). Prefixes with no exterior
+zero remain open. No new replay or reduction of unknown taps is used.
+
+### 1. The actual inner clock and its scalar moment
+
+Put \(q=c_3,\ c_4=c_5=2q=z,\ c_6=qx\), with \(q\ne0\) and
+\(x\notin\{0,1,2\}\) from the three-doubles calculation above. The six exterior reads
+through 8 have five clock labels. An exterior zero can occur
+only at 7 or 8, and at most once: a repeated one would complete
+a second raw double. If 7 has clock and \(v\)-read zero, its
+literal2 tap is zero. The real scalar moments of degrees 1, 2, 3
+are zero there, since \(F_4=d_0+vP_1\) clears that row. On the
+three distinct nonzero strict predecessor labels \(q,z,qx\) they
+kill all three total taps. The true \(Av=(q-C)v\) read then separates
+the two \(z\)-taps, because the 4/5 \(v\)-values differ. The row
+sum kills the origin tap as well. This duplicates literal origin,
+contrary to no local \(L_6\).
+
+Suppose now that the exterior zero has nonzero \(v\). The restriction
+of true \(E_4\) through 8 is full. Scalar \(P_4\) fills the five
+numerical labels including literal origin; \(d_0\) gives literal2;
+\(v,Cv\) give independent contrasts at the actual external \(z\)-pair
+and at the two numerical-zero sites. The latter difference is
+nonzero by the hypothesis, and \(z\ne0\).
+Let \(p=c_9\) be first proper living. On the genuine strict inner
+output \(b'_i=A_{9i}/p\), the degree-five scalar quadrature and
+true \(F_5\) annihilation pay inner alignment on this \(E_4\), by
+integration by parts exactly as in the earlier two-double proof.
+Its actual last tap must be nonzero: otherwise transposing adjacent
+8 and 9 reverses only a zero edge, still realizes the exact chart,
+and contradicts the first-proper-eight floor. Thus \(c_8=p\);
+the exterior zero is actual 7.
+
+The only numerical scalar donors are now \(0,q,z,qx,p\),
+and the literal2 input is zero by \(v_9=0\). Applying the true
+degree-five hull to this living output gives, for \(k=p/q\),
+\[
+ \int_0^k X(X-1)(X-2)(X-x)(X-k)\,dX=0,\qquad
+ x/k=\mathcal F(k)=\frac{2k^2-9k+10}{3k^2-15k+20}.
+ \tag{1}
+\]
+The quadratic denominator has negative real discriminant.
+
+### 2. The inherited place test and the actual repeat
+
+An exterior zero means that all six preterminal Lobatto labels
+are represented in the numerical exterior-raw hull. If \(e=0\),
+the exterior zero is on its double. If \(e\ne0\), the zero is
+a singleton and the genuine \(g\)-read of the eight-raw-label census above forces an
+on-grid double at proper \(e\). Thus exactly **two** exterior
+raw-clock labels are off-grid. If \(z\) is proper, necessarily
+\(z=e\). If \(z\) is off-grid, exactly one of \(q,qx\) is proper:
+at most one more label is off-grid, and the two cannot both be
+proper by (1) and the checked three-proper (first/cubed residue)
+guard of the nonzero-prefix two-doubles argument above. Here \(p,q,qx\) are distinct by the actual
+one-completed-double inventory. All clocks used in this argument
+are algebraic: if \(q\) or \(z\) is proper this follows directly
+from (1); if \(qx\) is proper, the equation
+\(\mathcal F(p/q)=qx/p\) is a nonconstant rational equation for \(q\).
+
+As first proper living is 9, exactly one of 13/14 lives,
+by the original adjacent-tail gate and the original 16–18 lives.
+In the distinct case the one raw there is the calibrated off-grid
+forward \(1-q_*\) of the nonzero-prefix two-doubles argument above. If \(z=e\) is proper, then
+\(q\equiv4,\ k\equiv2,\ qx\equiv0\) at a place over 5 by (1);
+both off-grid labels are already represented, and neither can be
+\(1-q_*\equiv3\). If \(z\) is off-grid, its pair is already
+complete, so \(1-q_*\) must be the other off-grid label, one
+of \(q,qx\). This is exactly the source-off-grid or target-off-grid
+quadratic comparison of (1) against the genuine \(1-q_*\) formula
+in the nonzero-prefix two-doubles argument above: after the first centered term, that calibrated
+clock has a nonzero second coefficient \(2m\); the source case
+makes the proper target's second coefficient \(-m\), and the
+target case forces a zero second coefficient. Both contradict
+the assigned proper/off-grid values. Thus the actual pattern is
+raw13 and living14 at the same reflected proper clock \(c\).
+
+Let \(a\) be the original reflected inlet and \(u,t\) the other
+late proper labels. Use the real \(V,U_A=VA,K=VAA, VD=0\) bank.
+The actual row
+\[
+ Z=[V(Y-c)]A=(Y-c)U_A-K
+       =\beta Q+hP_3-s_*\sigma,\qquad
+ Q(Y)=(Y-c)L(Y)-M(Y)
+ \tag{2}
+\]
+stops through 11, since the genuine mask kills both actual 13/14
+inputs. Here \(L(y)=y(y-a)^2/4\) and
+\(M(y)=y^2(6y^2-15ay+10a^2)/120\).
+At any two distinct proper clocks \(r_1,r_2\) with actual zero
+total \(Z\)-pools, the zero \(h\)-pools and the true eight-label
+\(\sigma\)-barycentric measure give
+\[
+ \frac{H_Q(r_2)}{H_Q(r_1)} =
+   \prod_{s\in\{s_1,s_2\}}\frac{s+r_1-1}{s+r_2-1},
+ \qquad H_Q(r)=(r-1)\beta_r Q(r)D_5'(r),
+ \tag{3}
+\]
+where \(s_1,s_2\) are the actual forward off-grid labels.
+The factor \(r-1\) is present because the exterior raw hull includes
+forward 0. A possible numerical coincidence with literal2 does not
+alter the pool: \(\beta,h,\sigma\), hence \(Z\), are all zero there.
+
+The left side of (3), minus 1 and divided by \(r_2-r_1\),
+is integral with residue 3, also when a chosen root is \(u\)
+or \(t\). Indeed the established \((r-1)\beta_r M(r)D_5'(r)\)
+slope of the nonzero-prefix two-doubles argument above holds on any pair of distinct proper roots.
+At any proper \(r\), \(M(r)\) has valuation \(-1\) with \(v_5(5)=1\);
+\((r-c)L(r)\) is zero or has valuation \(3/4\) by the same
+simple-residue centered root expansion (all distinct proper
+differences have valuation \(1/4\)). Replacing \(-M\) by \(Q\)
+thus changes the normalized relative divided difference only by
+a term of positive valuation.
+
+No two such zero pools can exist. If \(z=e\), then the two
+off-grid forward labels are \(q,qx\) of residues \(4,0\)
+above; the right relative slope in (3) reduces to
+\(-1/(4+2)-1/(0+2)=1\), not 3.
+If \(z\) is off-grid and \(q\) is proper, (1) makes the off-grid
+\(qx\equiv3\), whereas \(2q\equiv1\); just one of the two
+denominators in the slope is a nonunit and its correction
+strictly dominates. If \(qx\) is proper and \(q\) off-grid,
+positive valuation of \(q\) is impossible since the reduction of
+\(\mathcal F(k)\) at a nonintegral \(k\) is \(2/3\ne1\).
+Negative valuation of \(q\) makes both \(q,2q\) nonintegral and
+the slope has positive valuation. For a unit \(q\), (1) reduces
+to \(\mathcal F(k)=(2k-4)/(3k)=1\), so \(k\equiv1\) and
+\(q\equiv3,\ 2q\equiv1\), again exactly one dominating correction.
+This uses the actual scalar identity (1) and the two real
+pool equations, not a residue restriction on a tableau tap.
+
+### 3. The second zero pool is actual, even at an exceptional tail double
+
+If \(a,c\) are both singleton labels, both their actual raw/living
+pairs are after 11 and give the required pools. This includes
+\(e=0\) and \(z=e\): in the latter case neither tail raw could
+be a third exterior member of the completed \(z\)-double.
+
+Otherwise \(z\) is off-grid and \(e\) is proper at one of \(a,c\).
+The other of \(a,c\) is a singleton, giving one actual zero
+pool. The \(e\)-raw needed before first living9 exists and has
+\(g_e\ne0\) by the eight-raw-label census above, where
+\(g=G_5(C)\mathbf1-w/\nu\) with the literal2 correction and
+\(G_5\) the singleton hull. There is only one such early \(e\)-raw:
+4/5 is the only completed double. The early exterior labels are
+\(0,p,e,z,S\), where \(S\) is the second off-grid label.
+Both proper singletons \(u,t\) and the missing \(S\)-mate
+occupy the three actual raw slots 10,11,12. If 12 is either \(u\)
+or \(t\), its entire raw/living pair supplies a second zero pool.
+It remains to pay that conclusion when 12 is the \(S\)-mate.
+
+In this last chronology, true \(E_5\) restricts bijectively
+through 11. For a cleared column write
+\(P_5(C)\mathbf1+d_0\alpha+vB_2(C)+\eta w\).
+At the actual pairs of clocks \(0,p,z\), differences kill
+\(B_2\) at three different values: \(w\) is zero at both
+singleton mates and common nonzero on the off-grid \(z\)-double.
+Thus \(B_2=0\). At the four singleton labels \(0,p,u,t\),
+both \(P_5\) and \(G_5\) vanish. At \(z,S\) the actual
+gauged raw reads are \(w=\nu G_5\). Therefore
+\(P_5+\eta\nu G_5\), of degree at most five, has six distinct
+roots and is zero. At the actual early \(e\)-raw its nonzero
+\(g_e\) gives \(\eta=0\), leaving only the literal2 coefficient
+to be killed. The dimension of true \(E_5\) is eleven.
+
+True \(F_7\) is also detected through 11. A pure seventh
+vanishing there already clears actual proper living9, and its
+five ordinary moments kill the remaining five nonorigin living
+reads on their distinct clocks. The raw kernel in true \(E_7\)
+has rank nine: \(E_7=(hP_2)^\perp\) has rank sixteen and
+scalar \(P_6\) surjects onto the seven living clocks. Its genuine
+\(d_0+vP_4+wP_2\) directions give all nine, with independence
+already on this crop: \(B_4\) in a cleared combination has roots
+\(0,p,u,t\) from nonzero singleton values of \(v\), and a fifth
+root \(z\) from the double contrast. Then its \(wP_2\)
+multiplier has roots \(z,S,e\) from the nonzero actual
+double \(w\)-reads, and literal2 kills the remainder.
+
+Now take the genuine \(f\in E_5\) clearing through 10 with
+\(f_{11}=1\). Its true \(Df\in F_7\) is clear through 11
+by strictness, hence is zero by the preceding detector.
+At 12 the actual adjacent coefficient is
+\((c_{12}-c_{11})A_{12,11}\), with no two-step term.
+Since \(S\) is off-grid and 11 is at \(u\) or \(t\),
+\(A_{12,11}=0\). The true \(V(Y-c)\) input stops through 12,
+so its \(A\)-advance \(Z\) is zero at 11 too. The actual pair
+with raw11 therefore supplies the second zero pool, as required.

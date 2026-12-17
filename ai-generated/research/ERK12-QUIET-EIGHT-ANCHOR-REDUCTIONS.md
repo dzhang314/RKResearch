@@ -579,3 +579,51 @@ Run the [exact checker](erk12-quiet-eight-anchor-raw11-equal-living12-affine-nor
 \[
  \texttt{quiet eight raw11 equal closure 624 [168, 96] [4, 8, 8, 240] [(113, 15, 29), (113, 7, 56), (101, 17, 100)] [113, 36, 57, 54, 73, 101, 37]} .
 \]
+
+## Quiet eight anchors: the other equal-clock mixed 11/12 orientation
+
+**Exact scope.** Keep the real strict aligned ordinary-order-12 width-19 quiet proper nonlocal/two-escape full-fourth length-three chart: wholly raw fifth, true terminal spill, original quiet living15/active raw16, \(n=8,s=3\). Keep the **actual distinct mixed 13/14** checkpoints (active living \(g\), active raw \(x=q_*\), either order). This excludes a **quiet living11 followed by raw12 at the same clock \(c\)**. Together with the tracked raw11/living12 exclusion, this closes both physical orientations of the *equal-clock mixed* 11/12 pair in this exact chart. Both-raw 11/12, different 11/12 clocks, repeated 13/14, other inlet charts and unrestricted width are not conclusions of this union.
+
+### The genuine affine selector, with the opposite read at \(c\)
+
+Use the common ordinary-row construction's true fifth \(f\) clearing through 10, its nonzero six-\(hf\)-pool numerator \(\rho\), the nonzero \(j=A_{12,11}\), and the actual rows \(V,S=VA,K=SA,D=AY-YA-A^2\). All same-clock support and two-checkpoint tap formulas of the tracked raw11 case apply **before** its final use of the strict raw11 read. In detail, \(Df\in F_7\) clears through 12 even when the adjacent tap is nonzero, since \(Y_{11}=Y_{12}=c\). The five ordinary \(b_{\mathrm{out}}Y^j\) moments for \(0\le j\le4\) kill the remaining living reads \(g,a,u,t,19\); the \(h,hY\) moments kill the only possible raw reads \(x,a\). Thus \(Df=0\). The actual \(S_{12},(VD)_{12}=0\) and \(A_{14,13}=0\) give
+\[
+ A_{g,12}=\frac{(c-x)S_{12}}{(g-x)V_g},\qquad
+ A_{x,12}=\frac{(g-c)S_{12}}{(g-x)V_x},\qquad
+ (c-i)(Af)_i=A_{i,12}(Af)_{12}\quad (i=g,x).
+\]
+Here \(S_{12}\ne0\) and the two checkpoint denominators and numerators are nonzero. If the **living** read \(f_{11}\) were zero, then \((Af)_{12}=0\). The genuine raw \(f_{12}\ne0\) then gives \((Af)_g=A_{g,12}f_{12}\ne0\), contradicting the last identity. Hence \(k=Kf/(\kappa_R\rho)=S_{12}(Af)_{12}/(\kappa_R\rho)\ne0\).
+
+As before the genuine degree-five/six restrictions of \(f,Af\) to \(h\)-active reads share five earlier raw roots and give one affine ratio \(\Lambda\); the two checkpoint formulas and their cardinal evaluations give
+\[
+ \frac{\Lambda(g)}{k}=\frac{(c-x)g(g-a)}{4(2-m)},\qquad
+ \frac{\Lambda(x)}{k}=\frac{(g-c)J_2(x)}{4(m-1)},\qquad J_2(Y)=(Y-u)(Y-t).
+\]
+At **raw12**, rather than using a strict zero at raw11, use
+\[
+ S_{12}(Af)_{12}
+   = \kappa_R(c-a)(c-x)h_{12}\Lambda(c) f_{12}
+   =\frac{\kappa_R\rho\Lambda(c)}{(c-g)J_2(c)}.
+\]
+Thus \(\Lambda(c)/k=(c-g)J_2(c)\). Put \(C=c/a,G=g/a,\ J(Z)=Z^2-(3Z-m)/[2(2-m)]\), where \(m=x/a\). After dividing by \(ka^3\), the three displayed values are \(B_c=(C-G)J(C),B_g=(C-m)G(G-1)/[4(2-m)],B_x=(G-C)J(m)/[4(m-1)]\). Their affine collinearity is \((G-m)(B_c-B_x)-(C-m)(B_g-B_x)=0\). Its exact numerator after removing \((G-m)/[4(m-2)]\), a genuine unit here, is
+\[
+ 4(m-2)C^3+[(9-4m)G+m+5]C^2-(2Gm+6G+2m)C+3Gm=0. \tag{L}
+\]
+There is no division by its coefficient of \(G\) in this characteristic-zero derivation.
+
+### One shared norm, new actual component, then the same ordinary row
+
+Let \(\Xi_a(c,g)\) be \(a^3\) times (L) at \(C=c/a,G=g/a\). In the exact rank-three norm already used for raw11, replace the symmetric pair product by \(\Xi_a(c,g)\Xi_a(g,c)\), expressed in \(r=c+g,p=cg\). As before evaluate at \(r=s_1-X,p=s_2-X(s_1-X)\) in the monic early cubic on \(X\), whose actual omitted root is \(X=b\). This genuinely retains either ordered role without division by any root. The universal norm has total degree eight in \(s_1,s_2,s_3\), so clear by the same polynomial cubic leader \(d\), now to power eight. The leader before cancelling common content is \(132L\) times a denominator clearing only constants and \(2-m\). Hence \(d\ne0\) at an actual point. The new numerator \(N_L(a,m)\) has bidegree \((82,38)\). The common provider interpolates the prescribed-degree resultant against the ordinary \(a\)-root polynomial \(\mathcal A\) to the proven degree bound \(82\cdot4+12\cdot38=784\). The primitive exact result is, up to a nonzero rational constant,
+\[
+ m^{208}(m-2)^{128}(F_4 F_{8,1}F_{8,2})^8\,F_{288}.
+\]
+The repeated degree-twenty product is the **same** product of the three pivot factors as in raw11, not just a modular repetition. For each factor the exact linear subresultant of \(\mathcal A,d\) gives a root of \(\mathcal A,N_L,d\) over its characteristic-zero field. The same good residues \((113,15,29),(113,7,56),(101,17,100)\) give linear gcds of \(\mathcal A,N_L\) with unit \(\mathcal A\)-leader; as before, the true monic common divisor is integral and cannot lose degree. Hence each such component has only that pivot-zero common root, forbidden. The true \(m\ne0,2\) must lie on \(F_{288}\).
+
+The leading degree of \(F_{288}\) is retained at 137 and 239 and the respective irreducible factor degrees are \((2,2,6,111,167)\), \((9,134,145)\). Their subset sums intersect only at 0 and 288, proving characteristic-zero irreducibility. Choose the good place \(m=14\bmod113\) of this field (unit leader). The true \(\mathcal A\)-leader is a unit and the specialized \(\gcd_a(\mathcal A,N_L)\) is \(a-41\); thus the actual \(a\) is integral and reduces to 41. The Cramer pivot is \(L=13\) there and the cubic for \(b,c,g\) is simple with roots \(19,31,96\).
+
+Write (L) in the form \(d_C G=n_C\), with \(d_C=(9-4m)C^2-(2m+6)C+3m\), \(n_C=-C[4(m-2)C^2+(m+5)C-2m]\). The **polynomial** divided-difference test of the common monic early cubic, cleared by \(d_C^2\), has gcd \(C-74\) with that cubic. This retains all ordered candidates, including a formal candidate on which \(d_C\) could have reduced to zero, before the removal. At the sole root \(C=74\) the denominator is a unit, giving \(G=111\) (actual residues \(c=96,g=31\)). The remaining root is \(b=19\). All factors in the common genuine **living11** retained-tap \(H\)-density are units at this role, including \(\mathcal N(c)\), the coefficient of \(K_{11}\), and the quiet-accessory difference \(q-\bar M(C)\); the active partial-fraction denominators are units too. The independent ordinary row \(\beta D_5(Y)f=0\), evaluated by that paid density, has normalized residue **21**, contradiction. No unknown tableau coefficient, tap, or \(\rho\) is reduced.
+
+The [common exact runner](erk12-quiet-eight-anchor-raw11-equal-living12-affine-norm-closure-replay.py) retains the historical raw11 line by default. Independent `--both` replay reproduced both lines, SHA-256 `dbba7913e337c4512ce9cfc72d1f848da0932a7f2e1427fa17abd189ad02f287`. New opt-in \(\texttt{--living11}\) (also included in \(\texttt{--both}\)) gives:
+\[
+ \texttt{quiet eight living11 equal closure 784 [208, 128] [4, 8, 8, 288] [(113, 15, 29), (113, 7, 56), (101, 17, 100)] [113, 14, 41, 13, 74, 111, 21]} .
+\]

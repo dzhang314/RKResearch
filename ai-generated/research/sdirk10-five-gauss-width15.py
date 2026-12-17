@@ -3585,6 +3585,208 @@ def ap_three_early_exterior_clean_third():
     print("Exact products by noncentral diagonal:",receipt)
 
 
+def ap_three_early_exterior_fourth_double_clean():
+    from itertools import permutations
+    from sympy import GF
+    from sympy.polys.rings import ring
+    global q,inv
+    qa,ia=q,inv
+    try:
+        q=lambda a:a
+        inv=lambda a:Fraction(1,a)
+        _,_,D,W,_,U,_,m,*_=ap_early_u_frame(True)
+        assert not divrem(u_eval(U,[1,2]),D)[1] and not divrem(u_eval(m,[1,2]),D)[1]
+        assert len(m)==4 and m[-1]==scale(W,inv(6))
+    finally:
+        q,inv=qa,ia
+
+    place(1000033,(264181,457184,500017,542850,735853))
+    G=GF(p)
+    R,v,x,u=ring("v,x,u",G)
+    L,l,s=ring("v,u",G)
+    S,s0=ring("u",G)
+    def C(A):
+        assert all(c.denominator%p for c in A)
+        return R.from_dict({(0,0,i):q(c.numerator*inv(c.denominator)) for i,c in enumerate(A) if c})
+    z=1+2*u
+    D0=C(D)
+    SD=S.from_dict({(i,):a for (j,k,i),a in D0.items()})
+    def red(F):return F.rem(D0)
+    def at(F,a):
+        return red(sum((c*v**i*a**j*u**k for (i,j,k),c in F.items()),R.zero))
+    def strict(F):
+        return R.from_dict({(i,j+1,k):a*inv(j+1) for (i,j,k),a in F.items()})-F
+    M=sum((C(a)*v**i for i,a in enumerate(m)),R.zero)
+    M=red((M-M.compose([(v,z)])).exquo(v-z))
+    assert M.degree(v)==2
+    def lower(F):return L.from_dict(dict(red(F).evaluate(x,0)))
+    ML=lower(M)
+    lc=S.from_dict({(j,):a for (i,j),a in ML.items() if i==2})
+    Li,_,h=lc.gcdex(SD)
+    assert h==1
+    Mc=red(M*R.from_dict({(0,0,i):a for (i,),a in Li.items()}))
+    assert Mc.degree(v)==2 and all(a==1 and k==0 for (i,j,k),a in Mc.items() if i==2)
+    def reduce(F):
+        F=red(F)
+        while F and F.degree(v)>1:
+            j=F.degree(v)
+            a=R.from_dict({(0,k,i):c for (d,k,i),c in F.items() if d==j})
+            F=red(F-a*v**(j-2)*Mc)
+        return F
+    def norm(F):
+        return int(SD.resultant(S.from_dict(dict(ML.resultant(lower(F))))))
+    def inverse(F):
+        A=[u**i*v**j for j in range(2) for i in range(3)]
+        C=[reduce(a*F) for a in A]
+        B=[[int(f.get((j,0,i),0)) for j in range(2) for i in range(3)] for f in C]
+        ans=solve(trans(B),[1]+[0]*5)
+        Y=sum((c*a for c,a in zip(ans,A)),R.zero)
+        assert reduce(F*Y)==1
+        return Y
+    def sm(A):
+        return sum(A,R.zero)
+    def dot(A,B):return sm(a*b for a,b in zip(A,B))
+    def cross(A,B):return A[0]*B[1]-A[1]*B[0]
+    def ratio(n,d):return reduce(n*inverse(d))
+    def perp(A):return [A[1],-A[0]]
+    def det0(A):
+        n=len(A)
+        ans=R.zero
+        for j in permutations(range(n)):
+            t=R.one
+            for i in range(n):
+                t=reduce(t*A[i][j[i]])
+            ans+=(-1)**sum(j[i]>j[k] for i in range(n) for k in range(i+1,n))*t
+        return reduce(ans)
+    def system(B):
+        ir=inverse(det0(B))
+        def fit(A):
+            return [reduce(ir*det0([r[:j]+[a]+r[j+1:] for r,a in zip(B,A)])) for j in range(4)]
+        return fit
+    def interp(A,B):
+        ans=R.zero
+        for j,a in enumerate(A):
+            Q=R.one
+            d=R.one
+            for i,b in enumerate(A):
+                if i!=j:
+                    Q*=x-b
+                    d=reduce(d*(a-b))
+            ans+=Q*reduce(B[j]*inverse(d))
+        return red(ans)
+
+    Dp=(x-z)*(x-v)
+    P3=[Dp,Dp*x,Dp*x*x]
+    R3=list(map(strict,P3))
+    def P2(a):return [at(f,a) for f in P3[:2]]
+    def R2(a):return [at(f,a) for f in R3[:2]]
+    Z,V=R2(z),R2(v)
+    Izv=inverse(cross(Z,V))
+    Sz=(x-1)*(x-1-u)
+    N43=reduce(at(strict(Sz),v)*inverse(at(Sz,z)))
+    def coeff(F):
+        H=strict(F)
+        a,b=at(H,z),at(H,v)-N43*at(F,z)
+        return [reduce(Izv*cross([a,b],[Z[1],V[1]])),
+                reduce(Izv*cross([Z[0],V[0]],[a,b]))]
+    def Nread(F,r,a):
+        return reduce(at(strict(F),a)+dot(r,coeff(F)))
+
+    receipts=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(a*inv(ga)) for a in nodes]
+        P_G=sm(c*ga**i*x**i for i,c in enumerate(P))
+        Gz,Gv=at(P_G,z),at(P_G,v)
+        wread,pulse,head,side,line=[],[],[],[],[]
+        early,repeatw,repeats,fresh=[],[],[],[]
+        repeat_pair,old_dirty,new_dirty=[],[],[]
+        for w in gs:
+            Rw=R2(w)
+            k=perp(Rw)
+            Lz,Lv=dot(Z,k),dot(V,k)
+            pulse.append(norm(Lz*Gv-Lv*Gz))
+            F0=strict(Dp*(x-w))
+            Hw=at(F0,w)
+            wread.append(norm(Hw))
+            z0,v0=-Lz,-Lv
+            rW=[-a for a in Rw]
+            old=interp((z,v),(z0,v0))
+            middle=interp((z,v,w),(z0,v0,R.zero))
+            jw=-Hw
+            nW=ratio(Nread(old,rW,w),jw)
+            left=perp([(z-w)*Gv*a-(v-w)*Gz*b for a,b in zip(Z,V)])
+            ell=[-w,1]
+            pw=P2(w)
+            il=inverse(dot(pw,left))
+            for s1 in gs:
+                if s1==w:
+                    continue
+                Hs=at(F0,s1)
+                head.append(norm(Hs))
+                side.append(norm((z-s1)*Lz*Gv-(v-s1)*Lv*Gz))
+
+                A=reduce(dot(R2(s1),left)*il)
+                rr=[reduce(A*a-b) for a,b in zip(pw,R2(s1))]
+                rZ,rV=[[-a for a in b] for b in (Z,V)]
+                assert not reduce(dot(rr,left))
+                def row(c,Pg,r):return [Pg,dot(r,left),dot(r,ell),c*dot(r,ell)]
+                args=(z,v,w,s1)
+                fit=system([row(z,Gz,rZ),row(v,Gv,rV),row(w,R.zero,rW),row(s1,R.zero,rr)])
+                f=strict(Dp*x*(x-w))
+                early.append(norm(fit([-at(f,a) for a in args])[1]))
+                kz,kv,kw=[reduce(dot(r,left)) for r in (rZ,rV,rW)]
+                po=interp((z,v),(kz,kv))
+                pm=interp((z,v,w),(kz,kv,kw))
+                pn=interp(args,(kz,kv,kw,R.zero))
+                J=fit([R.zero,N43*kz,Nread(po,rW,w),Nread(pm,rr,s1)])
+                pc=coeff(pn)
+                h0=strict(Dp*(x-w)*(x-s1))
+                E=fit([-at(h0,a) for a in args])
+                W1=[pc[i]-J[1]*left[i]-(J[2]+w*J[3])*ell[i] for i in range(2)]
+                W2=[E[1]*left[i]+(E[2]+w*E[3])*ell[i] for i in range(2)]
+                repeatw.append(norm(cross(W1,W2)))
+                repeats.append(norm(at(h0,s1)))
+                k1=perp(left)
+                js=-Hs
+                rs=[reduce(ratio(js,jw)*a) for a in rW]
+                nS=ratio(Nread(middle,rs,s1),js)
+                new=interp(args,(z0,v0,R.zero,R.zero))
+                n0=ratio(dot(coeff(new),rW),jw)
+                eW=ratio(-at(h0,w),jw)
+                eS=ratio(-at(h0,s1),js)
+                repeat_pair.extend((norm(at(h0,w)),norm(at(h0,s1))))
+                fit_low=system([[Gz,z0,dot(rZ,ell),z*dot(rZ,ell)],
+                                [Gv,v0,dot(rV,ell),v*dot(rV,ell)],
+                                [R.zero,R.zero,jw,w*jw],
+                                [R.zero,R.zero,js,s1*js]])
+                Al=fit_low([-at(h0,a) for a in args])
+                Jl=fit_low([R.zero,N43*z0,Nread(old,rW,w),Nread(middle,rs,s1)])
+                old_dirty.append(norm(Al[1]))
+                CL=coeff(new)
+                rows1=[CL[i]-Jl[1]*k[i]-(Jl[2]+Jl[3])*ell[i] for i in range(2)]
+                rows2=[Al[1]*k[i]+(Al[2]+Al[3])*ell[i] for i in range(2)]
+                new_dirty.append(norm(cross(rows1,rows2)))
+                for t in gs:
+                    if t in (w,s1):
+                        continue
+                    affine=lambda a,b:reduce(((s1-t)*a+(t-w)*b)*inv(s1-w))
+                    line.append(norm(at(strict(new),t)*affine(eW,eS)
+                                     -at(h0,t)*(n0-affine(nW,nS))))
+                    A0=dot(k1,pc)-(J[2]+t*J[3])*dot(k1,ell)
+                    B0=(E[2]+t*E[3])*dot(k1,ell)
+                    fresh.append(norm(at(strict(pn),t)*B0-at(h0,t)*A0))
+        receipts.append(tuple(prod_nonzero(A,n) for A,n in zip(
+            (wread,pulse,head,side,line,repeat_pair,old_dirty,new_dirty,early,repeatw,repeats,fresh),
+            (5,5,20,20,60,40,20,20,20,20,20,60))))
+    assert len(receipts)==4
+    print("Width15 three early distinct outsiders, AP double-clean exterior third/fourth")
+    print("Exact D3 by deflated mu U quadratic, with actual clean F4 / defect primitive")
+    print("p1000033: 20+20 endpoint, 80+80 line, 240 rank-one defect; late-dirty 160/80/80; high-local 80/80/80/240")
+    print("Exact products by noncentral diagonal:",receipts)
+
+
 def five_dirty_pairs_quadratic_clean_bank():
     from functools import reduce
     from itertools import permutations
@@ -5936,6 +6138,8 @@ elif "--five-dirty-pairs-nonquadratic-clean-rank" in argv[1:]:
     five_dirty_pairs_nonquadratic_clean_rank()
 elif "--seven-weighted-dirty-one-clean-head" in argv[1:]:
     seven_weighted_dirty_one_clean_head()
+elif "--three-distinct-outsiders-three-early-ap-double-clean-exterior-fourth" in argv[1:]:
+    ap_three_early_exterior_fourth_double_clean()
 elif "--three-distinct-outsiders-three-early-ap-clean-third-exterior-fourth" in argv[1:]:
     ap_three_early_exterior_clean_third()
 elif "--three-distinct-outsiders-three-early-ap-clean-exterior-fourth" in argv[1:]:

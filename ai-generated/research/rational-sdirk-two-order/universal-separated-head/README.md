@@ -306,3 +306,27 @@ order-21 output weights and rounding each once to nearest binary53
 \(3.11514\cdot10^{-16}\) on the centered grid. This isolates storage
 of the output weights. It says nothing about rounding the stage
 matrix, arithmetic inside a step, or accuracy of an ODE solve.
+
+### What centering does not fix
+
+The [scalar one-step check](one_step_storage.py) compares the two
+grids on \(y'=\lambda y\), starting from one. It solves the
+triangular stage equations exactly with rational coefficients, then
+with only the output weights rounded, and then with both the
+stage matrix and output weights rounded. Finally it executes the
+stored tableau in binary64 using accurate summation. This splits
+the signed error into exact-method, output storage, stage-matrix
+storage, and arithmetic increments without subtracting an unknown
+ODE reference.
+
+In orders 10, 12, and 15 the two grids had exactly equal rational
+amplification at the four tested negative dyadic arguments. At
+order 12 and \(h\lambda=-1/8\), the increment from storing the stage
+matrix was about \(1.13\cdot 10^3\) on the original grid, compared
+with \(-1.03\cdot 10^{-8}\) on the centered grid. Centering is not
+a general remedy: at order 15 and \(h\lambda=-1/128\), the
+centered tableau's output-weight storage increment was about
+\(3.86\cdot10^{-15}\), but the stage-matrix storage increment was
+about \(-3.55\cdot10^6\), even with exact arithmetic on the stored
+coefficients. These are fixed scalar test steps, not a stability
+region calculation or a claim about nonlinear ODE solves.

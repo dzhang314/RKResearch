@@ -179,3 +179,38 @@ assert M["typed_products"]==[52519,99877,89870,22915]
 assert M["typed_last_det"]==25932 and M["typed_last"]==[9327,9327,41598]
 print('moving one-axis typed scalar:',P,M["typed_counts"],M["typed_products"],
       M["typed_last_det"],M["typed_last"])
+
+# Four passive reads with two genuine fourth axes; allow a zero exception.
+def named_helper(source, name):
+    fn, = (n for n in ast.parse(source).body
+           if isinstance(n, ast.FunctionDef) and n.name == name)
+    return ast.get_source_segment(source, fn)
+
+run(named_helper(external,"binary_ops"),E)
+E["_dirk14_external_shared"]=lambda:E
+four=named_helper(repeat,"_dirk14_four_passive_reads")
+selector="for tau in (x for x in proper if x not in R):"
+assert four.count(selector)==1
+run(four.replace(selector,"for tau in (x for x in [0,*proper] if x not in R):"),E)
+zero,one=E["_dirk14_four_passive_reads"](P,ROOTS)
+assert zero==(140,[26424,13353,98342,47175])
+assert one==(560,[41494,15458,3380,91754,17729])
+
+two_count,two_unit,kr=0,1,1
+for R in combinations(ROOTS,4):
+    K=hull([0,*R])
+    a={x:J(K,x) for x in R}
+    assert all(a.values())
+    kr=kr*prod(a.values())%P
+    exceptional=[x for x in [0,*ROOTS] if x not in R]
+    for last in R:
+        T=[x for x in R if x!=last]
+        H=hull([0,*T])
+        for tau,rho in combinations(exceptional,2):
+            u=sum((x-tau)*(x-rho)*J(H,x)*inv(a[x]*prod(x-y for y in T if x!=y))
+                  for x in T)%P
+            assert u,(R,T,tau,rho)
+            two_count+=1
+            two_unit=two_unit*u%P
+assert (two_count,two_unit,kr)==(840,21782,20920)
+print("moving four-passive with true fourth axes:",P,zero,one,(two_count,two_unit),kr)

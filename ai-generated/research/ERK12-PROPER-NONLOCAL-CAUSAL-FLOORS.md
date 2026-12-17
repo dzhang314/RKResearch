@@ -518,7 +518,69 @@ There is also a common simple strict veto when **raw12 is \(x=d\) or \(x=1\)**, 
 
 In either situation, if \(Y_{11}\) differs from **both** \(x,c\), the actual \(Dv\) entries at 12,13,14 force \(A_{12,11}=A_{13,11}=A_{14,11}=0\): use \(v_{12}=0\), no \(D_{14,13}\) at the same-clock adjacency, and the two-step terms killed in that order. Both \(U_A,K\) then vanish at 11, contradicting its clean-nonpole or dirty read. In the second situation, dirty11 at \(c\) is also out: \(Dv\) pays \(A_{12,11}=0\) because \(c\ne1\), so \(T_*A\) at 11 is zero even though \(T_*\) can read 12. This again forces \(\Lambda(c)=0\) despite the known nonzero pooled read at \(c\).
 
-**Open events in this packet.** For raw13/living14 equal \(c\): (i) living12 leaves the clean numerical zero at raw11; (ii) clean raw12 at the earlier living clock \(d\) leaves the clean numerical zero at raw11 with the living \(d\) before 11; (iii) clean numerical zero at raw12 leaves an active \(d\) at physical11 (living or its clean raw) or a dirty numerical zero at raw11. No other \(h\)-pool totals or full-width claims follow.
+**The repeated events to exclude.** For raw13/living14 equal \(c\): (i) living12 leaves the clean numerical zero at raw11; (ii) clean raw12 at the earlier living clock \(d\) leaves the clean numerical zero at raw11 with the living \(d\) before 11; (iii) clean numerical zero at raw12 leaves an active \(d\) at physical11 (living or its clean raw) or a dirty numerical zero at raw11.
+
+### Zero-total U0: the last repeated 13/14 events
+
+**Scope.** Keep exactly the real width-19 aligned proper nonlocal ERK12 full-spread, zero-core, zero-total-\(h\) chart and actual pooled-tail proof at `f506bf8`. This treats only its listed **repeat 13/14** survivors. Thus physical13 is a clean raw and 14 its proper living mate at \(c=Y_{14}\). As before \(a\) is the proper 15/16 inlet clock, \(u,t\) are physical17/18, and \(d\) is the other earlier proper living clock, distinct from \(a,c,u,t\). The separately checked distinct-13/14 packet is not used. With that distinct proof this exhausts the stated zero-total chart, not nonzero totals or other cores/spreads.
+
+#### Two true sixth rows compared against the same actual fifth row
+
+Use \(V,U_A=VA,K=U_AA,D,L,M,R_1,s_*,\sigma\) as in the tracked pooled-tail proof. It gives \(VD=0\) and, with \(S=V(Y-c)\),
+\[
+         Z=SA=U_A(Y-c)-K
+          =\beta Q+hP_3-s_*\sigma,\qquad Q=(Y-c)L-M .
+\]
+The actual \(S\) stops through 12, so \(Z\) stops through 11 and vanishes on both clean/weighted pairs at \(a,c\). The actual \(U_A\) stops through 13, and \(U_A(Y-c)\) stops through 12. The reflected weighted primitive is \( \mathcal I F(y)=y^{-1}\int_0^y tF(t)\,dt\), a polynomial. Accordingly
+\[
+ \begin{array}{c|c}
+ \text{actual sixth row }R_\varphi&\text{scalar density }\beta\varphi\\ \hline
+ ZA&\beta\mathcal I Q\\
+ [U_A(Y-c)]A&\beta\mathcal I[(Y-c)L].
+ \end{array}
+\]
+Both inputs are actual cost-five rows with residual in \(W=\operatorname{Ann} E_6\). Advancing and testing on true \(E_5\), scalar integration moves to \(\mathcal I\) and the \(W\) residual kills the advance. Both corrections kill the literal terminal as well (\(AT=0,\ \beta T=0\)). Hence each advanced row really has correction \(h\widetilde N_4+\sigma\Omega_1(Y)\) in \(L_6=\operatorname{Ann}(E_5+\mathbb RT)\), with \(\Omega_1\) affine.
+
+Whenever the actual \(R_\varphi\) vanishes on those two \(a,c\) pairs, compare its **pooled** correction with that of \(Z\): at the true living site of each pair \(0=\beta_y Q(y)-s_*\bar\sigma(y)\) and \(0=\beta_y\varphi(y)+\Omega_1(y)\bar\sigma(y)\). Here \(\bar\sigma(y)\ne0\) by tracked (1), and \(Q(a)=-M(a),Q(c)=-M(c)\ne0\). Thus \(-\Omega_1/s_*\) is the known affine \(\Lambda_\varphi\) interpolating \(\varphi/Q\) at \(a,c\). Subtract this actual mark of \(Z\):
+\[
+         R_\varphi-\Lambda_\varphi(Y)Z
+            =\beta B_\varphi+hN_\varphi,\qquad
+         B_\varphi=\varphi-\Lambda_\varphi Q,\quad \deg N_\varphi\le4.
+\]
+No separate read of \(\sigma/h\) on any clean row is used.
+
+Suppose \(Z,R_\varphi\) vanish at actual physical 11 and later, and one of 11/12 is the clean raw numerical zero. Its reflected clock is 1, and the two matched clean raws 15 and 13 are at \(a,c\). Their individual zero reads (all \(h\ne0,\beta=0\)) give
+\[
+       N_\varphi(y)=\Psi(y)q_\varphi(y),\quad
+       \Psi=(Y-1)(Y-a)(Y-c),\quad
+       q_\varphi(y)=\frac{4R_1(y)B_\varphi(y)}{y(y-a)\Psi(y)}
+                   \quad (y=u,t).
+\]
+The latter two evaluations follow from actual \(U_A=0\) at living17/18, which gives \(\beta/h=-4R_1(y)/[y(y-a)]\). They fix the full affine quotient. Use the actual scale
+\[
+ R_1(y)=-\frac{y(a-u)(a-t)+(y-a)ut}{4t(a-2u)},
+\]
+whose scale follows from the literal tail read \(R_1(t)=(t-a)/4\). All denominators are nonzero at the actual roles, by distinct proper labels and the paid tail denominator. This gives known \(B_\varphi(d),N_\varphi(d)\) at the remaining \(d\)-clock, whether its measured physical row there is living or raw.
+
+#### The actual open chronologies and their sixth rows
+
+**Living12 at \(d\), clean-zero11.** The tracked real repeat proof gives \(VYD=0\), hence \(SD=0\). At physical11 the only possible strictly later \(S\)-tap is at 12, so \(0=(SD)_{11}=S_{12}(1-d)A_{12,11}\). Since \(d\ne1\), this always gives \(Z_{11}=S_{12}A_{12,11}=0\). Thus \(ZA\) is clear at 11 and later. If \(V_{12}=0\), use the actual additional row
+\[
+     0=\beta_d(d-a/2)+h_d(1-a/(2t))
+\]
+against the \(ZA\)-equation \(0=\beta_d B_{\mathcal I Q}(d)+h_dN_{\mathcal I Q}(d)\) at the actual living12. Their fixed two-by-two determinant is nonzero. If instead \(V_{12}\ne0\), then \(S_{12}=(d-c)V_{12}\ne0\), and the preceding adjacent comparison now earns **literal** \(A_{12,11}=0\). This clears the second sixth row at 11 too: \(U_A(Y-c)\) has no read after 12 and the lone potential tap into 11 is zero. Its independent equation at d and the \(ZA\)-equation have the other nonzero fixed determinant. No step inferred the tap zero in the first subcase.
+
+**Clean raw12 at \(d\) with clean-zero11 and earlier living \(d\); or clean-zero12 with actual active \(d\) at 11.** In either case the first eleven contain six actual dirties, three distinct clean raws, literal origin and the earlier proper living \(d\). Actual \(E_5\) is bijective through 11 as in tracked §4: the prefix contains either the clean zero pair or the clean \(d\)-pair, whose distinct heads force the \(w\)-coefficient of a cleared input zero; the six distinct dirties then give \(P=-R_2B_3\), and the four clean numerical roots give \(B_3=0\). Pick the genuine \(v\in E_5\) zero through 10 with \(v_{11}=1\). Then \(Dv\in F_7\) is zero through11 and at the earlier living \(d\), so its whole living trace is zero. All six dirties and three clean heads in the prefix detect the raw \(F_7\) bank, and \(Dv=0\). The different-clock adjacent read at 12 pays actual \(A_{12,11}=0\). Thus \(Z_{11}=0\), and both sixth rows vanish at 11 and later. At the measured \(d\)-clock (raw12 in the first case, or the actual physical11 in the second), if it lives use their two \(\beta_d B+h_d N\) equations. If it is raw, its nonzero \(h\) forces both \(N_\varphi(d)=0\). Either outcome contradicts the same nonzero two-row determinant. This argument does not assume the earlier living \(d\) is also cleared by either sixth row when it is physically before 11.
+
+**Dirty numerical-zero11 with clean numerical-zero12.** Here use only \(ZA\); independently of \(Z_{11}\) it stops through10, and its two \(a,c\) zero pools still fix \(\Lambda_{\mathcal I Q}\). The individual dirty11 read has \(h=\beta=0,\ \sigma_{11}\ne0,\ Y_{11}=1\). Its actual zero \(ZA\) forces \(\Omega_1(1)=0\), that is, \(\Lambda_{\mathcal I Q}(1)=0\). The fixed two-label check is nonzero. Neither \(Z_{11}=0\) nor a zero adjacent tap was used in this equal-clock dirty/clean case.
+
+These are exactly the previously listed repeat survivors.
+
+#### Exact replay
+
+Run `python -B erk12-zero-total-repeat-tail-replay.py erk12-zero-total-two-living-omissions.py` from this directory. The successor checks the earlier replay’s SHA and reproduces its entire prior stdout. Use its split prime 113 with five proper residues \(7,21,57,93,107\). In the first two tests keep all 120 ordered \(a,c,d,u,t\) roles: the determinants of the \(V_{12}=0\) and independent-two-row tests have products 57 and 53. Equivalently the first compares \((d-a/2,1-a/(2t))\) with \((B_{\mathcal I Q}(d),N_{\mathcal I Q}(d))\), and the second compares the two measured \((B_\varphi(d),N_\varphi(d))\). All divisors in their formulae are units in every role. The dirty-zero test checks \(\Lambda_{\mathcal I Q}(1)\) at all 20 ordered \(a,c\) roles, product 58. The checks use only fixed grid values and the genuine scalar densities, not unknown coefficients or any free-root scan.
+
+**Conclusion.** The distinct and repeated branches exhaust the zero-total dual-weight case of this exact aligned, full-spread, zero-core chart. Neither nonzero totals nor other charts are excluded.
 
 ### Fixed exact receipts
 

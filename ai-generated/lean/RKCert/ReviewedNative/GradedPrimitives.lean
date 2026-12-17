@@ -91,13 +91,15 @@ theorem primitive_natDegree_le {P:K[X]} {q:ℕ} (hp:P.natDegree≤q) :
 
 variable {ι : Type*} [Fintype ι] {A : Matrix ι ι K} {b : ι→K} {p : ℕ}
 
-theorem primitive_defect [CharZero K] (A : Matrix ι ι K) (P:K[X]) {q:ℕ}
-    (hp:P.natDegree≤q) :
+/-- A polynomial primitive has a genuine rooted defect using only the
+positive integer divisors through the source grade plus one. -/
+theorem primitive_defect_of_degree_units (A : Matrix ι ι K) (P : K[X]) {q : ℕ}
+    (hp : P.natDegree ≤ q) (units : ∀ n ≤ q, ((n+1 : ℕ) : K) ≠ 0) :
     mat A (evalNodes A P)-evalNodes A (primitive P)∈zeroSpace A (q+1) := by
   let D : K[X] →ₗ[K] (ι→K) := (mat A).comp (evalNodes A)-(evalNodes A).comp primitive
   have mono (n:ℕ) (hn:n≤q) (a:K) :
       D (monomial n a)∈zeroSpace A (q+1) := by
-    have unit : ((n+1:ℕ):K)≠0 := Nat.cast_ne_zero.mpr (Nat.succ_ne_zero n)
+    have unit := units n hn
     have h : ((n+1:ℕ):K) • mat A (fun i=>(nodes A i)^n) -
       (fun i=>(nodes A i)^(n+1))∈zeroSpace A (n+1) := monomialStageDefect_mem A n
     have old := (zeroSpace A (n+1)).smul_mem (a/((n+1:ℕ):K)) h
@@ -109,6 +111,20 @@ theorem primitive_defect [CharZero K] (A : Matrix ι ι K) (P:K[X]) {q:ℕ}
   change D P∈_
   rw [P.as_sum_range' (q+1) (by omega),map_sum]
   exact (zeroSpace A (q+1)).sum_mem (fun n hn=>mono n (by have :=Finset.mem_range.mp hn;omega) _)
+
+theorem primitive_defect [CharZero K] (A : Matrix ι ι K) (P:K[X]) {q:ℕ}
+    (hp:P.natDegree≤q) :
+    mat A (evalNodes A P)-evalNodes A (primitive P)∈zeroSpace A (q+1) :=
+  primitive_defect_of_degree_units A P hp
+    (fun n _ => Nat.cast_ne_zero.mpr (Nat.succ_ne_zero n))
+
+/-- Ordinary order supplies all divisors for the one-grade primitive
+advance, including in finite characteristic. -/
+theorem primitive_defect_of_paid_order (ho : HasOrder p A b) (P : K[X]) {q : ℕ}
+    (hp : P.natDegree ≤ q) (pay : q+1 ≤ p) :
+    mat A (evalNodes A P) - evalNodes A (primitive P) ∈ zeroSpace A (q+1) :=
+  primitive_defect_of_degree_units A P hp
+    (fun n _ => (ho.natCast_isUnit (by omega) (by omega)).ne_zero)
 
 theorem probe_evalNodes (ho:HasOrder p A b) (P:K[X]) (k:ℕ) (hp:k+P.natDegree+1≤p) :
     probe A b k (evalNodes A P)=(primitive (X^k*P)).eval 1 := by

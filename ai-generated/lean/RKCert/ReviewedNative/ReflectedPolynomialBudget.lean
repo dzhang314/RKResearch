@@ -102,6 +102,21 @@ private theorem reflectedStageWeight_row {s : ℕ} (M : Matrix (Fin s) (Fin s) K
     row (reflectedStageWeight M wgt k) x = reflectedProbe M wgt 0 k x := by
   simp only [reflectedStageWeight, reflectedProbe, row_apply, dotProduct, pow_zero, mul_one]
 
+/-- Apply one original primitive to an actual rooted polynomial model.
+The divisor and rooted-defect advance both cost only the source grade plus one. -/
+theorem rooted_polynomial_model_advance (ho : HasOrder p A b) {h : ℕ}
+    {P : K[X]} (dP : P.natDegree ≤ h) {x : ι → K}
+    (hx : x - evalNodes A P ∈ zeroSpace A h) (pay : h+1 ≤ p) :
+    mat A x - evalNodes A (primitive P) ∈ zeroSpace A (h+1) := by
+  have step := mat_zeroSpace ho h pay hx
+  change mat A (x - evalNodes A P) ∈ zeroSpace A (h+1) at step
+  rw [map_sub] at step
+  have d := primitive_defect_of_paid_order ho P dP pay
+  rw [← show (mat A x - mat A (evalNodes A P)) +
+      (mat A (evalNodes A P) - evalNodes A (primitive P)) =
+      mat A x - evalNodes A (primitive P) by abel]
+  exact (zeroSpace A (h+1)).add_mem step d
+
 /-- Terminal pairing for an actual original rooted model and an actual
 unnormalized reflected word model. The latter's column already carries
 the weight diagonal. No reflected ordinary order is assumed. -/
@@ -406,6 +421,21 @@ theorem rooted_normalized_opposite_polynomial_pair {h ℓ : ℕ} {x y : Fin s �
   rw [← rep, evalNodes_ofFn_eq_coeffEval] at hy
   rw [rooted_normalized_opposite_word_pair ho live aligned dP hx w hy pay,
     ← rep, ofFn_eq_sum_monomial, reflected_monomial_sum]
+
+/-- The terminal original advance needs only a low rooted input and a
+genuine normalized word test. No reflected model of the advanced column
+and no reflected ordinary order is assumed. -/
+theorem rooted_normalized_opposite_polynomial_forward_advance_pair {h ℓ : ℕ}
+    {x y : Fin s → K} (ho : HasOrder p M wgt) (live : ∀ i, wgt i ≠ 0)
+    (aligned : reflectedStageRow M wgt 0 = 0) {P Q : K[X]}
+    (dP : P.natDegree ≤ h) (dQ : Q.natDegree ≤ ℓ)
+    (hx : x - evalNodes M P ∈ zeroSpace M h)
+    (hy : y - evalNodes (normalizedReflection M wgt) Q ∈
+      acWordZeroSpace (normalizedReflection M wgt) ℓ) (pay : h+ℓ+2 ≤ p) :
+    row (diag wgt y) (mat M x) = (primitive (Q.comp (1-X) * primitive P)).eval 1 :=
+  rooted_normalized_opposite_polynomial_pair ho live aligned
+    (primitive_natDegree_le dP) dQ (rooted_polynomial_model_advance ho dP hx (by omega)) hy
+    (by omega)
 
 /-- Polynomial form of the actual terminal reflected advance.
 The primitive is taken in the reflected variable before substitution. -/

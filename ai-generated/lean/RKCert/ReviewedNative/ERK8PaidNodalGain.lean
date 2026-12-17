@@ -19,22 +19,8 @@ variable {K ι : Type*} [Field K] [Fintype ι] {A : Matrix ι ι K} {b : ι→K}
 
 theorem primitive_defect_paid (ho : HasOrder p A b) (P : K[X]) {q : ℕ}
     (hp : P.natDegree≤q) (pay : q+1≤p) :
-    mat A (evalNodes A P)-evalNodes A (primitive P)∈zeroSpace A (q+1) := by
-  let D : K[X] →ₗ[K] (ι→K) := (mat A).comp (evalNodes A)-(evalNodes A).comp primitive
-  have mono (n:ℕ) (hn:n≤q) (a:K) :
-      D (monomial n a)∈zeroSpace A (q+1) := by
-    have unit : ((n+1:ℕ):K)≠0 := (ho.natCast_isUnit (by omega) (by omega)).ne_zero
-    have h : ((n+1:ℕ):K) • mat A (fun i=>(nodes A i)^n) -
-      (fun i=>(nodes A i)^(n+1))∈zeroSpace A (n+1) := monomialStageDefect_mem A n
-    have old := (zeroSpace A (n+1)).smul_mem (a/((n+1:ℕ):K)) h
-    rw [smul_sub,smul_smul,div_mul_cancel₀ _ unit] at old
-    apply zeroSpace_mono A (by omega : n+1≤q+1)
-    change (mat A) (evalNodes A (monomial n a))-evalNodes A (primitive (monomial n a))∈_
-    rw [primitive_monomial,evalNodes_monomial,evalNodes_monomial,map_smul,normTree_clockTree,normTree_clockTree]
-    exact old
-  change D P∈_
-  rw [P.as_sum_range' (q+1) (by omega),map_sum]
-  exact (zeroSpace A (q+1)).sum_mem (fun n hn=>mono n (by have :=Finset.mem_range.mp hn;omega) _)
+    mat A (evalNodes A P)-evalNodes A (primitive P)∈zeroSpace A (q+1) :=
+  RKResearch.Certified.Graded.primitive_defect_of_paid_order ho P hp pay
 
 end Primitives
 

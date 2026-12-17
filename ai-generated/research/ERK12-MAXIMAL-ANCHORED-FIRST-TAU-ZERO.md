@@ -1440,3 +1440,249 @@ For first9 with \(\tau_9\ne0\), keep the tracked sections from “A fresh raw11 
 For clarity about the permutation suppliers in “the actual \(12\leftarrow11\) tap must vanish”: a moved living11 crosses only9/10, or a moved living12 crosses only9/10/11, each after the true crossed input taps to that living row are zero. Such a permutation preserves actual strictness, conjugates \(A,C\) and all grades and transpose spaces, permutes \(b,h,w,\tau\) on the same indices, and fixes literal origin, both cores (through5), and the whole inlet/tail 13–19. It therefore has the same exact chart. A newly first zero marker at actual9 was just excluded; a newly first nonzero marker has actual10 living and is contradicted by the already proved actual10-raw theorem (which itself uses neither permutation). An adjacent 8/9 move with zero crossed tap is likewise legitimate, contradicting the first8 nonzero-marker veto; alternatively its required nonzero tap is now the direct \(Av_*=Xu\) consequence. No individual equal-clock retap elsewhere was reset. This supplies the old mixed-repeat cut and the final two checked pencils literally.
 
 Thus the independently tracked first-through-seven exclusion, these first-eight/first-nine suppliers, and the existing suffix exclusions leave exactly the first-eight, zero-marker, all-nonzero exterior prefix with nonzero quadratic core advance described above. This is not another anchored census, a thin fourth, a quiet inlet, another forward flag, or unrestricted real width nineteen.
+
+
+## Closing the remaining stage-eight opening without a literal third-grade core
+
+The preceding reduction leaves one active-inlet maximal-nine opening. Its first nonliteral living stage is stage 8, with zero marker and no preceding exterior numerical zero. The next two stages must be mixed. The two arguments below exclude both choices of physical order, whether those two stages have distinct or equal abscissae. Thus this whole active-inlet, proper-nonlocal, full-fourth length-three maximal-nine case is excluded without the assumption \(F_3=U\). The quiet-inlet case and unrestricted width nineteen are not excluded here.
+
+### The deficient first-eight ingress: both distinct mixed 9/10 orders
+
+**Scope and result.** Use the exact maximal-nine, real strict aligned proper nonlocal/full-fourth length-three ERK12 chart of the preceding stage-eight reduction, original \(h\)-active mixed proper inlet, wholly raw fifth and two literal cores through5, with no literal \(F_3=U\) assumption. In its only remaining ingress the first nonliteral living is actual8, its true terminal marker \(\tau\) reads zero there, and the four earlier exterior raw clocks are nonzero. Exclude the subcase \(c_9\ne c_{10}\) in **both** physical orientations. The actual same-clock mixed 9/10 continuations remain open. Use the existing two p113 cutoffs and one five-value substitution only, with no new resultant.
+
+#### 1. Two graded commutators and a genuine fifth identity
+
+Normalize \(X=C/z,\ B=A/z,\ z=c_8\ne0,\ D=BX-XB+B^2\), and \(Jq(X)=\int_0^Xq\). The true inner alignment of the preceding stage-eight reduction gives \(X_7=X_8=1\) and a nonzero raw7 weight. Its actual \(\widehat h\) is nonzero, supported through6, and kills \(E_3\): besides the scalar degree-three integration test, \(BF_3,XBF_3,X^2F_3\subset F_5\) are paid. Thus the true \(E_3\) crop through6 is deficient. Since \(U\not\subset F_3\), the same genuine low-rank argument as in the tracked “The deficient prefix yields a true cubic probe” applies here: \(d=BX\mathbf1-X^2\mathbf1/2\) belongs to \(U\), \(d_2\ne0\), and \(Bd\notin U\). Indeed a nonzero \(Bd\in U\) with second read zero would span \(U\) with \(d\); if \(Bd=0\), \(B_{32}=0\), row3 is nonzero and dirty, and distinct clocks 2/3 make \(d,Xd\) span \(U\). Thus \(F_3=\langle d,w\rangle\) with \(w=Bd\) up to a common nonzero scaling. The two core directions and the three earlier exterior/origin labels give the same true null column
+\[
+ g=q-w+\delta d\in E_3
+\]
+clearing physical6. Its head coefficient is nonzero because a scalar cubic on the three earlier nonzero exterior labels and literal origin cannot have those four zeros. Its scalar \(q\) is anchored at zero and agrees with \(P\) on those three raw clocks, so \(q-P\) is a nonzero cubic multiple of their hull \(G_3\), as \(P(0)\ne0\).
+
+The actual sole possible donor to living8 in \(Bg,BXg,BX^2g\) is raw7 at clock1. The three scalar reads are exact (true grades four through six, using \(\tau_8=0\)), and therefore \(\int(1-X)q=\int X(1-X)q=0\) on \([0,1]\). Scale once to get
+\[
+ h=1/2,\quad Q=X^2-X+1/5,\quad q=XQ,\quad
+ \psi=(X-1)g,\quad \psi_L=X(X-1)Q,\quad W_4=\psi_R=(X-1)(q-P).
+\]
+Subscripts \(L,R\) are preterminal living scalar and true exterior raw polynomial reads respectively. Set \(\chi=Bg,\ \Phi=B\psi,\ \Psi=B\Phi\). The true \(Dg\in F_5\) clears through7 and hence vanishes (core and at least three earlier heads detect \(F_5\)). Also \(D(Xg)\in F_6\) clears through9: at 8/9 the only possible \(g\)-donors are at clock1 (raw7 and then living8), and \(BXg=Bg\) through8, so these actual commutator reads agree with the already zero \(Dg\)-reads.
+
+Here \(F_6\) is actually detected through9. Use the two true fourths \(u=X(P-w)+U,\ v=H_4-mP+mw+U\), as in the tracked first-nonzero-marker8 proof, with \(H_4\) the four exterior roots through7 and \(m=H_4(0)/P(0)\). Both clear7, and their fifth advances clear8. The identical two affine fits there apply without a \(\tau\)-assumption: their raw fits are \(H_4\ell_i\) with two independent affines, and the scalar primitive cross is \(-\nu P X^2(X-1)\); if \(\nu=0\) the same impossible common monomial primitive results. If the actual \(B_{9,8}=0\), both advances would vanish at 9, giving a common affine root if raw, or \(\nu=0\) if living. Here \(X_9\ne1\) because that exterior raw/living fibre is already full, and a living9 differs from literal zero. Thus the tap is nonzero, and \((Du)_9=(1-X_9)B_{9,8}P(1)\ne0\). This detects the unique \(F_6\)-kernel line through8 (the four raw heads and core detect its \(V\)-part). In particular \(D(Xg)=0\), so \(D\psi=0\).
+
+The following identity is genuinely of grade five:
+\[
+ \Phi=\tfrac65(X-1)\chi-\tfrac1{10}X\psi,\qquad
+ B\chi=(X-1)\chi-\Phi .                                             \tag{1}
+\]
+The first scalar polynomial identity is \(J[(X-1)q]=\tfrac65(X-1)Jq-\tfrac1{10}X(X-1)q\). The column difference is true \(F_5\) and clears through7, so is zero. The second is \(Dg=0\). Also \(\chi_R=H W_4\) for a scalar \(H\ne0\): its degree-four raw fit vanishes on the four early exterior raws, and an identically zero fit would make \(Jq=-P M_1\) impossible by the double origin and \(P(0)\ne0\). The true fourth \(\chi-H\psi\) has zero raw fit, so its scalar is an affine times \(P\) (use all eight raw clocks); the literal-origin zero makes it \(kXP\). Thus \(\chi=H\psi+ku\), with \(k=1/[60P(1)]\ne0\) by the true \(\chi_8=1/60\). Consequently
+\[
+ \Phi_R=L W_4,\quad L=\tfrac65 H(X-1)-X/10,\qquad
+ \Phi_L=X^2(X-1)^2(X-h)/5.                                         \tag{2}
+\]
+Here \(L(0)\ne0,L(1)=-1/10\). At actual9, \(\Phi_9=0\) by strictness and \(\psi_9\ne0\) by (2) and actual clock distinctness. For distinct 10 the true adjacent \(D\psi\) kills \(B_{10,9}\), hence \(\Phi_{10}=0\) too. Both actual reads cannot be raw (at most one root of \(L\)), or both living (only \(h\) available). Thus the distinct pair consists of a living half and a raw root \(d\notin\{0,1,h\}\) of \(L\), with no 10-from-9 tap. In particular
+\[
+ H=d/[12(d-1)],\quad L=-(X-d)/[10(1-d)],\quad
+ 6kP=X(X-1)(X-h)-5Q L .                                            \tag{3}
+\]
+The last is the exact scalar identity in (1) after \(\chi=H\psi+ku\) is substituted, using (2) and dividing the true polynomial identity by \(X(X-1)\), not dividing any actual read.
+
+#### 2. A true seventh detector with the possible living co-clock retained
+
+Put \(G=D\chi\in F_6\), \(F(X)=F_0(zX)\), and \(F_h=F(h)\).
+The genuine \(G\) clears through8 and has model \(\lambda(\tau-wR_3+U)\), where \(R_3\) has degree at most three. Its first physical9/10 reads, with the true intervening tap zero, are
+\[
+ G_L(h)=1/3840,\qquad G_R(d)=-d(d-1)W_4(d)/12 .
+\]
+Indeed \(G=(1-X)B\chi\) on those two actual rows since their only possible \(\chi\)-donor is living8 at \(1\) and \(B^2\chi=0\) there. Now use \(B\chi=(X-1)\chi-\Phi,\ \chi_L(h)=-1/960,\ \chi_R=H W_4\). Thus \(F_h\ne0,\ \lambda=1/(3840 F_h)\).
+
+The true seventh kernel through10 is a line. In the tracked \(F_7=U+wP_4+\langle\tau,X\tau,JF_0(C)\mathbf1\rangle\), first live8 kills the \(JF_0\) coefficient, living half marks the remaining affine \(\tau\) coefficient, and the five raw heads through10 and the core fix the other coefficients. Its actual generator is
+\[
+             K_7=(X-h)G+(k/2)w W_4+U .
+\]
+The correction clears core; at \(d\) use (3) and the literal \(G_R(d)\) above. Its affine \(\tau\)-part is nonzero. The true anchored fifth \(\psi^\#=(X-d)\psi-\Phi/L'\) is supported outside the raws by the exact affine \(L\), and the real \(D\psi^\#\) is in this line: it first can read at 11 since \(\psi^\#\) first reads at the half living and the tap across the distinct 9/10 pair is zero.
+
+We detect the line at actual11 in every case. A new raw half is detected immediately by the \(wW_4\) term of \(K_7\). At a fresh raw \(x\ne h\), or living \(x\ne d\), the actual
+\[
+           (D\psi^\#)_{11}=-(x-h)(x-d)\Phi_{11}
+\]
+is nonzero. Here \(D\Phi\) clears through11 by strictness, \(BX\psi=X\Phi-\Psi\), and the only possible \(\psi\)-donors are the actual \(h,d\) reads; apply their quadratic clock relation. The actual \(\Phi_{11}\) is nonzero in either status by (2). The only missing case is living11 at \(x=d\). Now the true \(D\psi\)-read kills its tap from the half, so its only possible \(\psi\)-donor is raw \(d\), with tap \(\Phi_L(d)/W_4(d)\). Keeping it in \(G=D\chi\), the \(\chi\) inputs are at 1 and \(d\), and \(B^2\chi\) sees \((d-1)\chi_R(d)\) from the latter donor. Consequently
+\[
+ G_{11}=-(d-1)^2\chi_L(d)+(d-1)(1+2H)\Phi_L(d)
+       =-d^3(d-1)^3/60\ne0,
+\]
+the last equality from \(Jq\), (2), and \(H=d/[12(d-1)]\). This detects \(K_7\) at \(d\) without erasing the real tap. Thus \(F_7\) is detected through11, and \(D\Phi=0\).
+
+#### 3. The same old affine and cubic selectors
+
+For a read at clock \(x\), put \(j=x(x-1),\ y=x-h,\ l=x-d\).
+At actual11 and any distinct-clock actual12, \(\Psi=0\); the latter follows from the true \(D\Phi\) adjacent test since \(\Phi_{11}\ne0\), which cuts \(B_{12,11}\). At either of these reads the only earlier \(\psi\)-donations are \(p_h,p_d\) at \(h,d\), with sum \(\Phi\) and marked sum \(x\Phi\) by \(D\psi=0\). The ratios \(\chi/\psi\) at these donors are \(-1/12,H\), so \(2B^2\chi=(h p_h+d p_d)/6=x\Phi/6\) there, by \(B\chi=(X-1)\chi-\Phi\) on those donors and its actual zero through8. As \(\chi\)'s additional donor at live8 is at \(1\), \(BX\chi=B\chi+B^2\chi\) at these reads. Hence
+\[
+ G_{\rm pred}=-(x-1)^2\chi+(7x/6-1)\Phi,\qquad G=G_{\rm pred}.
+                                                                    \tag{4}
+\]
+In living scalar form the first formula is \(-x^3(x-1)^3/60\). In either status its corresponding \(K_7\)-prediction is \(-j\Phi/12\): for raw substitute (3) and \(20(x-h)^2-25Q=-5j\). These are polynomial identities, valid even at a proposed numerical-zero raw. Comparing the actual \(D\psi^\#=-yl\Phi\) yields \(12\alpha=yl/j\), with \(D\psi^\#=\alpha K_7\). The case \(j=0\) is first excluded: \(x=1\) is already used and \(x=0\) gives \(K_7=0\) but \(D\psi^\#\ne0\), since h and d are nonzero and the raw fits there do not vanish.
+
+In living, (4) gives the **old** cubic \(C_L=[F+64F_h X^3(X-1)^3]/[X(X-1)(X-h)]\). In raw, regard \(G_R-G_{{\rm pred},R}=\lambda W_4 B_2\) as a true polynomial identity with \(\deg B_2\le2\); both terms vanish at the four earlier exterior raw roots. The two differing status predictions and actual \(G\)-fits differ by multiples of \(P\), so
+\[
+ \lambda X(X-1)(X-h) C_L-\lambda W_4 B_2
+\]
+is divisible by \(P\). Since \(W_4=X(X-1)Q-(X-1)P\), with unit \(P(0)P(1)\), cancel to get \((X-h)C_L=(6kP)\ell_0+Q B_2\) with affine \(\ell_0\). Modulo \(Q\), (3) gives \(\ell_0=-5(C_L\bmod Q)\) (the half factor is coprime to \(Q\)). In exactly the old notation \(F\bmod Q=A+B_1 X,\ \bar K=5(2A+B_1)(X-h)+B_1/2\),
+\[
+ \ell_0=50\bar K-256F_h(X-h).
+\]
+Indeed modulo \(Q\), \(X(X-1)=-1/5,\ (X-h)^2=1/20\). Therefore
+\[
+ B_2=(X-h)D_1-\frac{X-d}{2(1-d)}\ell_0,\qquad
+ D_1=\frac{C_L-X(X-1)\ell_0}{Q}.
+\]
+This \(D_1\) is exactly the tracked affine, by \(5Q-X(X-1)=4(X-h)^2\). The actual raw \(d\) already satisfies (4), so \(B_2(d)=0\), \(D_1(d)=0\). Thus \(B_2=(X-d)H_R\), where \(H_R=[X]D_1(X-h)-\ell_0/[2(1-d)]\) is the tracked affine with the same root \(f\). No clocks depended on an unknown coefficient of \(P\) or its normalization.
+
+At two distinct 11/12 clocks we now have exactly the old condition that their two \(yl/j\) values agree, with the same \(C_L,H_R,d,f\). The original distinct-order check (affine cut for two raws, \(S_f\) for mixed, cubic Vieta cofactor \(Z\) for two lives) therefore rules them out in either physical order.
+
+#### 4. Equal 11/12: the real retap and one additional substitution
+
+An equal pair at \(x\) must be mixed, with \(x\notin\{0,1,h,d\}\) from the actual anchored and exterior raw distinctness. Let \(t=B_{12,11}\). Keep \(\Psi_{12}=t\Phi_{11}\). The two original donations \(p_h,p_d\) now have sum \(\Phi_{12}-t\psi_{11}\) and marked sum \(x(\Phi_{12}-t\psi_{11})-\Psi_{12}\) by \(D\psi=0\); the additional \(\chi\)-donor at 11 has actual clock \(x\). Substituting in the calculation of (4) gives
+\[
+ G_{12}-G_{{\rm pred},12}
+   =t\,[2(x-1)\chi_{11}-x\psi_{11}/6-7\Phi_{11}/6]
+   =\Psi_{12}/2
+\]
+by (1). This is an actual retap, not an extrapolated pure read. Thus \(K_{7,12}=-j\Phi_{12}/12+y\Psi_{12}/2\). The genuine \(D\psi^\#\) difference between 12 and 11 is
+\[
+ -yl(\Phi_{12}-\Phi_{11})+(y+l)\Psi_{12}+t yl\psi_{11};
+\]
+apply the \(h,d\) donor relation to \(BX^2\psi\) and keep the actual additional \(t\psi_{11}\) at clock \(x\). The \(B\Psi\)-term is zero through12. Compare with \(D\psi^\#=\alpha K_7,\ \alpha=12yl/j\); the background cancels, leaving
+\[
+ \Psi_{12}\,[\,y+l+yl\,\psi_{11}/\Phi_{11}-6y^2l/j\,]=0.
+\]
+If 11 lives, substitute \(\psi_{11}/\Phi_{11}=5 Q/(j y)\); the bracket is \(y-l/(2j)\). This is exactly the old \(C_L\)-coprime forward factor \(2yj-l\). If 11 is raw, use \(\psi_{11}/\Phi_{11}=1/L=-10(1-d)/l\); the bracket is \((10d-9)y-5l-3l/(2j)\), the old reverse nonzero factor at \(f\). Thus \(\Psi_{12}=0\) in either status order. Both actual status reads would then equal their predictions, forcing \(C_L(x)=H_R(x)=0\) and \(x=f\). The five existing p113 roles \(z=7,21,57,93,107\) give
+\[
+                     C_L(f)\equiv 88,\ 75,\ 105,\ 85,\ 2 ,
+\]
+respectively. These direct substitutions use the identical old unit affine leaders and intact cubic leading coefficient. They exclude this last equal pair; no unknown tableau coefficient or nonalgebraic division is reduced.
+
+This completes both **distinct** 9/10 orders in the exact deficient first-eight ingress. It does not treat a same-clock 9/10 retap in either orientation, another census, or an unrestricted stage bound.
+
+### The deficient first-eight ingress: both same-clock mixed 9/10 orders
+
+**Scope.** Use the exact real strict aligned proper nonlocal/full-fourth length-three maximal-nine ERK12 chart of the preceding stage-eight reduction, with the original active mixed proper inlet, whole raw fifth, two literal early core coordinates, and first actual living8 at the zero read of \(\tau\) with no earlier exterior numerical zero. Start from the position-free \(g,\psi,\chi,\Phi,\Psi,G\) construction in the distinct-clock argument above up to its two true commutators and genuine fifth identity. Keep \(D\psi=Dg=0\), \(\psi_R=W_4=(X-1)(q-P)\), \(\psi_L=q_f=X(X-1)Q\), \(Q=X^2-X+1/5,\ q=XQ,\ h=1/2,\ H\ne0,\ k=1/(60P(1))\), and
+\[
+ \chi_R=HW_4,\quad \chi_L=Jq,\quad
+ \Phi=B\psi,\quad \Psi=B\Phi,\quad
+ \Phi_R=L W_4,\quad \Phi_L=X^2(X-1)^2(X-h)/5,\quad
+ L=\tfrac65H(X-1)-X/10,\quad B\chi=(X-1)\chi-\Phi .
+\]
+Here \(X=C/z,\ B=A/z,\ z=c_8,\ D=BX-XB+B^2,\ G=D\chi\), and all scalar primitives start at zero. In particular \(L(0)\ne0,\ L(1)=-1/10\). We exclude **both** physical same-clock mixed orders at actual9/10 in that ingress, keeping the actual retaps. This does not use the distinct 9/10 conclusion.
+
+#### 1. The actual shared half and the reverse early marker
+
+For any clock \(x\), write \(j=x(x-1), y=x-h\), and define
+\[
+ G_{\rm pred}=-(x-1)^2\chi+(7x/6-1)\Phi .
+\]
+Its living scalar value is \(-j^3/60\); on raw its value times \(60\) is \(-5jW_4+20y\Phi_R\) by the affine \(L\). Write \(F=F_0(zX)\) and \(G=\lambda(\tau-wR_3+U)\) when its nonzero marker is detected, with \(\deg R_3\le3\). The true degree-six raw polynomial \(G_R-G_{{\rm pred},R}\) vanishes on the four earlier exterior raws, hence equals \(\lambda W_4 B_2\) with \(\deg B_2\le2\). Set \(\Lambda=60\lambda,\ \rho=1/\Lambda\). Exactly as in the selector comparison of the distinct-clock argument above, the status differences are divisible by \(P\), and \(P(0)P(1)\ne0\); hence
+\[
+ A:=\frac{F+\rho j^3}{j}=P_*\ell+Q B_2,\quad
+ P_*=6kP=j y-5Q L,\qquad
+ \ell=50\bar K-4\rho y.                                            \tag{1}
+\]
+The variable in these polynomials is \(X\). The affine is unique: reduce modulo \(Q\), where \(j=-1/5,\ y^2=1/20\), and use \(F\bmod Q=A_0+B_0X,\ \bar K=5(2A_0+B_0)y+B_0/2\). This calculation has no \(Q\)- or \(j\)-division at a stage.
+
+If 9 lives, its first \(\Phi\)-read is zero, so it has clock \(h\). At actual same-half raw10 retain its tap \(t=B_{10,9}\); \(\Phi_{10}=t\psi_L(h)\). The only possible contribution to \(B^2\chi\) is from 9, where \((B\chi)_9=(h-1)\chi_L(h)\), and \(\chi_L(h)/\psi_L(h)=-1/12\). Thus \(2(B^2\chi)_{10}=h\Phi_{10}/6\) and \(G_{10}=G_{{\rm pred},R}(h)\). Also \(G_9=1/3840\), so \(F(h)\ne0,\ \rho=64F(h)\). Equation (1) at \(h\), after writing \(B_2=yD_1+5L\ell\) as in the old selector, now gives \(B_2(h)=5L(h)\ell(h)=0\). Here \(\ell(h)=25B_0\ne0\) by the original same-half Lobatto guard, valid for every one of the five possible \(z\). Therefore \(L(h)=0\), and \(\Phi_{10}=0\) pays actual \(t=0\).
+
+If 9 is raw at \(d\) and 10 lives at that same clock, then \(L(d)=0,\ d\ne0,1\), and
+\[
+ H=\frac{d}{12(d-1)},\qquad L=-\frac{X-d}{10(1-d)}.
+\]
+If \(d=h\), its actual \(\Phi_{10}=J[(X-1)q](h)=0\) directly pays \(B_{10,9}=0\) from the nonzero \(\psi_R(d)\). In either order of the shared half just obtained, both actual \(\psi\)-donors at 9/10 are at \(h\), \(\Phi\) clears through10, and physical11 cannot share this full exterior/living fibre. Then \(D\psi=0\) gives \((h-X_{11})\Phi_{11}=0\). Both statuses are impossible: the living scalar has no unused root outside \(0,1,h\) and \(L\)'s sole raw root \(h\) is already used. This finishes the half, including the zero retap.
+
+Remain raw9 and living10 at same \(d\ne h\). The same actual two-donor computation used at living11 co-clock \(d\) in the distinct-clock argument above applies at living10 here. Explicitly \(\chi\) can read only at 8 and raw9 before 10, its \(B^2\)-read is \(B_{10,9}(d-1)\chi_R(d)\), and \(B_{10,9}=\Phi_L(d)/W_4(d)\). Thus
+\[
+ G_R(d)=-d(d-1)W_4(d)/12\ne0,\qquad
+ G_L(d)=-(d-1)^2\chi_L(d)+(d-1)(1+2H)\Phi_L(d)=-j(d)^3/60.
+\]
+These match the predictions at \(d\). Hence \(B_2(d)=A(d)=0,\ \ell(d)=0\) by \(P_*(d)\ne0\), and
+\(\Lambda F(d)=-j(d)^3,\quad 25\Lambda\bar K(d)=2(d-h)\).
+
+No distinctness from a root of \(Q\) was earned for actual \(d\). Use instead the following polynomial identities before evaluation:
+\[
+ A_b=[F/j-50j y\bar K]/Q,\qquad
+ B_2=A_b+5\rho j+5L\ell,\qquad
+ Q_d=\frac{2yF+25j^3\bar K}{jQ}=2yA_b+125j\bar K.
+\]
+All are exact (use \(5Q=5j+1,\ 4y^2=4j+1\)). Thus \(A_b(d)=-5\rho j(d)\) and \(\ell(d)=0\) give the old \(Q_d(d)=0\), even if \(Q(d)=0\). Also the real \(G_L(d)\) proves \(F(d)\ne0\).
+
+#### 2. Same old fixed continuation, with actual kernel and inputs
+
+Put \(\Gamma=(X-d)\psi\) and \(G_*=60G\). True \(B\Gamma=(X-d)\Phi-\Psi\). The \(F_7\)-kernel through10 is the line \((X-d)G_*\): the first live8 detects \(JF_0\), living10 detects \(\tau(d)\ne0\), and five actual exterior heads and the core detect the remaining quartic. Thus \(D\Phi=\alpha(X-d)G_*\), and \(D\Gamma\) is in that line but clears11.
+
+At actual11 of new clock \(x\ne d\), \(B\Gamma_{11}=0\) and the sole \(\Phi\)-donor is physical10. Therefore \(\Psi=(x-d)\Phi=-\alpha G_*\). At such a read with only the prior \(\psi\)-donors at \(d\), the true
+\[
+                  G=G_{\rm pred}+\Psi/2                            \tag{2}
+\]
+holds when \(\Psi=(x-d)\Phi\). Indeed write \(U_\chi\) for the two \(\chi\)-donations at \(d\). Then \(BX\chi=B\chi+(d-1)U_\chi\), \(B^2\chi=(d-1)U_\chi-\Psi\), and \(U_\chi=H\Phi+B_{i,10}kdP(d)\). Use \(\Phi_L(d)=\tfrac65 k d(d-1)P(d)\) from (1)'s fifth predecessor, so \(2(d-1)U_\chi=d\Phi/6+5\Psi/3\). Substitution gives (2). If \(G_{11}=0\), then \(\Psi_{11}=\Phi_{11}=0\). A fresh raw cannot have that \(\Phi\)-zero, and a living one must be \(h\), where (2) gives \(G_{\rm pred}=1/3840\ne0\). Thus \(G_{11}\ne0\), detects \(D\Gamma\), and pays \(D\Gamma=0\).
+
+The ensuing selectors are literally the already checked same-\(d\) ones. In living, (2) gives
+\[
+ G_*=j^2 T(X),\qquad T(X)=5X^2-(2+6d)X+3d .
+\]
+In raw, \(G_{*,R}=\Lambda W_4 A_2,\ A_2=A_b-25(X-d)\bar K/(1-d)\) exactly: from (1),
+\[
+ G_{*,R}/W_4=-5j+20yL+\Lambda B_2
+ =\Lambda (A_b+50 L\bar K),
+\]
+using \(\Lambda\rho=1,\ \ell=50\bar K-4\rho y\); substitute \(L=-(X-d)/(10(1-d))\). Equation (2) at the chosen raw read now gives \(G_{*,R}/W_4=D_R/(1-d)\), \(D_R=5(1-d)X(1-X)-(5X-3d-1)(X-d)\). These are precisely the old \(C_L\) and raw affine \(H_R\) selectors after the genuine factor \(X-d\) is removed. In particular their actual mixed ratios at a participating read are the old
+\[
+ \alpha_L=-\frac{(x-d)(x-h)}{5T(x)},\qquad
+ \alpha_R=\frac{(x-d)^2}{10D_R(x)} .
+\]
+The raw factor here is \(W_4\), not \(q_f\). It is nonzero at every fresh actual exterior raw by distinctness; at living the old \(C_L\) guards exclude \(Q\)-roots and half, so both \(\psi_{11}\) and \(\Phi_{11}\) are nonzero.
+
+If 12 has a distinct clock, the true adjacent \(D\Gamma\)-read cuts \(B_{12,11}\) by \(\Gamma_{11}\ne0\). Hence \(B\Gamma_{12}=0\), and actual \(D\Phi\) gives the same relation \(\Psi=(X-d)\Phi=-\alpha G_*\) as at 11. Zero \(G_*\) is impossible by the same real argument above. The existing \(C_L,H_R\) two-read comparison (two raws, two lives or mixed) excludes distinct 11/12. Thus 11/12 are mixed at one clock \(e\ne d\).
+
+#### 3. The modified actual bracket and detection through 13
+
+Write \(l=e-d,\ p=\psi_{11},\ P'=\psi_{12},\ u=\Phi_{11},\ U'=\Phi_{12},\ t=B_{12,11}\). Prime marks here denote named physical reads, not polynomial derivatives. We have \(pP'u\ne0\): for a living read at a raw-selected \(f\), the new replay below proves the unit \(q_f(f)\); otherwise the known living cubic guards suffice. The actual \(B\Gamma_{12}=t\, l p\) gives \(\Psi_{11}=lu,\ \Psi_{12}=l(U'-tp)\). We claim
+\[
+                    U'-tp-uP'/p\ne0 .                            \tag{3}
+\]
+Indeed the real \(D\Phi\) read gives \(\alpha (G_*)_{12}=-\Psi_{12}+2tu\), using the actual incoming physical10 tap, and \(\alpha=-lu/(G_*)_{11}\). If (3) failed, putting \(R=A_2(e),\ S=F(e)/q_f(e)\) and
+\(\Delta=\Phi_L/\psi_L-\Phi_R/\psi_R=j y/(5Q)+l/[10(1-d)]\) at \(e\) would give
+\[
+ \begin{cases}
+       l S+(2\Delta-l)R=0, &11\text{ raw},\\
+       l R-(l+2\Delta)S=0, &11\text{ living}.
+ \end{cases}
+\]
+For example divide the resulting equation by the two nonzero \(\psi\)-reads: \(2(\Phi_{12}/P'-u/p)((G_*)_{11}/p)=l[((G_*)_{11}/p)-((G_*)_{12}/P')]\). The two normalized \(G_*\)-reads are \(\Lambda R,\Lambda S\) in their respective statuses. Thus no division by the difference of the two actual \(\psi\)-reads is used.
+
+The same original finite-free \(Q_d\) replay below checks both new polynomials with existing raw-affine root and cubic. Explicitly let \(Z_1=1-d,\ N=(1-d)A_2,\ n=2jy Z_1+lQ,\ m=5Q Z_1\). After clearing units the necessary polynomials in the two cases are
+\[
+    E_R=5lF Z_1^2+j N(n-lm),\qquad
+    E_L=5l j Q^2 N-(lm+n)F .
+\]
+Check \(E_R(f)\ne0,\ \gcd(C_L,E_L)=1\) in the finite-free sense at each of the five \(z\)-roles, as well as \(q_f(f)\ne0\). This proves (3) over the real clock field.
+
+Now use the actual \(F_8\) rank and kernel as in the old same-clock proof. In the genuine rank-seventeen \(E_8\), \(U+wP_5\) is the eight-dimensional anchored-zero kernel and is detected by the two cores and the six actual exterior raw heads through12. The pure \(F_8\) has anchored trace of dimension at most four by its paid moments and origin. Its three early living reads on \(\tau,X\tau,JF_0(C)\mathbf1\) have rank three: first8 has zero \(\tau\) and nonzero \(JF_0(z)\), \(F(d)\ne0\), and \(F(e)\ne0\) (from \(G_{*,11}\ne0\) if 11 lives and the unchanged \(F(f)\) guard otherwise). Therefore the \(F_8\)-kernel through12 is the line \((X-d)(X-e)G_*\). It is nonzero, as a vector \(G_*\) supported only at those two labels would have zero weighted \(d\)-pool by its true scalar moments, contradictory to the actual living \(d\) read (the old guard \(1-zd\ne0\) keeps terminal off that label).
+
+The true \(D\Psi\in F_8\) clears through12, including the adjacent same-clock coefficient. If \(G_{*,13}=0\), then \(D\Psi_{13}=D\Phi_{13}=0\). Let \(x=X_{13}\) differ from the two filled fibres and put \(a'=B_{13,11}, b'=B_{13,12}\). The literal \(D\Gamma_{13}=0,D\Psi_{13}=0\), after dividing by \(l\), read respectively
+\[
+ (e-x)(a' p+b' P')+b'tp=0,\qquad
+ (e-x)(a'u+b'(U'-tp))+b'tu=0 .
+\]
+Subtract \(u/p\) times the first and use (3) to kill \(b'\), then \(a'\). Therefore \(B\Gamma_{13}=0\), and \(D\Phi_{13}=0\) forces the only remaining previous \(\Phi\)-donor (physical10) to make \(\Psi_{13}=0\). This gives \(\Phi_{13}=0\). A fresh raw cannot; a new living would be \(h\), but then the real (2) gives \(G_{*,13}\ne0\). This contradiction detects \(F_8\) through13, so \(D\Psi=0\).
+
+Finally the genuine \(E_6\) column \(\Psi-(u/p)\Gamma\) clears through11, has nonzero read \(l(U'-tp-uP'/p)\) at12, and is killed by \(D\). Its distinct adjacent read gives actual \(B_{13,12}=0\) without supposing \(G_{*,13}=0\). Now \(D\Gamma_{13}=0\) gives \(B_{13,11}=0\) as well. Thus the actual row13 shares the original (2), \(B\Gamma=0,\ \Psi=-\alpha G_*\) equations at a new clock, with nonzero \(G_*\), contradicting the exact distinct two-read comparison with row11. No later tap has been erased.
+
+**Exact check.** Reuse the prior \(\texttt{erk12-max-anchor-same-clock-replay.js}\) finite-free algebra in \(D\) at \(p=113\), with the optional \(\texttt{--deficient-first-eight}\). Using its original unit leaders and padded remainders, the gcds with \(Q_d\) of the homogeneous \(E_R(f)\), resultant of the cubic with \(E_L\) reduced by that cubic, and homogeneous \(q_f(f)\) are all one in all five original roles. The new residues by row are \((95,65,84)/(54,44,44)/(89,12,94)\), \((84,28,103)/(98,47,25)/(64,98,70)\), \((9,36,92)/(61,39,84)/(33,0,3)\), \((46,97,41)/(68,59,86)/(24,68,85)\), \((49,56,57)/(81,4,38)/(84,43,65)\), in increasing powers of \(D\). There is no assumption that \(Q_d\) is irreducible or that its actual residue is a particular root. The old exact stdout is unchanged.
+
+Thus both actual equal 9/10 orders are excluded under the exact deficient first-eight ingress, in addition to the separate audited/peer-pending distinct proof. Only their independently checked union is needed to complete the wider maximal-nine chart; they imply no unrestricted real ERK12 bound.
+
+### Exact reproduction
+
+Use the existing shared runners from the repository root:
+
+```sh
+node - --zero-retap < ai-generated/research/erk12-max-anchor-distinct-mixed-closure-replay.js
+node - --deficient-first-eight < ai-generated/research/erk12-max-anchor-same-clock-replay.js
+```
+
+Both opt-in modes passed in an independent replay, and their outputs match the original default outputs byte for byte. The first adds an exact five-value substitution check at the existing prime 113; the second adds three unit checks on each of the five existing split roles. These are exact arithmetic checks of the written proofs, not Lean results.

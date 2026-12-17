@@ -41,6 +41,10 @@ const step=[mod(B1*(ff-1)),mod(A1*ff+B1)];
     const Z=add(sc([Cl[1],Cl[2],Cl[3]],h-dd),sc([Cl[2]+Cl[3],Cl[3]],-h*dd));
     const j=mod(ff*(ff-1)),y=mod(ff-h),l=mod(ff-dd);
     const rev=mod(2*j*((10*dd-9)*y-5*l)-3*l);
+    if (typeof process!=="undefined" && process.argv.includes("--zero-retap")) {
+     const expectedZeroRetap={7:88,21:75,57:105,93:85,107:2};
+     if (ev(Cl,ff)!==expectedZeroRetap[z]) throw Error("zero retap cubic at " + z);
+    }
     all.push([z,H,Dl[1],dd,Cl[3],HR[1],ff,gcd(Cl,step),gcd(Cl,Z),ev(L,ff),rev]);
 
   }catch(e){all.push({z,error:String(e)});}

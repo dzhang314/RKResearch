@@ -127,6 +127,23 @@ const liveEq=bigadd(ground(F),DL);
 const rawEq=bigadd(N,bigprod([sc(X,-1),[1]],bigprod(ground(sc(K,125)),[Z1])));
 const badLive=resSylv(CL,remInX(liveEq,CL));
 const badRaw=homAt(rawEq,num,den), tauR=homAt(ground(F),num,den);
+if (typeof process!=="undefined" && process.argv.includes("--deficient-first-eight")) {
+ const jp=ground(mul(X,xm)), yp=ground(xh), qp=ground(Q), lp=[sc(X,-1),[1]];
+ const qden=bigprod([sc(Z1,5)],qp);
+ const delta2=bigadd(bigprod([sc(Z1,2)],bigprod(jp,yp)),bigprod(lp,qp));
+ const minus=a=>a.map(x=>sc(x,-1));
+ const r0=bigadd(
+   bigprod(bigprod(lp,ground(F)),[sc(U(Z1,Z1),5)]),
+   bigprod(bigprod(jp,N),bigadd(delta2,minus(bigprod(lp,qden)))));
+ const l0=bigadd(
+   bigprod(bigprod(bigprod(lp,jp),bigprod(qp,qp)),N).map(x=>sc(x,5)),
+   minus(bigprod(bigadd(bigprod(lp,qden),delta2),ground(F))));
+ const test0=homAt(r0,num,den), test1=resSylv(CL,remInX(l0,CL));
+ const qAt=homAt(bigprod(jp,qp),num,den);
+ const newExpected={"7":[[95,65,84],[54,44,44],[89,12,94]],"21":[[84,28,103],[98,47,25],[64,98,70]],"57":[[9,36,92],[61,39,84],[33,0,3]],"93":[[46,97,41],[68,59,86],[24,68,85]],"107":[[49,56,57],[81,4,38],[84,43,65]]};
+ const newChecks=[test0,test1,qAt];
+ if(JSON.stringify(newChecks)!==JSON.stringify(newExpected[z])||!newChecks.every(r=>JSON.stringify(gcd(Qd,r))==="[1]")) throw Error("deficient marker brackets "+z);
+}
 out.push({z,Qd,re,rC,rLL,rMix,badLive,badRaw,tauR,
  guards:[res,gLead,gDen,lD,lCL,lQ,gHalf,lHR,gHRd,gLL,gMix,
  gcd(Qd,[1,mod(-z)]),gcd(Qd,badLive),gcd(Qd,badRaw),gcd(Qd,tauR)]});

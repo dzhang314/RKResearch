@@ -319,9 +319,12 @@ the signed error into exact-method, output storage, stage-matrix
 storage, and arithmetic increments without subtracting an unknown
 ODE reference.
 
-In orders 10, 12, and 15 the two grids had exactly equal rational
-amplification at the four tested negative dyadic arguments. At
-order 12 and \(h\lambda=-1/8\), the increment from storing the stage
+For the tested pairs at orders 10, 12, and 15, the two grids have
+**identical exact stability functions**, not just equal amplification
+at the sampled arguments. The check compares every coefficient after
+writing the rational function as a polynomial in \(z/(1-z)\), using
+strict nilpotence of \(A-I\). The common degrees are respectively
+20, 25, and 31. At order 12 and \(h\lambda=-1/8\), the increment from storing the stage
 matrix was about \(1.13\cdot 10^3\) on the original grid, compared
 with \(-1.03\cdot 10^{-8}\) on the centered grid. Centering is not
 a general remedy: at order 15 and \(h\lambda=-1/128\), the

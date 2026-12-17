@@ -30,6 +30,25 @@ def amplification(A, b, z, accumulate=sum):
     return 1 + z*accumulate(x*y for x, y in zip(b, stages))
 
 
+def rational_response_coefficients(A, b):
+    """Coefficients of R in w=z/(1-z) for a diagonal-one tableau."""
+    assert all(row[-1] == 1 for row in A)
+    rows = [[(j,a) for j,a in enumerate(row[:-1]) if a] for row in A]
+    v = [1]*len(A)
+    coefficients = [Fraction(1)]
+    # On the scalar test equation Y=(1+w)1+w(A-I)Y, hence
+    # R=1+w*b^T sum_{k>=0} w^k (A-I)^k 1; strictness terminates it.
+    for _ in A:
+        coefficients.append(sum(x*y for x,y in zip(b,v)))
+        v = [sum(a*v[j] for j,a in row) for row in rows]
+        if not any(v):
+            break
+    assert not any(v)
+    while not coefficients[-1]:
+        coefficients.pop()
+    return coefficients
+
+
 def decimal(x):
     return Decimal(x.numerator)/Decimal(x.denominator)
 
@@ -56,7 +75,7 @@ def comparison(p, centered, zs):
                       decimal(stored-b_only), decimal(executed-stored))
             print(str(z), *(f"{x:.8e}" for x in errors), flush=True)
         ideal.append(exact)
-    return ideal
+    return ideal,rational_response_coefficients(A,b)
 
 
 if __name__ == "__main__":
@@ -64,7 +83,9 @@ if __name__ == "__main__":
     zs = [Fraction(-1,d) for d in (128, 8, 2, 1)]
     print("z, exact-method error, b-storage increment, A-storage increment, binary64 arithmetic increment", flush=True)
     for p in orders:
-        original = comparison(p, False, zs)
-        centered = comparison(p, True, zs)
+        original,original_response = comparison(p, False, zs)
+        centered,centered_response = comparison(p, True, zs)
         print("exact amplification agreements at these test points:",
               [x == y for x,y in zip(original,centered)], flush=True)
+        print("polynomial degrees in z/(1-z):",len(original_response)-1,len(centered_response)-1,
+              "identical rational stability function:",original_response == centered_response,flush=True)

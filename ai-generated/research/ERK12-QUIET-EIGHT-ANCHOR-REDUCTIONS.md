@@ -1140,3 +1140,24 @@ Exactly as in the old detector, the genuine \(E_6\) decomposition therefore give
 \]
 
 Only \(b,g\) are the unordered unknown ordinary living roots in the existing hull, and \(P\) still has roots \(g,u,t\). The quiet \(x,a\) marker uses the same actual \(K_{13}=K_{15}=0\), quiet \(\sigma\)-reads, and ordinary \(\beta\tau\)-pools; its expression for \(e\) is unchanged. Thus the old padded detector and its characteristic-zero component/place test apply verbatim, with no integrality or residue hypothesis on the raw clock \(c\), the living labels \(b,g\), or the tableau entries. There is no new checker or replay.
+
+## Repeated 13/14 with active living12: quiet raw11 is impossible
+
+Keep the hypotheses of the preceding living12 tap argument. The only new observation is that the fourth used in the two-active-anchor certificate need not vanish on **every** raw stage. It suffices to move the one unavoidable quiet-raw contribution past the first nonliteral living stage.
+
+Suppose 11 is quiet raw. The tap argument gives \(\sigma_{11}\ne0\) and \(Y_{11}=Y_{12}=e=g\), the unique quiet-raw quotient label. Let \(b\) denote the reflected clock of the only nonliteral living stage before 11: the remaining five nonliteral preterminal lives are 12,13,15,17,18 at \(g,x,a,u,t\). The genuine head \(P\) is a nonzero multiple of \((Y-g)(Y-u)(Y-t)\). At the two quiet lives 13 and 15, the same supported trace \((Y-e)\sigma-hN\), ordinary marker and \(K\)-calibration as above give
+\[
+ (a-e):(x-e)=D_5(a)/M_0(a):D_5(x)/M_0(x).
+\]
+Thus \(Y-g=Y-e\) is proportional to the affine polynomial \(\ell_*\) in (2) of the two-active-anchor proof. In particular \(P\) is proportional to its \(P_*=H_2\ell_*\).
+
+Start with the actual fourth \(v_0=(I-Y)(P(Y)\mathbf1-w)\), where \(Y\) denotes the reflected diagonal matrix. Its origin and all active raw reads vanish. On each quiet nonorigin raw fibre the kernel of the restricted \(\sigma\) is exactly the corresponding local part of \(U\subset F_4\). Thus we can add a genuine vector in \(U\) to clear every such fibre other than \(e\) and leave on the quiet raw part of the \(e\)-fibre only
+\[
+         \frac{\sum_{i\ {\rm quiet\ raw},\,Y_i=e}\sigma_i(v_0)_i}
+              {\sigma_{11}}\,\mathbf e_{11}.
+\]
+Indeed the difference between this vector and the old restriction has zero local \(\sigma\)-read. This does not alter the actual living coordinate at 12 or identify the two equal-clock stages. The corrected fourth \(v\) has the same scalar model as \(v_0\); its only possible nonorigin raw support is at 11.
+
+Every strict predecessor of the living stage at \(b\) therefore has zero \(v\)-read. Its actual \(Av\)-read vanishes. Since \(F_5\) is wholly raw, this is the scalar equation \(\int_b^1(1-Z)P_*(Z)\,dZ=0\) up to nonzero scale. As \(b\ne1\), it is precisely (3) of the two-active-anchor proof. Its ordinary matrix (1) annihilates the coefficient vector of \((Y-b)(Y-g)\), by the original quadrature and the four known roots \(a,x,u,t\). The existing padded degree-\((2,3)\) determinant and [unchanged exact certificate](erk12-quiet-eight-anchor-two-active-exclusion.py) give a contradiction. No new arithmetic is needed.
+
+This rules out quiet raw11, not quiet living11 or active raw11. The original nonzero \(A_{14,13}\) is retained.

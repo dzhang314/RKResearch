@@ -3024,8 +3024,9 @@ if {'--physical-ten-both-six-closure',
     '--physical-twelve-unique-global-active',
     '--physical-twelve-repeated-both-six-unequal',
     '--physical-twelve-reverse-five',
-    '--physical-twelve-one-active-crossed-primitives'} & set(__import__('sys').argv[1:]):
-    def check_physical_fifteen_profiles(run_both,run_five):
+    '--physical-twelve-one-active-crossed-primitives',
+    '--physical-thirteen-fourteen-one-active'} & set(__import__('sys').argv[1:]):
+    def check_physical_fifteen_profiles(run_both,run_five,late_one_active_receipts):
         from itertools import combinations
 
         p=100931
@@ -3193,6 +3194,15 @@ if {'--physical-ten-both-six-closure',
         repeat_counts=[0]*4; repeat_units=[1]*4
         run_twelve_five='--physical-twelve-reverse-five' in __import__('sys').argv[1:]
         run_crossed='--physical-twelve-one-active-crossed-primitives' in __import__('sys').argv[1:]
+        run_late_one_active='--physical-thirteen-fourteen-one-active' in __import__('sys').argv[1:]
+        fourpair_count=[0,0]; fourpair_products=[1,1]
+        if run_late_one_active:
+            no_late_count=0
+            no_late_products=[1,1]
+            no_late_deflation=[1,1]
+            no_late_G=hull([0,*fwd])
+            no_late_ga={a:J(no_late_G,a) for a in fwd}
+            assert prod(no_late_ga.values())%p==1301
         five_twelve_counts=[0,0]; five_twelve_units=[[1,1],[1,1]]
         five_twelve_lead=1
 
@@ -3309,7 +3319,7 @@ if {'--physical-ten-both-six-closure',
                     twocut_products[role]=twocut_products[role]*unit%p
 
         def reverse_five(X,a,P,h,ih,times,evalq,JL):
-            nonlocal five_twelve_lead
+            nonlocal five_twelve_lead,no_late_count
             sc=lambda value,poly:trim([(value*z)%p for z in poly])
             sumq=lambda objs: __import__('functools').reduce(add,objs,[])
             sub=lambda f,g:add(f,neg(g))
@@ -3361,7 +3371,66 @@ if {'--physical-ten-both-six-closure',
                 for i in range(d):
                     for j,v in enumerate(G):M[i+e][i+j]=v
                 return detq(M)
-            if run_twelve_five:
+            if run_late_one_active:
+                for omit in X:
+                    Tr=[i for i in X if i!=omit]
+                    Fwd=[1-i for i in Tr]
+                    x0=1-omit
+                    hh={i:([[],[1]] if i==y else [h[i]]) for i in Tr}
+                    for b in Fwd:
+                        Pg=hull([0,*[t for t in Fwd if t!=b]])
+                        Pr=[Pg,[0]+Pg,[0,0]+Pg]
+                        ratio={t:[BW[t]*(t-x0)*J(g,t)%p for g in Pr] for t in Fwd}
+                        poly=[]
+                        for i,j,k in combinations(Tr,3):
+                            t,u,w0=1-i,1-j,1-k
+                            co=(u-t)*(w0-t)*(w0-u)*det([ratio[t],ratio[u],ratio[w0]])
+                            poly=bsub(poly,[sc(-co,q) for q in bprod(bprod(hh[i],hh[j]),hh[k])])
+                        case=int(omit!=y)
+                        assert not any(poly[case+1:])
+                        residue=resq(sy,poly) if case else poly[0]
+                        unit0=norm(P,residue)
+                        assert unit0,(X,omit,b)
+                        fourpair_count[case]+=1
+                        fourpair_products[case]=fourpair_products[case]*unit0%p
+                quotient,roots,distinct=remove_monomial_profiles(P,X,h)
+                no_late_deflation[:]=record(no_late_deflation,
+                                             [prod(ev(v2,t) for t in roots)%p,distinct])
+                r0=1-a
+                hh={i:([[],[1]] if i==y else [h[i]]) for i in X}
+                ihh={i:([[1]] if i==y else [[],ih[i]]) for i in X}
+                rcard={i:card([0,*X],i) for i in X}
+                ev0={i:ev(rcard[i],r0) for i in X}
+                cone=[]
+                for i,j in combinations(X,2):
+                    c=(j-i)*(rcard[i][5]*ev0[j]-rcard[j][5]*ev0[i])
+                    cone=bsub(cone,[sc(-c,z0) for z0 in bprod(hh[i],hh[j])])
+                cunit=norm(quotient,qr(resq(sy,cone),quotient)[1])
+                assert cunit,X
+
+                # Project the actual weighted eighth after the cone forces delta*p(a)=0.
+                fcard={i:card([0,*fwd],1-i) for i in (*X,r0)}
+                mat={(t,l):(J(fcard[l],1-t)-no_late_ga[1-t]*J(fcard[l],a)*inv(no_late_ga[a]))%p
+                     for t in X for l in (*X,r0)}
+                den={i:BW[1-i]*prod(j-i for j in X if j!=i)%p for i in X}
+                assert all(den.values())
+                E,F=[],[]
+                for j in range(2):
+                    e=[];f=[]
+                    for t in X:
+                        num=BW[1-t]*pow(1-t,j,p)%p
+                        f=bsub(f,[sc(-num*mat[t,r0],q) for q in hh[t]])
+                        for l in X:
+                            e=bsub(e,[sc(-num*mat[t,l]*inv(den[l]),q)
+                                      for q in bprod(hh[t],ihh[l])])
+                    E.append(e+[[]]*(3-len(e)))
+                    F.append(f+[[]]*(2-len(f)))
+                d=bsub(bprod(E[0],F[1]),bprod(E[1],F[0]))
+                dunit=norm(quotient,qr(resq(sy,d),quotient)[1])
+                assert dunit,X
+                no_late_count+=1
+                no_late_products[:]=record(no_late_products,[cunit,dunit])
+            if run_twelve_five or run_late_one_active:
                 r0=1-a
                 DL={i:card([0,*X],i) for i in X}
                 JQ={(z,i):J(DL[i],z) for z in (*X,r0) for i in X}
@@ -3536,9 +3605,10 @@ if {'--physical-ten-both-six-closure',
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
-            if run_ingress or run_five or run_four or run_uniform or run_twelve_five or run_crossed:
+            if (run_ingress or run_five or run_four or run_uniform or run_twelve_five
+                    or run_crossed or run_late_one_active):
                 five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
-            if run_ingress or run_five or run_uniform or run_twelve_five:
+            if run_ingress or run_five or run_uniform or run_twelve_five or run_late_one_active:
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
@@ -3649,11 +3719,19 @@ if {'--physical-ten-both-six-closure',
             print("physical twelve unique current, inherited both-six profile:",p,twelve_count,scalar_guards,profile_units)
             print("physical twelve unique current, same-clock pure sixth:",p,twelve_count,twelve_unit)
 
-        if run_twelve_five:
+        if run_twelve_five or run_late_one_active:
             assert five_units==[4609,20377,33433,1,1,99990]
             assert five_twelve_counts==[2880,4320]
             assert five_twelve_units==[[21140,56988],[35397,37592]]
             assert five_twelve_lead==50106
+        if run_late_one_active:
+            assert fourpair_count==[2880,11520] and fourpair_products==[50855,35435]
+            late_one_active_receipts[13]=(p,fourpair_count,fourpair_products)
+            assert no_late_count==720 and no_late_products==[32423,65374]
+            assert no_late_deflation==[13439,37925]
+            late_one_active_receipts[14]=(p,scalar_guards,five_units,
+                                          no_late_deflation,no_late_count,no_late_products)
+        if run_twelve_five:
             print("physical twelve reverse-five inherited:",p,720,scalar_guards,five_units)
             print("physical twelve reverse-five diagonals:",p,five_twelve_counts,five_twelve_units,[five_twelve_lead])
 
@@ -3747,9 +3825,11 @@ if {'--physical-ten-both-six-closure',
 
     if '--physical-eleven-four-varied-unequal' in __import__('sys').argv[1:]:
         check_pure_cyclic_raw_masks()
+    _late_one_active_receipts = {}
     _physical_twelve_crossed_receipt = check_physical_fifteen_profiles(
         '--physical-ten-both-six-closure' in __import__('sys').argv[1:],
-        '--physical-eleven-reverse-five-fifteen' in __import__('sys').argv[1:])
+        '--physical-eleven-reverse-five-fifteen' in __import__('sys').argv[1:],
+        _late_one_active_receipts)
 
 
 if '--physical-ten-zero-adjoint-a-split-one-zero' in __import__('sys').argv[1:]:
@@ -5554,3 +5634,40 @@ if '--physical-twelve-one-active-crossed-primitives' in __import__('sys').argv[1
     print("physical twelve one active, crossed-clock and profile guards:",
           p,clock_guards,profile_guards,inverse_guards)
     print("physical twelve one active, crossed primitives:",p,counts,norms)
+
+
+def _late_one_active_seedless(p,S,one_late):
+    shared=_dirk14_external_shared()
+    inv,hull,ev,card,J,*_=shared["helpers"](p,S)
+    bw={t:J(card([0,*S,1],t),1) for t in S}
+    count=0; products=[1,1]
+    roles=permutations(S,2) if one_late else ((a,None) for a in S)
+    for a,x in roles:
+        D=[t for t in S if t!=a]
+        K=hull([0,*D]); I=[1-t for t in D]
+        den={t:bw[t]*prod(t-u for u in D if u!=t)*J(K,t)%p for t in D if t!=x}
+        guard=prod(den.values())%p
+        assert guard
+        target=sum((1 if x is None else x-t)*ev(card([0,*I],1-t),1-a)*inv(v)
+                   for t,v in den.items())%p
+        assert target,(p,a,x)
+        products=[products[0]*guard%p,products[1]*target%p]
+        count+=1
+    return count,products
+
+
+if '--physical-thirteen-fourteen-one-active' in __import__('sys').argv[1:]:
+    splits = ((1237,[184,435,507,731,803,1054]),(100279,[26138,39768,49844,50436,60512,74142]))
+    for (p,S),want in zip(splits,([1032,1225],[69510,73150])):
+        count,products=_late_one_active_seedless(p,S,True)
+        assert count==30 and products==want
+        print("four pairs seedless, omitted seed cofactor:",p,count,products)
+    p,counts,products=_late_one_active_receipts[13]
+    print("four pairs seeded, full projected norms:",p,counts,products)
+    for (p,S),want in zip(splits,([737,205],[84923,45362])):
+        count,products=_late_one_active_seedless(p,S,False)
+        assert count==6 and products==want
+        print("no-late one active, seedless cofactor:",p,count,products)
+    p,profile,inverses,deflation,count,products=_late_one_active_receipts[14]
+    print("no-late one active, shared profile and deflation guards:",p,profile,inverses,deflation)
+    print("no-late one active, two padded seeded cuts:",p,count,products)

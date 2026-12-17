@@ -1405,3 +1405,103 @@ This includes a genuine repeat \(a=y\). Its highest degree terms cancel identica
 This part applies whenever the first mismatch itself is the first actual live \(a\); in particular it applies to the matched-physical7 / first-live8 branch above. The same strict cut makes \(f(a)=Jf(a)=0\), with \(p(a)\ne0\) and real diagonal zero. The actual \(E_5\) column \(Ch\) has its genuine commutator in \(F_7\), zero on the strict prefix and at \(a\). The unpinned live trace of \(F_7^+\) is the line \(L_7(C)\) on all actual live coordinates, nonzero at \(a\). Thus \(\mathcal L(Ch)\) is in the actual dead seventh \(H=K+z\mathcal P_3\). It clears through physical7 and \(H\) is detected there, so both \(\mathcal Lh,\mathcal L(Ch)\) vanish globally.
 
 If the next **physical** row were live \(b\), its clock would differ from \(a\). Those two literal marked moments separate the actual earlier \(a\)-donation and the diagonal term at \(b\): \(\mathcal L_{b,a}h_a=0,\ -N_{bb}^2h_b=0\). If \(h_b\ne0\), both real diagonals are zero, and the first relation is \((b-a)N_{b,a}h_a=0\). Both advances then vanish at \(b\), giving another nonzero common \(f,Jf\) root, impossible. If \(h_b=0\), then \(p(b)=0\) and the actual only \(h\)-donor at \(a\) gives \(N(Ch)_b=a(Nh)_b\), hence \(Jf(b)=(b-a)f(b)\). Let \(F=Jf/(X-a)\). It has a triple origin, degree at most five, and \(F(a)=0\) by the double root of \(Jf\). The last scalar identity gives \(F'(b)=0\); differentiating \(f=F+(X-a)F'\) and using \(p(b)=0\) gives \(F''(b)=0\). Therefore \(F'=\eta X^2(X-b)^2\) for \(\eta\ne0\), whose integral from zero to real \(a\ne0\) is nonzero. This is a contradiction. The next physical row must be dead; this does not assert the same if the first mismatch was a dead row.
+
+
+## An original rooted rank test for the actual first-live relay
+
+**Necessary condition.** Take the already scoped forward nonalias slot-five unpinned one-exterior width-twenty DIRK14 chart. Normalize the four real early passive reads \(v,w,x,y\) as in the clean-seven and quadratic-selector proofs. Suppose the first mismatch of their actual quartic carrier \(h\) occurs at the first live row \(a\), and every physical row strictly between it and the next live row \(b\) matches \(h=0\). If the genuine opposite fourth has rank three, the necessary real two-tap relay from \(a\) to \(b\) through those interposers **must use a clock outside** \(R=\{v,w,x,y\}\). With just one physical interposer \(k\), both of its individual taps are nonzero, its actual diagonal is \(c_k-a\), and \(c_k\notin R\). This is not the stronger assertion that any such clock is new to the whole prefix. In fact in this matched-interposer relay case the original genuine fourth must vanish on **every exterior numerical-zero copy**. There is no opposite high-eight support premise and no new runner.
+
+### The exact rooted dead ranks
+
+Write \(D_0\) for the actual forward dead hyperplane with literal forward origin read zero, of dimension eleven; use the zero-exterior-total reflected restriction and equivariant lift of the established seam. Let \(Z\) be the original genuine fourth whose carried column is the normalized \(z=u(u-v)N e_u\); equivalently it is the corresponding nonzero scalar multiple of the original \(Ad\). The two invariant fifth axes lie inside \(D_0\). Write \(K\) for their actual plane. There are at least five numerical components of \(Z\) modulo \(K\), by the dead seventh band and its noninvariance. In fact the hypothesis \(f_4^-=3\) forces at least **seven**. Indeed strict growth and \(f_6^-=5\) give \(f_5^-=4\). At exactly five components, \(K+Z\mathcal P_4\) would be a true rank-seven invariant eighth, and its equivariant annihilator in the eleven-dimensional pairing would be exactly the rank-four genuine reflected fifth by \(8+5\le13\). This contradicts the \(5\to6\) invariant-band guard. At exactly six, the same argument with \(K+Z\mathcal P_5\), true rank-eight invariant ninth, forces the rank-three genuine reflected fourth invariant by \(9+4\le13\), contrary to the \(4\to5\) guard. These annihilators reconstruct invariant *physical* reflected profiles, not just their projected restrictions.
+
+Thus the two actual rooted identities are
+\[
+ F_{8,\mathrm{root}}^+\cap D_0=K+Z\mathcal P_4,\qquad
+ F_{9,\mathrm{root}}^+\cap D_0=K+Z\mathcal P_5 .
+\]
+The right-hand word columns give ranks seven and eight. For the upper bounds, the independent true reflected fifth and fourth give respectively four and three linear tests on \(D_0\) by genuine mixed rooted/word pairings; dead restriction is injective, including after omitting literal forward row one since the reflected exterior total is zero. Only the ninth identity is used below. These are rank statements about the original rooted spaces, not permission to take coordinatewise products after a similarity.
+
+### A genuine old-clock veto on the intervening first advance
+
+Return to the original tableau. Precisely, \(h=p(C)\mathbf1-Z-\alpha d\) is the original counterpart of the carried genuine fourth in the nonalias mismatch proof, with its actual real head refund and anchored quartic \(p\). It has the same chronological zero cut, and the full first seven match. At every old clock in \(R\), \(p\) is nonzero by its actual measured fits, including the matched \(y\)-read and clean-seven theorem.
+
+Form the original rooted product
+\[
+             U=(p(C)\mathbf1-h)\odot(Ah)
+               =(Z+\alpha d)\odot(Ah).
+\]
+It is a genuine **dead ninth** of grades \(4+5\), since its first factor is a true forward fourth pure and pointwise dead. It clears the first seven by causality. Hence \(U=U_K+L(C)Z\), with \(U_K\in K,\ \deg L\le5\). On the carried four actual old passives its zero reads, nonzero \(z\)-reads, and zero \(K\)-reads give \(L|_R=0\). The projection of \(U\) to those four numerical fibres now lies in \(K\) and has zero first-seven cut, so is zero (the two real axes detect \(K\)). It follows that the **whole original** \(U\)-read at every \(R\)-clock is zero. At every original matched row \(k\) of such a clock, \(U_k=p(c_k)(Ah)_k\) with \(p(c_k)\ne0\). Thus
+\[
+                  (Ah)_k=0\qquad (h_k=0,\ c_k\in R).
+\]
+This is on the original tableau even if that clock also contains a concentrated axis. In the stated causal interval \(h\) has only its live \(a\)-read; matching of the interveners and that read transport unchanged, since the similarity mixes only dead rows and is causal. So any such original \(k\) at an old clock actually has \(A_{k,a}=0\). No incoming tap is removed to obtain this condition.
+
+### Apply the exact strict relay
+
+Use \(f=Jp\). The two already paid \(\mathcal Lh=\mathcal L(Ch)=0\) hold in original coordinates. At live \(a\), \(h_a=p(a)\ne0,\ \delta_a=0,\ f(a)=Jf(a)=0\). The next live \(b\) must have \(h_b\ne0\): if \(h_b=0\), the only prior nonzero \(h\)-clock \(a\) gives \(A(Ch)_b=a(Ah)_b\), hence \(Jf(b)=(b-a)f(b)\) and \(p(b)=0\). As in the immediate-live guard, \(F=Jf/(X-a)\) would have a triple origin, \(F(a)=0\) and \(F'(b)=F''(b)=0\). Then \(F'\) is a nonzero scalar multiple of \(X^2(X-b)^2\), impossible by its integral to nonzero \(a\).
+
+Separate the two actual \(h\)-donations at \(a,b\) in \(\mathcal Lh,\mathcal L(Ch)\). The actual diagonal at \(b\) is zero, and \(\mathcal L_{b,a}=0\). Also \(f(b)\ne0\): otherwise \(A(Ch)_b=a(Ah)_b=0\) and \(b\) would be a second nonzero common root of \(f,Jf\), beyond the degree of \(Jf\) after its triple origin and the double root at \(a\). The true earlier tap gives \(f(b)=A_{b,a}h_a\). Since both endpoint diagonals are zero, the literal \(\mathcal L_{b,a}\)-read says
+\[
+          \sum_{a<k<b} A_{b,k} A_{k,a}h_a=(b-a)f(b)\ne0 ,
+\]
+where the summation bounds mean physical order. The original rooted old-clock veto just proved forces every nonzero summand to use \(c_k\notin R\). If there is only one physical interposer, this pays both taps, and its own actual \(\mathcal Lh\)-read is \((c_k-a-\delta_k)A_{k,a}h_a=0\), giving the claimed literal diagonal. There is no such diagonal claim for an arbitrary contributing row with multiple interposers.
+
+
+### A matched-interposer relay forces original exterior fourth silence
+
+Keep \(f_4^-=3\). The same two exact rooted bands give
+\[
+ Z^{\odot2}=P_C(C)Z+K_2,\qquad
+ h\odot Z=\gamma P_R(C)Z+K_h,\qquad \deg P_C\le4 .
+\]
+Here \(K_2,K_h\in K\). For the second identity the original \(h\odot Z\) is a true dead eighth clearing the first seven, so its degree-four multiplier has the same four genuine old roots. Also \(h\odot K=0\) for the **original** products: for a local \(k_\lambda\in K\), \(h\odot k_\lambda\) is a genuine dead ninth at one clock; its degree-five multiplier vanishes on at least six other cyclic labels, hence the product is in \(K\), where its whole early zero cut kills it. Thus original \(h\) is zero on the support union \(S_K\) of \(K\).
+
+At each cyclic label \(\lambda\) outside the at most two axis clocks, some original coordinate has \(Z_i\ne0\). There the two eighth equations and \(h_i=p(\lambda)-Z_i\) give \(P_C(\lambda)=p(\lambda)-\gamma P_R(\lambda)\). There are at least five such labels. The polynomials have degree at most four, so this is an identity. In particular \(P_C(0)=-\gamma P_R(0)\); \(P_R(0)\ne0\).
+
+Suppose \(\gamma\ne0\), and choose any contributing matched interposer \(k\) from the real nonzero strict relay. Its clock \(\lambda\notin R\) by the first part. If \(k\notin S_K\), the zero \(h_k\), the \(hZ\) identity and \(\gamma P_R(\lambda)\ne0\) give \(Z_k=0\), hence \(p(\lambda)=0\). If \(k\in S_K\), restrict the same identity to \(S_K\) at \(\lambda\). The \(Z\)-restriction, extended by zero, belongs to \(K_\lambda\) because \(h=0\) there. The ninth \(U=(p(C)\mathbf1-h)\odot Ah\) from above therefore also restricts there to a member of \(K_\lambda\): both its \(K\)-part and its local multiple of \(Z\) do. But that restriction is \(p(\lambda)\) times the corresponding restriction of \(Ah\). It clears the early detecting cut of \(K\) since \(Ah=0\) through the literal first live \(a\). If \(p(\lambda)\ne0\) this would give \((Ah)_k=0\), impossible for a contributing relay. Thus either way \(p(\lambda)=0\).
+
+This last scalar root cannot carry a relay. Because \(Ah\) is nonzero on this original clock fibre before \(b\), there is a nonzero carried \(Nh\)-read at the same \(\lambda\) somewhere between \(a\) and \(b\): the shear is causal and clock-commuting and the original \(Ah\) is zero through \(a\). At such a matched interposer the carried \(z\)-read is zero because \(p(\lambda)=h_i=0\) and both actual axes are earlier. The true fifth and sixth models are exact at that passive read. Its sole preceding nonzero \(h\)-clock is \(a\), and its own \(h\)-input is zero, so \(N(Ch)=a Nh\) there. The nonzero read therefore gives a nonzero local seed, \(f(\lambda)\ne0\), and
+\[
+          p(\lambda)=0,\qquad Jf(\lambda)=(\lambda-a)f(\lambda).
+\]
+In particular \(\lambda\ne0,a\), by \(f(0)=0,\ p(a)\ne0\). The same real square argument as above, now at \(\lambda\) instead of \(b\), forces \(F'= \eta X^2(X-\lambda)^2\) for \(F=Jf/(X-a)\), contradicting \(F(a)=0\). Thus \(\gamma\ne0\) permits no contributing matched interposer at all, although the true strict relay requires one.
+
+Consequently \(\gamma=0,\ P_C=p\) is anchored. On every original numerical-zero copy the two invariant axes are absent and \(Z^{\odot2}=P_C(0)Z=0\); over the reals \(Z=0\) there. This is a necessary structural conclusion for the stated relay chronology, not an exclusion of first mismatches at dead rows, interposed mismatches, or \(f_4^-=2\).
+
+## The matched nonalias slot-five first-live relay is impossible
+
+**Scope.** Keep the nonalias slot-five carrier of the independently reviewed [original rooted rank test](#an-original-rooted-rank-test-for-the-actual-first-live-relay). The actual opposite fourth has rank three. The first mismatch of the genuine quartic profile \(h\) occurs at the first live \(a\); every physical interposer before the next live \(b\) matches \(h=0\). Here \(a,b\) also denote their distinct proper clocks. This branch is impossible, with no new arithmetic and no assumption about the number of physical interposers. A first mismatch on a dead row, an interposed mismatch, opposite fourth rank two, and the separate high-reflected-support chart are not resolved here.
+
+### The true seventh
+
+Work in **original** coordinates and write \(\mathcal L=CA-AC-A^2\), \(f=Jp\), \(r=Ah\). The established relay gives \(\mathcal Lh=0,\ h_a=p(a)\ne0,\ A_{aa}=A_{bb}=0,\ r_b=f(b)\ne0\), and \(A(Ch)_b=a r_b\). Its two-tap sum is nonzero. In particular \(r\) is zero through \(a\), and on the entire strict cut before \(b\),
+\[
+                   Ar=(C-a)r
+\]
+by \(\mathcal Lh=0\): the only possible nonzero \(h\)-input there is at \(a\). Also \(\mathcal Lr\) is a genuine pure seventh since \(r\in E_5\). It clears through \(a\); the one-dimensional live trace \(L_7(C)\), with \(L_7(a)\ne0\), therefore puts it in the genuine dead seventh \(H=K+Z\mathcal P_3\). The actual first seven detect \(H\), so \(\mathcal Lr=0\) globally.
+
+At the **first actual nonzero interposed** \(r_k\), the diagonal of \(\mathcal L\) gives \(-A_{kk}^2r_k=0\), so \(A_{kk}=0\). But \(Ar=(C-a)r\) gives \(A_{kk}=c_k-a\) at this same first read. Thus \(c_k=a\). The next step shows every nonzero strict interposed \(r\)-read has that **single** clock.
+
+### One clock, from two original rooted products
+
+Use the original \(Z\), one-clock cubic \(d\), and invariant fifth plane \(K\). The reviewed relay gives the exact original rooted dead eighth and ninth bands \(K+Z\mathcal P_4\), \(K+Z\mathcal P_5\), at least seven cyclic labels modulo \(K\), and \(Z^{\odot2}=p(C)Z+K_2\) with \(K_2\in K\). For a local \(k_0\in K\), \(Z\odot k_0\) is a true dead ninth supported at one clock. Its multiplier in \(Z\mathcal P_5\) vanishes on the at least six other cyclic labels, so \(Z\odot K\subset K\). Likewise \(d\odot Ah\) is a local dead eighth, so it is in \(K\), and its actual zero first-seven cut kills it. Hence \(Z\odot r=(Z+\alpha d)\odot r\).
+
+In the actual \(E_5,E_6\) bands, the primitive profiles of \(Ah,A(Ch)\) have scalar models \(f,J(Xp)\), and their pure parts are respectively \(-\ell(C)Z\) and \(-M(C)Z\) modulo \(K\), with \(\deg\ell\le1,\deg M\le2\). The true four old matched passives give \(f=\ell p,\ J(Xp)=Mp\) on \(R=\{v,w,x,y\}\). Thus the actual products \(U_1=Z\odot Ah,\ U_2=Z\odot A((C-a)h)\) satisfy
+\[
+ U_1=D(C)Z\pmod K,\qquad U_2=T(C)Z\pmod K,\qquad
+ D=f-\ell p,\quad T=J((X-a)p)-(M-a\ell)p.
+\]
+The products have grades nine and ten; the displayed identities use the original square and \(Z\odot K\subset K\), not a claimed tight tenth band. Clock invariance gives \(T(C)U_1-D(C)U_2\in K\), and its actual zero first-seven cut makes it zero. On the strict cut before \(b\), \(U_2=0\), because \((C-a)h=0\) there. Every nonzero interposed \(r_k\) gives \(U_{1,k}=p(c_k)r_k\ne0\): in the established real-square \(p\)-root veto one only needs a nonzero incoming read on that clock before \(b\), not an outgoing tap. That veto uses the invertible causal carried cut at the same clock, not an identification of original and carried physical rows. The old-clock veto likewise gives \(c_k\notin R\). Consequently \(T(c_k)=0\) for each such input, and none has clock \(0\) since \(p(0)=0\).
+
+The anchored polynomial \(T\) is divisible by \(X\prod_{s\in R}(X-s)\) and has degree at most six. It is nonzero: otherwise \(J((X-a)p)/p=M-a\ell\), a polynomial of degree at most two, has a simple zero at \(0\) since \(a\ne0\), and a double zero at \(a\) since \(f(a)=Jf(a)=0\), \(p(a)\ne0\), and the numerator derivative is \((X-a)p\). This is impossible. Therefore \(T\) has at most one root outside \(0,R\), and every interposed nonzero \(r_k\) is at that single clock. The first such read earned that it is \(a\).
+
+### Finish on the actual next live
+
+Because every nonzero strict \(r\)-input has clock \(a\), \(Ar=(C-a)r\) vanishes on the whole strict cut before \(b\). At \(b\), \(\mathcal Lh=0\) gives \((Ar)_b=(b-a)r_b\ne0\). The actual \(A_{bb}=0\) now gives both \((A^2r)_b=0\) and \((ACr)_b=a(Ar)_b\). Hence
+\[
+                  (\mathcal Lr)_b=(b-a)(Ar)_b\ne0 ,
+\]
+contrary to the true seventh.
+
+The earlier clean-seven and quadratic first-mismatch reductions remain useful beyond this branch. The original-rooted relay provides the exact bands, square, and genuine endpoint conditions used here. Further exterior census consequences under this same matched rank-three relay hypothesis, and any midpoint guard, are unnecessary for this exclusion. No historical receipt changes.

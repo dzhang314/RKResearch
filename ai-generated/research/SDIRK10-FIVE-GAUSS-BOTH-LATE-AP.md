@@ -1,5 +1,8 @@
 # Both outsiders in rows four and five in the progression case
 
+> **Verification hold.** The all-dirty result below relies on the historical `--ap-both-late-regular` check, which used the wrong sign in the scalar model. Do not use that exclusion until the corrected replay is verified.
+
+
 ## Both late outsiders in the progressing first five: the all-dirty SDIRK10 case
 
 **Result.** In real strict width-fifteen SDIRK of ordinary rooted order at least ten with exactly five nonzero pooled clocks, suppose there are exactly two physical outsiders on distinct numerical clocks, both in rows 4 and 5. In the nonzero-\(\kappa\) progression branch, **the first five cannot all have nonzero quadratic defects**. This is an exclusion of the regular both-late chart. It does not exclude either actual \(g_4=0\) or \(g_5=0\), the two outsiders in rows 2/3, or unrestricted width fifteen.

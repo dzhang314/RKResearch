@@ -1,5 +1,8 @@
 # Three distinct SDIRK10 outsiders among the first five stages
 
+> **Verification hold.** The dirty-fourth/dirty-fifth regular mixed STAR exclusion relies on a historical replay with the wrong sign in the scalar model. The complete STAR exclusion is on hold. The clean-fourth and both-initial STAR cases use separate checks. The assertion that all outsiders are among the first five is also on hold; see the [two-early proof](SDIRK10-FIVE-GAUSS-THREE-DISTINCT-TWO-EARLY.md).
+
+
 In the five-Gaussian-pool case with exactly three physical outsiders, prior results force all three outsider abscissae to be distinct and all three occurrences to be among the first five physical stages. Here we exclude the nonbinary and at-least-three-dirty branches when the first-three parameter is zero. A dirty stage means a nonzero quadratic defect. The cases below successively exclude every remaining possibility with zero first-three parameter, including the final one-dirty case with two visible Gaussian abscissae. The nonzero-parameter configurations remain open; this is not a new unrestricted bound.
 
 ## Three distinct early outsiders: the zero-kappa nonbinary exit

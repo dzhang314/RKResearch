@@ -1,5 +1,8 @@
 # Three distinct singleton outsiders: exactly two early
 
+> **Verification hold.** The all-dirty AP subcase with both early outsiders in rows 4 and 5 relies on a historical replay with the wrong sign in the scalar model. The combined exactly-two-early exclusion is on hold pending corrected verification.
+
+
 **Result.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten, with five nonzero pooled Gaussian abscissae and exactly three physical outsiders on three **distinct** numerical abscissae, cannot have exactly two outsiders among the first five physical stages and nonzero first-three \(\kappa\). Both STAR and AP use the old exact-two-early local providers. The third outside label is not a repeat and no tap or real value is prescribed for it. This does not exclude three early outsiders, any zero-\(\kappa\) placement, or any unrestricted stage count.
 
 ## Actual last-five gate and the common first primitive

@@ -4227,7 +4227,7 @@ the form \(1+5R(r)\) with an integral rational \(R\) and
 unit denominators at the proper nodes. Their difference
 at \(a,c\) is divisible by \(5(a-c)\), proving the valuation.
 
-## 3. Contradict the literal early head comparison
+### 3. Contradict the literal early head comparison
 
 In the product on the right of (3), expand each factor
 as \(1+(a-c)/(s+c-1)\). If \(qx\) were integral, its

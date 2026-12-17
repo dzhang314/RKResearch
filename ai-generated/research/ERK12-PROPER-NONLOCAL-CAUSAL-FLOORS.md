@@ -1,0 +1,212 @@
+# Causal restrictions in two remaining proper nonlocal ERK12 cases
+
+These are necessary conditions in two separate aligned width-19 cases. Neither argument excludes the rest of its case or changes the real 19–20 stage interval.
+
+## Full sixth spread: erosion and the first living row when the core is zero
+
+**Scope.** Exact real strict width-19 ordinary ERK12 in the actual
+aligned proper nonlocal mixed 15/16 inlet, with the true two-escape
+backward bank, whole raw \(F_5\), and the **full** forward spread
+\(F_6=F_5+CF_5\) of rank seven. The forward-rank result uses only
+the true \(f_5=5\), full spread, and the ordinary no-plateau debit.
+The causal statement is only for invariant core \(U=0\): at least
+three distinct dirty raw clocks precede the first nonzero clean read,
+and at least two distinct nonzero clean raw clocks precede the first
+proper living read (hence it is no earlier than physical 7).
+This is not an exclusion or an assertion in the \(U\ne0\) branches.
+
+### Actual clock erosion
+
+Define
+\[
+ M_j=\{v:C^i v\in F_5,\ 0\le i\le j\}.
+\]
+Then \(\dim M_0=5,\ \dim M_1=3\) by the escape rank two.
+Since \(C^iF_{5-j}\subset F_5\) for \(i\le j\),
+\(F_{5-j}\subset M_j\). The actual pure spaces have no
+plateau at grades \(2\to3\) or \(3\to4\), because equality
+would make the lower space clock invariant, violating the
+ordinary invariant-intermediate gain at the next grade.
+The nonzero quadratic defect at literal physical2 has
+\(d_2=-c_2^2/2\), because repeated padded origin rows are
+already excluded by the width-eighteen floor. Thus \(f_2=1\),
+\(f_3=2,\ f_4=3\) and \(F_4=M_1\).
+
+The first stationary \(M_j\) is the clock-invariant core \(U\).
+If \(M_2=M_1\), it has dimension three. Otherwise
+\(M_2=F_3\) has dimension two and cannot be invariant: the
+grade-four gain from an invariant \(F_3\) would be at least
+two, not one. Since \(M_3\) contains \(F_2\), it is exactly
+\(F_2=\mathbb Rd\) of dimension one. Its next preimage
+either equals it (invariant core dimension one) or is zero.
+Equivalently the possible erosion ranks are
+\(5,3,3,\ldots\), \(5,3,2,1,1,\ldots\), and
+\(5,3,2,1,0,\ldots\). In particular there is no
+two-dimensional invariant core in this full-spread branch.
+This excludes no existence case merely by a partition
+notation.
+
+### True products and paid \(h\)-quietness when \(U=0\)
+
+Write \(d=Ac-c^{\odot2}/2\). In the last erosion case
+\(d,Cd,C^2d\) are independent: an earlier highest-power
+dependence would give a nonzero invariant cyclic subspace
+inside \(F_5\), against \(U=0\). Hence
+\[
+ F_3=dP_1(C),\qquad F_4=dP_2(C),\qquad
+ d^{\odot2}=d\,R_2(C)
+\]
+with \(\deg R_2\le2,\ R_2\ne0\) from the true rooted square.
+At every dirty physical coordinate \(d_i\ne0\), its value
+is therefore \(R_2(c_i)\). At a clean coordinate all \(F_4\)
+vanishes, so actual scalar primitives of degree at most
+three are evaluated exactly at that row. At a living row
+all \(F_6\) vanishes (since the full spread of raw \(F_5\)
+is raw), hence scalar primitives of degree at most five
+are evaluated exactly and \(A dP_3=0\) there.
+
+For the physical dirty-clock count, the true \(2+2+7=11\)
+test gives \(h\odot d\in\operatorname{Ann} E_7=hP_2\) in
+the given actual two-escape bank. The three nonzero \(h\)
+reads at distinct proper living 16–18 make its multiplier
+zero. Their living status uses only the original inlet
+three \(\beta Av_0\) moments and the proper Lobatto
+quadratic mask: \(\tau\) is raw, so quadrature and no-local
+give the seven Lobatto grid, and a putative two-donor mask
+has the old residue \(4\) over five. Thus every dirty row
+is raw and pointwise \(h\)-quiet.
+
+There is at most one dirty raw at a numerical clock.
+If two were present, their \(W=hP_3+\sigma\) columns
+would have only a single accessory functional, hence a
+nonzero anchored raw local combination killing \(W\).
+It would be actual \(E_6\), pure by the zero anchor and
+six quadratic moment tests, then in the true \(F_5\)
+clock preimage and in \(U\), impossible. This argument
+uses a genuine local vector, not an assumed equivalent
+raw stage.
+
+### Causal floor via one positive determinant
+
+Call a clean read *nonzero* if its numerical clock is nonzero
+(there can be other clean reads at numerical zero).
+At the first nonzero clean row \(q\), both \(Ad\) and
+\(A(Cd)\) vanish because they are true \(F_3,F_4\) respectively.
+With only one or two previous dirty labels, their two scalar
+tests would kill each dirty tap, by the one-dirty-per-clock
+result and Vandermonde. Remaining predecessors are clean at
+zero; hence \(Ac\) would be zero, contrary to the true
+\(c^2/2=q^2/2\) at this clean row. There are at least three
+earlier distinct dirty raw clocks. Also at this first nonzero
+clean read
+\[
+                      \int_0^q X R_2(X)\,dX=0 .
+\]
+In fact \(A(Cd)=0\), and \(Cd\) agrees on all strict predecessors
+with the scalar \(XR_2\), because an earlier clean row has zero
+clock. Degree at most three is paid at this row.
+
+Suppose that a proper living row at \(c\ne0\) has no earlier
+nonzero clean clock. On every strict predecessor
+\(C R_2(C)d=(X R_2^2)(C)\mathbf1\); the factor \(X\) kills
+any clean clock there. The left advance is zero
+(\(C R_2(C)d\) is true \(F_5\)), but the right advance is
+\(\int_0^c X R_2(X)^2\,dX>0\) by the actual degree-five
+scalar primitive. This integral is positive also for negative
+\(c\), by reversing the limits. Thus a previous nonzero
+clean clock is necessary.
+
+If there is exactly one such earlier clean clock \(q\ne0\)
+(possibly several physical reads at it), it includes the
+first nonzero clean read. For \(P=X(X-q)\) and \(X^2(X-q)\),
+the vectors \(P(C)d\) and \((P R_2)(C)\mathbf1\) agree on
+all strict predecessors: clean labels \(0,q\) are killed.
+The former advance is zero on a living row by genuine
+\(A dP_3\), and the scalar degrees of the latter are at
+most four and five. Thus the two additional exact tests are
+\[
+ \int_0^c X(X-q)R_2\,dX=0,\qquad
+ \int_0^c X^2(X-q)R_2\,dX=0 .
+\]
+Scale \(X\) by \(c\), set \(r=q/c\), and apply these and the
+first-clean integral to the three coefficients of \(R_2(cX)\).
+The coefficient determinant after harmless row scales is
+\[
+ \det\!\begin{pmatrix}
+ r^2/2&r^3/3&r^4/4\\
+ 1/3-r/2&1/4-r/3&1/5-r/4\\
+ 1/4-r/3&1/5-r/4&1/6-r/5
+ \end{pmatrix}
+ =\frac{r^2}{43200}
+       (150r^4-420r^3+435r^2-200r+36).
+\]
+With \(x=r-7/10\) the quartic is the exact positive sum
+\[
+ 150(x^2-11/300)^2+5(x-13/50)^2+212/375 .
+\]
+This is positive for every real \(r\), including equality of
+the earlier raw and later living numerical clocks (\(r=1\)),
+or either order/sign of the two numerical clocks. Since
+\(r\ne0\), it forces \(R_2=0\), a contradiction.
+
+The first proper living row therefore has at least two
+earlier distinct nonzero clean clocks (raw because it is
+first), after the three earlier dirty raws needed to enter
+the first such clean read. No scan or broad rank transfer
+is used.
+
+## Full-fourth length three with literal third core: first living row is after eight
+
+**Scope.** Use the [proper nonlocal full-fourth length-three transpose gate](ERK12-LENGTH-THREE-STATIONARY-TRANSPOSE.md), and assume the actual \(F_6\) wholly raw and \(F_3=U\). The gate gives two literal raw \(U\) axes; the low-grade detection through physical 3 places them at 2,3. The actual ordinary living grid is the seven-node Lobatto grid with literal origin living (a later numerical zero would give the excluded local contrast). This is a necessary cutoff, not exclusion of later living reads or of the full length-three chart. It does not include a noncore \(F_3\).
+
+### The first two exterior raw clocks
+
+Write \(a=c_2\ne0,\ b=c_3\), \(d=Ac-c^2/2\), and \(r=c_4\). Here \(d_2=-a^2/2\ne0\) and \(d_3=aA_{32}-b^2/2\). For every actual \(i\ge4\),
+\[
+ d_2 A_{i2}+d_3 A_{i3}=0,\quad (Ac)_i=c_i^2/2,\quad (Ac^2)_i=c_i^3/3 .
+\]
+The first equality uses the genuine \(Ad\in F_3=U\), the others the true second/third primitive defects in \(U\). The core tap pair is on a fixed one-dimensional line. On it the scalar functionals \(M_1(p,q)=ap+bq,\ M_2(p,q)=a^2p+b^2q\) do not vanish simultaneously on a nonzero pair. If \(a,b\) are distinct nonzero this is the two-by-two Vandermonde. For \(b=0\), \(A_{32}\ne0\) since row3 cannot duplicate origin, so \(M_1=0,d_2p+d_3q=0\) already force zero. For \(b=a\), \(A_{32}\ne0\) since row3 cannot duplicate row2, so \(d_3-d_2\ne0\) gives the same conclusion.
+
+At physical4 no earlier exterior donor can contribute to these two scalar moments (origin is zero). Hence \(r\ne0\), otherwise its core taps and then its row sum reproduce origin. Its core tap pair gives \(M_1=r^2/2,\ M_2=r^3/3\), so \(M_2=(2r/3)M_1\) on the whole true neutral line, including zero taps. Therefore the actual exterior taps pay
+\[
+ \sum_{k=4}^{i-1}A_{ik}c_k(c_k-2r/3)=c_i^2(c_i-r)/3,\qquad
+ A_{54}=c_5^2(c_5-r)/r^2 .
+\]
+If \(A_{54}=0\), \(c_5=0\) or \(r\); the scalar moments and actual core line determine exactly the origin or row4 taps (the row sum fixes the origin tap). Those duplicate padded rows are impossible. Thus \(s=c_5\ne0,r\). Also the actual \(w\) reads at 4,5 are nonzero. Otherwise \(Ae_2,Ae_3\in F_4=U+wP_1\) would give zero core taps there, and scalar primitives through degree three would be exact there since \(F_4\) then reads zero. At 4 this already conflicts with \(r\ne0\); at 5 the polynomial \(X(X-r)^2\) of degree three kills the only possible exterior donors (origin and 4), but has nonzero integral to \(s\ne0\). So both rows are really raw.
+
+### The actual internal order-six reverse test
+
+At a first nonorigin living stage \(j\) the actual row annihilates \(F_5\) under \(A\) because the next pure grades are wholly raw. There are no core taps and its scalar quadrature is exact through degree five. It also kills the three actual head moments on \(w,Cw,C^2w\) under \(A\). Its endpoint \(z=c_j\) is proper. With at most two distinct nonzero exterior donor labels the degree-at-most-five mask \(X\prod_\xi(X-\xi)^2\) gives a zero read and positive integral. Thus at least three distinct nonzero exterior labels precede it. When exactly three \(\xi\) occur, each pooled scalar tap at a nonzero label is nonzero by the degree-five mask \(X\prod_{\eta\ne\xi}(X-\eta)^2\); these masks also kill the origin and any zero-clock raw. If there is **no** raw zero and exactly three nonzero labels, the three true head moments kill each pooled head tap at these same labels. A singleton at either of the distinct nonzero headful rows 4,5 is then impossible. In the at-most-four exterior positions 4–7, both of their labels would have to repeat, leaving at most two labels. This rules out \(j\le7\) and the case of exactly three nonzero labels without a raw zero at \(j=8\).
+
+Suppose \(j=8\). There are either four nonzero distinct exterior donor labels, or three nonzero distinct ones and a single raw zero (necessarily at 6 or 7). The original strict leading seven stages with matrix divided by \(z\) and output row \(b'=A_{8,1:7}/z\) form an **actual** real ordinary order-six method: elementary stage profiles below physical8 are unchanged by restriction (with their ordinary grade scaling), and live8 reads the exact primitive on actual \(E_5\) because \(F_6\) is wholly raw. Write \(Y'=I-C/z,\ \beta'=b'Y'\) on this prefix. It is aligned. In fact \(b'A'-b'Y'\) annihilates the genuine \(E_4\) prefix by exact order six (integration by parts on its scalar models). This \(E_4\) restriction spans all seven coordinates: the literal core 2,3 plus the evaluations of \(P_4\) at five distinct exterior labels including zero, or at four exterior labels plus the head which separates the raw zero from literal origin. The latter head read is nonzero, or their literal contrast would kill the actual \(E_5+\mathbb RT\) and be a forbidden local \(L_6\) row. This is exactly a full rank statement about actual profiles, not a fresh order claim for coordinate projection.
+
+Now \(h'=2\beta'A'-\beta'Y'\) kills the genuine \(E_3\) prefix (true order-six scalar integration by parts), in particular the pure literal core. Alignment and strictness give \(\beta'_7=h'_7=0\). With four nonzero distinct exterior labels the other exterior positions \(1,4,5,6\) are distinct, so the degree-three scalar moments kill all \(h'\). If the sole exterior raw zero is 7 the same four remaining clocks are distinct, again impossible. Indeed \(h'=0\) contradicts the last nonzero read of \(\beta'\) in a strict matrix (\(\beta'\mathbf1=1/2\) by actual order two, and \((\beta'Y')_k\ne0\) at that last nonzero \(k\)).
+
+### The only remaining eighth-row case supplies a true effective head
+
+For raw zero6, there are three distinct nonzero exterior labels \(r,s,c_7\). The degree-five cardinal mask at each gives its individual inner output weight nonzero; \(\beta'_7=0\) forces \(c_7=z\). In this remainder use normalized \(X=C/z\) and relabel \(r,s\) as the normalized clocks of 4,5. The exact degree-five scalar moments on \(0,r,s,1\) (the two physical zero-clock weights pooled) give the ordinary four-node Lobatto grid:
+\[
+ r+s=1,\quad rs=1/5,\quad b'_4=b'_5=5/12,\quad b'_7=1/12 .
+\]
+For the two proper roots this follows by testing their quadratic against \(X(1-X)P_1\); the weights then follow from the literal cardinals. In particular \(\delta=s-r\ne0\). Normalize \(w_4=1\), a head nonzero already proved, and subtract literal core coordinates from \(w\) if needed. At the four distinct exterior labels \(r,s,0,1\), the ordinary head moments \(\sum b'_i w_i X_i^j=0,\ 0\le j\le2\) give the single barycentric vector, with \(\gamma\ne0\) from stage4. Thus \(b'_6 w_6\ne0\) and the actual values are
+\[
+                         w_5=-1,\qquad w_7=5\delta .
+\]
+Indeed with \(G=X(X-r)(X-s)(X-1)\), \(b'_i w_i=\gamma/G'(X_i)\); \(G'(r)=-rs(r-s)\), \(G'(s)=-G'(r)\) and \(G'(1)=rs\). No sign of the individual physical zero weight is required. No later retained numerical-zero raw is possible: literal zero plus raw6 already fills the two local directions (scalar and head) at that living fibre.
+
+Put \(\widetilde w=Xw\), which is a genuinely fourth-grade original column, not a fitted polynomial. Its actual first three nonzero raw head reads at 4,5,7 are \(r,-s,5\delta\) and it vanishes at raw6. Crucially its **effective degrees** for the needed profiles are exactly those of the length-two front:
+* A genuine pure fifth or sixth column vanishing at raw6 has its original \(w\) multiplier divisible by \(X\): the core is the earlier axes 2,3, \(w_6\ne0\), and \(\tau_6=F_0(0)=0\). The resulting fifth/sixth head multipliers against \(\widetilde w\) have degrees at most 1/2, respectively.
+* The true seventh bank is \(U+wP_4+\langle\tau,C\tau,JF_0\rangle\). As in the genuine sixth-spill proof, the actual \(E_7=E_6+CE_6\) basis is \(P_7(C)\mathbf1+U+wP_4+\mathbb RT\); the five paid ordinary moments on the anchored pure scalar part, after subtracting \(\tau\) to remove the terminal coefficient, leave \((C-1)F_0=(C-1)\tau\) and \(JF_0\). Both are true pure seventh (the latter by advancing \(F_0\) using \(AT=0\)). At actual raw6 all three seventh scalar/terminal pieces vanish, so a true seventh column zero there has its \(w\)-polynomial divisible by \(X\), hence degree at most three against \(\widetilde w\).
+* The actual grade-eight relation comes from \(E_8=E_7+CE_7=P_8(C)\mathbf1+U+wP_5+\mathbb RT\), rank 17 by the true second clock preimage \(hP_1\) in \(hP_2=\operatorname{Ann} E_7\). The 18 displayed symbols have a relation with nonzero scalar: \(h\odot w\in W\) pays the seven scalar moments of degrees zero through six, and the active mixed raw member gives a nonzero \(h w\) pool (it is the sole noncore raw at that proper living clock by no local \(L_6\)), so in fact at least eight such pools separate every head multiplier of degree at most five. The rank-one terminal is separate. Literal origin and the proper ordinary lives force the scalar to be \(F_0 A_2\), \(\deg A_2\le2\), and the terminal fixes its separate coefficient. At actual raw6 that scalar vanishes, so the original head coefficient is also divisible by \(X\). Thus the true relation is \(A_2(X)\tau+B_4(X)\widetilde w+u=0\) with \(\deg B_4\le4\), exactly the receiver deflation relation. This uses no assumed extension of head values at the zero-row anchor.
+
+The two original calibrated fourth probes are now literally available: \(q_f=X(X-1)(5X^2-5X+1)/5\) and \(q_g=X(10X^2-12X+3)/\delta\). Clear \(U\) on the actual early axes and use \(v_f=q_f+u_f,\ v_g=q_g-\widetilde w+u_g\). The extra raw6 clears in both because \(X=0\) and \(\widetilde w_6=0\). They clear through physical7, and real living8 has \(v_f=0,\ v_g=1/\delta\). Both actual fifth advances, after subtraction of their modeled primitives, vanish at physical6, so the affine head fits against \(\widetilde w\) are exactly the earlier ones, calibrated at \(r,s,1\). The full sixth spread \(V\) is detected by the original core2/3 and the four nonzero original \(w\)-reads at the distinct \(r,s,0,1\); thus \(F_6\)'s kernel through living8 is at most one. The old strict \(Dv_g\) witness now gives \(Dv_f=0\) with the same literal actual tap, including a possible headless half. It uses only \(D:E_4\to F_6\), not any change of products.
+
+### Transfer the audited linear receivers, not a shortened tableau
+
+Apply the three receiver parts of the [tracked seven-live length-two closure](ERK12-ALIGNED-PROPER-NONLOCAL-LENGTH-TWO-CLOSURE.md#seven-weighted-stages-and-seven-effective-heads-the-living-fourth-read) and its [equal](ERK12-SEVEN-LIVE-RELATIVE-REPEAT.md) and [distinct](ERK12-SEVEN-LIVE-DISTINCT-ARM.md) providers to the following **verified input correspondence**:
+
+1. Those providers' early head/headless rows are the actual order \(4,5,7,8\) here. Their retained fifth/sixth/seventh/eighth after that have the original literal physical labels \(9,10,11,12\), with no new pivot inserted and no altered late tap. The extra zero6 is not deleted; it was literally cleared by the two genuine probes and all the later strict vanishing requirements. Thus the true \(Av_f\), the two equal/distinct genuine fifth inputs \(5Av_f/z\) or \((X-d)v_f\), and their marked and commutator advances all retain original grades and literal scalar values. Their vanishing at physical6 puts the first, second and third head corrections in exactly the reduced-degree banks above. The possible seventh kernel from the measured prefixes is likewise contained in the reduced seventh bank because it vanishes at that actual row. Later zero-clock vetoes are automatic (no new zero raw can occur), and the exact half/seedless guards and sole physical 11→12 tap from the existing providers use only these genuine fits.
+2. At all nonzero preterminal labels the local scalar/head pairs for \(\widetilde w\) differ from those for \(w\) by a nonzero mark; therefore the true no-local prohibitions and same-clock independent pair calculations are identical. The terminal and a real preterminal proper stage cannot supply a second raw quotient direction on that proper fibre. There are twelve anchored raws, two literal core axes, and the one extra zero raw already held fixed; at nonzero labels there are thus nine raw directions. The effective head has at least seven nonzero \(h\widetilde w\) pools, losing at most the label zero from the genuine \(h w\) pools, so at most two spare raw directions. The actual grade-eight relation on these heads has precisely the degrees of the two-spare deflations (ordinary hull no change). It forces the same \(X-d\) or \(X-\ell\) factors on an equal raw pair, since its true raw pairs are independent, \(F_0\ne0\) there, and the proper active raw inlet has \(\widetilde w\ne0\). This checks both the regular/half distinct front and the early repeat with a possible later repeat; there is no extra unearned raw-head polynomial.
+3. The original \(h,\beta,V,VA,VD\) computations still act on the literal last stages. The exact proper 16–18 living and raw15 occupancy is already earned; seven lives give the unique other proper checkpoint in 13/14 whenever the true advances clear 12. The literal offpole cutoff, five-pool barycentric comparison by \(hP_3\), and affine-root comparisons need only those actual numerical rows and the unchanged ordinary grid. In particular they do not use the length of the original head flag.
+
+These are precisely the inputs of the audited regular/half and repeated-front seven-live consumers, including their last two-spare deflations. Consequently the raw-zero-6 remainder at living8 is impossible. No new numerical test is used; the old exact four/six-field, fixed proper and five-pool checks apply verbatim to these genuine scalar/adjoint equations. The conclusion is that the first nonorigin living read is **at least physical 9** in the stated wholly raw sixth, literal \(F_3=U\) full-fourth length-three scope. Later actual first living reads and other \(F_3\) subtypes remain open.

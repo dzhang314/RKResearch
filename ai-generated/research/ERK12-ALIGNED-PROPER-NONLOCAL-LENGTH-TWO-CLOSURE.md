@@ -312,3 +312,7 @@ For the full-spread-seven sibling, [exact linear countermodels](ERK12-FULL-SPREA
 show why terminal-marker division alone cannot replace the length-two
 argument. The countermodels are not tableaux and do not satisfy the
 actual stage-matrix conditions.
+
+The [causal restrictions for the remaining cases](ERK12-PROPER-NONLOCAL-CAUSAL-FLOORS.md) describe the
+first weighted rows in two narrower full-spread and length-three
+configurations. They are not full case exclusions.

@@ -1284,7 +1284,61 @@ def ap_both_late_clean_clean():
     print("4 graph/4 outside/4 first-pay guards, 20/20/20/80/80 exact probes")
     print("Exact Gaussian-diagonal products:",receipt)
 
-if "--ap-both-late-clean-clean" in argv[1:]:
+
+def gauss_suffix_e5_invariance_cuts():
+    # Reverse e=L x^3-x^4/4 on the five-row physical boundary.
+    # For a raw dead repeated label the required row is the same slope.
+    repeat,fresh=[],[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        for _,_,L4,x4,g4,x3,_,V,h,d,xx in fourth_frames(
+                (ga,half,q(1-ga)),True):
+            E=solve(V,x3)
+            for w in xx:
+                if w in x4:
+                    k=x4.index(w)
+                    coeffs=(0,1,d(w),q(h(w)-1))
+                    ratio=q((dot(L4[k],x3)-w**4*inv(4))*inv(g4[k]))
+                    repeat.append(q(dot(coeffs,E)-ratio))
+                else:
+                    coeffs=(q(w-1),q(w*w*half-w),q(w**3*inv(3)-w*w),0)
+                    fresh.append(q(w**3-w**4*inv(4)+dot(coeffs,E)))
+    return prod_nonzero(repeat,32),prod_nonzero(fresh,8)
+
+def zero_kappa_star_binary_one_dirty():
+    place(211,(55,82,106,130,157))
+    terminal=gauss_suffix_e5_invariance_cuts()
+    Q=[2,-4,1]
+    U=scale(Q,-half)
+    m=mu(U)
+    jet=mu(m)
+    third,row6=[],[]
+    for ga in nodes:
+        gs=[q(x*inv(ga)) for x in nodes]
+        G=[q(c*ga**i) for i,c in enumerate(P)]
+        _,B=divrem(mul([-6,2],G),Q)
+        assert len(B)<=2
+        J={t:q(-2*ev(U,t)*inv(q(3*ev(m,t)))) for t in gs}
+        row6.extend(q(ev(jet,t)) for t in gs)
+        for i,v in enumerate(gs):
+            for w in gs[:i]:
+                qv,qw=q(ev(Q,v)),q(ev(Q,w))
+                bv,bw=q(ev(B,v)),q(ev(B,w))
+                for u in gs:
+                    if u in (v,w):
+                        continue
+                    qu,bu=q(ev(Q,u)),q(ev(B,u))
+                    third.append(q(J[v]*(v-u)*(qu*bw-bu*qw)
+                                   +J[w]*(w-u)*(qv*bu-bv*qu)))
+    print("Width15 binary zero-kappa STAR, one dirty: p211")
+    print("32/8 actual reflected fifth e tests:",terminal)
+    print("150 three-visible rank and 25 true sixth tests:",
+          (prod_nonzero(third,150),prod_nonzero(row6,25)))
+
+if "--zero-kappa-star-binary-one-dirty" in argv[1:]:
+    zero_kappa_star_binary_one_dirty()
+elif "--ap-both-late-clean-clean" in argv[1:]:
     ap_both_late_clean_clean()
 elif "--zero-kappa-star-binary-equal-h" in argv[1:]:
     zero_kappa_star_binary_equal_h()

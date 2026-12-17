@@ -1325,6 +1325,39 @@ def double_single_alpha_early_repeat_fifth():
           tuple(prod_nonzero(a,n) for a,n in zip(cuts,(56,56,280))))
 
 
+def late_ap_retained_resultant(data,fit,R,ell,s):
+    x,_,m,*_=data
+    J=R
+    for _ in range(2):
+        J,r=divrem(J,m)
+        assert not r
+    roots,old=[],[]
+    for a in x:
+        d=ell(a)
+        assert len(d)==2 and norm(d,m)
+        v=q(-d[0]*inv(d[1]))
+        assert v!=a
+        roots.append(v)
+        _,e,f=ap_paid_cut(data,fit,[v],[0,1],s,1,2,formal=True)
+        e,r=divrem(e,[-a,1])
+        f,h=divrem(f,[-a,1])
+        assert not r and not h
+        old.append(padded_syl(e,f,1,1))
+        J,r=divrem(J,d)
+        assert not r
+    assert len(set(roots))==3 and len(J)==10
+    return J,old
+
+
+def late_ap_live_separates(data,p3,ell,s,a,t,J,E,F):
+    L0,L1=late_ap_live(data,p3,ell,s,a,t)
+    l00,l01,l11=mul(L0,L0),mul(L0,L1),mul(L1,L1)
+    def elim(P):
+        p0,p1,p2=P
+        return add(sub(mul(p0,l11),mul(p1,l01)),mul(p2,l00))
+    return len(gcd_poly(gcd_poly(J,elim(E)),elim(F)))==1
+
+
 def ap_both_late_regular(*,historical=False):
     place(10079,(613,2326,5040,7754,9467))
     receipt=[]
@@ -1345,25 +1378,8 @@ def ap_both_late_regular(*,historical=False):
             S=twice_probe(p1,s)
             assert len(S)==2
             fullclean.append(norm(R,S))
-            J=R
-            for _ in range(2):
-                J,r=divrem(J,m)
-                assert not r
-            roots=[]
-            for a in x:
-                d=ell(a)
-                assert len(d)==2 and norm(d,m)
-                v=q(-d[0]*inv(d[1]))
-                assert v!=a
-                roots.append(v)
-                _,e,f=ap_paid_cut(data,fit,[v],[0,1],s,1,2,formal=True)
-                e,r=divrem(e,[-a,1])
-                f,h=divrem(f,[-a,1])
-                assert not r and not h
-                oldroot.append(padded_syl(e,f,1,1))
-                J,r=divrem(J,d)
-                assert not r
-            assert len(set(roots))==3 and len(J)==10
+            J,old_fibres=late_ap_retained_resultant(data,fit,R,ell,s)
+            oldroot.extend(old_fibres)
             U=shifted_probe(p1,s,s)
             for t in gs:
                 if s==t:
@@ -1378,12 +1394,7 @@ def ap_both_late_regular(*,historical=False):
                     fulldirty.append(norm(R2,V))
                     if a in x:
                         continue
-                    L0,L1=late_ap_live(data,p1,ell,s,a,t)
-                    def elim(P):
-                        p0,p1,p2=P
-                        return add(sub(mul(p0,mul(L1,L1)),mul(p1,mul(L0,L1))),
-                                   mul(p2,mul(L0,L0)))
-                    assert len(gcd_poly(gcd_poly(J,elim(E)),elim(F)))==1
+                    assert late_ap_live_separates(data,p1,ell,s,a,t,J,E,F)
                     live+=1
         assert live==40
         receipt.append(tuple(prod_nonzero(a,n) for a,n in
@@ -1594,6 +1605,128 @@ def ap_distinct_outer_polynomials(arith):
                     mat.append([x for a in row for x in flatten(a)])
         return det(mat)
     return ap,ps,neg,pm,pe,strict,strip,syl
+
+
+def ap_three_distinct_mixed_clean_pair(data,ga):
+    from itertools import permutations
+    _,U,m,gs,_,_,_,T,*_=data
+    lead,_,plus,times,sc,norm2=ap_clean_pair_algebra(data)
+    v,w=[[0,1]],[[],[1]]
+    one=[[1]]
+    arith=(plus,times,sc,norm2,[one],lambda _:[])
+    ap,ps,neg,pm,pe,strict,_,_=ap_distinct_outer_polynomials(arith)
+    def const(c):
+        return sc(one,c)
+    def lift(f):
+        return [const(c) for c in f]
+    def product(items):
+        a=one
+        for b in items:
+            a=times(a,b)
+        return a
+    def determinant(A):
+        R=[]
+        for row in permutations(range(len(A))):
+            odd=sum(row[i]>row[j] for i in range(len(A)) for j in range(i+1,len(A)))%2
+            term=product(A[i][a] for i,a in enumerate(row))
+            R=plus(R,sc(term,-1) if odd else term)
+        return R
+    Pg=lift([q(c*ga**i) for i,c in enumerate(P)])
+    U0,m0,T0=map(lift,(U,m,T))
+    Uv,Uw=pe(U0,v),pe(U0,w)
+    Pv,Pw=pe(Pg,v),pe(Pg,w)
+    Jv,Jw=Uv,plus(Uw,times(plus(plus(v,sc(w,-1)),const(2)),pe(m0,w)))
+    dvw=plus(w,sc(v,-1))
+    outside=norm2(product((Pv,Pw,Jv,dvw)))
+    R=product((dvw,Uv,Uw))
+    Tv,Tw=pe(T0,v),pe(T0,w)
+    Z0,Z1=times(Tw,Uv),times(Tv,Uw)
+    L=[plus(times(v,Z0),sc(times(w,Z1),-1)),plus(Z1,sc(Z0,-1))]
+    f=neg(ap(ps(T0,R),pm(L,U0)))
+    assert not pe(f,v) and not pe(f,w)
+    M1,M2=strict(f),strict(strict(f))
+
+    # The same checked four-minor worker, with a common (w-v) scale.
+    C=ps(pm([sc(v,-1),one],[sc(w,-1),one]),dvw)
+    J=[plus(times(w,Jv),sc(times(v,Jw),-1)),plus(Jw,sc(Jv,-1))]
+    models=[C,[[]]+C,[[],[]]+C,neg(J)]
+    R=list(map(strict,models))
+    W=[plus(times(Pw,pe(F,v)),sc(times(Pv,pe(F,w)),-1)) for F in R]
+    c=[[],[],[],dvw]
+    A0,A1=times(Pw,Jv),sc(times(Pv,Jw),-1)
+    def At(x):
+        return plus(times(A0,plus(v,sc(x,-1))),times(A1,plus(w,sc(x,-1))))
+    first,twice,weighted,basis,cross=[],[],[],[],[]
+    for s in gs:
+        sx=const(s)
+        first.append(norm2(pe(M1,sx)))
+        twice.append(norm2(pe(M2,sx)))
+        weighted.append(norm2(At(sx)))
+        psx,Rs=[pe(F,sx) for F in models],[pe(F,sx) for F in R]
+        basis.append(norm2(determinant([psx,c,W,Rs])))
+        for t in gs:
+            if t==s:
+                continue
+            tx=const(t)
+            St=[pe(F,tx) for F in R]
+            Da,Dc,Dw,Dt=_binary_next_cross_minors(psx,c,W,Rs,St,determinant)
+            cut=plus(sc(product((Dw,At(tx),Da)),-1),sc(times(Dt,Dc),t-s))
+            cross.append(norm2(cut))
+    assert lead and outside
+    return (lead,outside)+tuple(prod_nonzero(A,n) for A,n in
+        ((first,5),(twice,5),(weighted,5),(basis,5),(cross,20)))
+
+
+def ap_three_distinct_three_early_mixed():
+    place(10079,(613,2326,5040,7754,9467))
+    receipt=[]
+    for missing in (1,2):
+        frames,live=0,0
+        guards,old,simple,clean5,twice5,clean4,shift4,pair=[],[],[],[],[],[],[],[]
+        for frame in early_frames(True,missing):
+            ga=frame[0]
+            if ga==half:
+                continue
+            frames+=1
+            data=forward_model(frame,True)
+            x,U,m,gs,_,_,B,*_=data
+            fit=ap_paid_model(data)
+            assert len(B)==2 and B[-1]
+            guards.extend((norm(fit[-2],m),norm(U,m)))
+            Q5,_,p5=late_ap_clean_fifth_model(data)
+            guards.append(norm(m,Q5))
+            p4=[[q(-U[j-1]) if j else 0,(U+[0])[j]] for j in range(4)]
+            for s in gs:
+                R,E,F=late_ap_resultant(data,fit,s,1)
+                p3,ell=late_ap_model(data,s,1)
+                J,old_fibres=late_ap_retained_resultant(data,fit,R,ell,s)
+                old.extend(old_fibres)
+                M2=twice_probe(p3,s)
+                US=shifted_probe(p3,s,s)
+                clean4.append(norm(probe_at(p4,s,0),m))
+                clean5.append(norm(probe_at(p5,s,0),Q5))
+                twice5.append(norm(twice_probe(p5,s),Q5))
+                for t in gs:
+                    if s==t:
+                        continue
+                    Z=sub(mul(M2,shifted_probe(p3,s,t)),mul(US,twice_probe(p3,t)))
+                    assert len(Z)==3
+                    simple.append(norm(Z,J))
+                    shift4.append(norm(shifted_probe(p4,s,t),m))
+                    for a in gs:
+                        if a in x:
+                            continue
+                        assert late_ap_live_separates(data,p3,ell,s,a,t,J,E,F)
+                        live+=1
+            pair.append(ap_three_distinct_mixed_clean_pair(data,ga))
+        assert frames==12 and live==720
+        row=tuple(prod_nonzero(A,n) for A,n in
+            ((guards,36),(old,180),(simple,240),(clean5,60),(twice5,60),(clean4,60),(shift4,240)))
+        receipt.append(row+tuple(prod_nonzero(list(A),12) for A in zip(*pair)))
+    print("Width15 three early distinct outsiders, nonzero-kappa mixed AP: p10079")
+    print("Each early slot: 12 frames; 36 guards, 180 old, 240 simple, 720 live, clean fifth 60/60")
+    print("Clean fourth 60/240; both clean lead/support 12/12, strict/twice/head/basis 60 each, cross 240")
+    print("Exact products, early slots 2 and 3:",receipt)
 
 
 def ap_distinct_clean_sixth_cuts(arith,f,Pg,roots,gs,pair=None):
@@ -4442,7 +4575,9 @@ def double_single_clean_fourth_beta():
     print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
 
 
-if "--regular-mixed-star-paid-model-sign-corrected" in argv[1:]:
+if "--three-distinct-outsiders-three-early-nonzero-kappa-mixed-ap" in argv[1:]:
+    ap_three_distinct_three_early_mixed()
+elif "--regular-mixed-star-paid-model-sign-corrected" in argv[1:]:
     print("Corrected actual scalar model F=-R*T+ell*(g-U): p=-R*T-ell*U")
     three_distinct_three_early_mixed_star_regular()
 elif "--ap-paid-model-sign-corrected" in argv[1:]:

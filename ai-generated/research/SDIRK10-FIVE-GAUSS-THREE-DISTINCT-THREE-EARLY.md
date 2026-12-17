@@ -673,3 +673,108 @@ must vanish. This is the real two-donor strict-prefix cut; no putative late tap 
 ### Exact shared replay
 
 In the shared verifier, the assertion-enabled mode --three-distinct-outsiders-three-early-nonzero-kappa-both-initial-star has exact exit zero, empty stderr, stdout SHA f49e36fc09fe51fa4d0b36c8481b8ec13356ad5c8621689c436b324dd8e88a74. All 56 older exit/stdout/stderr triples are identical. The split 5113 test retains all five simple Gaussian roots, both late roles, and all Gaussian choices for \(s,t,a_*\). Counts are 32/32 clean-fourth/fifth scalar guards, 160 actual affine \(\kappa\)-leaders and old-label guards, 640 simple and 1920 true full-null live determinants. All nonzero denominators and exact scope above precede specialization, including the proven \(\kappa\)-factor; only the fixed Gaussian-role coefficients and their affine solution are evaluated. This settles the all-early STAR case when combined with the mixed results, not the nonzero-\(\kappa\) AP cases or a general width claim.
+
+
+## Three distinct early outsiders: the complete mixed nonzero-\(\kappa\) AP frame
+
+**Result.** A real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten, with five nonzero Gaussian pools and exactly three physical outsiders on distinct numerical labels, cannot put exactly one outsider in rows 2 or 3 and the other two in literal rows 4 and 5 in the progression branch with \(\kappa\ne0\). All four actual defect patterns \((g_4,g_5)\) are covered. The separate AP placement with both initial outsiders in rows 2 and 3 is not covered. No unrestricted width claim.
+
+### Actual ingress and the shared old frame
+
+Use the already proved eight-label singleton ingress and saturated rooted \(E_j,F_j\). Normalize \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g,\ K=qM\), with \(\mu=J-I\) for the scalar primitive from zero. The individual outside \(q,K\) coefficients vanish; \(qG=KG=0\); the last five physical clocks are Gaussian, the last four active with distinct nonzero Gaussian \(K\)-reads. The genuine centered reverse ingress forces the diagonal \(\gamma\) to be a noncentral Gaussian. There are at least nine clean Gaussian sites: four terminal pairs and at least one at the fifth positive pool.
+
+The actual normalized first three clocks \(1,1+u,1+2u\) fix one of the twelve noncentral frames for each initial outside slot, using the same ordered enumeration as the proved mixed AP provider. The true nonzero first-three defects are \(U(x_i)\), where
+\[
+ H_0=-2+u+4u^2-u^3,\quad
+ U(X)=2X-1-X^2/2+(3u-2)(X-1)(X-1-u)/H_0.
+\]
+Use its affine \(B\), \(m=\mu U,\ T=\prod_{i=1}^3(X-x_i)\), and exact \(m-BU=\eta T\) with \(\eta\ne0\), all paid in the fixed frames. Denote the literal fourth and fifth outsiders by \(v,w\), and put \(f_0=g-U(X)\mathbf1\). All five initial clocks are distinct. Since exactly two initial Gaussian sites are dirty and only twelve physical sites are Gaussian, at most one Gaussian after the first five is dirty; every site after the first five is Gaussian. That count, not an assumed clean sixth, is used below.
+
+The true strict \(Nf_0=B(X)g-m(X)\mathbf1\) gives \(B(v)g_4=m(v)\). Since \(T(v)\ne0\), \(B(v)\ne0\) and \(\Delta=g_4-U(v)=\eta T(v)/B(v)\ne0\). The genuine \(E_2\) first-four read \(V=(1,x,x^2,g)\) is invertible. It gives the first-four injectivity of \(F_4=ME_2\) through the triangular \(M_4\) with diagonal \(-1\). No division by \(g_4\) will be used when it is zero.
+
+### First five dirty: a regular two-clock anchor
+
+Here \(m(v)\ne0,\ g_5\ne0,\ F_4=GE_2\). The literal first-five \(E_3=\mathcal P_3(x)+g\mathcal P_1(x)\) restriction has rank five. The first five clocks are distinct, and if \(g\) fits a cubic on all five its cubic coefficient is nonzero by \(V\); then \(Xg\) cannot fit a cubic on all five. This gives \(\rho=\dim GE_3\ge5\). If \(\rho=6\), there must be a sixth dirty (Gaussian), so the nine clean Gaussian sites are exactly the four terminal pairs plus a singleton. Then \(GE_3=F_5\) vanishes on those sites, and \(E_5=\mathcal P_4(x)+F_5\), of dimension eleven, equals the eleven-dimensional \(X\)-invariant equal-read space for the four disjoint equal-clock pairs. The true terminal-five gate forbids this. Hence \(\rho=5\), the actual first-five \(E_3\) null is zero on every dirty site, and at the first later clean Gaussian \(s\) its strict \(N\)-read is zero. Its scalar first probe is \(\Phi p=\mu p(s)=0\) from \(F_4=GE_2\).
+
+The old both-late AP normalized column and this **corrected** scalar model are used literally:
+\[
+ R_0=\Phi U,\quad R_1=\Phi(XU),\quad H=\Phi T,\quad
+ r=R_1-vR_0,\quad \alpha=B(v)/\eta,\quad
+ \ell(X)=\alpha r-(H+\alpha R_0)(X-v),\quad
+ F=-rT(X)\mathbf1+\ell(X)f_0,\quad p=-rT-\ell U .
+\]
+In particular \(\Phi p=0\) as a polynomial in \(v\); the old historical plus-sign model is not used. The rescaled first-four null and the paid first probe leave that unique direction by \(C_*=\eta H+B_0 R_0+B_1R_1\ne0\). Indeed the two first-four-null parameters obey the affine equation with this nonzero calibration; when \(r=0\) the remaining slope is \(C_*/\eta\). The actual fifth vanishing determines \(D(g_5-U(w))=-rT(w)\) with \(D=-\ell(w)\ne0\): otherwise \(r=0\) and \(D=(w-v)C_*/\eta\ne0\). This is exactly the old paid \(Q_e(v,w)=Q_f(v,w)=0\), with no change in AP identities when one earlier clock is exterior.
+
+For clarity the characteristic-zero retained degree does not come from sampling unknown real fourth or fifth clocks. The exact old numerators are
+\[
+ m(v)\big[Z_i(w)D^2-r\,C_i(w)D-a_i(w-v)C_*D\big]
+ +B(v)i_2(v) r\,[U(w)D-T(w)r],
+\]
+where \(i=e,f,\ a_e=\alpha,\ a_f=v+U_2\alpha\), \(\deg C_i\le2\), \(\deg Z_i\le1\) and \(i_2\) is quadratic or lower. Each is identically divisible by \(w-v\) by \(i_2=C_i+(B/\eta)Z_i\); the quotients have bidegree at most \((5,2)\). Their only possible degree-five \(v\)-terms arise from \(-m a_i C_*D\). The affine-slope combination \(\alpha_1Q_f-(a_f)_1Q_e\) thus drops to degree at most four, giving padded \((2,2)\) resultant degree at most eighteen. The nonzero \(\alpha_1\) is paid by the fixed frame. Also \(f_2Q_e-e_2Q_f\) is exactly divisible by \(m\), because the terms involving the common factor \(B r[U(w)D-T(w)r]\) cancel before the exact monic division by \(w-v\). The resultant row combination and the paid coprimeness of \(e_2,m\) give the exact \(m^2\) factor.
+
+For every old \(a=x_i\), the affine equation \(\ell(a)=0\) has a unique formal \(v_*\ne a\). At \(v_*,w=a\) the real polynomial inputs \(D,T(w)\) both vanish, so each quotient has the true \(w-a\) factor. Every physical fifth differs from \(a\), including the initial **exterior** \(a\), by literal distinct singleton clocks. The two remaining linear factors have a unit padded resultant. Thus \(\ell(a)\ne0\) at the actual fourth, and each of the three affine factors divides the resultant, with pairwise distinct roots and coprime to \(m\) by the paid exact tests. The real regular fourth is retained by the full degree-nine quotient of the degree-eighteen resultant by \(m(v)^2\prod_i\ell(x_i)\).
+
+Let \(t\) be the first later clean Gaussian clock different from \(s\). When no intervening dirty row has \(NF\ne0\), all strict inputs of \(N^2F,N((X-sI)F)\) at \(s,t\) vanish: every dirty \(F\)-read is zero and all intervening clean rows are at \(s\), where \(NF=\mu p(s)=0\). The two actual grade-five errors in the clean image of rank at most one yield the old simple scalar determinant
+\[
+       \mu^2p(s)\,\mu((X-s)p)(t)-\mu((X-s)p)(s)\,\mu^2p(t)=0 .
+\]
+Its multiplication norm on the retained algebra is nonzero.
+
+Otherwise there is exactly one further dirty Gaussian \(a\) between \(s,t\), with \(NF_a\ne0\). At an old Gaussian label, the checked \(\ell(a)\ne0\) would force \(g_a=U(a)\) and the grade-four fit in \(GE_2\) would give the old \((x,g)\)-pair's zero \(NF\)-read. A remaining Gaussian has \(T(a)\ne0\); \(\ell(a)=0\) would force \(r=0\) by the actual dirty-null and hence \(a=v\), impossible. Thus the genuine \(g_a=-p(a)/\ell(a)\) is paid. Use exactly the previous true columns \(F,(X-sI)F,NF,(X-wI)(T(X)\mathbf1-\alpha f_0)\), all zero through physical fifth. At \(s\) and its clean repeats their input row is that same scalar row; at the only later dirty input row only the last two reads can be nonzero. The clean grade-five errors on the four columns are proportional. This is the old live determinant, with the unique \(GE_2\) grade-four fit giving the two dirty reads on common scale \(\ell(a)^2m(v)\eta T(v)\), all nonzero. It is \(L_0(v)+wL_1(v)\). For either \(Q_i=P_0+P_1w+P_2w^2\), actual compatibility therefore requires \(P_0L_1^2-P_1L_0L_1+P_2L_0^2=0\), without an \(L_1\)-unit hypothesis. The two polynomials generate the unit ideal of the retained algebra. This closes both regular causal cases.
+
+### Dirty fourth / clean fifth: quartic
+
+Here \(F_4=GE_2\) and the actual clean fifth gives \(\mu^2U(w)=0\) from \(N^2 f_0\) and \(v m(w)=\mu(XU)(w)\) from \(N(Xf_0)=v Nf_0\) there. The prior full quartic and \(\operatorname{Norm}(m)\ne0\) give the literal clock graph. The old first-four null basis \(\Delta T(X)\mathbf1-T(v)f_0,(X-vI)f_0\) builds a genuine first-five null \(F\), nonzero since \(T(w)\ne0,w-v\ne0,\Delta\ne0\). Its true scalar model divided by \(\Delta\) is
+\[
+ T(w)(X-v)U-U(w)[(w-v)T+(B(v)/\eta)(w-X)U].
+\]
+Multiply by the actual nonzero \(m(w)\) and use the paid graph, exactly the old quartic worker. If the sixth is clean or is dirty with \(F_6=0\), the first subsequent clean Gaussian has \(NF=0\), giving the forbidden first probe. Otherwise the sole further dirty sixth detects \(F\) and raises the dirty read rank to at least five. The true Gaussian hull \(P_{\rm G}=P(\gamma X)\) spans the at-most-one-dimensional clean \(F_5\) image: it is nonzero at the only clean outsider \(w\), zero on clean Gaussians. Thus the literal clean seventh with \(N^2F=0\) forces the forbidden twice-strict probe. Both checks are paid on the same quartic.
+
+### Clean fourth / dirty fifth: cubic
+
+Now \(m(v)=0\). The actual \(g^2-gU(X)\mathbf1\in F_4\) vanishes through the first four, proving it zero globally. Thus \(f_0=0\) at every dirty site and \(GE_2=g\mathcal P_2\) has rank three. The genuine \(j=Mf_0\) has \(j_v=U(v)\ne0\), and \(F_4=g\mathcal P_2+\mathbb R j\). The scalar model \(p=-(X-v)U\) of the true \(F=(X-vI)f_0\) is tested on the full cubic \(m\). This genuine column is zero through five and at every dirty site, so \(NF_s=0\) at the first later clean \(s\).
+
+If one further dirty Gaussian occurs anywhere, all clean Gaussian \(j\)'s vanish. Indeed their \(qj\) pools vanish by five pure marks. The clean Gaussian sites then have minimal counts \(2+2+2+2+1\). The \(Kj\)-pools have four pure marks since \(jE_3\subseteq E_7\); the singleton has \(K=0\), hence all five pools vanish. Opposite terminal \(K\)'s make the pair's values equal, and its positive pooled \(q\) then zeros them. Thus \(NF_s=0\) forces the excluded \(\mu p(s)=0\) if there is a later dirty. Otherwise \(j_s\ne0\) since the first scalar probe is nonzero. The four distinct dirty sites give dirty rank at least four. The genuine \(P_{\rm G},j\) span the at-most-two-dimensional clean \(F_5\) image, since \(P_{\rm G}\) has only its clean outside read \(v\). The true \(Xj\) in the same image confines \(j\) on clean Gaussians to the single label \(s\). The first later clean different label \(t\) has zero strict \(N((X-sI)F)\) and zero \(F_5\) error, giving the forbidden \(\mu((X-s)p)(t)=0\).
+
+### Both clean: cubic over cubic and the shared weighted next-read cross
+
+Again \(F_4=g\mathcal P_2+\mathbb R j\). Since \(Nf_0\) vanishes through four and has fifth read \(-m(w)\), the true \(M=-I+[X,N]-2N-N^2\) gives
+\[
+ J_v=U(v),\qquad J_w=U(w)+(v+2-w)m(w).
+\]
+The actual e-defect \(e=Lx^3-x^4/4\), after subtracting the paid \(gP_e(X)\) fit on the first three, lies in the actual \(F_4\) line spanned by \(j\) modulo its first three reads. Its fourth and fifth read are \(e_0(v)\) and \(e_0(w)-(B(v)/\eta)m(w)\), \(e_0=-\mu T\), by the true four-tap fifth formula with no \(g_4\) division. Thus
+\[
+ U(v)[e_0(w)-(B(v)/\eta)m(w)]-e_0(v)J_w=0 .
+\]
+This has degree at most four in \(w\) and the exact monic \(w-v\) factor modulo \(m(v)\), since the two terms agree at \(w=v\) in that quotient. The retained cubic leader is a multiplication unit on the old cubic. This is exactly the old AP clean-pair algebra, now in the actual mixed frame, of dimension nine.
+
+Use the true first-five null \(F=-RT(X)\mathbf1+\ell(X)f_0\) with
+\[
+ R=(w-v)U(v)U(w),\quad
+ \ell(X)=-(w-X)T(v)U(w)-(X-v)T(w)U(v),\qquad p=-RT-\ell U.
+\]
+It has actual nulls through five, even when \(U(w)=0\); in that case its affine term is nonzero by \(T(w)U(v)\ne0\). The tested first and twice-strict marks are nonzero on all Gaussian labels. With one more dirty anywhere, the signed minimal argument gives zero \(F_4\) image on clean Gaussians. The first clean forces the first scalar probe unless a dirty sixth detects \(F\); that case gives at least four dirty read dimensions. Then \(P_{\rm G},j,Xj\) span the two exterior directions in the at-most-two-dimensional clean \(F_5\) image: \(P_{\rm G}\) is nonzero at both outsiders, \(j_v\ne0\), and if the hull and \(j\) are proportional their clock shift separates the two distinct axes. Thus the literal seventh gives the twice-strict contradiction.
+
+Otherwise the only dirty sites are the first three, whose literal axes \(g\mathcal P_2\) belong to \(F_5\). Its clean image has dimension three. At the actual sixth \(s\), \(NF_s=0\) and the first scalar unit imply \(j_s\ne0\). If the \(Kj\)-pools are all zero, ten clean Gaussians allow at most one \(j\)-visible label \(s\): all minimal pairs and singleton obey the signed comparison above. In the shared notation \(P_v=P_{\rm G}(v),P_w=P_{\rm G}(w)\), put
+\[
+ A_0=P_w J_v,\quad A_1=-P_vJ_w,\quad B_*(s)=A_0(v-s)+A_1(w-s).
+\]
+This unit makes \(P_{\rm G},(X-s)j\) independent on the two exterior axes; together with \(j\) visible at \(s\), they fill the clean image and make it \(X\)-invariant. Invariance lifts through the three actual dirty axes to \(F_5\), and then to \(E_5\) since \(P_{\rm G}\in F_5\) pays the increase of \(\mathcal P_4\). This contradicts the actual terminal-five gate.
+
+If a \(Kj\)-pool is nonzero, all five are nonzero by the four pure marks. Then the ten clean Gaussians are five pairs, with opposite nonzero \(K\) and **distinct** \(j\) on each pair. The clean \(F_5\) image is precisely the restriction of \(P_{\rm G},j,Xj\). Take four genuine first-five grade-four nulls: \(D(X)\mathbf1, XD(X)\mathbf1, X^2D(X)\mathbf1,\ j-J_{\mathrm{aff}}(X)\mathbf1\), where \(D=(X-v)(X-w)\), \(J_{\mathrm{aff}}\) is the true affine interpolation of \(J_v,J_w\), and correct each of the three initial dirty reads by a \(g\)-weighted quadratic on their distinct clocks. These corrections vanish on clean sites. The replay scales all four by \(w-v\ne0\), so no fit denominator is needed. Write row \(p_*\) for the scalar models, \(R_*=\mu p_*\), and \(c=(0,0,0,w-v)\) for the genuine \(j\)-coefficient row. A clean input is \(p_*(x)+j_xc\).
+
+Their genuine \(N\)-error has the clean form \(P_{\rm G}D_*+j\ell_*(X)\) with affine row \(\ell_*\). The strict \(N\)-reads at the two exterior sites and at sixth \(s\) are zero. Therefore with \(W=P_w R_*(v)-P_v R_*(w)\) one has
+\[
+ A_0\ell_*(v)+A_1\ell_*(w)=-W,\qquad
+ \ell_*(s)=-R_*(s)/j_s,\qquad
+ \ell_*(t)=-[(t-s)W+B_*(t)R_*(s)/j_s]/B_*(s).
+\]
+The exact four-row basis \((p_*(s),c,W,R_*(s))\) and \(B_*(s)\ne0\) are paid. At the **literal seventh** \(t\), only sixth can give a strict tap. Thus \(R_*(t)+j_t\ell_*(t)\) is in the line of \(p_*(s)+j_sc\). If \(t=s\), the basis forces \(j_t=j_s\), impossible for the actual pair. Otherwise let \(D_a,D_c,D_W,D_R\) be row-replacement minors by \(R_*(t)\) in the stated basis. Its coefficients give the same shared STAR next-read cross \(-D_WB_*(t)D_a+D_R(t-s)D_c=0\), without dividing by any of those minors. All these exact norms in the unchanged nested cubic algebra are nonzero, closing the fourth defect pattern.
+
+### Exact coefficient receipt
+
+The split simple place is \(10079\), with Gaussian roots \(613,2326,5040,7754,9467\). It checks all fixed frames and leading guards; the exact characteristic-zero factors, degrees, and actual read payments precede the calculations. Only coefficient rings and multiplication/Sylvester determinants are reduced: no actual unknown exterior root is chosen or assumed integral. The joint live ideal is a surjective generated ideal already over the residue algebra and hence over the characteristic-zero coefficient algebra.
+
+Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --three-distinct-outsiders-three-early-nonzero-kappa-mixed-ap` from the repository root. The independent replay exited zero with assertions enabled and no stderr. Its 458-byte stdout SHA-256 is `44b57356de147325609978f4f8bcc6d24fbb0a9aee82f4ac3d6d3dc523413b69`. All previous modes remain unchanged. The replay uses the corrected-sign actual scalar model, shared affine-factor and live-ideal workers, and the existing four-minor cross.
+
+Per initial exterior slot: 12 actual frames; 36 cubic/quartic coefficient guards, 180 old-fibre padded cuts, 240 simple and 720 live cuts; dirty-fourth clean-fifth 60 first and 60 twice probes; clean-fourth dirty-fifth 60 first and 240 shifted probes; both clean 12 graph leads, 12 exterior support guards, 60 each first, twice, weighted heads, full basis determinants, and 240 weighted next reads. This mode contains no AP both-initial test.

@@ -241,3 +241,68 @@ A fresh head or old probe uses its own diagonal \(g\) and old strict feed \(E_x(
 These are exactly \(j=0,1\) of the strong adjoint with \(h_0=0\), \(h_1=h\), when both degrees are used. If \(\gamma\) were a nonunit, reduce at a maximal ideal containing \(\gamma\), making the diagonal zero. The latest nonzero output weight has clock \(1\) by the first row identity; the second at that same coordinate gives \(h=0\) in this residue. If any nonzero output lies off clock \(1\), take its latest position. All later nonzero weights are at clock \(1\), so the two **left** reads there coincide by strictness and the zero diagonal. The difference on the right is \(-w_i(c_i-1)^2/2\), which cannot vanish. Thus every nonzero residue output is at clock \(1\), making the two prescribed scalar moments equal instead of \(1\) and \(1/2\). This contradiction needs no pin geometry or nonzero weight in the original ring. It does not forbid a different construction or an ordinary SDIRK tableau with a nonunit prescribed diagonal. It does not apply to a lift that has no \(j=1\) adjoint.
 
 **Bounded sanity (not the proof).** The read-only overlay switches only the actual diagonal operations, pin abscissae, and parity seeds in the pinned replay. Exact rational orders \(1,2,3,4,12,13\) passed. At \(\gamma=2\), orders \(12,13\) had respectively 61 and 70 physical rows, 11 and 12 real folds, and passed the full independent rooted recurrence again modulo \(13^2\) and \(17^2\). No tracked runner changes.
+
+### Centered head clocks reduce output-weight cancellation
+
+The same written bound and exact ordinary order hold if at order
+\(t=2n+\epsilon\) the head clocks are taken to be
+\[
+  \{2j:-n\le j\le n+\epsilon\}.
+\]
+Their nonzero differences are \(2k\) with \(1\le |k|\le t\), so
+the head-only Vandermonde is still invertible over \(A_p\). They
+add one label at each end at each lift. Keeping representatives
+indexed by their numerical labels therefore gives the same folds
+and stage count. The pins, retained decoder, and zero next-bush
+moment are unchanged. Some head labels coincide with pin clocks;
+the separated-head lift never inverts a difference between them.
+
+Let \(\ell_j\) be the cardinal polynomials for the centered head
+in physical clock coordinates. Each pin \(-2k\) is precisely one
+head label. The head weights are therefore \(I_0(\ell_j)\) minus
+the corresponding pin indicator, where \(I_0\) agrees with
+integration on \([0,1]\) through degree \(t-1\) and sends \(X^t\)
+to zero. For \(0\le y\le 1/2\), pair the factors at \(\pm k\)
+in the product \(\prod_k|y-k|\); it is at most
+\(y\,n!(n+\epsilon)!\). The cardinal denominators
+\((n+j)!(n+\epsilon-j)!\) are at least \(n!(n+\epsilon)!\).
+Consequently \(|\ell_j(2y)|\le y/|y-j|\), with the limiting
+value at \(y=0,j=0\). Summing and integrating bounds the ordinary
+quadrature-weight norm by \(1+H_{n+\epsilon}+H_n/2\), where
+\(H_n\) is the \(n\)-th harmonic number. Since the absolute
+leading coefficients in physical coordinates sum to \(1/t!\),
+removing the top moment costs at most \(1/(t+1)!\). With \(a\)
+unit-weight pins, the triangle inequality and its reverse give
+\[
+  \left|\|\mathbf b\|_1-2a\right|
+       \le 1+H_{n+\epsilon}+H_n/2+1/(t+1)! .
+\]
+At the final lift of the retained-block construction \(a=n-1\),
+so the output-weight norm is \(p+O(\log p)\).
+
+For comparison, the original head \(0,\ldots,p\) extrapolates
+to the same negative pins. At a negative clock \(-m\), \(m>0\),
+its cardinal polynomial values have sign \((-1)^j\) and magnitude
+\[
+  |\ell_j(-m)|=\binom pj\binom{m+p}{p}\frac{m}{m+j}.
+\]
+The pin contributions thus add without cancellation in each
+coordinate. The furthest pin has \(m=p-O(1)\); the sum over the
+closer pins is bounded by a fixed multiple of the furthest
+contribution, since the binomial coefficient decreases by at
+least a factor four per two-clock step. The ordinary integration
+contribution is only \(O(2^p)\), including the removed moment.
+This gives \(\|\mathbf b\|_1=\Theta(8^p/\sqrt p)\) for the
+original grid.
+
+Run the shared replay with `--block-reuse --centered-head`,
+or `--block-reuse --centered-head --block-cap=2 14 15`
+for exact two-block tests of both parities, including base change
+modulo 289. The rooted recurrence passed at orders 10–15 with the
+same widths and fold counts as before. Independently rebuilding the
+order-21 output weights and rounding each once to nearest binary53
+(ties to even), then summing the stored values **exactly**, gives
+\(\sum_i\widehat b_i-1\approx-1.01126\) on the original grid and
+\(3.11514\cdot10^{-16}\) on the centered grid. This isolates storage
+of the output weights. It says nothing about rounding the stage
+matrix, arithmetic inside a step, or accuracy of an ODE solve.

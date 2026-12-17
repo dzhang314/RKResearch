@@ -280,14 +280,17 @@ class Method:
     def buy(self,P,d,D,spec):
         return self.bank_decoder(self.append_banks(spec(P,d),D))
 
-    def lift(self,t,D,deep,old_heads):
+    def lift(self,t,D,deep,old_heads,head=None):
         q,a = len(D), t-len(D)-1
         eta = list(reversed([2-2*k for k in range(1,a+1)]))
-        c = list(range(t+1))+eta
+        head = list(range(t+1)) if head is None else head
+        assert len(head) == t+1 and len(set(head)) == t+1
+        c = head+eta
         m,s = len(self.A),len(c)
         U = []
         assert sum(x == 0 for x in c) == 2
-        for x,ref in enumerate(old_heads):
+        assert len(old_heads) == len(head)
+        for x,ref in zip(head,old_heads):
             if ref is not None:
                 assert ref < m and self.c[ref] == x and self.pure[ref] >= q+1
                 f = self.A[ref][:-1]
@@ -296,7 +299,7 @@ class Method:
             U.append(f+[0]*(m-len(f)))
         rhs = [(F(1,j+1) if j<t else F(0))-sum(x**j for x in eta)
                for j in range(t+1)]
-        w = mv(inverse([list(r) for r in zip(*(ev(x,t+1) for x in range(t+1)))]),rhs)+[F(1)]*a
+        w = mv(inverse([list(r) for r in zip(*(ev(x,t+1) for x in head))]),rhs)+[F(1)]*a
         assert [dot(w,[x**j for x in c]) for j in range(t+1)] == [F(1,j+1) for j in range(t)]+[0]
         self.last_head_weights = w[:t+1]
         P = [[1]]
@@ -429,16 +432,19 @@ class Method:
         return self
 
 
-    def build_block_reuse(self, cap=None):
+    def build_block_reuse(self, cap=None, centered=False):
         """Keep one deep decoder and pure head representatives per block."""
         assert cap is None or cap >= 1
         N, m = self.p//2, 1 if self.eps else 2
         self.block_roles = []
+        def labels(n):
+            t = 2*n+self.eps
+            return [2*j for j in range(-n,n+self.eps+1)] if centered else list(range(t+1))
         while m <= N:
             t, d0 = 2*m+self.eps, m-1+self.eps
             D = self.base_decoder(d0)
             if m < 5:
-                self.lift(t,D,D,[None]*(t+1))
+                self.lift(t,D,D,[None]*(t+1),labels(m))
                 m += 1
                 continue
             B = min(isqrt(4*m),N-m+1,N if cap is None else cap)
@@ -451,18 +457,20 @@ class Method:
             assert len(self.A)-start == B*(B+1+self.eps)
             prefix = tuple(tuple(row) for row in self.A)
             fixed = tuple(tuple(row) for row in D)
-            refs = []
+            refs = {}
             for n in range(m,m+B):
+                head = labels(n)
                 t = 2*n+self.eps
                 old = len(self.A)
-                assert (t-1)//2 <= len(D) <= t-2
-                indices = self.lift(t,D,D,refs+[None]*(t+1-len(refs)))
-                assert indices[:len(refs)] == refs
+                assert refs.keys() <= set(head) and (t-1)//2 <= len(D) <= t-2
+                indices = self.lift(t,D,D,[refs.get(x) for x in head],head)
+                new_refs = dict(zip(head,indices))
+                assert all(new_refs[x] == i for x,i in refs.items())
                 assert all(self.pure[i] >= len(D)+1 for i in indices)
                 assert len(self.A)-old == t+1-len(refs)+t-len(D)-1
                 assert prefix == tuple(tuple(row) for row in self.A[:len(prefix)])
                 assert fixed == tuple(tuple(row) for row in D)
-                refs = indices
+                refs = new_refs
             self.block_roles.append((m,B,len(D),len(self.A)-start))
             m += B
         return self
@@ -538,12 +546,14 @@ def receipt(p,future=False,repair=False,taper=False):
         print("base-change",p,mod,verify(M,mod),"zero head weights mod 11",
               sum(modf(w,11)==0 for w in M.last_head_weights),flush=True)
 
-def block_receipt(p, cap=None):
+def block_receipt(p, cap=None, centered=False):
     assert p >= 1
-    M = Method(p).build_block_reuse(cap)
+    M = Method(p).build_block_reuse(cap,centered)
     print("p",p,"width",len(M.A),"ordinary/local",verify(M),
           "probes/nonunit-first",M.probes,M.nonunit,"folds",M.copies,
           "block (start,length,depth,new width)",M.block_roles,flush=True)
+    if centered:
+        print("centered output l1",p,sum(map(abs,M.b)),flush=True)
     mod = 121 if p == 10 else 289 if p in (11,14,15) else None
     if mod is not None:
         print("base-change",p,mod,verify(M,mod),flush=True)
@@ -553,9 +563,11 @@ if __name__ == "__main__" and "--block-reuse" in argv:
     caps = [int(x.split("=")[1]) for x in argv if x.startswith("--block-cap=")]
     assert len(caps) <= 1
     cap = caps[0] if caps else None
-    orders = [x for x in argv[1:] if x != "--block-reuse" and not x.startswith("--block-cap=")]
+    centered = "--centered-head" in argv
+    orders = [x for x in argv[1:] if x not in ("--block-reuse","--centered-head")
+              and not x.startswith("--block-cap=")]
     for p in map(int,orders or [10,11,12,13]):
-        block_receipt(p,cap)
+        block_receipt(p,cap,centered)
 elif __name__ == "__main__":
     taper = "--expiry-depth" in argv
     repair = "--rank-repair" in argv or taper

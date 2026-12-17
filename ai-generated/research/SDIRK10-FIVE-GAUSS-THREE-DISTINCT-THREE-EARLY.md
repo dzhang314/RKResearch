@@ -442,3 +442,87 @@ Their joint ideal with the anchor is the unit ideal for every actual \(u\), incl
 ### Exact replay and coverage
 
 In the shared runner, the assertion-enabled `--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-two-visible` exits zero, empty stderr, stdout SHA 7f0bd72d0fbfc4b72bfaec45f8fbb1aaec4613f383e68a7c9cb2a175e60c4126. All 53 older exit/stdout/stderr triples are byte-identical. At split 2621 the five Gaussian roots are distinct/simple and 2 is nonsquare in the coefficient residue field. There are 200 AP denominator guards, 1000 AP and 1300 STAR zero-h sixth roles, 200 AP and 260 STAR actual h-bearing sixth fits, and 1000 AP and 1300 STAR three-probe seventh roles. Exact factors and degree caps precede every full-leading quotient test; unit inverses and unit ideals in the residue quotient lift through their nonzero multiplication minors. In particular no unknown exterior real root or its denominator was reduced. The paid nine minimum clean Gaussian sites plus three clean exterior sites give at most three dirty sites in the binary case, and the same census gives at most two visible Gaussians at one dirty site. The preceding nonbinary, two/three-dirty and zero/one-visible packets exhaust the other zero-\(\kappa\) roles in this stated all-early three-distinct case. No nonzero-\(\kappa\) or unrestricted exclusion is included.
+
+## Three distinct early outsiders: the regular mixed STAR frame
+
+**Result.** In real strict width-fifteen SDIRK of ordinary rooted order at least ten with five nonzero Gaussian pools and three physical outsiders on distinct labels, all among rows 1–5, suppose the first three are STAR with \(\kappa\ne0\), exactly one of physical rows 2,3 is outside (so rows 4 and 5 are both outside), and the true fourth defect \(g_4\ne0\). This is impossible. Both fifth defect cases and both possible STAR phases are covered. Clean fourth, AP, and a STAR with **two** outsiders among the first three are outside the result. No unrestricted width claim.
+
+Use the actual singleton ingress and saturated \(E_i,F_i\): \(L=A/\gamma,\ x=L\mathbf1,\ X=\operatorname{diag}x,\ N=L-I,\ M=XL-LX-L^2,\ g=Lx-x^2/2,\ G=\operatorname{diag}g\). Let \(J\) be the scalar primitive, \(\mu=J-I\), and \(K=qM\). The actual exterior \(q,K\) coefficients vanish individually; \(qG=KG=0\), the last five physical clocks are Gaussian, and the four active terminal rows have distinct nonzero Gaussian \(K\)'s. The first scale \(\gamma\) is a **noncentral** Gaussian by the genuine centered reverse ingress. At least nine clean Gaussian sites are paid by the four terminal pairs and the extra positive Gaussian pool. There are twelve physical Gaussian stages, and two of the first three are Gaussian and dirty here. Thus at most one additional dirty Gaussian is available anywhere after the first five.
+
+Let \(r_*=x_2\) or \(x_3\) be the other Gaussian ratio of the initial mixed STAR, the remaining initial ratio being \(4-r_*\). The cubic initial node polynomial \(T\) has roots \(1,r_*,4-r_*\); \(\kappa=4r_*-2-r_*^2\) is nonzero. In STAR the two scalar rows use only the head and actual diagonal, so the two orientations give the same first-three scalar traces; there is no reordering of a subsequent strict row. Use
+\[
+ U=2X-1-X^2/2,\quad m=\mu U,\quad B=[4(X-1)+\kappa(X-5)]/(3\kappa),
+ \quad \eta=2/(3\kappa),\qquad m-BU=\eta T .
+\]
+Let \(v=x_4,\ w=x_5,\ a=g_5,\ f_0=g-U(X)\mathbf1\) (this is the actual stage column), and \(\Lambda=B(w)a-m(w)\). Fourth is genuinely outside and fresh, and the true equation \(B(v)g_4=m(v)\) implies \(B(v)\ne0\) since \(\eta T(v)\ne0\). Its nonzero fourth defect gives \(m(v)\ne0\); also \(g_4-U(v)=\eta T(v)/B(v)\ne0\). Hence literal first-four \(V=(1,x,x^2,g)\) is invertible, \(F_4=GE_2\), and the first-five rank on \(E_3=\mathcal P_3(x)+g\mathcal P_1(x)\) is five: the five numerical labels are distinct and if \(g\) is fitted by a cubic there it has nonzero cubic term by \(V\), so \(Xg\) does not fit the same pure cubics.
+
+The genuine previous STAR fifth equations apply to both outside \(v,w\). Set \(f_2=\kappa/2,\ c_v=v-B(v)/(2\eta)\), \(S_f=XU+T/2\), and \(f_{\mathrm d0}=\mu S_f\). They give
+\[
+ \begin{split}
+ (3v-2w-1)\Lambda&=0,\\
+ m(v) C+B(v) f_2 a[U(w)-a]&=0,\\
+ C&=f_{\mathrm d0}(w)+a C_f(w)+c_v\Lambda,\qquad
+ B f_{\mathrm d0}+m C_f=\eta T f_2 .
+ \end{split}
+\]
+Here \(C_f=(X+(\kappa+4)/2)-\tfrac12\cdot\frac23(X+1+(X-1)/\kappa)-(X+(X-1)/\kappa)=f_2-B\). Thus the last identity with \(m-BU=\eta T\) gives the exact polynomial simplification
+\[
+                          f_{\mathrm d0}+U C_f=\eta T .
+\]
+These are actual grade-four equations with their original normalized fifth defect; the scalar derivations are valid before checking any Gaussian roles. The true strict \(N f_0\) agrees with \(B(X)g-m(X)\mathbf1\), vanishes through physical fourth, and has actual value \(\Lambda\) at fifth.
+
+### All-first-five-dirty transfer and the zero-tap exit
+
+If all five early rows are dirty, \(GE_3\subset F_5\) has rank at least five by the true initial \(E_3\) restriction. It has rank exactly five. Indeed if it had rank six there would be a sixth dirty site, necessarily Gaussian, so the nine clean Gaussian sites are exactly the four terminal pairs plus the singleton. \(GE_3=F_5\) would imply that every \(F_5\) column vanishes at those clean sites. Thus \(E_5=\mathcal P_4(x)+F_5\), dimension eleven, lies in the eleven-dimensional equal-read space for the four disjoint equal-clock pairs. This space is \(X\)-invariant, contrary to the actual terminal-five gate. Consequently the true first-five \(E_3\) null is zero at **every dirty physical site**. At the first clean Gaussian \(s\) its genuine \(N\)-read is strictly zero, so its scalar \(\mu p(s)=0\) by \(F_4=GE_2\). This payment allows a dirty sixth before the first clean Gaussian.
+
+If \(\Lambda=0\) and \(a=0\), then \(m(w)=0\), and the genuine second fifth equation yields \(C=f_{\mathrm d0}(w)=0\). But \(S_f-U=(\kappa/2)(X-1)\), while \(m\) modulo \(\mu(X-1)=X^2/2-2X+1\) is \(2(X-1)/3\); there is no common zero. If \(\Lambda=0\) and \(a\ne0\), the true \(N f_0\) above is a nonzero first-five null with scalar model \(-m\). The paid first clean Gaussian forces \(\mu m(s)=0\), contrary to the scalar Gaussian units. Thus only the fixed phase \(w=(3v-1)/2\) is needed; no value of \(w\) is guessed.
+
+### Fixed phase, dirty fifth: a full sixth-degree local anchor
+
+Let \(s\) be the first clean Gaussian as above. Set \(R_0=\mu U(s), R_1=\mu(XU)(s), H=\mu T(s),\ R=R_1-vR_0,\ \alpha=B(v)/\eta,\ \Gamma=\mu m(s)\), and
+\[
+ \ell(X)=\alpha R-(H+\alpha R_0)(X-v),\qquad
+ F=-R T(X)\mathbf1+\ell(X) f_0,\qquad p=-R T-\ell U .
+\]
+This is the literal \(E_3\) null selected by first-four vanishing and \(\mu p(s)=0\). Explicitly those two equations on the coefficients of \(T\) and the affine multiplier of \(f_0\) have the displayed nonzero solution; they leave a unique direction because
+\[
+       \eta H+B(0)R_0+B'(0)R_1=\Gamma\ne0 .
+\]
+In particular if \(R=0\) its other slope is nonzero. The actual first-five null lies in that direction by the actual first-clean payment, so \(F\) vanishes at physical fifth. There this gives \(a=U(w)+R T(w)/\ell(w)\). The factor \(\ell(w)\) is nonzero: otherwise \(R T(w)=0\), then \(R=0\) and \(\ell(w)=-(\Gamma/\eta)(w-v)\ne0\), contradiction. This proves all divisions solely from the actual prefix equations.
+
+The affine \(B\) gives the particularly simple transfer
+\[
+               B(w)R-\eta\ell(w)=(w-v)\Gamma,\qquad
+               \Lambda=T(w)(w-v)\Gamma/\ell(w) .
+\]
+By \(C_f=f_2-B\) and \(f_{\mathrm d0}+UC_f=\eta T\), the actual \(C\) above becomes \(T(w)[R f_2+(c_v-1)(w-v)\Gamma]/\ell(w)\). Thus the genuine fifth equation, after multiplying by \(\ell(w)^2/T(w)\), gives the polynomial in \(v\)
+\[
+ m(v)[R f_2+(c_v-1)(w-v)\Gamma]\ell(w)
+       -B(v) f_2 R[U(w)\ell(w)+ R T(w)]=0 .
+\]
+After \(w=(3v-1)/2\) its degree is at most seven. At the formal \(v=1=w\) it vanishes exactly by \(m(1)=B(1)U(1)\) and \(T(1)=0\). Remove only \(v-1\), nonzero at the true exterior. The degree-at-most-six quotient has its full leader in every exact Gaussian role. In particular we never divide by \(R,B(w)\), or an unknown fifth tap.
+
+### The same two actual strict cuts
+
+Let \(t\) be the first later clean Gaussian label different from \(s\); it exists by the five positive pools and all initial five dirty. If no dirty row between \(s,t\) has nonzero \(NF\), the actual \(N^2F\) and \(N((X-sI)F)\) vanish at \(s,t\). This uses \(F=0\) on all dirty sites, the genuine \(NF=\mu p(s)=0\) on intervening clean \(s\)-rows, and strictness before the first clean. Their clean errors lie in a space of dimension at most one from \(\dim GE_3=5\), giving the old simple two-read determinant of \(\mu^2p\) and \(\mu((X-s)p)\). Its multiplication norm is a unit with the degree-six anchor.
+
+Otherwise the sole possible additional dirty Gaussian \(a\) actually intervenes with \(NF\ne0\); the first clean \(s\) is now literal sixth. At an old Gaussian label \(a=1,r_*\), the checked unit \(\ell(a)\) would force \(g_a=U(a)\), and \(NF-\mu p\in GE_2\) would have the same value as at the old actual repeat pair \((x,g)\), where \(NF=0\). Thus \(a\) is another Gaussian. At such a label \(\ell(a)=0\) would give \(R=0\) from \(T(a)\ne0\), hence \(a=v\) by \(\Gamma\ne0\), impossible. Put \(d=\ell(a),\ n=-p(a),\ \nu=n-dU(a)\) so that \(g_a=n/d\). All scale factors \(d,m(v),\eta,T(v)\) are paid nonzero.
+
+Use the same four true \(E_4\) inputs as in the tracked both-late live cut:
+\[
+             F,\quad (X-sI)F,\quad NF,\quad
+             U_*=(X-wI)[T(X)\mathbf1-\alpha f_0].
+\]
+All vanish through first five, including \(U_*\) by the literal fourth equation and the factor at fifth. At early clean \(s\) and its intervening clean copies their reads are the same scalar vector \((p(s),0,0,\bar U(s))\), with \(\bar U=(X-w)(T+\alpha U)\). At live dirty \(a\) only the last two reads may be nonzero, \(NF_a,U_{*,a}\). The genuine \(N\)-error of each of the four inputs is grade five, hence has one common clean line (at most); its value at \(s\) is minus the scalar strict-model row because all predecessors there are zero. Actual strict taps at \(t\) use only the two displayed input row vectors. Thus the same four-by-four live determinant vanishes on these actual rows, not on hypothetical chosen taps.
+
+For source-level comparison, fit \((NF-\mu p)/g=L_2+c(g-U)\) on the first four dirty reads. \(L_2\) is the quadratic interpolation of \(-\mu p/U\) at \(1,r_*,4-r_*\), and \(c=-B(v)[B(v)\mu p(v)+m(v)L_2(v)]/[m(v)\eta T(v)]\). This yields the **same** scaled row \(NF_a\) as in the previously verified late_ap_live worker with scale \(d^2m(v)\eta T(v)\); the other row is that scale times \((a-w)[T(a)-\alpha\nu/d]\). The numerical STAR formulas substitute into the worker but use no AP premise. Its signed determinant is affine in \(w\) when \(v\) is formal; evaluate the returned coefficients at the true affine \(w=(3v-1)/2\). All its norms with the same degree-six anchor are nonzero.
+
+### Fixed phase, clean fifth: a full fourth-degree local anchor
+
+Now \(a=0\), so \(C=f_{\mathrm d0}(w)-c_v m(w)=0\). This is genuinely degree four in \(v\), as \(c_v\) is affine with slope \(-\kappa/4\ne0\) and \(m\) has full degree three in \(w\). The true first-five null can be built directly from the actual clean fifth: put \(R=(w-v)U(w)\), \(L(X)=\alpha R-[T(w)+\alpha U(w)](X-v)\), \(F=-R T+L f_0\). It has the real zero through fifth, since the fourth uses \(\alpha\) and its scalar model \(p=-RT-LU\) vanishes at the clean fifth \(w\). It is nonzero since \(L(w)=-(w-v)T(w)\ne0\), without a division by \(U(w)\).
+
+The first later clean Gaussian is row six or seven. If sixth is clean or dirty with \(F_6=0\), the true \(NF=0\) gives the forbidden \(\mu p(s)=0\) at that first later clean. Otherwise sixth is the sole further dirty and genuinely detects the first-five-null, giving five dirty rank reads. Here \(F_5\) has at most one clean dimension, spanned by the true Gaussian hull, nonzero at the distinct clean outside fifth; the hull has no clean Gaussian reads. Thus actual \(N^2F_7=0\) gives the forbidden \(\mu^2p(x_7)=0\). Both norms are units in the genuine quartic. This completes the regular mixed STAR result.
+
+### Reproduction
+
+In the shared verifier, the assertion-enabled --three-distinct-outsiders-three-early-nonzero-kappa-regular-mixed-star exits zero, stderr empty, stdout SHA 2d882e78c92eb90f484b7150869cba0340632ca9a609af470c213acbf3801f56. All 54 previous exit/stdout/stderr triples byte-identical. The compact mode reuses the old STAR identities and the common first-model/simple/live scalar worker. It works at a single split place 2617 over the actual finite Gaussian roles, with 160 old-label guards, 320 simple and 960 live determinants, and 80 each of the independent clean-fifth first/twice probes. Full retained leaders, exact factors, actual read ranks, and genuine chronology precede the finite-free multiplication unit checks. No unknown exterior value is reduced, and the clean-fourth and other nonzero-\(\kappa\) frames remain explicitly open.

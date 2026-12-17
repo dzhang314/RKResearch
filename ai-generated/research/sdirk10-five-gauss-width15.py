@@ -857,6 +857,77 @@ def star_mixed_early_outsiders():
     print("Width15 two early distinct outsiders, mixed STAR counts",counts)
     print("Exact cubic/graph, one-strict and twice-strict products at p2617",products)
 
+def three_distinct_three_early_mixed_star_regular():
+    star_fifth_identities()
+    place(2617,(41,1098,1309,1520,2577))
+    v=[0,1]
+    w=[q(-half),q(3*half)]
+    dw=sub(w,v)
+    U=[q(-1),2,q(-half)]
+    m=mu(U)
+    UW=compose(U,w)
+    receipts=[]
+    for ga in nodes:
+        if ga==half:
+            continue
+        gs=[q(g*inv(ga)) for g in nodes]
+        marks=prod_nonzero([q(ev(G,s)) for G in (m,mu(m)) for s in gs],10)
+        old,simple,live,clean_first,clean_second=[],[],[],[],[]
+        for r in gs:
+            if r==1:
+                continue
+            ex=q(4-r)
+            k=q(4*r-2-r*r)
+            assert r!=ex and ex not in gs and k
+            T=[q(-k-2),q(k+6),q(-5),1]
+            BW=compose(T,w)
+            B=scale([q(-4-5*k),q(4+k)],inv(3*k))
+            eta=q(2*inv(3*k))
+            alpha=scale(B,inv(eta))
+            cv=sub(v,scale(alpha,half))
+            f2=q(k*half)
+            data=([1,r,ex],U,m,gs,None,None,B,T,eta,None,None,None,None,None,None,None)
+            for s in gs:
+                G=q(ev(mu(m),s))
+                R0,R1,H=[q(ev(mu(f),s)) for f in (U,[0]+U,T)]
+                R=[R1,q(-R0)]
+                ellw=sub(mul(alpha,R),mul(add([H],scale(alpha,R0)),dw))
+                anum=add(mul(UW,ellw),mul(R,BW))
+                J=add(scale(R,f2),scale(mul(sub(cv,[1]),dw),G))
+                anchor,rem=divrem(sub(mul(mul(m,J),ellw),scale(mul(mul(B,R),anum),f2)),[-1,1])
+                assert not rem and len(anchor)==7 and anchor[-1]
+                p3,ell=late_ap_model(data,s,1)
+                for a in (1,r):
+                    old.append(norm(ell(a),anchor))
+                for t in gs:
+                    if t==s:
+                        continue
+                    Us,Ut=shifted_probe(p3,s,s),shifted_probe(p3,s,t)
+                    cut=sub(mul(twice_probe(p3,s),Ut),mul(Us,twice_probe(p3,t)))
+                    simple.append(norm(cut,anchor))
+                    for a in gs:
+                        if a in (1,r):
+                            continue
+                        J0,J1=late_ap_live(data,p3,ell,s,a,t)
+                        live.append(norm(add(J0,mul(w,J1)),anchor))
+            # The clean fifth pays its own quartic and its own literal first-five null.
+            f0=mu([q(-half*(k+2)),q(half*(k+4)),q(-half)])
+            Q5=sub(compose(f0,w),mul(cv,compose(m,w)))
+            assert len(Q5)==5 and Q5[-1]
+            R=mul(dw,UW)
+            A=add(BW,mul(alpha,UW))
+            L0,L1=add(mul(alpha,R),[0]+A),scale(A,-1)
+            p3=[scale(add(add(scale(R,T[i]),scale(L0,(U+[0])[i])),
+                          scale(L1,U[i-1] if i else 0)),-1) for i in range(4)]
+            for s in gs:
+                clean_first.append(norm(probe_at(p3,s,0),Q5))
+                clean_second.append(norm(twice_probe(p3,s),Q5))
+        receipts.append((marks,)+tuple(prod_nonzero(A,k) for A,k in
+                        ((old,40),(simple,80),(live,240),(clean_first,20),(clean_second,20))))
+    print("Width15 three early distinct outsiders, nonzero-kappa regular mixed STAR: p2617")
+    print("Old-label 160, simple 320, live 960, clean-fifth first/twice 80 each:",receipts)
+
+
 def zero_kappa_star_rank_three():
     place(211,(55,82,106,130,157))
     assert pow(2,(p-1)//2,p)==p-1
@@ -4264,6 +4335,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-nonzero-kappa-regular-mixed-star" in argv[1:]:
+    three_distinct_three_early_mixed_star_regular()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-two-visible" in argv[1:]:
     three_distinct_three_early_binary_one_dirty_two_visible()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-high" in argv[1:]:

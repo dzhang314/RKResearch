@@ -3,6 +3,7 @@ module
 public import RKCert.ReviewedNative.NewtonTailConstruction
 public import RKCert.ReviewedNative.PaidLocalizationTwoBank
 public import RKCert.ReviewedNative.SDIRKRetainedDecoderBlockSchedule
+public import RKCert.ReviewedNative.SDIRKHeadGrid
 import Mathlib.Tactic.Ring
 import Lean.Elab.Tactic.Omega
 
@@ -662,37 +663,42 @@ theorem pinClock_separated (paid : IsUnit (v.factorial : R)) (two : 2≤v) (rang
     rw [pinClock,pinClock,Nat.cast_sub less.le]; ring]
   exact (u.mul u').neg
 
+/-- Only the head family varies. The late Newton knots remain literal. -/
+def separatedClocksOn (head : ℕ → R) (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
+  Sum.elim (fun i => head (labels i).val) pinClock
+
 def separatedClocks (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
-  Sum.elim (fun i => ((labels i).val : R)) pinClock
+  separatedClocksOn (fun i => i) labels
 
 noncomputable def targets (paid : IsUnit (v.factorial : R)) (p : ℕ) : Fin (p+1) → R :=
   fun k => if k.val<p then factorialReciprocal paid (k.val+1) else 0
 
+noncomputable def separatedWeightsOn (paid : IsUnit (v.factorial : R))
+    (head : ℕ → R) (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
+  SDIRKHeadGrid.weights (fun i => head i.val) labels pinClock (targets paid p)
+
 noncomputable def separatedWeights (paid : IsUnit (v.factorial : R))
     (labels : η ≃ Fin (p+1)) : η ⊕ Fin a → R :=
-  Sum.elim (cardinalRead (fun i => (i.val : R))
-    (fun k => targets paid p k - ∑ i : Fin a, pinClock i ^ k.val) ∘ labels) (fun _ => 1)
+  separatedWeightsOn paid (fun i => i) labels
 
 omit [Fintype η] in
 theorem weights_pin_eq (paid : IsUnit (v.factorial : R))
     (labels : η ≃ Fin (p+1)) (i : Fin a) : separatedWeights paid labels (.inr i)=1 := rfl
 
+/-- Both the old and centered head grids use this same paid solve. The
+pins do not enter the head determinant, even when their clocks coincide. -/
+theorem separated_momentsOn (paid : IsUnit (v.factorial : R)) (cap : p≤v)
+    (G : SDIRKHeadGrid.PaidHeadGrid R v) (labels : η ≃ Fin (p+1)) (k : Fin (p+1)) :
+    scalarMoment (separatedWeightsOn (a:=a) paid G.clock labels)
+      (separatedClocksOn G.clock labels) k.val = targets paid p k :=
+  SDIRKHeadGrid.weights_moment (fun i => G.clock i.val) labels (G.separated_of_le cap)
+    pinClock (targets paid p) k
+
 theorem separated_moments (paid : IsUnit (v.factorial : R)) (cap : p≤v)
     (labels : η ≃ Fin (p+1)) (k : Fin (p+1)) :
     scalarMoment (separatedWeights (a:=a) paid labels) (separatedClocks labels) k.val =
-      targets paid p k := by
-  let x : Fin (p+1) → R := fun i => i.val
-  let RHS : Fin (p+1) → R := fun k => targets paid p k - ∑ i : Fin a, pinClock i ^ k.val
-  let w := cardinalRead x RHS
-  have head := Fintype.sum_equiv labels
-    (fun i : η => w (labels i)*(x (labels i))^k.val)
-    (fun i => w i*(x i)^k.val) (fun _ => rfl)
-  have solve := cardinalRead_moment x RHS (grid_separated paid (Nat.succ_le_succ cap)) k
-  change (∑ i : η ⊕ Fin a, separatedWeights paid labels i * separatedClocks labels i ^ k.val) = _
-  rw [Fintype.sum_sum_type]
-  change (∑ i : η, w (labels i)*x (labels i)^k.val) + (∑ i : Fin a, (1 : R)*pinClock i^k.val) = _
-  rw [head,solve]
-  simp only [one_mul,RHS,sub_add_cancel]
+      targets paid p k :=
+  separated_momentsOn paid cap (SDIRKHeadGrid.ordinary paid) labels k
 
 theorem separated_moments_paid (paid : IsUnit (v.factorial : R)) (cap : p≤v)
     (labels : η ≃ Fin (p+1)) (j : ℕ) (h : j<p) :
@@ -708,11 +714,16 @@ theorem separated_moments_next (paid : IsUnit (v.factorial : R)) (cap : p≤v)
 variable {K : Type*} [Field K] (m : R →+* K)
 
 omit [Fintype η] in
-theorem separated_knots (labels : η ≃ Fin (p+1)) :
-    (m ∘ separatedClocks (a:=a) labels) ∘ Sum.inr = NewtonTail.reflectedSite (1 : K) := by
+theorem separated_knotsOn (head : ℕ → R) (labels : η ≃ Fin (p+1)) :
+    (m ∘ separatedClocksOn (a:=a) head labels) ∘ Sum.inr = NewtonTail.reflectedSite (1 : K) := by
   funext i
   change m (pinClock i)=_
   simp [pinClock,NewtonTail.reflectedSite,map_ofNat]
+
+omit [Fintype η] in
+theorem separated_knots (labels : η ≃ Fin (p+1)) :
+    (m ∘ separatedClocks (a:=a) labels) ∘ Sum.inr = NewtonTail.reflectedSite (1 : K) :=
+  separated_knotsOn m (fun i => i) labels
 
 end Quadrature
 
@@ -824,12 +835,13 @@ private theorem shiftedLower (C : Completion A Uhead w c p grade)
 
 /-- Relabel the actual completion in physical order and retain its literal
 next moment. The copy condition removes only the old diagonal tap. -/
-theorem Completion.toRaw (C : Completion A Uhead w c p grade)
+theorem Completion.toRawOn {label : ℕ → R} {old : HeadsOn label A grade h}
+    (C : Completion A Uhead w c p grade)
     (lo : A.IsLowerTriangular) (diag : ∀ i, A i i=1)
     (copies : ∀ (i : Fin h) (j : Fin s), Uhead (.inl i) j =
       A (old.stage i) j - (Pi.single (old.stage i) (1 : R) : Fin s → R) j)
-    (freshClock : ∀ i : Fin f, c (.inl (.inr i)) = ((h+i.val : ℕ) : R)) :
-    ∃ L : RawLift old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+    (freshClock : ∀ i : Fin f, c (.inl (.inr i)) = label (h+i.val)) :
+    ∃ L : RawLiftOn old p f a, scalarMoment L.w (clocks L.T) p=0 := by
   let e := rawLayout s h f a
   let S := assembledTableau A C.U C.B
   let T := shifted e S
@@ -893,9 +905,21 @@ theorem Completion.toRaw (C : Completion A Uhead w c p grade)
     rw [← layout_fresh i]
     exact (pure_shift e S (.inr (.inl (.inr i))) grade).mpr (C.pureAt _)
 
+/-- Relabel the actual completion in physical order and retain its literal
+next moment. The copy condition removes only the old diagonal tap. -/
+theorem Completion.toRaw (C : Completion A Uhead w c p grade)
+    (lo : A.IsLowerTriangular) (diag : ∀ i, A i i=1)
+    (copies : ∀ (i : Fin h) (j : Fin s), Uhead (.inl i) j =
+      A (old.stage i) j - (Pi.single (old.stage i) (1 : R) : Fin s → R) j)
+    (freshClock : ∀ i : Fin f, c (.inl (.inr i)) = ((h+i.val : ℕ) : R)) :
+    ∃ L : RawLift old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+  obtain ⟨L,zero⟩ := C.toRawOn (old:=old.on) lo diag copies freshClock
+  exact ⟨RawLift.ofOn L,zero⟩
+
 omit [Nontrivial R] in
 /-- The scalar defect is also literal after deletion of virtual copies. -/
-theorem folded_nextMoment (L : RawLift old p f a) :
+theorem folded_nextMomentOn {label : ℕ → R} {old : HeadsOn label A grade h}
+    (L : RawLiftOn old p f a) :
     scalarMoment L.finish.b (clocks L.finish.A) p = scalarMoment L.w (clocks L.T) p := by
   have clockMap : clocks L.T = clocks L.finish.A ∘ redirectHead old.stage :=
     mulVec_pullback L.respects 1
@@ -906,6 +930,12 @@ theorem folded_nextMoment (L : RawLift old p f a) :
   funext i
   rw [clockMap]
   rfl
+
+omit [Nontrivial R] in
+/-- The scalar defect is also literal after deletion of virtual copies. -/
+theorem folded_nextMoment (L : RawLift old p f a) :
+    scalarMoment L.finish.b (clocks L.finish.A) p = scalarMoment L.w (clocks L.T) p :=
+  folded_nextMomentOn L.on
 
 end Physical
 
@@ -948,22 +978,23 @@ set_option maxHeartbeats 1600000 in
 /-- The actual separated head and late weighted pins over the factorial
 localization. Copied and fresh labels occupy distinct physical rows even
 at a pin clock. The same exact tableau has a cleared unit next defect. -/
-theorem localized_literalLift {v p d a s h f : ℕ} (big : 2≤v)
+theorem localized_literalLiftOn {v p d a s h f : ℕ}
+    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization v) v) (big : 2≤v)
     (cap : p≤v) (depthPos : 0<d) (width : d+a≤p)
     (split : p≤2*d+2) (range : p≤d+a+1)
     (size : h+f=p+1)
     (T : ExactTableau (FactorialLocalization v) (p-2) s)
-    (old : Heads T.A (d+1) h)
+    (old : HeadsOn G.clock T.A (d+1) h)
     (D : Matrix (Fin d) (Fin s) (FactorialLocalization v))
     (decode : Decodes T.A D) :
-    ∃ L : RawLift old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+    ∃ L : RawLiftOn old p f a, scalarMoment L.w (clocks L.T) p=0 := by
   obtain ⟨q,rfl⟩ := Nat.exists_eq_succ_of_ne_zero (Nat.ne_of_gt depthPos)
   let R := FactorialLocalization v
   let m := rationalMap v
   let paid := factorialLocalization_paid v
   let labels : Fin h ⊕ Fin f ≃ Fin (p+1) := (finSumFinEquiv.trans (finCongr size))
-  let w := separatedWeights (a:=a) paid labels
-  let c : (Fin h ⊕ Fin f) ⊕ Fin a → R := separatedClocks labels
+  let w := separatedWeightsOn (a:=a) paid G.clock labels
+  let c : (Fin h ⊕ Fin f) ⊕ Fin a → R := separatedClocksOn G.clock labels
   let newClock (i : Fin f) := c (.inl (.inr i))
   let copyFeed : Matrix (Fin h) (Fin s) R := fun i j =>
     T.A (old.stage i) j - (Pi.single (old.stage i) (1 : R) : Fin s → R) j
@@ -1006,21 +1037,39 @@ theorem localized_literalLift {v p d a s h f : ℕ} (big : 2≤v)
         (1 : Matrix (Fin f) (Fin f) ℚ) (m ∘ newClock) t ht) i
       simpa only [Pi.add_apply,Matrix.one_mulVec,Pi.pow_apply,Pi.smul_apply,smul_eq_mul,Function.comp_apply,newClock] using h
   obtain ⟨C⟩ := exists_completion m (rationalMap_injective v) paid cap (by omega)
-    (by omega) (by omega) T.order D decf w c (separated_knots m labels)
-    (pinClock_separated paid big (by omega)) (fun i => by
-      change IsUnit (separatedWeights paid labels (.inr i))
-      rw [weights_pin_eq]
-      exact isUnit_one)
-    (separated_moments_paid paid cap labels) (separated_moments_next paid cap labels) headFeed early
+    (by omega) (by omega) T.order D decf w c (separated_knotsOn m G.clock labels)
+    (pinClock_separated paid big (by omega)) (fun i => by change IsUnit (1 : R); exact isUnit_one)
+    (fun j hj => by
+      simpa [w,c,targets,hj] using separated_momentsOn (a:=a) paid cap G labels ⟨j,by omega⟩)
+    (by simpa [w,c,targets] using separated_momentsOn (a:=a) paid cap G labels (Fin.last p))
+    headFeed early
   let _ : Nontrivial R := ⟨⟨0,1,fun no => zero_ne_one (by
     simpa only [map_zero,map_one] using congrArg m no)⟩⟩
-  exact C.toRaw T.lower T.diagonal (fun i j => rfl) (fun i => rfl)
+  exact C.toRawOn (old:=old) T.lower T.diagonal (fun i j => rfl) (fun i => rfl)
+
+set_option maxHeartbeats 1600000 in
+/-- The actual separated head and late weighted pins over the factorial
+localization. Copied and fresh labels occupy distinct physical rows even
+at a pin clock. The same exact tableau has a cleared unit next defect. -/
+theorem localized_literalLift {v p d a s h f : ℕ} (big : 2≤v)
+    (cap : p≤v) (depthPos : 0<d) (width : d+a≤p)
+    (split : p≤2*d+2) (range : p≤d+a+1)
+    (size : h+f=p+1)
+    (T : ExactTableau (FactorialLocalization v) (p-2) s)
+    (old : Heads T.A (d+1) h)
+    (D : Matrix (Fin d) (Fin s) (FactorialLocalization v))
+    (decode : Decodes T.A D) :
+    ∃ L : RawLift old p f a, scalarMoment L.w (clocks L.T) p=0 := by
+  obtain ⟨L,zero⟩ := localized_literalLiftOn (SDIRKHeadGrid.ordinary (factorialLocalization_paid v))
+    big cap depthPos width split range size T old.on D decode
+  exact ⟨RawLift.ofOn L,zero⟩
 
 /-- The retained block client now has its actual weighted provider over
 the factorial localization. Probe-bank preparation remains separate. -/
-theorem localized_liftProvider {v m eps B : ℕ} (large : 5≤m)
+theorem localized_liftProviderOn {v m eps B : ℕ}
+    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization v) v) (large : 5≤m)
     (width : B≤m-1) (cap : 2*(m+B-1)+eps≤v) :
-    LiftProvider (FactorialLocalization v) m eps B := by
+    LiftProviderOn (FactorialLocalization v) G.clock m eps B := by
   intro j hj s T old D dec
   let p := 2*(m+j)+eps
   let d := depth m eps B
@@ -1035,11 +1084,22 @@ theorem localized_liftProvider {v m eps B : ℕ} (large : 5≤m)
   change (p-1)/2≤d at minQ
   change d≤p-2 at maxQ
   change p-d-1=a at pinSize
-  obtain ⟨L,_⟩ := localized_literalLift (by dsimp [p] at pcap; omega : 2≤v) pcap dpos
+  obtain ⟨L,_⟩ := localized_literalLiftOn G (by dsimp [p] at pcap; omega : 2≤v) pcap dpos
     (show d+a≤p by omega) (show p≤2*d+2 by omega) (show p≤d+a+1 by omega)
     size T old D dec
   rw [outOrd]
   exact ⟨L⟩
+
+
+/-- The retained block client now has its actual weighted provider over
+the factorial localization. Probe-bank preparation remains separate. -/
+theorem localized_liftProvider {v m eps B : ℕ} (large : 5≤m)
+    (width : B≤m-1) (cap : 2*(m+B-1)+eps≤v) :
+    LiftProvider (FactorialLocalization v) m eps B := by
+  intro j hj s T H D dec
+  obtain ⟨L⟩ := localized_liftProviderOn (SDIRKHeadGrid.ordinary (factorialLocalization_paid v))
+    large width cap j hj T H.on D dec
+  exact ⟨RawLift.ofOn L⟩
 
 
 /-- Base change preserves the literal next-moment mark, rather than
@@ -1061,24 +1121,45 @@ def exactMapWithMoment {R S : Type*} [CommRing R] [CommRing S] [Nontrivial S]
 /-- An all-fresh final lift over the localization and one base change.
 The seed and paid Hilbert decoder are separate inputs, so this fits
 the terminal of any paid ordinary schedule, not just the block train. -/
+theorem localized_terminalOn {R : Type*} [CommRing R] [Nontrivial R] {v p s : ℕ}
+    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization v) v) (paid : IsUnit (v.factorial : R)) (large : 3≤p) (cap : p≤v)
+    (T : ExactTableau (FactorialLocalization v) (p-2) s)
+    (D : Matrix (Fin ((p-1)/2)) (Fin s) (FactorialLocalization v)) (decode : Decodes T.A D) :
+    ∃ T' : ExactTableau R p (s+(p+1+(p-(p-1)/2-1))),
+      ∃ head : Fin (p+1) ↪ Fin (s+(p+1+(p-(p-1)/2-1))),
+        ∀ i, clocks T'.A (head i)=factorialLocalization_toPaid paid (G.clock i.val) := by
+  let d := (p-1)/2
+  let a := p-d-1
+  have dp : d < p := by dsimp [d]; omega
+  have rr : p ≤ d+a+1 := by dsimp [a]; omega
+  obtain ⟨L,zero⟩ := localized_literalLiftOn G (by omega : 2≤v) cap
+    (by dsimp [d]; omega)
+    (show d+a≤p by dsimp [a]; omega)
+    (show p≤2*d+2 by dsimp [d]; omega)
+    rr
+    (show 0+(p+1)=p+1 by omega) T (HeadsOn.empty G.clock T.A) D decode
+  have actual : scalarMoment L.finish.b (clocks L.finish.A) p=0 :=
+    (folded_nextMomentOn L).trans zero
+  let map := factorialLocalization_toPaid paid
+  let M := exactMapWithMoment map L.finish actual
+  have H := L.heads
+  rw [Nat.zero_add] at H
+  refine ⟨M,H.stage,?_⟩
+  intro i
+  change clocks (L.finish.A.map map) (H.stage i)=_
+  rw [← clocks_map_field,Function.comp_apply,H.clock]
+
+/-- An all-fresh final lift over the localization and one base change.
+The seed and paid Hilbert decoder are separate inputs, so this fits
+the terminal of any paid ordinary schedule, not just the block train. -/
 theorem localized_terminal {R : Type*} [CommRing R] [Nontrivial R] {v p s : ℕ}
     (paid : IsUnit (v.factorial : R)) (large : 3≤p) (cap : p≤v)
     (T : ExactTableau (FactorialLocalization v) (p-2) s)
     (D : Matrix (Fin ((p-1)/2)) (Fin s) (FactorialLocalization v)) (decode : Decodes T.A D) :
     Nonempty (ExactTableau R p (s+(p+1+(p-(p-1)/2-1)))) := by
-  let d := (p-1)/2
-  let a := p-d-1
-  have dp : d < p := by dsimp [d]; omega
-  have rr : p ≤ d+a+1 := by dsimp [a]; omega
-  obtain ⟨L,zero⟩ := localized_literalLift (by omega : 2≤v) cap
-    (by dsimp [d]; omega)
-    (show d+a≤p by dsimp [a]; omega)
-    (show p≤2*d+2 by dsimp [d]; omega)
-    rr
-    (show 0+(p+1)=p+1 by omega) T (Heads.empty T.A) D decode
-  have actual : scalarMoment L.finish.b (clocks L.finish.A) p=0 :=
-    (folded_nextMoment L).trans zero
-  exact ⟨exactMapWithMoment (factorialLocalization_toPaid paid) L.finish actual⟩
+  obtain ⟨T',_⟩ := localized_terminalOn (SDIRKHeadGrid.ordinary (factorialLocalization_paid v))
+    paid large cap T D decode
+  exact ⟨T'⟩
 
 end Localization
 

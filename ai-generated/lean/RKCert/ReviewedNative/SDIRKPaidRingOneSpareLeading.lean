@@ -13,7 +13,7 @@ import Lean.Elab.Tactic.Omega
 
 namespace RKResearch.Certified.SDIRKRetainedDecoder
 
-open SDIRKInterpolationLayer PaidRingMomentDecoder PaidLocalizedNewtonTail NatSqrtCharge
+open SDIRKInterpolationLayer PaidRingMomentDecoder PaidLocalizedNewtonTail NatSqrtCharge TwoDonorDense
 open scoped Matrix
 
 /-- Finite width allowance: the paid staircase at eight or nine,
@@ -29,9 +29,12 @@ variable {R : Type*} [CommRing R] [Nontrivial R]
 
 /-- Realize the refined finite sum on the actual one-spare schedule,
 with no abstract weighted, rank, or clock assumptions. -/
-theorem exists_paidExactDiagonalOneOneSpareSum {N eps : ℕ}
+theorem exists_paidExactDiagonalOneOneSpareSumOn {N eps : ℕ}
+    (G : SDIRKHeadGrid.PaidHeadGrid (FactorialLocalization (2*N+eps)) (2*N+eps))
     (parity : eps≤1) (large : 5≤N) (paid : IsUnit ((2*N+eps).factorial : R)) :
-    ∃ s : ℕ, Nonempty (ExactTableau R (2*N+eps) s) ∧ s≤oneSpareRefinedWidth N eps := by
+    ∃ s : ℕ, s≤oneSpareRefinedWidth N eps ∧
+      ∃ T : ExactTableau R (2*N+eps) s, ∃ head : Fin (2*N+eps+1) ↪ Fin s,
+        ∀ i, clocks T.A (head i)=factorialLocalization_toPaid paid (G.clock i.val) := by
   let p := 2*N+eps
   let L := FactorialLocalization p
   let _ : Nontrivial L := (factorialLocalization_toPaid paid).domain_nontrivial
@@ -42,14 +45,14 @@ theorem exists_paidExactDiagonalOneOneSpareSum {N eps : ℕ}
   obtain ⟨A,b,lo,di,order,exactOrder⟩ := exists_exactOrder (p:=8+eps) (by omega) bootPaid 1
   let T : ExactTableau L (8+eps) boot := ⟨A,b,fun _ _ h => lo _ _ h,di,order,exactOrder⟩
   have providers : ∀ m B, 5≤m → 0<B → B≤Nat.sqrt (4*m) → m+B≤(N-1)+1 →
-      BlockPreparation L m eps B ∧ LiftProvider L m eps B := by
+      BlockPreparation L m eps B ∧ LiftProviderOn L G.clock m eps B := by
     intro m B lower _ cap within
     have thin : Nat.sqrt (4*m)<m := Nat.sqrt_lt.mpr (by nlinarith)
     have oldPaid : IsUnit ((oldOrder m eps 0).factorial : L) :=
       factorial_paid_of_le (by dsimp [p,oldOrder]; omega) paidL
     exact ⟨paid_oneSpare_blockPreparation (by omega) parity (by omega) oldPaid,
-      localized_liftProvider lower (by omega) (by dsimp [p]; omega)⟩
-  obtain ⟨s, ⟨old⟩, count⟩ := executeFromEightOrNine parity (by omega : 4≤N-1) providers T
+      localized_liftProviderOn G lower (by omega) (by omega)⟩
+  obtain ⟨s, ⟨old⟩, count⟩ := executeFromEightOrNineOn parity (by omega : 4≤N-1) providers T
   have orderEq : 2*(N-1)+eps=p-2 := by dsimp [p]; omega
   rw [orderEq] at old
   let d := (p-1)/2
@@ -63,11 +66,35 @@ theorem exists_paidExactDiagonalOneOneSpareSum {N eps : ℕ}
     exact exists_paid_hilbert_ringDecoder paidOld cap old.order
   obtain ⟨D,decode⟩ := decoder
   let f := p+1+(p-d-1)
-  have finish : Nonempty (ExactTableau R p (s+f)) :=
-    localized_terminal paid (by dsimp [p]; omega) le_rfl old D decode
-  refine ⟨s+f, finish, ?_⟩
+  obtain ⟨finish,head,clock⟩ :=
+    localized_terminalOn G paid (by omega) le_rfl old D decode
+  refine ⟨s+f, ?_, finish,head,clock⟩
   rw [show N-1-4=N-5 by omega] at count
   exact Nat.add_le_add_right count f
+
+/-- Realize the refined finite sum on the actual one-spare schedule,
+with no abstract weighted, rank, or clock assumptions. -/
+theorem exists_paidExactDiagonalOneOneSpareSum {N eps : ℕ}
+    (parity : eps≤1) (large : 5≤N) (paid : IsUnit ((2*N+eps).factorial : R)) :
+    ∃ s : ℕ, Nonempty (ExactTableau R (2*N+eps) s) ∧ s≤oneSpareRefinedWidth N eps := by
+  obtain ⟨s,budget,T,_⟩ := exists_paidExactDiagonalOneOneSpareSumOn
+    (SDIRKHeadGrid.ordinary (factorialLocalization_paid (2*N+eps))) parity large paid
+  exact ⟨s,⟨T⟩,budget⟩
+
+/-- The same exact one-spare upper with actual centered output head rows.
+All weighted block lifts use the centered family in birth order; the
+final head explicitly has these clocks after arbitrary paid base change.
+This certifies order, lifting, and width, not an analytic norm estimate. -/
+theorem exists_paidExactDiagonalOneOneSpareCentered {N eps : ℕ}
+    (parity : eps≤1) (large : 5≤N) (paid : IsUnit ((2*N+eps).factorial : R)) :
+    ∃ s : ℕ, s≤oneSpareRefinedWidth N eps ∧
+      ∃ T : ExactTableau R (2*N+eps) s, ∃ head : Fin (2*N+eps+1) ↪ Fin s,
+        ∀ i, clocks T.A (head i)=SDIRKHeadGrid.centeredClock i.val := by
+  let p := 2*N+eps
+  let G := SDIRKHeadGrid.centered (factorialLocalization_paid p) (by dsimp [p]; omega)
+  obtain ⟨s,budget,T,head,clock⟩ := exists_paidExactDiagonalOneOneSpareSumOn G parity large paid
+  refine ⟨s,budget,T,head,fun i => (clock i).trans ?_⟩
+  exact SDIRKHeadGrid.centeredClock_map (factorialLocalization_toPaid paid) i.val
 
 /-- Bound the exact finite sum using only an integer square-root
 estimate. The coefficient in this inequality is an upper estimate,

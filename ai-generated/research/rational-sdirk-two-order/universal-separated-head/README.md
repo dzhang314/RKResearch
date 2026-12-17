@@ -388,3 +388,44 @@ centered tableau's output-weight storage increment was about
 about \(-3.55\cdot10^6\), even with exact arithmetic on the stored
 coefficients. These are fixed scalar test steps, not a stability
 region calculation or a claim about nonlinear ODE solves.
+
+### Exact degree for the deterministic retained-block replay
+
+**Written addendum.** In `replay.py`'s diagonal-one `--block-reuse` family, with either its original or centered head and any valid `--block-cap`, let \(p=2N+\epsilon\), \(M=\min(N,4)\). If the main blocks start at \(m\) and have length \(B\), then
+\[
+   \deg_v R=\epsilon+\frac{M(M+3)}2+\sum_{\rm blocks}(Bm+1),
+   \qquad v=z/(1-z).
+\]
+This is also the pole order at \(z=1\) over \(\mathbb Q\). Source: replay SHA `d91fa7a7d25604f7fa5037467449ea643993654801c566729d74152b3535ec0a` at `d10b51a`, unchanged at `0ed3aa1`. The formula uses the replay's actual first repair choices and parity seeds. It is not asserted for another bank chooser, the native train with a separate terminal lift, or reductions of the coefficients to residue fields.
+
+**Follow the last pin.** Write \(y=(I-v(A-I))^{-1}\mathbf1\), \(\mu(f)=b^{\mathsf T}f(C)y\), and \(r=\deg_v\mu(1)\). After each lift the unique stage of maximal \(v\)-degree is its last actual pin, of clock zero and weight one, so its degree equals \(r\). This will follow from the sharp bound below. If the incoming maximum has this property and its leading weighted coefficient is \(w\ne0\), then the leading moment coefficient is \(w f(0)\). The length-\(d_0\) Hilbert action on \(y\) thus has highest coefficient \(w K_{d_0}(X)\), with \(K_q=\sum_{i=0}^{q-1}(2i+1)(-1)^i L_i\) and \(L_i(1)=1\) the shifted Legendre polynomials. Its endpoint evaluations are \(K_q(0)=q^2,\ K_q(1)=(-1)^{q-1}q\).
+
+Let \(a=t-q-1\ge1\) be the pin count, \(F(X;v)\) the action of the decoder used in both the head and weighted lift, and \(d_F=\deg_v F\). With the preceding head-moment notation,
+\[
+ \mu_+(1)=
+ \sum_{j<a}\frac{(-v)^j}{j!}[\mathcal I_t(P_j)+v\mu_0(h(P_j))]
+  +\frac{(-v)^a}{a!}[\mathcal I_t(P_a)+vI(P_a(J-\mathrm{id})F)] .
+\]
+The boundary integral is ordinary (\(X\)-degree \(\le t-1\)). Head stages have degree \(\le d_F+1\), and each pin's old-feed action before multiplication by \(v\) has degree \(\le\max(r,d_F)\), directly from its pin-only solve against the paid old moments and head-feed actions. Thus pin \(k\) in chronological order has degree at most \(\max(r+1,d_F+2)+k-1\). When the formula for \(\mu_+(1)\) attains this bound at \(k=a\), the maximum is unique: every older stage, head, and earlier pin has lower degree. A virtual head and its representative have identical scaled response, and folding transfers only head weight, never a pin.
+
+**Bootstrap in both parities.** The even seed has degrees \(0,1\), with maximum at the zero clock. The odd order-one seed has a single degree-zero stage at clock one; its first lift uses \(q=1\), so only the constant Hilbert moment matters. For a bootstrap lift \(a=n<5,\ q=n-1+\epsilon\), there are no probes and \(d_F=r\). The seven boundary integrals \(I(P_a(J-\mathrm{id})K_q)\) are:
+\[
+\begin{array}{c|rr}
+a&\text{even}&\text{odd}\\\hline
+1&-&-1/6\\2&-5/12&26/15\\3&257/30&851/140\\4&16871/420&13208/315
+\end{array}
+\]
+These follow by integrating \(P_a=\prod_{i=0}^{a-1}(X+2i)\) against the primitive-minus-identity images of \(K_1=1,\ K_2=4-6X,\ K_3=9-36X+30X^2,\ K_4=16-120X+240X^2-140X^3\). The last boundary term therefore raises \(r\) by \(a+1\). Including the two seeds and the final extra power of \(v\) in \(R=1+v\mu(1)\) gives the bootstrap degree \(\epsilon+M(M+3)/2\).
+
+**First repair in a main block.** Here \(d_0=m-1+\epsilon,\ P=2m+\epsilon-2\); the first upgrade has \(m-1\) moment rows. The actual grid scan chooses \(0,0\) in the even case and \(0,1,0\) in the odd case (the last zero is the spare). Adding evaluation at zero pays the first \(m\) columns, with residual shifted Hilbert matrix \(1/(i+j+2)\), \(0\le i,j\le m-2\). For the odd extra column the next independent evaluation is at one: in the basis \(1,X,X(X-1)X^j\), the square minor reduces to the moment block for weight \(-X(1-X)\). The monic norm product has only paid factors: the shifted Jacobi polynomial of degree \(j\) has leading \(\binom{2j+2}{j}\) and squared norm \((j+1)/[(2j+3)(j+2)]\), by Rodrigues and \(j\) integrations by parts. Here \(2j+3\le P\). Hence the square is already full in every residue field and the spare scan can repeat zero.
+
+At \(v\)-degree \(r+1\) the first repair's old moment data vanish, and the evaluations are those of \(w(J-\mathrm{id})K_{d_0}\). Its top action \(Z_1\) is a nonzero multiple of \(L_{m-1}\) in the even case (endpoint value \(-w d_0^2\) at zero). In the odd case it is \(\alpha L_{m-1}+\beta L_m\), where \(\sigma=(-1)^{m-1}\) and
+\[
+ \alpha=w(1-\sigma m-\sigma m^2)/2,\qquad
+ \beta=w(1-\sigma m+\sigma m^2)/2.
+\]
+This exactly matches the zero moments and the endpoint values \(-wm^2,\ w(1-\sigma m)\), even with the duplicate spare. Each next upgrade removes one moment condition. Every square solve in the adjugate combination includes all its moment rows, so its action matches them on any data. Above degree \(r\) those moments are zero. The new top data are therefore those of \(Z_k=(J-\mathrm{id})Z_{k-1}\): it matches the literal evaluations and the zero moments, since transpose by \(J^\ast-\mathrm{id}\) costs at most one older moment. It is nonzero by its \(X\) leader. Thus the entry uses \(d_F=r+B\) with top polynomial \(Z_B\), and the expanded prefix has no stage above degree \(r+B\).
+
+**Entry and held steps.** At entry \(a=m-B\). Its leading boundary factor is \(I(WZ_1)\), \(W=(J^\ast-\mathrm{id})^B P_a\). The two top coefficients of \(W\), at \(m,m-1\), are \(\lambda=(-1)^B a!/m!\) and \(\lambda m(m-1)\), since \(P_a\)'s next coefficient is \(a(a-1)\). The subleader of \(L_m\) is \(-m/2\) times its leader, so \(W\)'s \(L_{m-1}\)-coefficient is \((2m-1)^2\) times its nonzero \(L_m\)-coefficient. Nonvanishing follows in even parity; in odd parity the remaining test is
+\((4m^2-1)\alpha+\beta=wm^2[2-\sigma(2m^2+2m-1)]\ne0\).
+Thus entry adds \(B+a+1=m+1\) to \(r\) and uniquely reaches the final pin bound. Inside that block \(F\) is still frozen and the new pin count is \(a=m-B+2j\ge3\) at offset \(j\ge1\). Now \(r\ge d_F+2\), so the boundary term is lower. The \(P_{a-1}\) term uniquely gives degree \(r+a\) because its top old moment is \(w h(P_{a-1})(0)=w I(P_{a-1})\ne0\). Its strong adjoint vanishes at zero, and \(P_{a-1}\) is positive on \((0,1]\). This again reaches only the last pin. Summing the \(B-1\) internal increments gives \((B-1)m\), proving the block contribution \(Bm+1\).

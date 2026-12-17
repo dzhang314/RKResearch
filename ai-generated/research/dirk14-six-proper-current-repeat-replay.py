@@ -3018,6 +3018,7 @@ if '--physical-ten-second-proper-fifteen' in __import__('sys').argv[1:]:
 
 if {'--physical-ten-both-six-closure',
     '--physical-eleven-reverse-five-fifteen',
+    '--six-proper-reverse-five-ingress',
     '--physical-eleven-four-varied-unequal',
     '--physical-eleven-four-varied-uniform',
     '--physical-twelve-unique-global-active',
@@ -3182,6 +3183,8 @@ if {'--physical-ten-both-six-closure',
         five_counts=[0]*3; five_norms=[1]*3; five_units=[1]*6
         run_four='--physical-eleven-four-varied-unequal' in __import__('sys').argv[1:]
         four_counts=[0]*3; four_norms=[1]*3
+        run_ingress='--six-proper-reverse-five-ingress' in __import__('sys').argv[1:]
+        cut_counts=[0,0]; cut_products=[1,1]; cut_guards=[1,1]
         run_uniform='--physical-eleven-four-varied-uniform' in __import__('sys').argv[1:]
         uniform_count=[0]; uniform_units=[1]*3
         run_twelve='--physical-twelve-unique-global-active' in __import__('sys').argv[1:]
@@ -3394,6 +3397,49 @@ if {'--physical-ten-both-six-closure',
                     five_twelve_units[0][case]=five_twelve_units[0][case]*det0%p
                     five_twelve_units[1][case]=five_twelve_units[1][case]*det1%p
 
+            if run_ingress:
+                omitted=1-a
+                Drev={i:card([0,*X],i) for i in X}
+                WQ={(z,i):J(Drev[i],z) for z in (*X,omitted) for i in X}
+                dp={i:inv(prod(i-j for j in X if j!=i)) for i in X}
+                def bscale(c,v):return [sc(c,b) for b in v]
+                def badd(v,w):return bsub(v,bscale(-1,w))
+                hh={i:([[],[1]] if i==y else [h[i],[]]) for i in X}
+                bank=[]
+                for j in range(3):
+                    def fit(co):
+                        return [sumq(sc(pow(i,j,p)*co[i],hh[i][k]) for i in X)
+                                for k in range(2)]
+                    J0={z:fit({i:WQ[z,i] for i in X}) for z in (*X,omitted)}
+                    L=[[],[],[]]
+                    for i in X:
+                        T=J0[i] if i==y else [[]]+[times(v,ih[i]) for v in J0[i]]
+                        L=badd(L,bscale(dp[i],T))
+                    bank.append((L,J0,fit({i:ev(Drev[i],omitted) for i in X})))
+
+                P6,roots,ds=remove_monomial_profiles(P,X,h)
+                cut_guards[:]=record(cut_guards,[prod(ev(v2,t) for t in roots)%p,ds])
+                for t in X:
+                    A=[bsub(bank[j+1][1][t],bscale(t,bank[j][1][t])) for j in (0,1)]
+                    B=[bsub(bank[j+1][0],bscale(t,bank[j][0])) for j in (0,1)]
+                    G=bsub(bprod(A[0],B[1]),bprod(A[1],B[0]))
+                    assert not any(G[4:])
+                    d=norm(P6,qr(resq(sy,G[:4]),P6)[1])
+                    assert d,(X,t)
+                    cut_counts[0]+=1
+                    cut_products[0]=cut_products[0]*d%p
+
+                rows=[[b[0] for b in bank],[b[1][omitted] for b in bank],[b[2] for b in bank]]
+                G=[[]]
+                for I0 in permutations(range(3)):
+                    sig=(-1)**sum(I0[i]>I0[j] for i in range(3) for j in range(i+1,3))
+                    G=badd(G,bscale(sig,bprod(bprod(rows[0][I0[0]],rows[1][I0[1]]),rows[2][I0[2]])))
+                assert not any(G[5:])
+                d=norm(P6,qr(resq(sy,G[:5]),P6)[1])
+                assert d,X
+                cut_counts[1]+=1
+                cut_products[1]=cut_products[1]*d%p
+
             if run_uniform:
                 h5=sumq(sc(ev(card(X[:4],i),y),h[i]) for i in X[:4])
                 assert not add(qcols[1][0],sc(y,h5))
@@ -3490,9 +3536,9 @@ if {'--physical-ten-both-six-closure',
             ih={z:mi(h[z],P) for z in X[:4]}
 
             JL={(i,j):J(card([0,*X],j),i) for i in X for j in X}
-            if run_five or run_four or run_uniform or run_twelve_five or run_crossed:
+            if run_ingress or run_five or run_four or run_uniform or run_twelve_five or run_crossed:
                 five_units=record(five_units,[norm(P,z) for z in (v2,vr1,lv,h[s],h[w],h[x])])
-            if run_five or run_uniform or run_twelve_five:
+            if run_ingress or run_five or run_uniform or run_twelve_five:
                 reverse_five(X,a,P,h,ih,times,evalq,JL)
             if run_four:
                 reverse_four_varied(X,a,P,h,times,JL)
@@ -3610,6 +3656,13 @@ if {'--physical-ten-both-six-closure',
             assert five_twelve_lead==50106
             print("physical twelve reverse-five inherited:",p,720,scalar_guards,five_units)
             print("physical twelve reverse-five diagonals:",p,five_twelve_counts,five_twelve_units,[five_twelve_lead])
+
+        if run_ingress:
+            assert scalar_guards==[79110,79110,38942,79110,79110]
+            assert five_units==[4609,20377,33433,1,1,99990] and cut_guards==[13439,37925]
+            assert cut_counts==[3600,720] and cut_products==[28671,41868]
+            print('reverse-five ingress shared exact guards:',p,720,scalar_guards,five_units,cut_guards)
+            print('reverse-five first raw and no raw comparison:',p,cut_counts,cut_products)
 
         if run_five:
             assert five_units==[4609,20377,33433,1,1,99990]

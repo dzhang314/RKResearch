@@ -1784,24 +1784,27 @@ def three_distinct_three_early_zero_kappa_binary_many_dirty():
     print("25 STAR Gaussian fifth, 25 AP Gaussian fifth, 5 AP dirty fifth ideals:",receipt)
 
 
-def three_distinct_three_early_binary_two_dirty_carriers():
-    place(211,(55,82,106,130,157))
+def _three_early_binary_visible_carrier_tests(wider):
+    if wider:
+        place(1579,(403,772,790,808,1177))
+    else:
+        place(211,(55,82,106,130,157))
     K=sqrt2_exact_coefficients()
     s,a,d,m,n,iv,*_=K
-    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,_,ideal,interp,_=binary_distinct_polynomials(K)
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,interp,_=binary_distinct_polynomials(K)
     one=s(1)
-    X1=[s(-1),one]
     receipts=[]
     for is_ap in (True,False):
         if is_ap:
             y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
             C0=ap(pm(B,m0),neg(ps(m2,bh)))
-            F=strip(ap(ps(U,pe(B,one)),pm([one,one],C0)),(y,z))
-            j5=ap([s(-half)],ps([one,one],sc(pe(m0,one),-1)))
-            F1=strip(ap(ps(U,times(bh,pe(m2,one))),neg(pm(C0,j5))),(y,z))
-            H2=interp((y,z,one),(hy,hz,[]))
-            MH,MT=strict(H2),strict(T)
-            MX,MQ=strict([[]]+Q),strict(Q)
+            if not wider:
+                F=strip(ap(ps(U,pe(B,one)),pm([one,one],C0)),(y,z))
+                j5=ap([s(-half)],ps([one,one],sc(pe(m0,one),-1)))
+                F1=strip(ap(ps(U,times(bh,pe(m2,one))),neg(pm(C0,j5))),(y,z))
+                H2=interp((y,z,one),(hy,hz,[]))
+                MH,MT=strict(H2),strict(T)
+                MX,MQ=strict([[]]+Q),strict(Q)
         else:
             y,z,hy,hz=(2,1),(2,q(-1)),(half,half),(half,q(-half))
             Q=[s(2),s(-4),one]; U=ps(Q,s(-half)); m0=strict(U); bh=s(4*inv(3))
@@ -1809,50 +1812,74 @@ def three_distinct_three_early_binary_two_dirty_carriers():
         for ga in nodes:
             Pg=[box(s(c*ga**i)) for i,c in enumerate(P)]
             Py,Pz=times(pe(Pg,y),iv(hy)),times(pe(Pg,z),iv(hz))
+            gs=[q(x*inv(ga)) for x in nodes]
             a0,a1,a2,a3=[],[],[],[]
-            for w in [q(x*inv(ga)) for x in nodes]:
+            for w in gs:
                 b=s(w)
-                if is_ap:
-                    a0.append(ideal(F,3,[pe(MX,b),sc(pe(MQ,b),-1)]))
-                    if w!=1:
-                        a1.append(ideal(F1,3,ap(ps(T,times(bh,pe(MH,b))),
-                                                ps(ap(m0,neg(ps(H2,bh))),pe(MT,b)))))
-                elif w==1:
-                    continue
+                if not wider:
+                    if is_ap:
+                        a0.append(ideal(F,3,[pe(MX,b),sc(pe(MQ,b),-1)]))
+                        if w!=1:
+                            a1.append(ideal(F1,3,ap(ps(T,times(bh,pe(MH,b))),
+                                                    ps(ap(m0,neg(ps(H2,bh))),pe(MT,b)))))
+                    elif w==1:
+                        continue
                 D=interp((y,z,b),(Py,Pz,[]))
                 h_s=times(pe(m0,b),iv(bh))
                 j_s=sc(pe(U,b),-1 if is_ap else -half)
-                k=times(sc(j_s,w-1),iv(raw(times(h_s,pe(Q,b)))))
                 hull=ap(ps(Pg,bh),neg(pm(m0,D)))
                 H=strip(hull,(y,z,b))
-                if is_ap:
-                    bs=[s(-w-2),one]
-                    Cv=times(pe(C0,b),iv(raw(times(bh,pe(U,b)))))
-                    a5=ap(pm(pm(X1,D),m2),neg(pm(Pg,ap(pm(X1,B),ps(Q,times(Cv,k))))))
-                    b5=ap(pm(pm(X1,D),ap(U,neg(pm(bs,m0)))),
-                          pm(Pg,ap(ps(Q,k),ps(pm(X1,bs),bh))))
-                    a2.append(ideal(strip(a5,(y,z,b,one)),3,strip(b5,(y,z,b,one))))
-                    bs0=[s(w-2),s(-1)]
-                    A4=ap(ps(U,pe(B,b)),neg(pm(bs0,C0)))
-                    B4=ap(ps(U,plus(times(bh,pe(m2,b)),sc(times(pe(B,b),pe(m0,b)),-1))),
-                          ps(C0,pe(U,b)))
-                    C4=ap(ps(pm(bs0,m0),s(1-w)),ps(X1,times(U[2],pe(Q,b))))
-                    D4=ap(ps(m0,sc(pe(U,b),w-1)),neg(ps(X1,times(U[2],times(pe(Q,b),pe(m0,b))))))
-                    a3.append(ideal(H,2,strip(ap(pm(A4,D4),neg(pm(B4,C4))),(y,z,b))))
-                else:
-                    zero_tap=strip(ap(ps(X1,pe(m0,b)),ps(m0,s(1-w))),(b,))
-                    a0.append(ideal(H,2,zero_tap))
-                    a1.append(nm(pe(hull,s((2*w+1)*inv(3)))))
-                    v=s((3*w-1)*half)
-                    Dv,mv,Uv,Qv=pe(D,v),pe(m0,v),pe(U,v),pe(Q,v)
-                    Jn=plus(sc(times(bh,times(plus(v,s(-1)),plus(v,s(-w-2)))),-1),
-                            sc(times(k,Qv),-2))
-                    J0=plus(times(bh,times(plus(v,s(-1)),Uv)),sc(times(k,times(Qv,mv)),2))
-                    n0=plus(times(bh,pe(Pg,v)),sc(times(Dv,mv),-1))
-                    a2.append(nm(plus(times(Jn,n0),sc(times(Dv,J0),-1))))
-            tests=((a0,5),(a1,4),(a2,5),(a3,5)) if is_ap else ((a0,4),(a1,4),(a2,4))
+                for rho in gs if wider else (1,):
+                    r=s(rho)
+                    Xr=[sc(r,-1),one]
+                    k=times(sc(j_s,w-rho),iv(raw(times(h_s,pe(Q,b)))))
+                    if is_ap:
+                        bs=[s(-w-2),one]
+                        Cv=times(pe(C0,b),iv(raw(times(bh,pe(U,b)))))
+                        a5=ap(pm(pm(Xr,D),m2),neg(pm(Pg,ap(pm(Xr,B),ps(Q,times(Cv,k))))))
+                        b5=ap(pm(pm(Xr,D),ap(U,neg(pm(bs,m0)))),
+                              pm(Pg,ap(ps(Q,k),ps(pm(Xr,bs),bh))))
+                        a2.append(ideal(strip(a5,(y,z,b,r)),3,strip(b5,(y,z,b,r))))
+                        if wider and rho==w:
+                            # Then j vanishes on the exterior axes, impossible at a true fourth.
+                            continue
+                        bs0=[s(w-2),s(-1)]
+                        A4=ap(ps(U,pe(B,b)),neg(pm(bs0,C0)))
+                        B4=ap(ps(U,plus(times(bh,pe(m2,b)),sc(times(pe(B,b),pe(m0,b)),-1))),
+                              ps(C0,pe(U,b)))
+                        C4=ap(ps(pm(bs0,m0),s(rho-w)),ps(Xr,times(U[2],pe(Q,b))))
+                        D4=ap(ps(m0,sc(pe(U,b),w-rho)),neg(ps(Xr,times(U[2],times(pe(Q,b),pe(m0,b))))))
+                        a3.append(ideal(H,2,strip(ap(pm(A4,D4),neg(pm(B4,C4))),(y,z,b))))
+                        if wider:
+                            J=ap([sc(pe(U,r),-1)],ps([s(rho-2),s(-1)],pe(m0,r)))
+                            fifth=strip(ap(pm(C0,J),neg(ps(U,times(bh,pe(m2,r))))),(y,z))
+                            a0.append(ideal(H,2,fifth))
+                    else:
+                        zero_tap=strip(ap(ps(Xr,pe(m0,b)),ps(m0,s(rho-w))),(b,))
+                        a0.append(ideal(H,2,zero_tap))
+                        if not wider or rho!=w and w!=1:
+                            a1.append(nm(pe(hull,s((2*w+1)*inv(3)))))
+                        if w!=1:
+                            v=s((3*w-1)*half)
+                            Dv,mv,Uv,Qv=pe(D,v),pe(m0,v),pe(U,v),pe(Q,v)
+                            Jn=plus(sc(times(bh,times(plus(v,sc(r,-1)),plus(v,s(-w-2)))),-1),
+                                    sc(times(k,Qv),-2))
+                            J0=plus(times(bh,times(plus(v,sc(r,-1)),Uv)),sc(times(k,times(Qv,mv)),2))
+                            n0=plus(times(bh,pe(Pg,v)),sc(times(Dv,mv),-1))
+                            a2.append(nm(plus(times(Jn,n0),sc(times(Dv,J0),-1))))
+                        if wider and rho!=w and rho!=1:
+                            a3.append(nm(pe(hull,s((2*rho+1)*inv(3)))))
+            if wider:
+                tests=((a2,25),(a3,20),(a0,20)) if is_ap else ((a0,25),(a2,20),(a1,16),(a3,16))
+            else:
+                tests=((a0,5),(a1,4),(a2,5),(a3,5)) if is_ap else ((a0,4),(a1,4),(a2,4))
             rows.append(tuple(prod_nonzero(r,nr) for r,nr in tests))
         receipts.append(rows)
+    return receipts
+
+
+def three_distinct_three_early_binary_two_dirty_carriers():
+    receipts=_three_early_binary_visible_carrier_tests(False)
     print("Binary two dirty and three distinct early: carrier cases at p211")
     print("AP unequal-h / invisible zero-Kj / visible fifth / visible fourth; STAR visible three phases:",receipts)
 
@@ -1979,6 +2006,99 @@ def three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=False):
     else:
         print("Binary equal-h two dirty and no h-visible Gauss, nonzero Kj: p1579")
         print("AP / STAR actual head, dirty-sixth, clean-sixth, fresh seventh:",receipts)
+
+
+def _three_early_binary_common_visible_line_tests():
+    place(1579,(403,772,790,808,1177))
+    K=sqrt2_exact_coefficients()
+    s,a,d,m,n,iv,*_=K
+    raw,box,plus,times,sc,nm,ap,ps,neg,pm,pe,strict,strip,trim,ideal,_,_=binary_distinct_polynomials(K)
+    one=s(1)
+    receipts=[]
+    for is_ap in (True,False):
+        if is_ap:
+            y,z,hy,hz,Q,U,bh,m0,m2,B,T=zero_kappa_ap_models(K)
+            V=strip(ap(pm(B,m0),neg(ps(m2,bh))),(y,z))
+            assert len(trim(V))==3 and nm(V[-1])
+        else:
+            Q=[s(2),s(-4),one]
+            m0=strict(ps(Q,s(-half)))
+            m2=strict(m0)
+        XQ=[[]]+Q
+        mXQ,mQ=strict(XQ),strict(Q)
+        rows=[]
+        for ga in nodes:
+            gs=[q(x*inv(ga)) for x in nodes]
+            mark=prod_nonzero([nm(pe(m2,s(t))) for t in gs],5)
+            sixth,run,repeat,fresh=[],[],[],[]
+            for w in gs:
+                if not is_ap and w==1:
+                    continue
+                b=s(w)
+                for outside_fourth in (False,True):
+                    if is_ap:
+                        v=[[],one] if outside_fourth else [b]
+                        if outside_fourth:
+                            D=ap([times(U[2],pe(B,b))],neg(pm([s(w-2),s(-1)],V)))
+                            degree=3
+                        else:
+                            D=ap(ps(B,U[2]),ps([s(w+2),s(-1)],pe(V,b)))
+                            degree=1
+                        C=ps([plus(V[1],times(V[2],b)),V[2]],U[2])
+                    else:
+                        v=[s((2*w+1)*inv(3))] if outside_fourth else [b]
+                    for t in gs:
+                        tx=s(t)
+                        mt=pe(m2,tx)
+                        Rt=ap([pe(mXQ,tx)],ps(v,sc(pe(mQ,tx),-1)))
+                        if is_ap:
+                            anchor=ap(ps(D,mt),neg(pm(C,Rt)))
+                            def paid(*A):
+                                return ideal(anchor,degree,*A)
+                        else:
+                            def paid(*A):
+                                return next(nm(F[0]) for F in map(trim,A) if F and len(F)==1 and nm(F[0]))
+                        # The same scaled model p = mu m(t) (X-v)Q - mu((X-v)Q)(t) m.
+                        def read(mF,XQF,QF,x):
+                            return ap(ps(ap([pe(XQF,x)],ps(v,sc(pe(QF,x),-1))),mt),
+                                      ps(Rt,sc(pe(mF,x),-1)))
+                        ph=lambda x:read(m0,XQ,Q,x)
+                        rh=lambda x:read(m2,mXQ,mQ,x)
+                        first=lambda x:read(strict(m2),strict(mXQ),strict(mQ),x)
+                        shift=lambda F:strict(pm([sc(tx,-1),one],F))
+                        second=lambda x:read(shift(m0),shift(XQ),shift(Q),x)
+                        W=(first,second)
+                        h=neg(ph(b))
+                        if t!=w:
+                            sixth.append(paid(ph(tx)))
+                        for u in gs:
+                            if u==t:
+                                continue
+                            x=s(u)
+                            M=ap(neg(ph(x)),ps(rh(x),s(u-t-2)))
+                            if t==w:
+                                tests=[ap(pm(h,F(x)),neg(pm(F(b),M))) for F in W]
+                                chosen=run
+                            elif u==w:
+                                J=ap(h,ps(rh(b),s(w-t-2)))
+                                tests=[ap(pm(ph(tx),F(b)),pm(F(tx),J)) for F in W]
+                                chosen=repeat
+                            else:
+                                tests=[ap(pm(ph(tx),F(x)),pm(F(tx),M)) for F in W]
+                                chosen=fresh
+                            chosen.append(paid(*tests))
+            counts=(40,40,40,120) if is_ap else (32,32,32,96)
+            rows.append((mark,)+tuple(prod_nonzero(A,c) for A,c in zip((sixth,run,repeat,fresh),counts)))
+        receipts.append(rows)
+    return receipts
+
+
+def three_distinct_three_early_binary_one_dirty_visible_low():
+    print("Binary one dirty, exactly one h-visible Gaussian, zero Kj pools: AP and STAR at p1579")
+    print("Two Gaussian directions, AP 125/100/100 and STAR 125/100/80/80:",
+          _three_early_binary_visible_carrier_tests(True))
+    print("One Gaussian line, AP 25/200/200/200/600 and STAR 25/160/160/160/480:",
+          _three_early_binary_common_visible_line_tests())
 
 
 def three_distinct_three_early_binary_two_dirty():
@@ -3821,6 +3941,8 @@ elif "--zero-kappa-star-binary-one-dirty" in argv[1:]:
     zero_kappa_star_binary_one_dirty()
 elif "--three-distinct-outsiders-three-early-zero-kappa-nonbinary" in argv[1:]:
     three_distinct_three_early_zero_kappa_nonbinary_ap()
+elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-visible-low" in argv[1:]:
+    three_distinct_three_early_binary_one_dirty_visible_low()
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-one-dirty-invisible" in argv[1:]:
     three_distinct_three_early_binary_two_dirty_high_kj(one_dirty=True)
 elif "--three-distinct-outsiders-three-early-zero-kappa-binary-two-dirty" in argv[1:]:

@@ -1273,3 +1273,96 @@ reduced arithmetic depends only on the fixed proper roles.
 No variable tableau reduction or numerical scan is involved.
 
 From this directory: `python -B erk12-nonzero-total-dirty-eleven.py erk12-zero-total-two-living-omissions.py`. The exact provider is pinned by the replay. This is not a full Lean proof.
+
+## Nonzero-total U0: the quiet clean 11 is impossible when both 13 and 14 live
+
+**Scope.** In the same real width-19 ERK12 case as above, use the [actual late cutoff](#nonzero-total-u0-the-actual-1214-cutoff-and-clean-pencil) and [degree-six cut](#nonzero-total-u0-one-true-degree-six-row-rules-out-two-physical-12-cases). Suppose
+13 and 14 are the two earlier proper lives \(c,d\), physical12 is
+an active clean raw with reflected clock \(x\), and physical11 is
+the quiet clean raw at \(e=q_*\). This is the sole zero of the
+true affine \(R_1\) outside the preterminal grid. This excludes
+that quiet placement only, not an active clean 11 or the inventory
+with a raw among 13/14. No new arithmetic.
+
+Use the same actual \(U_A,K\), the \(J\) forward primitive, and the
+reflected \(G(Y)=F_0(1-Y)/(a-Y)\), \(B=-(1-Y)G'-5G\).
+As in [the three-way stage-11 proof](#nonzero-total-u0-physical-stage-11-cannot-be-dirty), put
+\(H_4\) for the four distinct clean labels through10, and
+\(H_6=(Y-x)(Y-e)H_4\). All six dirties are through10.
+The original total-\(h\) barycentric hull
+\(H_6\Pi_{\{a,c,d,u,t\}}\), and the actual \(U_A=0\) at
+\(c,d,u,t\), give the identical hull formula used there:
+\[
+                   H_6=(b_0+b_1Y)G+k(Y-e)B,\qquad k\ne0 .
+\]
+This part of that derivation uses only the both-living placement
+and the full clean hull, not that 11 was dirty.
+
+**Earn the projected sixth primitive.** Let \(v\) be the genuine
+\(E_5\) pivot clearing through10 with \(v_{11}=1\), with scalar
+polynomial \(p\). Its dirty-corrected clean fifth model is
+\(p+\eta G=H_4\ell\) for an affine \(\ell\), by the four real
+clean zeros. The actual \(Dv=0\) follows from the true \(F_7\)
+detector through11 and strictness. The distinct \(e,x\) give
+\(A_{12,11}=0\) by its actual adjacent read. Thus \(Av\) clears
+through12 and \(K_{11}=(U_A)_{12}A_{12,11}=0\), so in particular
+the true cost-six \(K A\) pairs to zero on \(v\).
+
+On the actual clean coordinates the sixth fit of \(Av\) is
+\(Jp+G\ell_1\) with \(\ell_1\) affine. Its six distinct real zeros
+through12 make it \(sH_6\). If \(s=0\), then \(Jp\) vanishes
+at the two proper living sites 13/14 (where \(G=0\) and all true
+\(F_6\) is raw), so \(Av\) clears through14. The true \(E_6\)
+detector through13 then puts \(Av\) in the literal terminal line.
+Consequently \(Jp\) vanishes at **all five** proper lives as well
+as doubly at the forward origin, because \(p\) vanishes at the
+literal origin. The degree-six primitive is zero. A pure
+\(v\in dP_3+w\) clearing the early nonzero clean heads and the six
+dirties is zero, contrary to \(v_{11}=1\). This proves \(s\ne0\)
+without a condition on the unmeasured \(v_{12}\)-read.
+
+Subtract the actual correction \(G\ell_1\) from the sixth fit and divide by \(sk\). The projected scalar primitive \(W=Jp/(sk)\) is
+\[
+                     W=L(Y)G+(Y-e)B
+\]
+for an affine \(L\). Write \(p_*=p/(sk)=-W'(Y)\). The actual
+origin condition \(p_*(1)=0\) gives \(L(1)=4(1-e)\), since
+\(B'(1)=-4G'(1)\) and \(G'(1)\ne0\).
+Put \(I_M(P)=\int_0^1 yM(y)P(y)\,dy\). The actual \(K A\,v=0\)
+is the true \(\int y(\mathcal I M)p_*=0\); integrating by parts
+gives \(I_M(W)=0\) since \((y\mathcal I M)'=yM\) and \(W(1)=0\).
+Also \((yM)'=yL_{\rm old}\) with
+\(L_{\rm old}=y(y-a)^2/4\). Thus integration by parts and exact
+Lobatto quadrature (degree at most eleven) give
+\[
+ I_M(B)=-6 I_M(G),\qquad I_M(YB)=(1-7a)I_M(G).
+\]
+The extra integrals are multiples of \(\int (1-y)y^j L_{\rm old}G\)
+with \(j=1,2\), zero on the exact quadrature support; \(I_M(G)\ne0\)
+because only the actual weighted \(a\)-read contributes. Therefore
+\(L(a)=-1+7a-6e\).
+
+**Four actual clock tests, a cubic identity.** For each of the four
+proper \(r=c,d,u,t\), \(B(r)=-(1-r)G'(r)\ne0\). The shifted Legendre
+equation gives
+\(G''(r)/G'(r)=-2/r-2/(r-a)\): start with
+\(D_5''(r)/D_5'(r)=-2(1-2r)/[r(1-r)]\) and remove the factor
+\(Y-a\) and add \(1-Y\) in \(G=132(1-Y)\Pi_{\{c,d,u,t\}}\).
+Substitute the two values of \(L\) into the derivative of \(W\):
+\[
+    p_*(r)/B(r)=2\left(\frac{1-e}{1-a}-\frac{e}{r}
+                                    +\frac{a-e}{r-a}\right).
+\]
+At those same four real \(r\), \(H_4(r)=k B(r)/(r-x)\) by the hull
+formula, since the physical11 clock is \(e\). The fifth fit
+\(p+\eta G=H_4\ell\), evaluated there and rescaled, says
+\[
+ (r-x)\left[\frac{1-e}{1-a}\,r(r-a)+(a-2e)r+ae\right]
+                          =\ell_*(r)\,r(r-a)
+\]
+for an affine \(\ell_*\). Both sides are polynomials of degree at
+most three. The four actual distinct proper reads force an
+identity. Its value at 0 forces \(x=0\), while its value at \(a\)
+forces \(x=a\), since \(a,e,a-e\) are nonzero. This is impossible.
+No division at either 0 or \(a\), and no projection of a later
+raw tap, is involved.

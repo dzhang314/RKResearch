@@ -82,6 +82,14 @@ private theorem normDiff_mem_acWordZeroSpace (A : Matrix ι ι R)
     normTree A t - normTree A u ∈ acWordZeroSpace A j :=
   Submodule.subset_span ⟨t,u,ht,hu,he,hj,rfl⟩
 
+/-- The homogeneous word remainder after using the bush of the same grade. -/
+theorem normTree_sub_clockTree_mem_acWordZeroSpace (A : Matrix ι ι R)
+    {t : FiniteRootedTree} (ht : ACWordTree t) {j k : ℕ}
+    (grade : (t.order : ℕ) = k+1) (paid : (t.order : ℕ) ≤ j+1) :
+    normTree A t - normTree A (clockTree k) ∈ acWordZeroSpace A j :=
+  normDiff_mem_acWordZeroSpace A ht (acWord_clockTree k)
+    (PNat.eq (grade.trans (order_clockTree k).symm)) paid
+
 theorem acWordZeroSpace_mono (A : Matrix ι ι R) {j k : ℕ} (h : j≤k) :
     acWordZeroSpace A j ≤ acWordZeroSpace A k := by
   apply Submodule.span_le.mpr
@@ -97,10 +105,9 @@ theorem diag_acWordZeroSpace (A : Matrix ι ι R) (j : ℕ) :
   exact normDiff_mem_acWordZeroSpace A (ACWordTree.clock ht) (ACWordTree.clock hu)
     (by simp only [order,he]) (by simp only [order,PNat.add_coe,PNat.one_coe]; omega)
 
-/-- The normalized primitive advances the defect grade after cancelling
-the common source order, paid at j+1 rather than j+2. -/
-theorem mat_acWordZeroSpace {A : Matrix ι ι R} {b : ι → R} {p : ℕ}
-    (h : HasACWordOrder p A b) (j : ℕ) (pay : j+1≤p) :
+/-- One native word advance only cancels the paid source-tree order. -/
+theorem mat_acWordZeroSpace_of_unit (A : Matrix ι ι R) (j : ℕ)
+    (units : ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ j+1 → IsUnit ((t.order : ℕ) : R)) :
     acWordZeroSpace A j ≤ (acWordZeroSpace A (j+1)).comap (mat A) := by
   apply Submodule.span_le.mpr
   rintro _ ⟨t,u,ht,hu,he,hj,rfl⟩
@@ -109,8 +116,16 @@ theorem mat_acWordZeroSpace {A : Matrix ι ι R} {b : ι → R} {p : ℕ}
     (ACWordTree.primitive hu) (by simp only [order,he])
     (by simp only [order,PNat.add_coe,PNat.one_coe]; omega)
   rw [normTree_unary, normTree_unary, ← he, ← smul_sub, ← map_sub] at e
-  have unit := HasQuadratureOrder.isUnit h.hasQuadratureOrder t.order.pos (hj.trans pay)
+  have unit := units t hj
   exact ((acWordZeroSpace A (j+1)).smul_mem_iff_of_isUnit unit).mp e
+
+/-- The normalized primitive advances the defect grade after cancelling
+the common source order, paid at j+1 rather than j+2. -/
+theorem mat_acWordZeroSpace {A : Matrix ι ι R} {b : ι → R} {p : ℕ}
+    (h : HasACWordOrder p A b) (j : ℕ) (pay : j+1≤p) :
+    acWordZeroSpace A j ≤ (acWordZeroSpace A (j+1)).comap (mat A) :=
+  mat_acWordZeroSpace_of_unit A j
+    (fun t ht => HasQuadratureOrder.isUnit h.hasQuadratureOrder t.order.pos (ht.trans pay))
 
 /-- Monomial primitive defects are differences of two words of the same
 order, independently of any paid order conditions. -/

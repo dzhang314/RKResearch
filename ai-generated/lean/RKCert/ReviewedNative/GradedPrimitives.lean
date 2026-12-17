@@ -91,26 +91,33 @@ theorem primitive_natDegree_le {P:K[X]} {q:ℕ} (hp:P.natDegree≤q) :
 
 variable {ι : Type*} [Fintype ι] {A : Matrix ι ι K} {b : ι→K} {p : ℕ}
 
-/-- A polynomial primitive has a genuine rooted defect using only the
-positive integer divisors through the source grade plus one. -/
+/-- Extend the actual monomial primitive credits linearly to a polynomial
+of the same paid degree. The containing space can be rooted or word-only. -/
+theorem primitive_residual_mem_of_monomials (A : Matrix ι ι K) (P : K[X]) {q : ℕ}
+    (hp : P.natDegree ≤ q) (units : ∀ n ≤ q, ((n+1 : ℕ) : K) ≠ 0)
+    {W : Submodule K (ι → K)} (credit : ∀ n ≤ q, monomialStageDefect A n ∈ W) :
+    mat A (evalNodes A P) - evalNodes A (primitive P) ∈ W := by
+  let D : K[X] →ₗ[K] (ι → K) := (mat A).comp (evalNodes A) - (evalNodes A).comp primitive
+  have mono (n : ℕ) (hn : n ≤ q) (a : K) : D (monomial n a) ∈ W := by
+    have h : ((n+1 : ℕ) : K) • mat A (fun i => (nodes A i)^n) -
+        (fun i => (nodes A i)^(n+1)) ∈ W := credit n hn
+    have old := W.smul_mem (a/((n+1 : ℕ) : K)) h
+    rw [smul_sub, smul_smul, div_mul_cancel₀ _ (units n hn)] at old
+    change mat A (evalNodes A (monomial n a)) -
+      evalNodes A (primitive (monomial n a)) ∈ W
+    rw [primitive_monomial, evalNodes_monomial, evalNodes_monomial, map_smul,
+      normTree_clockTree, normTree_clockTree]
+    exact old
+  change D P ∈ W
+  rw [P.as_sum_range' (q+1) (by omega), map_sum]
+  exact W.sum_mem (fun n hn => mono n (by have := Finset.mem_range.mp hn; omega) _)
+
+/-- The rooted specialization of the paid polynomial primitive. -/
 theorem primitive_defect_of_degree_units (A : Matrix ι ι K) (P : K[X]) {q : ℕ}
     (hp : P.natDegree ≤ q) (units : ∀ n ≤ q, ((n+1 : ℕ) : K) ≠ 0) :
-    mat A (evalNodes A P)-evalNodes A (primitive P)∈zeroSpace A (q+1) := by
-  let D : K[X] →ₗ[K] (ι→K) := (mat A).comp (evalNodes A)-(evalNodes A).comp primitive
-  have mono (n:ℕ) (hn:n≤q) (a:K) :
-      D (monomial n a)∈zeroSpace A (q+1) := by
-    have unit := units n hn
-    have h : ((n+1:ℕ):K) • mat A (fun i=>(nodes A i)^n) -
-      (fun i=>(nodes A i)^(n+1))∈zeroSpace A (n+1) := monomialStageDefect_mem A n
-    have old := (zeroSpace A (n+1)).smul_mem (a/((n+1:ℕ):K)) h
-    rw [smul_sub,smul_smul,div_mul_cancel₀ _ unit] at old
-    apply zeroSpace_mono A (by omega : n+1≤q+1)
-    change (mat A) (evalNodes A (monomial n a))-evalNodes A (primitive (monomial n a))∈_
-    rw [primitive_monomial,evalNodes_monomial,evalNodes_monomial,map_smul,normTree_clockTree,normTree_clockTree]
-    exact old
-  change D P∈_
-  rw [P.as_sum_range' (q+1) (by omega),map_sum]
-  exact (zeroSpace A (q+1)).sum_mem (fun n hn=>mono n (by have :=Finset.mem_range.mp hn;omega) _)
+    mat A (evalNodes A P)-evalNodes A (primitive P)∈zeroSpace A (q+1) :=
+  primitive_residual_mem_of_monomials A P hp units
+    (fun n hn => zeroSpace_mono A (Nat.succ_le_succ hn) (monomialStageDefect_mem A n))
 
 theorem primitive_defect [CharZero K] (A : Matrix ι ι K) (P:K[X]) {q:ℕ}
     (hp:P.natDegree≤q) :

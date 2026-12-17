@@ -41,8 +41,12 @@ finite-unit primitive proof as the two existing public wrappers.
 Both [primitive adjoint moves](../lean/RKCert/ReviewedNative/MixedPrimitiveAdjoint.lean)
 also pass on both Lean versions. They use the same finite-unit
 integration-by-parts identity after expressing the reflected primitive
-in the forward variable. The common low representations and full
-mixed pairing assembly are not yet certified end to end.
+in the forward variable. The [common low-model induction](../lean/RKCert/ReviewedNative/MixedLowModels.lean)
+now also checks on both versions: matching numerical spans through
+half grade gives both actual model representations at those grades,
+without an assumption of reflected order. The remaining steps are
+to assemble the concrete mixed pairing rules and connect them to
+ordinary reflected rooted-tree order.
 
 
 ## A cyclic fifth in both directions pays ordinary adjoint reflection at width twenty

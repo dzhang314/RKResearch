@@ -1193,3 +1193,30 @@ Use the existing simple normalized degree-45 \(\Phi\) parameter algebra in each 
 At \(1013\), on every old base component the replay checks the displayed denominators by actual cubic/quadratic inversions. It multiplies \(E_1\) in the monic fourth algebra, then takes the quartic, ordered-pair and cubic multiplication determinants. The resulting norms to \(\mathbb F_{1013}\) are \(840\) and \(110\), respectively. A unit of this residue ring lifts to the exact finite-free ring; no reduction of an unknown tableau or characteristic-zero residue-factor identification is used. The necessary residual is therefore nonzero at every actual fourth role in the \(\Phi\) limb, a contradiction.
 
 Run `python -B ai-generated/research/dirk14-unpinned-phi-residual-fourth-passive-replay.py --slot5-alias-phi` from the repository root. The first 420 bytes of this mode are the existing default output. All existing modes retain their byte-identical outputs; the new check does not expand the other moving terminal divisors.
+
+
+## The fixed Jacobi degeneration in the slot-five third-passive alias
+
+**Result.** In either word orientation of the real unpinned one-exterior DIRK14 carrier with a one-block cubic, rank-two invariant fifth, and an active fifth-only axis in chronological slot 5 at the third passive clock \(t\), the degenerate case \(D(t)z_t=0\) is impossible. Here \(D,z_t\) are precisely the scaled head refund and actual third passive read used in the existing slot-five alias proof. No assumption \(\Phi=0\) is made. This does not decide the remaining \(\Theta\) limb or other positions.
+
+### Earn the rigid triple without a denominator
+
+The first two distinct seeded passive moving labels \(v,w\) actually precede the axis; the third passive and the earlier seeded axis have the same clock \(t\), distinct from \(0,v,w\) by the genuine nonzero mark. Let \(s=v+w,\ m=vw\), \(q=X(X-v)(X-w)\) and \(U=(X-t)q\). The actual \(q,Xq\) rows at the third passive have the same earlier-axis and current scalar clock, so the true comparison there is \(D(t)z_t=B(t)\), with \(B=J(Xq)-XJq\). The paid factor identity \(D Jq-kB=-X^2(X-v)(X-w)\Xi/(20r)\) uses only the nonzero prior half-clock factors. If \(D(t)=0\), then \(B(t)=0\) and \(\Xi(t)=0\). Comparing the two numerators \(ms+(4s^2-21m)t\) and \(ms+(s^2-6m)t\) gives \(s^2=5m\); the latter then gives \(t=s\).
+
+If \(z_t=0\), both actual \(U,XU\) inputs match through the third passive using the true fifth axes: \(U\) masks both physical sites at \(t\), not just the current one. Their genuine compensated sixths at that passive give the two zero anchored primitives \(JU(t)=J(XU)(t)=0\). With \(t\ne0\) these are
+\[
+   3t^2-5st+10m=0,\qquad 2t^2-3st+5m=0.
+\]
+Again \(s=t,\ m=t^2/5\). This also covers \(B(t)=0\) when \(D(t)\ne0\). Both cases force the actual three moving roots \(t,rt,(1-r)t\) with \(r^2-r+1/5=0\).
+
+### Two exact degree-twelve comparisons, no moving scan
+
+Write the actual oriented moving polynomial as \((1-\sigma)L+\sigma Q\), where \(L=L_7\), \(Q=XD_6\) forward and both are reflected together in the opposite orientation (a common sign is immaterial). A necessary pair is
+\[
+   L(X)Q(rX)-Q(X)L(rX)=0,\quad
+   L(X)Q((1-r)X)-Q(X)L((1-r)X)=0
+   \quad\text{at }X=t .
+\]
+No endpoint value or scalar terminal weight is inverted. Both degree-fourteen terms cancel identically, and the exact common factor \(X\) is removed since the actual scale \(t\ne0\). Hence each deflated degree is at most twelve **before** reduction. At \(1013\), \(1/5\) is a nonsquare and the Jacobi quadratic is irreducible. Both deflated polynomials have degree exactly twelve, and gcd one in its residue field, in **each** orientation. Thus the degree-preserved Sylvester determinant is a unit in the finite-free localized rational quadratic algebra and under either actual real evaluation of \(r\). No real moving tableau is specialized modulo \(1013\); all its roles are already represented by these fixed ratios.
+
+The same tracked runner adds only the optional \(\texttt{--slot5-alias-jacobi}\) entry point (three existing polynomial helpers and the shared clock arrays). The default, one-exception, high-eight rank-three and \(\Phi\)-alias modes retain their previous output bytes. This check removes only the fixed-ratio degeneration; the required separate \(\Theta=0\) analysis is not included.

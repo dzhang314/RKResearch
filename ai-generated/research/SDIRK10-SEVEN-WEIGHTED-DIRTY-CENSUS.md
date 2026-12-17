@@ -105,3 +105,65 @@ At the prime \(10079\), \(Q\) has the five simple roots \((613,2326,5040,7754,94
 Enumerate the 120 literal clean permutations. The 96 nonsymmetric rank-two roles have degree-five \(B_F,B_R,B_3\); the 24 symmetric rank-two roles have degree-three cuts after the removed rank factor. Of those, 16 already have coprime second cuts and the 8 mirror roles have coincident second-cut roots, removed by the third forward cut. At the 24 rank-one fibres the two binary second cuts are already coprime with unit degree-two leaders. All considered clean chronological roles therefore fail, without enumerating an outside clock or any row tap.
 
 Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --five-dirty-pairs-quadratic-clean-bank` from the repository root. Independent replay exits zero with no stderr. The 187-byte stdout SHA-256 is `421851c92b8468d7b34f63a0928dc74f4c741e0f6514e7ae1a6c286ae4e5d42c`. Older modes preserve their behavior. This tests the paired degree-at-most-two case; it does not exclude the nonquadratic five-pair case.
+
+
+## Five weighted dirty pairs: the nonquadratic clean rank obstruction
+
+**Result.** No real strict fifteen-stage SDIRK tableau of ordinary rooted order at least ten in the \(d=m=5\) paired boundary can have a nonquadratic common dirty-defect profile. This boundary has five equal-defect opposite-weight dirty pairs (ten physical dirty rows) and five individually weighted clean rows, one at each distinct nonzero pooled Gauss clock. A dirty pair can be at a cancelling exterior clock. The proof allows any actual order of all fifteen sites and makes no numerical ordering assumptions. It treats both exact cubic and exact quartic interpolation of the five common nonzero defect values. It is the complement to the separate quadratic clean-bank proof; it makes no width-sixteen or unrestricted stage claim.
+
+The key paid object is a four-dimensional clean-supported grade-four space. The genuine clean block must therefore disagree with the Gauss collocation matrix by a bilinear form that vanishes on one hyperplane in both arguments. Its known upper triangle gives ten small homogeneous quadratics. Six unavoidable boundary values and jets certify that the exact modular rank rules out a physical projective point, not just a well-reducing one.
+
+### Actual grades give a clean hyperplane
+
+Use physical coordinates \(c=A\mathbf1,\ C=\operatorname{diag}c,\ q=b^\top,\ g=Ac-c^2/2,\ G=\operatorname{diag}g,\ M=CA-AC-A^2,\ K=qM\). The roots of the shifted Legendre quintic are the five nonzero pooled abscissae. Because the dirty pair weights cancel at each label, the unique clean row at a Gauss clock carries that clock's positive Gauss mass. Use the genuine full rooted spaces \(E_j\) and standard width-fifteen identities \(\dim E_4=9\), \(\dim\operatorname{Ann}E_7=1\). The usual zero-model pairing gives \(K,qG\in\operatorname{Ann}E_7\), both nonzero, hence proportional. The nonvanishing of \(K\) follows from invertible lower triangular \(M\), whose diagonal is \(-\gamma^2\).
+
+Write \(U\in\mathcal P_4\) for the unique interpolant of the common dirty values on their five distinct labels. In this proof \(U\) has exact degree three or four. The four rows \(K,KC,KC^2,KC^3\) are in \(\operatorname{Ann}E_4\) (zero model of grade two plus marks of degree at most three and test grade four). Use one more genuinely paid row:
+* If \(\deg U=4\), take \(qG^2\in\operatorname{Ann}E_4\) (total grade \(4+4=8\)).
+* If \(\deg U=3\), take \(qCG^2\in\operatorname{Ann}E_4\) (total grade \(1+4+4=9\)).
+
+Relative to the five disjoint label restrictions of \(K\), the coefficients of the first four rows are \(1,t,t^2,t^3\) at dirty label \(t\); the fifth coefficients are proportional to \(U(t)\) or \(tU(t)\), respectively. This is an exact degree-four Vandermonde basis on the five dirty labels. Thus each label restriction of \(K\) annihilates \(E_4\) individually. Its two nonzero entries on a dirty pair are opposite, so every actual \(E_4\) column has equal reads across the pair. This uses \(qCG^2\) at the exact ordinary grade for the cubic case, not a numerical relabeling.
+
+Consequently the actual \(E_4\) evaluation on the ten dirty sites has rank exactly five: the pair equalities give the upper bound, and the degree-at-most-four pure clock columns separate the five labels. Its four-dimensional kernel consists of true columns supported on the five clean sites. Identify this space with a hyperplane \(W\) in the five clean coordinates, taken in their actual physical order. If \(h\) is any such column with scalar polynomial model \(p_h\) of degree at most four, then \(h_i=p_h(c_i)\) at each clean site. Indeed the ordinary output pairings of \(h\) with the five pure clock marks \(0,\ldots,4\) equal the integrals of the marked model. Gauss quadrature is exact for those products, and the invertible clean Vandermonde with nonzero weights identifies each clean read. There is no assumption about \(h\)'s model values at dirty labels where \(h\) vanishes.
+
+### A known upper triangle becomes a projective necessary system
+
+Order the five clean clocks \(s_1,\ldots,s_5\) by physical chronology, with respective weights \(w_1,\ldots,w_5\). Let \(A_C\) be the actual clean principal submatrix of \(A\) in that order. It is lower triangular with diagonal \(\gamma\). Define the pure Gauss integration matrix \(J_{ij}=\int_0^{s_i}\ell_j(t)\,dt\), where \(\ell_j\) is the usual degree-four cardinal on these five Gauss clocks. Here \(J\) is only a scalar interpolation operator, not an assumption about \(A_C\).
+
+For two genuine clean-supported \(h,k\in E_4\), the ordinary paid grade of \(h\odot Ak\) is at most \(4+5=9\), so its output equals \(\int_0^1 p_h(t)\int_0^t p_k(s)\,ds\,dt\). Evaluating that integral by the same Gauss rule and using the genuine clean reads just proved gives
+\[
+                    h^\top T k=0,\qquad T=\operatorname{diag}(w)(A_C-J).
+\]
+This holds for every \(h,k\in W\), with no reflection or positivity assumption on dirty weights. If \(u\ne0\) is a column with \(W=\ker(u^\top)\), this bilinear vanishing implies \(T=u\alpha^\top+\beta u^\top\) for some columns \(\alpha,\beta\). For example choose \(z\) with \(u^\top z=1\); expand \((I-zu^\top)^\top T(I-zu^\top)=0\) and group the two terms with \(u\). In particular \(\operatorname{rank}T\le2\).
+
+The strictly upper \(T_{ij}=-w_iJ_{ij}\) and the diagonal \(T_{ii}=w_i(\gamma-J_{ii})\) are known apart from \(\gamma\). The minor with rows \(1,2,3\) and columns \(3,4,5\) must vanish; it contains exactly one diagonal entry, so is affine in \(\gamma\). The exact coefficient-place checks below give a nonzero slope for each of the 120 chronological permutations. Thus \(\gamma\) is the exact rational function of the five fixed Gauss clocks given by this equation. At that value every \(T_{ii}\ne0\). Consequently each \(u_i\ne0\) because \(T_{ii}=u_i(\alpha_i+\beta_i)\). With projective coordinates \(v_i=1/u_i\), the expression \(T_{ij}v_i v_j=\beta_i/u_i+\alpha_j/u_j\) is additive in \(i,j\). In every ordered triple \(i<j<k\), the genuine necessity is therefore
+\[
+    F_{ijk}(v)
+      =T_{ik}v_i v_k-T_{ij}v_i v_j-T_{jk}v_j v_k+T_{jj}v_j^2=0 .
+\]
+All ten quadratics use only the known upper triangle, with the determined diagonal. A physical \(v\) has **all five** coordinates nonzero.
+
+### Why projective degree four is enough
+
+In each role all strict upper entries are nonzero by the same coefficient-place test. The ten homogeneous quadratics have four exact boundary points: the axes \(e_1,e_5\), and
+\[
+ b_1=(1,T_{12}/T_{22},0,0,0),\qquad
+ b_5=(0,0,0,T_{45}/T_{44},1).
+\]
+At \(b_1\), only the triples \(i=1,j=2\) might contribute, and their two surviving terms cancel; at \(b_5\) the possible triples \(j=4,k=5\) cancel in the same way. In addition there is one explicit nonzero first jet at each axis. Over the dual-number ring with \(\epsilon^2=0\) they are
+\[
+              v_1=1,\quad v_j=\epsilon/T_{1j}\ (j>1);
+      \qquad v_5=1,\quad v_i=\epsilon/T_{i5}\ (i<5).
+\]
+At the first jet all triples not containing index one have order two; the two linear terms for a triple \(1<j<k\) in \(F_{1jk}\) cancel. At the second jet the identical cancellation is for \(F_{ij5}\). Hence evaluations at the four boundary points and the two first-jet coefficients all annihilate the degree-four ideal generated by the \(F_{ijk}\).
+
+These six functionals are independent already in degree four. For the first axis, first-side point, and first-axis jet use \(v_1^4,\ v_1^2 v_2^2,\ v_1^3 v_3\), respectively; their values give a triangular nonsingular three-by-three matrix, and they vanish under all three opposite-end functionals. For the other end use \(v_5^4,\ v_5^2 v_4^2,\ v_5^3 v_3\). All used slopes and side coordinates are nonzero. The degree-four polynomial \(v_3^4\) vanishes under all six known functionals, but would not vanish at a physical projective solution. Thus such a solution would give a **seventh** independent functional on the degree-four quotient. This is an exact boundary-jet argument and does not assume simplicity, a saturated chart, or integrality of the unknown \(v\).
+
+### Exact coefficient place and replay
+
+At \(10079\) the Gauss quintic has the five nonzero simple residues \((613,2326,5040,7754,9467)\) with unit leader; its splitting field embeds in \(\mathbb Q_{10079}\) by the simple Hensel lifts. All coefficient denominators are fixed distinct Gauss differences or the integers through five (cardinals and integrals), or the unit slope of the upper corner for the exact \(\gamma\) substitution. We check every weight, strict upper read, the 120 slopes, and all 600 diagonal entries at the solved \(\gamma\) are nonzero. The degree-four coefficient matrix has 150 rows (all ten quadratics times the fifteen quadratic monomials) and 70 quartic columns. Its residue rank is 64 in all 120 actual clean orders. Thus in characteristic zero some rank-64 minor is nonzero in each role; the dimension of the degree-four quotient is at most six. The six exact boundary functionals above consume that dimension and a seventh is impossible. The argument only reduces coefficient data and never reduces an unknown real \(\gamma\) or \(v\).
+
+Frozen shared function insertion '/agent_notes/sdirk10-five-dirty-pairs-nonquadratic-clean-rank-insert.py', 2,405 bytes SHA 05e0d152644e11946a9cd91e4885025184a7ea680668b893d1fce59c1d7a9551. It only reuses the existing five-Gauss split place and polynomial/determinant helpers. Tested on main 9863b3d966ea298c3905f7361e0cd84f7861cde0, exact runner 206,753 bytes SHA 76e3c0989a0af0f57fc28f408667165b15c80f4b0c6e080bf0627787a6d63110. Insert the function before the top-level selector chain and append '--five-dirty-pairs-nonquadratic-clean-rank' as an 'elif' calling 'five_dirty_pairs_nonquadratic_clean_rank()' directly before the default 'else'. No prior selector or priority changes. Exact virtual postimage 209,268 bytes SHA 8e4b4eaafa4d7613b132eb6c3b2b38a9d47a921d83454969b984d0461dbf4f8f. The new option exits zero, empty stderr, 171-byte stdout SHA 017e09eec05efb34692d19978eb0b1ba5385873728fe38b7110b7543dfc635ea, residue unit products (1791,3035). Literal extraction restores all earlier source bytes; the default, five-pair quadratic and AP lost-degree branches were additionally replayed byte-identically on this exact virtual runner.
+
+This settles only the nonquadratic paired limb. With the separate quadratic limb and the initial signed \(m+2d\) census, the precise combined consequence is that exactly five weighted dirty labels at real strict order ten and width fifteen are impossible, including the nonzero third-pool route via its independent five-physical-abscissa theorem. It is not a conclusion about other \(d\), unweighted labels in other censuses, or unrestricted width fifteen.
+
+Run `python -B ai-generated/research/sdirk10-five-gauss-width15.py --five-dirty-pairs-nonquadratic-clean-rank` from the repository root. Both independent replays exited zero, with no stderr and identical stdout SHA-256 `017e09eec05efb34692d19978eb0b1ba5385873728fe38b7110b7543dfc635ea`. The existing default, quadratic and lost-degree modes retain their outputs. Combined with the quadratic exclusion above and the signed counting bound, this rules out both five and six weighted dirty labels at width fifteen.

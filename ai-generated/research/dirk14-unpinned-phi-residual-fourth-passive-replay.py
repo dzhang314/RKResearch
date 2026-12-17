@@ -715,10 +715,33 @@ def phi_alias_norm(K,pt,h):
  z=T.plus(T.plus(T.times(a,a),T.times(s,T.times(a,b))),T.times(m,T.times(b,b)))
  return extension_norm(z,pt,K)
 
+def slot5_alias_jacobi(p):
+ # Exact clock ratios r,1-r on the determined Jacobi quadratic.
+ c=pow(5,-1,p)
+ assert pow(c,(p-1)//2,p)==p-1
+ K=Kfield([c,-1,1],p);r=K.lift([0,1])
+ def scaled(f,u):
+  out=[];power=K.one
+  for a in f:
+   out.append(K.scl(power,a));power=K.times(power,u)
+  return out
+ ds=[]
+ for flip in (False,True):
+  l,q=(flipped(L,p),flipped(XD,p)) if flip else (L,XD)
+  A,B=map(lambda f:scaled(f,K.one),(l,q))
+  cross=[]
+  for z in (r,K.minus(K.one,r)):
+   g=ps(pm(A,scaled(q,z),K),pm(B,scaled(l,z),K),K)
+   assert len(g)==14 and not K.nz(g[0])
+   cross.append(g[1:]) # Deflate only the common scale factor X.
+  assert len(pg(*cross,K))==1
+  ds.append([len(f)-1 for f in cross])
+ print("Slot-five alias fixed Jacobi ratio:",p,ds,"gcd degrees [0, 0]")
+
 if __name__=="__main__":
  import sys
  opt=sys.argv[1:]
- assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"])
+ assert opt in ([],["--eight-rank-three"],["--one-exception"],["--slot5-alias-phi"],["--slot5-alias-jacobi"])
  linear,alias=conditional_phi_refunds(nn,p,opt==["--one-exception"],opt==["--slot5-alias-phi"])
  conditional_xi_reads(nn,p,opt==["--eight-rank-three"])
  if linear:
@@ -727,3 +750,4 @@ if __name__=="__main__":
  if alias:
   assert alias==[840,110]
   print("Phi residual slot-five third-alias guard:",p,[1080,1080],alias)
+ if opt==["--slot5-alias-jacobi"]:slot5_alias_jacobi(p)

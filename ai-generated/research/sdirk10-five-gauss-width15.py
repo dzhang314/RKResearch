@@ -4933,6 +4933,76 @@ def double_single_clean_fourth_beta():
     print("4/4/4 graph/read/contrast units and 20/80 actual Gaussian probes:",receipt)
 
 
+
+def five_dirty_pairs_nonquadratic_clean_rank():
+    from itertools import combinations, permutations
+
+    place(10079,(613,2326,5040,7754,9467))
+    J={}
+    weights={}
+    for y in nodes:
+        Q=[1]
+        for z in nodes:
+            if z!=y:
+                Q=mul(Q,[q(-z),1])
+        Q=[0]+[q(c*inv((i+1)*ev(Q,y))) for i,c in enumerate(Q)]
+        weights[y]=q(ev(Q,1))
+        for x in nodes:
+            J[x,y]=q(ev(Q,x))
+    assert all(weights.values()) and all(J[x,y] for x in nodes for y in nodes if x!=y)
+
+    def exps(d,n=5):
+        if n==1:
+            return [(d,)]
+        return [(j,)+other for j in range(d+1) for other in exps(d-j,n-1)]
+
+    def exponent(i,j):
+        return tuple(int(k==i)+int(k==j) for k in range(5))
+
+    columns={s:i for i,s in enumerate(exps(4))}
+    multipliers=exps(2)
+    assert len(columns)==70 and len(multipliers)==15
+    roles=tuple(combinations(range(5),3))
+
+    def rank4(T):
+        pivots={}
+        for i,j,k in roles:
+            form=((exponent(i,k),T[i][k]),(exponent(i,j),q(-T[i][j])),
+                  (exponent(j,k),q(-T[j][k])),(exponent(j,j),T[j][j]))
+            for m in multipliers:
+                A=[0]*70
+                for e,c in form:
+                    A[columns[tuple(x+y for x,y in zip(e,m))]]=c
+                for n,a in enumerate(A):
+                    if not a:
+                        continue
+                    if n not in pivots:
+                        ia=inv(a)
+                        pivots[n]=[q(t*ia) for t in A]
+                        break
+                    B=pivots[n]
+                    for l in range(n+1,70):
+                        A[l]=q(A[l]-a*B[l])
+                    A[n]=0
+        return len(pivots)
+
+    leaders,diags=[],[]
+    for o in permutations(nodes):
+        T=[[q(-weights[x]*J[x,y]) for y in o] for x in o]
+        R=[t[2:5] for t in T[:3]]
+        D=det(R)
+        R[2][0]=q(R[2][0]+weights[o[2]])
+        leading=q(det(R)-D)
+        leaders.append(leading)
+        gamma=q(-D*inv(leading))
+        for i,x in enumerate(o):
+            T[i][i]=q(T[i][i]+gamma*weights[x])
+            diags.append(T[i][i])
+        assert rank4(T)==64
+    print("Width15 five weighted dirty pairs: nonquadratic defect and actual clean rank")
+    print("p10079: 120 upper-corner units, 600 diagonal units, 120 degree-four ranks 64/70:",
+          (prod_nonzero(leaders,120),prod_nonzero(diags,600)))
+
 if "--three-distinct-outsiders-three-early-ap-regular-gauss-fourth" in argv[1:]:
     ap_three_early_fixed_fourth_regular()
 elif "--three-distinct-outsiders-three-early-nonzero-kappa-ap-lost-degree" in argv[1:]:
@@ -5060,5 +5130,7 @@ elif "--early-outsider" in argv[1:]:
     early_outsider()
 elif "--five-dirty-pairs-quadratic-clean-bank" in argv[1:]:
     five_dirty_pairs_quadratic_clean_bank()
+elif "--five-dirty-pairs-nonquadratic-clean-rank" in argv[1:]:
+    five_dirty_pairs_nonquadratic_clean_rank()
 else:
     five_gauss()

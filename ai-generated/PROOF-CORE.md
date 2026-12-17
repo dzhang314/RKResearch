@@ -54,6 +54,15 @@ image supported on the nonzero diagonal coordinates. The
 [triangular-diagonal lemma](lean/RKCert/ReviewedNative/TriangularDiagonal.lean)
 formalizes this over a field, without any RK hypotheses.
 
+An [adjoint reflection theorem](research/RK-ROOTED-REFLECTION-FROM-NUMERICAL-FILTRATIONS.md)
+gives a way to reuse ordinary rooted-tree conditions in the reverse
+direction. It suffices to prove equality of the numerical rooted and
+reflected word spans grade by grade, together with the stated adjoint
+alignment and unit assumptions. The proof does not require equality
+of polynomial models: exact moment tests identify only the part of
+each model needed by the remaining order budget. This is a written
+result, not yet a Lean theorem.
+
 ## 2. How many clock directions linear tests distinguish
 
 A [relative rank-nullity lemma](lean/RKCert/ReviewedNative/SubspaceRankDebit.lean)

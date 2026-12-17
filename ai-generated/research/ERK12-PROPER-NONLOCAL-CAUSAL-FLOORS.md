@@ -4073,3 +4073,197 @@ have actual nonzero \(v\), the true \(A(vP_2)\) rows kill all their
 \(v\)-weighted input pools. This constrains the remaining
 input pools to completed doubles or actual zero-\(v\) reads;
 one does not identify an individual tap with such a pool.
+
+## No first proper nine with two completed doubles and omitted raw origin
+
+**Exact scope.** Same normalized zero-\(h\)-pool/nonzero-\(\sigma\)-pool
+one-core ERK12 chart as in the preceding eight-raw-label section: real strict aligned width 19,
+ordinary order 12, proper nonlocal/no-local-\(L_6\), active mixed
+15/16, wholly raw fifth, full raw rank-seven sixth,
+\(U=F_2=\mathbb R d_0\), and \(\sigma=h\odot v\), \(v=Ad_0\).
+Assume the exceptional preterminal label \(e\) is literal origin
+**with no exterior raw mate**. This excludes a first proper
+living at physical9 with exactly two completed raw doubles
+through8. Three completed doubles were already forbidden by
+the preceding three-doubles section; the one-double inventory, proper-\(e\) scope, and
+literal-origin triples are not excluded by this proof.
+No replay or new clock scan is used.
+
+### 1. Two true early values and their place
+
+Recall the genuine fresh6 and return-to-third obstruction from
+the preceding three-doubles section. Put \(q=c_3\ne0,\ X=C/q,\ B=A/q\);
+through physical6 the nonzero exterior raw labels are
+\(q,2q,2q,qx\), \(x=c_6/q\notin\{0,1,2\}\).
+The two completed raw doubles in the first eight, under the
+omitted-origin assumption, are off the preterminal grid;
+there are four distinct nonzero exterior labels through8.
+The actual \(E_4\) restriction through8 is full:
+\(P_4\) fills the five distinct scalar labels including
+literal origin, literal \(d_0\) adds its own coordinate, and
+\(v,Xv\) separate the two different actual double contrasts.
+
+At a first proper living9, write \(k=c_9/q\).
+The true inner output has degree-five scalar quadrature and
+annihilates \(F_5\). Its exact inner adjoint annihilates this
+full \(E_4\) crop: on \(F_4\) both sides use the true
+\(BF_4,XF_4\subset F_5\), and on scalar degree at most four
+it is precisely integration by parts in the normalized interval.
+Thus its last tap is either zero or at the same clock as that
+living9. The tap is not zero: otherwise swapping raw8 and living9
+reverses only the zero literal edge \(A_{9,8}\), preserves the
+entire strict tableau and chart, and contradicts the tracked
+one-core physical-eight floor. Therefore actual raw8 is at \(c_9\).
+It is a proper singleton, so both doubles are already completed
+by 7. Raw7 must repeat physical6, not physical3 by the preceding three-doubles section
+and not physical4/5 by the no-local triple restriction.
+
+The true scalar hull on the earlier numerical nodes has the extra
+literal origin and is \(X(X-1)(X-2)(X-x)(X-k)\).
+Its only possibly nonzero prior input is the core2 tap, which
+is zero at living9 by the actual \(v_9=0\). Exact order-five
+scalar integration at the live9 therefore gives
+\[
+ x=\frac{k(2k^2-9k+10)}{3k^2-15k+20}.                           \tag{1}
+\]
+The denominator has negative discriminant over the reals.
+In the true fourth with scalar \(F=X^2(X-2)^2\) of
+the preceding three-doubles section, its advance \(BF\) (with the actual core and
+head compensation understood) clears through7. At the two
+completed doubles \(2,x\), their equal gauged raw \(w\)-reads
+and unequal \(v\)-contrasts remove the quadratic \(v\)-multiplier.
+Thus \(JF\) is proportional to the common literal \(w\)-read
+on these two labels. By the preceding eight-raw-label section all exterior \(w\)-values
+are a nonzero common multiple of \(D_5(C)\) in this
+omitted-origin case. Since \(JF(2)=16/15\), the necessary
+literal comparison is
+\[
+             16D_5(qx)=x^3(3x^2-15x+20)D_5(2q).              \tag{2}
+\]
+In particular \(D_5(2q)\ne0\); \(2q\) is a true off-grid double.
+
+These equations make the clocks algebraic, not just their
+formal reductions: insert (1) and \(q=c_9/k\) in (2).
+The resulting rational function is not identically zero:
+at \(k=0\), \(x\sim k/2\), the left side is finite and
+the right side has a nonzero pole of order two.
+
+Take a common place over 5 with valuation normalized by
+\(v_5(5)=1\). Proper roots are units reducing to \(3\),
+and \(D_5(Y)\equiv2(Y-3)^5\).
+The clock \(q\) must be nonintegral. If it is a unit, so is
+\(k\); (1) gives \(x\equiv (2k-4)/3\).
+Reducing (2) and taking the injective fifth root in the residue
+field gives \(qx-3=3x(2q-3)\), hence \(x\equiv2\) and then
+\(k\equiv0\), impossible. If \(v_5(q)>0\), then \(k\) is
+nonintegral, \(x/k\equiv2/3\), and \(qx\equiv2\). The
+left of (2) is a unit while the right has negative
+valuation from the leading \(3x^5\). This also is impossible.
+Write henceforth \(\ell=v_5(k)>0\).
+
+### 2. The actual later repeat gives two genuine zero pools
+
+The original adjacent-tail reduction still applies before
+any zero-accessory-pool assumption. With first proper living9
+and the three proper late lives at 16–18, 13/14 cannot both
+live; the genuine adjacent reduction forbids both being raw.
+If they are distinct, their one raw is the calibrated off-grid
+reflected \(q_*\). That clock is integral at 5:
+\(q_*=aut/[(a-u)(a-t)+ut]\), with actual proper reflected
+\(a,u,t\) all reducing to 3 and the denominator a unit.
+But the only exterior off-grid raw after8 is the second member
+of the third double, at forward \(q\): the two other
+off-grid doubles are completed and all remaining raws are
+proper singletons. Its nonintegrality forbids that distinct
+placement. Thus 13/14 form the actual mixed repeated pair.
+
+Let \(c\) now denote their common **reflected** proper clock
+and \(a\) the original reflected inlet. Use the original
+calibrated \(V,U_A=VA,K=VAA\), \(VD=0\), and set
+\(Z=[V(Y-c)]A=U_A(Y-c)-K\).
+This true row stops through11 since the mask erases both
+physical 13/14. It has actual zero pools at \(a,c\) because
+both real raw/living singleton pairs are after11 (an extra
+core coordinate, if numerically coincident, contributes zero).
+The \(h\)-pools vanish and the \(\sigma\)-pools are the
+true eight-label barycentric measure. Using
+\(U_A=\beta L+\text{an }h\text{-row}\),
+\(K=\beta M+\text{an }h\text{-row}+s_*\sigma\),
+\(L(Y)=Y(Y-a)^2/4\), and
+\(M(Y)=Y^2(6Y^2-15aY+10a^2)/120\), the genuine pooled
+equations give
+\[
+ \frac{\beta_c M(c)D_5'(c)}{\beta_a M(a)D_5'(a)}
+       =\prod_{s\in\{q,2q,qx\}}\frac{s+a-1}{s+c-1}.           \tag{3}
+\]
+Here the reflected raw hull is the proper \(D_5\) hull
+times the three reflected off-grid factors. Their numerator
+and denominator are nonzero at the actual proper clocks.
+No equality of the individual \(h\)-reads was used for \(Z\).
+
+The left side of (3) differs from 1 by something of valuation
+at least \(1+v_5(a-c)\). To see this explicitly, write
+\(T=2Y-1\) and let \(\mathcal L_6(T)\) denote the ordinary
+degree-six Legendre polynomial. The genuine Lobatto weights
+and differential equation give
+\[
+ \beta_r D_5'(r)=-1/[42(1-r)\mathcal L_6(2r-1)]
+ \quad(r\text{ proper}).
+\]
+At the proper rooted nodes \(33T^5=30T^3-5T\) and
+\(\mathcal L_6(T)/5=(-1+14T^2-21T^4)/16\);
+these are also true at the central root. Thus after nonzero
+common scaling the \(r\)-dependent expression is
+\[
+ \frac{(1+T)^4}{(1-T)(1-14T^2+21T^4)}
+          \left[1-\frac{5a}{2r}+\frac{5a^2}{3r^2}\right],
+ \qquad T=2r-1 .
+\]
+Both denominator factors are units. At the proper nodes
+the difference between the first numerator and denominator
+is \((20/11)T+20T^2+(100/11)T^3-20T^4\), by the displayed
+proper polynomial. Thus both bracketed factors are of
+the form \(1+5R(r)\) with an integral rational \(R\) and
+unit denominators at the proper nodes. Their difference
+at \(a,c\) is divisible by \(5(a-c)\), proving the valuation.
+
+## 3. Contradict the literal early head comparison
+
+In the product on the right of (3), expand each factor
+as \(1+(a-c)/(s+c-1)\). If \(qx\) were integral, its
+correction would have strictly smaller valuation than
+the two corrections at \(q,2q\), and have valuation at
+most \(v_5(a-c)\), a contradiction. This argument is still
+valid when that one correction has nonpositive valuation:
+the other two factors are units reducing to 1. Hence \(qx\)
+is nonintegral. If \(\ell\ge1\), formula (1) makes \(x/k\)
+integral (denominator has valuation one and numerator at
+least one), so \(qx=c_9(x/k)\) would be integral. Thus
+\(0<\ell<1\).
+
+If \(x\) is not a unit, either the \(qx\) correction is
+strictly dominant or the first two corrections are jointly
+dominant with nonzero leading factor \(1+1/2\). Either
+case has valuation at most \(v_5(a-c)+\ell\), too small.
+So \(x\) is a unit; at the same valuation the leading
+factor is now \(1+1/2+1/x\), which must vanish modulo 5.
+Consequently \(x\equiv1\).
+
+Finally subtract \(x^5/2\) from the normalized (2):
+\[
+ 16D_5(qx)/D_5(2q)-x^5/2
+                =\frac52 x^3(x-2)(x-4).
+\]
+The right side has valuation exactly one. In the left
+numerator \(32D_5(qx)-x^5D_5(2q)\), the top term cancels;
+after division by \(2D_5(2q)\) every nonconstant term
+has valuation strictly above one since its coefficient
+is divisible by 5 and \(q\) is nonintegral. The constant
+\(x^5-32\) is a unit, giving valuation \(5\ell\) for that
+term. Equality therefore forces \(\ell=1/5\).
+But at this valuation the \(k^2\) terms of the expanded
+numerator and denominator of (1) dominate and give
+\(x\equiv-9/3\equiv2\), contradicting \(x\equiv1\).
+This uses actual characteristic-zero row identities and
+one common extending place; no late unit or orientation
+was preassigned.

@@ -458,3 +458,37 @@ If at least four pairs are split, neither \(p\) nor \(q\) can be zero. The polyn
 are therefore polynomials of degree at most three, and the identity above gives \(h+h^\ast=\Sigma\). At every split label \(t\) the left and right actual cubic values are \(h(t)\) and \(h^\ast(t)\), because the two fifths vanish there on their respective sides and their denominators are nonzero. In particular all four split labels are roots of \(h h^\ast-\Pi\), of degree at most six.
 
 Neither 0 nor 1 can be split in this four-split case. At a split 0 the forward anchor \(G(0)=0\) would give \(h(0)=0\), contrary to \(\Pi(0)\ne0\). At a split 1 the opposite anchor \(H(1)=0\) gives the same contradiction.
+
+**The central coupling is nonzero in the four-split case.** On the
+active pairs the genuine sixth \(Au\) has reduced form \(R+dS\), where
+\(R=JG-\alpha\Pi\), \(\deg S\le3\), and \(J\) is anchored at zero.
+The two complete left pairs give \(R=S=0\) at their abscissae, since
+\(Au\) vanishes at both sites of each pair and their cubic values
+differ. Each split pair gives \(R+hS=0\) at its left site. Thus
+\(R+hS=\lambda M\), where \(M\) is the monic hull of these six labels
+and \(\lambda\) is a scalar.
+
+Suppose \(A_{11,10}=0\). Then \(Au\) vanishes also at rows 10 and 11:
+\(u\) vanishes through row 9, and the two central diagonals are zero.
+The two different cubic values at \(\xi\) again force \(R=S=0\),
+hence \(\lambda=0\). If zero is a complete left label, then \(R(0)=0\)
+directly. Otherwise \(p(0)\ne0\) and \(G(0)=0\) give \(h(0)=0\),
+so the identity \(R+hS=0\) again gives \(R(0)=0\).
+Since \(JG(0)=0\) and \(\Pi(0)\ne0\), it follows that \(\alpha=0\).
+
+Now \(h\) divides \(JG\), and \(JG\) vanishes at both roots of \(p\).
+The polynomial \(G=-ph\) is nonzero, since its vanishing would force
+the nonzero cubic value times the nonzero \(p\) at a left split site
+to vanish. Every complex root of \(G\) is therefore a root of \(JG\).
+As \((JG)'=G\), each such root has multiplicity exactly one greater
+in \(JG\) than in \(G\). But \(\deg JG=\deg G+1\), so \(G\) could have
+at most one distinct root, whereas \(p\) has two. Thus \(A_{11,10}\ne0\).
+
+In fact \(\lambda\ne0\): otherwise the zero read at row 10 and
+\(u_{10}=p(\xi)(d_{10}-h(\xi))\ne0\) would force \(S(\xi)=0\),
+contrary to the nonzero read at row 11. Evaluating at zero now
+shows \(\alpha=0\) exactly when zero is a complete left label.
+In the opposite orientation the corresponding criterion is that one
+is a complete right label. This leaves the nonzero-coupling case open.
+These are written deductions within the four-split case, not a
+stage-bound improvement or a Lean verification.

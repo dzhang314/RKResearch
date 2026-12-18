@@ -893,6 +893,37 @@ Run the [exact checker](erk12-quiet-eight-anchor-mixed-distinct-quiet-ten-guarde
  \texttt{quiet eight quiet raw10 ratio [(17, 10, 12), (13, 4, 4)] finite (73, 56, 16, 20, 15) degrees (9, 2) 27}.
 \]
 
+### Recover the missing living abscissa directly from quadrature
+
+Let \(H_5\) be the hull of the five known proper living abscissae
+\(a,c,g,u,t\), and let \(b_*\) denote the remaining proper living
+abscissa. All six are distinct and their ordinary weights are nonzero.
+For \(0\le j\le4\), define
+\[
+ m_j\coloneqq\int_0^1 Y(1-Y)H_5(Y)Y^j\,\mathrm dY .
+\]
+The tested polynomial has degree at most eleven and vanishes at all
+ordinary output nodes except \(b_*\). Hence
+\[
+              m_j=b_{\mathrm{out},*}\,b_*(1-b_*)H_5(b_*)\,b_*^j .
+\]
+In particular \(m_0\ne0\) without a modular guard or a choice of pivot.
+The missing abscissa is \(m_1/m_0\), and the remaining moment tests are
+\(m_0m_{j+1}=m_1m_j\) for \(j=1,2,3\). These replace the six minors of
+the two-column moment matrix on the \(m_0\ne0\) locus; they do not
+exclude the residual chart.
+
+The same argument gives a uniform pivot when two proper living
+abscissae are unknown, as in the four-known-abscissa matrix above.
+Using the hull of the known labels in the integrand, the leading
+\(2\times2\) Hankel block is a Vandermonde matrix times the diagonal
+of the two nonzero modified weights times its transpose. Its
+determinant is the product of those weights times the squared
+difference of the missing abscissae. Thus the first two rows alone
+recover the monic missing quadratic over the reals. Neither pivot
+is automatically a unit after reduction at an arithmetic place.
+
+
 ## Quiet eight anchors, repeated 13/14: true cut and inherited two-density exclusion
 
 **Exact scope.** Real strict aligned width-19 ordinary ERK12 in the tracked quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, quiet living15/active raw16, eight anchors and three active preterminal anchors. The actual checkpoint **repeats**: quiet living13/active raw14 at \(x=q_*\), with its original **nonzero \(A_{14,13}\)**. No distinct-checkpoint cut or proof is used. This narrows physical11/12 and excludes the two active raws by an existing real determinant. It is not an exclusion of repeated 13/14, a formal proof, or a new replay.

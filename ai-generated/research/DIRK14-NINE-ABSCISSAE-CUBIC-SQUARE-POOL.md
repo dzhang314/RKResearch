@@ -28,6 +28,15 @@ Indeed the nine active-pair contributions sum to zero by the scalar cofactor for
            n^-=5+\mathbf1_{\{\rho<0\}}+\mathbf1_{\{\rho/\eta>0\}}\in\{5,6,7\}.
 \]
 
+**Abscissae between the Lobatto roots.** Each of the five gaps between
+consecutive proper Lobatto roots contains an odd number of actual
+abscissae: the two Lobatto weights have the same negative sign in the
+alternating difference. Thus either each gap contains one actual
+abscissa and the other two nonendpoint abscissae lie outside these
+gaps, or one gap contains three and each of the other four gaps
+contains one. In the latter case the middle abscissa of the triple
+is the only negative active pair sum.
+
 **Low flags in both directions.** The true \(d\mathcal P_3(C)\) has rank four, and its image has zero local pools, so the leaking \(d^{\odot2}\) adds an independent sixth. Thus \(F_6^+=d\mathcal P_3+\mathbb R d^{\odot2}\). In the true fifth advance, a component of \(d^2\) must vanish: separate \(d,d^2\) on the two physical nonzero unequal cube values at each of the nine clocks, and a scalar coefficient cannot equal its clock multiple at all of them. The remaining degree-three multiplier is at most quadratic by that same true advance. Hence the actual fifth/fourth are \(d\mathcal P_2,d\mathcal P_1\). Since \(B\) is invertible, the \(6+7\) rooted pairing and tight ranks give \(BF_6^+=F_6^-\), and the genuine \(3+10\) pairing gives \(Bd\in\mathbb R v\setminus\{0\}\). The same clock comparison makes the reflected fifth and fourth cyclic of ranks three and two, with both true cubics supported at all nine labels.
 
 Separate simple observation, valid without this leak: at nine labels every genuine \(F_5^+\) has zero local weighted pools. If \(f_5^+=4\), the true \(F_6^+=F_5^++CF_5^+\) by the degree-five invariant guard, so every sixth pool vanishes. The same conclusion holds if either endpoint has no live site other than possible literal one: its true sixth read is zero at the literal endpoint, and a single zero pool kills the one-dimensional nine-clock cofactor. These are pool statements only, not pointwise sixth silence or an exclusion of the nonleaking branch.
@@ -492,3 +501,39 @@ In the opposite orientation the corresponding criterion is that one
 is a complete right label. This leaves the nonzero-coupling case open.
 These are written deductions within the four-split case, not a
 stage-bound improvement or a Lean verification.
+
+
+**Complete-endpoint reduction.** If zero is a complete left label,
+then \(R=JG\) and \(\lambda\ne0\). Since \(G=-ph\) and \(\deg p=2\),
+a degree at most four for \(G\) would force both \(JG\) and \(hS\)
+to have degree at most five, contradicting \(\deg(\lambda M)=6\).
+The complete left labels are double roots of \(JG\), since both
+\(JG\) and its derivative \(G\) vanish there. Hence \(JG=p^2U\)
+for a quadratic \(U\). If one is a complete right label, the
+opposite primitive likewise has the form \(J^\ast H=q^2V\)
+for a quadratic \(V\).
+
+When both endpoint assignments hold, let \(Q\) be the monic hull of
+the four split labels. Since \(S\) vanishes at the complete left
+labels, write \(S=p\ell\), with \(\ell\) affine. After dividing the
+six-label identity by \(p\) and absorbing its leading coefficient
+into the nonzero \(\lambda\), the forward identity is
+\[
+                  \lambda pQ=(1-\ell\,\mathrm D)(p^2U),
+                  \qquad \mathrm D=\frac{\mathrm d}{\mathrm dX}.
+\]
+With \(a=q(X-\xi)\), the polynomial \(apQ\) is a nonzero
+multiple of the nine-label hull. Its product with \(X^j\) vanishes
+at every quadrature node and has degree at most thirteen for
+\(0\le j\le4\). Integrating by parts in the forward identity therefore
+gives the five tests
+\[
+        \int_0^1 p^2U\bigl(aX^j+(\ell aX^j)'\bigr)\,\mathrm dX=0,
+        \qquad 0\le j\le4.
+\]
+The endpoint term vanishes because \(p(0)=a(1)=0\). This is a
+\(5\times3\) linear system for the coefficients of \(U\) that involves
+none of the four split labels. The opposite system interchanges
+the two complete-pair hulls and uses the opposite sign on the
+derivative. These are necessary tests; they do not exclude the
+complete-endpoint case or improve the unrestricted stage bound.

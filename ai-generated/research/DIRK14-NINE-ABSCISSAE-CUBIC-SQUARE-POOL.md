@@ -662,3 +662,61 @@ must therefore vanish identically. But at \(X=k/2\) the second
 term vanishes and the first does not. This proves the exclusion.
 No commutator equation or additional order conditions are needed
 for this last case.
+
+### If the fourth pivot is followed by a second completed pair
+
+Continue to assume \(r_2=8\). If rows 8 and 9 finish different
+complete left pairs, their clocks are \(a,b\) respectively. Then
+\(a\ne0\) and \((Av)_9\ne0\). If \(b=0\), the ninth diagonal must
+be \(-a\). If \(b\ne0\), the left split polynomial \(h\) must be
+a nonzero scalar multiple of \(X^m\), \(1\le m\le3\).
+These restrictions also reflect, and are not exclusions of
+the remaining layouts.
+
+Indeed before row 8 all four split clocks and the first copy of
+each complete clock have occurred. Write the fourth's active
+reads as \(F+dQ\) and the actual primitive's as \(JF+dS\).
+Then \(F+hQ\) vanishes at the four split clocks and at zero:
+if zero is a complete left clock its first copy gives \(Q(0)=0\)
+from \(F(0)=0\), and otherwise \(G(0)=0\) and \(p(0)\ne0\)
+give \(h(0)=0\). Hence \(F=-hQ\). The nonzero read at row 8
+now gives \(a\ne0\), \(Q(a)\ne0\), and \(h(a)\ne0\):
+at its first copy the cubic had to equal \(h(a)\).
+
+If \(b=0\), then \(Q\) is proportional to \(X\) and \(v_9=0\).
+If \((Av)_9\) were zero, \(JF+hS\) would vanish at all six left
+clocks, which forces it to vanish identically in degree at most five.
+The two complete pairs would also force \(S\) to be a multiple
+of \(X(X-a)\). This makes \(JF\) proportional to \((X-a)F\),
+impossible at zero, where taking a primitive raises the vanishing
+multiplicity and multiplication by \(X-a\) does not.
+Thus \((Av)_9\ne0\); the ninth equation of \(Lv=0\), using
+\(v_9=0\) and \((Av)_8=0\), forces \(A_{99}=b-a=-a\).
+
+If \(b\ne0\), then \(JF+hS\) vanishes at the four splits, at
+the complete clock \(a\) and at zero. Hence \(JF=-hS\).
+It follows that \(S\) is a nonzero multiple of \(X(X-a)\):
+it vanishes at \(a\) by the complete pair and at zero by comparing
+the multiplicities of \(h\) and its primitive product \(JF\).
+Every root of \(h\) must be a root of \(S\), as follows either
+from that same multiplicity comparison for \((JF)'=F=-hQ\)
+or from \(h\mid h'S\). Since \(h(a)\ne0\), its only root is
+zero, giving the stated monomial. If \((Av)_9=0\) then the
+second complete pair would give \(S(b)=0\), which is impossible.
+In this nonorigin case the earlier site's equation at \(b\)
+therefore imposes the alternative
+\[
+ h(b)h^\ast(b)=\Pi(b)
+ \quad\text{or}\quad
+ b=\frac{m+1}{m+2}a,
+\]
+because either its cubic equals \(h(b)\) or \(Q(b)=0\).
+The displayed clock in the latter case follows by differentiating
+\(JF=-hS\) and using \(F=-hQ\).
+
+If instead exactly one of rows 8 and 9 finishes a complete left
+pair, it cannot be the pair at clock zero. Otherwise before row 8
+the other complete pair and one active origin copy would force
+two different roots of \(Q\), so \(Q=0\). The resulting
+quartic \(F\) would have five distinct roots: the two complete
+clocks and the three split clocks already seen.

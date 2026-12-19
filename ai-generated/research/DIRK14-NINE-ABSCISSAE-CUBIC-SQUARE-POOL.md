@@ -616,84 +616,49 @@ The paid grade-thirteen pairing of \(d\odot z\) with \(w\) now
 has just the nonzero term \(b_{11}d_{11}z_{11}w_{11}\), a contradiction.
 Reflection gives the opposite exclusion.
 
-### Two fixed split clocks in the one-row gap case
+### The one-row gap cannot contain two split rows
 
-Suppose instead that \(r_2=8\) and both rows 8 and 9 in this
-four-split case belong to split pairs. Then the origin is a complete
-left label. If \(k\) is the other complete left label and \(s,t\)
-are the two split labels represented before row 8, then
+In the same four-split case, if \(r_2=8\), at least one of rows 8 and
+9 belongs to a complete left pair. The reflected constraint holds
+for \(r_5=13\) and rows 12 and 13. Together with the preceding
+exclusion, this leaves only different clocks with at least one
+complete pair represented at the two positions in question.
+
+Suppose both rows 8 and 9 are split. The rows before 8 include both
+complete left pairs and two of the split labels. The actual anchored
+fourth \(v\) starting at 8 has reduced reads \(F+dQ\), with
+\(\deg F\le4\), \(\deg Q\le1\). The two complete pairs force
+\(Q=0\). The nonzero quartic \(F\) has roots at all four earlier
+labels and at the literal origin. Since the split labels cannot be
+zero, one of the complete labels is zero; denote the other by \(k\).
+
+Both actual primitives \(Av,A^2v\) vanish through row 8, since the
+diagonal at 8 is zero. The reduced scalar part of \(Av\) is \(JF\).
+That of \(A^2v\) is \(J^2F-\theta\Pi\) with \(\theta\) constant.
+The complete pair at zero forces \(\theta=0\), because the
+anchored primitive vanishes at zero and \(\Pi(0)\ne0\).
+Consequently \(F,JF,J^2F\) all vanish at 0 and \(k\). For monic
+\(F\), writing \(M=X(X-k)\), these multiplicities give
 \[
-               \{s,t\}=
-               \left\{\frac{k}{2}\left(1-\frac1{\sqrt5}\right),
-                       \frac{k}{2}\left(1+\frac1{\sqrt5}\right)\right\}.
+                 J^2F=M^3/30,\qquad JF=M^2M'/10 .
 \]
-These are necessary clock positions for this layout, not its exclusion.
 
-Indeed rows 2 through 7 now contain both complete left pairs and
-the earlier two split rows. For the anchored grade-four pivot
-\(v=F(C)\mathbf1+d\odot Q(C)\mathbf1\), the two unequal cubic reads at
-each complete pair force \(Q\), of degree at most one, to vanish
-identically. The nonzero quartic \(F\) vanishes at the four earlier
-labels and at the literal origin. Since neither earlier split
-label can be zero, the origin must be one of the two complete left
-labels. Consequently \(F\) is proportional to
-\(X(X-k)(X-s)(X-t)\).
+The two primitives have reduced \(d\)-coefficients of degrees at
+most two and three, respectively. Both coefficients vanish at
+the two complete labels, so they have the form \(\alpha M\)
+and \(M\ell\), with \(\ell\) affine. Here \(\alpha\ne0\):
+otherwise \(JF\) would have, besides the two double roots at
+the complete labels, three distinct split roots through row 8,
+which is impossible in degree five.
 
-The actual primitive \(z=Av\) has grade five, hence reduced reads
-\(JF+dS\), with \(\deg S\le2\) and \((JF)'=F\), \(JF(0)=0\).
-Its zero reads at both sites of each complete left pair give
-\(JF(0)=JF(k)=0\) and \(S(0)=S(k)=0\). The actual second primitive \(A^2v\) also vanishes on those pairs.
-At grade six its reduced scalar part is \(J^2F-\theta\Pi\), where
-\(\theta\) is constant. The two zero reads at the complete label 0
-force \(\theta=0\), because \(J^2F(0)=0\) and \(\Pi(0)\ne0\).
-The same argument at \(k\) now gives \(J^2F(k)=0\).
-
-Take \(F\) monic. The polynomial \(J^2F\) has triple roots at 0 and
-\(k\), since both successive primitives and \(F\) vanish there.
-Its leading coefficient is \(1/30\), so
+At those three split labels the primitive reads are both zero on
+the earlier active site. Eliminating its actual cubic value gives
+\(\alpha J^2F-\ell JF=0\) at each of the three labels. After
+division by \(M^2\), the resulting quadratic
 \[
-                  J^2F=\frac{X^3(X-k)^3}{30}.
+                       \alpha M/30-\ell M'/10
 \]
-Taking two derivatives gives
-\(F=X(X-k)(X^2-kX+k^2/5)\), which fixes the two split clocks.
-
-The third primitive cannot have a zero square-defect coefficient.
-In grade seven its reduced scalar part is \(J^3F-\Pi D\), where \(D\)
-is affine. The complete label 0 gives \(D(0)=0\), while the complete
-label \(k\) gives
-\[
-                     \Pi(k)D(k)=-\frac{k^7}{4200},
-\]
-by integrating \(J^2F\). Thus the coefficient of the actual square
-defect is a nonzero multiple of the clock.
-
-There is also a constraint at row 9. Write \(x=c_8\), \(y=c_9\),
-and \(a=A_{99}\ne0\). Since \(z\) vanishes through row 8 and
-\(v_9=F(y)\ne0\), the actual equation \((Lv)_9=0\) gives
-\[
-                     (y-x-a)z_9=(y-x)aF(y).
-\]
-Thus the primitive has nonzero read at row 9 and \(a\ne y-x\).
-For a scalar-only formulation, let \(P\) be the monic polynomial
-with the five roots \(0,k,s,t,x\). Since \(S\) is proportional to
-the fifth's \(d\)-coefficient \(p\), choose \(\alpha\) so that
-\(S=\alpha p\). Then \(z-\alpha u\) has scalar-only reads and
-vanishes through row 8, so
-\[
-                         JF-\alpha G=\beta P .
-\]
-The nonzero row-9 read forces \(\beta\ne0\). Differentiating at
-\(e=0,k\), where \(F(e)=0\), and using \(G=-ph\) gives
-\[
-           \alpha p'(e)h(e)=\beta P'(e),\qquad e=0,k .
-\]
-In particular \(\alpha,h(0),h(k)\) are all nonzero.
-The reflected statements hold for \(r_5=13\) with rows 12 and 13
-both split, using the reflected clock \(1-X\).
-
-If both reflected and forward configurations hold, they cannot
-select the same two split labels before their respective fourth
-pivots. The two split labels determine the midpoint and the length
-of the complete-pair interval. Equality would make the unordered
-complete-left and complete-right label sets identical, contrary to
-their disjointness.
+must therefore vanish identically. But at \(X=k/2\) the second
+term vanishes and the first does not. This proves the exclusion.
+No commutator equation or additional order conditions are needed
+for this last case.

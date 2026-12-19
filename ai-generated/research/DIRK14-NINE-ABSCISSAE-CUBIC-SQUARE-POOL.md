@@ -807,3 +807,46 @@ scalar model of the pure-clock column \(z-\alpha u\) vanishing
 through 8, and this column has nonzero ninth read.
 Differentiating at zero, where \(F(0)=0\), gives
 \(\alpha p'(0)h(0)\ne0\). Both conclusions reflect.
+
+### The complete-first mixed border reduces to a two-dimensional primitive map
+
+Suppose row 8 completes the nonorigin pair at \(a\), and row 9 is
+split. Let \(M=X(X-a)\), and let \(P\) be the monic hull of the
+five labels through row 8: the two complete labels and the three
+earlier splits. The grade-five columns vanishing through row 8
+are exactly the span of \(u\) and \(P(C)\mathbf1\). The grade-six
+columns with that same zero prefix are exactly the span of those
+two columns and their clock multiples. Moreover the grade-six
+cubic coefficients of their two actual primitives span
+\(M\mathcal P_1\).
+
+For the fifths, the complete pairs force the cubic coefficient
+to be proportional to \(p\). Subtract the corresponding multiple
+of \(u\); the remaining scalar polynomial must vanish on the five
+prefix labels, hence is a multiple of \(P\). At grade six the
+constant square-defect correction is zero: the literal origin
+forces the scalar model to vanish at zero, and the two active
+zero-clock reads then force the constant correction to vanish
+since \(\Pi(0)\ne0\). The two complete pairs now require both
+polynomial coefficients to be divisible by \(M\).
+Subtract an affine multiple of \(u\) to remove the cubic
+coefficient; the remaining pure polynomial is an affine
+multiple of \(P\). These decompositions are on actual stages.
+
+For any fifth in the resulting two-dimensional space, its scalar
+model \(g\in\operatorname{span}(G,P)\) vanishes at \(0,a\).
+Its actual primitive still vanishes through row 8, hence has
+scalar part \(Jg\) divisible by \(M^2\). If its cubic coefficient
+were zero, \(Jg\) would also vanish at all three earlier split
+labels, giving seven roots counted with multiplicity in degree
+at most six. Thus \(g=0\), which forces the original column to
+be zero: \(G\) is nonzero at the split labels, whereas \(P\)
+vanishes there. This proves that the primitive's cubic
+coefficient is an isomorphism onto the two-dimensional
+space \(M\mathcal P_1\).
+
+In particular \(JG(a)=JP(a)=0\): both \(h\) and the cubic
+factor \(P/M\) have zero integral against \(X(a-X)\) between
+the two complete clocks. At least one of the three earlier
+split clocks therefore lies strictly between \(0\) and \(a\).
+These are necessary tests for this chronology, not an exclusion.

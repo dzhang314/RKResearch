@@ -767,3 +767,43 @@ opposite anchor \(H(1)=0\). Write it as \(X(1-X)R(X)\), with
 \(R\ne0\) of degree at most four. As \(h\) is a nonzero multiple
 of \(X^m\), taking \(P=R\) gives a strictly positive integral
 of \(X^{m+1}(1-X)R(X)^2\) equal to zero.
+
+### The mixed border has a nonzero first primitive at row 9
+
+In either surviving mixed layout, the fourth \(v\) has \(z=Av\)
+starting at row 9. To see this, write \(a\ne0\) for the nonorigin
+complete left clock and \(x,y\) for the distinct clocks at 8 and 9.
+The ninth equation of \(Lv=0\) reads
+\[
+                   (y-x-A_{99})z_9=(y-x)A_{99}v_9 .
+\]
+Indeed \(z\) vanishes through 8, so the commutator sees the single
+earlier term \((y-x)A_{98}v_8\), and \((A^2v)_9=A_{99}z_9\).
+In particular \(z_9=0\) would imply \(v_9=0\).
+
+If row 9 completes the pair at \(a\), this would force \(Q(a)=0\)
+from its two unequal cubic reads. The earlier complete origin
+already gives \(Q(0)=0\). The resulting pure quartic \(F\)
+would vanish at the origin, \(a\), and the three split labels
+before row 8, a contradiction.
+
+Otherwise row 9 is split. If both \(z_9,v_9\) vanish, \(v\)
+vanishes at all four split sites on the left and at the complete
+origin, so \(F+hQ=0\) in degree at most four. Meanwhile \(z\)
+vanishes on all six left labels, so \(JF+hS=0\) in degree at most
+five. The two complete pairs give \(S\) proportional to \(X(X-a)\),
+and the origin gives \(Q\) proportional to \(X\).
+The anchored monomial corollary forbids
+\(JF\) proportional to \((X-a)F\), proving \(z_9\ne0\).
+
+This second chronology also requires \(h(0)\ne0\).
+Here row 8 completes the nonorigin pair, so both complete labels
+appear through 8, forcing \(S=\alpha p\). If \(\alpha=0\),
+the primitive \(JF\) would vanish doubly at zero, at \(a\),
+and at the three split labels before row 8, impossible in
+degree five. Moreover \(JF-\alpha G\) is a nonzero multiple
+of the monic hull of those five distinct labels: it is the
+scalar model of the pure-clock column \(z-\alpha u\) vanishing
+through 8, and this column has nonzero ninth read.
+Differentiating at zero, where \(F(0)=0\), gives
+\(\alpha p'(0)h(0)\ne0\). Both conclusions reflect.

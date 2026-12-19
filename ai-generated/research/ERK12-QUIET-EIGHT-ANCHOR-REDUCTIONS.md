@@ -1087,15 +1087,11 @@ from \(E_4\) to \(E_5\) now gives
  \int_Y^1 p_\chi(z)\,\mathrm dz
       =\frac{\alpha}{\lambda_0}(Y-s)p_\chi(Y).
 \]
-The scalar \(p_\chi\ne0\) since \(p(c)=f_{11}\ne0\), so
-\(\alpha\ne0\). Differentiating and comparing powers of \(Y-s\)
-shows that at most one coefficient of \(p_\chi\) can be nonzero:
-its coefficient of degree \(j\) can be nonzero only when
-\(-1=(\alpha/\lambda_0)(j+1)\).
-But \(p_\chi\) vanishes at the two distinct earlier proper living
-clocks \(b_1,b_2\), at least one of which differs from \(s\).
-A nonzero monomial in \(Y-s\) cannot do that. This excludes active
-raw10.
+Here \(p_\chi\ne0\) since \(p(c)=f_{11}\ne0\). The
+[anchored monomial corollary](ANCHORED-PRIMITIVE-DIVISIBILITY.md)
+forces \(s=1\) and \(p_\chi\) to be a nonzero multiple of a power
+of \(Y-1\). This contradicts its vanishing at the earlier proper
+living clock \(b_1\) and excludes active raw10.
 
 Together with the quiet raw10 and living10 exclusions, this removes
 the different-clock layout with \(s\notin\{c,r\}\). The surviving

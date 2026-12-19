@@ -432,11 +432,14 @@ omitting a zero component from the maximum. Since the original fifth is such a m
 
 If \(t\le4\), the polynomial \(G_*^2+\Sigma G_*p_*+\Pi p_*^2\) has degree at most eight. It vanishes on the prefix abscissae, with a double root when both active rows occur there, by the same two-read argument. It is identically zero, so \(p_*\ne0\) and \(h=-G_*/p_*\) is a polynomial: a rational root of the monic equation \(h^2-\Sigma h+\Pi=0\) lies in \(\mathbb R[X]\). Its complementary factor is \(\Sigma-h\). Their product is \(\Pi=\eta D_6\) of degree six and their sum has degree at most three, so both have degree three. In particular \(h\) has three distinct roots in \((0,1)\).
 
-Now \(G=-hp\). The actual \(Au\) also vanishes on the prefix and belongs to \(E_6\), and its active scalar part after reduction is \(R=JG-\alpha\Pi\) for some \(\alpha\in\mathbb R\). The proportionality forces \(R=-hS\), so \(h\) divides \(JG\). The anchored \(JG\) vanishes at zero and at the three proper roots of \(h\). Rolle's theorem gives a zero of \(G=-hp\) in each of the three open intervening intervals, with no zero of \(h\) there. This contradicts \(\deg p\le2\): \(p\ne0\) in this case.
+Now \(G=-hp\). The actual \(Au\) also vanishes on the prefix and belongs to \(E_6\), and its active scalar part after reduction is \(R=JG-\alpha\Pi\) for some \(\alpha\in\mathbb R\). The proportionality forces \(R=-hS\), so \(h\) divides \(JG\). The [anchored primitive lemma](ANCHORED-PRIMITIVE-DIVISIBILITY.md)
+applied to \(G=-hp\) gives \(\deg p\ge3\): the three distinct
+roots of \(h\) are nonzero, so its radical together with the anchor
+has degree four. This contradicts \(\deg p\le2\).
 
 Hence \(t=5\), and the reduced pair for any such sixth is an affine multiple of the reduced pair for \(u\). The full vector is the same affine multiple of \(u\): both sides vanish at the initial literal row, and the terminal axis alone is not in \(E_6\). For the latter fact, any \(E_6\) column supported only at the literal endpoints has zero reduced pair by the nine distinct abscissae and two unequal reads. Its model is then a multiple of \(\Pi\), whose initial value is nonzero unless the multiple is zero.
 
-In particular \(Au=(\alpha+\beta C)u\). Its scalar model is \(JG=(\alpha+\beta X)G\). Here \(G(0)=0\) and \(G\ne0\); a pure \(d\,p(C)\) clearing nine active rows would have at least five distinct roots of \(p\). Comparison of the lowest power and then all coefficients forces \(G=kX^n\) and \(Au=Cu/(n+1)\). The actual diagonal at \(r_3\) is zero, so \(c_{r_3}=0\). The vector \(Cu\) is nonzero by its scalar model but vanishes through \(r_3\). The genuine sixth starting at \(r_4\) is in \(\operatorname{span}(u,Cu)\) by the same prefix argument. Its read at \(r_3\) is zero, so it is a nonzero multiple of \(Cu\).
+In particular \(Au=(\alpha+\beta C)u\). Its scalar model is \(JG=(\alpha+\beta X)G\). Here \(G(0)=0\) and \(G\ne0\); a pure \(d\,p(C)\) clearing nine active rows would have at least five distinct roots of \(p\). The anchored monomial corollary gives \(G=kX^n\), so \(JG=XG/(n+1)\) and \(Au=Cu/(n+1)\). The actual diagonal at \(r_3\) is zero, so \(c_{r_3}=0\). The vector \(Cu\) is nonzero by its scalar model but vanishes through \(r_3\). The genuine sixth starting at \(r_4\) is in \(\operatorname{span}(u,Cu)\) by the same prefix argument. Its read at \(r_3\) is zero, so it is a nonzero multiple of \(Cu\).
 
 Finally \(Lu=0\) and the formula for \(Au\) give \(A(Cu)=C^2u/(n+2)\). At the first nonzero coordinate of \(Cu\), now \(r_4\), lower triangularity forces \(A_{r_4r_4}=c_{r_4}/(n+2)\ne0\), contrary to the pivot being a zero diagonal. Reflection gives \(r_4\ge11\).
 
@@ -488,10 +491,10 @@ Since \(JG(0)=0\) and \(\Pi(0)\ne0\), it follows that \(\alpha=0\).
 Now \(h\) divides \(JG\), and \(JG\) vanishes at both roots of \(p\).
 The polynomial \(G=-ph\) is nonzero, since its vanishing would force
 the nonzero cubic value times the nonzero \(p\) at a left split site
-to vanish. Every complex root of \(G\) is therefore a root of \(JG\).
-As \((JG)'=G\), each such root has multiplicity exactly one greater
-in \(JG\) than in \(G\). But \(\deg JG=\deg G+1\), so \(G\) could have
-at most one distinct root, whereas \(p\) has two. Thus \(A_{11,10}\ne0\).
+to vanish. Thus \(G\mid JG\), impossible by the
+[anchored primitive lemma](ANCHORED-PRIMITIVE-DIVISIBILITY.md)
+with \(Q=1\), since \(p\) has two distinct roots.
+Therefore \(A_{11,10}\ne0\).
 
 In fact \(\lambda\ne0\): otherwise the zero read at row 10 and
 \(u_{10}=p(\xi)(d_{10}-h(\xi))\ne0\) would force \(S(\xi)=0\),
@@ -688,21 +691,19 @@ If \((Av)_9\) were zero, \(JF+hS\) would vanish at all six left
 clocks, which forces it to vanish identically in degree at most five.
 The two complete pairs would also force \(S\) to be a multiple
 of \(X(X-a)\). This makes \(JF\) proportional to \((X-a)F\),
-impossible at zero, where taking a primitive raises the vanishing
-multiplicity and multiplication by \(X-a\) does not.
+impossible by the anchored monomial corollary, since \(a\ne0\).
 Thus \((Av)_9\ne0\); the ninth equation of \(Lv=0\), using
 \(v_9=0\) and \((Av)_8=0\), forces \(A_{99}=b-a=-a\).
 
 If \(b\ne0\), then \(JF+hS\) vanishes at the four splits, at
 the complete clock \(a\) and at zero. Hence \(JF=-hS\).
 It follows that \(S\) is a nonzero multiple of \(X(X-a)\):
-it vanishes at \(a\) by the complete pair and at zero by comparing
-the multiplicities of \(h\) and its primitive product \(JF\).
-Every root of \(h\) must be a root of \(S\), as follows either
-from that same multiplicity comparison for \((JF)'=F=-hQ\)
-or from \(h\mid h'S\). Since \(h(a)\ne0\), its only root is
-zero, giving the stated monomial. If \((Av)_9=0\) then the
+the complete pair gives the root \(a\), and the anchored primitive
+lemma gives the root zero and all factors of the radical of \(h\).
+Since \(h(a)\ne0\), the only possible irreducible factor is \(X\),
+giving the stated monomial. If \((Av)_9=0\) then the
 second complete pair would give \(S(b)=0\), which is impossible.
+
 If instead exactly one of rows 8 and 9 finishes a complete left
 pair, the *other* complete left pair must be at clock zero.
 To see this, let \(a\) be the clock completed at row 8 or 9 and
@@ -722,10 +723,8 @@ pair at \(a\).
 Now \(Av\) vanishes through row 8, so \(JF+hS\) vanishes at the
 three earlier split clocks, both complete left clocks, and zero.
 These six roots force \(JF=-hS\). The complete pairs give two
-roots \(a,k\) of \(S\), and comparison of vanishing multiplicities
-at zero gives a third: \(F=-hQ\) and \(JF(0)=0\) imply the primitive
-is divisible by a strictly higher power of \(X\) than \(h\).
-But \(S\) is nonzero and at most quadratic. This excludes the case
+roots \(a,k\) of \(S\), and the anchored primitive lemma gives a third
+root at zero. But \(S\) is nonzero and at most quadratic. This excludes the case
 \(a,k\ne0\), leaving \(k=0\) as claimed. The argument reflects.
 
 ### The border requires a complete origin pair

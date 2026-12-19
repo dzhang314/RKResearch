@@ -585,3 +585,33 @@ Yet the pairing is supported only at 11 and equals
 This proves \(r_2\ne9\). Reflection gives \(r_5\ne12\) in the
 common normalized spaces. No over-budget cubic-marked
 fifth/fifth pairing is used.
+
+### A one-row gap cannot finish a complete pair
+
+In this same exact four-split case, if \(r_2=8\), then rows 8 and 9
+have different clocks. The reflected assertion holds for \(r_5=13\)
+and rows 12 and 13. This does not exclude a fourth pivot at row 8
+with a different clock at row 9.
+
+Otherwise rows 8 and 9 are a complete left pair at \(\ell\). Take the
+actual anchored fourth \(v\) starting at row 8 and write its reduced
+active reads as \(F+dQ\), with degrees at most four and one.
+The other complete left label and the four earlier split rows force
+\(F+hQ=0\), exactly as in the bordering-pivot argument, with \(Q\) a
+nonzero linear polynomial whose root is that other complete label.
+In particular \(v_{10}\ne0\).
+
+Let \(z=Av\). It vanishes through row 8 because the current diagonal is
+zero. At row 9 the commutator \(CA-AC\) vanishes on \(v\) because the
+two donor clocks agree. Thus \((Lv)_9=0\) reads \(A_{99}z_9=0\).
+The diagonal at 9 is nonzero by the consecutive interior pivot
+positions \(r_2=8,r_3=10\), so \(z_9=0\).
+
+At row 10, \((A^2v)_{10}=0\). The equation \((Lv)_{10}=0\)
+multiplies the combined contribution from rows 8 and 9 by
+\(\xi-\ell\ne0\), so \(z_{10}=0\).
+The same equation at row 11 kills the combined contribution
+from 8 and 9 there, leaving \(z_{11}=A_{11,10}v_{10}\ne0\).
+The paid grade-thirteen pairing of \(d\odot z\) with \(w\) now
+has just the nonzero term \(b_{11}d_{11}z_{11}w_{11}\), a contradiction.
+Reflection gives the opposite exclusion.

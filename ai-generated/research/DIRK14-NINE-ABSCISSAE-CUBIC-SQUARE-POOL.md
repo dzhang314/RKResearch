@@ -537,3 +537,51 @@ none of the four split labels. The opposite system interchanges
 the two complete-pair hulls and uses the opposite sign on the
 derivative. These are necessary tests; they do not exclude the
 complete-endpoint case or improve the unrestricted stage bound.
+
+### A fourth pivot cannot border the middle pair
+
+In the same four-split case, the previous interior zero \(r_2\)
+cannot be physical 9, and the next interior zero \(r_5\) cannot
+be physical 12. Thus the remaining central four-split layouts
+satisfy \(r_2\le8\) and \(r_5\ge13\). This is a positional
+exclusion, not an exclusion of the full case.
+
+Suppose \(r_2=9\). Take its actual anchored fourth \(v\in\ker L\),
+where \(L=CA-AC-A^2\), starting at 9. Write its active components
+as \(F+dQ\) with \(\deg F\le4,\deg Q\le1\), in the common
+normalized fourth space. If row 9 is the earlier row of a split
+pair, all through8 include both complete left pairs and three
+split rows, at five different abscissae. The complete pairs
+force \(Q=0\); then the five abscissae force \(F=0\), contrary
+to \(v_9\ne0\).
+
+Otherwise row 9 belongs to a complete left pair, at abscissa
+\(\ell\). The other complete left pair, at \(k\ne\ell\), gives
+\(F(k)=Q(k)=0\) from its two earlier rows. On the earlier row of
+each of the four split pairs, \(d=h\) by the established
+factorization. Thus \(F+hQ\), of degree at most four, vanishes
+at those four distinct abscissae and at \(k\). It is identically
+zero. Hence \(Q\ne0\) and is proportional to \(X-k\).
+At the central abscissa \(\xi\) it is nonzero, and
+\[
+ v_{10}=Q(\xi)(d_{10}-h(\xi))\ne0
+\]
+by the corresponding nonzero component of \(u\).
+
+The three diagonal entries at 9, 10 and 11 are zero. Therefore
+\((Av)_9=0\) and \((A^2v)_{10}=0\); the actual equation
+\((Lv)_{10}=0\) gives
+\((\xi-\ell)A_{10,9}v_9=0\), hence \(A_{10,9}=0\).
+Now \(Av\) vanishes through10, so \((A^2v)_{11}=0\).
+The next component of \(Lv=0\) gives \(A_{11,9}=0\), and thus
+\((Av)_{11}=A_{11,10}v_{10}\ne0\) by the already proved
+nonzero central coupling.
+
+Pair \(d\odot Av\) with the actual opposite fifth \(w\).
+The cubic has zero scalar model, and the total grade
+\(3+(4+1)+5=13\) is paid by ordinary order fourteen.
+Yet the pairing is supported only at 11 and equals
+\(b_{11}d_{11}A_{11,10}v_{10}w_{11}\ne0\).
+This proves \(r_2\ne9\). Reflection gives \(r_5\ne12\) in the
+common normalized spaces. No over-budget cubic-marked
+fifth/fifth pairing is used.

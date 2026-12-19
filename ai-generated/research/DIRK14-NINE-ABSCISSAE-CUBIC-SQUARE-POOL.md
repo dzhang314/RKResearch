@@ -715,8 +715,26 @@ The displayed clock in the latter case follows by differentiating
 \(JF=-hS\) and using \(F=-hQ\).
 
 If instead exactly one of rows 8 and 9 finishes a complete left
-pair, it cannot be the pair at clock zero. Otherwise before row 8
-the other complete pair and one active origin copy would force
-two different roots of \(Q\), so \(Q=0\). The resulting
-quartic \(F\) would have five distinct roots: the two complete
-clocks and the three split clocks already seen.
+pair, the *other* complete left pair must be at clock zero.
+To see this, let \(a\) be the clock completed at row 8 or 9 and
+\(k\) the one already complete through row 7. The prefix through
+7 contains three split clocks, the pair at \(k\), and one active
+site at \(a\).
+
+If \(a=0\), the earlier origin site and the complete pair at \(k\)
+force two different roots of \(Q\), so \(Q=0\). Then \(F\) has five
+roots (the three split clocks and \(a,k\)), impossible in degree four.
+If instead both \(a,k\ne0\), we have \(h(0)=0\). The three split
+clocks, \(k\), and zero give five roots of \(F+hQ\), which must
+therefore vanish identically. Row 8 cannot then be the fourth
+split row, since \(v_8\) would vanish there. It must complete the
+pair at \(a\).
+
+Now \(Av\) vanishes through row 8, so \(JF+hS\) vanishes at the
+three earlier split clocks, both complete left clocks, and zero.
+These six roots force \(JF=-hS\). The complete pairs give two
+roots \(a,k\) of \(S\), and comparison of vanishing multiplicities
+at zero gives a third: \(F=-hQ\) and \(JF(0)=0\) imply the primitive
+is divisible by a strictly higher power of \(X\) than \(h\).
+But \(S\) is nonzero and at most quadratic. This excludes the case
+\(a,k\ne0\), leaving \(k=0\) as claimed. The argument reflects.

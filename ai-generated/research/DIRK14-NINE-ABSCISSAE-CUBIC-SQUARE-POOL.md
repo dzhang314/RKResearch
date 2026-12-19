@@ -703,17 +703,6 @@ from that same multiplicity comparison for \((JF)'=F=-hQ\)
 or from \(h\mid h'S\). Since \(h(a)\ne0\), its only root is
 zero, giving the stated monomial. If \((Av)_9=0\) then the
 second complete pair would give \(S(b)=0\), which is impossible.
-In this nonorigin case the earlier site's equation at \(b\)
-therefore imposes the alternative
-\[
- h(b)h^\ast(b)=\Pi(b)
- \quad\text{or}\quad
- b=\frac{m+1}{m+2}a,
-\]
-because either its cubic equals \(h(b)\) or \(Q(b)=0\).
-The displayed clock in the latter case follows by differentiating
-\(JF=-hS\) and using \(F=-hQ\).
-
 If instead exactly one of rows 8 and 9 finishes a complete left
 pair, the *other* complete left pair must be at clock zero.
 To see this, let \(a\) be the clock completed at row 8 or 9 and
@@ -739,18 +728,21 @@ is divisible by a strictly higher power of \(X\) than \(h\).
 But \(S\) is nonzero and at most quadratic. This excludes the case
 \(a,k\ne0\), leaving \(k=0\) as claimed. The argument reflects.
 
-### With no complete origin, the second completed pair has a fixed clock ratio
+### The border requires a complete origin pair
 
-In the preceding two-completion case with \(a,b\ne0\), the second
-alternative is necessary:
-\[
-                 b=\frac{m+1}{m+2}a,\qquad A_{99}=b-a.
-\]
-In particular \(h(b)h^\ast(b)\ne\Pi(b)\). This also reflects.
-The key is to pair a whole pencil of grade-five columns with the
-opposite fifth, rather than evaluate a single primitive.
+The two-completion case with \(a,b\ne0\) is impossible. Thus in every
+remaining layout with \(r_2=8\) the origin is a complete left pair;
+in the reflected case with \(r_5=13\), one is a complete right pair.
 
-Suppose instead that \(h(b)h^\ast(b)=\Pi(b)\). For any polynomial
+In the nonorigin case just reduced to \(h\) proportional to \(X^m\),
+the first copy of \(b\) already occurs before row 8, so its \(Av\) read
+is zero. Because \(JF=-hS\) and \(S\) is a nonzero multiple of
+\(X(X-a)\), that row's cubic value equals \(h(b)\). Consequently
+\(h(b)h^\ast(b)=\Pi(b)\), as already holds at \(a\) and the four splits.
+The key now is to pair a whole pencil of grade-five columns with
+the opposite fifth, rather than evaluate a single primitive.
+
+For any polynomial
 \(K\) of degree at most two, the actual column
 \((d-h(C)\mathbf1)\odot K(C)\mathbf1\) has grade at most five and
 scalar model \(-hK\). Its pointwise product with \(w\) vanishes
@@ -777,6 +769,3 @@ opposite anchor \(H(1)=0\). Write it as \(X(1-X)R(X)\), with
 \(R\ne0\) of degree at most four. As \(h\) is a nonzero multiple
 of \(X^m\), taking \(P=R\) gives a strictly positive integral
 of \(X^{m+1}(1-X)R(X)^2\) equal to zero.
-
-It follows that \(Q(b)=0\) and \(v_9=0\), so the already nonzero
-\((Av)_9\) and the ninth commutator equation give \(A_{99}=b-a\).

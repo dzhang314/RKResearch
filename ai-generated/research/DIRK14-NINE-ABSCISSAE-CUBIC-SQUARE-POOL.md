@@ -738,3 +738,45 @@ at zero gives a third: \(F=-hQ\) and \(JF(0)=0\) imply the primitive
 is divisible by a strictly higher power of \(X\) than \(h\).
 But \(S\) is nonzero and at most quadratic. This excludes the case
 \(a,k\ne0\), leaving \(k=0\) as claimed. The argument reflects.
+
+### With no complete origin, the second completed pair has a fixed clock ratio
+
+In the preceding two-completion case with \(a,b\ne0\), the second
+alternative is necessary:
+\[
+                 b=\frac{m+1}{m+2}a,\qquad A_{99}=b-a.
+\]
+In particular \(h(b)h^\ast(b)\ne\Pi(b)\). This also reflects.
+The key is to pair a whole pencil of grade-five columns with the
+opposite fifth, rather than evaluate a single primitive.
+
+Suppose instead that \(h(b)h^\ast(b)=\Pi(b)\). For any polynomial
+\(K\) of degree at most two, the actual column
+\((d-h(C)\mathbf1)\odot K(C)\mathbf1\) has grade at most five and
+scalar model \(-hK\). Its pointwise product with \(w\) vanishes
+on all active pairs except possibly the central one: by the cubic
+pair law it equals \(Kq(hh^\ast-\Pi)\), zero at all four splits
+and \(a,b\) by hypothesis and at the complete right clocks by
+\(q=0\). The two literal reads also vanish: \(h(0)=0\) and \(w_{20}=0\).
+
+Choosing \(K=(X-\xi)T\) for arbitrary affine \(T\) kills the central
+pair as well. The paid scalar pairing against \(w\), with any
+additional clock power through degree three, gives
+\[
+          \int_0^1 h(X)H(X)(X-\xi)P(X)\,\mathrm dX=0,
+          \qquad \deg P\le4 .
+\]
+Indeed products of an affine \(T\) and a test of degree at most three
+span all polynomials through degree four. The total grade is at most
+\(5+5+3=13\).
+
+The zero clock is neither complete left nor split, so it is either
+central or complete right. Thus \((X-\xi)H(X)\) vanishes at zero
+(by \(\xi=0\) or \(q(0)=0\)), and it vanishes at one by the
+opposite anchor \(H(1)=0\). Write it as \(X(1-X)R(X)\), with
+\(R\ne0\) of degree at most four. As \(h\) is a nonzero multiple
+of \(X^m\), taking \(P=R\) gives a strictly positive integral
+of \(X^{m+1}(1-X)R(X)^2\) equal to zero.
+
+It follows that \(Q(b)=0\) and \(v_9=0\), so the already nonzero
+\((Av)_9\) and the ninth commutator equation give \(A_{99}=b-a\).

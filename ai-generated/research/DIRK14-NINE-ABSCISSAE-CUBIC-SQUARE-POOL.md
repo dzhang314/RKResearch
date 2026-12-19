@@ -615,3 +615,62 @@ from 8 and 9 there, leaving \(z_{11}=A_{11,10}v_{10}\ne0\).
 The paid grade-thirteen pairing of \(d\odot z\) with \(w\) now
 has just the nonzero term \(b_{11}d_{11}z_{11}w_{11}\), a contradiction.
 Reflection gives the opposite exclusion.
+
+### A midpoint constraint when the one-row gap contains two split rows
+
+Suppose instead that \(r_2=8\) and both rows 8 and 9 in this
+four-split case belong to split pairs. Then the origin is a complete
+left label. If \(k\) is the other complete left label and \(s,t\)
+are the two split labels represented before row 8, then
+\[
+                  (s-k/2)(t-k/2)=-k^2/20 .
+\]
+In particular \(s,t\) straddle the midpoint of the complete pair
+labels \(0,k\), and at least one lies strictly between \(0\) and \(k\).
+This is a necessary condition for this layout, not its exclusion.
+
+Indeed rows 2 through 7 now contain both complete left pairs and
+the earlier two split rows. For the anchored grade-four pivot
+\(v=F(C)\mathbf1+d\odot Q(C)\mathbf1\), the two unequal cubic reads at
+each complete pair force \(Q\), of degree at most one, to vanish
+identically. The nonzero quartic \(F\) vanishes at the four earlier
+labels and at the literal origin. Since neither earlier split
+label can be zero, the origin must be one of the two complete left
+labels. Consequently \(F\) is proportional to
+\(X(X-k)(X-s)(X-t)\).
+
+The actual primitive \(z=Av\) has grade five, hence reduced reads
+\(JF+dS\), with \(\deg S\le2\) and \((JF)'=F\), \(JF(0)=0\).
+Its zero reads at both sites of each complete left pair give
+\(JF(0)=JF(k)=0\) and \(S(0)=S(k)=0\). Substituting \(X=ku\) in
+\(\int_0^k F(X)\,\mathrm dX=0\) leaves the vanishing weighted inner
+product of \(u-s/k\) and \(u-t/k\) against \(u(1-u)\) on \([0,1]\).
+The normalized weight has mean \(1/2\) and variance \(1/20\),
+so this is exactly the midpoint identity. If both labels were
+outside the open interval with endpoints \(0,k\), their distances
+from its midpoint would each be at least \(|k|/2\), which the identity
+forbids.
+
+There is also a constraint at row 9. Write \(x=c_8\), \(y=c_9\),
+and \(a=A_{99}\ne0\). Since \(z\) vanishes through row 8 and
+\(v_9=F(y)\ne0\), the actual equation \((Lv)_9=0\) gives
+\[
+                     (y-x-a)z_9=(y-x)aF(y).
+\]
+Thus the primitive has nonzero read at row 9 and \(a\ne y-x\).
+For a scalar-only formulation, let \(P\) be the monic polynomial
+with the five roots \(0,k,s,t,x\). Since \(S\) is proportional to
+the fifth's \(d\)-coefficient \(p\), choose \(\alpha\) so that
+\(S=\alpha p\). Then \(z-\alpha u\) has scalar-only reads and
+vanishes through row 8, so
+\[
+                         JF-\alpha G=\beta P .
+\]
+The nonzero row-9 read forces \(\beta\ne0\). Differentiating at
+\(e=0,k\), where \(F(e)=0\), and using \(G=-ph\) gives
+\[
+           \alpha p'(e)h(e)=\beta P'(e),\qquad e=0,k .
+\]
+In particular \(\alpha,h(0),h(k)\) are all nonzero.
+The reflected statements hold for \(r_5=13\) with rows 12 and 13
+both split, using the reflected clock \(1-X\).

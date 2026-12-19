@@ -1017,6 +1017,91 @@ This is impossible. The only still-open physical10 role in this
 different-clock layout is active raw (or the separate equal
 both-raw reduction if \(s=r\)).
 
+### Physical10 cannot be active raw
+
+Keep the same distinct mixed checkpoint and canonical different-clock
+living11/raw12 layout. Let \(s=Y_{10}\) and assume physical10 is
+active raw. Then \(s\ne r\) by distinct active clock labels, and
+\(s\ne c\) by the swap argument. We show that the anchor trace
+forces a fourth-order column advancing along the one-dimensional
+fifth-order kernel. Its scalar polynomial makes that impossible.
+
+Keep \(f\in E_5\) nonzero and clearing through10, so \(f_{11}\ne0\)
+and its active restriction is nonzero. Choose \(\psi\in E_5\)
+clearing through9 with \(\psi_{10}\ne0\), as in the preceding proof.
+Write \(F,\Psi\) for their active restriction polynomials, both of
+degree at most five. The polynomial \(F\) has exactly the five
+distinct roots given by the active sites through10. The polynomial
+\((Y-s)\Psi\) vanishes at those roots as well. Hence for an affine
+polynomial \(\Lambda\) we have
+\[
+ (Y-s)\Psi=\Lambda F,\qquad
+ \Lambda(s)=\Psi(s)/F'(s)\ne0.
+\]
+The actual column \(\theta=(Y-s)\psi-\Lambda(Y)f\) belongs to
+\(E_6\). It vanishes through10 and at every active site, so its
+only possible nonzero components are at \(c,a,T\).
+
+Write \(p,p_\psi\) for the degree-five scalar polynomials of
+\(f,\psi\). The polynomial \(q=(Y-s)p_\psi-\Lambda p\) has
+degree at most six and evaluates \(\theta\) on the preterminal
+living coordinates, by the actual scalar-plus-raw decomposition
+of \(f,\psi\). It also vanishes at \(1\), the literal origin:
+the raw terms of \(E_5\) vanish there. Thus \(q\) has the six
+distinct roots \(1,b_1,b_2,g,u,t\), with \(b_1,b_2\) the two
+earlier proper living abscissae.
+
+If \(q\ne0\), it is proportional to the hull of these six roots.
+Use the same true marker \(\beta\tau\) and trace
+\((Y-e)\sigma-hN\) as in the living case. Using \(\tau_i=(Y_i-1)D_5(Y_i)\), cancel the common factors
+of \(q(Y_i)\) and the six-proper-clock hull derivative. This gives, for \(i=c,a\),
+\[
+ \sigma_i\theta_i
+   =\frac{\kappa_*}{(Y_i-e)(Y_i-Y_j)},\qquad
+       \{i,j\}=\{c,a\},
+\]
+with a nonzero common \(\kappa_*\). Their sum is nonzero because
+\(e\) misses both clocks and \(c\ne a\). Since \(\sigma_T=0\), this
+contradicts \(\sigma\theta=0\). Therefore \(q=0\).
+
+Now write \(Q_f,Q_\psi\) for the head multipliers of degree at
+most two in \(E_5=P_5\mathbf1+U+wP_2\), and let \(P_h\) be the
+true cubic giving \(w\) on the active sites. Thus
+\(F=p+P_h Q_f\), \(\Psi=p_\psi+P_h Q_\psi\).
+Subtracting \(q=0\) from the active polynomial relation and
+cancelling \(P_h\ne0\) gives
+\((Y-s)Q_\psi=\Lambda Q_f\).
+Since \(\Lambda(s)\ne0\), both \(p,Q_f\) are divisible by \(Y-s\).
+Write \(\Lambda=\lambda_0+\lambda_1(Y-s)\) and set
+\(\chi=\psi-\lambda_1 f\). Its scalar polynomial is
+\(p_\chi=\lambda_0 p/(Y-s)\), of degree at most four, and its
+head multiplier is \(\lambda_0 Q_f/(Y-s)\), of degree at most
+one. Therefore \(\chi\in P_4\mathbf1+U+wP_1=E_4\), without
+dividing any actual tableau component by \(Y_i-s\).
+
+The actual \(\chi\) clears through9, so strictness puts
+\(A\chi\in E_5\) in the line clearing through10. Thus
+\(A\chi=\alpha f\). The ordinary primitive model for the advance
+from \(E_4\) to \(E_5\) now gives
+\[
+ \int_Y^1 p_\chi(z)\,\mathrm dz
+      =\frac{\alpha}{\lambda_0}(Y-s)p_\chi(Y).
+\]
+The scalar \(p_\chi\ne0\) since \(p(c)=f_{11}\ne0\), so
+\(\alpha\ne0\). Differentiating and comparing powers of \(Y-s\)
+shows that at most one coefficient of \(p_\chi\) can be nonzero:
+its coefficient of degree \(j\) can be nonzero only when
+\(-1=(\alpha/\lambda_0)(j+1)\).
+But \(p_\chi\) vanishes at the two distinct earlier proper living
+clocks \(b_1,b_2\), at least one of which differs from \(s\).
+A nonzero monomial in \(Y-s\) cannot do that. This excludes active
+raw10.
+
+Together with the quiet raw10 and living10 exclusions, this removes
+the different-clock layout with \(s\notin\{c,r\}\). The surviving
+legal swap at \(s=r\) leads to the separate open equal both-raw
+layout. No unrestricted stage bound is changed.
+
 ## Quiet eight anchors, repeated 13/14: true cut and inherited two-density exclusion
 
 **Exact scope.** Real strict aligned width-19 ordinary ERK12 in the tracked quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, quiet living15/active raw16, eight anchors and three active preterminal anchors. The actual checkpoint **repeats**: quiet living13/active raw14 at \(x=q_*\), with its original **nonzero \(A_{14,13}\)**. No distinct-checkpoint cut or proof is used. This narrows physical11/12 and excludes the two active raws by an existing real determinant. It is not an exclusion of repeated 13/14, a formal proof, or a new replay.

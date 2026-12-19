@@ -616,18 +616,18 @@ The paid grade-thirteen pairing of \(d\odot z\) with \(w\) now
 has just the nonzero term \(b_{11}d_{11}z_{11}w_{11}\), a contradiction.
 Reflection gives the opposite exclusion.
 
-### A midpoint constraint when the one-row gap contains two split rows
+### Two fixed split clocks in the one-row gap case
 
 Suppose instead that \(r_2=8\) and both rows 8 and 9 in this
 four-split case belong to split pairs. Then the origin is a complete
 left label. If \(k\) is the other complete left label and \(s,t\)
 are the two split labels represented before row 8, then
 \[
-                  (s-k/2)(t-k/2)=-k^2/20 .
+               \{s,t\}=
+               \left\{\frac{k}{2}\left(1-\frac1{\sqrt5}\right),
+                       \frac{k}{2}\left(1+\frac1{\sqrt5}\right)\right\}.
 \]
-In particular \(s,t\) straddle the midpoint of the complete pair
-labels \(0,k\), and at least one lies strictly between \(0\) and \(k\).
-This is a necessary condition for this layout, not its exclusion.
+These are necessary clock positions for this layout, not its exclusion.
 
 Indeed rows 2 through 7 now contain both complete left pairs and
 the earlier two split rows. For the anchored grade-four pivot
@@ -642,14 +642,30 @@ labels. Consequently \(F\) is proportional to
 The actual primitive \(z=Av\) has grade five, hence reduced reads
 \(JF+dS\), with \(\deg S\le2\) and \((JF)'=F\), \(JF(0)=0\).
 Its zero reads at both sites of each complete left pair give
-\(JF(0)=JF(k)=0\) and \(S(0)=S(k)=0\). Substituting \(X=ku\) in
-\(\int_0^k F(X)\,\mathrm dX=0\) leaves the vanishing weighted inner
-product of \(u-s/k\) and \(u-t/k\) against \(u(1-u)\) on \([0,1]\).
-The normalized weight has mean \(1/2\) and variance \(1/20\),
-so this is exactly the midpoint identity. If both labels were
-outside the open interval with endpoints \(0,k\), their distances
-from its midpoint would each be at least \(|k|/2\), which the identity
-forbids.
+\(JF(0)=JF(k)=0\) and \(S(0)=S(k)=0\). The actual second primitive \(A^2v\) also vanishes on those pairs.
+At grade six its reduced scalar part is \(J^2F-\theta\Pi\), where
+\(\theta\) is constant. The two zero reads at the complete label 0
+force \(\theta=0\), because \(J^2F(0)=0\) and \(\Pi(0)\ne0\).
+The same argument at \(k\) now gives \(J^2F(k)=0\).
+
+Take \(F\) monic. The polynomial \(J^2F\) has triple roots at 0 and
+\(k\), since both successive primitives and \(F\) vanish there.
+Its leading coefficient is \(1/30\), so
+\[
+                  J^2F=\frac{X^3(X-k)^3}{30}.
+\]
+Taking two derivatives gives
+\(F=X(X-k)(X^2-kX+k^2/5)\), which fixes the two split clocks.
+
+The third primitive cannot have a zero square-defect coefficient.
+In grade seven its reduced scalar part is \(J^3F-\Pi D\), where \(D\)
+is affine. The complete label 0 gives \(D(0)=0\), while the complete
+label \(k\) gives
+\[
+                     \Pi(k)D(k)=-\frac{k^7}{4200},
+\]
+by integrating \(J^2F\). Thus the coefficient of the actual square
+defect is a nonzero multiple of the clock.
 
 There is also a constraint at row 9. Write \(x=c_8\), \(y=c_9\),
 and \(a=A_{99}\ne0\). Since \(z\) vanishes through row 8 and
@@ -674,3 +690,10 @@ The nonzero row-9 read forces \(\beta\ne0\). Differentiating at
 In particular \(\alpha,h(0),h(k)\) are all nonzero.
 The reflected statements hold for \(r_5=13\) with rows 12 and 13
 both split, using the reflected clock \(1-X\).
+
+If both reflected and forward configurations hold, they cannot
+select the same two split labels before their respective fourth
+pivots. The two split labels determine the midpoint and the length
+of the complete-pair interval. Equality would make the unordered
+complete-left and complete-right label sets identical, contrary to
+their disjointness.

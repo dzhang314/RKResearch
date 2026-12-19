@@ -966,6 +966,57 @@ It remains nonzero even if \(d\) or \(2-m\) reduces to zero. Reduce each moment 
 This is a written and exact-arithmetic exclusion, not a Lean certificate.
 
 
+### Physical10 cannot be living
+
+Keep the same distinct mixed checkpoint and canonical different-clock
+living11/raw12 layout. The clock \(s=Y_{10}\) cannot equal \(c\) or \(r\)
+if physical10 lives, by the swap and equality exclusions above.
+The census makes physical10 quiet: the three active living sites are
+already \(g,u,t\). We use the true anchor trace to rule out this layout
+without a new scalar elimination.
+
+Choose \(\psi\in E_5\) clearing through9 with \(\psi_{10}\ne0\).
+Such a column exists since \(\dim E_5=11\) and the kernel through10
+is the line of \(f\). The restrictions of \(\psi,f\) to the active
+coordinates are polynomials of degree at most five, sharing the
+five distinct earlier active roots. Since the active restriction of
+\(f\) is nonzero, subtract a multiple of \(f\) to clear the entire
+active restriction of \(\psi\), without changing \(\psi_{10}\).
+The resulting column has support only on \(s,c,a,T\).
+Write \(b_*\) for the remaining earlier proper living clock. The
+degree-five scalar model of \(\psi\) vanishes at \(1,b_*,g,u,t\), and
+is therefore a nonzero multiple of
+\[
+ (Y-1)(Y-b_*)(Y-g)(Y-u)(Y-t).
+\]
+All its components at \(s,c,a\) are nonzero, as the living clocks are distinct.
+
+Let \(P_6\) be the hull of the six proper living clocks and
+\(Q(Y)=(Y-s)(Y-c)(Y-a)\).
+The true marker row satisfies
+\(\beta_i\tau_i=\kappa/P_6'(Y_i)\) on the six proper living sites,
+with \(\kappa\ne0\) and \(\tau_i=(Y_i-1)D_5(Y_i)\).
+Consequently, on \(s,c,a\) one has
+\[
+ \beta_iD_5(Y_i)\psi_i=\frac{\kappa_*}{Q'(Y_i)}
+\]
+for a common \(\kappa_*\ne0\).
+On these quiet sites, the true trace
+\((Y-e)\sigma-hN\) is proportional to \(\beta D_5(Y)\);
+the sole marked quiet-raw clock \(e\) is disjoint from them.
+Thus \((Y_i-e)\sigma_i\psi_i\) is proportional to
+\(1/Q'(Y_i)\) by a nonzero common factor.
+
+But \(\sigma\psi=\sigma Y\psi=0\), since
+\(\psi,Y\psi\in E_6\). Also \(\sigma_T=0\).
+The same three-point Vandermonde calculation therefore makes
+\(\sigma_i\psi_i\) itself a nonzero common multiple of
+\(1/Q'(Y_i)\). Comparing the two relations says that
+\(Y_i-e\) is constant at the three distinct clocks \(s,c,a\).
+This is impossible. The only still-open physical10 role in this
+different-clock layout is active raw (or the separate equal
+both-raw reduction if \(s=r\)).
+
 ## Quiet eight anchors, repeated 13/14: true cut and inherited two-density exclusion
 
 **Exact scope.** Real strict aligned width-19 ordinary ERK12 in the tracked quiet proper nonlocal/two-escape full-fourth length-three bank, wholly raw fifth, true terminal spill, quiet living15/active raw16, eight anchors and three active preterminal anchors. The actual checkpoint **repeats**: quiet living13/active raw14 at \(x=q_*\), with its original **nonzero \(A_{14,13}\)**. No distinct-checkpoint cut or proof is used. This narrows physical11/12 and excludes the two active raws by an existing real determinant. It is not an exclusion of repeated 13/14, a formal proof, or a new replay.

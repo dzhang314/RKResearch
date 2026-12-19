@@ -670,11 +670,9 @@ for this last case.
 
 Continue to assume \(r_2=8\). If rows 8 and 9 finish different
 complete left pairs, their clocks are \(a,b\) respectively. Then
-\(a\ne0\) and \((Av)_9\ne0\). If \(b=0\), the ninth diagonal must
-be \(-a\). If \(b\ne0\), the left split polynomial \(h\) must be
-a nonzero scalar multiple of \(X^m\), \(1\le m\le3\).
-These restrictions also reflect, and are not exclusions of
-the remaining layouts.
+\(a,b\ne0\) and the left split polynomial \(h\) must be a nonzero
+scalar multiple of \(X^m\), \(1\le m\le3\). The next section rules out
+this remaining possibility.
 
 Indeed before row 8 all four split clocks and the first copy of
 each complete clock have occurred. Write the fourth's active
@@ -686,14 +684,14 @@ give \(h(0)=0\). Hence \(F=-hQ\). The nonzero read at row 8
 now gives \(a\ne0\), \(Q(a)\ne0\), and \(h(a)\ne0\):
 at its first copy the cubic had to equal \(h(a)\).
 
-If \(b=0\), then \(Q\) is proportional to \(X\) and \(v_9=0\).
-If \((Av)_9\) were zero, \(JF+hS\) would vanish at all six left
-clocks, which forces it to vanish identically in degree at most five.
-The two complete pairs would also force \(S\) to be a multiple
-of \(X(X-a)\). This makes \(JF\) proportional to \((X-a)F\),
-impossible by the anchored monomial corollary, since \(a\ne0\).
-Thus \((Av)_9\ne0\); the ninth equation of \(Lv=0\), using
-\(v_9=0\) and \((Av)_8=0\), forces \(A_{99}=b-a=-a\).
+If \(b=0\), the first active zero-clock row gives \(S(0)=0\):
+its \(Av\) read is zero, its cubic value is nonzero, and \(JF(0)=0\).
+Hence the \(Av\) read at the second copy, row 9, is also zero.
+Then \(JF+hS\) vanishes at all six left clocks, so it vanishes
+identically in degree at most five. The two complete pairs give
+\(S\) proportional to \(X(X-a)\), and \(Q\) is proportional to \(X\).
+It follows that \(JF\) is proportional to \((X-a)F\), impossible
+by the anchored monomial corollary since \(a\ne0\).
 
 If \(b\ne0\), then \(JF+hS\) vanishes at the four splits, at
 the complete clock \(a\) and at zero. Hence \(JF=-hS\).
@@ -727,11 +725,12 @@ roots \(a,k\) of \(S\), and the anchored primitive lemma gives a third
 root at zero. But \(S\) is nonzero and at most quadratic. This excludes the case
 \(a,k\ne0\), leaving \(k=0\) as claimed. The argument reflects.
 
-### The border requires a complete origin pair
+### Only the mixed border with an earlier complete origin survives
 
-The two-completion case with \(a,b\ne0\) is impossible. Thus in every
-remaining layout with \(r_2=8\) the origin is a complete left pair;
-in the reflected case with \(r_5=13\), one is a complete right pair.
+The two-completion case with \(a,b\ne0\) is also impossible.
+Consequently, for \(r_2=8\), one of rows 8 and 9 is split and the
+other completes a nonzero pair, while both active origin rows
+occur before row 8. The reflected statement holds for \(r_5=13\).
 
 In the nonorigin case just reduced to \(h\) proportional to \(X^m\),
 the first copy of \(b\) already occurs before row 8, so its \(Av\) read

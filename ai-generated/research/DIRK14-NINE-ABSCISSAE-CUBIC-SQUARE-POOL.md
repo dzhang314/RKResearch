@@ -713,6 +713,49 @@ the opposite identity gives the corresponding guard for \(V\).
 The endpoint guards apply separately in either orientation. These
 are necessary conditions, not an exclusion of the chart.
 
+### The mirrored complete-endpoint abscissae are excluded
+
+Suppose both endpoints are complete, the other complete labels
+are \(a,1-a\) in the left and right orientations, and the central
+abscissa is \(1/2\). This symmetry is assumed only for the abscissae,
+not for the tableau or its scalar models. The case is impossible.
+
+Write \(F=JG=p^2U\), \(K=J^\ast H=q^2V\). The true \(A^2u\) vanishes
+through 11, since \(Au\) is zero through 10 and the diagonal at 11
+is zero. Its active scalar part after reducing the square defect is
+\(JF-D\Pi\), where \(D\) is affine by the seventh pure band.
+Both cubic values occur at each of \(0,a,1/2\) among those zero
+reads, so \(JF-D\Pi\) vanishes at the three abscissae. At zero this
+forces \(D(0)=0\). Eliminating the slope gives the linear constraint
+\[
+        \tfrac12 D_6(1/2) JF(a)-aD_6(a)JF(1/2)=0 .
+\]
+The same argument in the reflected variable puts \(K(1-X)\) in
+the same constrained space of \(p^2\) times quadratics, because
+\(D_6(1-X)=D_6(X)\).
+
+Apply the joint moments to the tensor product of these two
+two-dimensional spaces. In particular, the six bilinear forms
+with integrands
+\[
+ FK,\quad (X-\tfrac12)FK,\quad (JF)K,\quad
+ (X-\tfrac12)F'K',\quad (X-\tfrac12)^2F'K',\quad
+ (X-\tfrac12)^2FK'
+\]
+all vanish on the actual pair, using \(F'=G\) and \(K'=-H\).
+The [exact polynomial replay](../tools/check-dirk14-mirror-primitives.py)
+shows that these forms have rank four at every admissible \(a\).
+It divides the trace row on \((p^2,Xp^2,X^2p^2)\) by
+\(a(2a-1)\), nonzero here, and checks the three resulting coefficients
+have constant gcd. For each nonzero pivot coefficient \(v_k\), use
+the basis obtained by subtracting the pivot component from the
+other two columns. The gcd of three specified maximal minors
+in that basis is a nonzero constant times \(v_k^4\).
+Thus some basis has full rank at every admissible \(a\).
+This forces the actual tensor to vanish although both primitives
+are nonzero. No other assignment of abscissae is excluded by
+this calculation.
+
 ### A fourth pivot cannot border the middle pair
 
 In the same four-split case, the previous interior zero \(r_2\)

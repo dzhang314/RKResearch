@@ -653,6 +653,37 @@ nine model pairs up to nonzero scales survive the primitive and
 split-product tests at fixed complete and central abscissae, before
 the joint moment and chronological tests.
 
+**Calibrating the two central rows.**
+Write \(F=JG,\ K=J^\ast H\), and use the two primitive identities
+\(F/p+h\ell=\lambda Q\) and \(K/q+h^\ast m=\mu Q\).
+All quantities in the next display are evaluated at the shared
+central clock \(\xi\):
+\[
+ \frac{\lambda}{\ell}+\frac{\mu}{m}=0,\qquad
+ \frac{F}{p}+\frac{K}{q}=0,\qquad
+ \frac{FK}{pq\ell m}=\Pi,\qquad
+ \frac{b_{11}}{b_{10}}=\frac{m}{\ell}.
+\]
+In fact the zero reads of \(Au,Nw\) give
+\(d_{10}=-F/(p\ell)\), \(d_{11}=-K/(qm)\). The other two central
+reads of these primitives are nonzero, so \(\ell,m\) are nonzero.
+Taking the sum and product of \(d_{10},d_{11}\) gives the first
+and third identities, using \(\Sigma=h+h^\ast\).
+For the weight ratio, write \(t=A_{11,10}\ne0\).
+Then \(t u_{10}=(d_{11}-d_{10})p\ell\) and
+\((b_{11}/b_{10})t w_{11}=(d_{10}-d_{11})qm\).
+Insert \(u_{10}=-\lambda pQ/\ell,\ w_{11}=-\mu qQ/m\) and the
+first identity to get the stated ratio. The zero first cubic
+pool then yields \(F/p+K/q=0\).
+The ratio is not \(-1\), since the central scalar pool is nonzero.
+
+For a pair of independently normalized model candidates, the first
+identity fixes their relative scale, while the product test is
+scale invariant once \(hh^\ast=D_6\pmod Q\) is normalized.
+After fixing the relative scale, the second identity and the test
+\(d_{10}\ne d_{11}\) are additional local checks. These need no
+weighted sum over the other stages.
+
 ### Joint moment constraints at the middle pair
 
 The forward and opposite scalar models cannot be chosen independently.

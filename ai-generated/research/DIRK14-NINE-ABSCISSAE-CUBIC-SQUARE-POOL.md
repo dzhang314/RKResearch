@@ -893,37 +893,41 @@ at the three earlier split labels, and at zero. Hence \(F+hQ=0\),
 contradicting the nonzero fourth on the split row 8.
 Reflection gives \(r_5\ge14\).
 
-### The earlier copy of the last completed nonorigin pair
+### A complete left origin must finish at row 9
 
-In the same four-split case, suppose row 9 completes a pair at
-\(a\ne0\) and the other complete left pair is at zero. Then the
-earlier active copy of \(a\) has cubic value \(h(a)\), so
-\(h(a)h^\ast(a)=\Pi(a)\) and \(a\ne1\).
-No specific position of the fourth pivot is needed.
+In the same four-split case, a nonzero clock \(a\) completed at
+row 9 has earlier cubic value different from \(h(a)\). In
+particular, if zero is a complete left label, it must be the
+pair completed at row 9. These conclusions do not require
+any particular fourth-pivot position.
 
-Let \(Q_4\) be the monic hull of the four splits. There is an
-actual fifth with stage entries
+Write \(k\) for the other complete left label. If the earlier
+value at \(a\) were \(h(a)\), the actual grade-four column
+\[
+                 z_i=(c_i-k)(d_i-h(c_i))
+\]
+would vanish through row 8 and have nonzero ninth read.
+At the literal origin the vanishing holds because either \(k=0\)
+or neither complete left clock is zero, in which case \(h(0)=0\).
+At the active sites in the prefix it follows from the complete
+pair at \(k\), the four splits, and the assumed earlier value at
+\(a\). Then \(Lz\) starts at row 9 but belongs to \(F_6\). Its form
+\(d(T+dD)\) has \(\deg T\le3\) and \(D\) constant. The complete
+pair at \(k\) kills \(D\), and the four distinct split roots kill
+\(T\), a contradiction.
+
+If \(k=0\), there is also an actual grade-five column
 \[
      z_i=c_i\bigl(d_i-h(c_i)+\lambda Q_4(c_i)\bigr),
 \]
-where \(\lambda\) is chosen to cancel the earlier read at \(a\);
-\(Q_4(a)\ne0\). It vanishes on the origin and on all the earlier
-split rows, hence through row 8. Its ninth entry is \(a\) times the
-nonzero difference of the two cubic values at \(a\).
-
-Thus \(Lz\in F_7\) is nonzero at row 9 and vanishes through row 8.
-In its representation \(d(T+dD)\), the complete origin forces
-\(T(0)=D(0)=0\), and the four splits force \(T+hD=0\) by degree.
-It follows that \(D\) is a nonzero multiple of \(X\). The zero
-read of \(Lz\) at the first copy of \(a\) now forces that copy's
-cubic to be \(h(a)\). The pair law gives \(h(a)h^\ast(a)=\Pi(a)\).
-If \(a=1\), then one is not complete right and the opposite anchor
-would give \(h^\ast(1)=0\), contrary to \(\Pi(1)\ne0\).
-
-In particular \(\lambda=0\) and the actual commutator equation
-takes the form
-\[
-                  Lz=-\frac{A_{99}^2}{d_9}\,d\odot z .
-\]
-The proportionality follows from \(D\) being a multiple of \(X\);
-the ninth entry fixes the coefficient. All assertions also reflect.
+where \(Q_4\) is the monic split hull and \(\lambda\) makes
+the earlier read at \(a\) zero. This column starts at row 9
+because its two reads at \(a\) differ. Thus \(Lz\in F_7\) starts
+there. Now \(D\) is affine and \(\deg T\le4\). The complete
+origin gives \(T(0)=D(0)=0\) and the four split reads force
+\(T+hD=0\) by degree. Consequently \(D\) is a nonzero multiple
+of \(X\), and the zero read of \(Lz\) at the earlier copy of
+\(a\) forces its cubic to be \(h(a)\). This contradicts the
+grade-four argument. So if the origin is complete left,
+it finishes at row 9, and by reflection a complete right
+clock one finishes at row 12.

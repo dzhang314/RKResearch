@@ -1568,3 +1568,42 @@ its scalar part vanishes and \(d_4\ne0\).
 The first-cut affine comparison for this pure third forces
 \(c_5=(x+y)xy/(6xy-(x+y)^2)=0\). This is impossible, since
 the two origin copies would then be at 4 and 5, not ending at 9.
+
+### A fifth-stage origin forces a monomial on the three earlier clocks
+
+Keep the complete-left-origin case and suppose its first active
+copy is at row 5. The anchored third starting at row 5 cannot be
+pure: its pure case would require an active origin in its strict
+prefix. Normalize it as \(u_1=d-h(C)\mathbf1\), where \(h(0)=0\)
+and \(\deg h\le3\). The clocks at rows 2, 3 and 4 are then
+distinct and nonzero, since a repeat would give equal cubic
+reads from \(h\).
+
+The true primitive is \(Au_1=-(Jh)(C)\mathbf1+d\,q_1(C)\)
+for an affine \(q_1\). It vanishes through row 5: the input
+starts there and that diagonal is zero. At the active origin
+this gives \(q_1(0)=0\), so \(q_1=kX\). The polynomial
+\(Jh-kXh\) of degree at most four vanishes at the three earlier
+distinct nonzero clocks and has a double root at zero. It is
+therefore identically zero. Coefficient comparison gives
+\(h=\alpha X^m\) for \(m\in\{1,2,3\}\), \(\alpha\ne0\), and
+\(Au_1=Cu_1/(m+1)\) globally.
+
+If \(m=3\), the three earlier clocks \(x,y,z\) must in addition
+satisfy \(xy+xz+yz=0\). Indeed row 2 fixes \(\alpha=1/6\).
+The primitive of \(X^3\) has its defect in \(d\mathcal P_1\),
+with normalized read \(3X/2\) at the first two active clocks
+(their moment equations give only the diagonal at nonzero
+clocks). Its affine coefficient is therefore \(3X/2\) everywhere.
+In row 4, the moments of powers one through three consequently
+equal those obtained from the single diagonal \(z/2\). The
+three nonzero distinct donor clocks make those moments
+invertible as a system for the three nonliteral taps. Thus row
+4 also has no other nonliteral tap. The normalized defect for
+the primitive of \(X^4\) is quadratic and equals \(9X^2/5\) on
+all three clocks, so the row-5 moment of power four vanishes.
+At row 5 the moments for powers one, two and three are
+respectively \(0,d_5,0\). The cubic with roots \(x,y,z\) now
+expresses the fourth moment as \(-(xy+xz+yz)d_5\), proving the
+claim. Neither this condition nor the monomial profile alone
+excludes a fifth-stage origin.

@@ -1522,3 +1522,49 @@ of \(X\), and the zero read of \(Lz\) at the earlier copy of
 grade-four argument. So if the origin is complete left,
 it finishes at row 9, and by reflection a complete right
 clock one finishes at row 12.
+
+### The first copy of a complete origin cannot be physical 4
+
+In the same four-split case with complete left origin, its copies
+are at a stage from 5 to 8 and at stage 9. The first two interior
+zeros are at stages 5 and 7: the only alternative, stages 6 and 7,
+would put both origin copies at 4 and 5 by the first-cut result,
+contrary to completion at 9. The right conclusions follow by
+reflection. These are chronological restrictions, not a full
+exclusion.
+
+Suppose row 4 were the first nonliteral origin. Write
+\(x=c_2,y=c_3,z=d_3\); all three are nonzero and \(x\ne y\).
+On the first four rows, the row moments of orders one and two
+determine the needed entries. In row 3 they give
+\[
+ A_{32}=\frac{z-y^3/6}{x(x-y)},\qquad
+ A_{33}=\frac y2-\frac{x}{y}A_{32}.
+\]
+In row 4 they give \(A_{42}x=-A_{43}y=d_4/(x-y)\).
+Also \(d_2=x^3/6\) and \(A_{22}=x/2\).
+
+The grade-four defect column
+\(AC^3\mathbf1-C^4\mathbf1/4\) is \(d\) times an affine
+polynomial in the abscissa. Its normalized reads at \(x,y,0\)
+are \(3x/2\), \(x+y+y^3(y-2x)/(12z)\), and \(x+y\),
+respectively. Their affine relation is
+\[
+             6(x-2y)z=xy^2(y-2x).
+\]
+Likewise the normalized reads of \(Ad\) are \(x/2\),
+\(A_{32}x^3/(6z)+A_{33}\), and
+\((x^2/6-z/y)/(x-y)\). The corresponding affine relation,
+after clearing nonzero denominators, is
+\[
+                 (xy^2-6z)(x^2y-6z)=0.
+\]
+The first factor would force \(x=y\) in the defect equation.
+The second instead gives \(x^2=y^2\), so \(y=-x\).
+
+Now the anchored third starting at \(r_1=5\) has no cubic
+component: it vanishes at the nonliteral origin row 4 where
+its scalar part vanishes and \(d_4\ne0\).
+The first-cut affine comparison for this pure third forces
+\(c_5=(x+y)xy/(6xy-(x+y)^2)=0\). This is impossible, since
+the two origin copies would then be at 4 and 5, not ending at 9.

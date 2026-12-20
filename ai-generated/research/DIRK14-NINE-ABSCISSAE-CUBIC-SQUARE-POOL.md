@@ -976,10 +976,18 @@ The analogous calculation with \(N\) at physical row 19 fixes
 the nonzero ratio between the true reflected and forward cubics.
 
 With the weights and defects fixed, require both primitive actions
-through input grade six: for a column of grade \(j\le6\), the
+through input grade five: for a column of grade \(j\le5\), the
 image under \(A\) or \(N\) belongs to grade \(j+1\) and has scalar
 part \(J\) or \(J^\ast\), respectively, of the input's scalar part.
-These are linear equations in \(A\). The defining cubic equation,
+At grade six it instead suffices to require the single bilinear
+identity, on a fixed basis of the grade-six space,
+\[
+        v^{\mathsf T}B A w
+        =\int_0^1 g(X)(Jf)(X)\,dX ,
+\]
+where \(g,f\) are the scalar parts of \(v,w\), respectively.
+No grade-seven image-membership check is needed. All these
+equations are linear in \(A\). The defining cubic equation,
 triangularity, known zero entries and central tap are linear as
 well. The chart's two central commutator equations can also be
 included linearly, since the inner images in \(A^2u\) and \(N^2w\)
@@ -1005,7 +1013,8 @@ There are no higher powers to consider.
 For any rooted tree with at most fourteen vertices, choose a
 vertex whose removal leaves components of at most seven vertices.
 Such a vertex is found by moving towards a component containing
-more than half the vertices until there is none. Keep the original
+more than half the vertices until there is none. If all components
+have at most six vertices, keep the original
 parent-child orientation on every edge, but sum over the stage
 indices starting at the ends and finishing at the chosen vertex.
 When a component is attached across an edge in the original
@@ -1017,7 +1026,7 @@ entrywise at each vertex.
 
 A component of \(k\) vertices has grade at most \(k-1\) before
 the attaching edge acts. Thus every edge uses only the assumed
-actions on grades zero through six. At the chosen vertex the
+actions on grades zero through five. At the chosen vertex the
 resulting product has weighted degree at most thirteen. Taking
 its scalar part replaces \(A,N\) by \(J,J^\ast\); the final
 weighted sum then integrates that scalar part. The result is the
@@ -1026,11 +1035,21 @@ at most its parent's. Indeed, either order of elimination
 integrates the same region: conditioning on the attachment
 variable integrates over \([0,X]\) or \([X,1]\) according to the
 original edge direction. Integrating instead in the original
-rooting gives \(1/t!\) by the tree-factorial recursion. This
-proves all the ordinary order conditions, including the
-nonlinear trees. The argument uses both orientations; one
-forward primitive calculation cut off at grade six alone would
-not suffice.
+rooting gives \(1/t!\) by the tree-factorial recursion.
+
+In the remaining case an edge splits a fourteen-vertex tree
+into two seven-vertex components. Contract each component
+toward its endpoint on that edge, retaining all the original
+orientations. Every edge inside a component acts on input grade
+at most five, and the two contracted columns have grade at most
+six. The final contraction, with \(v\) on the parent side, is
+exactly \(v^{\mathsf T}B A w\). The displayed bilinear identity
+therefore supplies the remaining scalar integral. This proves
+all ordinary order conditions, including nonlinear ones, without
+forming any actual grade-seven columns. At general odd order
+\(2m+1\), the vertex argument uses input grades through \(m-1\);
+at even order \(2m\), input grades through \(m-2\) and the one
+type of bridge pairing at grade \(m-1\) suffice.
 
 ### A fourth pivot cannot border the middle pair
 

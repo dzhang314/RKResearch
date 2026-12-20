@@ -855,6 +855,25 @@ values, and the nine-abscissa hull then determines the four
 remaining labels. This gives finitely many full abscissa
 assignments, not an enumeration or exclusion of those assignments.
 
+**Central roots of the preceding Jacobi polynomial are excluded.**
+Besides the already excluded \(1/2\), the roots of \(D_5\) have the
+irreducible polynomial
+\(66c^4-132c^3+84c^2-18c+1\). In \(2c-1\) coordinates this is
+proportional to \(33Z^4-30Z^2+5\). It has no rational value of
+\(Z^2\) at a root; a quadratic factorization with opposite
+nonzero linear coefficients would require equal constant
+coefficients with square \(5/33\) after making it monic.
+The replay evaluates the same two inner resultants at the
+residue \(c=403\) modulo 1009, where the quartic vanishes but
+\(D_6\) does not. Both retain degree 220 and have constant gcd.
+Thus their outer resultant cannot vanish identically modulo
+the quartic over \(\mathbb Q\): the reduction is defined and
+the degrees are unchanged in this specialization. By
+irreducibility none of the four quartic roots can be an
+actual central abscissa. This supplements the elimination
+of \(c=1/2\); it does not yet enumerate the other roots of
+the outer resultant.
+
 **Remove the Lobatto factor before the outer elimination.**
 Both inner resultants have the factor \(D_6(c)^{10}\) identically
 in \(a\), not only at the fixed sample. Work first over the field

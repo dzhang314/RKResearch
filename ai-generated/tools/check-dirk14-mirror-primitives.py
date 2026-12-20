@@ -165,7 +165,21 @@ def check_offcenter_specialization():
     print("fixed left clock: exact resultant gcd is the monic Lobatto factor^10")
 
 
+def check_jacobi_centers():
+    factor = sp.Poly(66*x**4 - 132*x**3 + 84*x**2 - 18*x + 1, x)
+    assert factor.is_irreducible
+    assert sp.Poly(sp.jacobi(5, 1, 1, 2*x - 1), x) == (
+        6 * sp.Poly(2*x - 1, x) * factor)
+    sample = sp.Integer(403)
+    assert factor.eval(sample) % 1009 == 0
+    assert d6.subs(x, sample) % 1009 != 0
+    f, g = offcenter_resultants(a, sample, a, 1009)
+    assert f.gcd(g).is_one
+    print("Jacobi centers: degree-220 coprime sample excludes the quartic factor")
+
+
 if __name__ == "__main__":
     check_mirrored()
     check_nonmirrored()
     check_offcenter_specialization()
+    check_jacobi_centers()

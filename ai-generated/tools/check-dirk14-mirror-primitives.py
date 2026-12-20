@@ -61,25 +61,23 @@ def check_mirrored():
         print(f"trace coordinate {k}: verified three minors (gcd degree {gcd.degree()})")
 
 
-def check_nonmirrored():
+def tensor_minors(c, modulus=None):
     b = sp.Symbol("b")
     coefficients, _, _ = ring("b,a", sp.QQ)
     integrands, X, _, _ = ring("x,b,a", sp.QQ)
-    m = sp.Poly(sp.jacobi(5, 1, 1, 2 * x - 1), x).exquo(
-        sp.Poly(x - center, x)).as_expr()
-    quartic = coefficients.from_expr(sp.cancel(
-        (m.subs(x, a) * d6.subs(x, b) - d6.subs(x, a) * m.subs(x, b))
-        / ((b - a) * (b + a - 1))))
-    assert quartic.degree(0) == 4
 
-    def basis(z):
+    def basis(z, d):
         pz = x * (x - z)
-        v = [sp.cancel(trace(pz**2 * x**j, z) / (z * (2 * z - 1)))
-             for j in range(3)]
+        v = []
+        for j in range(3):
+            f = primitive(pz**2 * x**j)
+            v.append(sp.cancel((d * d6.subs(x, d) * f.subs(x, z)
+                                - z * d6.subs(x, z) * f.subs(x, d))
+                               / (z * d * (z - d))))
         return v[0], [sp.expand(pz**2 * (v[0] * x**j - v[j])) for j in (1, 2)]
 
-    va, f = basis(a)
-    vb, g = basis(b)
+    va, f = basis(a, c)
+    vb, g = basis(b, 1 - c)
     pivot_factor = coefficients.from_expr(va)**2 * coefficients.from_expr(vb)**2
     f = [integrands.from_expr(z) for z in f]
     g = [integrands.from_expr(sp.expand(z.subs(x, 1 - x))) for z in g]
@@ -91,22 +89,71 @@ def check_nonmirrored():
         out = []
         for u, v in product(left, right):
             terms = {}
-            for (i, j, k), c in (u * v * (X - sp.QQ(1, 2))**degree).items():
-                terms[j, k] = terms.get((j, k), 0) + c / (i + 1)
+            for (i, j, k), value in (u * v * (X - sp.QQ.convert(c))**degree).items():
+                terms[j, k] = terms.get((j, k), 0) + value / (i + 1)
             out.append(coefficients.from_dict(terms))
         return out
 
     common = [row(f, g, 0), row(f, g, 1), row(jf, g, 0)]
-    resultants = []
-    for extra in [row(df, dg, 2), row(f, dg, 2)]:
-        minor = det(common + [extra]).exquo(pivot_factor)
-        assert minor.degrees() == (22, 22)
-        resultants.append(minor.resultant(quartic))
+    raw = [common + [extra] for extra in (row(df, dg, 2), row(f, dg, 2))]
+    if modulus is None:
+        target = coefficients
+
+        def reduce(p):
+            return target.from_expr(p)
+    else:
+        target, _, _ = ring("b,a", sp.GF(modulus))
+
+        def reduce(p):
+            return target.from_dict({
+                monomial: (int(v.numerator) * pow(int(v.denominator), -1, modulus))
+                % modulus for monomial, v in coefficients.from_expr(p).items()
+            })
+
+    pivot_factor = reduce(pivot_factor.as_expr())
+    minors = [det([[reduce(p.as_expr()) for p in row] for row in m])
+              .exquo(pivot_factor) for m in raw]
+    assert all(z.degrees() == (22, 22) for z in minors)
+    return reduce, minors
+
+
+def check_nonmirrored():
+    b = sp.Symbol("b")
+    m = sp.Poly(sp.jacobi(5, 1, 1, 2 * x - 1), x).exquo(
+        sp.Poly(x - center, x)).as_expr()
+    reduce, minors = tensor_minors(center)
+    quartic = reduce(sp.cancel(
+        (m.subs(x, a) * d6.subs(x, b) - d6.subs(x, a) * m.subs(x, b))
+        / ((b - a) * (b + a - 1))))
+    assert quartic.degree(0) == 4
+    resultants = [minor.resultant(quartic) for minor in minors]
     assert all(z.degree() == 176 for z in resultants)
     assert resultants[0].gcd(resultants[1]).is_one
     print("nonmirrored clocks: two exact degree-176 resultants are coprime")
 
 
+def check_offcenter_specialization():
+    # A degree-preserving specialization certifies that the outer resultant
+    # in the central abscissa is not the zero polynomial.
+    b = sp.Symbol("b")
+    c = sp.Rational(1, 3)
+    d5 = sp.jacobi(5, 1, 1, 2 * x - 1)
+
+    def wedge(z):
+        return d5.subs(x, z) * d6.subs(x, c) - d6.subs(x, z) * d5.subs(x, c)
+
+    numerator = (sp.cancel(wedge(a) / (a - c)) * (1 - b - c) * d6.subs(x, 1 - b)
+                 - d6.subs(x, a) * wedge(1 - b))
+    reduce, minors = tensor_minors(c, 1009)
+    quintic = reduce(sp.cancel(numerator / ((1 - b - a) * (1 - b - c))))
+    assert quintic.degrees() == (5, 5)
+    resultants = [minor.resultant(quintic) for minor in minors]
+    assert all(z.degree() == 220 for z in resultants)
+    assert resultants[0].gcd(resultants[1]).is_one
+    print("off-center specialization: two degree-220 resultants coprime modulo 1009")
+
+
 if __name__ == "__main__":
     check_mirrored()
     check_nonmirrored()
+    check_offcenter_specialization()

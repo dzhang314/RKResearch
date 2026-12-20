@@ -792,6 +792,55 @@ Together with the mirrored case, this excludes central abscissa
 \(1/2\) in the both-complete-endpoint four-split chart; it does not
 exclude other central abscissae.
 
+### Only finitely many shared central abscissae remain with complete endpoints
+
+Keep the four-split case with both complete endpoints, and now
+allow any shared central abscissa \(c\). As before, let \(a,1-b\)
+be the other complete labels in physical coordinates. The two
+seventh-primitive constraints take the same form as above, with
+\((a,c)\) on the left and \((b,1-c)\) in reflected coordinates.
+For a complete label \(z\) and central label \(d\) in one orientation,
+divide the trace row on \(p_z^2\mathcal P_2\), \(p_z=X(X-z)\), by
+\(zd(z-d)\). The division is polynomial and the divisor is nonzero
+at the actual clocks. The trace is nonzero: the evaluations of
+\(J(p_z^2U)\) at \(z,d\) are independent already on affine \(U\).
+Indeed their ratios on \(U=X\) and \(U=1\) are weighted means of
+\(X\) between zero and the respective abscissae. They are strictly
+increasing on each side of zero and have opposite signs across
+zero. Thus the same pivot-independent divided tensor minors still
+apply. Use the two minors chosen in the centered proof, replacing
+the marks \(X-1/2\) by \(X-c\).
+
+For elimination, write
+\(W(X)=D_5(X)D_6(c)-D_6(X)D_5(c)\).
+The two-abscissa identity implies \(W(a)\ne0\).
+The following polynomial, evaluated at \(X=1-b\), must vanish:
+\[
+ \frac{[W(a)/(a-c)](X-c)D_6(X)-D_6(a)W(X)}
+      {(X-a)(X-c)} .
+\]
+In fact the numerator is a scalar multiple of the recovered septic,
+and both displayed factors divide it identically as a polynomial in
+the parameters. The quotient has separate degrees at most five in
+\(a,b\). Each divided minor has separate degrees at most 22 in
+\(a,b\): the divided trace coefficients have degree at most seven
+in the complete label, the hull square adds two, and division by
+the pivot square removes fourteen in each label. Thus the two
+resultants in \(b\) have degrees at most 220 in \(a\).
+
+The [exact replay](../tools/check-dirk14-mirror-primitives.py)
+specializes \(c=1/3\) and works modulo 1009. Both inner resultants
+retain degree 220 and are coprime. This proves that their resultant
+in \(a\), a polynomial in \(c\), is nonzero over the rationals:
+all the degrees used for specialization are retained. The
+reductions commute with the polynomial divisions; their divisors
+are monic in the divided variable or have a coefficient that is a
+unit at the chosen prime. Every actual triple of abscissae makes
+the two inner resultants vanish, so its central abscissa is among
+the finitely many roots of the outer resultant. This is a finite
+reduction of the central abscissa, not an exclusion of those roots
+or a bound on the number of compatible tableaux at one root.
+
 ### A fourth pivot cannot border the middle pair
 
 In the same four-split case, the previous interior zero \(r_2\)

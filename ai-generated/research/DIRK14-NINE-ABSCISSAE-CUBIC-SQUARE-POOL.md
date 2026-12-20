@@ -851,34 +851,44 @@ the two complete clocks. At least one of the three earlier
 split clocks therefore lies strictly between \(0\) and \(a\).
 These are necessary tests for this chronology, not an exclusion.
 
+### The last row before the central pair must complete a pair
+
+If row 9 were split, its strict prefix would contain two complete
+pairs and three distinct split labels. Any actual \(F_7\) column
+vanishing on this prefix is zero. Indeed, writing its reads as
+\(d_i(T(c_i)+d_iD(c_i))\) with \(\deg T\le4\) and \(D\) affine,
+the two complete pairs kill \(D\), and the resulting five roots
+kill \(T\).
+
+Now let \(P\) be the degree-five hull of the five strict-prefix
+labels. The actual column \(P(C)\mathbf1\in E_5\) starts at row 9:
+the additional split clock is new. Since \(A_{99}\ne0\) by the earlier
+\(r_2\ne9\) argument, \(L(P(C)\mathbf1)\in F_7\) starts at row 9 as
+well, by its diagonal entry \(-A_{99}^2\). This contradicts the
+prefix detection of \(F_7\). Hence row 9 completes a left pair,
+and by reflection row 12 completes a right pair. This does not
+require \(r_2=8\) or \(r_5=13\).
+
 ### Both mixed layouts are impossible at the one-row border
 
 **Result.** In this exact four-split case the fourth pivots satisfy
 \(r_2\le7\) and \(r_5\ge14\). This closes the intervening positions
 \(r_2=8\) and \(r_5=13\), not the full four-split case.
 
-By the preceding reductions, only the two mixed layouts need to be
-excluded at \(r_2=8\). In both, the first primitive \(z=Av\) starts at
-row 9. The actual commutator defect \(Lz\) then also starts at row 9:
-its first read is \(-A_{99}^2z_9\ne0\).
-On the other hand \(LE_5\subset F_7\), whose actual reads have the
-form \(d_i(T(c_i)+d_iD(c_i))\) with \(\deg T\le4\) and \(D\) affine.
-Each complete pair through row 8 forces \(T=D=0\) at its label, by
-the two unequal nonzero cubic values.
+By the preceding reductions, the only remaining mixed layout at
+\(r_2=8\) has row 8 split, row 9 completing a nonzero pair, and both
+origin sites before row 8. The first primitive \(z=Av\) starts at
+row 9. Therefore the actual commutator defect \(Lz\) also starts
+there, with read \(-A_{99}^2z_9\ne0\).
 
-* If row 8 completes a pair, there are two complete pairs through
-  row 8. They force \(D=0\), and then the two complete and three split
-  labels give five roots of \(T\). This makes \(Lz=0\), impossible.
-* If row 8 is split, the complete origin pair gives \(T(0)=D(0)=0\).
-  The four split reads before or at row 8 all have \(d=h\), so
-  \(T+hD\) has those four distinct roots as well as zero. It has
-  degree at most four and is identically zero. Since \(Lz\ne0\),
-  \(D\) is a nonzero multiple of \(X\). The first active read at the
-  incomplete nonzero label \(a\), already before row 8, now forces
-  its cubic value to be \(h(a)\). The fourth \(v\) vanishes at that
-  earlier site, hence \(F+hQ\) vanishes at \(a\), at the three
-  earlier split clocks, and at zero. Therefore \(F+hQ=0\) in
-  degree at most four, contradicting the nonzero fourth at the
-  split row 8.
-
-The same argument applies in the normalized reflected orientation.
+As \(Lz\in F_7\), use the same coefficient polynomials \(T,D\).
+The complete origin pair gives \(T(0)=D(0)=0\). The four split
+reads through row 8 have \(d=h\), so \(T+hD\) has those four distinct
+roots and zero. It is identically zero in degree at most four.
+Consequently \(D\) is a nonzero multiple of \(X\), since \(Lz\ne0\).
+At the earlier active site of the incomplete nonzero label \(a\),
+the zero read of \(Lz\) now forces its cubic value to be \(h(a)\).
+As the fourth \(v\) vanishes there too, \(F+hQ\) vanishes at \(a\),
+at the three earlier split labels, and at zero. Hence \(F+hQ=0\),
+contradicting the nonzero fourth on the split row 8.
+Reflection gives \(r_5\ge14\).

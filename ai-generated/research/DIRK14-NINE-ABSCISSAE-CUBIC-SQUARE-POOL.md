@@ -939,7 +939,7 @@ therefore reduces the degree bound in \(c\) to 160 for each
 inner resultant. It produces a nonzero outer resultant of degree
 at most \(70400\) in \(c\), with no loss at an actual abscissa.
 
-### Finite weight reconstruction and linear tableau tests
+### Finite reconstruction and linear realization
 
 A surviving abscissa assignment and a projective pair of primitive
 models determine the stage weights up to the ordering of the two
@@ -968,23 +968,69 @@ candidate: it equals \(-\ell^2(d_{11}-d_{10})/(\lambda Q)\) at the
 central clock, with numerator and denominator in the same model
 scale.
 
-With these weights fixed, the lowest graded conditions give a
-**linear** feasibility test for the remaining entries of \(A\).
-Use the normalized cubic vector as a fixed column. Its unknown
-overall scale appears only as a scalar variable in the defining
-cubic equation. For each of the forward bands through grade six,
-require that \(A\) take its scalar model to the anchored primitive
-modulo the next pure band, and take each pure basis column into
-that band. Do the same in the reflected variable with
-\(N=B^{-1}A^{\mathsf T}B\); this is linear in \(A\) because the
-weights are fixed. The known pair of primitive images gives
-linear equations for \(Au,Nw\) in the corresponding normalizations.
-Consequently the two commutator equations are linear too:
-in \(A^2u\) and \(N^2w\), the inner images are already fixed.
-Triangularity and the known zero positions are also linear
-constraints. An inconsistent system excludes the candidate;
-consistency does not imply the higher order conditions or
-the remaining nonzero requirements.
+The overall cubic scale is fixed too. At physical row two,
+\(c_1=0\), \(c_2\ne0\), and \((A\mathbf c)_2=c_2^2/2\), so
+\(A_{22}=c_2/2\) and \(d_2=c_2^3/6\). Thus the assigned nonzero
+second cubic root fixes the scale before the matrix is sought.
+The analogous calculation with \(N\) at physical row 19 fixes
+the nonzero ratio between the true reflected and forward cubics.
+
+With the weights and defects fixed, require both primitive actions
+through input grade six: for a column of grade \(j\le6\), the
+image under \(A\) or \(N\) belongs to grade \(j+1\) and has scalar
+part \(J\) or \(J^\ast\), respectively, of the input's scalar part.
+These are linear equations in \(A\). The defining cubic equation,
+triangularity, known zero entries and central tap are linear as
+well. The chart's two central commutator equations can also be
+included linearly, since the inner images in \(A^2u\) and \(N^2w\)
+are fixed. The following observation shows that no higher order
+equations need to be imposed on a solution of the primitive-action
+equations. Separate requirements defining the chart, such as its
+rank and nonzero conditions, still need to be checked.
+
+**Why these linear equations suffice for order fourteen.**
+Check the scalar quadrature through degree thirteen and the square
+output pools \(\mu_2(x)=\rho/P_\Lambda'(x)\) on the finite data
+before solving for \(A\). For a polynomial in \(X,d\), give
+\(X\) degree one and \(d\) degree three. In weighted degree at
+most thirteen, the weighted stage sum agrees with the integral
+of the \(d\)-free part. For \(d\) this follows from
+\(\mu_1(x)=0\) at each clock; for \(d^2\) it follows from the
+cofactor identity against polynomials of degree at most seven.
+The pair law gives \(\mu_3=\Sigma\mu_2\) and
+\(\mu_4=(\Sigma^2-\Pi)\mu_2\), so their allowed scalar multipliers,
+of degrees at most four and one respectively, again give zero.
+There are no higher powers to consider.
+
+For any rooted tree with at most fourteen vertices, choose a
+vertex whose removal leaves components of at most seven vertices.
+Such a vertex is found by moving towards a component containing
+more than half the vertices until there is none. Keep the original
+parent-child orientation on every edge, but sum over the stage
+indices starting at the ends and finishing at the chosen vertex.
+When a component is attached across an edge in the original
+direction, its contribution is acted on by \(A\). Across an edge
+in the opposite direction it is acted on by \(N\): the identity
+\(b_i A_{ij}=b_j N_{ji}\) transports the output weight from the
+original root to the chosen vertex. Contributions multiply
+entrywise at each vertex.
+
+A component of \(k\) vertices has grade at most \(k-1\) before
+the attaching edge acts. Thus every edge uses only the assumed
+actions on grades zero through six. At the chosen vertex the
+resulting product has weighted degree at most thirteen. Taking
+its scalar part replaces \(A,N\) by \(J,J^\ast\); the final
+weighted sum then integrates that scalar part. The result is the
+volume of the region in the unit cube with each child's variable
+at most its parent's. Indeed, either order of elimination
+integrates the same region: conditioning on the attachment
+variable integrates over \([0,X]\) or \([X,1]\) according to the
+original edge direction. Integrating instead in the original
+rooting gives \(1/t!\) by the tree-factorial recursion. This
+proves all the ordinary order conditions, including the
+nonlinear trees. The argument uses both orientations; one
+forward primitive calculation cut off at grade six alone would
+not suffice.
 
 ### A fourth pivot cannot border the middle pair
 

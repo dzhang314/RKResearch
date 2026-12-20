@@ -582,6 +582,58 @@ if \(\kappa>0\); exactly one is negative if \(\kappa<0\).
 This is a sign statement about the modified weights, not the
 original individual weights.
 
+### Finite primitive reconstruction at fixed abscissae
+
+For a complete endpoint in one orientation, fix the split hull
+\(Q\) and write the monic complete-pair hull as \(p=X^2+kX\), with
+\(k\ne0\). Absorb the nonzero \(\lambda\) into \(U\) to normalize the
+identity to \(pU-\ell(2p'U+pU')=Q\). There are at most nine candidates
+for the pair \((U,\ell)\) in this orientation.
+
+To see this, set \(W=\ell U\), \(S=(1+\ell')U\). The identity is
+\(pS-2p'W-pW'=Q\). At each root of \(p\), the value of \(W\) is
+\(-Q/(2p')\), which is nonzero. Let \(w_0+w_1X\) be the interpolant
+of these two values and write
+\[
+ W=w_0+w_1X+p(tX+r),\qquad
+ S=H+3p'(tX+r)+pt,\qquad
+ H=\frac{Q+2p'(w_0+w_1X)+pw_1}{p}.
+\]
+Here \(H=X^2+h_1X+h_0\) is fixed. If \(S=0\) its leading two
+coefficients determine \(t,r\), and each candidate \(\ell\) has slope
+\(-1\) and a root among the at most three real roots of \(W\).
+Otherwise \(S=LX^2+vX+u\) is quadratic, where
+\[
+ L=1+7t,\qquad v=h_1+6r+4kt,\qquad u=h_0+3kr.
+\]
+The quotient \(W/S\) must be affine: its leading and constant
+coefficients are \(t/L\) and \(N/L^2\), where
+\(N=(r+kt)L-tv\). Its slope cannot be one; otherwise
+\(W/S=\ell/(1+\ell')\) would be impossible. The remaining two
+coefficient equations are
+\[
+ E=L^2w_0-Nu=0,\qquad
+ F=L^2(w_1+kr)-tLu-Nv=0.
+\]
+The combination \(6E-3kF=A(t)r+B(t)\) is affine in \(r\).
+Its two coefficients have leading terms \(-72k^2t^2\) and
+\(36k^3t^3\), respectively. Clearing denominators in
+\(A^2E(t,-B/A)\) gives a degree-seven polynomial with leading
+coefficient \(-27216k^7\). It is divisible by \(L\): at \(L=0\),
+\(6E-3kF=-N(6u-3kv)\), whose second factor is independent of
+\(r\). Hence either \(A=B=0\), or substituting \(-B/A\) kills \(N\).
+The quotient by \(L\) therefore has degree six and covers every
+admissible \(t\) in the quadratic case.
+
+At a root with \(A\ne0\), at most one \(r\) is possible. If
+\(A=B=0\), that root counts at least twice in the sextic, and
+\(E(t,r)=0\) gives at most two values of \(r\). Indeed its quadratic
+coefficient is \(-3k(1+t)\); at \(t=-1\), \(N\) is independent of
+\(r\) and the equation is linear or has no solution because
+\(w_0\ne0\). This proves the bound of six in the quadratic case,
+and nine including \(S=0\). These are candidates for the primitive
+identity, not tableau candidates without further tests.
+
 ### Joint moment constraints at the middle pair
 
 The forward and opposite scalar models cannot be chosen independently.

@@ -713,7 +713,7 @@ the opposite identity gives the corresponding guard for \(V\).
 The endpoint guards apply separately in either orientation. These
 are necessary conditions, not an exclusion of the chart.
 
-### The mirrored complete-endpoint abscissae are excluded
+### Complete endpoints cannot have central abscissa one half
 
 Suppose both endpoints are complete, the other complete labels
 are \(a,1-a\) in the left and right orientations, and the central
@@ -755,6 +755,42 @@ Thus some basis has full rank at every admissible \(a\).
 This forces the actual tensor to vanish although both primitives
 are nonzero. No other assignment of abscissae is excluded by
 this calculation.
+
+The nonmirrored assignments at central abscissa \(1/2\) are
+also impossible. Write \(a\) for the other left complete label and
+\(1-b\) for the other right complete label. Here \(b\ne a\) (not
+mirrored) and \(b\ne1-a\) (distinct physical labels). In the
+two-abscissa hull, \(T(1/2)=0\) forces \(\tau=1/2\). With
+\(M=D_5/(X-1/2)\), all other roots occur in reflected pairs.
+The condition at \(a\) determines \(\kappa=D_6(a)/M(a)\);
+\(M(a)\ne0\) since \(D_6(a)\ne0\). It follows that
+\[
+     \frac{M(a)D_6(b)-D_6(a)M(b)}
+          {(b-a)(b-(1-a))}=0.
+\]
+The quotient is a polynomial, quartic in \(b\) at admissible
+\(a\). The two trace spaces are now evaluated at \(a\) and at
+\(b\) in their respective anchored variables.
+
+Take the common three rows with integrands \(FK,(X-1/2)FK,(JF)K\),
+and append either \((X-1/2)^2F'K'\) or \((X-1/2)^2FK'\).
+These give two maximal minors. Divide each by
+\(v_0(a)^2v_0(b)^2\), where \(v\) denotes the divided trace row.
+This is exact polynomial division. To see why the divided minors
+remain necessary even if one of these pivots is zero, the wedge
+of the two pivot-basis vectors is the pivot coefficient times the
+same trace normal, up to sign. On the tensor basis each change-of-basis
+determinant enters squared. Thus the divided minors equal those
+formed with any other nonzero pivots and divided by their squares.
+The constant gcd of the trace coordinates guarantees such pivots.
+
+The same exact replay takes the two resultants in \(b\) of these
+divided minors with the quartic. Both have degree 176 in \(a\),
+and their gcd is constant over the rationals. Thus no values on
+the nonmirrored branch satisfy both necessary rank conditions.
+Together with the mirrored case, this excludes central abscissa
+\(1/2\) in the both-complete-endpoint four-split chart; it does not
+exclude other central abscissae.
 
 ### A fourth pivot cannot border the middle pair
 

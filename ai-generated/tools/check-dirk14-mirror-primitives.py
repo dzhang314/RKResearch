@@ -1,7 +1,8 @@
-"""Exact rational-polynomial replay of the DIRK14 mirrored clock exclusion."""
+"""Exact rational-polynomial replay of the DIRK14 centered clock exclusion."""
 from itertools import permutations, product
 
 import sympy as sp
+from sympy.polys.rings import ring
 
 x, a = sp.symbols("x a")
 center = sp.Rational(1, 2)
@@ -17,14 +18,14 @@ def integral(f):
     return sum(c / (k + 1) for (k,), c in sp.Poly(f, x).terms())
 
 
-def trace(f):
+def trace(f, z=a):
     j = primitive(f)
-    return sp.expand(center * d6.subs(x, center) * j.subs(x, a)
-                     - a * d6.subs(x, a) * j.subs(x, center))
+    return sp.expand(center * d6.subs(x, center) * j.subs(x, z)
+                     - z * d6.subs(x, z) * j.subs(x, center))
 
 
 def det(rows):
-    result = sp.Poly(0, a, domain=sp.QQ)
+    result = rows[0][0] * 0
     for perm in permutations(range(4)):
         parity = sum(perm[i] > perm[j] for i in range(4) for j in range(i + 1, 4))
         term = (-1) ** parity
@@ -34,7 +35,7 @@ def det(rows):
     return result
 
 
-def check():
+def check_mirrored():
     raw = [trace(p**2 * x**j) for j in range(3)]
     common = a * (2 * a - 1)
     v = [sp.Poly(t, a, domain=sp.QQ).exquo(sp.Poly(common, a)).as_expr()
@@ -60,5 +61,52 @@ def check():
         print(f"trace coordinate {k}: verified three minors (gcd degree {gcd.degree()})")
 
 
+def check_nonmirrored():
+    b = sp.Symbol("b")
+    coefficients, _, _ = ring("b,a", sp.QQ)
+    integrands, X, _, _ = ring("x,b,a", sp.QQ)
+    m = sp.Poly(sp.jacobi(5, 1, 1, 2 * x - 1), x).exquo(
+        sp.Poly(x - center, x)).as_expr()
+    quartic = coefficients.from_expr(sp.cancel(
+        (m.subs(x, a) * d6.subs(x, b) - d6.subs(x, a) * m.subs(x, b))
+        / ((b - a) * (b + a - 1))))
+    assert quartic.degree(0) == 4
+
+    def basis(z):
+        pz = x * (x - z)
+        v = [sp.cancel(trace(pz**2 * x**j, z) / (z * (2 * z - 1)))
+             for j in range(3)]
+        return v[0], [sp.expand(pz**2 * (v[0] * x**j - v[j])) for j in (1, 2)]
+
+    va, f = basis(a)
+    vb, g = basis(b)
+    pivot_factor = coefficients.from_expr(va)**2 * coefficients.from_expr(vb)**2
+    f = [integrands.from_expr(z) for z in f]
+    g = [integrands.from_expr(sp.expand(z.subs(x, 1 - x))) for z in g]
+    df, dg = ([z.diff(X) for z in u] for u in (f, g))
+    jf = [integrands.from_dict({(i + 1, j, k): c / (i + 1)
+                                for (i, j, k), c in z.items()}) for z in f]
+
+    def row(left, right, degree):
+        out = []
+        for u, v in product(left, right):
+            terms = {}
+            for (i, j, k), c in (u * v * (X - sp.QQ(1, 2))**degree).items():
+                terms[j, k] = terms.get((j, k), 0) + c / (i + 1)
+            out.append(coefficients.from_dict(terms))
+        return out
+
+    common = [row(f, g, 0), row(f, g, 1), row(jf, g, 0)]
+    resultants = []
+    for extra in [row(df, dg, 2), row(f, dg, 2)]:
+        minor = det(common + [extra]).exquo(pivot_factor)
+        assert minor.degrees() == (22, 22)
+        resultants.append(minor.resultant(quartic))
+    assert all(z.degree() == 176 for z in resultants)
+    assert resultants[0].gcd(resultants[1]).is_one
+    print("nonmirrored clocks: two exact degree-176 resultants are coprime")
+
+
 if __name__ == "__main__":
-    check()
+    check_mirrored()
+    check_nonmirrored()

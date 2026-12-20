@@ -541,6 +541,47 @@ the two complete-pair hulls and uses the opposite sign on the
 derivative. These are necessary tests; they do not exclude the
 complete-endpoint case or improve the unrestricted stage bound.
 
+### Two nonendpoint abscissae determine the quadrature hull
+
+This reduction only needs the nine-clock square-leak assumptions.
+Let \(D_j\) be the monic orthogonal polynomial of degree \(j\) for
+\(X(1-X)\,dX\), so \(D_6\) is proportional to the earlier normalized
+Lobatto polynomial. Dividing the monic nine-label hull by \(X(X-1)\)
+gives a monic septic \(T\) orthogonal to \(\mathcal P_4\) for this
+measure: the degree-thirteen scalar quadrature integrates the hull
+times \(\mathcal P_4\) to zero. By the three-term recurrence,
+\[
+                       T=(X-\tau)D_6-\kappa D_5.
+\]
+Here \(\kappa\ne0\), since no abscissa is a root of \(D_6\).
+At each nonendpoint abscissa \(x\),
+\(x=\tau+\kappa D_5(x)/D_6(x)\). Thus two distinct nonendpoint
+abscissae uniquely determine \(\tau,\kappa\), and determine all
+seven nonendpoint abscissae as the roots of \(T\).
+In the both-complete-endpoint reduction, the nonendpoint root of
+each of \(p,q\) fixes the entire hull. The central abscissa must
+be one of its other five roots, and the four split abscissae are
+then fixed. This uses no chronological information about those
+four abscissae.
+
+For the modified quadrature with weights
+\(\omega_x=x(1-x)\sum_{c_i=x}b_i\) at the seven nonendpoint
+abscissae, exactness holds through degree eleven. The relation
+\(TD_5=0\) at the abscissae and the orthogonality of \(D_6\) to
+degrees through five give
+\[
+            \sum_x\omega_x D_6(x)^2
+            =\kappa\int_0^1 X(1-X)D_5^2\,dX.
+\]
+Indeed, \(XD_5-D_6\) has degree at most five. In the basis
+\(D_0,\ldots,D_6\), all other entries of this discrete Gram matrix
+agree with the continuous Gram, since their degrees are at most
+eleven. Evaluation at the seven distinct roots of \(T\) is
+invertible. Consequently all seven modified weights are positive
+if \(\kappa>0\); exactly one is negative if \(\kappa<0\).
+This is a sign statement about the modified weights, not the
+original individual weights.
+
 ### Joint moment constraints at the middle pair
 
 The forward and opposite scalar models cannot be chosen independently.

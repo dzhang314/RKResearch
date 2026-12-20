@@ -1095,6 +1095,43 @@ still need compatible models for these functionals; it cannot
 assume that they are all of the form \(Bv\).
 
 
+**Eliminating the matrix entries by triangular interpolation.**
+Introduce coefficients for the pure parts of the two grade-five
+actions. With these coefficients temporarily specified, the
+action equations for \(M=BA\) take the form
+\(MU=Y,\ M^{\mathsf T}V=Z\), where the columns of \(U,V\)
+are fixed input bases. The columns of \(Y,Z\) depend affinely
+on the pure coefficients. To solve the two equations, first
+solve \(M^{\mathsf T}V=Z\) column by column under lower
+triangularity and the prescribed diagonal zeros, obtaining
+\(M_0\). This step uses only suffixes of \(V\).
+
+Choose a basis \(f_i\) of \(\ker V^{\mathsf T}\) with distinct
+first nonzero coordinates \(i\). The differences of possible
+matrices are exactly \(\sum_i f_i r_i^{\mathsf T}\), where
+\(r_i\) is supported on the prefix through \(i\), or through
+\(i-1\) when the diagonal there is prescribed zero. For the
+forward equation, first require \(V^{\mathsf T}Y=Z^{\mathsf T}U\).
+This lets us expand \(Y-M_0U\) in the fixed basis \(f_i\).
+If its coefficient row for \(f_i\) is \(s_i^{\mathsf T}\),
+solve \(r_i^{\mathsf T}U=s_i^{\mathsf T}\) on that prefix. These
+are ordinary prefix row-space tests, independent for each
+\(i\). The representation of the differences follows because
+a combination of the \(f_i\) first appears at its earliest
+nonzero pivot, so the support restriction of a column holds
+exactly when it permits all its pivot terms.
+
+These suffix and prefix solves eliminate the triangular matrix
+entries using only fixed coefficient matrices. The remaining
+equations, including the nine bridge entries, can then be imposed
+on the pure coefficients and the surviving nullspace parameters;
+known strict taps may be imposed there too. For fixed action
+images the number of free matrix parameters before those extra
+equations is the sum, over the first pivots of
+\(\ker V^{\mathsf T}\), of the row-nullities of the corresponding
+prefix matrices of \(U\). This is an exact solver reduction, not
+a feasibility claim for any of the remaining candidates.
+
 ### A fourth pivot cannot border the middle pair
 
 In the same four-split case, the previous interior zero \(r_2\)

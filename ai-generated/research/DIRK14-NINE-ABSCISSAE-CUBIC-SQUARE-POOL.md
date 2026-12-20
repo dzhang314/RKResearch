@@ -939,6 +939,53 @@ therefore reduces the degree bound in \(c\) to 160 for each
 inner resultant. It produces a nonzero outer resultant of degree
 at most \(70400\) in \(c\), with no loss at an actual abscissa.
 
+### Finite weight reconstruction and linear tableau tests
+
+A surviving abscissa assignment and a projective pair of primitive
+models determine the stage weights up to the ordering of the two
+cubic values at each complete label. Indeed, the central
+calibration fixes the relative model scale. Thus the cubic-pair
+law determines every pair of defect values up to the same
+overall nonzero scale, which drops out of the weight equations.
+At each split label, the two branches specify their physical
+order; at the center the two primitive zero reads specify it.
+Each complete pair contributes only two possible orders, provided
+its quadratic has distinct real roots.
+
+The scalar weight pool at each abscissa is the integral of its
+Lagrange basis polynomial by quadrature. Subtract the known
+literal weight \(1/56\) at zero and one to get the active sum
+\(\beta_x\). For ordered distinct normalized cubic values \(d',d''\)
+there, the original mean-zero condition uniquely gives weights
+\[
+          \frac{\beta_xd''}{d''-d'},\qquad
+          -\frac{\beta_xd'}{d''-d'}.
+\]
+Hence at a fixed physical chronology there are at most
+\(9\cdot2^4\) weight candidates per abscissa assignment, all
+algebraic. The central coupling is also determined by each
+candidate: it equals \(-\ell^2(d_{11}-d_{10})/(\lambda Q)\) at the
+central clock, with numerator and denominator in the same model
+scale.
+
+With these weights fixed, the lowest graded conditions give a
+**linear** feasibility test for the remaining entries of \(A\).
+Use the normalized cubic vector as a fixed column. Its unknown
+overall scale appears only as a scalar variable in the defining
+cubic equation. For each of the forward bands through grade six,
+require that \(A\) take its scalar model to the anchored primitive
+modulo the next pure band, and take each pure basis column into
+that band. Do the same in the reflected variable with
+\(N=B^{-1}A^{\mathsf T}B\); this is linear in \(A\) because the
+weights are fixed. The known pair of primitive images gives
+linear equations for \(Au,Nw\) in the corresponding normalizations.
+Consequently the two commutator equations are linear too:
+in \(A^2u\) and \(N^2w\), the inner images are already fixed.
+Triangularity and the known zero positions are also linear
+constraints. An inconsistent system excludes the candidate;
+consistency does not imply the higher order conditions or
+the remaining nonzero requirements.
+
 ### A fourth pivot cannot border the middle pair
 
 In the same four-split case, the previous interior zero \(r_2\)

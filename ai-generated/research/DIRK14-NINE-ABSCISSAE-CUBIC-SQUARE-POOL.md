@@ -855,6 +855,40 @@ values, and the nine-abscissa hull then determines the four
 remaining labels. This gives finitely many full abscissa
 assignments, not an enumeration or exclusion of those assignments.
 
+**Remove the Lobatto factor before the outer elimination.**
+Both inner resultants have the factor \(D_6(c)^{10}\) identically
+in \(a\), not only at the fixed sample. Work first over the field
+of rational functions in \(a\). At a root \(c_0\) of \(D_6\), the
+quintic in physical coordinates becomes a nonzero multiple of
+\(D_6(X)/(X-c_0)\), by substitution in its numerator. Its five
+simple roots continue as formal power series in \(c-c_0\).
+On each branch the two arguments \(b\) and \(1-c\) of the
+reflected trace start at distinct roots of \(D_6\), so every
+component of that trace vanishes to first order or higher.
+A divided tensor minor is homogeneous of degree two in each
+trace normal: this follows from the wedge of the two kernel
+basis vectors and the squared determinant in the tensor
+change of basis. The assertion is polynomial even at a zero
+trace, since with universal trace coordinates the pivot
+quotients agree and their possible denominators are coprime.
+Thus each of the five branch values has order at least two,
+giving the tenth power in their resultant. Equivalently,
+after taking the remainder of a divided minor modulo the
+quintic, one can remove \(D_6(c)^2\) from its coefficients over
+the local ring at each Lobatto root before taking the norm.
+
+The inner resultants have degree at most 220 in \(c\) as well
+as in \(a\). For the \(c\)-bound, the divided trace has degree
+at most five in its central argument and its constant-coordinate
+pivot has degree five. In the determinant replace the second row
+by the \(XFK\) row using the first. Only the final row has a mark
+that adds degree in \(c\) (at most two); normalizing the two pivots
+then gives degree at most \(40+2-20=22\). The quintic has
+degree at most five in \(c\). Removing the Lobatto factor
+therefore reduces the degree bound in \(c\) to 160 for each
+inner resultant. It produces a nonzero outer resultant of degree
+at most \(70400\) in \(c\), with no loss at an actual abscissa.
+
 ### A fourth pivot cannot border the middle pair
 
 In the same four-split case, the previous interior zero \(r_2\)

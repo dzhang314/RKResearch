@@ -634,6 +634,25 @@ coefficient is \(-3k(1+t)\); at \(t=-1\), \(N\) is independent of
 and nine including \(S=0\). These are candidates for the primitive
 identity, not tableau candidates without further tests.
 
+**Recovering the opposite model.** In the both-complete-endpoint
+case, one need not take a Cartesian product of the two lists.
+The split clock relations give \(hh^\ast=\eta D_6\pmod Q\), with
+\(\eta\ne0\). Since \(D_6\) is nonzero at each split clock, each
+candidate \(h=-G/p\) must be invertible modulo \(Q\). The opposite
+cubic is then, up to a nonzero scalar, the unique degree-at-most-three
+representative of \(D_6/h\pmod Q\). Take this representative
+as \(h^\ast\) and form \(K=J^\ast(-qh^\ast)\). It must have degree six
+and be divisible by \(q^2\).
+The remaining opposite primitive identity is
+\(K/q+\ell^\ast h^\ast=\lambda^\ast Q\), so \(\ell^\ast\) is the
+unique degree-at-most-three representative of
+\(-(K/q)/h^\ast\pmod Q\). Reject it if it is not affine or if
+\(\lambda^\ast=0\). The normalization of either model merely rescales
+its primitive identity and does not affect these tests. Thus at most
+nine model pairs up to nonzero scales survive the primitive and
+split-product tests at fixed complete and central abscissae, before
+the joint moment and chronological tests.
+
 ### Joint moment constraints at the middle pair
 
 The forward and opposite scalar models cannot be chosen independently.

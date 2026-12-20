@@ -716,6 +716,29 @@ The reflected marked equations hold as well. The unmarked
 \((Au)\odot w\) pairing is instead nonzero in the four-split case:
 it equals \(b_{11}A_{11,10}u_{10}w_{11}\).
 
+With both endpoints complete, the two unmarked moments also
+give exact tests before solving any tableau equations. In the
+following right-hand sides all factors are evaluated at \(\xi\);
+\(\beta_\xi=b_{10}+b_{11}\) comes from scalar quadrature:
+\[
+ \int_0^1 GH=\beta_\xi pq(hh^\ast-\Pi),
+ \qquad
+ \int_0^1 FH=\beta_\xi qF\frac{\lambda Q}{\ell}.
+\]
+Indeed, the pair law makes \((d-h)(d-h^\ast)=hh^\ast-\Pi\)
+at each central site, so summing \(u\odot w\) gives the first
+identity. For the second, let the two central cubic reads be
+\(d_{10},d_{11}\). The only nonzero contribution is the row-11
+read of \(Au\) times that of \(w\), with weight \(b_{11}\).
+These reads are \(p\ell(d_{11}-d_{10})\) and
+\(q\lambda Q/\ell\), respectively. The zero mean of the central
+cubic gives \(b_{11}(d_{11}-d_{10})=-\beta_\xi d_{10}\);
+the zero row-10 read of \(Au\) gives \(F=-p\ell d_{10}\).
+This gives the second identity, whose right-hand side is nonzero.
+Both equations use only the already reconstructed model pair and
+weights, not the rest of the matrix or the ordering of the other
+complete pairs.
+
 In the both-complete-endpoint case, substitute \(JG=p^2U\) and
 \(J^\ast H=q^2V\). The first two disjoint-support equations force
 \(UV\) to change sign at least twice in \((0,1)\): otherwise a

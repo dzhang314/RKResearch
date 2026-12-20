@@ -892,3 +892,38 @@ As the fourth \(v\) vanishes there too, \(F+hQ\) vanishes at \(a\),
 at the three earlier split labels, and at zero. Hence \(F+hQ=0\),
 contradicting the nonzero fourth on the split row 8.
 Reflection gives \(r_5\ge14\).
+
+### The earlier copy of the last completed nonorigin pair
+
+In the same four-split case, suppose row 9 completes a pair at
+\(a\ne0\) and the other complete left pair is at zero. Then the
+earlier active copy of \(a\) has cubic value \(h(a)\), so
+\(h(a)h^\ast(a)=\Pi(a)\) and \(a\ne1\).
+No specific position of the fourth pivot is needed.
+
+Let \(Q_4\) be the monic hull of the four splits. There is an
+actual fifth with stage entries
+\[
+     z_i=c_i\bigl(d_i-h(c_i)+\lambda Q_4(c_i)\bigr),
+\]
+where \(\lambda\) is chosen to cancel the earlier read at \(a\);
+\(Q_4(a)\ne0\). It vanishes on the origin and on all the earlier
+split rows, hence through row 8. Its ninth entry is \(a\) times the
+nonzero difference of the two cubic values at \(a\).
+
+Thus \(Lz\in F_7\) is nonzero at row 9 and vanishes through row 8.
+In its representation \(d(T+dD)\), the complete origin forces
+\(T(0)=D(0)=0\), and the four splits force \(T+hD=0\) by degree.
+It follows that \(D\) is a nonzero multiple of \(X\). The zero
+read of \(Lz\) at the first copy of \(a\) now forces that copy's
+cubic to be \(h(a)\). The pair law gives \(h(a)h^\ast(a)=\Pi(a)\).
+If \(a=1\), then one is not complete right and the opposite anchor
+would give \(h^\ast(1)=0\), contrary to \(\Pi(1)\ne0\).
+
+In particular \(\lambda=0\) and the actual commutator equation
+takes the form
+\[
+                  Lz=-\frac{A_{99}^2}{d_9}\,d\odot z .
+\]
+The proportionality follows from \(D\) being a multiple of \(X\);
+the ninth entry fixes the coefficient. All assertions also reflect.

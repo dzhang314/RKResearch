@@ -1002,13 +1002,19 @@ With the weights and defects fixed, require both primitive actions
 through input grade five: for a column of grade \(j\le5\), the
 image under \(A\) or \(N\) belongs to grade \(j+1\) and has scalar
 part \(J\) or \(J^\ast\), respectively, of the input's scalar part.
-At grade six it instead suffices to require the single bilinear
-identity, on a fixed basis of the grade-six space,
+At grade six the only additional test is the bilinear identity
 \[
         v^{\mathsf T}B A w
         =\int_0^1 g(X)(Jf)(X)\,dX ,
 \]
 where \(g,f\) are the scalar parts of \(v,w\), respectively.
+If \(w\) has grade at most five, the forward action and the
+weighted output identity already give this equation. If \(v\)
+has grade at most five, the reverse action does the same, using
+\(\int (J^\ast g)f=\int g Jf\). Thus only the three new
+columns \(C^6\mathbf1,C^3d,d^{\odot2}\) on each side need to be
+paired: at most nine scalar equations, with target zero except
+for the first pair, whose target is \(1/98\).
 No grade-seven image-membership check is needed. All these
 equations are linear in \(A\). The defining cubic equation,
 triangularity, known zero entries and central tap are linear as
@@ -1073,6 +1079,21 @@ forming any actual grade-seven columns. At general odd order
 \(2m+1\), the vertex argument uses input grades through \(m-1\);
 at even order \(2m\), input grades through \(m-2\) and the one
 type of bridge pairing at grade \(m-1\) suffice.
+
+**The cut identity does not require invertible weights.**
+The root-side half is a linear functional on the attaching
+column. Start its coefficient vector at \(\mathbf b\), multiply
+entrywise by the contributions of side branches at each vertex,
+and apply \(A^{\mathsf T}\) at each edge along the path to the
+cut. Stop before applying the cut edge; if the resulting
+coefficient vector is \(\mathbf m\), its contraction with the
+child half \(w\) is \(\mathbf m^{\mathsf T}\!Aw\). This is just
+a regrouping of finite sums and works over any commutative ring.
+Here \(\mathbf m=Bv\) gives the weighted-adjoint formula above.
+In a chart with zero weights a scalar-model criterion would
+still need compatible models for these functionals; it cannot
+assume that they are all of the form \(Bv\).
+
 
 ### A fourth pivot cannot border the middle pair
 

@@ -61,10 +61,10 @@ def check_mirrored():
         print(f"trace coordinate {k}: verified three minors (gcd degree {gcd.degree()})")
 
 
-def tensor_minors(c, modulus=None):
+def tensor_minors(c, modulus=None, left=a, free=a):
     b = sp.Symbol("b")
-    coefficients, _, _ = ring("b,a", sp.QQ)
-    integrands, X, _, _ = ring("x,b,a", sp.QQ)
+    coefficients, _, _ = ring(f"b,{free}", sp.QQ)
+    integrands, X, _, _ = ring(f"x,b,{free}", sp.QQ)
 
     def basis(z, d):
         pz = x * (x - z)
@@ -76,7 +76,7 @@ def tensor_minors(c, modulus=None):
                                / (z * d * (z - d))))
         return v[0], [sp.expand(pz**2 * (v[0] * x**j - v[j])) for j in (1, 2)]
 
-    va, f = basis(a, c)
+    va, f = basis(left, c)
     vb, g = basis(b, 1 - c)
     pivot_factor = coefficients.from_expr(va)**2 * coefficients.from_expr(vb)**2
     f = [integrands.from_expr(z) for z in f]
@@ -89,7 +89,7 @@ def tensor_minors(c, modulus=None):
         out = []
         for u, v in product(left, right):
             terms = {}
-            for (i, j, k), value in (u * v * (X - sp.QQ.convert(c))**degree).items():
+            for (i, j, k), value in (u * v * (X - integrands.from_expr(c))**degree).items():
                 terms[j, k] = terms.get((j, k), 0) + value / (i + 1)
             out.append(coefficients.from_dict(terms))
         return out
@@ -102,7 +102,7 @@ def tensor_minors(c, modulus=None):
         def reduce(p):
             return target.from_expr(p)
     else:
-        target, _, _ = ring("b,a", sp.GF(modulus))
+        target, _, _ = ring(f"b,{free}", sp.GF(modulus))
 
         def reduce(p):
             return target.from_dict({
@@ -132,25 +132,37 @@ def check_nonmirrored():
     print("nonmirrored clocks: two exact degree-176 resultants are coprime")
 
 
-def check_offcenter_specialization():
-    # A degree-preserving specialization certifies that the outer resultant
-    # in the central abscissa is not the zero polynomial.
+def offcenter_resultants(left, c, free, modulus=None):
     b = sp.Symbol("b")
-    c = sp.Rational(1, 3)
     d5 = sp.jacobi(5, 1, 1, 2 * x - 1)
 
     def wedge(z):
         return d5.subs(x, z) * d6.subs(x, c) - d6.subs(x, z) * d5.subs(x, c)
 
-    numerator = (sp.cancel(wedge(a) / (a - c)) * (1 - b - c) * d6.subs(x, 1 - b)
-                 - d6.subs(x, a) * wedge(1 - b))
-    reduce, minors = tensor_minors(c, 1009)
-    quintic = reduce(sp.cancel(numerator / ((1 - b - a) * (1 - b - c))))
+    numerator = (sp.cancel(wedge(left) / (left - c))
+                 * (1 - b - c) * d6.subs(x, 1 - b)
+                 - d6.subs(x, left) * wedge(1 - b))
+    reduce, minors = tensor_minors(c, modulus, left=left, free=free)
+    quintic = reduce(sp.cancel(numerator / ((1 - b - left) * (1 - b - c))))
     assert quintic.degrees() == (5, 5)
     resultants = [minor.resultant(quintic) for minor in minors]
     assert all(z.degree() == 220 for z in resultants)
-    assert resultants[0].gcd(resultants[1]).is_one
-    print("off-center specialization: two degree-220 resultants coprime modulo 1009")
+    return resultants
+
+
+def check_offcenter_specialization():
+    # The central-clock sample retains the upper bound on the degree in a.
+    f, g = offcenter_resultants(a, sp.Rational(1, 3), a, 1009)
+    assert f.gcd(g).is_one
+    print("fixed center: two degree-220 resultants coprime modulo 1009")
+
+    # The fixed left clock tests whether both resultants are identically
+    # zero in the left clock at an admissible central clock.
+    c = sp.Symbol("c")
+    f, g = offcenter_resultants(sp.Rational(1, 3), c, c)
+    forbidden = f.ring.from_expr(d6.subs(x, c)).monic()
+    assert f.gcd(g).monic() == forbidden**10
+    print("fixed left clock: exact resultant gcd is the monic Lobatto factor^10")
 
 
 if __name__ == "__main__":

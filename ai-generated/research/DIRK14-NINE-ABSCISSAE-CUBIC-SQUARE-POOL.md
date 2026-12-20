@@ -792,7 +792,7 @@ Together with the mirrored case, this excludes central abscissa
 \(1/2\) in the both-complete-endpoint four-split chart; it does not
 exclude other central abscissae.
 
-### Only finitely many shared central abscissae remain with complete endpoints
+### Only finitely many abscissa assignments remain with complete endpoints
 
 Keep the four-split case with both complete endpoints, and now
 allow any shared central abscissa \(c\). As before, let \(a,1-b\)
@@ -837,9 +837,23 @@ reductions commute with the polynomial divisions; their divisors
 are monic in the divided variable or have a coefficient that is a
 unit at the chosen prime. Every actual triple of abscissae makes
 the two inner resultants vanish, so its central abscissa is among
-the finitely many roots of the outer resultant. This is a finite
-reduction of the central abscissa, not an exclusion of those roots
-or a bound on the number of compatible tableaux at one root.
+the finitely many roots of the outer resultant.
+
+It remains to rule out an entire family of outer labels over one
+of those roots. Fix the other complete left label at \(a=1/3\)
+instead of fixing the central label, and keep \(c\) as a variable
+in the same two inner resultants. The two degrees in \(b\) remain
+22 for the divided minors and five for the quotient of the septic;
+thus taking these resultants commutes with this specialization.
+The exact rational replay finds that their gcd in \(c\) is the
+monic factor \(D_6(c)^{10}\). Since \(D_6(c)\) cannot vanish at an
+actual clock, the two inner resultants cannot both be identically
+zero as polynomials in \(a\) at any admissible \(c\).
+At least one therefore restricts \(a\) to at most 220 values.
+For each \((a,c)\), the quintic restricts \(b\) to at most five
+values, and the nine-abscissa hull then determines the four
+remaining labels. This gives finitely many full abscissa
+assignments, not an enumeration or exclusion of those assignments.
 
 ### A fourth pivot cannot border the middle pair
 

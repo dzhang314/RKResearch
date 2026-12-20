@@ -541,6 +541,66 @@ the two complete-pair hulls and uses the opposite sign on the
 derivative. These are necessary tests; they do not exclude the
 complete-endpoint case or improve the unrestricted stage bound.
 
+### Joint moment constraints at the middle pair
+
+The forward and opposite scalar models cannot be chosen independently.
+Write \(N=B^{-1}A^{\mathsf T}B\) in physical coordinates and retain the
+forward variable \(X\). The zero diagonals at 10 and 11 make \(Au\)
+vanish through 10 and \(Nw\) vanish from 11 onward. Triangularity
+preserves these disjoint supports for \(A^2u\) and \(Nw\). Their scalar
+models are \(JG,J^\ast H\) and \(J^2G,J^\ast H\), respectively.
+The opposite fifth and sixth are in the common normalized bands, so
+the original weighted pairing applies. At total grades \(12,13,13\)
+it gives
+\[
+\int_0^1 JG\,J^\ast H=0,\qquad
+\int_0^1 XJG\,J^\ast H=0,\qquad
+\int_0^1 J^2G\,J^\ast H=0.
+\]
+This argument needs neither the split count nor the endpoint
+assignments. Integration by parts identifies the reflected third
+equation with the same equation.
+
+More generally, a physical product supported only at abscissa
+\(\xi\) pairs to zero after a mark by \(C-\xi I\). The support of
+\(u\odot w\) is confined to rows 10 and 11, and that of
+\((Au)\odot w\) to row 11. The same grade budget therefore gives
+\[
+\int_0^1 (X-\xi)^j GH=0\quad(1\le j\le3),\qquad
+\int_0^1 (X-\xi)^j JG\,H=0\quad(1\le j\le2).
+\]
+The reflected marked equations hold as well. The unmarked
+\((Au)\odot w\) pairing is instead nonzero in the four-split case:
+it equals \(b_{11}A_{11,10}u_{10}w_{11}\).
+
+In the both-complete-endpoint case, substitute \(JG=p^2U\) and
+\(J^\ast H=q^2V\). The first two disjoint-support equations force
+\(UV\) to change sign at least twice in \((0,1)\): otherwise a
+constant or a linear factor makes the product of one sign, and
+integration against the positive-a.e. weight \(p^2q^2\) is nonzero.
+In particular, the two quadratics cannot be proportional. For fixed
+\(p,q,U\), the three disjoint-support equations are rows of a
+homogeneous system for \(V\). At column \(k=0,1,2\), the rows are
+\[
+\int_0^1 p^2q^2 U X^k,\qquad
+\int_0^1 p^2q^2 U X^{k+1},\qquad
+\int_0^1 q^2 J(p^2U) X^k .
+\]
+They can be stacked with the five opposite moment rows above:
+the combined matrix has rank at most two. The marked equations
+also give linear rows in \(V\), using \(H=-(q^2V)'\). None of
+these rows needs the four split labels as inputs.
+
+Finally, at either complete left label \(t\), differentiate
+\((1-\ell\,\mathrm D)(p^2U)=\lambda pQ\):
+\[
+                    -2\ell(t)p'(t)U(t)=\lambda Q(t)\ne0.
+\]
+Thus \(U\) and \(\ell\) are nonzero at both complete left labels;
+the opposite identity gives the corresponding guard for \(V\).
+The endpoint guards apply separately in either orientation. These
+are necessary conditions, not an exclusion of the chart.
+
 ### A fourth pivot cannot border the middle pair
 
 In the same four-split case, the previous interior zero \(r_2\)

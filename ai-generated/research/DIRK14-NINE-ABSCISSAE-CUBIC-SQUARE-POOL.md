@@ -2026,3 +2026,73 @@ label and the central abscissa are excluded. The
 verifies both the symbolic identities and the exact replay.
 Thus with the first active origin at 6, row 5 has a new
 abscissa. The result does not exclude this fresh case.
+
+### The fresh fifth abscissa gives a coprime prefix reduction
+
+Keep first active origin at row 6, now with \(a=c_5\)
+different from the three earlier nonzero abscissae. Use the
+anchored third \(u_1=d-h(C)\mathbf1\). Write the two genuine
+primitives as
+\[
+ Au_1=-f(C)\mathbf1+d\,q(C),\qquad
+ A(Cu_1)=-g(C)\mathbf1+d\,r(C),\qquad
+ f=Jh,\quad g=J(Xh).
+\]
+Here \(q\) is affine and \(r\) has degree at most two.
+Both primitives vanish through row 5. At row 6,
+\(A^2u_1=A_{66}d_6 q(0)\), and \(Lu_1=0\) gives
+\(r(0)=-A_{66}q(0)\). The actual sixth reads also give
+\[
+ A_{65}a(u_1)_5=d_6r(0),\qquad
+ A_{65}(u_1)_5=d_6(q(0)-A_{66}).
+\]
+Hence \(A_{66}(a-q(0))=a q(0)\). As \(a\) and
+\(A_{66}\) are nonzero, \(q(0)\ne0,a\) and \(r(0)\ne0\).
+
+Let \(P\) be the monic hull of the four abscissae at rows 2–5.
+The four zero reads imply that \(qg-rf\) vanishes at the
+roots of \(P\). If \(h\) vanishes to order \(j\ge1\) at
+zero, then \(f\) and \(g\) vanish to orders \(j+1,j+2\).
+Since \(r(0)\ne0\), the polynomial \(qg-rf\) is nonzero
+and vanishes to order exactly \(j+1\) there. Its degree
+is at most six, and \(P(0)\ne0\). The root count forces
+\(j=1\) and
+\[
+                      qg-rf=\sigma X^2P,\qquad \sigma\ne0.
+\]
+It also forces \(\deg h=3\), since degree at most two
+would make the left-hand side have degree at most five.
+
+The polynomials \(f/X^2\) and \(g/X^2\) are coprime.
+A common nonzero root would have to be one of the four
+roots of \(P\). There, the actual cubic value is nonzero
+and the two primitive zero reads force \(q=r=0\). This
+would make the corresponding root of \(qg-rf\) double,
+a contradiction. The same multiplicity argument shows
+that \(q,r\) have no common root, since \(q(0)\ne0\).
+
+For fixed \(h\) and those four abscissae, this yields
+a unique candidate for the two primitive coefficient
+polynomials. Solve the five-dimensional linear system
+\[
+ q_\ast(g/X^2)-r_\ast(f/X^2)=P,\qquad
+ \deg q_\ast\le1,\quad \deg r_\ast\le2 .
+\]
+Its homogeneous kernel is zero by coprimality and
+\(\deg(f/X^2)=2>\deg q_\ast\). The actual \(q,r\) are
+\(\sigma q_\ast,\sigma r_\ast\). Combining the two
+sixth-row identities fixes the scale:
+\[
+ \sigma=\frac{a r_\ast(0)}
+ {q_\ast(0)\,[r_\ast(0)-a q_\ast(0)]}.
+\]
+Every denominator is nonzero on an admissible prefix, by
+the same equations before division. At each of rows 2–5
+at least one of \(q,r\) is nonzero, so either primitive
+determines the actual cubic value. Thus the prefix data
+do not require a search over independent cubic values
+or over the sixth diagonal. Rescaling \(h\) rescales
+\((q_\ast,r_\ast)\) inversely and \(\sigma\) directly, so
+\(q,r\) depend only on the shape of \(h\). The second-stage
+calibration \(h(c_2)=c_2^3/6\) fixes its scale. This is a
+necessary reduction, not yet an exclusion of the fresh case.

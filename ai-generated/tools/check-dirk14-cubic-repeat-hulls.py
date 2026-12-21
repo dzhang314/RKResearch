@@ -328,7 +328,7 @@ def check_first_origin_five():
 
 
 def check_origin_six_repeat():
-    """Reduce a repeated fifth abscissa to one pair of early-clock ratios."""
+    """Exclude a repeated fifth directly after eliminating its early-clock ratios."""
     u,k=s.symbols('u k')
     B=X**2-u*X+u/2-s.Rational(3,10)
     Q=(X-1)*B
@@ -347,7 +347,19 @@ def check_origin_six_repeat():
     a,b=[s.Poly(s.rem(f,B,X),X) for f in (s.integrate(X*Q,X),X*(X-1)*h)]
     det=a.nth(0)*b.nth(1)-a.nth(1)*b.nth(0)
     assert s.cancel(100000*det+(5*u-7)*(5*u-6)*(5*u-3)**2*(25*u-23))==0
-    print("sixth-origin repeated-fifth shape identities verified")
+    # Match the middle split model on the two early split labels.
+    v,w=s.symbols('v w')
+    B=B.subs(u,s.Rational(23,25))
+    M=X*(X-1)
+    H=h+B*(v*X+w)
+    F=-s.integrate(M*H,X)
+    assert s.expand(1500*F.subs(X,1)-v+25)==0
+    H,F=(p.subs(v,25) for p in (H,F))
+    reduced=s.cancel(F/M)
+    ell=s.rem(-reduced*s.invert(h,B,X),B,X)
+    assert s.cancel(ell-X-6*w/175)==0
+    assert s.cancel((reduced+H*ell)/B-(175*X+6*w)**2/1050)==0
+    print("sixth-origin repeated-fifth square excludes two remaining split labels")
 
 
 if __name__ == '__main__':

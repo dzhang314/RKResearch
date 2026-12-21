@@ -2580,3 +2580,50 @@ coefficients into these five equations. With correct
 complete-endpoint assignments the boundary terms vanish
 and recover the earlier test. This is a reconstruction and
 moment reduction, not a new exclusion.
+
+### Correct placement of even one endpoint is impossible in the four-split chart
+
+The preceding closure actually extends to a single correctly
+placed endpoint. By reflection it suffices that zero is a
+complete left label; no assignment of one is assumed.
+The origin still completes at row 9, and the first two
+interior zeros are still at 5 and 7. The local fifth-, seventh-,
+and eighth-origin arguments apply with unchanged hypotheses:
+they use the forward split model and its true primitive,
+the causal forward columns, and the rank flags, not the
+opposite complete-endpoint primitive. The fresh-fifth branch
+of the sixth-origin argument also applies: its last opposite
+column only uses the unconditional rank-zero flag at row 5,
+not the abscissae on the right. It remains to give a
+one-sided proof for the sixth-origin, repeated-fifth branch.
+
+Take that branch and normalize the repeated proper left label
+to 1. The determinant calculations above fix the other two
+early abscissae as the roots of
+\[
+             B=X^2-\frac{23}{25}X+\frac4{25}.
+\]
+Their actual cubic reads, after scaling the nonzero cubic
+model, are \(h=X(10X^2-12X+3)\) evaluated at those roots.
+They are both split labels. Write the middle split model as
+\(H=h+B(vX+w)\) and the proper and origin hull as \(M=X(X-1)\).
+Its scalar primitive is \(F=-J(MH)\) because zero is
+complete left, and \(F(1)=0\) because the pair at 1 is also
+complete. Direct integration gives \(1500 F(1)=v-25\).
+Set \(v=25\). The affine multiplier of the actual primitive
+is uniquely fixed by \(F/M+h\ell=0\bmod B\): multiplication
+by \(h\) is invertible modulo \(B\) since the actual split
+cubic values are nonzero. This gives \(\ell=X+6w/175\).
+The other two distinct split labels would have to be roots
+of the quadratic
+\[
+                \frac{F/M+H\ell}{B}
+                    =\frac{(175X+6w)^2}{1050}.
+\]
+It has only one distinct root. This contradiction replaces
+the 210-assignment interval replay for the repeated fifth;
+that replay remains reproducible as a historical check.
+The [shared symbolic checker](../tools/check-dirk14-cubic-repeat-hulls.py)
+verifies the three polynomial identities. The proof does not
+use a right endpoint assignment, resolve both incorrectly
+placed endpoints, or change the unrestricted bound.

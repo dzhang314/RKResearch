@@ -1725,3 +1725,35 @@ with \(R_1=X(4fX-9g)/30\) for \(e=0\) and
 \(R_3=X(5e-6X)/20\) for \(f=0\). In particular \(R_m(t)\ne0\)
 and this equation fixes the sixth cubic before any matrix
 solve. It does not exclude the fresh-clock branch.
+
+The seventh clock cannot equal the fresh sixth clock. Indeed,
+the anchored fourth at 7, normalized by its scalar coefficient
+of \(XQ\), is
+\[
+                 v=(XQ)(C)\mathbf1+\eta Cu_1,qquad
+                 \eta=-Q(t)/(u_1)_6 .
+\]
+The shape follows from the two origin reads and the first
+three nonzero reads as in the repeat calculation. The coefficient
+of \(XQ\) is nonzero, since otherwise the sixth read would
+force the whole fourth to vanish. For \(s=c_7\), the zero
+seventh read of \(Av\) gives
+\[
+ \frac{(u_1)_7}{\alpha}
+ \left(R_m(s)-\frac{\eta\alpha s^2}{m+2}\right)
+   =\left(k_m+\frac1{m+2}\right)s^2Q(s).
+\]
+Here \(Av\) vanishes through 7 because \(v\) starts there and
+the diagonal there is zero. At \(s=t\), the coefficient on
+the left is \(R_m(t)(1+1/(k_m(m+2)))\ne0\).
+The same equation holds at row 6, so a repeated clock would
+have equal sixth and seventh cubic reads, impossible.
+
+The equation also gives \((u_1)_7\ne0\): if \(s\) is not a root
+of \(Q\), the right-hand side is nonzero, and if it is a root,
+the seventh cubic differs from \(h(s)\) at its earlier copy.
+The seventh read of \(A(Cu_1)\) then determines the nonzero tap
+\(A_{76}=s^2(u_1)_7/((m+2)t(u_1)_6)\). A repeat of one of
+the first three nonzero clocks must satisfy
+\(R_m(s)/s^2=-R_m(t)/(k_m(m+2)t^2)\); it is not excluded by
+the argument against a repeat of the sixth clock.

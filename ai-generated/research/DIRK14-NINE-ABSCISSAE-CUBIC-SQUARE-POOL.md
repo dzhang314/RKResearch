@@ -1633,3 +1633,26 @@ The first equation is the sixth read of \(A(Cu_1)\), since its
 only nonzero input through 6 is \(c_6(u_1)_6\). Substituting
 into the sixth read of \(Au_1\) gives the second. The proof
 uses no choice of ordering for the middle cubic pair.
+
+If the sixth clock \(t=c_6\) repeats one of the first three
+nonzero clocks, write the other two as \(ta,tb\). Then
+\(ab-(a+b)/2+3/10=0\). In the cubic-monomial branch \(m=3\),
+the two ratios are therefore \((1\pm\sqrt{21})/10\).
+
+To see this, let \(Q\) be the monic cubic with roots the three
+strict nonzero clocks before row 5. For the anchored fourth
+at 7, write its scalar and cubic coefficients as \(P,q\).
+The two origin reads give \(P(0)=q(0)=0\), and the three
+strict nonzero reads give \(P+hq=\gamma XQ\).
+If row 6 repeats \(t\), its unequal cubic forces \(q(t)=0\).
+Since \(q\) is affine and already vanishes at zero, the
+anchored fourth is a nonzero multiple of \(XQ\) evaluated
+on the stages. Its primitive vanishes on both copies of
+\(t\) by causality. The grade-five discrepancy is \(d\)
+times a quadratic; the two unequal cubic reads give
+\(J(XQ)(t)=0\). After scaling the integration variable by
+\(t\), this says \((X-a)(X-b)\) integrates to zero against
+\(X(1-X)\) on \([0,1]\), giving the stated relation.
+For \(m=3\), the previous first-three-clock equation gives
+\(a+b+ab=0\). Together these yield \(a+b=1/5\) and
+\(ab=-1/5\), hence the two displayed ratios.

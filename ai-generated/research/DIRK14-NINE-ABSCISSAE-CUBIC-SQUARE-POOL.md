@@ -2227,3 +2227,54 @@ coefficient of \(A_{98}\) is the nonzero denominator of
 the eighth-diagonal formula. Hence \(A_{98}=A_{97}=0\).
 This is a statement about the actual lower-triangular
 tableau, not only its polynomial model.
+
+### The two origin rows exclude a first active origin at row 6
+
+The fresh fifth was the last case at row 6. In that case
+\(A_{97}=A_{98}=0\) by the preceding argument. Compare the
+two normalized origin rows of \(A\):
+\[
+                  R=\mathbf e_9^{\mathsf T}A/d_9
+                    -\mathbf e_6^{\mathsf T}A/d_6 .
+\]
+The row \(R\) is supported on stages \(1,\ldots,6,9\).
+For a vector \(z\in E_4\), the actual primitive \(Az\)
+has scalar polynomial anchored at zero, plus \(d\)
+times a polynomial (there is no square at grade five).
+Thus \((Az)_9/d_9=(Az)_6/d_6\), so \(R\) annihilates
+\(E_4\). Evaluating on \(1,X,\ldots,X^4\) now separates
+the four distinct nonzero abscissae at stages 2–5 from
+one another and from zero. The Vandermonde matrix is
+invertible, so every proper coordinate of \(R\) vanishes.
+
+The remaining support is at the three literal or active
+origin stages \(1,6,9\). There \(R\) annihilates both
+\(\mathbf1\) and \(d\), since they belong to \(E_4\).
+It therefore annihilates all of \(E_5\), whose origin
+values have just those two components. For \(z\in E_5\),
+the genuine \(Az\in E_6\) initially allows a scalar
+coefficient \(\theta\) multiplying \(d^2\).
+Comparing the same two normalized origin reads gives
+\(\theta(d_9-d_6)=0\). The active cubic values differ,
+so every \(Az\) for \(z\in E_5\) has no \(d^2\) component.
+
+Consequently \(LE_4\subseteq d\mathcal P_3\): the terms
+\(ACz,A^2z\) lie in \(AE_5\), and \(CAz\) has no square
+since \(Az\in E_5\). The scalar parts cancel in \(L\).
+The rank-zero fourth flag gives two interior kernel
+directions and the seed in \(E_4\), of dimension seven.
+Thus \(LE_4\) has dimension four and is all of
+\(d\mathcal P_3\).
+
+Now take the first actual opposite kernel column,
+ending at \(r_1=5\). It annihilates \(LE_4\) in the
+weighted pairing, hence annihilates \(d\mathcal P_3\).
+On its support the four nonzero weighted cubic sites
+are exactly rows 2–5, with four distinct abscissae.
+The four corresponding Vandermonde moment equations
+force all four reads of the column to be zero, contrary
+to its nonzero fifth read. This excludes a first
+active origin at row 6 without an additional arithmetic
+replay. With the repeated fifth already excluded, no
+sixth-origin branch remains in this chart. First active
+origins at rows 7 and 8 are not covered.

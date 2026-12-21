@@ -2278,3 +2278,99 @@ active origin at row 6 without an additional arithmetic
 replay. With the repeated fifth already excluded, no
 sixth-origin branch remains in this chart. First active
 origins at rows 7 and 8 are not covered.
+
+### A seventh origin forces a distinct prefix and determines the eighth diagonal
+
+Keep the both-complete-endpoint, four-split chart. Suppose that
+row 7 is the first active origin and row 9 completes it. Then
+the five proper abscissae at rows 2–6 are distinct. Row 8 must
+repeat one of them; its diagonal is determined by the actual
+anchored fourth and its primitive. The tap from row 9 to row 8
+is zero. This reduces the chart but does not exclude it.
+
+Take the actual fourth \(v\in E_4\cap\ker L\) starting at row 7.
+Write its reads and those of its actual primitive as
+\[
+ v=p(C)\mathbf1+d\,q(C),\qquad
+ Av=(Jp)(C)\mathbf1+d\,r(C),
+ \qquad
+ \deg p\le4,\quad \deg q\le1,\quad \deg r\le2 .
+\]
+The literal origin implies \(p(0)=0\); the nonzero seventh read
+implies \(q(0)\ne0\). The primitive vanishes through row 7,
+since \(A_{77}=0\), so \(r(0)=0\). Both columns vanish at the
+five active proper rows 2–6. Each of these reads contributes
+a root of \(p r-(Jp)q\), counted with multiplicity: at a
+repeated abscissa the unequal cubic values force all four
+coefficient polynomials to vanish there. At zero there is a
+double root because \(p,r\) vanish and \(Jp\) has a double
+zero. The determinant has degree at most six, hence
+\[
+                             p r=(Jp)q.
+\]
+
+In fact \(q,r\) cannot have a common proper root. Such a
+root \(a\ne0\) gives \(q\mid r\), and then \(r/q\) is a
+multiple \(kX\), since \(r(0)=0\ne q(0)\). Thus \(Jp=kXp\).
+The polynomial \(p\) is nonzero: otherwise the zero reads
+of \(v\) at two or more distinct proper abscissae (each
+occurring at most twice and with nonzero cubic values) would
+force \(q=0\). Comparing monomial coefficients in \(Jp=kXp\)
+shows that \(p\) is a single monomial. In particular, at
+any actual proper read where \(v=0\) one has \(q\ne0\),
+since a nonzero monomial does not vanish there. Any repeated
+proper abscissa in rows 2–6 would supply a common root of
+\(q,r\) and also a zero of \(p\), contradicting that conclusion.
+
+Only one proper label is complete in rows 2–9, so row 8
+repeats one earlier proper read. Write its abscissa as \(x\).
+The eighth read of \(Lv=0\) gives
+\[
+          x A_{87}v_7=A_{88}(Av)_8 .
+\]
+If \((Av)_8=0\), this forces \(A_{87}=0\) and then \(v_8=0\).
+The two equal-abscissa reads, with unequal cubic values,
+would force \(q(x)=r(x)=0\), which is impossible because
+the earlier copy has zero \(v\)-read. Thus \((Av)_8\ne0\).
+Using the difference of the cubic values at the two copies
+to evaluate \(v_8,(Av)_8\), we obtain
+\[
+   A_{88}=\frac{x(Av)_8}{(Av)_8+xv_8}
+          =\frac{x r(x)}{r(x)+xq(x)}.
+\]
+The denominator is nonzero by the eighth-row equation.
+At row 9, \(Av\) has zero read because \(c_9=0\) and
+\(r(0)=0\). The ninth read of \(Lv=0\) is then
+\(A_{98}(xv_8+(Av)_8)=0\), proving \(A_{98}=0\).
+Unlike in the sixth-origin argument, there are still six
+distinct abscissae in the allowed support of the normalized
+origin-row difference, so annihilating the degree-four
+polynomials alone does not isolate the origin.
+
+The third anchored column sharpens the determinant identity.
+Write it as \(u_1=d-h(C)\mathbf1\), with \(\deg h\le3\)
+and \(h(0)=0\). If \(q\) is nonconstant and divides \(p\),
+then \(q\) cannot also divide \(r\) by the previous
+common-root argument. At every one of rows 2–6 the two
+zero reads then give \(d=-p/q\) evaluated as a polynomial:
+if \(q\) vanishes at that abscissa, use the \(Av\)-read
+and \(r\ne0\) there. The polynomial \(-p/q\) has degree
+at most three and agrees with \(h\) at zero and the
+three distinct abscissae of rows 2–4. They are therefore
+equal. But then \((u_1)_5=0\), contrary to the third
+pivot at row 5.
+
+Thus either \(q\) is constant or \(p,q\) are coprime.
+In both cases \(r/q=kX\) from the determinant identity
+and \(r(0)=0\). Comparing coefficients again gives
+\(p\) a nonzero multiple of \(X^m\) for some
+\(1\le m\le4\), with \(k=1/(m+1)\). This gives actual
+column identities, not only equalities at the first sites:
+\[
+           Av=\frac{Cv}{m+1},\qquad
+           A(Cv)=\frac{C^2v}{m+2}.
+\]
+The second follows from \(Lv=0\) and the first.
+In particular \(A_{88}=x/(m+2)\). If \(q\) is constant
+then \(m=4\), since otherwise \(-p/q\) is a degree-three
+polynomial and the same comparison with \(h\) applies.

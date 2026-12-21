@@ -1,4 +1,4 @@
-"""Exact interval replay of the DIRK14 monomial sixth-stage repeat exclusion.
+"""Exact checks for DIRK14 fifth-origin repeat clocks.
 
 SymPy isolates the scale roots over QQ. Floating-point roots only seed
 brackets; the proof verifies each bracket and each tensor minor with
@@ -127,7 +127,32 @@ def check_hulls(total, product):
  assert count==270
 
 
+def check_seventh_repeat_finiteness(m):
+ # z is the repeated seventh clock; u describes the other two early clocks.
+ z,u=s.symbols('z u')
+ if m==1:
+  Q=(X-z)*(X**2+z*X+u*z**2)
+  n,d=15*u,10*u-4
+ else:
+  Q=(X-z)*(X**2-u*z*X-u*z**2)
+  n,d=2*(1+u),3*(1-u)
+ polys=(D(6),D(5),X*D(6))
+ rem=[s.Poly(s.rem(f,Q,X),X) for f in polys]
+ M=s.Matrix([[f.nth(k) for f in rem] for k in range(3)])
+ M=M.col_join(s.Matrix([[sum(c*(n*z)**k*d**(7-k)
+   for (k,),c in s.Poly(f,X).terms()) for f in polys]]))
+ def minor(rows):
+  f=M.extract(rows,range(3)).det(method='domain-ge')
+  return s.Poly(f,z,u).clear_denoms()[1].primitive()[1]
+ F,G=minor([0,1,2]),minor([1,2,3])
+ assert F.degree_list()==(15,5) and G.degree_list()==(15,12)
+ assert s.Poly(F.as_expr().subs(z,0),u).degree()==0
+ f,g=[s.Poly(H.as_expr().subs(u,2),z,modulus=1009) for H in (F,G)]
+ assert f.degree()==g.degree()==15 and f.gcd(g).degree()==0
+ print(f"monomial degree {m}: seventh-repeat resultant is not identically zero")
+
 if __name__ == '__main__':
  for m, total, product in ((1,-1,-s.Rational(4,5)),(3,s.Rational(1,5),-s.Rational(1,5))):
   print(f'monomial degree {m}',flush=True)
   check_hulls(total,product)
+  check_seventh_repeat_finiteness(m)

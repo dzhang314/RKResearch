@@ -1757,3 +1757,42 @@ The seventh read of \(A(Cu_1)\) then determines the nonzero tap
 the first three nonzero clocks must satisfy
 \(R_m(s)/s^2=-R_m(t)/(k_m(m+2)t^2)\); it is not excluded by
 the argument against a repeat of the sixth clock.
+
+If the seventh clock repeats one of the three early nonzero
+clocks, only finitely many Jacobi hulls can occur. This is a
+separate restriction, not an exclusion. Write \(z=c_7\) and let
+the other early clocks be \(za,zb\). For \(m=1\), put \(u=ab\);
+then \(a+b=-1\). For \(m=3\), put \(u=a+b\); then \(ab=-u\).
+Solving the last displayed constraint on the seventh repeat
+gives the fresh sixth clock \(t=zn/d\), with
+\[
+ (n,d)=(15u,10u-4)\quad(m=1),\qquad
+ (n,d)=(2(1+u),3(1-u))\quad(m=3).
+\]
+In either case \(d=0\) is impossible: before division the
+equation is \(dt=zn\), and \(n\ne0\) at the sole zero of \(d\).
+
+Use the remainder matrix of \(D_6,D_5,XD_6\) modulo the monic
+cubic of the three early clocks, as for a sixth repeat. Append
+a fourth row by evaluating the three original polynomials at
+\(t=zn/d\) and multiplying by \(d^7\). All four clocks belong
+to the same Jacobi hull, so the matrix has rank at most two.
+Let \(F,G\) be the determinants of rows \((1,2,3)\) and
+\((2,3,4)\), respectively, after clearing constant
+denominators and taking primitive integer parts. The same
+[exact checker](../tools/check-dirk14-cubic-repeat-hulls.py)
+verifies bidegrees \((15,5),(15,12)\) in \((z,u)\), and that
+\(F(0,u)\) is a nonzero constant. At \(u=2\), both polynomials
+retain degree 15 in \(z\) modulo 1009 and their gcd is 1.
+Hence the resultant in \(z\) is nonzero over \(\mathbb Q[u]\)
+and has degree at most \(15\cdot12+15\cdot5=255\). Each of
+its roots admits at most 15 values of \(z\), since \(F\) never
+vanishes identically at fixed \(u\).
+
+Each admissible pair \((u,z)\) determines the four clocks
+and at most one hull, since any two clocks determine the
+Jacobi parameters. The only proper complete left clock must
+be \(z\), already completed at row 7. Thus the same moment
+tests as for sixth repeats can be applied to a finite set.
+The checker here verifies finiteness only; it does not
+isolate the pairs or test their moment minors.

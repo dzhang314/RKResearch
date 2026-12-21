@@ -1683,3 +1683,24 @@ Jacobi parameters uniquely, since their values of \(D_5/D_6\)
 must differ. The other clocks are then roots of that fixed
 hull. This restricts the unordered abscissae only; it does
 not establish that any of those possibilities is realizable.
+
+In fact none of the nine hulls permits a choice of the complete
+and central clocks in this branch. Since row 6 completes a
+nonzero pair, the only proper complete left label is \(t\).
+For each candidate \(t\), the
+[exact interval replay](../tools/check-dirk14-cubic-repeat-hulls.py)
+fixes the Jacobi parameters by a nonzero two-by-two minor of the
+coefficient system above. Seven disjoint sign-changing rational
+brackets then exhaust its monic septic. Test each of the 30
+ordered assignments of the proper complete right label and
+the center from the six roots other than \(t\). For each, use
+the two second-primitive traces to choose bases for the
+two-dimensional primitive spaces. With the three common
+moment rows \(FK,(X-\xi)FK,(JF)K\), at least one of the rows
+\((X-\xi)^2F'K'\) and \((X-\xi)^2FK'\) gives a nonzero
+maximal minor on their tensor product. Thus none of the 270
+assignments can support the required nonzero tensor.
+All sign and nonzero decisions use outward-rounded dyadic
+intervals; approximate roots only propose initial brackets.
+This excludes the cubic-monomial sixth-repeat branch, not
+the other monomial exponents or a fresh sixth clock.

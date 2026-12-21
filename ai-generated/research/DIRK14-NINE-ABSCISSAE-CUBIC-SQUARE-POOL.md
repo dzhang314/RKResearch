@@ -1656,3 +1656,30 @@ times a quadratic; the two unequal cubic reads give
 For \(m=3\), the previous first-three-clock equation gives
 \(a+b+ab=0\). Together these yield \(a+b=1/5\) and
 \(ab=-1/5\), hence the two displayed ratios.
+
+For this cubic-monomial repeat, the entire clock set now has
+at most nine possibilities, without using the general outer
+resultant. Put
+\[
+ Q_t(X)=(X-t)(X^2-tX/5-t^2/5).
+\]
+The three pinned clocks are roots of the Jacobi hull, so the
+remainder of \(XD_6\) modulo \(Q_t\) lies in the span of the
+remainders of \(D_6,D_5\), using their monic normalizations.
+The determinant of these three coefficient columns, after
+clearing denominators and taking its primitive part, is a
+degree-fifteen polynomial in \(t\) with positive leading
+coefficient. Exact rational root isolation gives one simple
+root in each of
+\[
+ (-3,-5/2),\ (-5/2,-2),\ (-2,-1),\ (-1,-1/2),\ (-1/2,0),
+ \ (1/2,2/3),\ (2/3,1),\ (1,3/2),\ (3/2,2)
+\]
+and no other real roots. This calculation can be reproduced by
+taking the coefficient determinant of the three ordinary
+remainders and applying Sturm root counts. For each admissible
+\(t\), any two of the three pinned clocks determine the two
+Jacobi parameters uniquely, since their values of \(D_5/D_6\)
+must differ. The other clocks are then roots of that fixed
+hull. This restricts the unordered abscissae only; it does
+not establish that any of those possibilities is realizable.

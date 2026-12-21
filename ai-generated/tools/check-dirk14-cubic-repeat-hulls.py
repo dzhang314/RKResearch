@@ -89,7 +89,7 @@ def separates(F,K,c):
     base=[row(F,K,[I(1)]),row(F,K,R),row(list(map(J,F)),K,[I(1)])]
     extra=[row(list(map(der,F)),list(map(der,K)),R2),row(F,list(map(der,K)),R2)]
     return any(valid(det(base+[v])) for v in extra)
-def check_hulls(total, product):
+def check_hulls(total, product, expected=270):
  Q=(X-t)*(X**2-total*t*X+product*t*t)
  rem=[s.rem(v,Q,X) for v in (D(6),D(5),X*D(6))]
  H=s.Matrix([[s.expand(z).coeff(X,i) for z in rem] for i in range(3)])
@@ -128,7 +128,7 @@ def check_hulls(total, product):
    assert separates(F,K,c), (float(T),i,j)
    count+=1
   print(f"scale near {float(T.mid):.10f}: {count} assignments excluded", flush=True)
- assert count==270
+ assert count==expected
 
 
 def seventh_repeat_matrix(m):
@@ -327,9 +327,36 @@ def check_first_origin_five():
     print("first-origin-five remaining primitive cases excluded")
 
 
+def check_origin_six_repeat():
+    """Reduce a repeated fifth abscissa to one pair of early-clock ratios."""
+    u,k=s.symbols('u k')
+    B=X**2-u*X+u/2-s.Rational(3,10)
+    Q=(X-1)*B
+    cols=[s.Poly(s.rem(X**(j+1)/s.Integer(j+1)-k*(1-X)*X**j,Q,X),X)
+          for j in (1,2,3)]
+    M=s.Matrix([[f.nth(i) for f in cols] for i in range(3)])
+    target=-(k-1)*(5*u-3)*(20*k*u-24*k+5*u-3)/2400
+    assert s.cancel(M.det()-target)==0
+    M=M.subs(k,(3-5*u)/(20*u-24)).col_join(s.Matrix([[s.Rational(1,j) for j in (2,3,4)]]))
+    null=s.Matrix([3,-12,10])
+    assert all(s.cancel(v)==0 for v in M*null)
+    minors=[s.fraction(s.cancel(M.extract(i,j).det()))[0]
+            for i in combinations(range(4),2) for j in combinations(range(3),2)]
+    assert s.Poly(s.gcd_list(minors),u).degree()==0
+    h=X*(10*X**2-12*X+3)
+    a,b=[s.Poly(s.rem(f,B,X),X) for f in (s.integrate(X*Q,X),X*(X-1)*h)]
+    det=a.nth(0)*b.nth(1)-a.nth(1)*b.nth(0)
+    assert s.cancel(100000*det+(5*u-7)*(5*u-6)*(5*u-3)**2*(25*u-23))==0
+    print("sixth-origin repeated-fifth shape identities verified")
+
+
 if __name__ == '__main__':
  check_eighth_repeat_gate()
  check_first_origin_five()
+ check_origin_six_repeat()
+ if '--symbolic' not in argv and '--seventh' not in argv:
+  print('sixth-origin repeated fifth abscissa',flush=True)
+  check_hulls(s.Rational(23,25),s.Rational(4,25),expected=210)
  for m, total, product in ((1,-1,-s.Rational(4,5)),(3,s.Rational(1,5),-s.Rational(1,5))):
   print(f'monomial degree {m}',flush=True)
   if "--symbolic" in argv:

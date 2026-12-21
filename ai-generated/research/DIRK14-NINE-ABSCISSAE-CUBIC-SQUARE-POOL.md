@@ -1950,3 +1950,79 @@ row 5 in the both-complete-endpoint four-split chart. The
 proof uses neither the seventh-stage primitive nor the
 interval exclusions above. Later first origins and the
 unrestricted bound remain open.
+
+### With first active origin at row 6, row 5 cannot be a repeat
+
+Keep the both-complete-endpoint four-split chart and let row 6
+be the first active origin. The genuine anchored third starting
+at row 5 is \(u_1=d-h(C)\mathbf1\), with \(h(0)=0\) and
+\(\deg h\le3\). The pure case would require an active origin
+before its pivot, by the first-cut argument. Thus rows 2–4
+have distinct nonzero abscissae and their cubic values are
+the corresponding values of \(h\).
+
+Suppose row 5 repeats one of these abscissae. This completes
+the proper left pair. Normalize its label to 1 and rescale
+\(A,C,d\) by the corresponding powers of the original
+label, so both equations \(Lu_1=0\) and \(c_6=0\) are
+preserved. Let \(Q=(X-1)(X-b)(X-c)\) be the cubic of the
+three normalized labels.
+
+The anchored fourth starting at 7 has affine cubic-defect
+coefficient. Its zero reads on the active origin at 6 and
+on the two unequal cubic copies at 1 force that coefficient
+to vanish at 0 and 1, so it vanishes identically. The fourth
+is therefore proportional to the pure column \((XQ)(C)\mathbf1\).
+Its primitive is zero through row 7 by causality and the zero
+diagonal there. The pure polynomial of this primitive is
+\(J(XQ)\); its defect is \(d\) times a quadratic. The zero
+reads at the active origin and on the pair at 1 give
+\[
+       J(XQ)(1)=0,\qquad
+       \text{defect coefficient}=\theta X(X-1).
+\]
+Writing \(u=b+c\), the integral gives \(bc=u/2-3/10\).
+Consequently \(Q=(X-1)(X^2-uX+u/2-3/10)\). In particular
+\(5u-3\ne0\) and \(5u-7\ne0\), by nonzero distinct labels.
+
+The primitive of the third is \(-Jh+d\,q\) with \(q\) affine.
+Its zero reads through row 5 give \(Jh(1)=q(1)=0\) by the
+unequal pair at 1. Write \(q=k(1-X)\).
+The sixth read of \(Au_1\) is \(k d_6\), so
+\(A_{65}(u_1)_5=(k-A_{66})d_6\). The sixth read of
+\(Lu_1=0\) gives \(A_{65}(u_1)_5=-A_{66}k d_6\).
+In particular \(A_{66}(1-k)=k\), so \(k\ne1\).
+
+The three early labels give \(Jh-k(1-X)h=0\bmod Q\).
+In the basis \(X,X^2,X^3\) the determinant of this
+remainder map is
+\[
+        -(k-1)(5u-3)(20ku-24k+5u-3)/2400 .
+\]
+Since \(h\ne0\), this fixes \(k=(3-5u)/(20u-24)\), with
+nonzero denominator. The remainder map and \(Jh(1)=0\)
+then leave only scalar multiples of \(X(10X^2-12X+3)\):
+that polynomial lies in the kernel, and the numerators
+of the two-by-two minors of the combined map have gcd 1.
+
+At \(b,c\) the pure fourth's primitive gives
+\(J(XQ)+\theta X(X-1)h=0\bmod (X-b)(X-c)\).
+For \(h=X(10X^2-12X+3)\) the determinant of these two
+remainders is
+\[
+        -(5u-7)(5u-6)(5u-3)^2(25u-23)/100000 .
+\]
+The nonzero scalar multiplying \(h\) does not affect
+vanishing. All factors except the last are nonzero by
+the preceding guards, so \(u=23/25\) and \(bc=4/25\).
+
+The complete label and early split labels therefore have
+fixed ratios \(1:b:c\). Apply the same scale determinant
+and exact tensor moment replay as for the sixth-stage repeat,
+with these new ratios. Seven real scales survive the first
+determinant, and all 210 assignments of the proper right
+label and the central abscissa are excluded. The
+[shared checker](../tools/check-dirk14-cubic-repeat-hulls.py)
+verifies both the symbolic identities and the exact replay.
+Thus with the first active origin at 6, row 5 has a new
+abscissa. The result does not exclude this fresh case.

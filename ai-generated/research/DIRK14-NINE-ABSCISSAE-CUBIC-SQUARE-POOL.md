@@ -1876,3 +1876,77 @@ as verified by ordinary polynomial remainders in the
 Both are nonzero. Thus the first copy of the proper complete
 label is one of rows 2–4, and the two fresh labels at rows 6 and 7
 are split. The choice among rows 2–4 remains open.
+
+**Excluding a first active origin at row 5 without root isolation.**
+The preceding remainder determinant test for the proper complete
+label does not need the sixth- or seventh-repeat exclusions.
+It only needs the three old labels at rows 2–4 to be split.
+It therefore forces the proper complete label to be one of
+those three, regardless of its second occurrence.
+
+Normalize this complete label to 1 as above. Let \(B\) be
+the monic quadratic of the other two early labels, which are
+split. The conditions \(e=0\) and \(f=0\) on \(Q=(X-1)B\)
+give respectively
+\[
+ B=X^2+X+u\quad(m=1),\qquad B=X^2-uX-u\quad(m=3).
+\]
+Here \(u\ne0\), and the two roots of \(B\) are distinct, real,
+and different from 1. Write the normalized middle cubic as
+\(h=X^m+B(vX+w)\). Put \(p=X(X-1)\) and \(F=-J(ph)\).
+The complete pair gives \(F(1)=0\). Its genuine middle
+primitive has an affine multiplier \(\ell\), recovered
+uniquely from \(F/p+X^m\ell=0\bmod B\) since \(X\) is
+invertible modulo \(B\). By the middle primitive identity
+\[
+                 K=(F/p+h\ell)/B
+\]
+is quadratic and its roots are the two other split labels.
+They are distinct and different from 0 and 1.
+
+If the sixth label is a repeat, it is the proper complete
+label 1. The earlier primitive condition \(J(XQ)(1)=0\)
+forces \(u=-4/5\) for \(m=1\) or \(u=1/5\) for \(m=3\).
+At either of these shapes the recovered \(K\) is a scalar
+multiple of a square for every admissible \(h\): respectively
+\(-(25X-6w)^2/150\) or \(-(10X-3w)^2/30\).
+This excludes the repeat without isolating any Jacobi roots.
+
+Otherwise the sixth label \(t\) is split and \(h(t)\) is
+its cubic value. The sixth-stage primitive equation,
+after cancelling \(tB(t)\ne0\), reads
+\[
+           (vt+w)R_m(t)/t-k_m t(t-1)=0 .
+\]
+The normalized \(R_m/X\) is \((4(u-1)X-9u)/30\) for
+\(m=1\) and \((5(1+u)-6X)/20\) for \(m=3\). For the two
+shapes just considered the square contradiction still applies.
+At all other shapes eliminate \(w\) using \(F(1)=0\). The
+resultant in \(v\) of \(K(t)\) and the sixth equation is,
+up to a nonzero factor and a power of the nonzero \(t\),
+\[
+ \begin{cases}
+ (10tu-4t-15u)^2(10tu+8t-5u-5), & m=1,\\
+ (3tu-3t+2u+2)^2(15tu-3t-8u+2), & m=3 .
+ \end{cases}
+\]
+The simple-factor branch forces \(u=-2/5\) for \(m=1\)
+or \(u=1/9\) for \(m=3\) on substitution in the sixth
+equation. Off these two shapes, the double-factor branch
+gives \((2u+1)v=3\) for \(m=1\) or \(uv=-1\) for \(m=3\).
+In either case substitution in \(K\) gives \(K(1)=0\).
+The shape \(u=-1\) for \(m=3\) is already excluded by the
+negative discriminant of \(B\). If a coefficient of \(t\)
+in a linear factor vanishes, its constant term is nonzero.
+
+At the remaining two shapes take the resultant of \(K\)
+and the sixth equation in the abscissa instead. Each real
+parameter root makes \(K\) either linear, have a repeated
+root, or vanish at 0 or 1. The
+[exact symbolic check](../tools/check-dirk14-cubic-repeat-hulls.py)
+verifies these degeneracies, the square identities, and the
+generic resultant. This excludes a first active origin at
+row 5 in the both-complete-endpoint four-split chart. The
+proof uses neither the seventh-stage primitive nor the
+interval exclusions above. Later first origins and the
+unrestricted bound remain open.

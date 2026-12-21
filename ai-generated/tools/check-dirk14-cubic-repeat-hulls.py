@@ -276,10 +276,64 @@ def check_eighth_repeat_gate():
   assert s.cancel(den*M.det().subs(gamma,num/den)-expected*Q.subs(X,1))==0
  print("eighth-repeat primitive determinant identities verified")
 
+def check_first_origin_five():
+    """Close the early complete-pair branch without a Jacobi hull search."""
+    u,v,w,l,n=s.symbols('u v w l n')
+    p=X*(X-1)
+    for m,B,R,k,special in (
+        (1,X**2+X+u,(4*(u-1)*X-9*u)/30,-s.Rational(2,15),(-s.Rational(2,5),-s.Rational(4,5))),
+        (3,X**2-u*X-u,(5*(1+u)-6*X)/20,s.Rational(3,10),(s.Rational(1,9),s.Rational(1,5))),
+    ):
+        def model(shape,target):
+            b=B.subs(u,shape)
+            h=X**m+(v*X+w)*b
+            F=-s.integrate(p*h,X)
+            sol=s.solve(F.subs(X,1),target)[0]
+            Fp=s.cancel(F.subs(target,sol)/p)
+            H=h.subs(target,sol)
+            rem=s.Poly(s.rem(Fp+X**m*(l+n*X),b,X),X)
+            ell=(l+n*X).subs(s.solve(rem.all_coeffs(),[l,n]))
+            K=s.cancel((Fp+H*ell)/b)
+            P=s.cancel(((v*X+w)*R.subs(u,shape)-k*X*(X-1)).subs(target,sol))
+            return K,P
+        K,P=model(u,w)
+        if m==1:
+            den=5*u+4
+            first,second=2*den*X-5*(u+1),(10*u-4)*X-15*u
+            T0,T1=5*(u+1)/(2*den),15*u/(10*u-4)
+            assert s.cancel(P.subs(X,T0)-(5*u+2)**2/(12*den**2))==0
+            assert s.cancel(P.subs(X,T1)+u*(5*u+2)*(2*u*v+v-3)/(4*(5*u-2)**2))==0
+            assert s.cancel(K.subs({X:1,v:3/(2*u+1)}))==0
+            expected=X**2*second**2*first/(21600*den**2)
+        else:
+            den=5*u-1
+            first,second=3*den*X-8*u+2,3*(u-1)*X+2*(u+1)
+            T0,T1=(8*u-2)/(3*den),2*(u+1)/(3*(1-u))
+            assert s.cancel(P.subs(X,T0)-(9*u-1)**2/(30*den**2))==0
+            assert s.cancel(P.subs(X,T1)+(u+1)*(9*u-1)*(u*v+1)/(30*(u-1)**2))==0
+            assert s.cancel(K.subs({X:1,v:-1/u}))==0
+            expected=-X**2*second**2*first/(10800*den**2)
+        assert s.cancel(s.resultant(K,P,v)-expected)==0
+        K,_=model(special[1],v)
+        square=-(25*X-6*w)**2/150 if m==1 else -(10*X-3*w)**2/30
+        assert s.cancel(K-square)==0
+        K,P=model(special[0],w)
+        rr=s.Poly(s.resultant(K,P,X),v)
+        roots=s.polys.polytools.ground_roots(rr)
+        assert rr.degree()==sum(roots.values())
+        for root in roots:
+            poly=s.Poly(K.subs(v,root),X)
+            assert poly.degree()<2 or not poly.eval(0)*poly.eval(1)*poly.discriminant()
+    print("first-origin-five remaining primitive cases excluded")
+
+
 if __name__ == '__main__':
  check_eighth_repeat_gate()
+ check_first_origin_five()
  for m, total, product in ((1,-1,-s.Rational(4,5)),(3,s.Rational(1,5),-s.Rational(1,5))):
   print(f'monomial degree {m}',flush=True)
+  if "--symbolic" in argv:
+   continue
   if "--seventh" in argv:
    check_seventh_repeat(m)
   else:

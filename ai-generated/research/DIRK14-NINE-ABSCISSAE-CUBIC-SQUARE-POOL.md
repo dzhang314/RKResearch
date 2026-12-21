@@ -1794,5 +1794,37 @@ and at most one hull, since any two clocks determine the
 Jacobi parameters. The only proper complete left clock must
 be \(z\), already completed at row 7. Thus the same moment
 tests as for sixth repeats can be applied to a finite set.
-The checker here verifies finiteness only; it does not
-isolate the pairs or test their moment minors.
+
+**Excluding the old seventh-clock repeat.** Use all three maximal
+minors involving the appended row, not just \(G\). For each minor,
+take its resultant in \(z\) against \(F\), and take the gcd of the
+three resultant polynomials in \(u\). Discard factors supported
+on forbidden shape parameters: \(u=0\), a vanishing numerator
+or denominator of \(t/z\), or \(t/z\) equal to one of \(1,a,b\).
+The remaining shape polynomials have degrees 90 and 110 for
+\(m=1,3\), respectively. After restricting to distinct real
+early abscissae, exact real-root isolation gives 30 and 40
+parameter intervals.
+
+For each interval, count all 15 scale roots using disjoint
+complex discs, one root per disc by dominance of the linear
+Taylor term on its boundary. A disc centered on the real
+axis contains a real root by conjugation; all other discs
+are disjoint from the real axis. Reject intervals on which
+one of the minors is separated from zero. A nonzero two-by-two
+minor on the candidate abscissae determines the Jacobi
+parameters. After the same exact root check on the resulting
+septic, apply the two primitive traces and tensor moment
+minors from the sixth-repeat test. Here the left proper
+complete abscissa is \(z\), already completed at row 7.
+The exact run excludes 900 assignments for \(m=1\) and
+1,200 for \(m=3\). The command is
+`python check-dirk14-cubic-repeat-hulls.py --seventh`
+from the tool directory. Floating-point values only propose
+root-disc centers; every exclusion is verified with
+outward-rounded dyadic intervals.
+
+Therefore, if the complete active origin first occurs at row 5
+in this chart, both the sixth and seventh abscissae are fresh.
+This does not exclude that fresh-clock case or change the
+unrestricted stage bound.

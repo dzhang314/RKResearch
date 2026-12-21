@@ -2096,3 +2096,64 @@ or over the sixth diagonal. Rescaling \(h\) rescales
 \(q,r\) depend only on the shape of \(h\). The second-stage
 calibration \(h(c_2)=c_2^3/6\) fixes its scale. This is a
 necessary reduction, not yet an exclusion of the fresh case.
+
+### The seventh abscissa has at most one possible repeat
+
+Keep the fresh-fifth, sixth-origin case. Set \(k=q(0)\) and
+\(\lambda=1-k/a\) in the preceding reduction. Both are nonzero.
+At row 7 write \(x=c_7\), \(U=(Au_1)_7\) and \(V=(ACu_1)_7\).
+The seventh diagonal vanishes, and \(u_1\) starts at row 5
+while \(c_6=0\). Thus \(V=aA_{75}(u_1)_5\) and
+\((A^2u_1)_7=k(U-V/a)\). The kernel equation \(Lu_1=0\)
+at row 7 reads \((x-k)U=\lambda V\). Equivalently
+\[
+ d_7 W(x)=T(x),\qquad
+ W=(X-k)q-\lambda r,\qquad T=(X-k)f-\lambda g .
+\]
+For earlier rows 2–5, the two zero primitive reads give the
+same relation between \(d_i,W(c_i),T(c_i)\). The causal scale
+fixing at the origin gives \(W(0)=0\). Moreover
+\[
+                    qT-fW=-\lambda\sigma X^2 P .
+\]
+In particular, \(W\) cannot be identically zero: the earlier reads
+would force \(T\) to vanish on all four earlier nonzero
+abscissae, and \(T\) has a
+double origin and degree at most five. It would be zero
+identically, contrary to its quadratic coefficient
+\(-kh'(0)/2\).
+
+If \(x\) repeats an earlier nonzero label, its two cubic
+values differ, so \(W(x)=0\). Since \(W\) is a nonzero
+polynomial of degree at most two vanishing at zero, it has
+at most one eligible nonzero root. If \(x\) is fresh,
+\(W(x)\ne0\) by the determinant identity, so \(d_7=T(x)/W(x)\).
+This eliminates independent search over the seventh cubic
+in the fresh case without dividing by \(q(x)\).
+
+The same calculation identifies the anchored fourth and
+explains why its first primitive supplies no additional
+constraint at row 7. Let \(Q\) be the monic hull of the
+three abscissae at rows 2–4. Then \(f-qh=\rho XQ\):
+each early cubic is \(h\), and the coefficient of \(X\)
+is \(-kh'(0)\ne0\), so \(\rho\ne0\). At row 5 this gives
+\(q(a)(u_1)_5=\rho aQ(a)\).
+The anchored fourth is proportional to
+\[
+                   v=-Au_1+k(I-C/a)u_1 .
+\]
+Indeed, its scalar polynomial is \(f-k(1-X/a)h\);
+on writing \(f-qh=\rho XQ\), the corresponding column is
+\(\rho (XQ)(C)\mathbf1-\frac{q(a)}a Cu_1\). This is the
+unique anchored fourth direction: a fourth vanishing
+through row 6 has zero scalar and affine defect coefficients
+at the origin, and its three old zero reads and the fifth
+read determine it up to scale. Finally \(Lu_1=0\) gives
+\[
+                    Av=(kI-C)Au_1+\lambda ACu_1 .
+\]
+Its zero seventh read is exactly the kernel relation
+already used. The additional condition \(Lv=0\) must be
+applied later; the seventh read of \(Av\) is not an
+independent equation. No branch is excluded by this
+reduction alone.

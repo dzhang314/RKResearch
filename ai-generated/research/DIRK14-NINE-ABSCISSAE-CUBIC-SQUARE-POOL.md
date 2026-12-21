@@ -2627,3 +2627,88 @@ The [shared symbolic checker](../tools/check-dirk14-cubic-repeat-hulls.py)
 verifies the three polynomial identities. The proof does not
 use a right endpoint assignment, resolve both incorrectly
 placed endpoints, or change the unrestricted bound.
+
+### With an incorrectly placed origin, the proper pairs cannot bracket the fourth and middle pivots in this way
+
+Continue the four-split, common-center case and suppose zero is
+not a complete left label. Thus \(h(0)=0\). Let \(k\) be the
+complete left label finished before row 9 and \(a\) the label
+completed at row 9. We exclude the particular chronology in
+which row 7 finishes \(k\) and row 8 is the first copy of \(a\).
+In that chronology rows 2–6 contain the four split sites and
+the other copy of \(k\). The fourth pivot is at row 7: it
+cannot be earlier than 7, and a pivot at 8 would require an
+earlier complete origin. In particular \(A_{77}=0\).
+
+Write the anchored fourth and its true primitive as
+\(v=p(C)\mathbf1+q(C)d\) and \(Av=(Jp)(C)\mathbf1+r(C)d\).
+The four splits and the literal origin give \(p+hq=0\)
+identically, by degree four. Then the first \(k\)-read of
+\(v\) is zero and its second is nonzero, so the first cubic
+value at \(k\) is \(h(k)\ne0\). The zero reads of \(Av\)
+at both copies give \(Jp(k)=r(k)=0\). The four splits,
+\(k\), and zero give \(Jp+hr=0\) identically, by degree
+five. Here \(q\) is affine, \(r\) at most quadratic, and
+\(p\ne0\) because \(h\) is nonzero and \(v\ne0\).
+The anchored primitive lemma applied to \(J(-hq)=-hr\)
+implies that every distinct root of \(h\) is a root of
+\(r\). Since \(0\) is a root of \(h\) and \(k\) is not,
+\(r\) is a nonzero multiple of \(X(X-k)\), and
+\(h\) is a nonzero multiple of \(X^m\).
+
+Set \(\delta_i=d_i-h(a)\) on the two \(a\)-stages,
+and \(s=a-k\ne0\). The first \(\delta_8\) is nonzero
+by the earlier rule for the label completed at row 9.
+Also \(r(a)\ne0\). The primitive \(Av\) starts at row 8
+and on the two \(a\)-stages its values are \(r(a)\delta_i\).
+Using \(Lv=0\) at row 8 and \(v_i=q(a)\delta_i\) there
+gives
+\[
+ A_{88}\bigl(r(a)+s q(a)\bigr)=s r(a).
+\]
+At row 9 the same calculation eliminates \(A_{97}v_7\):
+\[
+ \begin{aligned}
+ A_{97}v_7
+    &=r(a)\delta_9-q(a)(A_{98}\delta_8+A_{99}\delta_9),\\
+ s A_{97}v_7&=r(a)(A_{98}\delta_8+A_{99}\delta_9).
+ \end{aligned}
+\]
+It follows that \((\delta_8,\delta_9)^{\mathsf T}\) is an
+eigenvector for the two-row block with eigenvalue \(A_{88}\).
+Because their abscissae coincide, \(L(Av)\) has reads
+\(-A_{88}^2 r(a)\delta_i\) at those two stages.
+
+On the other hand, \(L(Av)\in F_7\) vanishes through 7.
+Writing its general form as \(d(T(C)\mathbf1+D(C)d)\)
+with degrees four and one, the pair at \(k\) forces
+\(T(k)=D(k)=0\). Then the four splits and \(k\) imply
+\(T+hD=0\); \(D\) is proportional to \(X-k\).
+Thus the same two reads are proportional to \(d_i\delta_i\).
+Their proportionality factor is nonzero because the eighth
+read is nonzero. As \(d_8\ne d_9\), we must have
+\(\delta_9=0\): the second copy at \(a\) has cubic
+value \(h(a)\).
+
+Now \(hh^\ast=\Pi\) at the four split labels and both complete
+left labels, since each contains a read of \(h\) and the
+sum of the paired cubic values is \(h+h^\ast\).
+Use the pairing of \(K(C)(d-h(C)\mathbf1)\) with the opposite
+fifth, as in the earlier monomial exclusion. Its pointwise
+product can only be supported at the central pair; the
+literal initial read is zero since \(h(0)=0\).
+Taking \(K=(X-\xi)\) times an arbitrary affine polynomial
+and additional marks through degree three gives
+\[
+             \int_0^1 h(X)(X-\xi)H(X)P(X)\,dX=0,
+                         \qquad \deg P\le4 ,
+\]
+where \(H\) is the scalar model of the opposite fifth.
+Since zero is not complete left and cannot be split, it is
+either central or complete right; hence \((X-\xi)H\)
+vanishes at zero. It vanishes at one by the opposite anchor.
+Taking \(P=(X-\xi)H/[X(1-X)]\) now gives a nonzero integral:
+\(h\) is a nonzero monomial and the other factor is a
+nonzero square times \(X(1-X)\). This contradiction
+excludes the stated chronology, not the remaining endpoint
+assignments or the entire width.

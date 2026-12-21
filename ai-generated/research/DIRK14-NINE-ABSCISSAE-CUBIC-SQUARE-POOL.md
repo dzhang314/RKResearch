@@ -1589,24 +1589,22 @@ therefore identically zero. Coefficient comparison gives
 \(h=\alpha X^m\) for \(m\in\{1,2,3\}\), \(\alpha\ne0\), and
 \(Au_1=Cu_1/(m+1)\) globally.
 
-If \(m=3\), the three earlier clocks \(x,y,z\) must in addition
-satisfy \(xy+xz+yz=0\). Indeed row 2 fixes \(\alpha=1/6\).
-The primitive of \(X^3\) has its defect in \(d\mathcal P_1\),
-with normalized read \(3X/2\) at the first two active clocks
-(their moment equations give only the diagonal at nonzero
-clocks). Its affine coefficient is therefore \(3X/2\) everywhere.
-In row 4, the moments of powers one through three consequently
-equal those obtained from the single diagonal \(z/2\). The
-three nonzero distinct donor clocks make those moments
-invertible as a system for the three nonliteral taps. Thus row
-4 also has no other nonliteral tap. The normalized defect for
-the primitive of \(X^4\) is quadratic and equals \(9X^2/5\) on
-all three clocks, so the row-5 moment of power four vanishes.
-At row 5 the moments for powers one, two and three are
-respectively \(0,d_5,0\). The cubic with roots \(x,y,z\) now
-expresses the fourth moment as \(-(xy+xz+yz)d_5\), proving the
-claim. Neither this condition nor the monomial profile alone
-excludes a fifth-stage origin.
+Let \(Q=X^3-eX^2+fX-g\) be the monic hull of the three
+earlier nonzero clocks. The pure column \((XQ)(C)\mathbf1\)
+vanishes through 5, as does its primitive by causality.
+Its grade-five defect has the form \(d\) times a quadratic
+whose constant term is zero by the nonliteral origin.
+On the three earlier clocks, the defect coefficient is
+\(-J(XQ)/(\alpha X^m)\). Accordingly the degree-at-most-two
+remainder \(R_m=J(XQ)/X^m\bmod Q\) must have zero constant
+term; division is valid because \(g\ne0\). The constant terms
+from ordinary polynomial division for \(m=1,2,3\) are
+\[
+               -eg/20,\qquad -3g/10,\qquad -f/6 .
+\]
+This rules out the quadratic monomial even when the sixth
+clock is fresh. The two surviving branches satisfy \(e=0\)
+for \(m=1\) or \(f=0\) for \(m=3\).
 
 In this fifth-stage case the sixth read of \(u_1\) is nonzero.
 Indeed, \(Lu_1=0\) and the formula for \(Au_1\) give
@@ -1705,29 +1703,25 @@ intervals; approximate roots only propose initial brackets.
 This excludes the cubic-monomial sixth-repeat branch, not
 the other monomial exponents or a fresh sixth clock.
 
-The linear and quadratic monomials also exclude a repeated
-sixth clock. Continue to scale the repeated clock to one and
-write \(s=a+b\), \(p=ab=s/2-3/10\). On the active origin and
-the two copies of the repeated clock, the actual primitive
-of the pure anchored fourth vanishes. Its quadratic defect
-coefficient therefore vanishes at zero and one. At the other
-two early clocks the cubic reads are proportional to \(X^m\),
-so the same coefficient can fit both reads only when
-\(R(a)/a^{m-1}=R(b)/b^{m-1}\), where
-\[
- int_0^X Y(Y-1)(Y-a)(Y-b)\,dY=X^2(X-1)R(X),
- \qquad R(X)=(X-1)(4X-5s+3)/20.
-\]
-In the quotient by \(X^2-sX+p\), the coefficient of \(X\)
-in the remainder of \(R/X^{m-1}\) is \(-(s+1)/20\) for
-\(m=1\) and \(-3/10\) for \(m=2\); division by \(X\) is
-legitimate since \(p\ne0\). Equality at distinct \(a,b\) forces
-this coefficient to vanish. Thus \(m=2\) is impossible,
-while \(m=1\) gives \(s=-1,p=-4/5\).
+The linear monomial is excluded in the same way: in the
+repeat normalization above, \(e=0\) gives \(a+b=-1\),
+hence \(ab=-4/5\). Substitute \(Q_t=(X-t)(X^2+tX-4t^2/5)\)
+in the same determinant and exact interval replay. It
+exhausts nine real scales and all 270 assignments, with a
+nonzero moment minor at each. Thus a fifth-stage active
+origin requires a fresh sixth clock.
 
-For \(m=1\), substitute \(Q_t=(X-t)(X^2+tX-4t^2/5)\)
-in the same determinant and interval replay. It exhausts nine
-real scales and all 270 assignments, with a nonzero moment
-minor at each. Consequently a fifth-stage active origin in
-this chart requires a fresh sixth clock for all three monomial
-exponents. This does not exclude that fresh-clock case.
+The same primitive also gives a check at a fresh sixth clock
+\(t\). Its tableau read there is \(A_{66}tQ(t)\), while its
+model read is \(J(XQ)(t)-d_6 R_m(t)/\alpha\). Subtract the
+contribution with \(d_6=h(t)\) and use \(A_{66}=t/(m+2)\).
+Polynomial division gives
+\[
+ \frac{(u_1)_6}{\alpha} R_m(t)
+     = k_m t^2 Q(t),\qquad
+ k_1=-2/15,\quad k_3=3/10,
+\]
+with \(R_1=X(4fX-9g)/30\) for \(e=0\) and
+\(R_3=X(5e-6X)/20\) for \(f=0\). In particular \(R_m(t)\ne0\)
+and this equation fixes the sixth cubic before any matrix
+solve. It does not exclude the fresh-clock branch.

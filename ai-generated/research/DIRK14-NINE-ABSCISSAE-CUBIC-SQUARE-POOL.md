@@ -1607,3 +1607,29 @@ respectively \(0,d_5,0\). The cubic with roots \(x,y,z\) now
 expresses the fourth moment as \(-(xy+xz+yz)d_5\), proving the
 claim. Neither this condition nor the monomial profile alone
 excludes a fifth-stage origin.
+
+In this fifth-stage case the sixth read of \(u_1\) is nonzero.
+Indeed, \(Lu_1=0\) and the formula for \(Au_1\) give
+\(A(Cu_1)=C^2u_1/(m+2)\). If \((u_1)_6=0\), then \(Cu_1\)
+vanishes through 6, so its primitive vanishes through 7 by
+the zero diagonal there. Because \(c_7\ne0\), this gives
+\((u_1)_7=0\). The clocks at rows 2, 3, 4 and 6 would then be
+distinct and nonzero: at all four, the actual cubic is \(h\).
+But the anchored fourth starting at 7 has form
+\(P(C)\mathbf1+d q(C)\) with \(\deg P\le4\) and \(q\) affine.
+Its zero reads at the literal and active origin give
+\(P(0)=q(0)=0\); the four other strict-prefix reads give four
+more roots of \(P+hq\). Hence \(P+hq=0\), and the fourth is
+a multiple of \(Cu_1\). It cannot start at 7 since
+\((u_1)_7=0\). This contradiction proves the nonzero read.
+
+Thus two sixth-row entries are determined without solving a
+matrix system:
+\[
+ A_{66}=\frac{c_6}{m+2},\qquad
+ A_{65}=\frac{c_6(u_1)_6}{(m+1)(m+2)d_5}\ne0.
+\]
+The first equation is the sixth read of \(A(Cu_1)\), since its
+only nonzero input through 6 is \(c_6(u_1)_6\). Substituting
+into the sixth read of \(Au_1\) gives the second. The proof
+uses no choice of ordering for the middle cubic pair.

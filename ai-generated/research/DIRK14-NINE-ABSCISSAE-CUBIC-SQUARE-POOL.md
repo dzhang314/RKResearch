@@ -2157,3 +2157,73 @@ already used. The additional condition \(Lv=0\) must be
 applied later; the seventh read of \(Av\) is not an
 independent equation. No branch is excluded by this
 reduction alone.
+
+### The eighth row cannot repeat the seventh abscissa
+
+Keep the same sixth-origin, fresh-fifth case. Use the anchored
+fourth \(v\) above, so \(Lv=0\), \(v_7\ne0\), and \(Av\)
+vanishes through row 7. Define \(H=f-k(1-X/a)h\) and
+\(\gamma=q(a)/a\ne0\). The actual columns have the forms
+\[
+ v=H(C)\mathbf1-\gamma Cd,\qquad
+ Av=T(C)\mathbf1-W(C)d .
+\]
+The polynomial
+\[
+                    HW-\gamma XT
+\]
+vanishes at the four earlier nonzero abscissae, since both
+columns vanish there. It also vanishes to order at least
+two at zero and has degree at most six. Its coefficient
+of \(X^2\) is \(-kh'(0)W'(0)\). If \(W'(0)=0\), the root
+count would make the polynomial identically zero and give
+\(Av=(W/X)(C)v/\gamma\). The quotient is a polynomial because
+\(W(0)=0\). But \(W\ne0\) would then be proportional to
+\(X^2\), contrary to \(v_7\ne0\), \((Av)_7=0\), and
+\(c_7\ne0\). Consequently \(W'(0)\ne0\) and
+\[
+                  HW-\gamma XT=-kh'(0)W'(0)X^2P/P(0).
+\]
+In particular, on any fresh nonzero label outside \(P\),
+\(v\) and \(Av\) cannot both have zero reads.
+
+Now write \(x=c_7\), \(y=c_8\), and \(D=A_{88}\ne0\).
+By support, the eighth read of \(Lv=0\) is
+\[
+                (y-x)A_{87}v_7=D(Av)_8.
+\]
+If \(y=x\) this gives \((Av)_8=0\). Together with the zero
+seventh read and the unequal cubic values at the two copies,
+it gives \(W(x)=T(x)=0\). The preceding identity
+\(qT-fW=-\lambda\sigma X^2P\) puts \(x\) among the four
+earlier labels, but these would then be three copies of one
+label. Thus \(y\ne x\).
+
+In fact \((Av)_8\ne0\). Otherwise the same row equation
+would force \(A_{87}=0\) and then \(v_8=0\). If \(y\) is
+fresh this contradicts the determinant just proved. If
+\(y\) repeats one of rows 2–5, the two values of \(v\)
+differ by \(-\gamma y\) times the nonzero change in the
+cubic, so \(v_8\ne0\). The origin is not available at row 8
+because its pair completes at row 9. Hence \(A_{87}\ne0\)
+as well, and
+\[
+ D=\frac{(y-x)(Av)_8}{(Av)_8+(y-x)v_8}.
+\]
+The denominator is nonzero by the row equation before
+division. This determines the eighth diagonal from the
+two indicated column values, and does not yet rule out
+the remaining eighth labels.
+
+These same equations determine two actual zeros in row 9.
+At its origin, \(v_9=(Av)_9=0\), so
+\(A_{97}v_7+A_{98}v_8=0\).
+At this row the commutator equation also gives
+\[
+ x A_{97}v_7+A_{98}\bigl(yv_8+(Av)_8\bigr)=0.
+\]
+Subtract \(x\) times the first equation. The remaining
+coefficient of \(A_{98}\) is the nonzero denominator of
+the eighth-diagonal formula. Hence \(A_{98}=A_{97}=0\).
+This is a statement about the actual lower-triangular
+tableau, not only its polynomial model.

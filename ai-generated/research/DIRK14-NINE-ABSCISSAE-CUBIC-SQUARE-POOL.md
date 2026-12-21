@@ -2712,3 +2712,60 @@ Taking \(P=(X-\xi)H/[X(1-X)]\) now gives a nonzero integral:
 nonzero square times \(X(1-X)\). This contradiction
 excludes the stated chronology, not the remaining endpoint
 assignments or the entire width.
+
+### Earlier completion of the other pair fixes both late diagonals
+
+Keep zero outside the complete left labels. Suppose the
+pair at \(k\) is complete before row 7 but neither copy of
+\(a\) occurs before row 7. The first five active rows then
+contain three splits and the pair at \(k\). For the fourth
+\(v=p(C)\mathbf1+q(C)d\), those three split roots, \(k\),
+and zero give \(p+hq=0\) identically.
+The fourth is nonzero at 7, so row 7 must be the first \(a\),
+not the last split. Thus row 8 is the final split at \(x\),
+and row 9 completes \(a\). The coefficient \(q\) is
+proportional to \(X-k\).
+
+Put \(Z=Av=(Jp)(C)\mathbf1+r(C)d\), and let \(Q_3\) be
+the hull of the three early splits. Since \(Z\) is zero
+through 7, its two zero reads at \(k\) give \(r(k)=Jp(k)=0\),
+and
+\[
+                  Jp+hr=\nu X(X-k)Q_3 .
+\]
+In fact \(\nu\ne0\). Otherwise \(h\mid Jp\) and \(h(0)=0\)
+force \(r(0)=0\) by anchored primitive divisibility.
+Then \(r\) is a nonzero multiple of \(X(X-k)\).
+But the seventh zero read would give \(d_7=h(a)\),
+contrary to the first-copy mismatch. Thus \(Z_8\ne0\).
+Also, the actual equation at row 7 gives
+\(r(a)(d_7-h(a))=-\nu a(a-k)Q_3(a)\ne0\),
+so \(Z_9=r(a)(d_9-d_7)\ne0\).
+
+Since \(v_8=0\), applying \(Lv=0\) at row 8 gives
+\(A_{88}=x-a\). At row 9 it gives
+\(A_{98}Z_8+A_{99}Z_9=0\), since \(c_7=c_9=a\) and
+\(v_8=0\). In particular the two local reads of \(LZ\) are
+\[
+             (LZ)_8=-(x-a)^2 Z_8,\qquad
+             (LZ)_9=2(x-a)A_{99}Z_9 .
+\]
+For the second identity, the commutator contributes
+\((a-x)A_{98}Z_8\), and the squared action contributes
+\(-(x-a)A_{98}Z_8\), as \((AZ)_9=0\).
+
+To determine the ratio of these two nonzero reads, write
+\(LZ=d(T(C)\mathbf1+D(C)d)\in F_7\). Its zeros through 7
+give \(T+hD=\lambda(X-k)Q_3\), \(D(k)=0\), and, at the
+first \(a\), \(D(a)=\lambda r(a)/(\nu a)\).
+Consequently its eighth and ninth reads are respectively
+\(d_8\lambda Z_8/(\nu x)\) and \(d_9\lambda Z_9/(\nu a)\):
+the eighth site is split; the ninth differs from the
+seventh only by the change in cubic value. Dividing the
+two expressions yields
+\[
+                    A_{99}=-\frac{(x-a)x\,d_9}{2a\,d_8}.
+\]
+Thus both late diagonals and the strict tap \(A_{98}\) are
+determined, and none is zero. This is a necessary condition
+for this chronology, not an exclusion.

@@ -2515,3 +2515,68 @@ This excludes the whole both-complete-endpoint, four-split
 center chart of the nine-abscissa, cubic-square-leak,
 zero-Schur-rank carrier. It does not exclude other charts
 or improve the unrestricted order-fourteen DIRK bound.
+
+### One primitive equation for all four-split endpoint assignments
+
+The previous exclusion uses zero as a complete left label and
+one as a complete right label. For the remaining assignments,
+the reduced and unreduced scalar primitives differ. The
+correction can be determined before solving for either stage
+matrix.
+
+In the same four-split central configuration, normalize the
+left fifth \(u=p(C)(d-h(C)\mathbf1)\) with \(p\) monic, put
+\(G=-ph\), and let \(F=JG\) be its scalar primitive. Use the
+reduced active reads of \(Au\), namely \(F-\alpha\Pi+dp\ell\),
+with \(\ell\) affine. The two complete left pairs force the
+cubic coefficient to be divisible by \(p\). Their zero reads
+and the four split zero reads give
+\[
+             F-\ell F'= \lambda pQ+\alpha\Pi ,
+              \qquad \lambda\ne0.
+\]
+Unlike the corresponding formula in the both-complete case,
+this equation is valid whether or not either endpoint is on
+its own side. Since \(F(0)=F'(0)=0\), it gives
+\[
+             \alpha=-\lambda\,p(0)Q(0)/\Pi(0).
+\]
+Thus after scaling \(u\) to make \(\lambda=1\), the right-hand
+side is a known polynomial from the abscissae and the cubic
+pair law. Keep \(F(0)=0\) and \(F'\) divisible by \(p\)
+when solving the equation. The reverse orientation is the
+same calculation with \(Y=1-X\) and the opposite fifth.
+These formulas do not identify \(F\) with its reduced
+scalar part when the complete pair at zero is on the wrong
+side or at the center.
+
+For fixed affine \(\ell\) of slope \(s\), the operator
+\(F\longmapsto F-\ell F'\) is triangular in a monomial basis
+through degree six, with diagonal entries \(1-ks\)
+for \(k=0,\ldots,6\). Unless \(s=1/k\) for some
+\(1\le k\le6\), it therefore determines at most one
+polynomial \(F\) for the given \(\ell\). At each exceptional
+slope there is at most one free coefficient: in the coordinate
+\(Y=X-\operatorname{root}(\ell)\) only the diagonal entry
+for \(Y^k\) is zero. The endpoint and divisibility conditions
+can be checked after this linear solve.
+
+The same reduction keeps the weak moment equations small.
+Put \(a=q(X)(X-\xi)\), where \(q\) is the opposite complete-pair hull.
+For each \(0\le j\le4\), quadrature integrates \(apQX^j\)
+to zero, so integration by parts gives
+\[
+ \int_0^1 F\bigl[aX^j+(\ell aX^j)'\bigr]\,dX
+ =
+ [F\ell aX^j]_0^1+\alpha\int_0^1\Pi aX^j\,dX .
+\]
+The last term only uses the endpoint values of \(aX^j\):
+subtract its affine endpoint interpolant, divide the result
+by \(X(1-X)\), and apply the degree-five orthogonality of
+the monic Jacobi polynomial proportional to \(\Pi\).
+Thus both corrections are explicit boundary terms; there
+is no need to introduce any of the individual split-stage
+coefficients into these five equations. With correct
+complete-endpoint assignments the boundary terms vanish
+and recover the earlier test. This is a reconstruction and
+moment reduction, not a new exclusion.

@@ -2374,3 +2374,44 @@ The second follows from \(Lv=0\) and the first.
 In particular \(A_{88}=x/(m+2)\). If \(q\) is constant
 then \(m=4\), since otherwise \(-p/q\) is a degree-three
 polynomial and the same comparison with \(h\) applies.
+
+### The grade-seven commutator excludes a first active origin at row 7
+
+In the same seventh-origin case, the column \(Cv\) starts at
+row 8: it vanishes at row 7 because that abscissa is zero,
+and \((Av)_8=xv_8/(m+1)\ne0\) gives \(v_8\ne0\).
+Thus \(z=L(Cv)\) starts at row 8 as well, since
+\(L_{88}=-A_{88}^2\ne0\). But \(z_9=0\). Indeed,
+\(C\) vanishes there and \(A(Cv)=C^2v/(m+2)\), so
+\[
+                   z_9=-\frac{m+3}{m+2}(AC^2v)_9=0.
+\]
+The only possible earlier contribution to \((AC^2v)_9\)
+is from row 8, and \(A_{98}=0\).
+
+By grade, \(z\in F_7\) has the actual form
+\(z_i=d_i[T(c_i)+d_i D(c_i)]\), with
+\(\deg T\le4\), \(\deg D\le1\).
+The zero reads at the two active origin stages 7 and 9
+imply \(T(0)=D(0)=0\) because the two cubic values there
+are nonzero and distinct. Write \(h_{\mathrm{split}}\)
+for the degree-at-most-three polynomial giving the actual
+cubic values at the four left split stages. All four of
+these occur among rows 2–6, where \(z\) is zero.
+Hence \(T+h_{\mathrm{split}}D\) has those four distinct
+proper roots and the root zero, and is identically zero
+in degree at most four. Because \(z\ne0\), it follows that
+\(D\) is a nonzero multiple of \(X\).
+
+Let \(x=c_8\), the completed proper abscissa. The zero
+read of \(z\) at the first copy of \(x\), where
+\(d_i D(x)\ne0\), now forces \(d_i=h_{\mathrm{split}}(x)\).
+Thus the five proper cubic values at rows 2–6 all come
+from \(h_{\mathrm{split}}\). On the other hand, \(v\)
+vanishes at those same five distinct abscissae. So the
+polynomial \(p+q h_{\mathrm{split}}\) of degree at most
+four is identically zero. This is impossible: for linear
+\(q\) it contradicts the exclusion of \(q\mid p\) above,
+and for constant \(q\) it contradicts \(\deg p=4\).
+This excludes the seventh-origin case. Only row 8
+remains as a first active origin in this chart.

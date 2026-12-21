@@ -1828,3 +1828,51 @@ Therefore, if the complete active origin first occurs at row 5
 in this chart, both the sixth and seventh abscissae are fresh.
 This does not exclude that fresh-clock case or change the
 unrestricted stage bound.
+
+**The eighth abscissa must repeat one of rows 2–4.** Keep the
+fifth-origin branch after the sixth- and seventh-repeat exclusions.
+The strict prefix of the middle fifth has two complete pairs and
+four single sites from split pairs. The origin is completed at
+row 9. The five nonzero abscissae at rows 2–4, 6 and 7 are
+distinct, so row 8 must complete the proper left pair. Let \(a\)
+be its abscissa. We show that \(a\) cannot be \(c_6\) or \(c_7\).
+
+If it were, the three labels at rows 2–4 would all be split.
+Their cubic values on the left are those of the earlier monomial
+and of the middle cubic \(h\). Rescale the abscissae by \(a\)
+and the cubic by \(\alpha a^m\). Thus the proper complete label
+is now 1 (not necessarily the original numerical 1), and
+\[
+    p=X(X-1),\qquad h=X^m+\gamma Q,
+\]
+where \(Q\) is the monic cubic of the three rescaled early labels.
+It is \(X^3+fX-g\) for \(m=1\) and \(X^3-eX^2-g\) for \(m=3\).
+In both cases \(gQ(1)\ne0\), since none of the early abscissae
+is the origin or the proper complete label.
+
+The genuine middle primitive has scalar polynomial
+\(F=-J(ph)\), with \(F(1)=0\) because the pair at 1 is complete.
+At the early split labels the primitive vanishes on the left,
+so \(F+ph\ell=0\bmod Q\) for an affine \(\ell\).
+In particular, the coefficient determinant of the three
+remainders of \(pX^m,pX^{m+1},F\) modulo \(Q\) must vanish.
+Scale invariance here follows by substitution in the primitive
+formula; the affine multiplier of the rescaled \(ph\) is still
+affine.
+
+But \(F(1)=0\) gives
+\[
+ \gamma=-5/(5f-10g+2)\quad(m=1),\qquad
+ \gamma=2/(3e+10g-2)\quad(m=3).
+\]
+The respective denominators cannot vanish, by the same equations
+before division. Substitution gives the determinants
+\[
+ \frac{g^2Q(1)}{6(5f-10g+2)}\quad(m=1),\qquad
+ -\frac{g^4Q(1)}{3(3e+10g-2)}\quad(m=3),
+\]
+as verified by ordinary polynomial remainders in the
+[same checker](../tools/check-dirk14-cubic-repeat-hulls.py).
+Both are nonzero. Thus the first copy of the proper complete
+label is one of rows 2–4, and the two fresh labels at rows 6 and 7
+are split. The choice among rows 2–4 remains open.

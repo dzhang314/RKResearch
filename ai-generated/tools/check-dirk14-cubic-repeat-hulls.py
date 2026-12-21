@@ -261,7 +261,23 @@ def check_seventh_repeat(m):
  assert (ns,pairs,ass)=={1:(30,30,900),3:(40,40,1200)}[m]
  print(f'{ass} seventh-repeat assignments excluded (degree {m})',flush=True)
 
+def check_eighth_repeat_gate():
+ e,f,g,gamma=s.symbols('e f g gamma')
+ p=X*(X-1)
+ for m,Q,den,num,expected in (
+  (1,X**3+f*X-g,5*f-10*g+2,-5,g**2/6),
+  (3,X**3-e*X**2-g,3*e+10*g-2,2,-g**4/3),
+ ):
+  F=-s.integrate(p*(X**m+gamma*Q),X)
+  end=s.expand(F.subs(X,1))
+  assert s.expand(60*end-(den*gamma-num)*(1 if m==1 else -1))==0
+  rem=[s.Poly(s.rem(v,Q,X),X) for v in (p*X**m,p*X**(m+1),F)]
+  M=s.Matrix([[v.nth(i) for v in rem] for i in range(3)])
+  assert s.cancel(den*M.det().subs(gamma,num/den)-expected*Q.subs(X,1))==0
+ print("eighth-repeat primitive determinant identities verified")
+
 if __name__ == '__main__':
+ check_eighth_repeat_gate()
  for m, total, product in ((1,-1,-s.Rational(4,5)),(3,s.Rational(1,5),-s.Rational(1,5))):
   print(f'monomial degree {m}',flush=True)
   if "--seventh" in argv:

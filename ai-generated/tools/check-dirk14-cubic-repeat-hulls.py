@@ -1,4 +1,4 @@
-"""Exact interval replay of the DIRK14 cubic sixth-stage repeat exclusion.
+"""Exact interval replay of the DIRK14 monomial sixth-stage repeat exclusion.
 
 SymPy isolates the scale roots over QQ. Floating-point roots only seed
 brackets; the proof verifies each bracket and each tensor minor with
@@ -46,10 +46,6 @@ def I(a):
 def valid(x): return x.lo>0 or x.hi<0
 X,t=s.symbols('X t')
 def D(k): return s.Poly(s.jacobi(k,1,1,2*X-1),X).monic().as_expr()
-Q=(X-t)*(X**2-t*X/5-t*t/5)
-rem=[s.rem(v,Q,X) for v in (D(6),D(5),X*D(6))]
-H=s.Matrix([[s.expand(z).coeff(X,i) for z in rem] for i in range(3)])
-f=s.Poly(H.det(method='domain-ge'),t)
 def pol(f,x): return [I(v) for v in reversed(s.Poly(f,x).all_coeffs())]
 def ev(a,x):
  r=I(0)
@@ -85,42 +81,53 @@ def sign(v):
  return int(v>0)-int(v<0)
 def hull(a,b):return Box(a.lo,b.hi)
 d6=pol(D(6),X);d5=pol(D(5),X)
-count=0
-for (l,r),mult in f.intervals(eps=s.Rational(1,10**58)):
- assert mult==1
- T=hull(I(l),I(r))
- h=[[ev(pol(H[i,j],t),T) for j in range(3)] for i in range(3)]
- for i,j in combinations(range(3),2):
-  a,b,c=h[i]; d,e,g=h[j]; delta=a*e-b*d
-  if valid(delta):break
- else: raise AssertionError('singular')
- tau=(c*e-b*g)/delta; k=(a*g-c*d)/delta
- p=[-tau*x-k*(d5[i] if i<len(d5) else 0) for i,x in enumerate(d6)]+[I(0)]
- for i,x in enumerate(d6):p[i+1]+=x
- rough=mp.polyroots([float(x.mid) for x in reversed(p)],maxsteps=500,error=False)
- boxes=[]
- for z in sorted(float(r) for r in rough):
-  lo,hi=I(str(z-1e-6)),I(str(z+1e-6))
-  lsg=sign(ev(p,lo));rsg=sign(ev(p,hi));assert lsg*rsg==-1
-  for _ in range(115):
-   m=((lo+hi)/2).mid
-   sg=sign(ev(p,m))
-   if sg==0:break
-   if sg==lsg:lo=m
-   else:hi=m
-  box=hull(lo,hi)
-  assert not boxes or boxes[-1]<box
-  boxes.append(box)
- assert len(boxes)==7  # Seven disjoint sign changes exhaust a monic septic.
- indices=[i for i,z in enumerate(boxes) if not (z<T or z>T)];assert len(indices)==1
- for i,j in permutations([i for i in range(7) if i not in indices],2):
-  a,b,c=T,1-boxes[i],boxes[j]
-  F=basis(a,c); K=list(map(ref,basis(b,1-c)))
-  R=[I(-1)*c,I(1)]; R2=mul(R,R)
-  def row(u,v,w):return [sum(J(mul(mul(x,y),w))) for x in u for y in v]
-  base=[row(F,K,[I(1)]),row(F,K,R),row(list(map(J,F)),K,[I(1)])]
-  extra=[row(list(map(der,F)),list(map(der,K)),R2),row(F,list(map(der,K)),R2)]
-  assert any(valid(det(base+[v])) for v in extra), (float(T),i,j)
-  count+=1
- print(f"scale near {float(T.mid):.10f}: {count} assignments excluded", flush=True)
-assert count==270
+def check_hulls(total, product):
+ Q=(X-t)*(X**2-total*t*X+product*t*t)
+ rem=[s.rem(v,Q,X) for v in (D(6),D(5),X*D(6))]
+ H=s.Matrix([[s.expand(z).coeff(X,i) for z in rem] for i in range(3)])
+ f=s.Poly(H.det(method='domain-ge'),t)
+ count=0
+ for (l,r),mult in f.intervals(eps=s.Rational(1,10**58)):
+  assert mult==1
+  T=hull(I(l),I(r))
+  h=[[ev(pol(H[i,j],t),T) for j in range(3)] for i in range(3)]
+  for i,j in combinations(range(3),2):
+   a,b,c=h[i]; d,e,g=h[j]; delta=a*e-b*d
+   if valid(delta):break
+  else: raise AssertionError('singular')
+  tau=(c*e-b*g)/delta; k=(a*g-c*d)/delta
+  p=[-tau*x-k*(d5[i] if i<len(d5) else 0) for i,x in enumerate(d6)]+[I(0)]
+  for i,x in enumerate(d6):p[i+1]+=x
+  rough=mp.polyroots([float(x.mid) for x in reversed(p)],maxsteps=500,error=False)
+  boxes=[]
+  for z in sorted(float(r) for r in rough):
+   lo,hi=I(str(z-1e-6)),I(str(z+1e-6))
+   lsg=sign(ev(p,lo));rsg=sign(ev(p,hi));assert lsg*rsg==-1
+   for _ in range(115):
+    m=((lo+hi)/2).mid
+    sg=sign(ev(p,m))
+    if sg==0:break
+    if sg==lsg:lo=m
+    else:hi=m
+   box=hull(lo,hi)
+   assert not boxes or boxes[-1]<box
+   boxes.append(box)
+  assert len(boxes)==7  # Seven disjoint sign changes exhaust a monic septic.
+  indices=[i for i,z in enumerate(boxes) if not (z<T or z>T)];assert len(indices)==1
+  for i,j in permutations([i for i in range(7) if i not in indices],2):
+   a,b,c=T,1-boxes[i],boxes[j]
+   F=basis(a,c); K=list(map(ref,basis(b,1-c)))
+   R=[I(-1)*c,I(1)]; R2=mul(R,R)
+   def row(u,v,w):return [sum(J(mul(mul(x,y),w))) for x in u for y in v]
+   base=[row(F,K,[I(1)]),row(F,K,R),row(list(map(J,F)),K,[I(1)])]
+   extra=[row(list(map(der,F)),list(map(der,K)),R2),row(F,list(map(der,K)),R2)]
+   assert any(valid(det(base+[v])) for v in extra), (float(T),i,j)
+   count+=1
+  print(f"scale near {float(T.mid):.10f}: {count} assignments excluded", flush=True)
+ assert count==270
+
+
+if __name__ == '__main__':
+ for m, total, product in ((1,-1,-s.Rational(4,5)),(3,s.Rational(1,5),-s.Rational(1,5))):
+  print(f'monomial degree {m}',flush=True)
+  check_hulls(total,product)

@@ -1704,3 +1704,30 @@ All sign and nonzero decisions use outward-rounded dyadic
 intervals; approximate roots only propose initial brackets.
 This excludes the cubic-monomial sixth-repeat branch, not
 the other monomial exponents or a fresh sixth clock.
+
+The linear and quadratic monomials also exclude a repeated
+sixth clock. Continue to scale the repeated clock to one and
+write \(s=a+b\), \(p=ab=s/2-3/10\). On the active origin and
+the two copies of the repeated clock, the actual primitive
+of the pure anchored fourth vanishes. Its quadratic defect
+coefficient therefore vanishes at zero and one. At the other
+two early clocks the cubic reads are proportional to \(X^m\),
+so the same coefficient can fit both reads only when
+\(R(a)/a^{m-1}=R(b)/b^{m-1}\), where
+\[
+ int_0^X Y(Y-1)(Y-a)(Y-b)\,dY=X^2(X-1)R(X),
+ \qquad R(X)=(X-1)(4X-5s+3)/20.
+\]
+In the quotient by \(X^2-sX+p\), the coefficient of \(X\)
+in the remainder of \(R/X^{m-1}\) is \(-(s+1)/20\) for
+\(m=1\) and \(-3/10\) for \(m=2\); division by \(X\) is
+legitimate since \(p\ne0\). Equality at distinct \(a,b\) forces
+this coefficient to vanish. Thus \(m=2\) is impossible,
+while \(m=1\) gives \(s=-1,p=-4/5\).
+
+For \(m=1\), substitute \(Q_t=(X-t)(X^2+tX-4t^2/5)\)
+in the same determinant and interval replay. It exhausts nine
+real scales and all 270 assignments, with a nonzero moment
+minor at each. Consequently a fifth-stage active origin in
+this chart requires a fresh sixth clock for all three monomial
+exponents. This does not exclude that fresh-clock case.

@@ -2415,3 +2415,103 @@ four is identically zero. This is impossible: for linear
 and for constant \(q\) it contradicts \(\deg p=4\).
 This excludes the seventh-origin case. Only row 8
 remains as a first active origin in this chart.
+
+### The eighth-origin case has two low-grade suffix directions
+
+Keep the same chart and suppose the active origins are rows 8
+and 9. Let \(a\) be the proper abscissa completed on the left,
+\(h\) the left split cubic, and \(Q\) the monic hull of the
+four left split abscissae. All of these proper sites occur
+through row 7. The fifth primitive identity above gives
+\(h(0)\ne0\): evaluate \(F/M+h\ell=\lambda Q\) at zero,
+where \(M=X(X-a)\) and \(M^2\mid F\).
+
+The actual columns in \(E_5\) vanishing through row 7 have
+exactly the following form, with \(g\) affine:
+\[
+  (C-aI)\bigl[g(C)(d-h(C)\mathbf1)
+                  +\lambda_g Q(C)\mathbf1\bigr],
+  \qquad \lambda_g=\frac{h(0)g(0)}{Q(0)}.
+\]
+Indeed the two copies at \(a\) make both polynomial
+coefficients divisible by \(X-a\). After division the
+four split reads force the polynomial part plus \(hg\)
+to be a multiple of \(Q\), and the literal origin fixes
+that multiple. In particular the subspace with zero
+eighth read is the line of the anchored fifth
+\(U=M(C)(d-h(C)\mathbf1)\). The eighth read is
+\(-a d_8 g(0)\).
+
+Similarly the actual columns in \(F_7\) vanishing through
+row 7 are spanned by the pointwise product
+\(d\odot(C-aI)(d-h(C)\mathbf1)\). For \(d(T(C)\mathbf1+D(C)d)\)
+in this suffix, the pair at \(a\) gives \(T(a)=D(a)=0\),
+and the four splits then give \(T+hD=0\) by degree four.
+These two suffix descriptions apply whether row 7 is
+split or completes the proper pair.
+
+Write \(v=p(C)\mathbf1+q(C)d\) for the anchored fourth
+starting at row 7, and \(Av=(Jp)(C)\mathbf1+r(C)d\).
+Here \(p\) is nonzero: its vanishing identically would
+force the affine \(q\) to vanish at the distinct proper
+labels before row 7. (Those five sites occupy at least
+four proper labels, and their cubic values are nonzero.)
+The actual \(Av\) vanishes through row 7, as \(A_{77}=0\).
+Therefore \(r(0)\ne0\). Otherwise \(Av\) belongs to the
+line \(\mathbb R U\), but the pure part of nonzero \(U\)
+has a simple origin zero, since \(h(0)\ne0\), whereas
+\(Jp\) has a double origin zero. This would force \(Av=0\)
+and then \(Jp=0\), contrary to \(p\ne0\).
+
+Put \(x=c_7\ne0\). Comparing \((C-xI)v\) to \(Av\) in
+the two-dimensional suffix shows that
+\[
+      (C-xI)v=-\frac{xq(0)}{r(0)}Av+\beta U
+\]
+for a scalar \(\beta\); the coefficient follows by
+evaluating at row 8. The actual eighth row of \(Lv=0\)
+now determines the diagonal:
+\[
+ A_{88}=\frac{-x r(0)}{r(0)-xq(0)}.
+\]
+In fact \(-xA_{87}v_7=A_{88}(Av)_8\), and
+\(A_{87}v_7=d_8[r(0)-A_{88}q(0)]\), which proves the
+formula without assuming its denominator is nonzero.
+This argument determines the eighth diagonal even when
+\(q(0)=0\). It is a reduction, not an exclusion.
+
+### The two active origin stages exclude the eighth-origin case
+
+Use the preceding eighth-origin reduction. Write \(D=A_{88}\),
+\(E=A_{99}\), and \(B_{98}=A_{98}\). At row 9 the anchored
+fourth and its primitive have reads \(q(0)d_9\) and
+\(r(0)d_9\). The only earlier nonzero read of \(Cv\) that
+can contribute to this row is \(xv_7\). Consequently the
+actual row equations are
+\[
+ \begin{aligned}
+ A_{97}v_7&=r(0)d_9-q(0)(B_{98}d_8+E d_9),\\
+ -x A_{97}v_7&=r(0)(B_{98}d_8+E d_9).
+ \end{aligned}
+\]
+Eliminate \(A_{97}v_7\) and use the eighth diagonal formula.
+This gives \(B_{98}d_8+E d_9=Dd_9\). Thus the restriction
+of \(A\) to the two origin stages, on columns vanishing
+through row 7, has eigenvector \((d_8,d_9)^{\mathsf T}\)
+with eigenvalue \(D\).
+
+Now apply \(L\) to \(Av\), which starts at row 8 and
+restricts to \(r(0)(d_8,d_9)^{\mathsf T}\) on the two
+origin rows. The two abscissae coincide, so \(CA-AC\)
+is zero on this block. Hence the normalized reads of
+\(L(Av)\), divided by \(d_i\), are the *same* nonzero
+number \(-r(0)D^2\) at both stages. But \(L(Av)\in F_7\)
+also vanishes through row 7. Its suffix description above
+makes these normalized reads a common scalar times
+\(-a(d_i-h(0))\). They cannot be equal and nonzero, since
+\(a\ne0\) and \(d_8\ne d_9\). This is a contradiction.
+
+This excludes the whole both-complete-endpoint, four-split
+center chart of the nine-abscissa, cubic-square-leak,
+zero-Schur-rank carrier. It does not exclude other charts
+or improve the unrestricted order-fourteen DIRK bound.

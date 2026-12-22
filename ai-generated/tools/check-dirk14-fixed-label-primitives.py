@@ -611,6 +611,133 @@ def check_affine_b_census():
     print("Affine B: all six irreducible resultant factors excluded.")
 
 
+def check_quadratic_b_curve():
+    """Exact saturation and generic exclusion of the coprime forward pencil."""
+    import sympy as s
+    from flint import fmpq_mpoly_ctx,fmpq
+    X,a,z,k=s.symbols('X a z k')
+    K=s.QQ.frac_field(a,z)
+    def pp(f):return s.Poly(f,X,domain=K)
+    D5,D6=[pp(s.Poly(s.jacobi(n,1,1,2*X-1),X).monic().as_expr()) for n in (5,6)]
+    p=pp((X-1)*(X-a));M=pp(X)*p
+    def J(f):
+        return pp(sum(c*X**(i[0]+1)/(i[0]+1) for i,c in f.terms()))
+    Fs=[J(M*pp(X**i)) for i in range(3)]
+    m=s.Matrix([[f.eval(v) for f in Fs] for v in (a,1)])
+    b0,b1=m[:,:2].inv()*(s.Matrix([D6.eval(a),D6.eval(1)])-z*m[:,2])
+    B=pp(s.cancel(b0)+s.cancel(b1)*X+z*X**2)
+    H=pp(X)*B
+    F=J(p*H)
+    U=(F-D6).exquo(p)
+    Pa=(D5-D6.mul_ground(D5.eval(a)/D6.eval(a))).exquo(pp(X-a))
+
+    den=s.lcm_list([s.denom(c) for f in (B,U) for c in f.all_coeffs()])
+    vden=s.lcm_list([s.denom(c) for f in (D6,Pa) for c in f.all_coeffs()])
+
+    ctx=fmpq_mpoly_ctx.get(['X','a','z','k'])
+    x,A,Z,Kk=ctx.gens()
+    def cv(f):
+        return ctx.from_dict({i:fmpq(int(v.p),int(v.q)) for i,v in s.Poly(s.cancel(f),X,a,z,k).terms()})
+    bs=cv(B.as_expr()*den); us=cv(U.as_expr()*den)
+    vs=cv((D6.as_expr()-k*Pa.as_expr())*vden)
+    def coeff(f,i):
+        return ctx.from_dict({(0,j,l,m):c for (h,j,l,m),c in f.to_dict().items() if h==i})
+    u0,v0=coeff(us,0),coeff(vs,0)
+    J0=(u0*vs-v0*us)/x
+    L=coeff(bs,2)
+    def prem(f,divisor,start,end):
+        lc=coeff(divisor,end)
+        for i in range(start,end-1,-1):
+            f=lc*f-coeff(f,i)*x**(i-end)*divisor
+        return f
+    u1,u2,v1=[prem(f,bs,5,2) for f in (us,x*us,J0)]
+    d=coeff(u1,0)*coeff(u2,1)-coeff(u1,1)*coeff(u2,0)
+    r1=coeff(v1,0)*coeff(u2,1)-coeff(v1,1)*coeff(u2,0)
+    r2=coeff(u1,0)*coeff(v1,1)-coeff(u1,1)*coeff(v1,0)
+    R=d*v0+r1*x+r2*x*x
+    guard=cv(den*vden)*u0*L*d
+    def sat(f,guard):
+        assert not f.is_zero()
+        while not (g:=f.gcd(guard)).is_constant():
+            f=f/g
+        return f
+    W=(us*R-d*u0*vs)/(x*bs)
+    # remove common scaling factors only; preserve rank.
+    G=R.gcd(W).gcd(guard)
+    R,W=R/G,W/G
+
+
+
+    def ck(f,i):
+        return ctx.from_dict({(h,j,l,0):c for (h,j,l,m),c in f.to_dict().items() if m==i})
+    def det4(M):
+        # Laplace using 2x2 minors
+        ans=ctx.constant(0)
+        from itertools import combinations
+        for i,j in combinations(range(4),2):
+            u,v=[h for h in range(4) if h not in (i,j)]
+            ans+=(-1)**(i+j+1)*(M[0][i]*M[1][j]-M[0][j]*M[1][i])*(M[2][u]*M[3][v]-M[2][v]*M[3][u])
+        return ans
+    r0,r1=ck(R,0),ck(R,1)
+    mat=[[coeff(f,i) for f in (r0,x*r0,r1,x*r1)] for i in range(4)]
+
+    D=det4(mat)
+    dd=[]
+    for j in range(4):
+        N=[row[:] for row in mat]
+        for i in range(4):
+            N[i][j]=coeff(W,i)
+        dd.append(det4(N))
+    f,g=[sat(dd[i+2]-Kk*dd[i],guard*D) for i in range(2)]
+    res=sat(f.resultant(g,'k'),guard*D)
+    factors=res.factor()[1]
+    assert len(factors)==1 and factors[0][1]==1
+    P=factors[0][0]
+    assert P.degrees()==(0,210,30,0)
+    # Modular witness on the irreducible characteristic-zero curve.
+    # Both quadratics retain degree two and share just one root.
+    prime,aa,zz,kap=101,3,93,3
+    def red(c):
+        return int(c.numerator)*pow(int(c.denominator),-1,prime)%prime
+    def at(f):
+        return sum(red(c)*pow(aa,j,prime)*pow(zz,l,prime)*pow(kap,m,prime)
+                   for (_,j,l,m),c in f.to_dict().items())%prime
+    assert at(P)==0 and at(guard*D)!=0
+    assert any(red(c) != 0 for c in P.to_dict().values())
+    def spec_k(f):
+        return s.Poly(sum(red(c)*pow(aa,j,prime)*pow(zz,l,prime)*k**m
+                          for (_,j,l,m),c in f.to_dict().items()),k,modulus=prime)
+    f0,g0=spec_k(f),spec_k(g)
+    assert f0.degree()==g0.degree()==2 and s.gcd(f0,g0).degree()==1
+    assert f0.eval(kap)==g0.eval(kap)==0
+    # Recover the common root by positive-power Sylvester rank.
+    rows=[[int((q*s.Poly(k**j,k,modulus=prime)).nth(i))%prime
+           for i in range(4)] for q in (f0,g0) for j in range(2)]
+    assert any(int(s.Matrix([rows[i][1:] for i in ids]).det())%prime
+               for ids in combinations(range(4),3))
+    def spec_x(f):
+        return s.Poly(sum(red(c)*pow(aa,j,prime)*pow(zz,l,prime)*pow(kap,m,prime)*X**h
+                          for (h,j,l,m),c in f.to_dict().items()),X,modulus=prime)
+    R0,W0=spec_x(R),spec_x(W)
+    ell=W0.exquo(R0)
+    b,c=66,39
+    assert R0.monic()==s.Poly((X-b)*(X-c),X,modulus=prime)
+    U0,H0=spec_x(us),spec_x(x*bs)
+    Q=(U0-ell*H0).monic()
+    assert Q.degree()==4 and all(Q.eval(t)!=0 for t in (0,1,aa,b,c))
+    Qref=Q.compose(s.Poly(1-X,X,modulus=prime))
+    D60=s.Poly(sum(red(t)*X**i[0] for i,t in D6.terms()),X,modulus=prime)
+    for p2e,value in zip(((X-1)*(X-1+b),(X-1)*(X-1+c),
+                          (X-1+b)*(X-1+c)),(25,5,94)):
+        p2=s.Poly(p2e,X,modulus=prime)
+        M2=s.Poly(X,X,modulus=prime)*p2
+        S2=p2*Qref-D60.mul_ground(int((p2*Qref).eval(0))
+                                   *pow(int(D60.eval(0))%prime,-1,prime)%prime)
+        w2,b2=pencil_polys(M2,S2)
+        f2,g2=maximal_minors(M2,b2,w2)[:2]
+        assert f2.degree()==g2.degree()==3 and int(f2.resultant(g2))%prime==value
+    print("Quadratic B, coprime pencil: irreducible (210,30) curve; opposite tests cut it to dimension zero.")
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -621,3 +748,5 @@ if __name__ == "__main__":
     if "--asymmetric-center" in argv:
         check_asymmetric_center()
         check_affine_b_census()
+    if "--quadratic-curve" in argv:
+        check_quadratic_b_curve()

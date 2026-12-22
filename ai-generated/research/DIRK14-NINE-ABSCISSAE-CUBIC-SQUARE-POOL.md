@@ -3970,3 +3970,103 @@ The computations are reproduced by the same optional
 FLINT-enabled fixed-label checker and preserve all
 denominator and degree-drop cases; they do not change
 the unrestricted stage bound.
+
+### The coprime quadratic reconstruction curve has only finitely many two-sided candidates
+
+Suppose now that \(z\ne0\) and that \(R_0,R_1\) are
+coprime, in the forward reconstruction above. The four
+columns \(R_0,XR_0,R_1,XR_1\) form a basis of
+\(\mathcal P_3\). By Cramer's rule, the two equations
+\(s_2-\kappa s_0=s_3-\kappa s_1=0\) can be computed
+directly as two quadratics in \(\kappa\), without forming
+the earlier cubic minors or performing polynomial
+division by a parameter-dependent quadratic.
+
+Here is an exact elimination of their positive-dimensional
+two-sided solution locus. In the shared checker use a
+common denominator for \(B,U\), and another for
+\(D_6,P_a\). Their factors are supported only at
+\(a=0,1\) or \(D_6(a)=0\).
+The reconstruction congruence first determines the
+constant coefficient of \(R\) by evaluation at zero
+(\(U(0)\ne0\)); after subtracting this coefficient
+and dividing by \(X\), it becomes a two-dimensional
+linear solve modulo \(B\). The determinant of that
+solve is nonzero by \(\gcd(U,H)=1\) and \(z\ne0\);
+the additional leading-coefficient factors in its
+pseudoremainders are powers of the nonzero leading
+coefficient of \(B\). This computes common-scaled
+polynomials \(R,W\) affine in \(\kappa\).
+Remove only factors supported on these nonzero
+denominators, this reconstruction determinant and the
+determinant of the four-column Cramer basis. All these
+guards are nonzero in the present coprime branch.
+
+After this saturation, the resultant of the two
+quadratics in \(\kappa\) is an irreducible polynomial
+\(P(a,z)\) of bidegree \((210,30)\) over \(\mathbb Q\)
+(up to a nonzero rational scalar). In particular every
+candidate in the branch lies on this single curve.
+The checker factors the exact resultant, rather than
+inferring characteristic-zero irreducibility from
+one finite-field specialization.
+
+Work over the function field of this curve. The two
+quadratics have a common root since their resultant
+vanishes. At the modular point
+\[
+ (a,z)=(3,93)\pmod {101}
+\]
+all the guards are nonzero, both quadratics retain
+degree two, and their common root is uniquely
+\(\kappa=3\). The positive-power columns of their
+four Sylvester rows have rank three there.
+The corresponding minor is therefore not identically
+zero on the characteristic-zero curve. As in the
+univariate number-field cases, solving three
+independent rows for the positive powers determines
+\(\kappa\) as a rational function on the curve,
+outside a finite exceptional locus. At the displayed
+point it specializes to 3.
+
+The reconstructed nonsplit-label quadratic has
+distinct roots \(b=66,c=39\) modulo 101. The split
+quartic and the two nonsplit labels are now determined
+over the function field or its at most quadratic
+extension. The possible reflected opposite complete
+hulls have the same three forms as in the affine
+case:
+\[
+ (X-1)(X-1+b),\quad (X-1)(X-1+c),\quad
+ (X-1+b)(X-1+c).
+\]
+At the modular point the first two opposite
+coefficient minors are cubic, with resultants
+respectively 25, 5 and 94. In the first two
+cases use their product (the norm over the
+monic quadratic of nonsplit labels, including the split case); in the last
+case the resultant is already independent of
+their ordering. All the denominators in this
+calculation are nonzero at the modular point.
+Thus neither rational-function obstruction vanishes
+identically on \(P=0\).
+
+It follows that the loci where either opposite
+placement can succeed are finite: their equations
+are additional nonzero rational functions on the
+irreducible plane curve, and the exceptional
+denominator and rank-minor loci are finite as well.
+Equivalently, after clearing denominators the
+corresponding polynomials are coprime to \(P\).
+This reasoning uses exact nonvanishing on the curve,
+not an inference that the absence of a solution
+modulo 101 would imply absence over the reals.
+The forward coprime branch has therefore been
+reduced from a continuum to finitely many
+two-sided hulls and primitive candidates, including
+the exceptional points still to be checked.
+The common-root branch \(\gcd(R_0,R_1)\ne1\)
+is separate, and this is not yet a complete
+four-split exclusion or an unrestricted stage bound.
+The exact calculation is available via
+`--quadratic-curve` in the shared fixed-label checker.

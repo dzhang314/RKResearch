@@ -3753,20 +3753,87 @@ nonsplit labels, without choosing split labels.
 The additional opposite and central tests can be applied
 after this reconstruction.
 
-If \(z=0\), the two endpoint conditions still fix
-\(B\) uniquely at each \(a\). If \(\deg H=2\),
-the congruence fixes the remainder of \(R\) modulo
-\(H\), leaving one free coefficient in addition to
-\(\kappa\); if \(\deg H=1\), it leaves two.
-These exceptional lower-degree cases are retained,
-not covered by the six-candidate count. For example,
-\(B\) constant requires
+### The forward primitive parameters lie on a proper algebraic curve
+
+The two pseudoremainder coefficients just described have degree
+at most six in \(\kappa\) and coefficients rational in \(a,z\).
+The fixed-degree Sylvester resultant is not identically zero.
+At \(a=1/3,z=1\) modulo 1009 (so \(a=673\)),
+the checker verifies the endpoint normalization, invertibility
+of \(U\) modulo \(H\), and two degree-six remainder polynomials
+with resultant 778. This is a nonvanishing certificate for the
+resultant over \(\mathbb Q(a,z)\), since all the denominators
+of the construction are defined at this specialization.
+Thus any viable \((a,z)\) with \(z\ne0\) must lie on
+the zero set of a nonzero polynomial in these two parameters,
+obtained by clearing denominators in the resultant.
+In particular, outside a finite set of possible \(a\),
+there are only finitely many forward primitive candidates
+and associated hulls at each \(a\). This is a direct
+primitive-parameter restriction rather than the much larger
+symmetric product of label-specific resultants.
+
+### Lower-degree forward primitives: finite hulls or impossibility
+
+If \(z=0\), the endpoint equations uniquely determine
+the now affine \(B\) at each \(a\). Also \(\deg F\le5\).
+It follows that the leading coefficient of
+\(U-\ell H=(F-D_6)/p-\ell H\) is \(-1\), so that
+the leading coefficient of the quadratic \(R\) in the
+hull identity is also \(-1\).
+
+When \(\deg H=2\), the linear congruence modulo \(H\)
+therefore still determines \(R\) completely: choose the
+degree-at-most-one remainder of
+\(U^{-1}(D_6-\kappa P_a)\), and subtract \(H\) divided
+by its leading coefficient. Again \(R\) is affine in
+\(\kappa\). Dividing the monic sextic \(D_6-\kappa P_a\)
+by this quadratic yields two remainder coefficients of
+degree at most five in \(\kappa\). Indeed the first
+division multiplier is constant, and the next four
+steps increase degree by at most one each.
+Their fixed-degree resultant is nonzero as a rational
+function of \(a\): at \(a=1/3\) modulo 1009 the
+two coefficients are quintic and their resultant is 87.
+Consequently this lower-degree branch has only finitely
+many possible \(a\), and at most five possible
+\(\kappa\) at each allowed \(a\).
+
+When \(\deg H=1\), equivalently \(B\) is constant,
+the two anchor requirements imply
 \[
- (2a-1)D_6(a)-a^3(2-a)D_6(1)=0,
+ (2a-1)D_6(a)-a^3(2-a)D_6(1)=0 .
 \]
-so even that exceptional case has only finitely many
-possible \(a\) (the polynomial is nonzero of degree seven).
-The determinant and pseudoremainder calculation are
-checked by the same fixed-label script. This is an
-alternative finite-fiber parametrization, not a finite
-enumeration of the two continuous parameters \((a,z)\).
+After removing \(a-1\), the remaining polynomial \(E\)
+has degree six and is irreducible over \(\mathbb Q\),
+as verified by exact factorization. In \(\mathbb Q[a]/(E)\),
+the quadratic \(R\) is again uniquely determined:
+its leading coefficient is \(-1\), its constant term
+is \((D_6-\kappa P_a)(0)/U(0)\), and its linear
+coefficient is minus the coefficient of \(X^5\) in
+\(D_6-\kappa P_a\) minus the coefficient of \(X^3\)
+in \(U\). The latter equality follows by comparing
+degree five in the hull identity: \(\ell H\) has degree
+at most two.
+
+The first two division multipliers of the sextic by
+this quadratic are constant in \(\kappa\) by construction,
+so the remainder coefficients have degree at most four
+in \(\kappa\). At \(a=457\) modulo 1009, a root of
+the reduction of \(E\), all anchor and inverse
+denominators are nonzero. The two quartic remainder
+coefficients have nonzero resultant 648. The fixed-degree
+resultant is therefore nonzero in \(\mathbb Q[a]/(E)\),
+hence under every embedding corresponding to a root of
+\(E\). No \(\kappa\) can satisfy the necessary
+divisibility. The constant-\(B\) branch is excluded.
+
+Together, these results provide a forward primitive
+algebraic curve, with the lower-degree affine-\(B\) branch
+confined to finitely many hulls and the constant case
+excluded. The remaining opposite, central and chronological
+conditions still have to be applied to the surviving
+higher-degree curve and finite lower-degree candidates.
+All three modular nonvanishing results and the degree-six
+factorization are reproduced by the shared fixed-label checker;
+no unrestricted stage bound is claimed.

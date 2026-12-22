@@ -140,6 +140,61 @@ def check_endpoint_normalization():
     print("Endpoint normalization: exact rank determinant and 18 primitive pencil screens.")
 
 
+def check_endpoint_curve():
+    """Nonzero resultants in forward primitive parameters; constant B excluded."""
+    a,kappa = sp.symbols("a kappa")
+    D5q,D6q = [sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic() for n in (5,6)]
+    D6a = D6q.as_expr().subs(X,a)
+    E = sp.Poly(sp.cancel(((2*a-1)*D6a-a**3*(2-a)*D6q.eval(1))/(a-1)),a)
+    assert E.degree()==6 and [(f.degree(),m) for f,m in sp.factor_list(E)[1]]==[(6,1)]
+    prime = 1009
+    K = sp.GF(prime).poly_ring(kappa)
+    def pp(f):
+        return sp.Poly(f,X,modulus=prime)
+    def red(c):
+        return int(c.p)*pow(int(c.q),-1,prime)%prime
+    def J(f):
+        return pp(sum(int(c)*pow(i[0]+1,-1,prime)%prime*X**(i[0]+1)
+                      for i,c in f.terms()))
+    D5,D6 = [pp(sum(red(c)*X**i[0] for i,c in f.terms())) for f in (D5q,D6q)]
+    for A,z,degree,value in ((673,1,6,778),(673,0,5,87),(457,0,4,648)):
+        p = pp((X-1)*(X-A))
+        M = pp(X)*p
+        F0,F1,F2 = [J(M*pp(X**i)) for i in range(3)]
+        aa,bb,cc,dd = [int(v)%prime for v in
+                       (F0.eval(A),F1.eval(A),F0.eval(1),F1.eval(1))]
+        det = (aa*dd-bb*cc)%prime
+        assert det and D6.eval(A)
+        A0,A1 = int(D6.eval(A)-z*F2.eval(A)),int(D6.eval(1)-z*F2.eval(1))
+        b0 = (dd*A0-bb*A1)*pow(det,-1,prime)%prime
+        b1 = (aa*A1-cc*A0)*pow(det,-1,prime)%prime
+        H = pp(X*(b0+b1*X+z*X**2))
+        F = J(p*H)
+        assert F.eval(A)==D6.eval(A) and F.eval(1)==D6.eval(1)
+        U = (F-D6).exquo(p)
+        assert sp.gcd(U,H).degree()==0
+        Pa = (D5-D6.mul_ground(int(D5.eval(A))*pow(int(D6.eval(A))%prime,-1,prime)%prime)).exquo(pp(X-A))
+        T = sp.Poly(D6.as_expr()-kappa*Pa.as_expr(),X,domain=K)
+        if H.degree()==1:
+            assert degree==4 and sum(red(c)*pow(A,i[0],prime) for i,c in E.terms())%prime==0
+            r0 = T.nth(0)*pow(int(U.eval(0))%prime,-1,prime)
+            r1 = -T.nth(5)-U.nth(3)
+            R = sp.Poly(-X*X+r1*X+r0,X,domain=K)
+        else:
+            inv = sp.invert(U,H)
+            R0,R1 = (D6*inv).rem(H),(-Pa*inv).rem(H)
+            if H.degree()==2:
+                assert degree==5
+                R0 -= H.mul_ground(pow(b1,-1,prime))
+            else:
+                assert H.degree()==3 and degree==6
+            R = sp.Poly(R0.as_expr()+kappa*R1.as_expr(),X,domain=K)
+        remainder = T.prem(R)
+        f,g = [sp.Poly(remainder.nth(i),kappa,modulus=prime) for i in (0,1)]
+        assert f.degree()==g.degree()==degree and int(f.resultant(g))%prime==value
+    print("Endpoint curve: resultants 778, 87, 648 mod 1009; constant B excluded.")
+
+
 def check_jacobi_hull():
     """Nonvanishing modulo 1009 of every factor of the symmetric eliminant."""
     prime = 1009
@@ -415,6 +470,7 @@ if __name__ == "__main__":
     from sys import argv
     check()
     check_endpoint_normalization()
+    check_endpoint_curve()
     check_jacobi_hull()
     check_symmetric_split()
     if "--asymmetric-center" in argv:

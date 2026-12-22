@@ -2879,3 +2879,56 @@ can be recovered directly by interpolation on three
 distinct active zero reads through 7. This is a finite
 test at fixed stage data, not finiteness of the allowed
 stage data or an order-fourteen exclusion.
+
+### An exact ninth-row compatibility test for the misplaced-origin chart
+
+Use the same normalization \(U=(C-yI)v+sZ\), \(Z=Av\),
+with \(y=c_7\), \(x=c_8\), and \(a=c_9\). Write
+\(D=A_{88}=(x-y)/(1-s)\). In particular \(1-s\ne0\).
+The column \(LZ\in F_7\) vanishes through row 7.
+The \(F_7\) subspace with these zeros has dimension one:
+it is detected by its eighth read (the subspace vanishing
+through 8 is zero), and \(LZ\) supplies the nonzero read
+\(-D^2 Z_8\). Therefore its ninth read, denoted by \(f_9\),
+is determined by the fixed cubic values and abscissae
+before any choice of the ninth matrix row.
+
+Since \(Lv=0\),
+\[
+             AU=(C-yI)Z+(s-1)AZ.
+\]
+The left side vanishes through 9. Put
+\(t=(a-y)/(1-s)\), \(e=A_{99}\), and \(b=A_{98}\).
+The ninth row of this identity and the ninth component of
+\(LZ\) give
+\[
+          b Z_8+e Z_9=t Z_9,\qquad
+          f_9=(a-x-D)b Z_8-e t Z_9 .
+\]
+In the second equation the diagonal commutator is zero,
+the off-diagonal commutator contributes \((a-x)bZ_8\),
+and \((A^2 Z)_9=D b Z_8+e t Z_9\).
+This exact pair of equations tests the ninth row even
+when one coefficient is zero.
+
+If \(Z_9\ne0\), eliminate \(b\):
+\[
+ \frac{f_9}{Z_9}=(a-x-D)t
+                    -e\,\frac{(a-x)(2-s)}{1-s}.
+\]
+Also \(a\ne x\) in the remaining chronologies. Otherwise
+row 8 is the first \(a\) and through 7 lie the four splits
+and the complete \(k\). If \(k\) completes at 7, that
+chronology was already excluded. If \(k\) completes
+earlier, the strict fourth prefix contains three splits
+and the complete \(k\). Then \(p+hq=0\) by those four
+roots and zero, contradicting the nonzero fourth read
+at row 7, which would be split.
+Consequently this fixes the ninth diagonal and then the
+strict tap unless \(s=2\), in which case require the
+displayed compatibility rather than dividing.
+If \(Z_9=0\), the original two
+equations require \(b=f_9=0\). For the earlier-completion
+chronology \(s=0\) and \(y=a\), the formula recovers the
+previous expression for the ninth diagonal. This is
+a necessary exact test, not a new exclusion.

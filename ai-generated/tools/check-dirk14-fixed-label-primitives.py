@@ -241,7 +241,7 @@ def check_symmetric_split():
 
 
 def check_asymmetric_center():
-    """Symmetric hulls whose nonsplit triple contains the midpoint or a pair."""
+    """All remaining asymmetric splits in a symmetric nine-clock hull."""
     # FLINT makes the exact multivariate resultants compact and fast.
     from flint import fmpq_mpoly_ctx, fmpq
     a,b = sp.symbols("a b")
@@ -260,14 +260,18 @@ def check_asymmetric_center():
     def convert(f):
         return ctx.from_dict({k:fmpq(int(c.p),int(c.q))
                               for k,c in sp.Poly(f,a,b,u).terms()})
-    guard = convert(a*(a-1)*(2*a-1)*b*(b-1)
-                    *sp.numer(sp.cancel(D5.as_expr().subs(X,a)))
-                    *sp.numer(sp.cancel(D.eval(0))))
-    def saturate(f):
-        while not (d := f.gcd(guard)).is_constant():
-            f = f/d
-        return f
-    def certify(Q,p,degree,prime,A,B,opposites):
+    base_guard = (a*(a-1)*(2*a-1)
+                  *sp.numer(sp.cancel(D5.as_expr().subs(X,a)))
+                  *sp.numer(sp.cancel(D.eval(0))))
+    def certify(Q,p,degree,prime,A,B,opposites,relation=None,split_quadratic=None):
+        # b denotes a literal abscissa in the first cases, but a sum in
+        # the final case. Do not exclude a zero or unit sum.
+        guard = convert(base_guard*(b*(b-1) if relation is None else 1))
+        def saturate(f):
+            assert not f.is_zero()
+            while not (d := f.gcd(guard)).is_constant():
+                f = f/d
+            return f
         p = pp(p)
         M = pp(X)*p
         S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
@@ -282,7 +286,7 @@ def check_asymmetric_center():
             content,prim = d.primitive()
             assert saturate(convert(content)).is_constant() and prim.degree() == 3
             fs.append(convert(prim.as_expr()))
-        Dnum = sp.numer(sp.cancel(D.as_expr().subs(X,b)))
+        Dnum = sp.numer(sp.cancel(D.as_expr().subs(X,b) if relation is None else relation))
         Dfl = convert(Dnum)
         us = [f.resultant(g,"u") for f,g in combinations(fs,2)]
         norms = [r.resultant(Dfl,"b") for r in us]
@@ -312,6 +316,12 @@ def check_asymmetric_center():
         def specP(f):
             return sp.Poly(sum(red(sp.cancel(c.subs({a:A,b:B})))*X**k[0]
                                for k,c in f.terms()),X,modulus=prime)
+        if split_quadratic is not None:
+            ee,roots = split_quadratic
+            z = sp.Symbol("z")
+            quad = sp.Poly(z*z-B*z+red(sp.cancel(ee.subs({a:A,b:B}))),z,modulus=prime)
+            assert len(set(roots)) == 2 and all(r not in (0,1) for r in roots)
+            assert quad == sp.Poly(sp.prod(z-r for r in roots),z,modulus=prime)
         Qmod,D6mod = map(specP,(Q,D6))
         Qref = sp.Poly(Qmod.as_expr().subs(X,1-X),X,modulus=prime)
         for opposite,value in opposites:
@@ -347,6 +357,17 @@ def check_asymmetric_center():
     certify(Q_pair_nonsplit,(X-1)*(X-b),168,1009,228,124,[
         ((X-228)*(X-(1-228)),959),
     ])
+
+    # The three nonsplit proper labels lie in different reflected pairs.
+    # Here b is the sum of the two labels other than a, not a clock.
+    e = sp.cancel((D.nth(2)-1-b+b*b)/2)
+    relation = sp.cancel(e*(1-b+e)-D.eval(0))
+    Q_distinct = pp((X-half)*(X-1+a)*(X*X-(2-b)*X+1-b+e))
+    certify(Q_distinct,(X-1)*(X-a),168,1019,728,945,[
+        ((X-(1-976))*(X-(1-988)),16),
+        ((X-1)*(X-(1-976)),972),
+        ((X-1)*(X-(1-988)),895),
+    ],relation=relation,split_quadratic=(e,(976,988)))
 
 
 if __name__ == "__main__":

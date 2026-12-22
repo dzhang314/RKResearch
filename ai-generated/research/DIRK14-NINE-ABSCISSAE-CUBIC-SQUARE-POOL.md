@@ -3583,3 +3583,79 @@ The opposite members of those pairs are then the
 other three split labels. The shared optional checker
 verifies all the norm, guard, irreducibility and
 residue-field tests above.
+
+### The symmetric Jacobi hull is completely excluded
+
+In the last symmetric layout, the three nonsplit proper clocks
+\(a,b,c\) lie in distinct reflected pairs. The midpoint and
+\(1-a,1-b,1-c\) are the four split clocks. By reflection
+if necessary make endpoint \(1\) a complete left clock, and name its
+other label \(a\). The forward complete hull is then
+\(p=(X-1)(X-a)\). The remaining normalized opposite hull is
+either \((X-1)(X-1+b)\) (with the other nonsplit clock
+central), or \((X-1+b)(X-1+c)\) (with zero central).
+The first choice also allows exchanging \(b,c\).
+
+The same quartic \(D\) associated to \(a\) now satisfies
+\[
+ D=(X^2-X+b(1-b))(X^2-X+c(1-c)).
+\]
+Set \(d=b+c\), \(e=bc\), and let \(r\) denote the
+coefficient of \(X^2\) in \(D\) minus one. Then
+\[
+ e=(r-d+d^2)/2,\qquad
+ e(1-d+e)=D(0),\qquad
+ Q=(X-1/2)(X-1+a)\bigl(X^2-(2-d)X+1-d+e\bigr).
+\]
+Thus the forward primitive still depends on only two
+parameters \(a,d\), with a quartic relation in \(d\);
+there is no need for a further elimination variable.
+In particular no clock-distinctness restriction
+on the numerical sum \(d\) is imposed.
+
+Apply the shared exact forward norm calculation using this
+quartic instead of the earlier \(D(b)\). After saturation
+by the forbidden factors in \(a\) only, it leaves
+one irreducible degree-168 polynomial \(P(a)\).
+At its root \(a=728\) modulo 1019, the quartic in
+\(d\) retains degree four, the forbidden factors
+are nonzero, and the residue-field rank test determines
+\(d\) in the number field \(\mathbb Q[a]/(P)\),
+with specialization 945. The product \(e\) is
+then also determined and specializes to 314. The
+quadratic for the two other nonsplit labels specializes to
+\[
+             Z^2-945 Z+314=(Z-976)(Z-988)
+                       \quad\text{in }\mathbb F_{1019}.
+\]
+Both modular roots are distinct and neither is an endpoint.
+
+If zero is central, the opposite complete hull is determined
+by \(d,e\). The first two maximal minors of its
+pencil have cubic resultant 16 modulo 1019, so that
+resultant is nonzero in the number field.
+
+If a proper clock is central, the other nonsplit proper
+label \(Z\) may be either root of \(Z^2-dZ+e\).
+The same opposite resultant, with normalized complete
+hull \((X-1)(X-1+Z)\), is a rational function of
+\(Z\) over the number field. Its only possible
+variable denominators are from inversion of
+\(M'\) modulo \(M=X(X-1)(X-1+Z)\) and thus have
+zeros at endpoint collisions. Those denominators are
+nonzero at both modular roots. The two cubic resultants
+specialize to 972 and 895 respectively, both nonzero.
+The norm of the resultant over the monic quadratic
+is therefore nonzero modulo 1019, hence nonzero
+in the number field. Neither root in characteristic
+zero can give a vanishing opposite resultant.
+
+Both alternatives are impossible. This closes the last
+symmetric layout and proves that the entire remaining
+four-split chart requires \(\tau\ne1/2\).
+The shared optional checker verifies the degree-168
+factor, rank, quadratic factorization, and all three
+opposite resultant values exactly. This is a scoped
+exclusion of all reflection-invariant nine-abscissa hulls
+in the four-split misplaced-endpoint case, not an
+unrestricted DIRK stage-count improvement.

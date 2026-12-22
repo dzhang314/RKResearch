@@ -993,29 +993,35 @@ def check_two_split_both_endpoints():
     print("Two splits, both endpoints split: all four characteristic factors excluded.")
 
 
+def jacobi_quotient(f,D5,D6):
+    """Coordinates modulo span(X D6,D6,D5), in ascending degrees 0..4."""
+    f=sp.Poly(sp.expand(f),X)
+    for v in (X*D6,D6,D5):
+        f=sp.Poly(sp.expand(f.as_expr()-f.nth(sp.degree(v,X))*v),X)
+    assert f.degree()<=4
+    return sp.Matrix([f.nth(j) for j in range(5)])
+
+
+def maximal_minor_gcd(mat,parameter):
+    assert mat.rows>=mat.cols
+    return reduce(sp.gcd,[
+        sp.Poly(sp.expand(mat[list(inds),:].det(method="domain-ge")),
+                parameter,domain=sp.QQ)
+        for inds in combinations(range(mat.rows),mat.cols)])
+
+
 def check_end_center_binomials():
     """Six coprime-linear and eight proportional endpoint-center cases."""
     a=sp.Symbol("a")
     D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
            for n in (5,6)]
 
-    def project(f):
-        """Coordinates modulo span(X D6,D6,D5), in ascending degrees 0..4."""
-        f=sp.Poly(sp.expand(f),X)
-        for v in (X*D6,D6,D5):
-            f=sp.Poly(sp.expand(f.as_expr()-f.nth(sp.degree(v,X))*v),X)
-        assert f.degree()<=4
-        return sp.Matrix([f.nth(j) for j in range(5)])
+    def project(f):return jacobi_quotient(f,D5,D6)
 
     def projected(cols):
         return sp.Matrix.hstack(*(project(f) for f in cols))
 
-    def max_minor_gcd(mat):
-        assert mat.rows>=mat.cols
-        return reduce(sp.gcd,[
-            sp.Poly(sp.expand(mat[list(inds),:].det(method="domain-ge")),
-                    a,domain=sp.QQ)
-            for inds in combinations(range(mat.rows),mat.cols)])
+    def max_minor_gcd(mat):return maximal_minor_gcd(mat,a)
 
     # For endpoint center zero, the scalar fifth is a binomial of this
     # form, with a nonzero zero at the complete left label (six-split)
@@ -1197,6 +1203,199 @@ def check_end_center_binomials():
           "configurations excluded.")
 
 
+def check_proper_center_zero_axis():
+    """Exclude zero terminal-axis coefficient for every proper-center chart."""
+    t=sp.Symbol("t")
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+
+    def project(f):return jacobi_quotient(f,D5,D6)
+
+    def matrix(cols):
+        return sp.Matrix.hstack(*(project(f) for f in cols))
+
+    def templates():
+        for j0 in range(2,6):
+            for n in range(j0+1,7):
+                c={j0:sp.S.One}
+                for j in range(j0+1,n+1):
+                    c[j]=sp.factor(c[j-1]*(j-1-j0
+                        -sp.Rational((n+1)*(n-j0),j))/(j-j0))
+                F=sum(c[j]*t**(n-j)*X**j for j in c)
+                G=sp.diff(F,X)
+                root=sp.Poly(G.subs(X,1),t,domain=sp.QQ).monic()
+                yield j0,n,F,G,root
+
+    for j0,n,F,G,root in templates():
+        # Six splits with complete left 0 and complete right 1:
+        # (X-t)(F-ell G)/X lies in the Jacobi pencil.
+        M=matrix([(X-t)*X**j*sp.div(G,X,X)[0] for j in range(3)]
+                 +[(X-t)*sp.div(F,X,X)[0]])
+        assert maximal_minor_gcd(M,t)==sp.Poly(t*t,t,domain=sp.QQ)
+
+        # Crossed endpoint placement. The quotients need only
+        # agree at roots of G(1)=0; F-alpha D6 divides exactly.
+        alpha=F.subs(X,1)/D6.subs(X,1)
+        h,rem=sp.div(G,X-1,X)
+        assert all(sp.Poly(v,t,domain=sp.QQ).rem(root).is_zero
+                   for v in sp.Poly(rem,X).all_coeffs())
+        B,rem=sp.div(F-alpha*D6,X-1,X)
+        assert rem==0
+        M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*B])
+        gcd=sp.gcd(root,maximal_minor_gcd(M,t))
+        assert gcd==sp.Poly(1,t,domain=sp.QQ)
+
+        # Eight splits: proportional p,q=X(X-1).
+        h,rem=sp.div(G,X*(X-1),X)
+        assert all(sp.Poly(v,t,domain=sp.QQ).rem(root).is_zero
+                   for v in sp.Poly(rem,X).all_coeffs())
+        M=matrix([(X-t)*X**j*h for j in range(4)]+[(X-t)*F])
+        gcd=sp.gcd(root,maximal_minor_gcd(M,t))
+        if n>j0+1:
+            assert gcd==sp.Poly(1,t,domain=sp.QQ)
+            continue
+        tau=sp.Rational(n+1,j0)
+        assert gcd==root==sp.Poly(t-tau,t,domain=sp.QQ)
+        h0=h.subs(t,tau);F0=F.subs(t,tau)
+        assert M.subs(t,tau)[:,:4].rank()==4
+        S,rem=sp.div(F0,h0,X)
+        assert rem==0 and sp.degree(S,X)<=3
+        # Unique S cancels F completely, leaving (X-t)D6 as
+        # the proper hull, impossible at the actual clocks.
+    # Six shared-factor splits with both endpoints complete.
+    r=sp.Symbol("r")
+
+    def affine(M):
+        v=[sp.Poly(sp.expand(M[list(i),:].det(method="domain-ge")),r)
+           for i in combinations(range(5),4)]
+        assert all(p.degree()<=1 for p in v)
+        pairs=[(p.nth(0),p.nth(1)) for p in v]
+        gcd=reduce(sp.gcd,[sp.Poly(sp.expand(c*e-d*b),t,domain=sp.QQ)
+             for (c,d),(b,e) in combinations(pairs,2)])
+        return gcd,pairs
+
+    for j0,n,F,G,root in templates():
+        # Crossed: complete left 1, complete right 0.
+        h=sp.div(G,X-1,X)[0]
+        alpha=F.subs(X,1)/D6.subs(X,1)
+        B=sp.div(F-alpha*D6,X-1,X)[0]
+        M=matrix([(X-t)*X**j*h for j in range(3)]
+                 +[(X-t)*(X-r)*B])
+        gcd,pairs=affine(M)
+        gcd=sp.gcd(gcd,root)
+        if n>j0+1:
+            assert gcd==sp.Poly(1,t,domain=sp.QQ)
+        else:
+            tau=sp.Rational(n+1,j0)
+            assert gcd==root==sp.Poly(t-tau,t,domain=sp.QQ)
+            assert any(e.subs(t,tau)!=0 and
+                       (c0+e).subs(t,tau)==0 for c0,e in pairs)
+            M0=M.subs(t,tau)
+            assert M0[:,:3].rank()==3
+            ell,rem=sp.div(F.subs(t,tau),h.subs(t,tau),X)
+            assert rem==0 and sp.degree(ell,X)<=2
+            # r=1 and ell=F/h leaves a forbidden D6 factor.
+
+        # Correct endpoint placement: Q=(gF-G ell)/X must have
+        # degree six and Q(0) nonzero. Thus n=6 and j0=2.
+        if (j0,n)!=(2,6):
+            continue
+        h=sp.div(G,X,X)[0]
+        M=matrix([(X-t)*X**j*h for j in range(3)]
+                 +[(X-t)*(X-r)*sp.div(F,X,X)[0]])
+        gcd,pairs=affine(M)
+        factors=[f for f,_ in gcd.factor_list()[1]
+                 if f.eval(0)!=0 and f.eval(1)!=0]
+        assert len(factors)==1 and factors[0].degree()==12
+        prime,tv,rv=1009,500,344
+
+        def red(v):
+            v=sp.Rational(v)
+            return int(v.p)*pow(int(v.q),-1,prime)%prime
+        assert red(factors[0].eval(tv))==0
+        values=[(red(c0.subs(t,tv)),red(e.subs(t,tv))) for c0,e in pairs]
+        assert any(e for c0,e in values)
+        assert all((c0+e*rv)%prime==0 for c0,e in values)
+        mm=M.subs({t:tv,r:rv}).applyfunc(red)
+        inds=next(i for i in combinations(range(5),3)
+                  if int(mm[list(i),:3].det())%prime)
+        ell=mm[list(inds),:3].inv_mod(prime)*mm[list(inds),3]
+        assert all(int(v)%prime==0 for v in mm[:,:3]*ell-mm[:,3])
+
+        def pp(v):
+            return sp.Poly.from_list(
+                [red(c0) for c0 in sp.Poly(v,X).all_coeffs()],
+                X,modulus=prime)
+        xx=pp(X);g=xx-rv;dd=pp(D6)
+        GG,FF=pp(G.subs(t,tv)),pp(F.subs(t,tv))
+        ll=pp(sum(int(v)%prime*X**j for j,v in enumerate(ell)))
+        Q=(g*FF-GG*ll).exquo(xx)
+        assert Q.degree()==6
+        f=GG.exquo(xx)
+        cols=[f*g*xx**j for j in range(4)]+[dd*g*g]+[
+            Q*xx**j for j in range(3)]+[f*f]
+        mat=sp.Matrix([[v.nth(j) for v in cols] for j in range(9)])
+        assert int(mat.det(method="domain-ge"))%prime==147
+    # Six shared-factor splits with one endpoint split. The common
+    # factor is that endpoint. Use the same templates and projection.
+    b=sp.Symbol("b")
+
+    def no_complete_clock(M,root):
+        """Exact gcd in b over every irreducible center number field."""
+        minors=[sp.Poly(sp.expand(M[list(i),:].det(method="domain-ge")),b)
+                for i in combinations(range(5),4)]
+        for fac,_ in root.factor_list()[1]:
+            K=(sp.QQ.algebraic_field(sp.CRootOf(fac.as_expr(),0))
+               if fac.degree()>1 else sp.QQ)
+
+            def convert(v):
+                r=sp.Poly(v,t,domain=sp.QQ).rem(fac)
+                if fac.degree()==1:
+                    return sp.QQ.convert(r.nth(0))
+                # Construct coefficients in the exact power basis,
+                # without numerical root evaluation.
+                return K([sp.QQ.convert(c) for c in r.all_coeffs()])
+
+            polys=[sp.Poly.from_dict({i:convert(v) for i,v in p.terms()},
+                                    b,domain=K) for p in minors]
+            assert reduce(sp.gcd,polys).degree()==0
+
+    for j0,n,F,G,root in templates():
+        # Split zero, complete right one: the unknown complete-left
+        # clock and alpha disappear in the Jacobi quotient.
+        h=sp.div(G,X,X)[0]
+        M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*F])
+        assert maximal_minor_gcd(M,t)==sp.Poly(t**3,t,domain=sp.QQ)
+
+        # Split one, complete right zero: G(1)=0 and an additional
+        # distinct proper complete-left root are necessary.
+        h=sp.div(G,X-1,X)[0]
+        M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*F])
+        gcd=sp.gcd(root,maximal_minor_gcd(M,t))
+        if n>j0+1:
+            assert gcd==sp.Poly(1,t,domain=sp.QQ)
+        else:
+            assert gcd==root==sp.Poly(t-sp.Rational(n+1,j0),t,domain=sp.QQ)
+            # G then has only one distinct nonzero root, at one.
+
+        # Split zero, complete left one.
+        h=sp.div(G,X*(X-1),X)[0]
+        alpha=F.subs(X,1)/D6.subs(X,1)
+        B=sp.div(F-alpha*D6,X-1,X)[0]
+        M=matrix([(X-t)*(X-b)*X**j*h for j in range(3)]
+                 +[(X-t)*(X-b)*B])
+        no_complete_clock(M,root)
+
+        # Split one, complete left zero: the proper five-split
+        # hull has degree five and nonzero value at zero.
+        if (j0,n)==(2,6):
+            M=matrix([(X-t)*(X-b)*X**j*h for j in range(3)]
+                     +[(X-t)*(X-b)*sp.div(F,X,X)[0]])
+            no_complete_clock(M,root)
+    print("Proper-center zero-axis: all six- and eight-split "
+          "configurations require the terminal axis.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -1205,6 +1404,7 @@ if __name__ == "__main__":
     check_jacobi_hull()
     check_two_split_single_complete()
     check_end_center_binomials()
+    check_proper_center_zero_axis()
     check_symmetric_split()
     if "--asymmetric-center" in argv:
         check_asymmetric_center()

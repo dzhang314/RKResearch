@@ -4900,3 +4900,293 @@ exclusion, any surviving adjacent common-center
 configuration must now have a proper central clock.
 This does not exclude the proper-center configuration
 or the other width-twenty masks.
+
+### Proper centers require the literal terminal axis in the second primitive
+
+The same two-site argument used at an endpoint applies at
+an arbitrary central clock \(\xi\). The reduced seventh
+pair of \(A^2u\) is a polynomial combination of those
+of \(u,Au\). Both coefficient polynomials vanish at
+\(\xi\), by their zero reads at stages 10 and 11.
+The remaining actual vector is a multiple of the literal
+terminal axis. Its scalar model therefore gives
+\[
+ JF=(X-\xi)\big[(r_0+r_1X)G+sF\big]+kXD_6,
+ \qquad F=JG .
+\tag{*}
+\]
+The following necessary condition for proper centers
+follows from the same small Jacobi quotient used above:
+\(k\ne0\) for every eight-split configuration and for
+every six-split configuration with coprime coefficients.
+In either orientation this also requires a nonzero
+linear coefficient of the scalar fifth at its literal
+anchor. This is a restriction on the second primitive,
+not an assumption that a terminal pure is absent.
+The six-split shared-factor cases are not asserted here.
+
+Suppose \(k=0\), with \(\xi\ne0,1\).
+Let \(j_0\ge2\) and \(N\le6\) be the least
+and greatest exponents of nonzero monomials of \(F\).
+The least-power comparison in (*) first forces
+\(r_0=0\), then \(s=-j_0r_1\). It follows that
+\[
+ JF=r_1(X-\xi)(XF'-j_0F).
+\]
+The monomial case \(N=j_0\) is impossible.
+Highest-power comparison gives
+\(r_1^{-1}=(N+1)(N-j_0)\).
+After normalization, the entire scalar primitive
+is determined by the center and the two exponents:
+\[
+ F=\sum_{j=j_0}^{N} c_j\xi^{N-j}X^j,\qquad
+ c_{j_0}=1,\qquad
+ c_j=\frac{j-1-j_0-(N+1)(N-j_0)/j}{j-j_0}c_{j-1}.
+\]
+In particular there are only ten such one-parameter
+models. The factor \(\xi^{N-j}\) clears denominators
+without changing a candidate at \(\xi\ne0\).
+
+For six splits with coprime linear coefficients and
+complete left 0, complete right 1, the genuine primitive
+determinant requires
+\[
+             (X-\xi)(F-\ell G)/X\in\mathcal T,
+                  \qquad\deg\ell\le2 .
+\]
+Here the complete left 0 forces the scalar correction of
+the primitive to vanish, and \(T=(X-\xi)Q\).
+For the crossed placement, complete left 1 and complete
+right 0, we must additionally have \(G(1)=0\) and
+\[
+   (X-\xi)\frac{F-\alpha D_6-\ell G}{X-1}
+     \in\mathcal T,\qquad
+           \alpha=F(1)/D_6(1).
+\]
+Both conditions are again five-by-four projected
+augmented matrices. In the correct placement the monic
+gcd of the maximal minors in \(\xi\) is \(\xi^2\)
+for every one of the ten models. In the crossed placement
+the gcd together with \(G(1)\) is 1 in every model.
+When taking the polynomial quotient by \(X-1\), the
+checker verifies the remainder vanishes modulo the
+polynomial \(G(1)\), so no divisibility is assumed before
+specializing the center. Neither placement admits a
+proper center with \(k=0\).
+
+For eight splits, both fifth coefficients are proportional
+to \(X(X-1)\). Normalize the coefficient, with scalar
+model \(G\), and put \(H_0=G/[X(X-1)]\).
+The cut determinant requires
+\[
+   (X-\xi)(F-H_0 S)\in\mathcal T,\qquad \deg S\le3 .
+\]
+We again have \(G(1)=0\). In the corresponding
+five-by-five projected augmented matrix, the determinant
+and \(G(1)\) have gcd 1 for \(N>j_0+1\).
+For \(N=j_0+1\) their only common root is
+\(\xi=(N+1)/j_0\). There the four coefficient columns
+have rank four, and \(F/H_0\) is a polynomial of
+degree at most three. Hence the unique projected
+solution is \(S=F/H_0\); the full primitive determinant
+would make the seven-proper-clock hull a multiple
+of \((X-\xi)D_6\), which contains forbidden Jacobi
+roots. This excludes the last four templates too.
+
+All these exact gcds and rank guards are reproduced
+in `check_proper_center_zero_axis` of the
+shared fixed-label primitive checker. The new
+function and the endpoint-center checker use the
+same polynomial projection and maximal-minor gcd
+infrastructure.
+
+Finally return to (*) without assuming \(k=0\).
+If the linear coefficient of \(G\) were zero, then
+\(G\) would vanish to order at least two at 0 and
+\(F\) to order at least three. Comparison of the
+degree-one coefficient would force \(kD_6(0)=0\),
+hence \(k=0\), already excluded. Reflection gives the
+nonzero first power of \(X-1\) in the opposite
+scalar model. Also, the degree-seven term of
+\(kXD_6\) could not cancel in (*) if \(\deg G\le4\).
+Thus both scalar fifths have degree exactly five.
+In particular the proper eight-split cubic quotients
+have degree three in both orientations, and the
+coprime-linear six-split quotients have degree four.
+These are necessary conditions in the stated
+proper-center charts; no full chart closure or
+unrestricted stage-bound improvement is claimed.
+
+### The zero-axis exclusion extends to six splits with both endpoints complete
+
+For the shared-linear-factor six-split case, suppose
+the two complete clocks are 0 and 1, and suppose
+\(k=0\) in (*). The same ten primitive templates apply.
+Use \(g=X-r\), \(p=(X-a)g,q=(X-b)g\).
+As above the true primitive determinant yields
+\[
+ g(F-\alpha D_6)-G\ell=\lambda(X-a)Q,
+ \qquad\lambda\ne0,
+ \quad\deg\ell\le2 .
+\]
+
+If the complete left endpoint is 1, multiply this
+equation divided by \(X-1\) by \(X-\xi\).
+Since \(T=(X-\xi)Q\), the projected condition is
+\[
+ (X-\xi)\left[g\frac{F-\alpha D_6}{X-1}
+                      -\ell\frac{G}{X-1}\right]
+           \in\mathcal T,qquad
+ \alpha=F(1)/D_6(1).
+\]
+Eliminating \(r\) from the five affine maximal minors
+and taking the gcd with the required \(G(1)=0\)
+gives 1 for each template with \(N>j_0+1\).
+For the other four templates the only center is
+\(\xi=(N+1)/j_0\), and the affine minors force \(r=1\).
+The three coefficient columns have rank three there.
+Putting \(h=G/(X-1)\), the unique projected solution is
+\(\ell=F/h\), of degree at most two. Substitution
+would give a hull divisible by \(D_6\), impossible.
+
+If the complete left endpoint is 0, the correction
+\(\alpha=0\), so the six-split hull is proportional to
+\((gF-G\ell)/X\). Its degree is six, forcing \(N=6\);
+its constant term is nonzero, forcing \(j_0=2\).
+There is consequently only one template to test.
+The necessary projected equation is
+\[
+                (X-\xi)(gF-G\ell)/X\in\mathcal T .
+\]
+Eliminate \(r\) from the five affine maximal minors
+as before. Apart from powers of \(\xi\) and
+\(\xi-1\), the gcd has a single irreducible
+degree-twelve factor. In the corresponding number
+field one affine slope is nonzero and the three
+coefficient columns have full rank, giving \(r,\ell\)
+rationally in \(\xi\).
+
+Use \(f=G/X\) and the computed \(Q\) up to its
+nonzero scale. The product of the two actual
+cubic values at every split clock requires
+\[
+ -f^2-f\Sigma g-\pi D_6g^2=(v_2X^2+v_1X+v_0)Q.
+\]
+This equation also holds if the common root of \(g\)
+is a split clock: then both scalar fifths vanish
+there, and since neither complete factor vanishes
+there, so do \(f,f^\ast\). Thus the left polynomial
+vanishes there without any division by \(g\).
+
+In the residue field given by prime 1009 and
+\(\xi=500\), the affine reconstruction gives
+\(r=344\), the degree-six hull is genuine, and
+the nine-by-nine augmented product determinant is
+147, nonzero. The rank guards and the factor
+degree are reproduced by the same exact checker.
+This excludes the entire degree-twelve factor
+over characteristic zero, not merely this
+residue field.
+
+This proves \(k\ne0\) also in both complete-endpoint
+shared-factor placements. By reflection the
+opposite second primitive requires its literal
+endpoint axis as well. Thus the two scalar fifths
+have degree exactly five and nonzero linear
+coefficients at their respective anchors by
+the same first- and last-power argument following (*).
+Six shared-factor configurations with one literal
+endpoint among the split clocks remain outside
+this zero-axis result.
+
+### The zero-axis exclusion covers the remaining split-endpoint placements
+
+Finally suppose six splits have a shared linear factor
+\(g\) and one literal endpoint is split. Both endpoints
+cannot be split because one common linear factor cannot
+vanish at both 0 and 1. The split endpoint is the root
+of \(g\), so \(g=X\) or \(X-1\).
+The other endpoint is complete on one of the two sides.
+Thus there are four placements. Write \(Q_5\) for the
+five proper split clocks, so that \(Q\) is the product
+of \(Q_5\) and the split endpoint factor.
+
+Assume \(k=0\) and use the same ten scalar templates.
+The true primitive determinant
+\[
+ g(F-\alpha D_6)-G\ell=\lambda(X-a)Q
+\]
+can be projected onto the Jacobi pencil in each of
+the four placements, with \(\deg\ell\le2\) as
+before.
+
+* Zero split, complete right one: divide by \(X\) and
+  multiply by \(X-\xi\). The term involving
+  \(\alpha D_6\) is in the pencil, and hence
+  \[
+                  (X-\xi)(F-\ell G/X)\in\mathcal T.
+  \]
+  The five-by-four augmented maximal-minor gcd in
+  \(\xi\) is \(\xi^3\) for each template. No
+  proper center satisfies it.
+
+* One split, complete right zero: divide by \(X-1\)
+  and multiply by \(X-\xi\). Similarly
+  \[
+                (X-\xi)(F-\ell G/(X-1))\in\mathcal T.
+  \]
+  Now \(G(1)=0\), because one is the shared root
+  at a split clock. Combining this zero with the
+  augmented minors gives gcd 1 for all
+  \(N>j_0+1\). For the other four templates the only
+  center is \(\xi=(N+1)/j_0\), where \(G\) has
+  just one distinct nonzero root at 1. That is
+  impossible since \(G(a)=0\) at the distinct
+  proper complete-left clock.
+
+* Zero split, complete left one: divide the full
+  equation by \(X(X-1)\) and multiply by
+  \((X-\xi)(X-b)\). Since
+  \(T=(X-\xi)(X-b)Q_5\), the condition is
+  \[
+  (X-\xi)(X-b)
+     \left[\frac{F-\alpha D_6}{X-1}
+                    -\ell\frac{G}{X(X-1)}\right]\in\mathcal T,
+             \qquad \alpha=F(1)/D_6(1).
+  \]
+  The ten templates impose \(G(1)=0\) here.
+  Factor this polynomial of the center over the
+  rationals and take the gcd of the five augmented
+  minors as polynomials of \(b\) in each center
+  number field. Every gcd is 1, excluding the
+  required complete-right clock.
+
+* One split, complete left zero: again divide by
+  \(X(X-1)\) and multiply by \((X-\xi)(X-b)\).
+  Here \(\alpha=0\), giving
+  \[
+  (X-\xi)(X-b)
+     \left[ F/X-\ell G/(X(X-1))\right]\in\mathcal T .
+  \]
+  The bracket is a nonzero multiple of \(Q_5\);
+  its degree five and nonzero value at zero force
+  \(N=6,j_0=2\). The same exact number-field gcd
+  for this template, with \(G(1)=0\) at the split
+  endpoint, is 1.
+
+The polynomial divisions by \(X-1\) above are
+valid at the roots of \(G(1)\), as in the preceding
+checks. All number-field coefficient operations in
+the shared checker use the exact power basis of an
+irreducible factor of the center polynomial; no
+numerical approximation or choice of a real
+embedding supplies a sign or rank test.
+
+We have thus excluded a zero literal-axis correction
+for either second primitive in **every surviving
+adjacent common-center configuration** of this
+rank-zero chart. Both scalar fifths must have degree
+exactly five, and each must have a nonzero linear
+term at its own literal anchor. This supplies uniform
+guards for the remaining proper-center analysis;
+the proper-center cases themselves remain open.

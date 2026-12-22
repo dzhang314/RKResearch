@@ -143,8 +143,8 @@ def check_jacobi_hull():
     print("210 Jacobi-hull resultant factors nonzero modulo 1009.")
 
 
-def check_mirrored_wrong_endpoints():
-    """One-variable exclusion: central 1/2 and reflected complete pairs."""
+def check_symmetric_split():
+    """One-variable exclusion for every reflection-invariant split hull."""
     a = sp.Symbol("a")
     K = sp.QQ.frac_field(a)
 
@@ -156,11 +156,6 @@ def check_mirrored_wrong_endpoints():
                       /D5.as_expr().subs(X,a))
     T = pp(X-sp.Rational(1,2))*D6-D5.mul_ground(kappa)
     Q = T.exquo(pp((X-a)*(X-1+a)*(X-sp.Rational(1,2))))
-    p = pp((X-1)*(X-a))
-    M = pp(X)*p
-    S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
-    W0,B0 = pencil_polys(M,S)
-
     # The exclusions a=0,1,1/2, D5(a)=0 and Q(0)=0 are geometric.
     guard = sp.Poly(a*(a-1)*(2*a-1)
                     *sp.numer(sp.cancel(D5.as_expr().subs(X,a)))
@@ -172,20 +167,38 @@ def check_mirrored_wrong_endpoints():
             f = f.exquo(d)
         return f.monic()
 
-    # Clear all rational-function denominators; no permitted zero is lost.
-    den = sp.lcm_list([sp.denom(c) for z in (W0,B0) for c in z.all_coeffs()])
-    assert saturate(den).degree() == 0
-    def clear(f):
-        return sp.Poly(sp.cancel(f.as_expr()*den),X,domain=sp.QQ.poly_ring(a))
-    minors = maximal_minors(*map(clear,(M,B0,W0)))
-    ps = []
-    for d in minors:
-        content,prim = d.primitive()
-        assert saturate(content).degree() == 0 and prim.degree() == 3
-        ps.append(prim.set_domain(K))
-    resultants = [sp.Poly(sp.numer(sp.cancel(sp.resultant(f,g,u))),a,domain=sp.QQ)
-                  for f,g in combinations(ps,2)]
-    remaining = saturate(reduce(sp.gcd,resultants))
+    def necessary_factor(p):
+        p = pp(p)
+        M = pp(X)*p
+        S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
+        W0,B0 = pencil_polys(M,S)
+        # Clear all rational-function denominators; no permitted zero is lost.
+        den = sp.lcm_list([sp.denom(c) for z in (W0,B0) for c in z.all_coeffs()])
+        assert saturate(den).degree() == 0
+        def clear(f):
+            return sp.Poly(sp.cancel(f.as_expr()*den),X,domain=sp.QQ.poly_ring(a))
+        minors = maximal_minors(*map(clear,(M,B0,W0)))
+        ps = []
+        for d in minors:
+            content,prim = d.primitive()
+            assert saturate(content).degree() == 0 and prim.degree() == 3
+            ps.append(prim.set_domain(K))
+        resultants = [sp.Poly(sp.numer(sp.cancel(sp.resultant(f,g,u))),a,domain=sp.QQ)
+                      for f,g in combinations(ps,2)]
+        remaining = saturate(reduce(sp.gcd,resultants))
+        return remaining,den,M
+
+    half = sp.Rational(1,2)
+    remaining,den,M = necessary_factor((X-1)*(X-a))
+    R_half,_,_ = necessary_factor((X-1)*(X-half))
+    R_pair,_,_ = necessary_factor((X-a)*(X-1+a))
+    R_both_proper,_,_ = necessary_factor((X-a)*(X-half))
+    assert [f.degree() for f in (remaining,R_half,R_pair,R_both_proper)] == [48,12,76,42]
+    # Nonreflected center at a (crossed endpoints), or center 1 with
+    # the opposite pair containing 1/2 or 1-a, respectively.
+    for f,g in ((remaining,R_half),(R_half,R_pair),(remaining,R_both_proper)):
+        assert sp.gcd(f,g).degree() == 0
+    print("All three other symmetric-split layouts have coprime joint factors.")
     assert remaining.degree() == 48
     # Exact factorization over QQ: the residual factor is irreducible.
     assert [(f.degree(),m) for f,m in sp.factor_list(remaining)[1]] == [(48,1)]
@@ -230,4 +243,4 @@ def check_mirrored_wrong_endpoints():
 if __name__ == "__main__":
     check()
     check_jacobi_hull()
-    check_mirrored_wrong_endpoints()
+    check_symmetric_split()

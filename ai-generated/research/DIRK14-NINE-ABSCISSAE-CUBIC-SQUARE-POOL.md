@@ -3320,3 +3320,71 @@ remaining four-split chart. Other central abscissae and
 nonreflected complete-pair choices are not eliminated by
 this argument. No unrestricted stage bound or Lean
 certificate is asserted.
+
+### No reflection-invariant split hull remains in the four-split chart
+
+The preceding exclusion extends to every layout whose four split
+abscissae are invariant under \(X\mapsto1-X\), including the
+layouts with a numerical endpoint at the center. In fact,
+reflection invariance of the split hull implies \(\tau=1/2\).
+Choose any distinct reflected pair of split roots \(x,1-x\);
+the even and odd parities of \(D_6,D_5\) about \(1/2\), and
+\(D_6(x)\ne0\), give
+\[
+ x=\tau+\kappa D_5(x)/D_6(x),\qquad
+ 1-x=\tau-\kappa D_5(x)/D_6(x).
+\]
+Adding gives the asserted value of \(\tau\).
+The four split roots consist of two reflected pairs, since
+\(1/2\) is the only fixed point of reflection and their
+number is even. The seven nonendpoint roots of \(T\)
+are reflection invariant, so the three nonsplit ones
+are \(1/2,a,1-a\). Thus \(\kappa,Q\) have exactly the
+one-parameter expressions of the preceding calculation.
+
+Neither endpoint can be correctly placed, by the earlier
+chronological exclusions. If the central clock is a
+nonendpoint, the two complete pairs must each contain
+one endpoint, on its wrong side. If the central clock
+is an endpoint, reflect if necessary to make it 1;
+the right complete pair contains zero and the left
+contains two nonendpoints. Up to reflection and exchanging
+\(a,1-a\), the possible normalized forward and reflected
+complete hulls are exhausted by
+\[
+\begin{array}{c|cc}
+\text{central clock} &p(X)&q(1-X)\\ \hline
+1/2&(X-1)(X-a)&(X-1)(X-a)\\
+a&(X-1)(X-1/2)&(X-1)(X-a)\\
+1&(X-a)(X-1+a)&(X-1)(X-1/2)\\
+1&(X-a)(X-1/2)&(X-1)(X-a).
+\end{array}
+\]
+The first row is excluded above. For the remaining rows,
+the same denominator and content checks and six pairwise
+resultants of maximal minors give the following degrees of
+the necessary saturated factors:
+\[
+\begin{array}{c|r}
+p&\deg R_p(a)\\ \hline
+(X-1)(X-a)&48\\
+(X-1)(X-1/2)&12\\
+(X-a)(X-1+a)&76\\
+(X-a)(X-1/2)&42 .
+\end{array}
+\]
+These are computed over \(\mathbb Q\), removing only the
+forbidden factors listed in the preceding proof. Both
+normalized primitive equations must hold at the same
+parameter \(a\). The three corresponding joint gcds,
+of factors of respective degrees \((12,48)\), \((76,12)\),
+and \((42,48)\), are all constant. The shared exact
+checker verifies these identities, including all content
+and denominator guards. This excludes all three rows
+without the modular split-product test needed for the
+first row.
+
+Hence no remaining four-split layout has a
+reflection-invariant split hull. Asymmetric split choices
+inside a symmetric nine-clock hull are not excluded by
+this result, nor are general nonsymmetric hulls.

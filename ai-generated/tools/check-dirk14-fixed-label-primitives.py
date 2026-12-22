@@ -737,6 +737,29 @@ def check_quadratic_b_curve():
         f2,g2=maximal_minors(M2,b2,w2)[:2]
         assert f2.degree()==g2.degree()==3 and int(f2.resultant(g2))%prime==value
     print("Quadratic B, coprime pencil: irreducible (210,30) curve; opposite tests cut it to dimension zero.")
+    # The complementary common-root branch is also an irreducible curve.
+    # Saturate the basis determinant by reconstruction guards alone.
+    common_factors=sat(D,guard).factor()[1]
+    assert len(common_factors)==1 and common_factors[0][1]==1
+    Pc=common_factors[0][0]
+    assert Pc.degrees()==(0,65,10,0)
+    aa,zz,kap=3,31,87
+    assert at(Pc)==0 and at(guard)!=0
+    assert any(red(c)!=0 for c in Pc.to_dict().values())
+    r0,r1=spec_x(ck(R,0)),spec_x(ck(R,1))
+    assert r0.degree()==r1.degree()==2
+    common=s.gcd(r0,r1)
+    assert common.degree()==1 and common.eval(28)==0
+    # The common linear root is recovered by a linear remainder,
+    # whose leading coefficient is nonzero at this specialization.
+    assert r0.rem(r1).degree()==1
+    D60,Pa0=[s.Poly(sum(red(t.subs(a,aa))*X**i[0] for i,t in v.terms()),
+                    X,modulus=prime) for v in (D6,Pa)]
+    assert Pa0.eval(28)!=0 and (D60-kap*Pa0).eval(28)==0
+    Rm,Wm=spec_x(R),spec_x(W)
+    assert Rm.degree()==2 and not Wm.rem(Rm).is_zero
+    print("Quadratic B, common-root pencil: irreducible (65,10) curve; generic forward exclusion.")
+
 
 if __name__ == "__main__":
     from sys import argv

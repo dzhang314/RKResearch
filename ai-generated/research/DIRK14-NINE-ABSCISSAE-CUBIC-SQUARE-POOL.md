@@ -4070,3 +4070,49 @@ is separate, and this is not yet a complete
 four-split exclusion or an unrestricted stage bound.
 The exact calculation is available via
 `--quadratic-curve` in the shared fixed-label checker.
+
+### The common-root reconstruction branch is also finite
+
+If \(R_0,R_1\) share a root, the determinant of the
+four-column reconstruction basis vanishes. The same exact
+calculation, now saturating this determinant only by
+the reconstruction guards (not by the determinant itself),
+gives one irreducible factor \(P_c(a,z)\) of bidegree
+\((65,10)\) over \(\mathbb Q\).
+
+At the modular point \((a,z)=(3,31)\) modulo 101, the
+reconstruction guards are nonzero. Both \(R_0,R_1\)
+retain degree two and their greatest common divisor
+has degree one, with root 28. The polynomial remainder
+of \(R_0\) by \(R_1\) has degree one at this point.
+Consequently over the function field of \(P_c=0\)
+the common root \(r\) is a rational function
+of \(a,z\), recovered from this linear remainder,
+outside finitely many exceptional points.
+
+As before the factorization of the Jacobi sextic
+requires \(D_6(r)-\kappa P_a(r)=0\). Since \(D_6,P_a\)
+are coprime, \(P_a(r)\ne0\) at every viable candidate,
+and hence \(\kappa=D_6(r)/P_a(r)\).
+At the modular point this gives \(\kappa=87\).
+The reconstructed \(R\) retains degree two, but the
+remainder of \(W\) modulo \(R\) is nonzero. Thus at least
+one coefficient of this rational-function remainder is
+not identically zero on \(P_c=0\), ruling out a generic
+candidate on that curve without even using the opposite
+primitive. The exceptional denominator, degree-drop,
+and common-root rank loci are each finite, by the same
+irreducible-curve argument.
+
+Combining both branches, all still viable asymmetric
+four-split hulls and primitives in the specified
+misplaced-endpoint chart are confined to a finite
+algebraic set. Each forward parameter pair permits
+at most two hulls; for each such fixed hull the
+opposite primitive pencil likewise permits at most two
+candidates. The affine and symmetric branches were
+already excluded. The actual finite set has not yet
+been enumerated or eliminated, and no unrestricted
+stage lower bound follows from this reduction alone.
+The same optional checker reproduces both curve
+factorizations and their modular rank obstructions.

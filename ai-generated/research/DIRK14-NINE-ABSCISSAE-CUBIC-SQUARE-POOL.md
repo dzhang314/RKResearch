@@ -3463,3 +3463,63 @@ field, rather than relying on an invalid direct lift
 from finite-field infeasibility. Other central values,
 including a numerical endpoint at the center with
 asymmetric splits, remain open.
+
+### In a symmetric Jacobi hull, the abscissa \(1/2\) must be split
+
+More generally, let \(\tau=1/2\), and suppose \(1/2\)
+is one of the three nonsplit proper labels. If the other
+two are reflected about \(1/2\), the split hull is
+reflection invariant and has already been ruled out.
+Otherwise, denote the nonsplit proper labels by
+\(1/2,a,b\), with \(b\ne1-a\). The same quartic
+\(D\) and split hull \(Q\) of the preceding case apply.
+
+Up to reflection and exchanging the names of \(a,b\),
+the following are the possible pairs of complete hulls
+in their respective oriented coordinates:
+\[
+\begin{array}{c|cc}
+\text{central clock} &p(X)&q(1-X)\\ \hline
+1/2&(X-1)(X-a)&(X-1)(X-1+b)\\
+b&(X-1)(X-a)&(X-1)(X-1/2)\\
+0&(X-1)(X-a)&(X-1/2)(X-1+b)\\
+0&(X-1)(X-1/2)&(X-1+a)(X-1+b).
+\end{array}
+\]
+The first two rows have both endpoints on incorrect
+complete sides. The last two have one at the center;
+reflect to make that endpoint zero. This exhausts the
+assignments of the three nonsplit proper labels.
+
+The first three rows have the same forward pencil.
+Consequently the preceding degree-180 restriction and
+the uniquely determined \(b\) in \(\mathbb Q[a]/(P)\)
+apply to all three. At the previously verified
+specialization \((a,b)=(891,901)\) modulo 1009,
+the first two opposite maximal minors have respective
+nonzero cubic resultants 460, 541 and 50 in the three
+rows. Thus every one of those opposite primitive equations
+is impossible in the characteristic-zero number field.
+
+In the fourth row use the same six forward pairwise
+resultants and their norms modulo the quartic \(D\),
+now with \(p=(X-1)(X-1/2)\). Removing the same
+forbidden factors gives one irreducible degree-48
+polynomial in \(a\). At \(a=20\) modulo 1013 this
+factor vanishes, the forbidden factors are nonzero,
+and the quartic retains its degree. The six resultant
+remainders at \(b=352\) vanish and the positive-power
+three-column rank test is again nonzero. Thus \(b\)
+is uniquely determined in this degree-48 number field
+and specializes to 352. At this specialization the
+first two maximal minors of the opposite pencil have
+degree three and resultant 205 modulo 1013, excluding
+the fourth row by the same nonvanishing argument.
+
+The shared optional exact checker uses the same
+forward norm calculation, denominator guards and
+residue-field rank test for both factors. This proves
+that every remaining tableau in this chart with
+\(\tau=1/2\) must have \(1/2\) among its four split
+labels; it does not exclude the symmetric hull when
+the midpoint is split.

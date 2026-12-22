@@ -241,7 +241,7 @@ def check_symmetric_split():
 
 
 def check_asymmetric_center():
-    """Crossed endpoints, center 1/2, nonreflected complete labels."""
+    """All asymmetric splits with 1/2 among the nonsplit roots."""
     # FLINT makes the exact multivariate resultants compact and fast.
     from flint import fmpq_mpoly_ctx, fmpq
     a,b = sp.symbols("a b")
@@ -255,11 +255,6 @@ def check_asymmetric_center():
     T = pp(X-half)*D6-D5.mul_ground(kappa)
     D = T.exquo(pp((X-a)*(X-1+a)*(X-half)))
     Q = (pp(X-1+a)*D).quo(pp(X-b))  # exact at every root b of D
-    p = pp((X-1)*(X-a))
-    M = pp(X)*p
-    S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
-    W0,B0 = pencil_polys(M,S)
-
     ctx = fmpq_mpoly_ctx.get(["a","b","u"])
     def convert(f):
         return ctx.from_dict({k:fmpq(int(c.p),int(c.q))
@@ -271,56 +266,76 @@ def check_asymmetric_center():
         while not (d := f.gcd(guard)).is_constant():
             f = f/d
         return f
-    den = sp.lcm_list([sp.denom(c) for z in (W0,B0) for c in z.all_coeffs()])
-    assert saturate(convert(den)).is_constant()
-    def clear(f):
-        return sp.Poly(sp.cancel(f.as_expr()*den),X,domain=sp.QQ.poly_ring(a,b))
-    fs = []
-    for d in maximal_minors(*map(clear,(M,B0,W0))):
-        content,prim = d.primitive()
-        assert saturate(convert(content)).is_constant() and prim.degree() == 3
-        fs.append(convert(prim.as_expr()))
-    Dnum = sp.numer(sp.cancel(D.as_expr().subs(X,b)))
-    Dfl = convert(Dnum)
-    us = [f.resultant(g,"u") for f,g in combinations(fs,2)]
-    norms = [r.resultant(Dfl,"b") for r in us]
-    residual = saturate(reduce(lambda f,g:f.gcd(g),norms))
-    factors = residual.factor()[1]
-    assert len(factors)==1 and factors[0][1]==1 and factors[0][0].degrees()==(180,0,0)
-    P = factors[0][0]
+    def certify(p,degree,prime,A,B,opposites):
+        p = pp(p)
+        M = pp(X)*p
+        S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
+        W0,B0 = pencil_polys(M,S)
 
-    prime,A,B = 1009,891,901
-    def red(c):
-        return int(c.numerator)*pow(int(c.denominator),-1,prime)%prime
-    def aev(f):
-        coeff = {}
-        for (i,j,k),c in f.to_dict().items():
-            assert k==0
-            coeff[j]=(coeff.get(j,0)+red(c)*pow(A,i,prime))%prime
-        return sp.Poly(sum(v*b**i for i,v in coeff.items()),b,modulus=prime)
-    assert aev(P).is_zero and aev(guard).degree()==0 and not aev(guard).is_zero
-    Dmod = aev(Dfl)
-    assert Dmod.degree()==4 and Dmod.eval(B)==0
-    rs = [aev(r).rem(Dmod) for r in us]
-    assert all(r.eval(B)==0 for r in rs)
-    rows = [[int((r*sp.Poly(b**k,b,modulus=prime)).rem(Dmod).nth(i))%prime
-             for i in range(4)] for r in rs for k in range(4)]
-    assert any(int(sp.Matrix([r[1:] for r in sel]).det())%prime
-               for sel in combinations(rows,3))
+        den = sp.lcm_list([sp.denom(c) for z in (W0,B0) for c in z.all_coeffs()])
+        assert saturate(convert(den)).is_constant()
+        def clear(f):
+            return sp.Poly(sp.cancel(f.as_expr()*den),X,domain=sp.QQ.poly_ring(a,b))
+        fs = []
+        for d in maximal_minors(*map(clear,(M,B0,W0))):
+            content,prim = d.primitive()
+            assert saturate(convert(content)).is_constant() and prim.degree() == 3
+            fs.append(convert(prim.as_expr()))
+        Dnum = sp.numer(sp.cancel(D.as_expr().subs(X,b)))
+        Dfl = convert(Dnum)
+        us = [f.resultant(g,"u") for f,g in combinations(fs,2)]
+        norms = [r.resultant(Dfl,"b") for r in us]
+        residual = saturate(reduce(lambda f,g:f.gcd(g),norms))
+        factors = residual.factor()[1]
+        assert len(factors)==1 and factors[0][1]==1 and factors[0][0].degrees()==(degree,0,0)
+        P = factors[0][0]
 
-    def specP(f):
-        return sp.Poly(sum(red(sp.cancel(c.subs({a:A,b:B})))*X**k[0]
-                           for k,c in f.terms()),X,modulus=prime)
-    Qmod,D6mod = map(specP,(Q,D6))
-    Qref = sp.Poly(Qmod.as_expr().subs(X,1-X),X,modulus=prime)
-    p2 = sp.Poly((X-1)*(X-(1-B)),X,modulus=prime)
-    M2 = sp.Poly(X,X,modulus=prime)*p2
-    S2 = p2*Qref-D6mod.mul_ground(int((p2*Qref).eval(0))
-                                 *pow(int(D6mod.eval(0))%prime,-1,prime)%prime)
-    w2,b2 = pencil_polys(M2,S2)
-    f,g = maximal_minors(M2,b2,w2)[:2]
-    assert f.degree()==g.degree()==3 and int(f.resultant(g))%prime==460
-    print("Asymmetric split at center 1/2: degree-180 factor; opposite resultant 460 mod 1009.")
+        def red(c):
+            return int(c.numerator)*pow(int(c.denominator),-1,prime)%prime
+        def aev(f):
+            coeff = {}
+            for (i,j,k),c in f.to_dict().items():
+                assert k==0
+                coeff[j]=(coeff.get(j,0)+red(c)*pow(A,i,prime))%prime
+            return sp.Poly(sum(v*b**i for i,v in coeff.items()),b,modulus=prime)
+        assert aev(P).is_zero and aev(guard).degree()==0 and not aev(guard).is_zero
+        Dmod = aev(Dfl)
+        assert Dmod.degree()==4 and Dmod.eval(B)==0
+        rs = [aev(r).rem(Dmod) for r in us]
+        assert all(r.eval(B)==0 for r in rs)
+        rows = [[int((r*sp.Poly(b**k,b,modulus=prime)).rem(Dmod).nth(i))%prime
+                 for i in range(4)] for r in rs for k in range(4)]
+        assert any(int(sp.Matrix([r[1:] for r in sel]).det())%prime
+                   for sel in combinations(rows,3))
+
+        def specP(f):
+            return sp.Poly(sum(red(sp.cancel(c.subs({a:A,b:B})))*X**k[0]
+                               for k,c in f.terms()),X,modulus=prime)
+        Qmod,D6mod = map(specP,(Q,D6))
+        Qref = sp.Poly(Qmod.as_expr().subs(X,1-X),X,modulus=prime)
+        for opposite,value in opposites:
+            p2 = sp.Poly(opposite,X,modulus=prime)
+            M2 = sp.Poly(X,X,modulus=prime)*p2
+            S2 = p2*Qref-D6mod.mul_ground(int((p2*Qref).eval(0))
+                                         *pow(int(D6mod.eval(0))%prime,-1,prime)%prime)
+            w2,b2 = pencil_polys(M2,S2)
+            f,g = maximal_minors(M2,b2,w2)[:2]
+            assert f.degree()==g.degree()==3 and int(f.resultant(g))%prime==value
+        print(f"Degree-{degree} factor, opposite resultants {[v for _,v in opposites]} mod {prime}.")
+
+    # The forward root a is the proper nonsplit root paired with 1.
+    # After reflection the other complete pair can use 1-b, half,
+    # or both of those proper roots.
+    certify((X-1)*(X-a),180,1009,891,901,[
+        ((X-1)*(X-(1-901)),460),
+        ((X-1)*(X-505),541),
+        ((X-505)*(X-(1-901)),50),
+    ])
+    # If 1 is paired with the half, the opposite complete pair
+    # consists of the other two proper nonsplit roots.
+    certify((X-1)*(X-half),48,1013,20,352,[
+        ((X-(1-20))*(X-(1-352)),205),
+    ])
 
 
 if __name__ == "__main__":

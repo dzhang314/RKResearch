@@ -466,6 +466,122 @@ def check_asymmetric_center():
     ],relation=relation,split_quadratic=(e,(976,988)))
 
 
+def check_affine_b_census():
+    """Exclude all affine nonconstant B via six exact univariate factors."""
+    from flint import fmpq_mpoly_ctx,fmpq
+    a,kappa = sp.symbols("a kappa")
+    K = sp.QQ.frac_field(a)
+    def pp(f):
+        return sp.Poly(f,X,domain=K)
+    D5,D6 = [pp(sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr())
+             for n in (5,6)]
+    p = pp((X-1)*(X-a))
+    M = pp(X)*p
+    basis = [pp(primitive((M*pp(X**i)).as_expr())) for i in range(2)]
+    rows = sp.Matrix([[f.eval(t) for f in basis] for t in (a,1)])
+    b0,b1 = map(sp.cancel,rows.inv()*sp.Matrix([D6.eval(a),D6.eval(1)]))
+    H = pp(X*(b0+b1*X))
+    F = pp(primitive((p*H).as_expr()))
+    U = (F-D6).exquo(p)
+    Pa = (D5-D6.mul_ground(D5.eval(a)/D6.eval(a))).exquo(pp(X-a))
+    inv = sp.invert(U,H)
+    R0,R1 = (D6*inv).rem(H)-H.mul_ground(1/b1),(-Pa*inv).rem(H)
+    rd = sp.lcm_list([sp.denom(c) for f in (R0,R1) for c in f.all_coeffs()])
+    vd = sp.lcm_list([sp.denom(c) for f in (D6,Pa) for c in f.all_coeffs()])
+    ctx = fmpq_mpoly_ctx.get(["X","a","kappa"])
+    x,_,_ = ctx.gens()
+    def cv(f):
+        return ctx.from_dict({i:fmpq(int(v.p),int(v.q))
+                              for i,v in sp.Poly(sp.cancel(f),X,a,kappa).terms()})
+    def coeff(f,i):
+        return ctx.from_dict({(0,j,l):c for (h,j,l),c in f.to_dict().items() if h==i})
+    guard = cv(a*(a-1)*D6.eval(a)*sp.numer(b1)*sp.numer(sp.cancel(U.resultant(H))))
+    def sat(f):
+        assert not f.is_zero()
+        while not (d:=f.gcd(guard)).is_constant():
+            f = f/d
+        return f
+    assert sat(cv(rd*vd)).is_constant()
+    R = sat(cv((R0.as_expr()+kappa*R1.as_expr())*rd))
+    V = cv((D6.as_expr()-kappa*Pa.as_expr())*vd)
+    lc = coeff(R,2)
+    assert sat(lc).is_constant()
+    for i in range(6,1,-1):
+        V = sat(lc*V-coeff(V,i)*x**(i-2)*R)
+    p0,p1 = [sat(coeff(V,i)) for i in (0,1)]
+    result = sat(p0.resultant(p1,"kappa"))
+    factors = {(f.degrees()[1],m):f for f,m in result.factor()[1]}
+    expected = {
+        (35,1):(1009,197,(5,5),346,(61,501)),
+        (140,1):(1009,873,(5,5),458,(468,704)),
+        (145,1):(1019,828,(5,5),852,(1013,0)),
+        (210,1):(1009,735,(5,5),152,(695,274,486)),
+        (30,4):(1009,592,(4,4),None,729),
+        (35,6):(1021,56,(3,3),None,953),
+    }
+    assert set(factors)==set(expected) and sum(d*m for d,m in factors)==860
+
+    for key,(prime,A,degs,kap,witness) in expected.items():
+        factor = factors[key]
+        # Degrees in the characteristic-zero number field, not merely
+        # degrees after specialization. Leading drops are retained.
+        def kdegree(f):
+            good = []
+            for i in range(f.degrees()[2]+1):
+                c = ctx.from_dict({(0,j,0):v for (_,j,l),v in f.to_dict().items() if l==i})
+                if not divmod(c,factor)[1].is_zero():
+                    good.append(i)
+            return max(good,default=-1)
+        assert (kdegree(p0),kdegree(p1)) == degs
+        def red(c):
+            return int(c.numerator)*pow(int(c.denominator),-1,prime)%prime
+        def at(f):
+            return sum(red(v)*pow(A,j,prime) for (_,j,_),v in f.to_dict().items())%prime
+        assert at(factor)==0 and at(guard)!=0
+        def spec(f):
+            return sp.Poly(sum(red(c.subs(a,A))*X**i[0] for i,c in f.terms()),
+                           X,modulus=prime)
+        H0,U0,D60,Pa0,r0,r1 = map(spec,(H,U,D6,Pa,R0,R1))
+        assert H0.degree()==2 and sp.gcd(U0,H0).degree()==0
+        KK = sp.GF(prime).poly_ring(kappa)
+        T = sp.Poly(D60.as_expr()-kappa*Pa0.as_expr(),X,domain=KK)
+        R = sp.Poly(r0.as_expr()+kappa*r1.as_expr(),X,domain=KK)
+        prem = T.prem(R)
+        f,g = [sp.Poly(prem.nth(i),kappa,modulus=prime) for i in (0,1)]
+        assert (f.degree(),g.degree())==degs
+        if kap is None:
+            assert int(f.resultant(g))%prime==witness
+            continue
+        common = sp.gcd(f,g)
+        assert common.degree()==1 and common.eval(kap)==0
+        # Degree-one gcd of two quintics implies the Sylvester matrix
+        # has rank nine. Verify the positive-power columns explicitly.
+        rows = [[int((q*sp.Poly(kappa**j,kappa,modulus=prime)).nth(i))%prime
+                 for i in range(10)] for q in (f,g) for j in range(5)]
+        assert any(int(sp.Matrix([r[1:] for r in selected]).det())%prime
+                   for selected in combinations(rows,9))
+        T0,R0m = [sp.Poly(f.as_expr().subs(kappa,kap),X,modulus=prime) for f in (T,R)]
+        Q0 = T0.exquo(R0m)
+        _,rr = (U0-Q0).div(H0)
+        if key!=(210,1):
+            assert tuple(int(rr.nth(i))%prime for i in (1,0))==witness
+            continue
+        assert rr.is_zero
+        b,c = 506,750
+        assert R0m == -sp.Poly((X-b)*(X-c),X,modulus=prime)
+        Qref = sp.Poly((-Q0.as_expr()).subs(X,1-X),X,modulus=prime)
+        for p2e,value in zip(((X-1)*(X-1+b),(X-1)*(X-1+c),
+                              (X-1+b)*(X-1+c)),witness):
+            p2 = sp.Poly(p2e,X,modulus=prime)
+            M2 = sp.Poly(X,X,modulus=prime)*p2
+            S2 = p2*Qref-D60.mul_ground(int((p2*Qref).eval(0))
+                                       *pow(int(D60.eval(0))%prime,-1,prime)%prime)
+            w2,b2 = pencil_polys(M2,S2)
+            f2,g2 = maximal_minors(M2,b2,w2)[:2]
+            assert f2.degree()==g2.degree()==3 and int(f2.resultant(g2))%prime==value
+    print("Affine B: all six irreducible resultant factors excluded.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -475,3 +591,4 @@ if __name__ == "__main__":
     check_symmetric_split()
     if "--asymmetric-center" in argv:
         check_asymmetric_center()
+        check_affine_b_census()

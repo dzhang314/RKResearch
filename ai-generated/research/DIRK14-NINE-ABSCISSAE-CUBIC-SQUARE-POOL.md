@@ -3837,3 +3837,108 @@ higher-degree curve and finite lower-degree candidates.
 All three modular nonvanishing results and the degree-six
 factorization are reproduced by the shared fixed-label checker;
 no unrestricted stage bound is claimed.
+
+### Excluding all affine forward models
+
+The finite affine-\(B\) branch (\(z=0\), \(\deg H=2\))
+can now be closed without isolating large algebraic roots.
+Use its uniquely determined quadratic
+\[
+ R=\operatorname{rem}\bigl(U^{-1}(D_6-\kappa P_a),H\bigr)
+                -H/\operatorname{lc}(H).
+\]
+The two coefficients of the sextic remainder modulo \(R\)
+must vanish. Clear denominators and form their resultant
+in \(\kappa\). All denominator and content factors removed
+by the checker are supported on the explicitly forbidden
+zeros of
+\[
+ a(a-1)D_6(a)\operatorname{lc}(H)
+                    \operatorname{Res}_X(U,H).
+\]
+Indeed the last two factors are nonzero in this branch
+by \(\deg H=2\) and \(\gcd(U,H)=1\).
+The exact checker verifies that the common denominators
+and the cleared leading coefficient of \(R\) introduce
+no other guards.
+
+After removing these factors, the degree-860 resultant
+has six irreducible factors over \(\mathbb Q\), identified
+uniquely by degree and multiplicity:
+\[
+                    (35,1),(140,1),(145,1),(210,1),
+                             (30,4),(35,6).
+\]
+For each factor \(P\), work in \(\mathbb Q[a]/(P)\).
+The exact degrees of the two remainder coefficients
+as polynomials in \(\kappa\) are \((5,5)\) for the
+first four factors, \((4,4)\) for the degree-30 factor,
+and \((3,3)\) for the last degree-35 factor. In
+particular the latter two degree drops are identities
+in the number field, not artifacts of specialization.
+
+The following are exact finite-field nonvanishing
+witnesses in those number fields:
+\[
+\begin{array}{c|r|r|l}
+(\deg P,\text{mult.})&\text{prime}&a&\text{obstruction}\\ \hline
+(35,1)&1009&197&61X+501\\
+(140,1)&1009&873&468X+704\\
+(145,1)&1019&828&1013X\\
+(210,1)&1009&735&695,274,486\\
+(30,4)&1009&592&729\\
+(35,6)&1021&56&953
+\end{array}
+\]
+At every witness the relevant factor vanishes and
+all denominators are nonzero.
+
+For the first four factors, the two quintic remainder
+coefficients have a common linear factor at the indicated
+specialization. The checker verifies a nonzero nine-row
+minor of their ten Sylvester rows on the positive-power
+columns. As in the earlier number-field argument, any
+common root in characteristic zero is therefore uniquely
+determined in \(\mathbb Q[a]/(P)\), by solving for its
+nine positive powers. Its specialization is respectively
+346, 458, 852 and 152.
+
+Substitute this uniquely determined \(\kappa\) into the
+sextic and recover \(Q_0=(D_6-\kappa P_a)/R\) by
+division. The required affine multiplier must satisfy
+\(U-Q_0=\ell H\). At the first three witnesses, the
+remainders of \(U-Q_0\) modulo \(H\) are exactly
+the first three displayed nonzero polynomials.
+This rules out each entire number-field factor,
+not just the displayed specialization.
+
+For the degree-210 factor the last two nonsplit proper
+labels, the roots of \(R\), specialize to 506 and 750,
+distinct nonendpoint numbers. The three possible
+opposite complete hulls in their reflected coordinate
+are the hulls of \(1,1-b\), of \(1,1-c\), or of
+\(1-b,1-c\), where \(b,c\) are the two roots of \(R\).
+The first two opposite pencil minors are cubic with
+resultants respectively 695, 274 and 486 at this
+specialization. The first two numbers give a nonzero
+norm over the monic quadratic of nonsplit labels, and
+the third gives the nonzero resultant for the
+endpoint-center placement. Thus no choice of the
+opposite primitive is possible in the number field
+or its quadratic extension.
+
+For the final two factors, the fixed-degree resultants
+of the lower-degree remainder coefficients themselves
+are respectively 729 and 953 at the displayed primes.
+Their degrees are preserved there, so both resultants
+are nonzero in the characteristic-zero number fields.
+Neither factor can yield \(\kappa\).
+
+This exhausts the affine nonconstant \(B\) branch.
+Together with the preceding exclusion of constant \(B\),
+every remaining four-split tableau has \(\deg B=2\)
+in the normalized wrong-endpoint orientation.
+The computations are reproduced by the same optional
+FLINT-enabled fixed-label checker and preserve all
+denominator and degree-drop cases; they do not change
+the unrestricted stage bound.

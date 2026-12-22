@@ -4455,3 +4455,25 @@ fifth is impossible. The reflected statement holds for
 \(H,q\) and the last eight active clocks. This constraint
 does not depend on primitive identities or the placement
 of the literal endpoint clocks.
+
+For six splits this gives a further placement restriction on
+the remaining common-linear-factor case. Write
+\(p=gp_1,q=gq_1,G=-p_1f,H=-q_1f^\ast\) as above.
+If the root of \(g\) is the complete right clock \(b\),
+a simple root of \(q\) there would give \(q_1(b)\ne0\)
+and hence \(f^\ast(b)=0\) from \(H(b)=0\). The sum
+identity then gives \(f(b)=0\), forcing \(p(b)=G(b)=0\).
+This is forbidden by the forward determinant constraint,
+since \(b\) does not occur in the first eight rows.
+Thus \(q\) must be proportional to \((X-b)^2\),
+and \(p\) to \((X-a)(X-b)\).
+Reflection gives the double-root condition on \(p\)
+when the shared clock is the complete left clock \(a\).
+
+Finally, in the coprime linear case \(p\) has its only
+root at \(a\) and \(q\) at \(b\). Neither endpoint
+can be split, since a split zero requires \(p(0)=0\)
+and a split one requires \(q(1)=0\). Both endpoints
+therefore belong to \(\{a,b,\xi\}\). These are further
+necessary placements, not exclusions of the remaining
+configurations.

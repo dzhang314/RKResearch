@@ -1204,7 +1204,7 @@ def check_end_center_binomials():
 
 
 def check_proper_center_zero_axis():
-    """Exclude zero terminal-axis coefficient for every proper-center chart."""
+    """Exclude zero terminal-axis coefficient for all surviving six splits."""
     t=sp.Symbol("t")
     D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
            for n in (5,6)]
@@ -1245,23 +1245,6 @@ def check_proper_center_zero_axis():
         gcd=sp.gcd(root,maximal_minor_gcd(M,t))
         assert gcd==sp.Poly(1,t,domain=sp.QQ)
 
-        # Eight splits: proportional p,q=X(X-1).
-        h,rem=sp.div(G,X*(X-1),X)
-        assert all(sp.Poly(v,t,domain=sp.QQ).rem(root).is_zero
-                   for v in sp.Poly(rem,X).all_coeffs())
-        M=matrix([(X-t)*X**j*h for j in range(4)]+[(X-t)*F])
-        gcd=sp.gcd(root,maximal_minor_gcd(M,t))
-        if n>j0+1:
-            assert gcd==sp.Poly(1,t,domain=sp.QQ)
-            continue
-        tau=sp.Rational(n+1,j0)
-        assert gcd==root==sp.Poly(t-tau,t,domain=sp.QQ)
-        h0=h.subs(t,tau);F0=F.subs(t,tau)
-        assert M.subs(t,tau)[:,:4].rank()==4
-        S,rem=sp.div(F0,h0,X)
-        assert rem==0 and sp.degree(S,X)<=3
-        # Unique S cancels F completely, leaving (X-t)D6 as
-        # the proper hull, impossible at the actual clocks.
     # Six shared-factor splits with both endpoints complete.
     r=sp.Symbol("r")
 
@@ -1392,8 +1375,99 @@ def check_proper_center_zero_axis():
             M=matrix([(X-t)*(X-b)*X**j*h for j in range(3)]
                      +[(X-t)*(X-b)*sp.div(F,X,X)[0]])
             no_complete_clock(M,root)
-    print("Proper-center zero-axis: all six- and eight-split "
+    print("Proper-center zero-axis: all six-split "
           "configurations require the terminal axis.")
+
+
+def exact_unit_certificate(polys,degree,prime=1009):
+    """Construct and verify a rational monomial-multiple identity 1.
+
+    Modular elimination only chooses independent rows and a square
+    subsystem. Every coefficient of the resulting rational identity
+    is checked, including coefficients outside that subsystem.
+    """
+    from flint import nmod_mat,fmpq_mat
+    n=len(polys[0].gens)
+
+    def homogeneous(n,d):
+        if n==1:
+            return [(d,)]
+        return [(j,*m) for j in range(d+1)
+                for m in homogeneous(n-1,d-j)]
+
+    def monomials(d):
+        return [m for j in range(d+1) for m in homogeneous(n,j)]
+
+    ms=monomials(degree)
+    index={m:i for i,m in enumerate(ms)}
+    rows=[]
+    for p in polys:
+        if p.is_zero:
+            continue
+        assert all(v.is_Integer for v in p.coeffs())
+        for m in monomials(degree-p.total_degree()):
+            rows.append({index[tuple(a+b for a,b in zip(m,j))]:int(c)
+                         for j,c in p.terms()})
+    nr=len(rows)
+    A=[[0]*(nr+1) for _ in ms]
+    for j,row in enumerate(rows):
+        for i,v in row.items():
+            A[i][j]=v%prime
+    A[0][-1]=1
+    E,rank=nmod_mat(A,prime).rref()
+    piv=[next(j for j in range(nr+1) if E[i,j])
+         for i in range(rank)]
+    assert piv[-1]!=nr
+    B=nmod_mat([[rows[j].get(i,0)%prime for i in range(len(ms))]
+                for j in piv],prime)
+    rr,rk=B.rref()
+    assert rk==len(piv)
+    cols=[next(k for k in range(len(ms)) if rr[i,k]) for i in range(rk)]
+    A=fmpq_mat([[rows[j].get(k,0) for j in piv] for k in cols])
+    sol=A.solve(fmpq_mat([[int(k==0)] for k in cols]))
+    exact=[sum(sol[i,0]*rows[j].get(k,0) for i,j in enumerate(piv))
+           for k in range(len(ms))]
+    assert exact[0]==1 and all(not v for v in exact[1:])
+    return rank,len(ms),nr
+
+
+def check_eight_split_joint_moments():
+    """Ten paid scalar equations exclude all nonzero proper-center cubics."""
+    t=sp.Symbol("t")
+    aa=sp.symbols("a0:3")
+    bb=sp.symbols("b0:3")
+    P=X*(X-1)
+
+    def J(v):
+        return sum(c*X**(i[0]+1)/(i[0]+1)
+                   for i,c in sp.Poly(sp.expand(v),X).terms())
+
+    def K(v):
+        F=J(v)
+        return F.subs(X,1)-F
+
+    def I(v):return J(v).subs(X,1)
+
+    degrees=((1,2,2,2),(2,3,3,4),(2,3,4,5),(2,4,5,6))
+    ranks=((2,4,6,8),(4,8,10,55),(6,10,60,250),(7,55,253,1040))
+    for j in range(4):
+        for k in range(4):
+            h=X**j+sum(aa[i]*X**i for i in range(j))
+            hs=X**k+sum(bb[i]*X**i for i in range(k))
+            G=P*h
+            H=P*hs
+            D=X-t
+            rows=[I(D*G*v) for v in
+                  (H,X*H,K(H),X**2*H,X*K(H),K(X*H))]
+            rows.extend([I(G*K(D*H)),I(G*K(X*D*H)),
+                         I(P*D*h*hs),I(X*P*D*h*hs)])
+            z=[*aa[:j],*bb[:k],t]
+            eq=[sp.Poly(v,*z).clear_denoms()[1].primitive()[1] for v in rows]
+            rank,ncols,nrows=exact_unit_certificate(eq,degrees[j][k])
+            assert rank==ranks[j][k]
+            print(f"Eight splits joint moments ({j},{k}): "
+                  f"degree {degrees[j][k]}, selected rank {rank}, "
+                  f"{nrows} multiples x {ncols} coefficients.")
 
 
 if __name__ == "__main__":
@@ -1409,6 +1483,8 @@ if __name__ == "__main__":
     if "--asymmetric-center" in argv:
         check_asymmetric_center()
         check_affine_b_census()
+    if "--joint-moments" in argv:
+        check_eight_split_joint_moments()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

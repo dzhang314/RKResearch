@@ -33,7 +33,13 @@ def maximal_minors(M, B0, W0):
     dM = M.diff()
     B = [pu(B0.nth(i) + 2*dM.nth(i)*u) for i in range(4)]
     W = [pu(W0.nth(i) + M.nth(i)*u) for i in range(4)]
-    rows = [[B[i], B[i-1] if i else pu(0), W[i]] for i in range(4)]
+    return coefficient_minors(B,W)
+
+
+def coefficient_minors(B,W):
+    """Four maximal minors of [B, XB, W], in the scalar parameter ring."""
+    zero = B[0]*0
+    rows = [[B[i], B[i-1] if i else zero, W[i]] for i in range(4)]
 
     def det(a,b,c):
         return (a[0]*(b[1]*c[2]-b[2]*c[1])
@@ -135,6 +141,21 @@ def check_endpoint_normalization():
             remainder = V.prem(R)
             assert not remainder.is_zero
             assert all(sp.Poly(c,kappa).degree() <= 6 for c in remainder.all_coeffs())
+            W0 = (U*R0-D6).exquo(H)
+            W1 = (U*R1+Pa).exquo(H)
+            assert W0.degree() <= 3 and W1.degree() <= 3
+            rp = [sp.Poly(R0.nth(i)+kappa*R1.nth(i),kappa,domain=sp.QQ) for i in range(4)]
+            wp = [sp.Poly(W0.nth(i)+kappa*W1.nth(i),kappa,domain=sp.QQ) for i in range(4)]
+            minors = coefficient_minors(rp,wp)
+            assert 0 <= reduce(sp.gcd,minors).degree() <= 2
+            if sp.gcd(R0,R1).degree()==0:
+                cols = [R0, R0*sp.Poly(X,X), R1, R1*sp.Poly(X,X)]
+                matrix = sp.Matrix(4,4,lambda i,j:cols[j].nth(i))
+                assert matrix.det()!=0
+                q = matrix.inv()*sp.Matrix([W0.nth(i)+kappa*W1.nth(i) for i in range(4)])
+                equations = [sp.Poly(q[i+2]-kappa*q[i],kappa) for i in range(2)]
+                assert all(f.degree()<=2 for f in equations)
+                assert 0 <= reduce(sp.gcd,equations).degree() <= 2
             count += 1
     assert count == 18
     print("Endpoint normalization: exact rank determinant and 18 primitive pencil screens.")
@@ -192,7 +213,15 @@ def check_endpoint_curve():
         remainder = T.prem(R)
         f,g = [sp.Poly(remainder.nth(i),kappa,modulus=prime) for i in (0,1)]
         assert f.degree()==g.degree()==degree and int(f.resultant(g))%prime==value
-    print("Endpoint curve: resultants 778, 87, 648 mod 1009; constant B excluded.")
+        if z:
+            W0 = (U*R0-D6).exquo(H)
+            W1 = (U*R1+Pa).exquo(H)
+            rp = [sp.Poly(R0.nth(i)+kappa*R1.nth(i),kappa,modulus=prime) for i in range(4)]
+            wp = [sp.Poly(W0.nth(i)+kappa*W1.nth(i),kappa,modulus=prime) for i in range(4)]
+            ds = coefficient_minors(rp,wp)
+            assert ds[0].degree()==ds[1].degree()==3
+            assert int(ds[0].resultant(ds[1]))%prime==369
+    print("Endpoint curve: cubic resultant 369, prior remainder checks 778, 87, 648 mod 1009.")
 
 
 def check_jacobi_hull():

@@ -3720,58 +3720,86 @@ This gives the linear congruence
 If \(z\ne0\), then \(H\) has degree three, so
 the quadratic \(R=R_0+\kappa R_1\) is uniquely
 determined by this congruence. Its coefficients are
-affine in \(\kappa\). Divisibility
-\(R\mid D_6-\kappa P_a\) is necessary. Pseudodivision
-of the degree-six polynomial by the quadratic gives
-two remainder coefficients of degree at most six in
-\(\kappa\): there are at most five division steps,
-each multiplying by an affine leading coefficient.
-Only \(\kappa\) with a degree-two \(R\) are permitted.
+affine in \(\kappa\). Define also the cubic
+\[
+              W=(UR-D_6+\kappa P_a)/H .
+\]
+It is polynomial by the congruence, with coefficients affine
+in \(\kappa\). Equivalently, the map
+\[
+ (R,W)\longmapsto UR-HW,qquad
+                R\in\mathcal P_2,\ W\in\mathcal P_3
+\]
+is an isomorphism onto \(\mathcal P_6\). Its kernel is zero
+because \(\gcd(U,H)=1\) and \(\deg R<\deg H\); both spaces
+have dimension seven. Thus both polynomials are reconstructed
+by the same seven-dimensional linear solve.
 
-At least one remainder coefficient is nonzero as a
-polynomial in \(\kappa\). Otherwise the quadratic
-would divide \(D_6-\kappa P_a\) over
-\(\mathbb R(\kappa)\). The latter degree-six polynomial
-is irreducible over that field: \(D_6,P_a\) are coprime
-by the coprimality of consecutive Jacobi polynomials and
-\(D_6(a)\ne0\); their linear combination is primitive
-and irreducible as a polynomial linear in \(\kappa\)
-over \(\mathbb R[X]\). Its leading coefficient in
-\(X\) is one, so irreducibility is preserved on
-passing to \(\mathbb R(\kappa)[X]\).
-If the leading quadratic coefficient of \(R\) is
-identically zero, there are no permitted candidates.
+The hull identity holds precisely when \(W/R\) is affine,
+with \(R\) of degree two. This is exactly the rank test
+already used for fixed-label primitives: form the four
+maximal minors of \([R,XR,W]\) in the coefficient space
+of cubics. They are polynomials of degree at most three
+in \(\kappa\). At least one is nonzero unless the leading
+quadratic coefficient of \(R\) is identically zero (in
+which case there are no permitted candidates). Otherwise
+vanishing of all four as polynomials implies \(W/R\)
+is affine over \(\mathbb R(\kappa)\), and the quadratic
+\(R\) divides \(D_6-\kappa P_a\) over that field.
+The latter degree-six polynomial is irreducible:
+\(D_6,P_a\) are coprime by the coprimality of consecutive
+Jacobi polynomials and \(D_6(a)\ne0\). Their linear
+combination is primitive and irreducible as a polynomial
+linear in \(\kappa\) over \(\mathbb R[X]\); its leading
+coefficient in \(X\) is one, so irreducibility is preserved
+on passing to \(\mathbb R(\kappa)[X]\).
 
-Consequently at fixed \((a,z)\) with \(z\ne0\)
-there are at most six values of \(\kappa\).
-For each, polynomial division recovers
-\(U-\ell H=(D_6-\kappa P_a)/R\);
-its difference from \(U\), divided by \(H\),
-must be affine. This recovers \(\ell\), and then
-the monic \(Q\), the complete hull and remaining
-nonsplit labels, without choosing split labels.
-The additional opposite and central tests can be applied
-after this reconstruction.
+The bound of three can be sharpened to **two**.
+If \(R_0,R_1\) share a root \(r\), every candidate must
+satisfy \(D_6(r)-\kappa P_a(r)=0\), which permits at
+most one \(\kappa\) since \(D_6,P_a\) are coprime.
+Otherwise the four polynomials
+\[
+                R_0,\ XR_0,\ R_1,\ XR_1
+\]
+are a basis of \(\mathcal P_3\): a relation would
+be an affine-polynomial syzygy between coprime \(R_0,R_1\),
+one of which has degree two. Decompose \(W_0+\kappa W_1\)
+in this basis, with its four affine coefficients
+\(s_0,s_1,s_2,s_3\) in \(\kappa\).
+The affine quotient condition is then exactly
+\[
+                    s_2=\kappa s_0,\qquad
+                    s_3=\kappa s_1 .
+\]
+These are two quadratic equations in \(\kappa\).
+At least one is nonzero by the same irreducibility
+argument. Thus at fixed \((a,z)\) with \(z\ne0\)
+at most two values of \(\kappa\) can survive, improving
+the earlier six-candidate pseudodivision test.
+Any candidate at which \(R\) drops below degree two
+is discarded. Each candidate gives \(\ell=W/R\), the
+monic \(Q\) from \(U-\ell H\), and all the remaining
+labels without any a priori split-label selection.
+The additional opposite and central tests can then be applied.
 
 ### The forward primitive parameters lie on a proper algebraic curve
 
-The two pseudoremainder coefficients just described have degree
-at most six in \(\kappa\) and coefficients rational in \(a,z\).
-The fixed-degree Sylvester resultant is not identically zero.
-At \(a=1/3,z=1\) modulo 1009 (so \(a=673\)),
-the checker verifies the endpoint normalization, invertibility
-of \(U\) modulo \(H\), and two degree-six remainder polynomials
-with resultant 778. This is a nonvanishing certificate for the
-resultant over \(\mathbb Q(a,z)\), since all the denominators
-of the construction are defined at this specialization.
-Thus any viable \((a,z)\) with \(z\ne0\) must lie on
-the zero set of a nonzero polynomial in these two parameters,
-obtained by clearing denominators in the resultant.
-In particular, outside a finite set of possible \(a\),
-there are only finitely many forward primitive candidates
-and associated hulls at each \(a\). This is a direct
-primitive-parameter restriction rather than the much larger
-symmetric product of label-specific resultants.
+The four maximal minors have rational-function coefficients
+in \(a,z\). The fixed-degree Sylvester resultant of the
+first two cubics is not identically zero: at \(a=1/3,z=1\)
+modulo 1009 (so \(a=673\)), the checker verifies
+the endpoint normalization, coprimality of \(U,H\),
+and two cubic minors with resultant 369. All denominators
+are defined at this specialization. Thus any viable \((a,z)\)
+with \(z\ne0\) lies on the zero set of a nonzero polynomial
+in these two parameters, obtained by clearing denominators
+in the resultant. Outside a finite exceptional set of \(a\),
+there are only finitely many possible forward primitives
+and hulls at each \(a\). The earlier degree-six
+pseudoremainder check (resultant 778 at the same data)
+is retained in the exact checker for comparison, but the
+cubic rank test gives the simpler elimination.
 
 ### Lower-degree forward primitives: finite hulls or impossibility
 

@@ -818,15 +818,192 @@ def check_quadratic_b_curve():
 
 
 
+def check_two_split_single_complete():
+    """Exclude one correctly placed complete endpoint in the two-split chart."""
+    s=sp.symbols("s")
+    K=sp.QQ.frac_field(s)
+    def pp(v):return sp.Poly(v,X,domain=K)
+    D5,D6=[pp(sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr())
+           for n in (5,6)]
+    p=pp(X**3-sp.Rational(3,2)*(1+s)*X**2+3*s*X)
+    M=p.exquo(pp(X))*pp(X-s)
+    cols=[f.rem(M) for f in (D6,D5,pp(X)*D6)]
+    mat=sp.Matrix([[c.nth(i) for c in cols] for i in range(3)])
+    det=sp.factor(mat.det())
+    num=sp.Poly(sp.fraction(det)[0],s)
+    factors=num.factor_list()[1]
+    assert len(factors)==1 and factors[0][0].degree()==10 and factors[0][1]==1
+    P=factors[0][0]
+    prime,S=1279,512
+    def red(v):
+        v=sp.Rational(v)
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
+    assert red(P.eval(S))==0 and any(red(c)!=0 for c in P.all_coeffs())
+    assert red(mat[:2,:2].det().subs(s,S))!=0
+    def spec(f):
+        return sp.Poly(sum(red(c.subs(s,S))*X**i[0] for i,c in f.terms()),
+                       X,modulus=prime)
+    d5,d6,mm=map(spec,(D5,D6,M))
+    x=sp.Poly(X,X,modulus=prime)
+    T=(x-1264)*d6-938*d5
+    V=T.exquo(mm)
+    roots=(1255,1219,372,337)
+    assert V==sp.Poly(sp.prod(X-r for r in roots),X,modulus=prime)
+    for xi,value in zip(roots,(143,805,202,873)):
+        q=V.exquo(x-xi)
+        H=q*(x-1)*(x-S)
+        # Integrate over the finite field explicitly, with degrees <= 6.
+        I=sp.Poly(sum(int(c)*pow(i[0]+1,-1,prime)*X**(i[0]+1)
+                      for i,c in H.terms()),X,modulus=prime)
+        K=I.mul_ground(-1)+I.eval(1)
+        kr,dr=K.rem(q),d6.rem(q)
+        assert int(kr.nth(0)*dr.nth(1)-kr.nth(1)*dr.nth(0))%prime==value
+    print("Two splits, one complete endpoint: degree-ten hull factor excluded.")
+
+
+def quotient_coordinates(equations, variables, generator):
+    """Exact multiplication matrix and coordinates in a cyclic generator."""
+    from flint import fmpq,fmpq_mat,fmpq_poly
+    gb=sp.groebner(equations,*variables,domain=sp.QQ,order="grevlex")
+    assert gb.is_zero_dimensional
+    leading=[g.LM(order=gb.order).exponents for g in gb.polys]
+    basis=[(0,)*len(variables)]
+    seen=set(basis)
+    for mon in basis:
+        for i in range(len(variables)):
+            m=tuple(v+int(j==i) for j,v in enumerate(mon))
+            if m not in seen and not any(all(x>=y for x,y in zip(m,lm))
+                                         for lm in leading):
+                basis.append(m)
+                seen.add(m)
+    n=len(basis)
+    def vec(expr):
+        _,r=gb.reduce(expr)
+        coefficients=sp.Poly(r,*variables).as_dict()
+        return [fmpq(int(coefficients[m].p),int(coefficients[m].q))
+                if m in coefficients else fmpq(0) for m in basis]
+    def monomial(m):
+        return sp.prod(x**e for x,e in zip(variables,m))
+    def matrix(columns):
+        return fmpq_mat(list(map(list,zip(*columns))))
+    multiplication=matrix([vec(generator*monomial(m)) for m in basis])
+    characteristic=multiplication.charpoly()
+    v=fmpq_mat([[int(i==0)] for i in range(n)])
+    columns=[]
+    for _ in range(n):
+        columns.append([v[j,0] for j in range(n)])
+        v=multiplication*v
+    # Solving in the cyclic power basis is exact; invertibility is checked
+    # by the solve itself, not inferred from a modular shape lemma.
+    cyclic=matrix(columns)
+    coordinates=cyclic.solve(matrix([vec(x) for x in variables
+                                      if x!=generator]))
+    return characteristic,[fmpq_poly([coordinates[i,j] for i in range(n)])
+                           for j in range(coordinates.ncols())]
+
+
+def check_two_split_both_endpoints():
+    """Both endpoints split: quartic opposite hulls in two number fields."""
+    from flint import fmpq,fmpq_poly,fmpz_mod_poly_ctx,fq_default_ctx,fq_default_poly_ctx
+    a,b,c=sp.symbols("a b c")
+    K=sp.QQ.frac_field(a,b,c)
+    def pp(v):return sp.Poly(v,X,domain=K)
+    p=pp(X**3+a*X**2+b*X+c)
+    D5,D6=[pp(sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr())
+           for n in (5,6)]
+    G=p*pp(X*(X-1))
+    F=pp(primitive(G.as_expr()))
+    fr,dr=F.rem(p),D6.rem(p)
+    minors=[fr.nth(i)*dr.nth(j)-fr.nth(j)*dr.nth(i)
+            for i,j in ((0,1),(0,2),(1,2))]
+    cols=[f.rem(p) for f in (D6,D5,pp(X)*D6)]
+    det=sp.Matrix([[f.nth(i) for f in cols] for i in range(3)]).det()
+    equations=[sp.fraction(sp.cancel(t))[0] for t in minors+[det]]
+    characteristic,(af,bf)=quotient_coordinates(equations,(a,b,c),c)
+    assert characteristic.degree()==75
+    factors={f.degree():(f,m) for f,m in characteristic.factor()[1]}
+    assert {i:m for i,(f,m) in factors.items()}=={3:1,8:2,12:2,32:1}
+    def fq_rat(v):
+        v=sp.Rational(v)
+        return fmpq(int(v.p),int(v.q))
+    # The two repeated characteristic factors force all three p-roots to
+    # be Jacobi roots, which is forbidden by the nine-clock census.
+    for degree in (8,12):
+        f,_=factors[degree]
+        q=[fmpq_poly([0,1]),bf%f,af%f,fmpq_poly([1])]
+        v=[fmpq_poly([fq_rat(D6.nth(i))]) for i in range(7)]
+        for i in range(6,2,-1):
+            for j in range(3):
+                v[i-3+j]=(v[i-3+j]-v[i]*q[j])%f
+        assert all(not t for t in v[:3])
+
+    # A residue-field norm certificate eliminates each remaining
+    # characteristic-zero irreducible factor, including nonreal embeddings.
+    prime=1009
+    def red(v):
+        return int(v.numerator)*pow(int(v.denominator),-1,prime)%prime
+    for degree,extension in ((3,1),(32,31)):
+        f,_=factors[degree]
+        ac,bc=af%f,bf%f
+        mod=fmpz_mod_poly_ctx(prime)([red(v) for v in f.coeffs()])
+        facs=[fac for fac,m in mod.factor()[1] if fac.degree()==extension and m==1]
+        assert facs
+        if degree==3:
+            fac=next(fac for fac in facs if int(fac[0])==872)
+        else:
+            assert len(facs)==1
+            fac=facs[0]
+        field=fq_default_ctx(modulus=fac,var="y")
+        pol=fq_default_poly_ctx(field)
+        def elem(v):return field([red(t) for t in v.coeffs()])
+        x=pol([0,1])
+        p0=x**3+elem(ac)*x*x+elem(bc)*x+field.gen()
+        d5,d6=[pol([red(fq_rat(t.nth(i))) for i in range(t.degree()+1)])
+               for t in (D5,D6)]
+        r0,r1,r2=[t%p0 for t in (d6,d5,x*d6)]
+        det=r0[0]*r1[1]-r0[1]*r1[0]
+        assert det
+        tau=(r2[0]*r1[1]-r2[1]*r1[0])/det
+        kap=(r0[0]*r2[1]-r0[1]*r2[0])/det
+        T=(x-tau)*d6-kap*d5
+        assert not T%p0
+        V=T//p0
+        assert V.degree()==4
+        # q=V/(X-xi) over the quartic algebra, represented by its
+        # synthetic-division coefficients, with xi denoted by y here.
+        y=x
+        q=[(V[1]+y*V[2]+y*y*V[3]+y**3)%V,
+           (V[2]+y*V[3]+y*y)%V,(V[3]+y)%V,pol([1])]
+        H=[pol([]) for _ in range(6)]
+        for i,u in enumerate(q):
+            H[i+2]=(H[i+2]+u)%V
+            H[i+1]=(H[i+1]-u)%V
+        K=[pol([])]+[(-v*field(pow(i+1,-1,prime)))%V for i,v in enumerate(H)]
+        K[0]=(-sum(K[1:],pol([])))%V
+        def remq(v):
+            v=v[:]
+            for i in range(len(v)-1,2,-1):
+                for j in range(3):
+                    v[i-3+j]=(v[i-3+j]-v[i]*q[j])%V
+            return v[:3]
+        kr=remq(K)
+        dr=remq([pol([d6[i]]) for i in range(7)])
+        minor=(kr[0]*dr[1]-kr[1]*dr[0])%V
+        assert minor.gcd(V).degree()==0
+    print("Two splits, both endpoints split: all four characteristic factors excluded.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
     check_endpoint_normalization()
     check_endpoint_curve()
     check_jacobi_hull()
+    check_two_split_single_complete()
     check_symmetric_split()
     if "--asymmetric-center" in argv:
         check_asymmetric_center()
         check_affine_b_census()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
+        check_two_split_both_endpoints()

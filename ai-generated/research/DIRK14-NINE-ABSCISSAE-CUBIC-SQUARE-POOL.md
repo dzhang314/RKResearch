@@ -4136,3 +4136,169 @@ No general width-twenty DIRK14 exclusion follows: other split
 counts, other Schur ranks and other clock configurations are
 separate. This is a written exact-arithmetic result, reproduced
 by the shared checker, not a new Lean certificate.
+
+### Two splits with both endpoints complete are impossible
+
+In the common-center chart, suppose exactly two labels are split.
+As above, the three complete pairs on each side force the fifths
+to be pure scalar models: \(u=G(C)\mathbf 1\) and
+\(w=H(C)\mathbf 1\), with \(G,H\) nonzero quintics.
+Suppose zero is a complete left label and one a complete right label.
+Let \(p,q\) be the monic cubic hulls of the three complete left
+and right labels, respectively.
+
+The forward sixth \(Au\) vanishes on both active rows at each complete
+left label. Its reduced active scalar part is \(F-\alpha\Pi\),
+where \(F=JG\). At zero, this gives \(\alpha=0\), since
+\(F(0)=0\) and \(\Pi(0)\ne0\).
+Consequently \(F\) vanishes at all three complete left labels.
+Its derivative \(G\) vanishes there too, so \(p^2\mid F\).
+As \(F\) is a nonzero sextic, \(F=kp^2\) for a nonzero constant \(k\).
+Reflection similarly gives \(K=J^\ast H=lq^2\), with \(l\ne0\).
+
+But the disjoint supports of \(Au,Nw\) give the already
+established grade-twelve scalar pairing
+\[
+              0=\int_0^1 F K=kl\int_0^1 p^2q^2 .
+\]
+The integral of the squared nonzero polynomial \(pq\) is strictly
+positive, a contradiction.
+
+Thus in the two-split case at least one endpoint must itself be
+split. This argument uses no algebraic elimination, and works
+over any ordered field by positivity of the rational moment Gram.
+It excludes only the stated endpoint placement, not the remaining
+two-split layouts or the unrestricted DIRK14 bound.
+
+### A single complete endpoint is also impossible with two splits
+
+By reflection, suppose zero is a complete left label and one is
+split. Let \(s\) be the other split label, distinct from 0 and 1.
+As before \(F=kp^2\), where \(p\) is the monic cubic of the complete
+left labels and \(k\ne0\). Its derivative vanishes at both split
+labels, hence \(p'=3(X-1)(X-s)\). Since \(p(0)=0\),
+\[
+           p=X^3-\tfrac32(1+s)X^2+3sX.
+\]
+The three proper labels on this side therefore have monic hull
+\(M=(X-s)p/X\), which must divide the Jacobi septic
+\(T=(X-\tau)D_6-\kappa D_5\).
+
+Reduce \(D_6,D_5,XD_6\) modulo \(M\). The three columns of their
+coefficient matrix (in the quadratic coefficient space) must be
+dependent, since the third is \(\tau\) times the first plus
+\(\kappa\) times the second. Its exact determinant has, up to a
+nonzero rational scalar, one irreducible degree-ten factor
+\(P(s)\). The shared checker computes this determinant directly.
+In the number field \(\mathbb Q[s]/(P)\) the first two rows of
+the first two columns have nonzero determinant, as seen at
+\(s=512\) modulo 1279. Thus \(\tau,\kappa\) are uniquely
+determined in that field and specialize respectively to 1264,938.
+
+The remaining four proper labels have monic quartic hull
+\(V=T/M\). One label \(\xi\) is central and the other three
+give the complete right hull \(q=V/(X-\xi)\). The pure opposite
+fifth is, up to a nonzero scalar, \(H=q(X)(X-1)(X-s)\).
+At each complete right label both active reads of \(Nw\)
+vanish, so \(K-\beta\Pi\) vanishes there, where \(K=J^\ast H\).
+Equivalently the two quadratic remainders \(K\bmod q\) and
+\(D_6\bmod q\) must be proportional.
+
+At the same modular point the quartic \(V\) has four distinct
+roots \(1255,1219,372,337\). For these four choices of \(\xi\),
+the constant-and-linear coefficient minor of those two
+remainders is respectively \(143,805,202,873\).
+All four are nonzero. Their product is the specialization of the
+norm over the monic quartic \(V\), so the norm is nonzero in the
+number field. No choice of central label can satisfy the necessary
+opposite primitive equation in characteristic zero.
+
+Thus if exactly two labels are split, both endpoints must be split.
+The result is a written exact proof in the common-center chart;
+it does not exclude the both-split endpoint layout.
+
+### Both split endpoints are impossible in the two-split case
+
+It remains to treat the placement in which the two split labels
+are exactly 0 and 1. The three complete left labels now have
+monic cubic hull \(p=X^3+aX^2+bX+c\); the complete right hull is
+another monic cubic \(q\). All their labels and the central label
+\(\xi\) are proper, so the Jacobi septic is
+\(T=(X-\xi)pq\).
+
+The pure forward fifth is, after a nonzero scaling,
+\(G=X(X-1)p\), and \(F=JG\). At the three complete left
+labels the two active reads of \(Au\) vanish, so
+\(F-\alpha\Pi\) vanishes there. Thus the quadratic
+remainders \(F\bmod p,D_6\bmod p\) are proportional.
+Further, \(p\mid T=(X-\tau)D_6-\kappa D_5\), so the
+three quadratic remainders of \(D_6,D_5,XD_6\) modulo \(p\)
+are linearly dependent. These give four polynomial equations
+in \(a,b,c\): the three \(2\times2\) minors of the first
+pair of coefficient columns and the determinant of the
+second triple. Each polynomial has total degree at most five.
+
+The finite-dimensional quotient by these four equations permits
+a small exact number-field reduction without eliminating every
+root of \(T\) separately. The shared checker computes its
+characteristic-zero Gröbner basis in graded reverse lexicographic
+order. There are 75 standard monomials. In this basis the matrix
+of multiplication by \(c\) has characteristic polynomial with
+four irreducible factors, of degrees and multiplicities
+\[
+                     (3,1),\ (8,2),\ (12,2),\ (32,1).
+\]
+The powers \(1,c,\ldots,c^{74}\) are another basis: the
+checker solves the nonsingular change-of-basis system exactly
+over \(\mathbb Q\). In particular \(a,b\) are polynomials
+in \(c\) in this quotient. Thus every candidate occurs over
+one of these four number fields; multiplicities cause no
+additional candidate, since an evaluation in a field takes
+\(c\) to a root of its characteristic polynomial.
+
+For the degree-eight and degree-twelve factors, substitute the
+computed coordinate polynomials for \(a,b\) and reduce their
+coefficients modulo the corresponding irreducible factor.
+The exact remainder of \(D_6\) modulo the resulting monic \(p\)
+is zero. This is forbidden, since none of the proper labels
+may be a root of \(D_6\).
+
+For the degree-three and degree-thirty-two factors work in the
+corresponding number field. The first two rows of the coefficient
+matrix of \(D_6\bmod p,D_5\bmod p\) have nonzero determinant
+at the residue fields described below. Thus the necessary
+equation \(p\mid (X-\tau)D_6-\kappa D_5\) uniquely determines
+\(\tau,\kappa\), and the remaining quartic
+\(V=T/p=(X-\xi)q\) is determined.
+
+For the opposite primitive, take the monic
+\(H=X(X-1)q\) and \(K=J^\ast H\); exactly as in the
+single-complete-endpoint case the two quadratic remainders
+\(K\bmod q,D_6\bmod q\) must be proportional.
+Use synthetic division to express \(q=V/(X-\xi)\) in the
+quartic algebra of the possible central label, namely the
+polynomial algebra in \(\xi\) modulo \(V(\xi)\).
+The constant-and-linear coefficient minor of the two remainders
+is an element of this quartic algebra.
+
+For both remaining characteristic-zero factors, reduce at
+prime 1009. The degree-three factor has the linear residue
+factor \(c+872\); the degree-thirty-two factor has a unique
+irreducible residue factor of degree 31. In each residue field
+the first two rows used to solve for \(\tau,\kappa\) are
+nonsingular, all denominators of the coordinate polynomials
+are defined, and \(V\) remains monic quartic.
+The exact checker computes the above minor in the quartic
+algebra and finds that its greatest common divisor with \(V\)
+is 1 in both residue fields. Thus its norm is nonzero, and
+the characteristic-zero norm in each number field is nonzero.
+No root of \(V\) at any embedding can yield a vanishing
+opposite minor. This excludes both irreducible factors.
+
+Together with the preceding endpoint placements, this rules out
+the entire two-split common-center configuration in the stated
+nine-clock cubic-square-leak, eight-zero-diagonal, rank-zero
+Schur chart. The previous four-split exclusion therefore leaves
+only six or eight splits in the common-center chart.
+This is an exact computational exclusion of these cases, not
+a Lean verification or an unrestricted DIRK14 stage bound.

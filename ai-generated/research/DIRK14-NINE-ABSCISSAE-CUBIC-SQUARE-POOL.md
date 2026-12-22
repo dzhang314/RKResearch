@@ -4303,61 +4303,114 @@ only six or eight splits in the common-center chart.
 This is an exact computational exclusion of these cases, not
 a Lean verification or an unrestricted DIRK14 stage bound.
 
-### Eight splits require a shared fifth factor or two linear coefficients
+### A sixth at the next stage must separate the two central sites
 
-Suppose all eight noncentral labels are split. Both fifths have
-the nonzero scalar-plus-cubic form \(G+dp,H+dq\) above.
-In particular \(p(0)=0,\ q(1)=0\), since the endpoint split
-reads at the anchored sides vanish and their literal scalar
-models vanish there. Thus \(1\le\deg p,\deg q\le2\).
+In the common-center chart, let \(z\) be the actual forward sixth
+starting at \(r_4=11\), furnished by the matched pivot flag.
+Write its reduced active reads as \(R+dS\), with
+\(\deg R\le6,\deg S\le3\). The forward fifth \(u=G+dp\)
+starts at 10, and both vanish on the first eight active rows.
+In particular
+\[
+ z_{10}=0,\qquad u_{10}\ne0,\qquad z_{11}\ne0.
+\]
+The two central rows have the same clock \(\xi\).
 
-Suppose \(p,q\) are coprime and at least one is quadratic.
-The identity \(Gq+Hp+\Sigma pq=0\) implies \(p\mid G\)
-and \(q\mid H\). Write \(h=-G/p,\ h^\ast=-H/q\).
-Since \(h+h^\ast=\Sigma\), and one has degree at most
-three, both have degree at most three.
+If the polynomial \(GS-pR\) is identically zero, then at
+\(\xi\) the actual equation \(R(\xi)+d_{10}S(\xi)=0\)
+gives
+\[
+ (G(\xi)+d_{10}p(\xi))S(\xi)=0.
+\]
+Hence \(S(\xi)=R(\xi)=0\) and consequently \(z_{11}=0\),
+a contradiction. This is the two-site separation test.
+It does not use the value of the actual primitive \(Au\),
+the central tap, or an endpoint calibration.
 
-At each of the eight split labels \(t\), at least one of
-\(p(t),q(t)\) is nonzero by coprimality. That side's fifth
-identifies the corresponding actual cubic value with
-\(h(t)\) or \(h^\ast(t)\); the sum identity then identifies
-the complementary cubic value too. The pair-product identity
-therefore gives \(h(t)h^\ast(t)=\Pi(t)\) at all eight labels.
-Since the degree is at most six, \(hh^\ast=\Pi\) identically.
-In particular \(h\) has degree three and its three distinct
-roots are nonzero: \(\Pi\) is a nonzero multiple of the
-sixth Jacobi polynomial, whose roots lie strictly between
-0 and 1.
+### Eight splits force proportional fifth coefficients
 
-The genuine forward sixth \(Au\) has reduced active reads
-\(R+dS\), with \(R=F-\alpha\Pi,\ F=JG,\ \deg S\le3\).
-Its eight zero left reads imply \(R+hS=0\) identically,
-again because the polynomial degree is at most six.
-Consequently \(h\mid F\), since \(h\mid\Pi\).
-But \(F'=G=-ph\), so all three distinct roots of \(h\)
-are double roots of \(F\). The additional root \(0\)
-of the anchored primitive is distinct from them.
-This forces at least seven roots counting multiplicity,
-contrary to \(F\ne0,\ \deg F\le6\).
+Suppose all eight noncentral labels are split. The fifth
+coefficients \(p,q\) are nonzero. At least one of the two
+literal endpoint clocks belongs to the split labels (both do
+if \(\xi\ne0,1\)). If zero is split, the left zero read and
+\(G(0)=0\) force \(p(0)=0\); if one is split, the right
+zero read and \(H(1)=0\) force \(q(1)=0\).
 
-The same proof covers a degree-one common factor whose root
-is a split label. Write \(p=g p_1,q=g q_1\) with
-\(\gcd(p_1,q_1)=1\), and first divide out only the coprime
-parts, writing \(G=-p_1 f,H=-q_1 f^\ast\).
-Then \(f+f^\ast=\Sigma g\).
-At the common root both fifth scalar polynomials vanish,
-and at least one of \(p_1,q_1\) is nonzero. Therefore
-one of \(f,f^\ast\) vanishes there, and the sum identity
-forces the other to vanish too. It follows that
-\(h=f/g,h^\ast=f^\ast/g\) are polynomials, and both have
-degree at most three (at least one of \(p,q\) is quadratic).
-At the other seven split labels the pair-product and actual
-primitive identities hold. Seven roots still suffice in
-degree six, giving the same contradiction.
+We claim that \(p,q\) must be proportional.
 
-The eight-split chart is therefore reduced to the following
-possibilities: both coefficients are linear; their common
-factor has degree one with a root outside the split labels;
-or both are proportional quadratics with roots zero and one.
-This is a direct degree argument; it introduces no new
-arithmetic elimination.
+First suppose they are coprime. The polynomial identity
+\(Gq+Hp+\Sigma pq=0\) gives \(p\mid G,q\mid H\).
+Put \(h=-G/p,h^\ast=-H/q\), so \(h+h^\ast=\Sigma\).
+At least one coefficient is nonconstant by the endpoint
+observation, and therefore both \(h,h^\ast\) have degree
+at most four.
+
+At every split label at least one of \(p,q\) is nonzero.
+That side's zero fifth read identifies its corresponding
+cubic value with \(h\) or \(h^\ast\). The pair sum
+identifies the other; in particular the left cubic is \(h\)
+at all eight labels. Thus \(R+hS\) has eight distinct roots,
+yet degree at most seven. It vanishes identically, which
+gives \(GS-pR=0\) and contradicts the separation test.
+
+Now suppose \(p,q\) are not proportional but have a common
+factor. Their degrees are at most two, so their monic gcd
+\(g\) is linear and at least one is quadratic. Write
+\[
+ p=gp_1,\quad q=gq_1,\quad G=-p_1 f,\quad H=-q_1 f^\ast,
+ \qquad f+f^\ast=\Sigma g.
+\]
+The last three equations follow from the previous identity
+and coprimality of \(p_1,q_1\). At least one of the latter
+is linear, so both \(f,f^\ast\) have degree at most four.
+
+If the root of \(g\) is not a split label, the same
+identification by at least one nonzero coefficient shows
+that the left cubic equals \(f/g\) at all eight split
+labels. The polynomial \(gR+fS\), of degree at most seven,
+therefore vanishes identically. Multiplication by \(-p_1\)
+gives \(GS-pR=0\), even if the common root is central.
+
+If the root of \(g\) is a split label, both \(G,H\) vanish
+there because both fifth coefficients vanish there, and
+at least one of \(p_1,q_1\) is nonzero. Thus one of
+\(f,f^\ast\) vanishes there, and their sum forces the
+other to vanish too. Now \(h=f/g,h^\ast=f^\ast/g\)
+are polynomials of degree at most three. At the other
+seven split labels the same identification gives
+\(R+hS=0\). Its degree is at most six, so it is identically
+zero and again gives the separation contradiction.
+
+These cases exhaust nonproportional coefficients.
+In particular, when the central clock is proper, both
+endpoint clocks are split, so proportionality forces
+\(p,q\) to be nonzero multiples of \(X(X-1)\).
+When the central clock is 0 or 1, proportional linear
+coefficients or other proportional quadratic factors are
+not yet ruled out. This reduction uses the actual next
+sixth rather than the primitive divisibility argument.
+
+### Six splits with coprime coefficients require two linears
+
+Suppose exactly six noncentral labels are split, with
+one complete left clock \(a\) and one complete right clock
+\(b\). The same two fifths satisfy \(p(a)=G(a)=0\) and
+\(q(b)=H(b)=0\), by unequal cubic values at the complete
+pairs. Neither coefficient is zero: otherwise the common
+identity forces both to vanish, which would give a pure
+fifth with seven distinct zero labels in degree at most five.
+
+If \(p,q\) are coprime and one is quadratic, the same
+division gives \(G=-ph,H=-qh^\ast\), and
+\(h+h^\ast=\Sigma\) now implies both degrees are at most
+three. The six split clocks give six roots of \(R+hS\).
+The complete left clock gives another root because the
+two distinct actual zero reads of \(z\) there give
+\(R(a)=S(a)=0\). The degree is at most six, so
+\(R+hS=0\) identically, contradicting two-site separation.
+
+Thus in this six-split chart the coprime case requires
+two linear coefficients. Shared factors remain to be
+examined. These conclusions are written degree arguments
+in the stated common-center chart, not a Lean certificate
+or an unrestricted stage-count improvement.

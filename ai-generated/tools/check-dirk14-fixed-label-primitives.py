@@ -240,7 +240,93 @@ def check_symmetric_split():
     print("Mirrored wrong-endpoints: residual irreducible degree 48; split-product minor 706 mod 1009.")
 
 
+def check_asymmetric_center():
+    """Crossed endpoints, center 1/2, nonreflected complete labels."""
+    # FLINT makes the exact multivariate resultants compact and fast.
+    from flint import fmpq_mpoly_ctx, fmpq
+    a,b = sp.symbols("a b")
+    K = sp.QQ.frac_field(a,b)
+    def pp(f):
+        return sp.Poly(f,X,domain=K)
+    D5,D6 = [pp(sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr())
+             for n in (5,6)]
+    half = sp.Rational(1,2)
+    kappa = sp.cancel((a-half)*D6.as_expr().subs(X,a)/D5.as_expr().subs(X,a))
+    T = pp(X-half)*D6-D5.mul_ground(kappa)
+    D = T.exquo(pp((X-a)*(X-1+a)*(X-half)))
+    Q = (pp(X-1+a)*D).quo(pp(X-b))  # exact at every root b of D
+    p = pp((X-1)*(X-a))
+    M = pp(X)*p
+    S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
+    W0,B0 = pencil_polys(M,S)
+
+    ctx = fmpq_mpoly_ctx.get(["a","b","u"])
+    def convert(f):
+        return ctx.from_dict({k:fmpq(int(c.p),int(c.q))
+                              for k,c in sp.Poly(f,a,b,u).terms()})
+    guard = convert(a*(a-1)*(2*a-1)
+                    *sp.numer(sp.cancel(D5.as_expr().subs(X,a)))
+                    *sp.numer(sp.cancel(D.eval(0))))
+    def saturate(f):
+        while not (d := f.gcd(guard)).is_constant():
+            f = f/d
+        return f
+    den = sp.lcm_list([sp.denom(c) for z in (W0,B0) for c in z.all_coeffs()])
+    assert saturate(convert(den)).is_constant()
+    def clear(f):
+        return sp.Poly(sp.cancel(f.as_expr()*den),X,domain=sp.QQ.poly_ring(a,b))
+    fs = []
+    for d in maximal_minors(*map(clear,(M,B0,W0))):
+        content,prim = d.primitive()
+        assert saturate(convert(content)).is_constant() and prim.degree() == 3
+        fs.append(convert(prim.as_expr()))
+    Dnum = sp.numer(sp.cancel(D.as_expr().subs(X,b)))
+    Dfl = convert(Dnum)
+    us = [f.resultant(g,"u") for f,g in combinations(fs,2)]
+    norms = [r.resultant(Dfl,"b") for r in us]
+    residual = saturate(reduce(lambda f,g:f.gcd(g),norms))
+    factors = residual.factor()[1]
+    assert len(factors)==1 and factors[0][1]==1 and factors[0][0].degrees()==(180,0,0)
+    P = factors[0][0]
+
+    prime,A,B = 1009,891,901
+    def red(c):
+        return int(c.numerator)*pow(int(c.denominator),-1,prime)%prime
+    def aev(f):
+        coeff = {}
+        for (i,j,k),c in f.to_dict().items():
+            assert k==0
+            coeff[j]=(coeff.get(j,0)+red(c)*pow(A,i,prime))%prime
+        return sp.Poly(sum(v*b**i for i,v in coeff.items()),b,modulus=prime)
+    assert aev(P).is_zero and aev(guard).degree()==0 and not aev(guard).is_zero
+    Dmod = aev(Dfl)
+    assert Dmod.degree()==4 and Dmod.eval(B)==0
+    rs = [aev(r).rem(Dmod) for r in us]
+    assert all(r.eval(B)==0 for r in rs)
+    rows = [[int((r*sp.Poly(b**k,b,modulus=prime)).rem(Dmod).nth(i))%prime
+             for i in range(4)] for r in rs for k in range(4)]
+    assert any(int(sp.Matrix([r[1:] for r in sel]).det())%prime
+               for sel in combinations(rows,3))
+
+    def specP(f):
+        return sp.Poly(sum(red(sp.cancel(c.subs({a:A,b:B})))*X**k[0]
+                           for k,c in f.terms()),X,modulus=prime)
+    Qmod,D6mod = map(specP,(Q,D6))
+    Qref = sp.Poly(Qmod.as_expr().subs(X,1-X),X,modulus=prime)
+    p2 = sp.Poly((X-1)*(X-(1-B)),X,modulus=prime)
+    M2 = sp.Poly(X,X,modulus=prime)*p2
+    S2 = p2*Qref-D6mod.mul_ground(int((p2*Qref).eval(0))
+                                 *pow(int(D6mod.eval(0))%prime,-1,prime)%prime)
+    w2,b2 = pencil_polys(M2,S2)
+    f,g = maximal_minors(M2,b2,w2)[:2]
+    assert f.degree()==g.degree()==3 and int(f.resultant(g))%prime==460
+    print("Asymmetric split at center 1/2: degree-180 factor; opposite resultant 460 mod 1009.")
+
+
 if __name__ == "__main__":
+    from sys import argv
     check()
     check_jacobi_hull()
     check_symmetric_split()
+    if "--asymmetric-center" in argv:
+        check_asymmetric_center()

@@ -3388,3 +3388,78 @@ Hence no remaining four-split layout has a
 reflection-invariant split hull. Asymmetric split choices
 inside a symmetric nine-clock hull are not excluded by
 this result, nor are general nonsymmetric hulls.
+
+### A central abscissa of \(1/2\) is impossible even with asymmetric splits
+
+It remains to remove the assumption of reflection-invariant
+splits when the central clock is \(1/2\). As before, this
+central value forces \(\tau=1/2\), and incorrect endpoint
+placement gives
+\[
+       p=(X-1)(X-a),\qquad q=X(X-b).
+\]
+If \(b=1-a\), the split hull is invariant under reflection
+and has already been excluded. Otherwise, the distinct
+nonendpoint roots \(1/2,a,1-a\) can be removed from \(T\).
+Write
+\[
+       D=\frac{T}{(X-1/2)(X-a)(X-1+a)},\qquad
+       Q=\frac{(X-1+a)D}{X-b}.
+\]
+Here \(D\) is a monic quartic depending on \(a\) only,
+\(D(b)=0\), and \(a\) determines \(\kappa\) as in the
+previous calculation. The quotient expression for \(Q\)
+is exact at any such \(b\). In particular \(D(0)\ne0\).
+No assumption about the individual tableau weights or
+the relative stage chronology is made.
+
+Form the same four forward pencil minors. Let
+\(r_1,\ldots,r_6\) denote their six pairwise resultants
+in the pencil parameter \(u\), after clearing denominators
+and removing content. As verified by the exact checker,
+every removed factor is supported on the forbidden zeros
+of \(a(a-1)(2a-1)D_5(a)D(0)\).
+A necessary condition on \(a\) is that all six
+\(\operatorname{Res}_b(r_j,\operatorname{num}(D(b)))\)
+vanish. Taking their greatest common divisor over
+\(\mathbb Q\) and removing the same forbidden factors
+leaves a single irreducible factor \(P\) of degree 180.
+
+Work now in \(\mathbb Q[a]/(P)\). Reduce each \(r_j\)
+and its first three multiples by powers of \(b\) modulo
+\(D\). This gives rows of degree at most three in \(b\).
+A possible column \((1,b,b^2,b^3)^\mathsf T\) must
+annihilate all these rows, since \(D(b)=r_j(a,b)=0\).
+At the specialization modulo 1009 with \(a=891\),
+the checker verifies \(P(a)=0\), nonvanishing of the
+forbidden-factor product, and that \(D\) retains degree
+four. All six resultant remainders vanish at \(b=901\),
+and a three-row minor on the columns of degrees one,
+two and three is nonzero. The latter minor is therefore
+nonzero in the characteristic-zero number field.
+As in the degree-48 proof, Cramer's rule uniquely
+determines \(b\) in that field and its specialization is
+901. In this way, the reduction to a single number
+field requires no isolation of degree-180 algebraic
+numbers.
+
+Finally, the opposite normalized primitive has complete
+hull \((X-1)(X-1+b)\) and split hull \(Q(1-X)\).
+At the same specialization the first two maximal minors of
+its pencil are cubic with resultant 460 modulo 1009.
+Their resultant is consequently nonzero in
+\(\mathbb Q[a]/(P)\). This contradicts the existence
+of any opposite primitive for the uniquely determined
+\(b\), under every embedding of the field.
+
+Thus the entire central-clock-\(1/2\) case in the
+remaining four-split chart is excluded, including
+nonreflected complete pairs and asymmetric split hulls.
+The exact calculations are reproduced by
+`python ai-generated/tools/check-dirk14-fixed-label-primitives.py --asymmetric-center`
+with SymPy and python-flint. The modular values prove
+nonvanishing in a specified characteristic-zero number
+field, rather than relying on an invalid direct lift
+from finite-field infeasibility. Other central values,
+including a numerical endpoint at the center with
+asymmetric splits, remain open.

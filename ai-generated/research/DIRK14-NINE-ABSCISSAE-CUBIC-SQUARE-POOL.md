@@ -3165,3 +3165,77 @@ two incorrect orientations to at most two candidates
 each before split-product and central calibration tests.
 It does not enumerate the label sets themselves or give
 a new unrestricted stage bound.
+
+### The remaining misplaced-endpoint hulls lie on a proper algebraic subset
+
+The fixed-label rank condition also gives a nontrivial restriction on
+the two *continuous* hull parameters. In the remaining four-split
+case neither endpoint is correctly placed. Write the nine-label
+hull as
+\[
+ X(X-1)T,\qquad T=(X-\tau)D_6-\kappa D_5.
+\]
+Let its seven nonendpoint roots be \(z_1,\ldots,z_7\).
+There are only two possibilities for the forward complete-pair
+hull \(p\) and the split hull \(Q\):
+
+* \(p=(X-1)(X-z_i)\), and \(Q\) is any four of the other
+  six nonendpoint roots (105 choices).
+* \(p=(X-z_i)(X-z_j)\), with numerical endpoint \(1\) at the center and
+  \(Q\) any four of the other five nonendpoint roots (105 choices).
+
+The endpoint zero is
+never split or complete left. These 210 choices exhaust
+the forward primitive inputs, without specifying the order
+of the stages on either side.
+
+For each choice form its four maximal minors \(d_1,\ldots,d_4\)
+of the coefficient pencil above, in lexicographic row-subset order.
+Set
+\[
+ f=-5d_1+8d_2+3d_3+4d_4,\qquad
+ g=7d_1+7d_2+9d_3+9d_4.
+\]
+Every viable primitive must make the degree-three homogeneous
+Sylvester resultant of these two cubics vanish. This remains
+necessary if either cubic drops in degree: a finite common
+root still makes the fixed-size Sylvester matrix singular.
+
+Clear denominators before forming the minors, by multiplying
+all three columns of the pencil by \(\operatorname{disc}(M)\).
+Indeed the interpolation of \(W_0\) is inversion of
+multiplication by \(M'\) in the monic quotient by \(M\),
+whose determinant is the resultant of \(M,M'\), up to sign
+the discriminant. The subsequent division by the monic \(M\)
+introduces no additional denominator in \(B_0\).
+The only remaining denominators are rational constants from
+the monic Jacobi polynomial and its nonzero value at zero.
+They are all invertible modulo 1009.
+
+Take the product of the 210 cleared Sylvester determinants.
+It is a polynomial symmetric in the seven nonendpoint roots,
+hence a polynomial \(\mathcal R(\tau,\kappa)\) by the elementary
+symmetric functions of the monic \(T\). Every tableau in
+this remaining chart must satisfy \(\mathcal R(\tau,\kappa)=0\).
+No expansion of this large product is needed to prove it is
+nonzero. In \(\mathbb F_{1009}\) take
+\[
+ \tau=505=1/2,\quad \kappa=219,\quad
+ \{z_i\}=\{56,113,135,505,875,897,954\}.
+\]
+The exact checker verifies the Jacobi hull factorization,
+nine distinct labels, and nonvanishing of \(D_6\) at each.
+For every one of the 210 selections the two cubic combinations
+have degree three and are coprime modulo 1009; the discriminant
+clearing multiplies them by units. Thus all 210 resultant factors
+are nonzero at this single specialization, and so is their product.
+
+Consequently the remaining real hulls are confined to a proper
+algebraic subset of the two-parameter hull family. In particular,
+the symmetric slice \(\tau=1/2\) admits only finitely many
+candidate values of \(\kappa\), since the same modular witness
+proves \(\mathcal R(1/2,\kappa)\) is not the zero polynomial.
+This is an exact nonvanishing certificate and a necessary
+algebraic restriction, not an enumeration of the exceptional
+hulls or a proof that the real subset is empty. The checker
+is the same fixed-label script linked above.

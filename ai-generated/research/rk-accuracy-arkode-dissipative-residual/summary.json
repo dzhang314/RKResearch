@@ -1,0 +1,67 @@
+{
+  "cells": 480,
+  "accepted": 480,
+  "failures": 0,
+  "max_output_gap": 5.702103910965706e-16,
+  "max_transfer_gap": 1.316471687340969e-15,
+  "method0_mode0": {
+    "accepted": 120,
+    "meaningful": 53,
+    "median_ratio": 2.8786304204935007,
+    "violations": 0,
+    "median_rhs": 5.0,
+    "median_lin": 20.5
+  },
+  "method0_mode1": {
+    "accepted": 120,
+    "meaningful": 54,
+    "median_ratio": 3.1451106638042576,
+    "violations": 0,
+    "median_rhs": 3.0,
+    "median_lin": 20.5
+  },
+  "method1_mode0": {
+    "accepted": 120,
+    "meaningful": 58,
+    "median_ratio": 3.0366158134283703,
+    "violations": 0,
+    "median_rhs": 11.0,
+    "median_lin": 35.0
+  },
+  "method1_mode1": {
+    "accepted": 120,
+    "meaningful": 60,
+    "median_ratio": 3.6687836780198317,
+    "violations": 0,
+    "median_rhs": 6.0,
+    "median_lin": 35.0
+  },
+  "matched": {
+    "0": {
+      "n": 66,
+      "lin_less_equal_more": [
+        2,
+        54,
+        10
+      ],
+      "rhs_less_equal_more": [
+        66,
+        0,
+        0
+      ]
+    },
+    "1": {
+      "n": 68,
+      "lin_less_equal_more": [
+        5,
+        58,
+        5
+      ],
+      "rhs_less_equal_more": [
+        68,
+        0,
+        0
+      ]
+    }
+  }
+}

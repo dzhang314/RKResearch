@@ -4409,8 +4409,49 @@ two distinct actual zero reads of \(z\) there give
 \(R(a)=S(a)=0\). The degree is at most six, so
 \(R+hS=0\) identically, contradicting two-site separation.
 
-Thus in this six-split chart the coprime case requires
-two linear coefficients. Shared factors remain to be
-examined. These conclusions are written degree arguments
-in the stated common-center chart, not a Lean certificate
-or an unrestricted stage-count improvement.
+The proportional case is impossible too. Normalize \(p=q\)
+by rescaling the opposite fifth. Then \(p\) has distinct
+roots \(a,b\), and the identity becomes
+\(G+H+\Sigma p=0\). Since \(G(a)=H(b)=0\), it also
+gives \(H(a)=G(b)=0\). Thus \(p\) divides both
+\(G,H\), giving polynomial \(h,h^\ast\) of degree
+at most three. Neither coefficient vanishes at any split
+label, so the same six split roots and the complete left
+root of \(R+hS\) yield the separation contradiction.
+
+Consequently the six-split case requires either two
+coprime linear coefficients or nonproportional coefficients
+sharing a linear factor. These conclusions are written
+degree arguments in the stated common-center chart, not
+a Lean certificate or an unrestricted stage-count
+improvement.
+
+### The complete degree-eight determinant constraint
+
+The same separation can be stated without dividing by any
+fifth coefficient. Let \(M\) be the monic polynomial whose
+roots are the first eight active clocks, with multiplicity
+equal to their number of actual occurrences on those rows.
+For every actual sixth \(R+dS\) vanishing on those eight
+rows,
+\[
+                         GS-pR=\lambda M
+\]
+for some scalar \(\lambda\). Each distinct clock gives a
+root by the two zero row equations for that fifth and
+sixth. A complete pair gives a double root because all
+four coefficient polynomials vanish at the clock. There
+are eight roots counted with multiplicity, and the
+determinant has degree at most eight. For the matched
+sixth starting at 11, \(\lambda\ne0\) by the two-site
+separation test.
+
+In particular every common polynomial factor of \(G,p\)
+divides this actual chronology hull, with multiplicity.
+If a proposed fifth factor divides the determinant but has
+a root outside the actual left cut, or has multiplicity
+greater than the actual occurrences there, that proposed
+fifth is impossible. The reflected statement holds for
+\(H,q\) and the last eight active clocks. This constraint
+does not depend on primitive identities or the placement
+of the literal endpoint clocks.

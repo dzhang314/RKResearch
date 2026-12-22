@@ -993,6 +993,210 @@ def check_two_split_both_endpoints():
     print("Two splits, both endpoints split: all four characteristic factors excluded.")
 
 
+def check_end_center_binomials():
+    """Six coprime-linear and eight proportional endpoint-center cases."""
+    a=sp.Symbol("a")
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+
+    def project(f):
+        """Coordinates modulo span(X D6,D6,D5), in ascending degrees 0..4."""
+        f=sp.Poly(sp.expand(f),X)
+        for v in (X*D6,D6,D5):
+            f=sp.Poly(sp.expand(f.as_expr()-f.nth(sp.degree(v,X))*v),X)
+        assert f.degree()<=4
+        return sp.Matrix([f.nth(j) for j in range(5)])
+
+    def projected(cols):
+        return sp.Matrix.hstack(*(project(f) for f in cols))
+
+    def max_minor_gcd(mat):
+        assert mat.rows>=mat.cols
+        return reduce(sp.gcd,[
+            sp.Poly(sp.expand(mat[list(inds),:].det(method="domain-ge")),
+                    a,domain=sp.QQ)
+            for inds in combinations(range(mat.rows),mat.cols)])
+
+    # For endpoint center zero, the scalar fifth is a binomial of this
+    # form, with a nonzero zero at the complete left label (six-split)
+    # or at one (eight-split). Reflection handles center one.
+    cases=[(m,d) for m in range(1,5) for d in range(1,6-m)]
+    surviving_eight={}
+    for m,d in cases:
+        G=X**m*(X**d-a**d)
+        F=primitive(G)
+
+        # Six splits: complete right endpoint 1, left complete a.
+        # F-ell G lies in the three-dimensional Jacobi pencil.
+        g=max_minor_gcd(projected([G,X*G,X**2*G,F]))
+        assert g==sp.Poly(a**max(2,d),a,domain=sp.QQ), (m,d,g)
+
+        # Six splits: complete left endpoint 1, right complete a.
+        # Here alpha is fixed by F(1), and multiply the divided
+        # primitive identity by the right complete factor.
+        G=G.subs(a,1)
+        F=F.subs(a,1)
+        f,rem=sp.div(G,X-1,X)
+        assert rem==0
+        alpha=F.subs(X,1)/D6.subs(X,1)
+        B,rem=sp.div(F-alpha*D6,X-1,X)
+        assert rem==0
+        mat=projected([(X-a)*X**j*f for j in range(3)]+[(X-a)*B])
+        assert max_minor_gcd(mat)==sp.Poly(1,a,domain=sp.QQ)
+
+        # Eight splits: p,q are proportional, with the common root 1.
+        # Remaining factor g is 1 or X-a. The coefficient S is unique
+        # whenever prescribed by the projected primitive equation.
+        mat=projected([X**j*f for j in range(4)])
+        assert mat.rank()==4
+        det1=sp.factor(mat.row_join(project(F)).det(method="domain-ge"))
+        det2=sp.Poly(sp.expand(
+            mat.row_join(project((X-a)*F)).det(method="domain-ge")),a)
+        if d==1:
+            assert det1==0 and det2.is_zero
+            # Both exact solutions cancel F completely after multiplying
+            # by the remaining factor, leaving a forbidden Jacobi hull.
+            assert sp.rem(F,f,X)==0 and sp.degree(sp.div(F,f,X)[0],X)<=2
+            continue
+        assert det1!=0 and det2.degree()==1
+        r=-det2.nth(0)/det2.nth(1)
+        if d==2:
+            assert r==-1
+            h,rem=sp.div((X-r)*F,f,X)
+            assert rem==0 and sp.degree(h,X)<=3
+            continue
+
+        surviving_eight[m,d]=r
+        assert r not in (0,1) and f.subs(X,r)!=0
+        g=X-r
+        S=sum(v*X**j for j,v in enumerate(
+            mat.gauss_jordan_solve(project(g*F))[0]))
+        B=sp.expand(g*F-f*S)
+        assert project(B).is_zero_matrix
+        # T_* is a nonzero multiple of the seven-proper-clock hull.
+        # Product of the two actual cubic levels requires
+        # -f^2-f Sigma g-pi D6 g^2=(v X+w)T_*.
+        T=B-a*g*D6
+        polys=[f*g*X**j for j in range(4)]+[D6*g*g,T,X*T,f*f]
+        mat=sp.Matrix([[sp.Poly(v,X).nth(j) for v in polys]
+                       for j in range(9)])
+        assert max_minor_gcd(mat)==sp.Poly(1,a,domain=sp.QQ)
+
+    assert surviving_eight=={
+        (1,3):-sp.Rational(1099,622),
+        (1,4):-sp.Rational(856048,151879),
+        (2,3):-sp.Rational(206,133)}
+    # Remaining six splits with a common linear factor: both p,q must
+    # be quadratic (their own complete root must be double if shared).
+    # If endpoint 1 is split, the common factor is X-1, the complete
+    # left label must be -1, and d is even.
+    for m,d in cases:
+        if d%2:
+            continue
+        G=X**m*(X**d-1)
+        F=primitive(G)
+        f=sp.div(G,X-1,X)[0]
+        alpha=F.subs(X,-1)/D6.subs(X,-1)
+        mat=projected([(X-a)*X**j*f for j in range(3)]
+                      +[(X-a)*(F-alpha*D6)])
+        assert max_minor_gcd(mat)==sp.Poly(1,a,domain=sp.QQ)
+
+    # If endpoint 1 is complete, first eliminate the unknown shared
+    # clock r from the five augmented minors affine in r.
+    r=sp.Symbol("r")
+    witness={
+        (1,2,True):(1009,868,322,566),
+        (1,3,False):(1013,689,879,477),
+        (1,3,True):(1009,232,74,283),
+        (1,4,False):(1013,350,964,681),
+        (1,4,True):(1013,973,151,600),
+        (2,2,True):(1019,31,636,467),
+        (2,3,False):(1009,195,123,401),
+        (2,3,True):(1009,853,350,496),
+        (3,2,True):(1013,104,650,777)}
+    used=set()
+
+    def affine_minors(mat):
+        polys=[sp.Poly(sp.expand(mat[list(inds),:].det(method="domain-ge")),r)
+               for inds in combinations(range(5),4)]
+        assert all(v.degree()<=1 for v in polys)
+        return [(v.nth(0),v.nth(1)) for v in polys]
+
+    for m,d in cases:
+        for left in (False,True):
+            G=X**m*(X**d-(1 if left else a**d))
+            F=primitive(G)
+            if left:
+                f=sp.div(G,X-1,X)[0]
+                alpha=F.subs(X,1)/D6.subs(X,1)
+                B=sp.div(F-alpha*D6,X-1,X)[0]
+                mat=projected([(X-a)*X**j*f for j in range(3)]
+                              +[(X-a)*(X-r)*B])
+            else:
+                mat=projected([G,X*G,X**2*G,(X-r)*F])
+            pairs=affine_minors(mat)
+            if d==1:
+                target=(a**(4-m)*(a-1)*(r-1) if left else a*a*(r-a))
+                assert any((c or e) and sp.cancel((c+e*r)/target).is_Rational
+                           for c,e in pairs)
+                assert max_minor_gcd(mat[:,:3])==sp.Poly(1,a,domain=sp.QQ)
+                # r=1 or r=a respectively; ell=F/X^m is then the
+                # unique projected solution, leaving a forbidden D6 factor.
+                assert sp.rem(F,X**m,X)==0
+                assert sp.degree(sp.div(F,X**m,X)[0],X)<=2
+                continue
+            projected_gcd=reduce(sp.gcd,[
+                sp.Poly(sp.expand(c*e-d0*b),a,domain=sp.QQ)
+                for (c,d0),(b,e) in combinations(pairs,2)])
+            assert not projected_gcd.is_zero
+            factors=[f for f,_ in projected_gcd.factor_list()[1]
+                     if f.degree()>1 or f.eval(0)!=0]
+            key=(m,d,left)
+            if key not in witness:
+                assert not factors
+                continue
+            assert len(factors)==1 and factors[0].degree()==(5 if left else d)
+            factor=factors[0]
+            prime,av,rv,expected=witness[key]
+            used.add(key)
+
+            def red(t):
+                t=sp.Rational(t)
+                return int(t.p)*pow(int(t.q),-1,prime)%prime
+
+            assert red(factor.eval(av))==0
+            values=[(red(c.subs(a,av)),red(e.subs(a,av))) for c,e in pairs]
+            assert any(e for c,e in values)
+            assert all((c+e*rv)%prime==0 for c,e in values)
+            mm=mat.subs({a:av,r:rv}).applyfunc(red)
+            inds=next(inds for inds in combinations(range(5),3)
+                      if int(mm[list(inds),:3].det())%prime)
+            ell=mm[list(inds),:3].inv_mod(prime)*mm[list(inds),3]
+            assert all(int(v)%prime==0 for v in mm[:,:3]*ell-mm[:,3])
+
+            def pp(v):
+                return sp.Poly.from_list(
+                    [red(t) for t in sp.Poly(v,X).all_coeffs()],X,modulus=prime)
+            GG,FF=pp(G.subs(a,av)),pp(F.subs(a,av))
+            xx=pp(X);g=xx-rv;dd=pp(D6)
+            aa=1 if left else av
+            alpha=int(FF.eval(aa))*pow(int(dd.eval(aa))%prime,-1,prime)%prime
+            f=GG.exquo(xx-aa)
+            ll=pp(sum(int(v)%prime*X**j for j,v in enumerate(ell)))
+            if left:
+                Q=g*(FF-alpha*dd).exquo(xx-1)-f*ll
+            else:
+                Q=(g*(FF-alpha*dd)-GG*ll).exquo(xx-av)
+            assert Q.degree()==6 and Q.eval(rv)!=0
+            polys=[f*g*xx**j for j in range(4)]+[dd*g*g]+[
+                Q*xx**j for j in range(3)]+[f*f]
+            D=sp.Matrix([[v.nth(j) for v in polys] for j in range(9)])
+            assert int(D.det(method="domain-ge"))%prime==expected
+    assert used==set(witness)
+    print("Endpoint-center binomials: all six- and eight-split "
+          "configurations excluded.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -1000,6 +1204,7 @@ if __name__ == "__main__":
     check_endpoint_curve()
     check_jacobi_hull()
     check_two_split_single_complete()
+    check_end_center_binomials()
     check_symmetric_split()
     if "--asymmetric-center" in argv:
         check_asymmetric_center()

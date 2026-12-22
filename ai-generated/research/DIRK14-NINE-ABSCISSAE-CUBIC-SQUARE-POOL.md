@@ -4560,3 +4560,343 @@ by a common interpolation argument, and extends it to
 the remaining six- and eight-split cases without any
 additional arithmetic. The unrestricted width-twenty
 case remains open.
+
+### A central endpoint forces a binomial scalar model
+
+Suppose the adjacent common numerical clock is the literal
+origin, \(\xi=0\). The reflected argument handles \(\xi=1\).
+The cut basis above makes this case much more rigid than a
+general common center.
+
+Indeed, \(A^2u\) vanishes through stage 11 by the zero
+diagonals, and is a genuine seventh. The polynomial module
+basis \((U,W)\), with \(W\) the reduced pair of \(Au\),
+gives its reduced pair as \(aU+bW\), where
+\(\deg a\le2,\deg b\le1\). Evaluation at the two
+central stages forces \(a(0)=b(0)=0\), since
+\(u_{10}\ne0\), \((Au)_{10}=0\) and \((Au)_{11}\ne0\).
+The difference of the full seventh vectors is supported
+only at the literal endpoints; the forward anchor
+removes the initial axis. The terminal axis has scalar
+model a nonzero multiple of \(XD_6\), as established
+above. Thus with \(F=JG\) there are constants
+\(r_0,r_1,s,k\) such that
+\[
+ JF=X\big[(r_0+r_1X)G+sF+kD_6\big].
+\]
+Since \(G(0)=0\), \(F=JG\), and \(D_6(0)\ne0\),
+comparison of the degree-one coefficient gives \(k=0\).
+Comparison of the least nonzero power then gives \(r_0=0\).
+We obtain
+\[
+                         JF=r_1X^2F'+sXF .
+\]
+For every nonzero monomial coefficient of \(F\) of
+exponent \(j\), this identity requires
+\[
+                         \frac1{j+1}=r_1j+s .
+\]
+A quadratic equation in \(j\) has at most two roots
+(the constant term of the rearranged equation precludes
+an identity). Hence \(G\) is a monomial or a binomial.
+Whenever it has a nonzero root \(a\), it is necessarily
+a binomial, which after scaling has the form
+\[
+                G=X^m(X^d-a^d),\qquad
+                m,d\ge1,\quad m+d\le5 .
+\]
+There are only ten pairs \((m,d)\). This conclusion uses
+the true second primitive and the entire cut basis;
+it does not approximate the clock values.
+
+### Six splits: exclude a central endpoint for coprime linears
+
+In the remaining coprime-linear six-split case, the
+complete left clock \(a\) and complete right clock \(b\)
+give \(p\propto X-a,q\propto X-b\).
+Neither literal endpoint can be split. With \(\xi=0\)
+one of \(a,b\) must therefore equal 1.
+Since \(a\ne0\) and \(G(a)=0\), the preceding
+binomial restriction applies.
+
+Use monic \(D_5,D_6\) for the shifted Jacobi polynomials
+and absorb their scaling in the various scalar coefficients.
+Let \(Q\) be the six-split hull. The complete left pair
+forces both reduced primitive polynomials to vanish at
+\(a\), so its multiplier has form \(S=(X-a)\ell\)
+with \(\deg\ell\le2\). The nonzero cut determinant
+for \(u,Au\), after dividing by the common factor
+\(X-a\) and absorbing the normalization of \(p\),
+gives
+\[
+                  F-\alpha D_6-\ell G=\lambda(X-a)Q,
+                  \qquad \lambda\ne0 .
+\]
+The seven-proper-clock hull \(T\) belongs to
+\(\mathcal T=\operatorname{span}(XD_6,D_6,D_5)\)
+by the scalar quadrature (the two literal endpoint clocks
+supply the factor \(X(X-1)\)).
+
+* When \(b=1\), we have \(T=(X-a)Q\).
+  Necessarily \(F-\ell G\in\mathcal T\).
+* When \(a=1\), we have \(T=(X-b)Q\) and
+  \(\alpha=F(1)/D_6(1)\) from the complete left pair.
+  Necessarily
+  \[
+   (X-b)\left(\frac{F-\alpha D_6}{X-1}
+                     -\ell\frac{G}{X-1}\right)\in\mathcal T.
+  \]
+
+Both conditions become small linear systems in the three
+coefficients of \(\ell\) after quotienting by
+\(\mathcal T\). Use the five coefficient coordinates
+of degrees 0 through 4, obtained by eliminating the
+monic leading terms of \(XD_6,D_6,D_5\).
+For each of the ten binomials, the augmented matrix
+has five rows and four columns. Its maximal minors
+must vanish at the unknown nonzero complete proper clock.
+In the first placement their monic polynomial gcd in
+\(a\) is \(a^{\max(2,d)}\); in the second placement
+their gcd in \(b\) is 1. These are checked exactly
+over the rationals in
+`check_end_center_binomials` of the shared
+`tools/check-dirk14-fixed-label-primitives.py`.
+Neither permits the required proper clock.
+Reflection excludes the center 1 too.
+
+Thus six splits with coprime coefficients require a
+proper central clock and the two complete clocks 0 and 1.
+The remaining shared-linear-factor six-split cases
+are not covered by this exclusion.
+
+### Eight splits: both central endpoints are impossible
+
+Suppose all eight noncentral clocks are split and
+\(\xi=0\). By the earlier reduction the fifth
+coefficients are proportional. The split clock 1 forces
+a common root at 1 and \(G(1)=0\). The binomial
+reduction therefore permits only the ten fixed polynomials
+\[
+                         G=X^m(X^d-1).
+\]
+Scale the fifth and, if necessary, the nonzero cubic
+coordinate by a scalar to make the coefficient
+monic. This changes only the scalar normalizations
+of \(\Sigma,\Pi\), not their degree or root conditions.
+Rescale the opposite fifth to write
+\[
+ p=q=(X-1)g,quad
+ g=1\ \text{or}\ g=X-r,\quad r\ne0,
+ \qquad f=G/(X-1).
+\]
+The cutoff at 10 requires \(p(0)\ne0\), so the
+second root cannot be 0. The cut hull now equals
+\((X-1)T\), where \(T\in\mathcal T\) is the
+seven-proper-clock hull. Dividing the nonzero
+primitive determinant by \(X-1\) gives (with
+\(F=JG\))
+\[
+            gF-fS-\alpha gD_6=\lambda T,
+            \qquad \deg S\le3,\quad\lambda\ne0 .
+\]
+In particular \(gF-fS\in\mathcal T\).
+The same five quotient coordinates as above give a
+five-by-four matrix for \(S\), of rank four for every
+one of the ten fixed binomials.
+
+If \(d=1\), then \(gF/f\) is a polynomial of
+degree at most three, for either choice of \(g\).
+Uniqueness of the projected solution forces
+\(S=gF/f\). This would make \(T\) a multiple of
+\(gD_6\), forbidden because no actual clock can be
+a root of \(D_6\). The same argument covers \(d=2\)
+when \(g=X+1\).
+
+For every \(d>1\), the augmented determinant is
+nonzero when \(g=1\); when \(g=X-r\) it is
+affine nonconstant in \(r\). Its unique zero is
+\(r=-1\) for \(d=2\), already excluded. The only
+remaining binomial/root pairs are
+\[
+ (m,d,r)=
+ (1,3,-1099/622),\quad
+ (1,4,-856048/151879),\quad
+ (2,3,-206/133).
+\]
+For each, solve the rank-four projected system for
+the unique \(S\) and put \(B=gF-fS\).
+The true hull is proportional to
+\(T_\ast=B-\alpha gD_6\).
+
+These three candidates have \(r\notin\{0,1\}\)
+and \(f(r)\ne0\), so \(r\) is not a split clock
+(at a split root of the common fifth coefficient,
+both scalar fifths would vanish). At all seven
+proper split clocks the actual two cubic values are
+\(-f/g\) and \(-f^\ast/g\), where
+\(f^\ast=H/(X-1)=-f-\Sigma g\).
+The pair-product relation \(\Pi=\pi D_6\) thus gives
+\[
+             -f^2-f\Sigma g-\pi D_6g^2
+                  =(vX+w)T_\ast
+\]
+for real scalars \(v,w\), since the left polynomial
+has degree at most eight. This is a nine-coefficient
+linear system for the four coefficients of \(\Sigma\),
+\(\pi,v,w\), with parameter \(\alpha\).
+For each of the three fixed triples the gcd of its
+eight-by-eight augmented minors in \(\alpha\) is
+exactly 1. The same shared checker reproduces the
+rank tests, the three rational candidates and these
+gcds over the rationals. Therefore none can satisfy
+the pair-product identity.
+
+This excludes the entire eight-split endpoint case,
+including center 1 by reflection. The only surviving
+eight-split common-center configuration has proper
+\(\xi\) and proportional fifth coefficients
+\(p,q\propto X(X-1)\). The six-split exclusions
+above and this result use the same binomial lemma and
+small polynomial quotients. All are scoped to the
+nine-clock square-leak, eight-zero-diagonal, rank-zero
+Schur chart; there is no unrestricted DIRK14 bound
+improvement or new Lean certificate.
+
+### Six splits: the remaining shared factor also excludes a central endpoint
+
+It remains to close the shared-linear-factor cases with
+\(\xi=0\). Write the complete left and right clocks as
+\(a,b\). Both fifth coefficients must be quadratic:
+if one were linear, its shared factor would be its
+complete clock, which was already shown to require a
+double root of that coefficient. After a common cubic
+coordinate rescaling and rescaling the fifths, write
+\[
+ p=(X-a)g,\quad q=(X-b)g,\quad g=X-r .
+\]
+The condition \(u_{10}\ne0\) gives \(r\ne0\).
+The scalar model is again the binomial
+\(G=X^m(X^d-a^d)\) up to nonzero scale. The nonzero
+primitive determinant with \(S=(X-a)\ell\),
+\(\deg\ell\le2\), reduces to
+\[
+ g(F-\alpha D_6)-G\ell=\lambda(X-a)Q,qquad
+ \lambda\ne0 ,
+\]
+where \(Q\) is the six-split hull and
+\(\alpha=F(a)/D_6(a)\) by the complete left pair.
+
+If 1 is split, \(q(1)=0\) forces \(r=1\);
+then \(G(1)=0\) as well, since \(p(1)=0\).
+The real binomial has two distinct nonzero roots 1
+and \(a\), forcing \(a=-1\) and even \(d\).
+The proper hull is \(T=(X+1)(X-b)Q/(X-1)\).
+Divide the primitive equation by \(X-1\) and
+multiply by \(X-b\); it gives the necessary condition
+\[
+ (X-b)\left(F-\alpha D_6-\ell G/(X-1)\right)
+       \in\mathcal T .
+\]
+For the four even-\(d\) binomials the maximal-minor
+gcds in \(b\) of the five-by-four projected systems
+are all 1. Hence 1 cannot be split.
+
+There are two remaining endpoint placements. If the
+complete right clock is 1, \(T=(X-a)Q\) and the
+necessary primitive condition is
+\[
+                          gF-G\ell\in\mathcal T .
+\]
+If the complete left clock is 1, \(T=(X-b)Q\),
+\(G=X^m(X^d-1)\), and the necessary condition is
+\[
+ (X-b)\left(g\frac{F-\alpha D_6}{X-1}
+                    -\ell\frac{G}{X-1}\right)\in\mathcal T .
+\]
+For either placement use the same five projected
+coordinates. The three columns for \(\ell\) do
+not depend on \(r\); the fourth column is affine in
+\(r\). Thus the five maximal minors are affine
+polynomials in \(r\).
+
+For \(d=1\) one minor forces \(r=a\) in the
+complete-right-1 placement and \(r=1\) in the
+complete-left-1 placement. Respectively it is a
+nonzero constant times \(a^2(r-a)\) or
+\(b^{4-m}(b-1)(r-1)\). The three-column coefficient
+matrix has rank three for all admissible clocks.
+Its unique projected solution is
+\(\ell=F/X^m\) in either placement (a polynomial
+of degree two). Substituting it into the full
+primitive identity forces \(T\) to have \(D_6\)
+as a factor, again forbidden.
+
+For \(d>1\) eliminate \(r\) by taking all two-by-two
+minors of the constants and slopes of the five
+affine maximal minors. Their gcd in the proper
+complete clock, discarding powers of the forbidden
+zero, gives the following census. In the complete
+right-1 case only three factors survive:
+\[
+ (m,d)=(1,3):165a^3-1,\quad
+ (1,4):165a^4-1,\quad (2,3):110a^3-1 .
+\]
+In the complete-left-1 case each of the six remaining
+binomials gives one irreducible quintic in \(b\).
+The shared checker constructs and factors these
+polynomials exactly; no approximate roots are used.
+
+For each remaining factor, work in its number field.
+One nonzero slope fixes \(r\) rationally in the proper
+complete clock, and the rank-three coefficient matrix
+fixes \(\ell\) uniquely. The primitive identity then
+gives a nonzero multiple of the six-split hull \(Q\).
+The following residue certificates verify these ranks
+and reconstruction denominators. In each row the
+reconstructed \(Q(r)\ne0\) modulo the prime, hence
+it is nonzero in the number field. Thus the shared
+root is not a split clock at any embedding.
+
+Set \(f=G/(X-a)\), \(f^\ast=H/(X-b)\). The common
+polynomial identity gives \(f^\ast=-f-\Sigma g\).
+At all six split clocks the actual cubic product
+requires
+\[
+              -f^2-f\Sigma g-\pi D_6g^2
+                   =(v_2X^2+v_1X+v_0)Q .
+\]
+This is a linear system with eight unknowns and nine
+coefficients. In the following table, the last column
+is the nonzero augmented determinant in a residue
+field of the corresponding exact irreducible factor.
+The proper clock column refers to \(a\) when 1 is
+complete right and \(b\) when 1 is complete left.
+
+| \((m,d)\) | Complete endpoint 1 | Prime | Proper clock | Shared clock | Determinant |
+|---|---|---:|---:|---:|---:|
+| (1,2) | left | 1009 | 868 | 322 | 566 |
+| (1,3) | right | 1013 | 689 | 879 | 477 |
+| (1,3) | left | 1009 | 232 | 74 | 283 |
+| (1,4) | right | 1013 | 350 | 964 | 681 |
+| (1,4) | left | 1013 | 973 | 151 | 600 |
+| (2,2) | left | 1019 | 31 | 636 | 467 |
+| (2,3) | right | 1009 | 195 | 123 | 401 |
+| (2,3) | left | 1009 | 853 | 350 | 496 |
+| (3,2) | left | 1013 | 104 | 650 | 777 |
+
+All checks, including the four split-1 cases and the
+rank-three guards, are part of
+`check_end_center_binomials`. Nonzero reduction
+proves that the determinant is a nonzero element of
+the characteristic-zero number field, hence nonzero
+under every embedding. It is not a claim that a
+modular zero or a numerical approximation excludes
+a real candidate.
+
+This completes the exclusion of center zero, and by
+reflection center one, for **every six-split
+configuration**. Together with the eight-split
+exclusion, any surviving adjacent common-center
+configuration must now have a proper central clock.
+This does not exclude the proper-center configuration
+or the other width-twenty masks.

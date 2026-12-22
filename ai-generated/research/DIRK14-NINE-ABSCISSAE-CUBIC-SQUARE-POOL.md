@@ -2816,3 +2816,23 @@ Applying \(L\) gives \(\gamma L(Cv)+\delta L(Av)=0\).
 These relations follow without an endpoint choice on the
 right, a matrix completion, or a new order condition.
 They reduce the remaining prefix cases but do not exclude them.
+
+In fact \((Av)_8\ne0\) in every such chronology. If \(Av\)
+vanished through 8, then \(A^2v\) would also vanish there,
+and \(Lv=0\) would give \(A(Cv)=0\) there. The eighth read
+of \(A(C-yI)v\) is just \(A_{88}(c_8-y)v_8\), so
+\((C-yI)v\) would also vanish through 8, since
+\(A_{88}\ne0\). Two independent columns cannot lie in
+that one-dimensional space. Thus \(\gamma\ne0\) in the
+relation above.
+
+Put \(x=c_8\) and \(Z=Av\). The eighth equation in
+\(Lv=0\) is \((x-y)A_{87}v_7=A_{88}Z_8\), which rules
+out \(x=y\). Since \(A_{87}v_7=Z_8-A_{88}v_8\) and
+\(\gamma(x-y)v_8+\delta Z_8=0\), it also gives
+\[
+                        A_{88}=\frac{x-y}{1-\delta/\gamma}.
+\]
+Thus the same coefficient that expresses the anchored
+fifth in the two-column basis determines the eighth
+diagonal in all remaining chronologies.

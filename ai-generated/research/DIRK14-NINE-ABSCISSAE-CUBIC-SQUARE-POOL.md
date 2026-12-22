@@ -2769,3 +2769,50 @@ two expressions yields
 Thus both late diagonals and the strict tap \(A_{98}\) are
 determined, and none is zero. This is a necessary condition
 for this chronology, not an exclusion.
+
+### A common fourth-to-fifth relation for the remaining endpoint assignments
+
+Suppose zero is not a complete left label, so \(h(0)=0\).
+Write \(a\) for the label whose pair completes at 9,
+\(k\) for the other complete left label, and \(y=c_7\).
+As above, the fourth \(v\) starts at 7, with \(A_{77}=0\),
+and the first cubic value at \(a\) differs from \(h(a)\).
+Through row 8 there are the four left split sites, the
+complete pair at \(k\), and the first copy of \(a\).
+
+The columns in \(E_5\) with zero reads through 8 are
+exactly the multiples of \(U=(C-aI)(C-kI)(d-h(C)\mathbf1)\).
+Indeed, write such a column as \(P(C)\mathbf1+Q(C)d\).
+The pair at \(k\) makes \(X-k\) divide both coefficients.
+The polynomial \((P+hQ)/(X-k)\) has degree at most four
+and vanishes at the four splits and at zero. Thus it is
+identically zero. The mismatched first copy at \(a\)
+then forces \(Q(a)=0\), giving the stated line.
+In the same prefix the only vanishing \(F_7\) column is
+zero: for \(d(T(C)\mathbf1+D(C)d)\), the pair at \(k\)
+and the four split roots force \(T+hD=0\), and the mismatch
+forces \(D(a)=0\) in addition to \(D(k)=0\).
+
+It follows that the space of columns in \(E_5\) vanishing
+through row 7 has dimension at most two, by restricting
+to the eighth coordinate. In fact
+\[
+                       (C-yI)v,\qquad Av
+\]
+are a basis of that space. Both columns vanish through 7
+by their construction and the zero seventh diagonal.
+For independence write \(p\) for the pure scalar model of
+\(v\). It is nonzero: otherwise its affine cubic multiplier
+would vanish at multiple distinct nonzero reads before 7,
+and \(v\) would vanish. Also \(p(0)=0\). The two displayed
+columns have pure scalar models \((X-y)p\) and \(Jp\).
+Their orders of vanishing at zero differ by one, since
+\(y\ne0\), which proves independence.
+
+In particular there are unique scalars \(\gamma,\delta\)
+such that \(U=\gamma(C-yI)v+\delta Av\). The two polynomial
+coefficients of this identity can be compared separately.
+Applying \(L\) gives \(\gamma L(Cv)+\delta L(Av)=0\).
+These relations follow without an endpoint choice on the
+right, a matrix completion, or a new order condition.
+They reduce the remaining prefix cases but do not exclude them.

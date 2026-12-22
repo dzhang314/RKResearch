@@ -4302,3 +4302,62 @@ Schur chart. The previous four-split exclusion therefore leaves
 only six or eight splits in the common-center chart.
 This is an exact computational exclusion of these cases, not
 a Lean verification or an unrestricted DIRK14 stage bound.
+
+### Eight splits require a shared fifth factor or two linear coefficients
+
+Suppose all eight noncentral labels are split. Both fifths have
+the nonzero scalar-plus-cubic form \(G+dp,H+dq\) above.
+In particular \(p(0)=0,\ q(1)=0\), since the endpoint split
+reads at the anchored sides vanish and their literal scalar
+models vanish there. Thus \(1\le\deg p,\deg q\le2\).
+
+Suppose \(p,q\) are coprime and at least one is quadratic.
+The identity \(Gq+Hp+\Sigma pq=0\) implies \(p\mid G\)
+and \(q\mid H\). Write \(h=-G/p,\ h^\ast=-H/q\).
+Since \(h+h^\ast=\Sigma\), and one has degree at most
+three, both have degree at most three.
+
+At each of the eight split labels \(t\), at least one of
+\(p(t),q(t)\) is nonzero by coprimality. That side's fifth
+identifies the corresponding actual cubic value with
+\(h(t)\) or \(h^\ast(t)\); the sum identity then identifies
+the complementary cubic value too. The pair-product identity
+therefore gives \(h(t)h^\ast(t)=\Pi(t)\) at all eight labels.
+Since the degree is at most six, \(hh^\ast=\Pi\) identically.
+In particular \(h\) has degree three and its three distinct
+roots are nonzero: \(\Pi\) is a nonzero multiple of the
+sixth Jacobi polynomial, whose roots lie strictly between
+0 and 1.
+
+The genuine forward sixth \(Au\) has reduced active reads
+\(R+dS\), with \(R=F-\alpha\Pi,\ F=JG,\ \deg S\le3\).
+Its eight zero left reads imply \(R+hS=0\) identically,
+again because the polynomial degree is at most six.
+Consequently \(h\mid F\), since \(h\mid\Pi\).
+But \(F'=G=-ph\), so all three distinct roots of \(h\)
+are double roots of \(F\). The additional root \(0\)
+of the anchored primitive is distinct from them.
+This forces at least seven roots counting multiplicity,
+contrary to \(F\ne0,\ \deg F\le6\).
+
+The same proof covers a degree-one common factor whose root
+is a split label. Write \(p=g p_1,q=g q_1\) with
+\(\gcd(p_1,q_1)=1\), and first divide out only the coprime
+parts, writing \(G=-p_1 f,H=-q_1 f^\ast\).
+Then \(f+f^\ast=\Sigma g\).
+At the common root both fifth scalar polynomials vanish,
+and at least one of \(p_1,q_1\) is nonzero. Therefore
+one of \(f,f^\ast\) vanishes there, and the sum identity
+forces the other to vanish too. It follows that
+\(h=f/g,h^\ast=f^\ast/g\) are polynomials, and both have
+degree at most three (at least one of \(p,q\) is quadratic).
+At the other seven split labels the pair-product and actual
+primitive identities hold. Seven roots still suffice in
+degree six, giving the same contradiction.
+
+The eight-split chart is therefore reduced to the following
+possibilities: both coefficients are linear; their common
+factor has degree one with a root outside the split labels;
+or both are proportional quadratics with roots zero and one.
+This is a direct degree argument; it introduces no new
+arithmetic elimination.

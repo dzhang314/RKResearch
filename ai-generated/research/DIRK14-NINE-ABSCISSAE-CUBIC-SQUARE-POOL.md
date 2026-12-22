@@ -480,21 +480,9 @@ differ. Each split pair gives \(R+hS=0\) at its left site. Thus
 \(R+hS=\lambda M\), where \(M\) is the monic hull of these six labels
 and \(\lambda\) is a scalar.
 
-Suppose \(A_{11,10}=0\). Then \(Au\) vanishes also at rows 10 and 11:
-\(u\) vanishes through row 9, and the two central diagonals are zero.
-The two different cubic values at \(\xi\) again force \(R=S=0\),
-hence \(\lambda=0\). If zero is a complete left label, then \(R(0)=0\)
-directly. Otherwise \(p(0)\ne0\) and \(G(0)=0\) give \(h(0)=0\),
-so the identity \(R+hS=0\) again gives \(R(0)=0\).
-Since \(JG(0)=0\) and \(\Pi(0)\ne0\), it follows that \(\alpha=0\).
-
-Now \(h\) divides \(JG\), and \(JG\) vanishes at both roots of \(p\).
-The polynomial \(G=-ph\) is nonzero, since its vanishing would force
-the nonzero cubic value times the nonzero \(p\) at a left split site
-to vanish. Thus \(G\mid JG\), impossible by the
-[anchored primitive lemma](ANCHORED-PRIMITIVE-DIVISIBILITY.md)
-with \(Q=1\), since \(p\) has two distinct roots.
-Therefore \(A_{11,10}\ne0\).
+The [common two-site interpolation argument](#the-middle-tap-is-nonzero-in-every-common-center-configuration)
+below proves \(A_{11,10}\ne0\) for every split count,
+with no endpoint placement assumption.
 
 In fact \(\lambda\ne0\): otherwise the zero read at row 10 and
 \(u_{10}=p(\xi)(d_{10}-h(\xi))\ne0\) would force \(S(\xi)=0\),
@@ -4477,3 +4465,98 @@ and a split one requires \(q(1)=0\). Both endpoints
 therefore belong to \(\{a,b,\xi\}\). These are further
 necessary placements, not exclusions of the remaining
 configurations.
+
+### A basis for all columns vanishing on the left cut
+
+The determinant constraint also gives the entire polynomial
+module of pairs vanishing on the first eight active rows.
+Write \(U=(G,p)\) for the fifth and \(Z=(R_z,S_z)\)
+for the matched sixth starting at 11. Their determinant is
+\(\lambda M\) with \(\lambda\ne0\).
+For any polynomial pair \(Y=(R,S)\) vanishing on those
+eight actual rows, the same simple/double root argument gives
+\[
+ M\mid\det(Y,Z),\qquad M\mid\det(U,Y).
+\]
+Cramer's rule therefore gives a polynomial, rather than just
+rational, representation
+\[
+ Y=aU+bZ,\qquad
+ a=\frac{\det(Y,Z)}{\lambda M},\quad
+ b=\frac{\det(U,Y)}{\lambda M}.
+\]
+If \(\deg R\le j,\deg S\le j-3\), the numerator
+degrees imply
+\[
+                 \deg a\le j-5,\qquad \deg b\le j-6.
+\]
+A negative degree bound means that the corresponding
+polynomial is zero. Conversely every such polynomial
+combination satisfies the eight zero conditions and degree
+bounds. Thus the space of reduced fifths has basis \(U\),
+and that of reduced sixths has basis \(U,XU,Z\).
+This is a shifted-degree form of polynomial interpolation
+with actual, possibly repeated numerical labels. It uses
+no paired-root factorization or primitive calibration.
+
+In the actual forward sixth space, impose also the literal
+origin read zero. The reduced-pair representation is then
+injective: a difference supported only on the literal rows
+would have to be a multiple of the terminal axis, which is
+not in \(E_6\) by the earlier endpoint argument.
+Consequently the actual anchored sixths vanishing on the
+eight-row cut have basis \(u,Cu,z\). The reflected basis
+statement holds with its literal anchor at row 20.
+
+### The middle tap is nonzero in every common-center configuration
+
+Apply the basis to the genuine primitive \(Au\).
+Triangularity and the zero diagonal at 10 show that it
+vanishes through that row. Since \(u_{10}\ne0\) and
+\(z_{10}=0\), evaluation at stage 10 forces the affine
+coefficient of \(u\) to vanish at \(\xi\). Hence
+\[
+ Au=\alpha(C-\xi I)u+\gamma z
+\]
+for real scalars \(\alpha,\gamma\). Evaluating at 11,
+where \(c_{11}=\xi\) and \(z_{11}\ne0\), gives
+\[
+             A_{11,10}u_{10}=\gamma z_{11}.
+\]
+Thus the middle tap vanishes exactly when \(\gamma=0\).
+
+Suppose it vanishes. The primitive identity then has
+scalar model
+\[
+                       JG=\alpha(X-\xi)G .
+\]
+Here \(G\ne0\): otherwise the actual nonzero cubic
+values on at least four distinct left-cut clocks would
+force the quadratic-or-lower coefficient \(p\) to vanish
+identically too. Also \(G(0)=0\) by the anchor, and
+\(\alpha\ne0\) by injectivity of the anchored primitive.
+The least nonzero power of \(X\) on the left is one more
+than that of \(G\). Equality therefore requires
+\(\xi=0\) (and then coefficient comparison makes
+\(G\) a monomial).
+
+In the opposite orientation vanishing of the same tap
+means vanishing of the reflected tap
+\(N_{10,11}=(b_{11}/b_{10})A_{11,10}\).
+The reflected basis and the primitive anchored at one
+give precisely the opposite necessary condition
+\(\xi=1\). This is impossible. Thus
+\[
+                         A_{11,10}\ne0
+\]
+in the entire adjacent common-center chart, including
+either literal endpoint as the shared numerical clock.
+In particular \(\gamma\ne0\), and the actual forward
+sixth basis can equivalently be taken to be \(u,Cu,Au\);
+the reflected one can likewise use \(Nw\).
+
+This proves the earlier four-split central-tap condition
+by a common interpolation argument, and extends it to
+the remaining six- and eight-split cases without any
+additional arithmetic. The unrestricted width-twenty
+case remains open.

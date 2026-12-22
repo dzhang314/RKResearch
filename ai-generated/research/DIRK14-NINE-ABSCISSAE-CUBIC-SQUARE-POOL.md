@@ -2836,3 +2836,46 @@ out \(x=y\). Since \(A_{87}v_7=Z_8-A_{88}v_8\) and
 Thus the same coefficient that expresses the anchored
 fifth in the two-column basis determines the eighth
 diagonal in all remaining chronologies.
+
+### At fixed stage data the fourth-to-fifth relation has at most four candidates
+
+Fix the left abscissae, their actual cubic values, and the
+left split model in the preceding chart. Rescale the fourth
+to absorb \(\gamma\ne0\), and put \(s=\delta/\gamma\).
+If \(G=-(X-a)(X-k)h\) is the pure model of \(U\), its
+relation to the pure model \(p\) of the rescaled fourth is
+\[
+                      G=(X-y)p+sJp,\qquad y=c_7\ne0 .
+\]
+Write \(G=\sum_{j=1}^5 g_j X^j\) and
+\(p=\sum_{j=1}^4 p_j X^j\). From the low coefficients
+one obtains, with \(p_0=0\),
+\[
+ y p_j=(1+s/j)p_{j-1}-g_j\quad(1\le j\le4),
+                 \qquad (1+s/5)p_4=g_5 .
+\]
+The last equation is equivalent to
+\[
+       y^4g_5+\sum_{j=1}^4 y^{j-1}g_j
+                         \prod_{i=j+1}^5(1+s/i)=0 .
+\]
+This is a nonzero polynomial in \(s\): the term for the
+first nonzero \(g_j\) has strictly larger degree than
+all subsequent terms (if only \(g_5\) is nonzero, the
+equation is a nonzero constant). Thus at most four
+values of \(s\) can occur. No division by \(1+s/j\) is
+needed, so no exceptional values of that form are lost.
+
+For each value, the recurrence fixes \(p\). Since \(v\)
+vanishes before 7, any two distinct abscissae of its
+earlier active zero reads fix the affine cubic multiplier
+of \(v\): at each it is \(-p(c_i)/d_i\). If \(s\ne0\),
+the cubic multiplier of \(Av\) then follows from the
+same relation \(U=(C-yI)v+sAv\). If \(s=0\), comparing
+the cubic multipliers instead gives
+\((X-y)q=(X-a)(X-k)\), so \(y\) must be one of the two
+complete labels. The primitive multiplier in this branch
+can be recovered directly by interpolation on three
+distinct active zero reads through 7. This is a finite
+test at fixed stage data, not finiteness of the allowed
+stage data or an order-fourteen exclusion.

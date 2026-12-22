@@ -3027,3 +3027,49 @@ three distinct earlier abscissae and at zero, and hence
 also have zero fifth read. This is impossible.
 Thus \(s=2\) cannot occur with \(y=a\). The other
 exceptional chronologies remain open.
+
+### Central calibration does not require correctly placed endpoints
+
+The central calibration and mixed pairing equations above
+extend to the remaining endpoint assignments by distinguishing
+the scalar models from the reduced active coefficients.
+Use \(F=JG,\ K=J^\ast H\) as before, but put
+\(R=F-\alpha\Pi,\ S=K-\beta\Pi\). The actual active reads
+of the two primitives are \(R+dp\ell,\ S+dqm\), and their
+primitive identities are \(R/p+h\ell=\lambda Q\) and
+\(S/q+h^\ast m=\mu Q\).
+At the central abscissa the calibration becomes
+\[
+ \frac{\lambda}{\ell}+\frac{\mu}{m}=0,\qquad
+ \frac R p+\frac S q=0,\qquad
+ \frac{RS}{pq\ell m}=\Pi,\qquad
+ \frac{b_{11}}{b_{10}}=\frac m\ell .
+\]
+The proof is unchanged at the two active sites: their
+zero primitive reads give \(d_{10}=-R/(p\ell)\) and
+\(d_{11}=-S/(qm)\); the complementary reads and the
+nonzero central tap give \(\ell m\ne0\) and the weight
+ratio. Their sum, product and zero weighted mean give
+the other three identities.
+
+The mixed moments, however, still use the unreduced
+scalar models on the integral side. If \(w_\xi=b_{10}+b_{11}\),
+the two unmarked mixed moments are
+\[
+ \int_0^1 GH=w_\xi pq(hh^\ast-\Pi),\qquad
+ \int_0^1 FH=w_\xi q R\frac{\lambda Q}{\ell},
+\]
+where the right sides are evaluated at \(\xi\).
+The first is unchanged, and the second follows from
+the same one-row overlap and zero weighted cubic mean,
+now with \(R=-p\ell d_{10}\). In particular substituting
+\(R\) for \(F\) inside the integral is not valid.
+
+Thus these six previously separate tests can be applied
+to crossed or central endpoint assignments without
+enlarging the stage-matrix reconstruction. In particular
+once the split hull and the two cubic models up to scale
+are fixed, the first equation again fixes their relative
+scale and the product equation is invariant under this
+normalization. This is a common necessary screening
+test, not a further exclusion.

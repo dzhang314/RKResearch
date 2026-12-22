@@ -3073,3 +3073,67 @@ are fixed, the first equation again fixes their relative
 scale and the product equation is invariant under this
 normalization. This is a common necessary screening
 test, not a further exclusion.
+
+### A univariate reconstruction for every incorrectly placed endpoint
+
+Fix the abscissae in the four-split chart with zero not
+complete left. In the normalized primitive equation
+\(F-\ell F'=S\), let
+\(S=pQ-p(0)Q(0)\Pi/\Pi(0)\), a known polynomial of degree
+at most six. The two roots of \(p\), say \(a,k\), are
+distinct and nonzero. The pure model satisfies
+\(F'=-ph\) with \(h(0)=0\). Thus write
+\[
+        M=Xp,\qquad F'=M B,\qquad W=\ell B,\qquad
+        \deg B\le2,\quad \deg W\le3 .
+\]
+Differentiation of the primitive equation eliminates
+the affine multiplier:
+\[
+                        S'=M B-M'W-MW'.
+\]
+At each root \(t=0,a,k\) of the squarefree \(M\), this
+specifies \(W(t)=-S'(t)/M'(t)\).
+Let \(W_0\) be the degree-at-most-two interpolant of
+these three values. Every possible pair is therefore of
+the form
+\[
+ \begin{aligned}
+      W&=W_0+uM,\\
+      B&=B_0+2u M',\qquad
+      B_0=(S'+M'W_0)/M+W_0'.
+ \end{aligned}
+\]
+Here \(B_0\) is polynomial of degree at most two.
+It remains only to require \(B\ne0\) and \(W/B\) affine.
+Conversely these conditions determine \(F=J(MB)\) and
+\(\ell=W/B\), and the differentiated equation implies
+the original one since both sides vanish at zero.
+
+There are at most four such pairs. When the leading
+quadratic coefficient \(d(u)\) of \(B\) is nonzero,
+the two pseudoremainder coefficients of \(W\) by \(B\)
+are polynomials in \(u\) of degree at most three:
+\[
+               d(u)^2 W \bmod B .
+\]
+For the remainder computation each of two division
+steps multiplies by \(d(u)\), so the bound follows from
+the affine dependence of \(W,B\) on \(u\).
+At least one of these coefficients is a nonzero
+polynomial. Otherwise \(B\mid W\) over \(\mathbb R(u)\);
+taking leading coefficients in \(u\) in the division
+formula would give \(M'\mid M\), impossible for the
+squarefree cubic. Thus at most three \(u\) satisfy
+the generic remainder equations. The single possible
+root of \(d(u)\) is checked by ordinary polynomial
+division including the degree condition, without
+discarding a linear or constant \(B\).
+
+This reconstructs the entire normalized fifth primitive
+from a univariate polynomial of degree at most three
+plus one explicit exceptional value, at any fixed
+allowed label set. It avoids reciprocal-slope resonance
+cases and applies in either orientation whose endpoint
+is misplaced. No finite enumeration of the label sets
+themselves or new stage bound is asserted.

@@ -3971,148 +3971,168 @@ FLINT-enabled fixed-label checker and preserve all
 denominator and degree-drop cases; they do not change
 the unrestricted stage bound.
 
-### The coprime quadratic reconstruction curve has only finitely many two-sided candidates
+### Exact quadratic reconstruction curves
 
-Suppose now that \(z\ne0\) and that \(R_0,R_1\) are
-coprime, in the forward reconstruction above. The four
-columns \(R_0,XR_0,R_1,XR_1\) form a basis of
-\(\mathcal P_3\). By Cramer's rule, the two equations
-\(s_2-\kappa s_0=s_3-\kappa s_1=0\) can be computed
-directly as two quadratics in \(\kappa\), without forming
-the earlier cubic minors or performing polynomial
-division by a parameter-dependent quadratic.
-
-Here is an exact elimination of their positive-dimensional
-two-sided solution locus. In the shared checker use a
-common denominator for \(B,U\), and another for
-\(D_6,P_a\). Their factors are supported only at
+For \(z\ne0\), compute the common-scaled polynomials \(R,W\)
+using the linear congruence above. The common denominator for
+\(B,U\), and that for \(D_6,P_a\), have factors supported only at
 \(a=0,1\) or \(D_6(a)=0\).
-The reconstruction congruence first determines the
-constant coefficient of \(R\) by evaluation at zero
-(\(U(0)\ne0\)); after subtracting this coefficient
-and dividing by \(X\), it becomes a two-dimensional
-linear solve modulo \(B\). The determinant of that
-solve is nonzero by \(\gcd(U,H)=1\) and \(z\ne0\);
-the additional leading-coefficient factors in its
-pseudoremainders are powers of the nonzero leading
-coefficient of \(B\). This computes common-scaled
-polynomials \(R,W\) affine in \(\kappa\).
-Remove only factors supported on these nonzero
-denominators, this reconstruction determinant and the
-determinant of the four-column Cramer basis. All these
-guards are nonzero in the present coprime branch.
+Evaluation at zero determines the constant coefficient of \(R\)
+since \(U(0)\ne0\); after subtraction and division by \(X\),
+a two-dimensional solve modulo \(B\) gives the other coefficients.
+Its determinant is nonzero by \(\gcd(U,H)=1\) and \(z\ne0\).
+The leading-coefficient factors in its pseudoremainders are powers
+of the nonzero leading coefficient of \(B\).
 
-After this saturation, the resultant of the two
-quadratics in \(\kappa\) is an irreducible polynomial
-\(P(a,z)\) of bidegree \((210,30)\) over \(\mathbb Q\)
-(up to a nonzero rational scalar). In particular every
-candidate in the branch lies on this single curve.
-The checker factors the exact resultant, rather than
-inferring characteristic-zero irreducibility from
-one finite-field specialization.
+If \(R_0,R_1\) are coprime, Cramer's rule in the four-column basis
+\(R_0,XR_0,R_1,XR_1\) gives the two quadratics
+\(s_2-\kappa s_0=s_3-\kappa s_1=0\) after clearing denominators.
+Saturating their resultant by all the nonzero reconstruction guards
+and the basis determinant gives a single irreducible polynomial
+\(P(a,z)\) of bidegree \((210,30)\).
+If the basis determinant is zero, saturate that determinant itself
+by the reconstruction guards alone; its sole remaining factor is
+an irreducible polynomial \(P_c(a,z)\) of bidegree \((65,10)\).
+All factorization here is over \(\mathbb Q\), using the optional
+FLINT checker. A modular rank witness on each curve gave a first
+finiteness argument in the historical revisions; the following
+smaller opposite endpoint equation now eliminates the curves.
 
-Work over the function field of this curve. The two
-quadratics have a common root since their resultant
-vanishes. At the modular point
+### The opposite endpoint identity excludes the remaining quadratic branch
+
+The previous reconstruction curves can be intersected with a much
+smaller obstruction than the complete opposite primitive pencil.
+In the present normalization both endpoints are incorrectly placed,
+so the opposite cubic vanishes at \(1\). The split-product condition,
+after rescaling that cubic by a nonzero scalar, says that a polynomial
+\(H^\ast\) of degree at most three must satisfy
 \[
- (a,z)=(3,93)\pmod {101}
+ H^\ast(1)=0,\qquad D_6-HH^\ast=(U-\ell H)K_0,
+ \qquad \deg K_0\le2 .
 \]
-all the guards are nonzero, both quadratics retain
-degree two, and their common root is uniquely
-\(\kappa=3\). The positive-power columns of their
-four Sylvester rows have rank three there.
-The corresponding minor is therefore not identically
-zero on the characteristic-zero curve. As in the
-univariate number-field cases, solving three
-independent rows for the positive powers determines
-\(\kappa\) as a rational function on the curve,
-outside a finite exceptional locus. At the displayed
-point it specializes to 3.
-
-The reconstructed nonsplit-label quadratic has
-distinct roots \(b=66,c=39\) modulo 101. The split
-quartic and the two nonsplit labels are now determined
-over the function field or its at most quadratic
-extension. The possible reflected opposite complete
-hulls have the same three forms as in the affine
-case:
+Here \(U-\ell H=\lambda Q\), and the degree bound on \(K_0\) follows
+from \(\deg D_6=6\) and \(\deg Q=4\).
+Reduction modulo \(H\) forces \(K_0=R_0\), since
+\(\gcd(U,H)=1\) and \(R_0\) is the unique quadratic
+representative of \(U^{-1}D_6\).
+Consequently the opposite cubic is already determined by the
+forward primitive:
 \[
- (X-1)(X-1+b),\quad (X-1)(X-1+c),\quad
- (X-1+b)(X-1+c).
+                    H^\ast=\ell R_0-W_0.
 \]
-At the modular point the first two opposite
-coefficient minors are cubic, with resultants
-respectively 25, 5 and 94. In the first two
-cases use their product (the norm over the
-monic quadratic of nonsplit labels, including the split case); in the last
-case the resultant is already independent of
-their ordering. All the denominators in this
-calculation are nonzero at the modular point.
-Thus neither rational-function obstruction vanishes
-identically on \(P=0\).
+In particular \(\ell(1)R_0(1)=W_0(1)\). The forward equation
+\(W_0+\kappa W_1=\ell(R_0+\kappa R_1)\) and \(\kappa\ne0\)
+then give \(\ell(1)R_1(1)=W_1(1)\). Hence
+\[
+        R_0(1)W_1(1)-R_1(1)W_0(1)=0.                 \tag{*}
+\]
+No division by any endpoint read has been used. The equation
+\(\ell(1)R_0(1)=W_0(1)\) itself is stronger than (*) when
+\(R_0+\kappa R_1\) vanishes at 1.
 
-It follows that the loci where either opposite
-placement can succeed are finite: their equations
-are additional nonzero rational functions on the
-irreducible plane curve, and the exceptional
-denominator and rank-minor loci are finite as well.
-Equivalently, after clearing denominators the
-corresponding polynomials are coprime to \(P\).
-This reasoning uses exact nonvanishing on the curve,
-not an inference that the absence of a solution
-modulo 101 would imply absence over the reals.
-The forward coprime branch has therefore been
-reduced from a continuum to finitely many
-two-sided hulls and primitive candidates, including
-the exceptional points still to be checked.
-The common-root branch \(\gcd(R_0,R_1)\ne1\)
-is separate, and this is not yet a complete
-four-split exclusion or an unrestricted stage bound.
-The exact calculation is available via
-`--quadratic-curve` in the shared fixed-label checker.
+Clear the common denominators in the reconstruction and remove
+only factors supported on its previously specified nonzero guards.
+The shared exact checker obtains from (*) a single polynomial
+\(E(a,z)\) of bidegree \((30,5)\).
+In the coprime branch the two Cramer quadratics give
+the irreducible curve \(P(a,z)=0\) of bidegree \((210,30)\);
+in the common-root branch the basis determinant gives
+\(P_c(a,z)=0\) of bidegree \((65,10)\).
+The two exact univariate resultants in \(z\) now have only
+five potentially viable irreducible factors:
+\[
+\begin{array}{c|c|c}
+\text{resultant}&\text{total degree in }a&
+ \text{non-forbidden factor degrees}\\ \hline
+\operatorname{Res}_z(E,P_c)&584&60,120,160\\
+\operatorname{Res}_z(E,P)&1830&240,960 .
+\end{array}
+\]
+All five occur with multiplicity one; every other factor divides
+\(a(a-1)D_6(a)\), whose vanishing is forbidden.
+In particular no exceptional degree-drop locus has been discarded:
+the fixed-degree resultant must vanish for every finite common
+root, even if a specialized polynomial drops in degree.
 
-### The common-root reconstruction branch is also finite
+For each of these irreducible univariate factors \(T\), work in
+the number field \(\mathbb Q[a]/(T)\). The following exact modular
+witnesses show that \(E\) and the corresponding curve have their
+full degrees in \(z\) and a greatest common divisor of degree one.
+As in the earlier number-field arguments, the Sylvester row rank
+therefore forces a unique \(z\) in the number field, with the
+displayed specialization. This identifies the root at every
+embedding, not just at the modular point.
+\[
+\begin{array}{r|r|r|r|l}
+ \deg T&\text{prime}&a&z&\text{further obstruction}\\ \hline
+60&1009&815&206&d=0\\
+120&1031&529&26&430X+601\\
+160&1009&673&885&869X+236\\
+240&1009&1003&632&816\\
+960&1013&623&801&532,\ 885,\ 690
+\end{array}
+\]
+Here \(d\) in the first row denotes the determinant of the
+two-dimensional reconstruction solve, not the actual cubic
+defect vector.
 
-If \(R_0,R_1\) share a root, the determinant of the
-four-column reconstruction basis vanishes. The same exact
-calculation, now saturating this determinant only by
-the reconstruction guards (not by the determinant itself),
-gives one irreducible factor \(P_c(a,z)\) of bidegree
-\((65,10)\) over \(\mathbb Q\).
+For the degree-60 factor, its unique \(z\) is forbidden.
+Let \(d_0\) be that determinant after removing factors supported
+on the other reconstruction guards. It has bidegree \((30,6)\).
+The exact resultant \(\operatorname{Res}_z(E,d_0)\) is divisible
+by the degree-60 factor. Thus \(E\) has a common root with each
+of \(P_c,d_0\) over the number field. At the displayed modular
+point the three degrees are \(5,10,6\), and
+\(\gcd(E,P_cd_0)\) has degree one. Its Sylvester rank implies that
+the two characteristic-zero common roots must coincide.
+Therefore \(d_0=0\) at the only feasible \(z\), contrary to the
+nonzero reconstruction determinant. This is an exact equality
+in the number field, not an inference of equality from modular zeros.
 
-At the modular point \((a,z)=(3,31)\) modulo 101, the
-reconstruction guards are nonzero. Both \(R_0,R_1\)
-retain degree two and their greatest common divisor
-has degree one, with root 28. The polynomial remainder
-of \(R_0\) by \(R_1\) has degree one at this point.
-Consequently over the function field of \(P_c=0\)
-the common root \(r\) is a rational function
-of \(a,z\), recovered from this linear remainder,
-outside finitely many exceptional points.
+For the degree-120 and degree-160 factors, the reconstruction
+guards are nonzero at the witnesses. Both quadratics \(R_0,R_1\)
+retain degree two and have a unique common linear root
+specializing to \(1,117\), respectively. Thus their common root
+in the number field is uniquely determined. At it,
+\(W_0+\kappa W_1=0\), and \(W_1\ne0\) at both witnesses.
+This determines \(\kappa\), specializing respectively to
+135 and 99. The resulting \(R\) is quadratic at each witness,
+but the remainders of \(W\) modulo \(R\), in the checker’s
+common scaling, are the two nonzero polynomials in the table.
+Neither number-field factor admits an affine quotient.
 
-As before the factorization of the Jacobi sextic
-requires \(D_6(r)-\kappa P_a(r)=0\). Since \(D_6,P_a\)
-are coprime, \(P_a(r)\ne0\) at every viable candidate,
-and hence \(\kappa=D_6(r)/P_a(r)\).
-At the modular point this gives \(\kappa=87\).
-The reconstructed \(R\) retains degree two, but the
-remainder of \(W\) modulo \(R\) is nonzero. Thus at least
-one coefficient of this rational-function remainder is
-not identically zero on \(P_c=0\), ruling out a generic
-candidate on that curve without even using the opposite
-primitive. The exceptional denominator, degree-drop,
-and common-root rank loci are each finite, by the same
-irreducible-curve argument.
+For the degree-240 and degree-960 factors, the coprime
+reconstruction guards are nonzero, and the two Cramer quadratics
+in \(\kappa\) retain degree two with a common linear factor.
+They determine \(\kappa\) uniquely, specializing to 590 and 502.
+In the degree-240 case the reconstructed \(R\) has degree two,
+and the endpoint equation \(R_0(1)\ell(1)-W_0(1)=0\) fails:
+its left side is 816 modulo 1009 in the common scaling.
+It is not necessary to infer an exact clock collision from the
+modular collision at 1.
 
-Combining both branches, all still viable asymmetric
-four-split hulls and primitives in the specified
-misplaced-endpoint chart are confined to a finite
-algebraic set. Each forward parameter pair permits
-at most two hulls; for each such fixed hull the
-opposite primitive pencil likewise permits at most two
-candidates. The affine and symmetric branches were
-already excluded. The actual finite set has not yet
-been enumerated or eliminated, and no unrestricted
-stage lower bound follows from this reduction alone.
-The same optional checker reproduces both curve
-factorizations and their modular rank obstructions.
+For the degree-960 factor the nonsplit-label quadratic has
+distinct roots \(846,38\) modulo 1013. As before, if zero is
+central, the reflected opposite complete hull is
+\((X-1+846)(X-1+38)\) at this specialization.
+If a proper label is central, it is one of
+\((X-1)(X-1+846)\) and \((X-1)(X-1+38)\).
+The first two opposite coefficient minors retain degree three,
+and their resultants in the latter two and the former case
+are \(532,885,690\), respectively. The product of the first
+two is the nonzero norm over the quadratic of nonsplit labels.
+Together with the third nonzero resultant it excludes all
+possible reflected opposite complete hulls in characteristic
+zero. The checker verifies the degrees and denominators at
+each specialization.
+
+This excludes all five factors and completes the exclusion of
+the remaining quadratic branch. The argument did not assume
+nonsymmetry. Combined with the affine, constant and correctly
+placed endpoint exclusions, the common-center
+four-split configuration is impossible in the stated nine-clock
+square-leak, eight-zero-diagonal, rank-zero interior Schur chart.
+No general width-twenty DIRK14 exclusion follows: other split
+counts, other Schur ranks and other clock configurations are
+separate. This is a written exact-arithmetic result, reproduced
+by the shared checker, not a new Lean certificate.

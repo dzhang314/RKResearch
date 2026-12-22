@@ -612,7 +612,7 @@ def check_affine_b_census():
 
 
 def check_quadratic_b_curve():
-    """Exact saturation and generic exclusion of the coprime forward pencil."""
+    """Exclude both quadratic forward pencils using the opposite endpoint."""
     import sympy as s
     from flint import fmpq_mpoly_ctx,fmpq
     X,a,z,k=s.symbols('X a z k')
@@ -694,71 +694,128 @@ def check_quadratic_b_curve():
     assert len(factors)==1 and factors[0][1]==1
     P=factors[0][0]
     assert P.degrees()==(0,210,30,0)
-    # Modular witness on the irreducible characteristic-zero curve.
-    # Both quadratics retain degree two and share just one root.
-    prime,aa,zz,kap=101,3,93,3
+    common_factors=sat(D,guard).factor()[1]
+    assert len(common_factors)==1 and common_factors[0][1]==1
+    Pc=common_factors[0][0]
+    assert Pc.degrees()==(0,65,10,0)
+    prime,aa,zz,kap=101,0,0,0
     def red(c):
         return int(c.numerator)*pow(int(c.denominator),-1,prime)%prime
     def at(f):
         return sum(red(c)*pow(aa,j,prime)*pow(zz,l,prime)*pow(kap,m,prime)
                    for (_,j,l,m),c in f.to_dict().items())%prime
-    assert at(P)==0 and at(guard*D)!=0
-    assert any(red(c) != 0 for c in P.to_dict().values())
     def spec_k(f):
         return s.Poly(sum(red(c)*pow(aa,j,prime)*pow(zz,l,prime)*k**m
                           for (_,j,l,m),c in f.to_dict().items()),k,modulus=prime)
-    f0,g0=spec_k(f),spec_k(g)
-    assert f0.degree()==g0.degree()==2 and s.gcd(f0,g0).degree()==1
-    assert f0.eval(kap)==g0.eval(kap)==0
-    # Recover the common root by positive-power Sylvester rank.
-    rows=[[int((q*s.Poly(k**j,k,modulus=prime)).nth(i))%prime
-           for i in range(4)] for q in (f0,g0) for j in range(2)]
-    assert any(int(s.Matrix([rows[i][1:] for i in ids]).det())%prime
-               for ids in combinations(range(4),3))
     def spec_x(f):
         return s.Poly(sum(red(c)*pow(aa,j,prime)*pow(zz,l,prime)*pow(kap,m,prime)*X**h
                           for (h,j,l,m),c in f.to_dict().items()),X,modulus=prime)
-    R0,W0=spec_x(R),spec_x(W)
-    ell=W0.exquo(R0)
-    b,c=66,39
-    assert R0.monic()==s.Poly((X-b)*(X-c),X,modulus=prime)
-    U0,H0=spec_x(us),spec_x(x*bs)
-    Q=(U0-ell*H0).monic()
-    assert Q.degree()==4 and all(Q.eval(t)!=0 for t in (0,1,aa,b,c))
-    Qref=Q.compose(s.Poly(1-X,X,modulus=prime))
-    D60=s.Poly(sum(red(t)*X**i[0] for i,t in D6.terms()),X,modulus=prime)
-    for p2e,value in zip(((X-1)*(X-1+b),(X-1)*(X-1+c),
-                          (X-1+b)*(X-1+c)),(25,5,94)):
-        p2=s.Poly(p2e,X,modulus=prime)
-        M2=s.Poly(X,X,modulus=prime)*p2
-        S2=p2*Qref-D60.mul_ground(int((p2*Qref).eval(0))
-                                   *pow(int(D60.eval(0))%prime,-1,prime)%prime)
-        w2,b2=pencil_polys(M2,S2)
-        f2,g2=maximal_minors(M2,b2,w2)[:2]
-        assert f2.degree()==g2.degree()==3 and int(f2.resultant(g2))%prime==value
-    print("Quadratic B, coprime pencil: irreducible (210,30) curve; opposite tests cut it to dimension zero.")
-    # The complementary common-root branch is also an irreducible curve.
-    # Saturate the basis determinant by reconstruction guards alone.
-    common_factors=sat(D,guard).factor()[1]
-    assert len(common_factors)==1 and common_factors[0][1]==1
-    Pc=common_factors[0][0]
-    assert Pc.degrees()==(0,65,10,0)
-    aa,zz,kap=3,31,87
-    assert at(Pc)==0 and at(guard)!=0
-    assert any(red(c)!=0 for c in Pc.to_dict().values())
-    r0,r1=spec_x(ck(R,0)),spec_x(ck(R,1))
-    assert r0.degree()==r1.degree()==2
-    common=s.gcd(r0,r1)
-    assert common.degree()==1 and common.eval(28)==0
-    # The common linear root is recovered by a linear remainder,
-    # whose leading coefficient is nonzero at this specialization.
-    assert r0.rem(r1).degree()==1
-    D60,Pa0=[s.Poly(sum(red(t.subs(a,aa))*X**i[0] for i,t in v.terms()),
-                    X,modulus=prime) for v in (D6,Pa)]
-    assert Pa0.eval(28)!=0 and (D60-kap*Pa0).eval(28)==0
-    Rm,Wm=spec_x(R),spec_x(W)
-    assert Rm.degree()==2 and not Wm.rem(Rm).is_zero
-    print("Quadratic B, common-root pencil: irreducible (65,10) curve; generic forward exclusion.")
+    # The opposite primitive must vanish at the misplaced endpoint 1.
+    # Recover it modulo Q from the same forward linear solve; this gives
+    # a much smaller obstruction than a second primitive resultant.
+    r0,r1,w0,w1=ck(R,0),ck(R,1),ck(W,0),ck(W,1)
+    def ev1(f):
+        return sum(coeff(f,i) for i in range(f.degrees()[0]+1))
+    E=sat(ev1(r0)*ev1(w1)-ev1(r1)*ev1(w0),guard)
+    assert E.degrees()==(0,30,5,0)
+    ef=E.factor()[1]
+    assert len(ef)==1 and ef[0][1]==1
+    cp=E.resultant(Pc,'z')
+    p0=E.resultant(P,'z')
+    assert cp.degrees()==(0,584,0,0) and p0.degrees()==(0,1830,0,0)
+    common_projection=cp.factor()[1]
+    coprime_projection=p0.factor()[1]
+    def project_factors(fs,expected):
+        forbidden=cv(a*(a-1)*D6.eval(a))
+        found={}
+        for ff,mult in fs:
+            deg=ff.degrees()[1]
+            if deg<=6:
+                assert (forbidden%ff).is_zero()
+            else:
+                assert mult==1
+                found[deg]=ff
+        assert set(found)==set(expected)
+        return found
+    pcfs=project_factors(common_projection,(60,120,160))
+    pfs=project_factors(coprime_projection,(240,960))
+    def spec_z(f):
+        return s.Poly(sum(red(c)*pow(aa,j,prime)*z**l
+                          for (_,j,l,_),c in f.to_dict().items()),z,modulus=prime)
+    # One number-field lemma suffices for every factor: full degrees and
+    # a degree-one modular gcd bound the characteristic-zero gcd by one.
+    # A vanished exact resultant then gives a unique root in that field,
+    # with the indicated reduction (positive-power Sylvester rank).
+    def unique_z(Pf,curve,degree):
+        assert at(Pf)==0 and any(red(c)!=0 for c in Pf.to_dict().values())
+        cm,em=spec_z(curve),spec_z(E)
+        assert cm.degree()==degree and em.degree()==5
+        zm=s.gcd(cm,em)
+        assert zm.degree()==1 and zm.eval(zz)==0
+
+    # Degree 60 is entirely a singular reconstruction. Avoid enormous
+    # number-field rational expressions by a second exact resultant.
+    prime,aa,zz,kap=1009,815,206,0
+    unique_z(pcfs[60],Pc,10)
+    d0=sat(d,cv(den*vden)*u0*L)
+    assert d0.degrees()==(0,30,6,0)
+    assert (E.resultant(d0,'z')%pcfs[60]).is_zero()
+    em,pm,dm=map(spec_z,(E,Pc,d0))
+    assert dm.degree()==6
+    assert s.gcd(em,pm*dm).degree()==1
+    # Both gcds in the number field are nonconstant, so they share their
+    # unique root: d0=0 and consequently the forbidden determinant d=0.
+
+    for degree,prime,aa,zz,root,kap,rem in (
+            (120,1031,529,26,1,135,(430,601)),
+            (160,1009,673,885,117,99,(869,236))):
+        unique_z(pcfs[degree],Pc,10)
+        assert at(guard)!=0
+        r0m,r1m,w0m,w1m=map(spec_x,(r0,r1,w0,w1))
+        assert r0m.degree()==r1m.degree()==2
+        rm=s.gcd(r0m,r1m)
+        assert rm.degree()==1 and rm.eval(root)==0
+        assert w1m.eval(root)!=0
+        assert (w0m+kap*w1m).eval(root)==0
+        r,w=spec_x(R),spec_x(W)
+        assert r.degree()==2
+        rr=w.rem(r)
+        assert tuple(int(rr.nth(i))%prime for i in (1,0))==rem
+
+    for degree,prime,aa,zz,kap in ((240,1009,1003,632,590),
+                                   (960,1013,623,801,502)):
+        unique_z(pfs[degree],P,30)
+        assert at(guard*D)!=0
+        f0,g0=spec_k(f),spec_k(g)
+        assert f0.degree()==g0.degree()==2
+        kg=s.gcd(f0,g0)
+        assert kg.degree()==1 and kg.eval(kap)==0
+        r,w=spec_x(R),spec_x(W)
+        assert r.degree()==2
+        ell=w.exquo(r)
+        if degree==240:
+            # A collision at 1 alone is not a modular nonvanishing
+            # certificate; the exact endpoint identity provides one.
+            residual=spec_x(r0).eval(1)*ell.eval(1)-spec_x(w0).eval(1)
+            assert int(residual)%prime==816
+            continue
+        b,c=846,38
+        assert r.monic()==s.Poly((X-b)*(X-c),X,modulus=prime)
+        Q=(spec_x(us)-ell*spec_x(x*bs)).monic()
+        assert Q.degree()==4 and all(Q.eval(t)!=0 for t in (0,1,aa,b,c))
+        Qref=Q.compose(s.Poly(1-X,X,modulus=prime))
+        D60=s.Poly(sum(red(t)*X**i[0] for i,t in D6.terms()),X,modulus=prime)
+        for p2e,value in zip(((X-1)*(X-1+b),(X-1)*(X-1+c),
+                              (X-1+b)*(X-1+c)),(532,885,690)):
+            p2=s.Poly(p2e,X,modulus=prime)
+            M2=s.Poly(X,X,modulus=prime)*p2
+            S2=p2*Qref-D60.mul_ground(int((p2*Qref).eval(0))
+                                       *pow(int(D60.eval(0))%prime,-1,prime)%prime)
+            w2,b2=pencil_polys(M2,S2)
+            f2,g2=maximal_minors(M2,b2,w2)[:2]
+            assert f2.degree()==g2.degree()==3 and int(f2.resultant(g2))%prime==value
+    print("Opposite endpoint obstruction: all five non-forbidden projection factors excluded.")
+
 
 
 if __name__ == "__main__":

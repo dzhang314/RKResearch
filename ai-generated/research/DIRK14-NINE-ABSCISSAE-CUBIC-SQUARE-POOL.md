@@ -2932,3 +2932,52 @@ equations require \(b=f_9=0\). For the earlier-completion
 chronology \(s=0\) and \(y=a\), the formula recovers the
 previous expression for the ninth diagonal. This is
 a necessary exact test, not a new exclusion.
+
+### The ninth read of the fourth primitive cannot vanish
+
+In the preceding misplaced-origin chart, suppose \(Z_9=0\),
+where \(Z=Av\). The ninth-row compatibility then gives
+\(A_{98}=0\) and \((LZ)_9=0\).
+The first copy of \(a\) is at or before row 7, as just
+proved. If \(k\) is already complete by row 7, the zero
+reads of \(LZ\) through 7 and at 9 include both copies of
+\(a,k\) and three split sites. In its representation
+\(d(T(C)\mathbf1+D(C)d)\in F_7\) the two pairs force
+\(D(a)=D(k)=0\), so \(D=0\); the five distinct abscissae
+then force \(T=0\). This contradicts \((LZ)_8\ne0\).
+Thus \(k\) completes at 8.
+
+Let \(y=c_7\). It cannot be \(k\) by the already proved
+contrast \(c_7\ne c_8\). If \(y\) is split, the first copy of
+\(a\) is strictly before 7. The relation \(U=(C-yI)v+sZ\)
+at row 9 yields \(v_9=0\) because \(a\ne y\).
+The two copies of \(a\) then force \(p(a)=q(a)=0\)
+for \(v=p(C)\mathbf1+q(C)d\).
+The strict prefix contains three split sites. The polynomial
+\((p+hq)/(X-a)\) has degree at most three and vanishes
+there and at zero. Thus \(p+hq=0\), contradicting \(v_7\ne0\)
+at the split \(y\).
+
+The only remaining possibility is that row 7 is the first
+\(a\). The strict prefix now contains all four split sites
+and the first \(k\). Write \(Z=(Jp)(C)\mathbf1+r(C)d\).
+The four splits and zero force \(p+hq=0\). The two zero
+reads of \(Z\) on \(a\) give \(r(a)=Jp(a)=0\), and the
+four splits, \(a\), and zero give \(Jp+hr=0\).
+Since \(h(0)=0\), anchored primitive divisibility gives
+\(r(0)=0\), so \(r\) is a nonzero multiple of \(X(X-a)\).
+In particular \(r(k)\ne0\). The first \(k\)-read of \(Z\)
+then forces its cubic value to be \(h(k)\).
+It follows that all five proper reads in rows 2–6 have
+cubic values given by \(h\). But the anchored third
+starting at row 5 is \(d-\widetilde h(C)\mathbf1\)
+after normalization: the pure case would require an
+earlier active origin. Its zero reads at rows 2–4 and
+the literal origin force \(\widetilde h=h\), by degree
+three and the distinctness of those clocks. Its fifth
+read would therefore also be zero, a contradiction.
+
+Thus \(Z_9\ne0\) throughout the remaining chart. Only the
+exceptional value \(s=2\) in the preceding compatibility
+can still leave the ninth diagonal undetermined by that
+test. This does not close the other chronologies.

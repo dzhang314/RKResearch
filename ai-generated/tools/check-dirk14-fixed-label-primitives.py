@@ -143,6 +143,91 @@ def check_jacobi_hull():
     print("210 Jacobi-hull resultant factors nonzero modulo 1009.")
 
 
+def check_mirrored_wrong_endpoints():
+    """One-variable exclusion: central 1/2 and reflected complete pairs."""
+    a = sp.Symbol("a")
+    K = sp.QQ.frac_field(a)
+
+    def pp(f):
+        return sp.Poly(f, X, domain=K)
+    D5,D6 = [pp(sp.Poly(sp.jacobi(n,1,1,2*X-1), X).monic().as_expr())
+             for n in (5,6)]
+    kappa = sp.cancel((a-sp.Rational(1,2))*D6.as_expr().subs(X,a)
+                      /D5.as_expr().subs(X,a))
+    T = pp(X-sp.Rational(1,2))*D6-D5.mul_ground(kappa)
+    Q = T.exquo(pp((X-a)*(X-1+a)*(X-sp.Rational(1,2))))
+    p = pp((X-1)*(X-a))
+    M = pp(X)*p
+    S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
+    W0,B0 = pencil_polys(M,S)
+
+    # The exclusions a=0,1,1/2, D5(a)=0 and Q(0)=0 are geometric.
+    guard = sp.Poly(a*(a-1)*(2*a-1)
+                    *sp.numer(sp.cancel(D5.as_expr().subs(X,a)))
+                    *sp.numer(sp.cancel(Q.eval(0))), a, domain=sp.QQ)
+    def saturate(f):
+        f = sp.Poly(f, a, domain=sp.QQ)
+        assert not f.is_zero
+        while (d := sp.gcd(f,guard)).degree() > 0:
+            f = f.exquo(d)
+        return f.monic()
+
+    # Clear all rational-function denominators; no permitted zero is lost.
+    den = sp.lcm_list([sp.denom(c) for z in (W0,B0) for c in z.all_coeffs()])
+    assert saturate(den).degree() == 0
+    def clear(f):
+        return sp.Poly(sp.cancel(f.as_expr()*den),X,domain=sp.QQ.poly_ring(a))
+    minors = maximal_minors(*map(clear,(M,B0,W0)))
+    ps = []
+    for d in minors:
+        content,prim = d.primitive()
+        assert saturate(content).degree() == 0 and prim.degree() == 3
+        ps.append(prim.set_domain(K))
+    resultants = [sp.Poly(sp.numer(sp.cancel(sp.resultant(f,g,u))),a,domain=sp.QQ)
+                  for f,g in combinations(ps,2)]
+    remaining = saturate(reduce(sp.gcd,resultants))
+    assert remaining.degree() == 48
+    # Exact factorization over QQ: the residual factor is irreducible.
+    assert [(f.degree(),m) for f,m in sp.factor_list(remaining)[1]] == [(48,1)]
+
+    # A single good specialization in the number field proves a nonzero
+    # cofactor, and then a nonzero necessary split-product minor.
+    prime, A = 1009, 912
+    def red(c):
+        c = sp.Rational(c)
+        return int(c.p)*pow(int(c.q),-1,prime)%prime
+    def specP(f):
+        return sp.Poly(sum(red(sp.cancel(c.subs(a,A)))*X**k[0]
+                           for k,c in f.terms()),X,modulus=prime)
+    assert sum(red(c)*pow(A,k[0],prime) for k,c in remaining.terms())%prime == 0
+    assert red(den.subs(a,A)) != 0 and red(guard.eval(A)) != 0
+    M0,Q0,D60 = map(specP,(M,Q,D6))
+    assert sp.gcd(M0,M0.diff()).degree() == 0
+    p0 = M0.exquo(sp.Poly(X,X,modulus=prime))
+    S0 = p0*Q0-D60.mul_ground(int((p0*Q0).eval(0))
+                              *pow(int(D60.eval(0))%prime,-1,prime)%prime)
+    W00,B00 = pencil_polys(M0,S0)
+    ds = maximal_minors(M0,B00,W00)
+    f,g = ds[:2]
+    assert f.degree() == g.degree() == 3
+    common = sp.gcd(f,g)
+    assert common.degree() == 1
+    U = (-int(common.nth(0))*pow(int(common.nth(1))%prime,-1,prime))%prime
+    assert U == 410 and all(d.eval(U) == 0 for d in ds)
+    # Five rows determine the five positive powers in the evaluation vector.
+    rows = [[int((j*sp.Poly(u**k,u,modulus=prime)).nth(i))%prime
+             for i in range(6)] for j in (f,g) for k in range(3)]
+    assert any(int(sp.Matrix([r[1:] for r in selected]).det())%prime != 0
+               for selected in combinations(rows,5))
+
+    H = -sp.Poly(X,X,modulus=prime)*(B00+M0.diff().mul_ground(2*U))
+    reflected = sp.Poly(H.as_expr().subs(X,1-X),X,modulus=prime)
+    r1,r2 = (H*reflected).rem(Q0),D60.rem(Q0)
+    assert (int(r1.nth(0))*int(r2.nth(1))-int(r1.nth(1))*int(r2.nth(0)))%prime == 706
+    print("Mirrored wrong-endpoints: residual irreducible degree 48; split-product minor 706 mod 1009.")
+
+
 if __name__ == "__main__":
     check()
     check_jacobi_hull()
+    check_mirrored_wrong_endpoints()

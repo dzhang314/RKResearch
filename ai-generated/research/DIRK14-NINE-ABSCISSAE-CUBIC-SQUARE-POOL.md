@@ -3239,3 +3239,84 @@ This is an exact nonvanishing certificate and a necessary
 algebraic restriction, not an enumeration of the exceptional
 hulls or a proof that the real subset is empty. The checker
 is the same fixed-label script linked above.
+
+### The reflected complete-pair layout at a symmetric center is excluded
+
+There is no four-split tableau in this chart with both endpoints
+on the wrong sides, central abscissa \(\xi=1/2\), and complete
+pairs related by reflection:
+\[
+        p=(X-1)(X-a),\qquad q=X(X-1+a).
+\]
+No reflection symmetry of the tableau or of its individual
+weights is assumed. The hypothesis concerns only the complete
+abscissae. In particular \(a\ne0,1,1/2\).
+Since the central abscissa is a root of \(T\),
+\(\tau=1/2\). The root \(a\) determines
+\[
+ \kappa=\frac{(a-1/2)D_6(a)}{D_5(a)},\qquad
+ Q=\frac{(X-1/2)D_6-\kappa D_5}
+          {(X-a)(X-1+a)(X-1/2)} .
+\]
+Here \(D_5(a)\ne0\): if it vanished, the hull equation
+and \(a\ne1/2\) would give the forbidden \(D_6(a)=0\).
+Also \(Q(0)\ne0\) by distinctness of the split abscissae.
+All the input polynomials of the forward pencil are now
+rational functions of the single variable \(a\).
+
+First, take the six pairwise resultants of its four maximal
+minors, after denominator clearing and removing content in
+\(a\). The exact calculation in the fixed-label checker
+verifies that every removed denominator or content factor
+has its zeros among
+\[
+ a(a-1)(2a-1)D_5(a)\operatorname{num}(Q(0))=0,
+\]
+which is excluded. The greatest common divisor of the six
+resultants, after removing the same forbidden factors, is
+an irreducible polynomial \(P\) of degree 48 over
+\(\mathbb Q\). Thus any remaining \(a\) is a root of \(P\).
+
+Second, the two normalized primitives must have the same
+coefficient parameter \(u\) when written in their respective
+coordinates \(X\) and \(1-X\). To prove this, work in
+\(\mathbb Q[a]/(P)\). A witness modulo 1009 at
+\(a=912\) (a root of the reduction of \(P\)) gives the
+gcd of the first two unscaled pencil minors as a linear
+polynomial with root \(u=410\). Both minors are cubic there.
+Consequently the six coefficient rows of their multiples
+by \(1,u,u^2\), regarded as rows in degrees zero through five,
+have a nonzero five-row minor in columns one through five.
+The checker verifies this modulo 1009. The same minor is
+nonzero in the number field: all denominators are invertible
+at this specialization, and \(P\) is irreducible.
+At an actual solution the evaluation column
+\((1,u,\ldots,u^5)^\mathsf T\) must be annihilated by all
+six rows. The nonzero minor determines its last five
+entries uniquely in the number field, and the determined
+\(u\) specializes to 410. The reflected orientation has
+exactly the same normalized equation (the split hull is
+invariant under reflection), so its parameter is the same.
+
+Finally, let \(h=-XB\) for this unique normalized parameter.
+The actual opposite cubic is proportional to \(h(1-X)\).
+The split-product relation requires the two remainders
+\[
+       h(X)h(1-X)\bmod Q,\qquad D_6\bmod Q
+\]
+to be proportional. However the minor of these two
+coefficient columns on degrees zero and one is 706 at the
+same specialization modulo 1009. This proves that the
+minor is nonzero in the number field, and hence under every
+embedding corresponding to a root of \(P\). It contradicts
+proportionality. This excludes the stated layout over the
+reals without isolating the roots of the degree-48 polynomial.
+The modular calculation certifies nonvanishing in a
+characteristic-zero number field; it is not a claim that a
+finite-field exclusion by itself lifts to the reals.
+
+This eliminates a symmetric-abscissa **subcase** of the
+remaining four-split chart. Other central abscissae and
+nonreflected complete-pair choices are not eliminated by
+this argument. No unrestricted stage bound or Lean
+certificate is asserted.

@@ -3659,3 +3659,114 @@ opposite resultant values exactly. This is a scoped
 exclusion of all reflection-invariant nine-abscissa hulls
 in the four-split misplaced-endpoint case, not an
 unrestricted DIRK stage-count improvement.
+
+### Reconstructing the hull from the forward primitive, without split labels
+
+An alternative to eliminating over all choices of the four
+split labels is to use the primitive itself as the parameter.
+This reduction applies throughout the remaining
+misplaced-endpoint chart, without symmetry assumptions.
+Reflect if necessary so that endpoint \(1\) is complete
+left, with the other complete label \(a\ne0,1\).
+Write \(p=(X-1)(X-a)\).
+
+In the forward primitive identity
+\(F-\ell F'=\lambda pQ+\alpha\Pi\), the last term
+is a nonzero scalar multiple of \(D_6\), because
+\(p(0)Q(0)\ne0\) and \(F(0)=F'(0)=0\).
+Normalize by that scalar, retaining the name \(F\)
+for the normalized primitive:
+\[
+ F-\ell F'=\lambda pQ+D_6,\qquad
+ F'=XpB,\qquad F(0)=0,
+ \qquad \deg B\le2.
+\]
+In particular \(F(a)=D_6(a)\) and \(F(1)=D_6(1)\).
+These two conditions on the three coefficients of \(B\)
+are independent: the determinant of the columns for
+its constant and linear coefficients is
+\[
+ \det\begin{pmatrix}
+ \int_0^a Xp\,dX&\int_0^a X^2p\,dX\\
+ \int_0^1 Xp\,dX&\int_0^1 X^2p\,dX
+ \end{pmatrix}=\frac{a^3(a-1)^3}{120}\ne0 .
+\]
+Thus, at fixed \(a\), the whole normalized primitive is
+determined by the quadratic coefficient \(z\) of \(B\).
+
+Define
+\[
+ H=XB,\qquad U=(F-D_6)/p,\qquad
+ P_a=\frac{D_5-D_5(a)D_6/D_6(a)}{X-a}.
+\]
+The first two polynomials are well defined, and the last
+is polynomial of degree at most five. The Jacobi hull
+equation at \(a\) gives
+\[
+       \frac{T}{X-a}=D_6-\kappa P_a
+          =(U-\ell H)R,
+\]
+where \(R\) is a quadratic incorporating the nonzero
+normalization \(\lambda\), and its two roots are the
+other nonsplit proper labels. In particular
+\(U-\ell H=\lambda Q\).
+At all split labels \(H\ne0\), by the nonzero cubic
+pair product. Hence \(\gcd(U,H)=1\).
+This gives the linear congruence
+\[
+             R\equiv U^{-1}(D_6-\kappa P_a)\pmod H.
+\]
+
+If \(z\ne0\), then \(H\) has degree three, so
+the quadratic \(R=R_0+\kappa R_1\) is uniquely
+determined by this congruence. Its coefficients are
+affine in \(\kappa\). Divisibility
+\(R\mid D_6-\kappa P_a\) is necessary. Pseudodivision
+of the degree-six polynomial by the quadratic gives
+two remainder coefficients of degree at most six in
+\(\kappa\): there are at most five division steps,
+each multiplying by an affine leading coefficient.
+Only \(\kappa\) with a degree-two \(R\) are permitted.
+
+At least one remainder coefficient is nonzero as a
+polynomial in \(\kappa\). Otherwise the quadratic
+would divide \(D_6-\kappa P_a\) over
+\(\mathbb R(\kappa)\). The latter degree-six polynomial
+is irreducible over that field: \(D_6,P_a\) are coprime
+by the coprimality of consecutive Jacobi polynomials and
+\(D_6(a)\ne0\); their linear combination is primitive
+and irreducible as a polynomial linear in \(\kappa\)
+over \(\mathbb R[X]\). Its leading coefficient in
+\(X\) is one, so irreducibility is preserved on
+passing to \(\mathbb R(\kappa)[X]\).
+If the leading quadratic coefficient of \(R\) is
+identically zero, there are no permitted candidates.
+
+Consequently at fixed \((a,z)\) with \(z\ne0\)
+there are at most six values of \(\kappa\).
+For each, polynomial division recovers
+\(U-\ell H=(D_6-\kappa P_a)/R\);
+its difference from \(U\), divided by \(H\),
+must be affine. This recovers \(\ell\), and then
+the monic \(Q\), the complete hull and remaining
+nonsplit labels, without choosing split labels.
+The additional opposite and central tests can be applied
+after this reconstruction.
+
+If \(z=0\), the two endpoint conditions still fix
+\(B\) uniquely at each \(a\). If \(\deg H=2\),
+the congruence fixes the remainder of \(R\) modulo
+\(H\), leaving one free coefficient in addition to
+\(\kappa\); if \(\deg H=1\), it leaves two.
+These exceptional lower-degree cases are retained,
+not covered by the six-candidate count. For example,
+\(B\) constant requires
+\[
+ (2a-1)D_6(a)-a^3(2-a)D_6(1)=0,
+\]
+so even that exceptional case has only finitely many
+possible \(a\) (the polynomial is nonzero of degree seven).
+The determinant and pseudoremainder calculation are
+checked by the same fixed-label script. This is an
+alternative finite-fiber parametrization, not a finite
+enumeration of the two continuous parameters \((a,z)\).

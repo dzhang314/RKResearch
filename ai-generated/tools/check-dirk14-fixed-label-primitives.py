@@ -99,6 +99,47 @@ def check():
     print("Two-candidate witness, 12 planted cases, zero case and 12 fixed Jacobi-form screens passed.")
 
 
+def check_endpoint_normalization():
+    """Label-free forward primitive reconstruction and six-candidate cap."""
+    a,kappa,z = sp.symbols("a kappa z")
+    p = (X-1)*(X-a)
+    M = X*p
+    basis = [primitive(M*X**i) for i in range(3)]
+    rows = sp.Matrix([[f.subs(X,t) for f in basis] for t in (a,1)])
+    assert sp.factor(rows[:, :2].det()) == a**3*(a-1)**3/120
+    D5,D6 = [sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic() for n in (5,6)]
+    assert sp.gcd(D5,D6).degree() == 0
+    count = 0
+    for t in (sp.Rational(1,3),sp.Rational(2,3),-1,2,sp.Rational(3,5),-sp.Rational(2,3)):
+        if D6.eval(t)==0:
+            continue
+        p0 = sp.Poly(p.subs(a,t),X,domain=sp.QQ)
+        mat = rows.subs(a,t)
+        for v in (1,2,-1):
+            b0,b1 = mat[:,:2].inv()*(sp.Matrix([D6.eval(t),D6.eval(1)])-v*mat[:,2])
+            H = sp.Poly(X*(b0+b1*X+v*X**2),X,domain=sp.QQ)
+            F = sp.Poly(primitive((p0*H).as_expr()),X,domain=sp.QQ)
+            U = (F-D6).exquo(p0)
+            if sp.gcd(U,H).degree()!=0:
+                continue
+            Pa = (D5-D6.mul_ground(D5.eval(t)/D6.eval(t))).exquo(sp.Poly(X-t,X,domain=sp.QQ))
+            inv = sp.invert(U,H)
+            R0 = (D6*inv).rem(H)
+            R1 = (-Pa*inv).rem(H)
+            K = sp.QQ.poly_ring(kappa)
+            R = sp.Poly(R0.as_expr()+kappa*R1.as_expr(),X,domain=K)
+            V = sp.Poly(D6.as_expr()-kappa*Pa.as_expr(),X,domain=K)
+            assert (U.set_domain(K)*R-V).rem(H.set_domain(K)).is_zero
+            if R.degree()!=2:
+                continue
+            remainder = V.prem(R)
+            assert not remainder.is_zero
+            assert all(sp.Poly(c,kappa).degree() <= 6 for c in remainder.all_coeffs())
+            count += 1
+    assert count == 18
+    print("Endpoint normalization: exact rank determinant and 18 primitive pencil screens.")
+
+
 def check_jacobi_hull():
     """Nonvanishing modulo 1009 of every factor of the symmetric eliminant."""
     prime = 1009
@@ -373,6 +414,7 @@ def check_asymmetric_center():
 if __name__ == "__main__":
     from sys import argv
     check()
+    check_endpoint_normalization()
     check_jacobi_hull()
     check_symmetric_split()
     if "--asymmetric-center" in argv:

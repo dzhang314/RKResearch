@@ -3523,3 +3523,63 @@ that every remaining tableau in this chart with
 \(\tau=1/2\) must have \(1/2\) among its four split
 labels; it does not exclude the symmetric hull when
 the midpoint is split.
+
+### The nonsplit triple cannot contain a reflected pair in a symmetric hull
+
+The remaining symmetric hulls have the midpoint split. If two
+nonsplit proper labels are reflected about \(1/2\), their
+triple has the form \(a,1-a,b\), where \(b\) is a
+root of the same quartic \(D\) as above. Only the split
+hull changes:
+\[
+                    Q=\frac{(X-1/2)D}{X-b}.
+\]
+Of the two complete pairs, at least one contains an
+incorrect endpoint. Reflect to make that endpoint one.
+Up to exchanging \(a,1-a\), the possible layouts now are
+\[
+\begin{array}{c|cc}
+\text{central clock}&p(X)&q(1-X)\\ \hline
+b &(X-1)(X-a)&(X-1)(X-a)\\
+1-a &(X-1)(X-a)&(X-1)(X-1+b)\\
+0 &(X-1)(X-a)&(X-a)(X-1+b)\\
+0 &(X-1)(X-b)&(X-a)(X-1+a).
+\end{array}
+\]
+In the second row, reflection is used if necessary to put
+the nonsplit member of the reflected pair on the left.
+For the endpoint center case, both proper complete
+labels on the right are the two other nonsplit labels.
+
+The preceding forward-norm and residue-field argument
+can be applied with this new split hull. In the
+first three rows the saturation leaves one irreducible
+degree-180 factor in \(a\); its root modulo 1009
+at \(a=25\) gives \(b=497\) by the same three-column
+nonzero-minor test. The first two opposite maximal
+minors are cubic, with resultants respectively
+761, 408 and 929 modulo 1009. This rules out all
+three layouts under every embedding of the number
+field.
+
+The last row has forward hull \((X-1)(X-b)\).
+The only additional possible denominator/content zeros
+are \(b=0,1\), which are forbidden by distinctness.
+The saturated forward norm factor is irreducible of
+degree 168. At its root \(a=228\) modulo 1009,
+the rank test uniquely determines \(b\) in the
+number field with specialization 124. The first two
+opposite cubic minors have resultant 959 modulo
+1009. All four modular tests prove nonvanishing
+of characteristic-zero quantities as before, with
+no direct inference of real infeasibility from finite
+field infeasibility.
+
+This excludes the entire nonsplit triple containing a
+reflected pair. The remaining symmetric hull must
+therefore split the midpoint and have exactly one
+nonsplit label from each of the three reflected pairs.
+The opposite members of those pairs are then the
+other three split labels. The shared optional checker
+verifies all the norm, guard, irreducibility and
+residue-field tests above.

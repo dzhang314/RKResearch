@@ -241,7 +241,7 @@ def check_symmetric_split():
 
 
 def check_asymmetric_center():
-    """All asymmetric splits with 1/2 among the nonsplit roots."""
+    """Symmetric hulls whose nonsplit triple contains the midpoint or a pair."""
     # FLINT makes the exact multivariate resultants compact and fast.
     from flint import fmpq_mpoly_ctx, fmpq
     a,b = sp.symbols("a b")
@@ -254,19 +254,20 @@ def check_asymmetric_center():
     kappa = sp.cancel((a-half)*D6.as_expr().subs(X,a)/D5.as_expr().subs(X,a))
     T = pp(X-half)*D6-D5.mul_ground(kappa)
     D = T.exquo(pp((X-a)*(X-1+a)*(X-half)))
-    Q = (pp(X-1+a)*D).quo(pp(X-b))  # exact at every root b of D
+    Q_half_nonsplit = (pp(X-1+a)*D).quo(pp(X-b))
+    Q_pair_nonsplit = (pp(X-half)*D).quo(pp(X-b))  # exact at every root b of D
     ctx = fmpq_mpoly_ctx.get(["a","b","u"])
     def convert(f):
         return ctx.from_dict({k:fmpq(int(c.p),int(c.q))
                               for k,c in sp.Poly(f,a,b,u).terms()})
-    guard = convert(a*(a-1)*(2*a-1)
+    guard = convert(a*(a-1)*(2*a-1)*b*(b-1)
                     *sp.numer(sp.cancel(D5.as_expr().subs(X,a)))
                     *sp.numer(sp.cancel(D.eval(0))))
     def saturate(f):
         while not (d := f.gcd(guard)).is_constant():
             f = f/d
         return f
-    def certify(p,degree,prime,A,B,opposites):
+    def certify(Q,p,degree,prime,A,B,opposites):
         p = pp(p)
         M = pp(X)*p
         S = p*Q-D6.mul_ground((p*Q).eval(0)/D6.eval(0))
@@ -298,7 +299,7 @@ def check_asymmetric_center():
                 assert k==0
                 coeff[j]=(coeff.get(j,0)+red(c)*pow(A,i,prime))%prime
             return sp.Poly(sum(v*b**i for i,v in coeff.items()),b,modulus=prime)
-        assert aev(P).is_zero and aev(guard).degree()==0 and not aev(guard).is_zero
+        assert aev(P).is_zero and aev(guard).eval(B) != 0
         Dmod = aev(Dfl)
         assert Dmod.degree()==4 and Dmod.eval(B)==0
         rs = [aev(r).rem(Dmod) for r in us]
@@ -326,15 +327,25 @@ def check_asymmetric_center():
     # The forward root a is the proper nonsplit root paired with 1.
     # After reflection the other complete pair can use 1-b, half,
     # or both of those proper roots.
-    certify((X-1)*(X-a),180,1009,891,901,[
+    certify(Q_half_nonsplit,(X-1)*(X-a),180,1009,891,901,[
         ((X-1)*(X-(1-901)),460),
         ((X-1)*(X-505),541),
         ((X-505)*(X-(1-901)),50),
     ])
     # If 1 is paired with the half, the opposite complete pair
     # consists of the other two proper nonsplit roots.
-    certify((X-1)*(X-half),48,1013,20,352,[
+    certify(Q_half_nonsplit,(X-1)*(X-half),48,1013,20,352,[
         ((X-(1-20))*(X-(1-352)),205),
+    ])
+
+    # Midpoint split, nonsplit triple {a,1-a,b}.
+    certify(Q_pair_nonsplit,(X-1)*(X-a),180,1009,25,497,[
+        ((X-1)*(X-25),761),
+        ((X-1)*(X-(1-497)),408),
+        ((X-25)*(X-(1-497)),929),
+    ])
+    certify(Q_pair_nonsplit,(X-1)*(X-b),168,1009,228,124,[
+        ((X-228)*(X-(1-228)),959),
     ])
 
 

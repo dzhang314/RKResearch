@@ -2981,3 +2981,49 @@ Thus \(Z_9\ne0\) throughout the remaining chart. Only the
 exceptional value \(s=2\) in the preceding compatibility
 can still leave the ninth diagonal undetermined by that
 test. This does not close the other chronologies.
+
+### The exceptional ninth-row value has a central test and cannot occur when row 7 is the first copy of \(a\)
+
+Keep the same chart and suppose \(s=2\) in
+\(U=(C-yI)v+sZ\), \(Z=Av\).
+Writing \(M=C-yI\), the identity \(AU=MZ+AZ\) yields
+the exact column relation
+\[
+                         LZ=-M^2 Z+(M-A)AU.
+\]
+Indeed \(LZ=M AZ-A MZ-A^2Z\), and substitution cancels
+the two mixed terms. The anchored fifth \(U\) starts
+at 10, with zero diagonals at 10 and 11, so \(AU\)
+vanishes through 10 and \(A^2U\) through 11.
+The \(F_7\) column \(LZ\), determined at fixed stage data
+by its vanishing prefix through 7 and its eighth read,
+therefore has the additional fixed-data tests
+\[
+ \begin{aligned}
+    (LZ)_i &= -(c_i-y)^2 Z_i &&(i=8,9,10),\\
+    (LZ)_{11}&=-(\xi-y)^2 Z_{11}+(\xi-y)(AU)_{11}.
+ \end{aligned}
+\]
+The last two equations do not contain the free ninth
+diagonal. They use the actual primitive \(AU\) with
+its corrected scalar part when zero is misplaced.
+
+If \(y=a\), the ninth read of \(LZ\) is zero.
+If \(k\) completed by row 7, these zeros through 7
+and at 9 include both complete pairs and three splits.
+As in the ninth-read argument above, they would force
+\(LZ=0\), contrary to the eighth read. Hence \(k\)
+completes at 8. The strict prefix of \(v\) then contains
+the four splits and the first copy of \(k\).
+Write \(LZ=d(T(C)\mathbf1+D(C)d)\). Its two zero
+reads at \(a\) give \(T(a)=D(a)=0\); the four split
+zeros and \(a\) give \(T+hD=0\).
+Since \(LZ\ne0\), the affine \(D\) is a nonzero
+multiple of \(X-a\). The first \(k\)-read, also zero,
+now forces \(d_i=h(k)\) there.
+All five earlier proper reads thus agree with the split
+cubic. The anchored third would agree with \(h\) at the
+three distinct earlier abscissae and at zero, and hence
+also have zero fifth read. This is impossible.
+Thus \(s=2\) cannot occur with \(y=a\). The other
+exceptional chronologies remain open.

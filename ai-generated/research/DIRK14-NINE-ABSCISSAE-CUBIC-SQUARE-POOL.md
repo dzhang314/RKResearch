@@ -5354,7 +5354,7 @@ At \(\xi\) use \(d_{10}+d_{11}=\Sigma(\xi)\) to obtain
 Both matched leading reads are nonzero and the
 center is proper. The last two equations imply (**).
 
-### Finite algebraic center set for the correct coprime-linear case
+### The correct coprime-linear configuration is entirely excluded
 
 For coprime linears write \(G=Xh,H=(X-1)h^\ast\),
 with the now-pinned degrees \(\deg h=\deg h^\ast=4\).
@@ -5387,74 +5387,33 @@ Its five augmented maximal minors must vanish.
 Each is homogeneous of degree four in that left
 coefficient group and of degree at most four in \(\xi\).
 
-Use the same homogeneous coefficient matrices with
-five coefficient variables on each side. At bidegree
-\((4,2)\), multiply the ten bilinear equations by
-all monomials of bidegree \((3,1)\), and the five
-primitive minors by all monomials of bidegree
-\((0,2)\). This gives 1,825 rows and 1,050 columns.
-The matrix has full column rank at \(\xi=2\)
-modulo 1009. A selected square submatrix has
-980 physical rows, 55 calibration rows and 15
-primitive rows, of degree at most 1, 5 and 4
-in \(\xi\), respectively. Its determinant is
-therefore a nonzero polynomial over the rationals
-of degree at most
-\[
-                       980+55\cdot5+15\cdot4=1315 .
-\]
-At any actual candidate the evaluated bidegree
-monomial vector is nonzero and annihilated by
-this square matrix. Thus every candidate center
-is algebraic of degree at most 1,315, and there
-are at most 1,315 distinct possible centers for
-this entire correct-endpoint coprime-linear case.
-This is finiteness, not enumeration or a claim
-that any of the roots is a viable tableau.
-
-The special midpoint can already be excluded.
-At \(\xi=1/2\) and bidegree \((4,3)\) the same
-construction gives 5,425 rows and 2,450 columns.
-This matrix also has full column rank modulo
-1009 (using the residue 505 for \(1/2\)).
-All coefficients are reductions of the specialized
-rational equations with denominators invertible
-at that prime. A full-rank reduced square minor
-therefore proves full column rank of the rational
-matrix at the actual midpoint. No real solution
-at that center is possible.
-
-Both finite-rank computations are reproduced by
-check_correct_coprime_center_finiteness under
---joint-moments. This uses the same homogeneous
-matrix principle as the two smaller closed
-endpoint cases. The rational center polynomial
-has not yet been explicitly constructed or
-factored, and the proper shared-factor case
-remains open. No unrestricted stage bound changes.
-
-### The correct coprime-linear configuration is entirely excluded
-
-The previous finite-center reduction can be completed
-by two polynomial minors and one rank specialization.
-This eliminates the remaining coprime-linear six-split
-configuration, not the shared-factor one.
-
-Use the same ten bilinear equations, including (**)
-in its leading-coefficient form, and the five
-forward primitive compatibility minors.
-There are two useful homogeneous coefficient matrices:
+There are two useful homogeneous coefficient matrices,
+with five coefficient variables on each side:
 
 * At bidegree \((5,1)\), use just the ten bilinear
   equations. Multiplication by the left monomials of
   degree four gives 700 rows and 630 columns.
   Select a full-column minor \(S\) at the modular
   specialization \(\xi=2\) (prime 1009).
-  The row-degree bound on its determinant is 910.
-* At bidegree \((4,2)\), include the five forward
-  primitive minors as in the finite-center proof.
-  Use the same selected 1,050-by-1,050 minor \(B\)
-  and bound 1,315 established there.
+  Its row-degree bound is 910.
+* At bidegree \((4,2)\), multiply the ten bilinear
+  equations by all monomials of bidegree \((3,1)\),
+  and the five primitive minors by all monomials of
+  bidegree \((0,2)\). This gives 1,825 rows and 1,050
+  columns. At the same specialization select a
+  full-column minor \(B\), with 980 physical rows,
+  55 calibration rows and 15 primitive rows of
+  center degrees at most 1, 5 and 4. Its bound is
+  \(980+55\cdot5+15\cdot4=1315\).
+
+The latter specialization alone gives a quick
+finite-center certificate (at most 1,315 algebraic
+centers); bidegree \((4,3)\) also has full rank 2,450
+at the midpoint residue modulo 1009, excluding
+that rational center. Both quick checks remain
+available under `--joint-moments`.
+The stronger argument below eliminates the entire
+configuration.
 
 Every proper candidate center is a common zero of
 \(S(\xi),B(\xi),B(1-\xi)\). The reflected determinant

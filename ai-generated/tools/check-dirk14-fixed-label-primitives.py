@@ -2013,6 +2013,11 @@ def check_distinct_center_one_pure_split_origin():
     def red(v):
         v=sp.Rational(v)
         return int(v.p)*pow(int(v.q),-1,prime)%prime
+    assert all(int(v.q)%prime for v in Pu.all_coeffs())
+    assert all(int(v.q)%prime for q in minors
+               for v in sp.Poly(q,U,V,domain=sp.QQ).coeffs())
+    assert all(int(v.q)%prime for q in eq
+               for v in sp.Poly(q.as_expr(),U,V,z,domain=sp.QQ).coeffs())
     assert red(Pu.eval(uu))==0
     assert red(Pu.diff().eval(uu))!=0
     assert int(forbidden.eval({U:uu,V:vv}))%prime
@@ -2041,6 +2046,7 @@ def check_distinct_center_one_pure_split_origin():
     hull=(X**2-U*X+V)*(X-z)
     cols=[column(f,hull) for f in (X*D6,D6,D5)]
     H=sp.Matrix.hstack(*cols).det()
+    assert all(int(v.q)%prime for v in sp.Poly(H,U,V,z,domain=sp.QQ).coeffs())
     assert red(H.subs({U:uu,V:vv,z:zz}))==865
     print("Distinct-center one-pure split origin: degree-51 field excluded.")
 

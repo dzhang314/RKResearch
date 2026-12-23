@@ -12215,3 +12215,31 @@ an elementary exclusion of every origin placement
 other than complete right; the cases with one
 split and one complete right are not claimed
 closed.
+
+The last complete-right terminal placement is in
+fact excluded by a small univariate rank calculation.
+Let \(T\) again denote the proper monic Jacobi hull.
+Here \(P_\Lambda=X(X-1)T\), hence the six-root
+polynomial \(R\) is proportional to \(T/(X-t)\).
+Its logarithmic derivative at zero therefore forces
+\[
+              tT'(0)+(27t+1)T(0)=0.
+\]
+Also \(Q=(X-t)P_R'\) divides \(T\), since its three
+roots are the third complete right clock and the
+two split clocks. These are three distinct proper
+clock labels.
+
+For each \(f=XD_6,D_6,D_5\), take a column consisting
+of the three coefficients of its remainder modulo
+\(Q\), followed by \(t f'(0)+(27t+1)f(0)\).
+The resulting four-by-three polynomial matrix must
+have rank at most two, since the coefficient vector
+\((1,-\tau,-\kappa)\) annihilates it.
+Its four maximal minors, over the rationals, have
+degrees \(9,11,11,11\) and gcd one. The exact replay
+in `ai-generated/tools/check-dirk14-pure-opposite-origin.py`
+checks these facts. This excludes one complete
+right in the pure-opposite case. Only one split
+remains in that case, with zero necessarily
+complete right.

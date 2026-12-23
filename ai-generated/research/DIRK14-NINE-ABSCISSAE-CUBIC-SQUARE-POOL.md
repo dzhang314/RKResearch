@@ -7665,3 +7665,70 @@ case consequently has \(s+k=6\) and
 \(\deg P_R=k\). These are necessary
 restrictions only; the generic single-zero
 curve is not yet excluded.
+
+### A single vanishing opposite endpoint: both middle partners on the left
+
+In the single-zero case just reduced,
+the inventory allows \(k=0,1,2\).
+The case \(k=2\) is impossible.
+
+Indeed, both proper middle labels must
+then be roots of the forward primitive,
+since its correction is zero.
+Scale the forward polynomial by the
+nonzero product \(P=xy\).
+The cubic factor of \(F\) can now be
+written in terms of \(D=X^2-SX+P\):
+\[
+                    F=X^2(X-1)D(qX-1),
+           \qquad S=x+y,quad P=xy.
+\]
+Here \(q\ne0\), and the scaled quadratic
+coefficient of \(F\) is \(P\).
+This removes the four normalized
+coefficients in favor of three parameters
+\(q,S,P\).
+
+Use the six scalar moment maximal minors
+on this polynomial. Also, at either root
+of \(D\), the forward second-primitive
+identity becomes
+\(JF=k XD_6\), for a common scalar \(k\).
+Thus the two remainders of \(JF\) and
+\(XD_6\) modulo \(D\) must be proportional;
+their 2-by-2 coefficient determinant
+vanishes. Finally, the coefficient of
+\(X\) fixes the terminal-axis coefficient
+in the scaled identity, so the four
+columns given by the coefficients of
+\[
+              F,\quad XF,\quad -JF,
+              \quad DF'-2P^2XD_6/D_6(0)
+\]
+have rank at most three.
+
+These equations involve only \(q,S,P\),
+with the nonzero product
+\[
+             qP(1-S+P)(S^2-4P)
+\]
+guarding exactly the leading coefficient
+and the two proper distinct middle
+labels. Remove only factors of this
+guard from the maximal minors, and
+adjoin an inverse for it. The ideal
+over the rationals is the unit ideal.
+
+The replay
+`check_distinct_middle_both_proper_single_zero_both_left`
+builds the equations and computes
+the exact rational standard basis.
+It uses Singular when available
+(`RK_SINGULAR` can specify its executable),
+or the rational SymPy Groebner implementation
+otherwise. The Singular exact replay
+returns the basis \(\{1\}\).
+Thus in the single-zero branch there
+are only the two remaining inventories
+\(k=0,1\). No finite-field point
+enumeration is used for this exclusion.

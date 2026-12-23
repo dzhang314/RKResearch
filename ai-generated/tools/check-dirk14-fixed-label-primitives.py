@@ -2932,6 +2932,65 @@ def check_distinct_middle_both_proper_single_zero_exceptional():
         print(f"Both proper, single zero exceptional {case}: irreducible "
               f"degree {degree}, good residue ({prime},{dd}), hull rank 15/15.")
 
+def exact_unit_ideal(equations,variables):
+    """Exact rational unit-ideal check; use Singular if available."""
+    import os,shutil,subprocess,tempfile
+    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
+    if not singular:
+        assert sp.groebner(equations,*variables,domain=sp.QQ,
+                           order="grevlex").exprs==[1]
+        return
+    polynomials=[str(sp.Poly(f,*variables,domain=sp.QQ)
+                     .clear_denoms()[1].as_expr()).replace("**","^")
+                 for f in equations]
+    script=("ring rr=0,("+",".join(map(str,variables))+"),dp;\n"
+            "option(redSB);\nideal I="+",".join(polynomials)+";\n"
+            'ideal G=std(I);\nif(size(G)==1 && G[1]==1){'
+            'print("RK_EXACT_UNIT");};\nquit;\n')
+    with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as file:
+        file.write(script);file.flush()
+        run=subprocess.run([singular,"-q",file.name],check=True,
+                           capture_output=True,text=True)
+    assert "?" not in run.stdout and "RK_EXACT_UNIT" in run.stdout.splitlines()
+
+
+def check_distinct_middle_both_proper_single_zero_both_left():
+    """Exclude both middle partners on the left with F(1)=0."""
+    z,q,S,P=sp.symbols("z q S P")
+    D=X**2-S*X+P
+    # Proper roots x,y of the cubic p are both on the left. Scale by
+    # P=xy, so the constant coefficient of the remaining linear factor
+    # is -1, and the coefficient of X^2 in F is P.
+    F=X**2*(X-1)*D*(q*X-1)
+    M=distinct_middle_joint_moment_matrix(F)
+    eq=[M[list(i),:].det(method="domain-ge")
+        for i in combinations(range(6),5)]
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
+    J=primitive(F)
+    r=sp.Poly(sp.rem(J,D,X),X)
+    t=sp.Poly(sp.rem(X*D6,D,X),X)
+    eq.append(r.nth(0)*t.nth(1)-r.nth(1)*t.nth(0))
+    # The terminal coefficient of the primitive relation is fixed
+    # by F_2=P and D(0)=P. All four-column minors must vanish.
+    A=sp.Matrix([[sp.Poly(w,X).nth(k) for w in
+                   (F,X*F,-J,D*sp.diff(F,X)-2*P**2*X*D6/D6.subs(X,0))]
+                 for k in range(2,8)])
+    eq.extend(A[list(i),:].det(method="domain-ge")
+              for i in combinations(range(6),4))
+    sat=q*P*(1-S+P)*(S*S-4*P)
+    guard=sp.Poly(sat,q,S,P,domain=sp.QQ)
+    def strip(f):
+        f=sp.Poly(sp.cancel(f).as_numer_denom()[0],q,S,P,domain=sp.QQ)
+        while not f.is_zero:
+            g=sp.gcd(f,guard)
+            if g.total_degree()==0:break
+            f=f.exquo(g)
+        return f.as_expr()
+    eq=[strip(f) for f in eq if f]
+    exact_unit_ideal(eq+[1-z*sat],(z,q,S,P))
+    print("Both proper, single zero, both partners left: "
+          "exact rational unit ideal.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -2970,6 +3029,7 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_moment_rank()
         check_distinct_middle_both_proper_zero_endpoint_values()
         check_distinct_middle_both_proper_single_zero_exceptional()
+        check_distinct_middle_both_proper_single_zero_both_left()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

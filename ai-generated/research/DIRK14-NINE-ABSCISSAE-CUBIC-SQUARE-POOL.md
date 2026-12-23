@@ -9841,3 +9841,212 @@ proper split hull with these recovered
 directions, using the original
 \(G H-\Pi pq\) before removing any
 complete-pair factors.
+
+
+### Two endpoint moments exclude every fixed-correction inventory
+
+The fixed nonzero correction case
+actually admits a single scalar
+obstruction independent of the
+complete-pair inventory. We obtain
+two additional bilinear moments,
+then show that they restrict the
+normalized fifth primitives to a
+finite collection of exactly seventy
+models. None has the required
+Jacobi hull.
+
+#### The two extra moments
+
+Keep the notation of the small
+fixed-correction split pencil above.
+Write \(H=(X-1)h\), \(\deg h\le4\).
+Take the Jacobi moment of its
+left equation using the test polynomial
+\[
+                         v=\frac{h}{P_R}.
+\]
+This is polynomial of degree at most
+four, because the opposite complete
+factor divides \(H\) and is proper.
+The term involving the forward
+derivative becomes a scalar multiple
+of \(\int DG H\,\bar q\), which is zero
+by the two paid quadratic moments.
+Thus
+\[
+                      \int_0^1 W R h=0,
+ \qquad W=XD_R\bar p.
+\]
+Here \(W(1)\ne0\). The middle partners
+are proper, and the actual right
+zero read at literal one, with
+\(T(1)\ne0\), implies
+\(p_0(1)=\bar p(1)\ne0\) by rigid
+allocation of the opposite sixth's
+cubic coefficient.
+
+Since \(\deg W\le3-b\le3\),
+divide \(W-W(1)\) by \(X-1\).
+The paid moments \(\int FH\),
+\(\int XFH\) and \(\int X^2FH\)
+give
+\[
+                  \int_0^1 W F h=W(1)\int_0^1 Fh.
+\]
+On the other hand
+\(D_R\bar p h\) has degree at most six.
+The Jacobi orthogonality for weight
+\(X(1-X)\) reduces the integral
+against \(XD_6\) to its endpoint
+value:
+\[
+ \int_0^1 W D_6 h
+       =W(1)h(1)\int_0^1 XD_6
+       =W(1)h(1)\frac{D_6(1)}{56}.
+\]
+Substitute \(R=F-F(1)D_6/D_6(1)\)
+and cancel \(W(1)\).
+Reflection yields the second identity.
+The two new necessary conditions are
+\[
+ \boxed{\quad
+ \int_0^1 \frac{FH}{X-1}=\frac{F(1)H'(1)}{56},
+ \qquad
+ \int_0^1 \frac{KG}{X}=\frac{K(0)G'(0)}{56}.
+ \quad}
+\]
+They use no chosen middle or complete
+label. In particular they apply to
+all four remaining fixed-correction
+inventories.
+
+#### Exhausting the normalized models
+
+Together with the six previously paid
+joint moments, these are eight
+bilinear forms on the two
+five-dimensional coefficient spaces
+of \(F/X^2\) and \(H/(X-1)\).
+Normalize the least nonzero coefficient
+of \(F\) and the opposite anchor:
+\[
+ F=X^2+aX^3+bX^4+cX^5+dX^6,
+ \qquad
+ H=(X-1)\sum_{j=0}^4 h_j X^j,
+ \qquad \sum_{j=0}^4h_j=1.
+\]
+We need to account for all solutions
+of the eight bilinear equations,
+not just finite candidates appearing
+after reduction modulo a prime.
+
+The projective product
+\(\mathbb P^4\times\mathbb P^4\)
+has its Segre embedding in
+\(\mathbb P^{24}\). Each bilinear
+equation becomes one hyperplane.
+The Segre variety has dimension
+eight and degree
+\[
+                            \binom84=70.
+\]
+For example its homogeneous
+degree-\(n\) coordinate space has
+dimension \(\binom{n+4}{4}^2\),
+whose leading coefficient gives
+this degree. Under successive
+hyperplane intersections the sum
+of the degrees of irreducible
+components cannot increase:
+a component contained in the
+hyperplane is retained, and for
+every other component its proper
+hyperplane section has total degree
+equal to the component's degree
+when counted with multiplicity.
+Thus seventy distinct isolated
+points of the section exhaust it,
+including all possible positive-
+dimensional components.
+
+The rational univariate construction
+with primitive parameter \(h_3\)
+gives an irreducible polynomial
+of degree seventy. The replay
+reconstructs the integer polynomial
+and the rational coordinate functions,
+then **verifies all eight equations
+exactly after clearing denominators
+and reducing by that polynomial**.
+The nonzero endpoint and degree guard
+is verified in the same way. Its
+seventy distinct roots yield seventy
+distinct points in the above normalized
+affine chart.
+
+To verify that they are isolated,
+at the good residue \(h_3=966\)
+modulo 1009 the eight-by-eight
+Jacobian in \(a,b,c,d,h_0,h_1,h_2,h_3\)
+has full rank. The parametrizing
+denominators are units there.
+By irreducibility the exact Jacobian
+determinant is nonzero at every
+conjugate. Therefore these are
+seventy isolated simple points.
+The Segre degree bound proves that
+no other model exists. This
+completeness argument uses no
+assumed correctness of the solver's
+enumeration.
+
+#### Rejecting the single number field
+
+At the same good residue the
+normalized coefficients are
+\[
+ (a,b,c,d)=(1000,629,51,243),
+ \qquad
+ (h_0,h_1,h_2,h_3)=(737,943,605,966).
+\]
+Using the signed two-node moment
+pairing, the canonical proper
+middle polynomial is
+\[
+                        D=X^2+773X+858 .
+\]
+The two remainder columns of
+\(RT\) and \(-DGH\) on the proper
+Jacobi hull determined by \(D\)
+have rank two. In an actual model
+they must be proportional. The
+nonzero residue minor lifts to
+the degree-seventy number field,
+and by irreducibility excludes
+every conjugate.
+
+The exact replay is
+\texttt{check-dirk14-fixed-correction-endpoint-moments.py}.
+It uses msolve only to generate the
+candidate polynomials; all equations,
+irreducibility, simplicity and the final
+rank rejection are checked independently
+in exact arithmetic. The Segre
+degree argument provides completeness.
+
+This excludes all four fixed
+nonzero-correction inventories in
+the regular proper adjacent-distinct
+nonmonomial chart. Combined with
+the zero-correction and preceding
+exceptional exclusions, it finishes
+the distinct-abscissa adjacent
+middle chart. Together with the earlier
+common-center exclusions, the two
+middle pivots in this exact-eight,
+Schur-rank-zero, nine-clock square-leak
+chart cannot be physical rows 10 and 11
+simultaneously. The separated-middle
+chart and the unrestricted DIRK14
+stage bound remain open.

@@ -2186,9 +2186,11 @@ def single_literal_residue_rank(P_y,y,yy,prime,vs,eq,N,lgrade,rgrade):
     assert sp.Poly.from_list([red(v) for v in P_y.all_coeffs()],
                              y,modulus=prime).eval(yy)==0
     def modpoly(f):
-        return sp.Poly.from_dict(
-            {t:red(c) for t,c in sp.Poly(f.subs(y,yy),*vs).terms()},
-            vs,modulus=prime).as_expr()
+        out={}
+        for (j,*t),c in sp.Poly(f,y,*vs,domain=sp.QQ).terms():
+            t=tuple(t)
+            out[t]=(out.get(t,0)+red(c)*pow(yy,j,prime))%prime
+        return sp.Poly.from_dict(out,vs,modulus=prime).as_expr()
     equations=[modpoly(q) for q in eq]
     N=N.applyfunc(modpoly)
     equations.extend(sp.Poly(N[list(inds),:].det(),*vs,
@@ -2318,6 +2320,204 @@ def check_distinct_middle_single_literal_short_models():
         print(f"Single literal center gap one m={m}: right-partner field "
               f"rank 25/25, left-partner resultant gcd 1 ({used} resultants).")
 
+def check_distinct_middle_single_literal_long_models():
+    """The three remaining nonmonomial families, using finite field ranks
+    in finite-dimensional number-field algebras, not finite-point tests.
+    """
+    from flint import (fmpq, fmpq_mpoly_ctx, nmod_mpoly_ctx, nmod_poly,
+                       nmod_mat)
+    from itertools import product
+
+    u,v=sp.symbols("u v")  # u=1/(a*y), v=1/y in the primitive recurrence.
+    Q=fmpq_mpoly_ctx.get(("u","v"),"lex")
+    def fl(f):
+        p=sp.Poly(f,u,v,domain=sp.QQ)
+        return Q.from_dict({t:fmpq(int(c.p),int(c.q)) for t,c in p.terms()})
+    def sy(f):
+        return sum(sp.Rational(int(c.numerator),int(c.denominator))
+                   *u**t[0]*v**t[1] for t,c in f.to_dict().items())
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    Js=lambda f:I(f)-primitive(sp.expand(f))
+    def at_y(f):
+        return sp.cancel(v**6*f.subs(X,1/v))
+
+    # The scalar hull is linear in each of the model coefficients.
+    # Precompute its rational coefficient maps, using vP to clear 1/v.
+    maps={}
+    for j,k in product(range(2,7),range(5)):
+        F=X**j;H=(X-1)*X**k;K=Js(H)
+        R=sp.cancel((K-K.subs(X,0)*D6/D6.subs(X,0))/X)
+        for mode,P in (
+            ("d",v*(F-F.subs(X,1)*D6/D6.subs(X,1))*R),
+            ("e",-(v*X-1)*sp.diff(F,X)*H),
+            ("d0",v*F*R),("f0",-v*D6*R)
+        ):
+            W=sp.rem(sp.expand(sp.invert(D5,D6,X)*P),D6,X)
+            Y,err=sp.div(sp.expand(P-D5*W),D6,X)
+            assert err==0 and sp.Poly(Y,X).degree()<=5
+            maps[j,k,mode]=[[sp.Poly(Z,X).nth(i) for i in range(6)]
+                           for Z in (W,Y)]
+
+    def strip(f,sat):
+        p=sp.Poly(f,u,v,domain=sp.QQ)
+        assert not p.is_zero
+        while True:
+            g=sp.gcd(p,sat)
+            if g.total_degree()==0:return p.monic()
+            p=p.exquo(g)
+
+    def factor_v(res):
+        """Drop only the already excluded v=0,1 factors."""
+        out=[]
+        for fac,_ in res.factor()[1]:
+            q=sp.Poly(sy(fac),v,domain=sp.QQ).monic()
+            if q.degree()==1 and (q.eval(0)==0 or q.eval(1)==0):continue
+            assert q.is_irreducible
+            out.append(q)
+        assert len(out)==1
+        return out[0]
+
+    def residue_certificate(g,fac,pol,F,cof,mode,prime,vv):
+        """Full span modulo the partner equation and monic curve.
+
+        The original algebra is K[u]/g for K=QQ[v]/fac. At a
+        good residue its quotient by pol is GF(prime)[u]/gcd.
+        Full coefficient span in that quotient proves full span
+        in the original finite algebra after adjoining pol.
+        """
+        n=3 if mode=="zero" else 2
+        ctx=nmod_mpoly_ctx.get(tuple(["u","d","e","f"][:n+1]),prime,"lex")
+        gens=ctx.gens();uu,d,e=gens[:3]
+        def red(q):
+            q=sp.Rational(q)
+            assert int(q.q)%prime
+            return int(q.p)*pow(int(q.q),-1,prime)%prime
+        def spec(f):
+            p=sp.Poly(f,u,v,domain=sp.QQ)
+            out={}
+            for (i,j),c in p.terms():
+                t=(i,)+(0,)*n
+                out[t]=(out.get(t,0)+red(c)*pow(vv,j,prime))%prime
+            return ctx.from_dict(out)
+        assert vv not in (0,1)
+        FF=nmod_poly([red(fac.nth(i)) for i in range(fac.degree()+1)],prime)
+        assert FF.degree()==fac.degree() and FF(vv)==0
+        def univariate(p):
+            return nmod_poly([int(p.to_dict().get((i,)+(0,)*n,0))
+                              for i in range(p.total_degree()+1)],prime)
+        g0=univariate(spec(g.as_expr()))
+        assert g0.degree()==g.degree(u)
+        assert g0.leading_coefficient()==1
+        gg=g0.gcd(univariate(spec(sy(pol))))
+        assert gg.degree()==1
+        # Partner multiplication has image of dimension deg(g)-deg(gg).
+        # Its quotient is exactly the one-dimensional residue algebra.
+        mod=ctx.from_dict({(i,)+(0,)*n:int(gg[i])
+                           for i in range(gg.degree()+1)})
+        cs=[spec(q.as_expr())%mod for q in cof]
+        fs=[spec(sp.Poly(F,X).nth(j))%mod for j in range(2,7)]
+        W=[ctx.constant(0) for _ in range(6)];Y=W.copy()
+        for j,k in product(range(2,7),range(5)):
+            c=fs[j-2]*cs[k]%mod
+            for typ,tag in (("d0" if n==3 else "d",d),("e",e)):
+                ww,yy=maps[j,k,typ]
+                for i in range(6):
+                    W[i]+=c*tag*spec(ww[i])
+                    Y[i]+=c*tag*spec(yy[i])
+        if n==3:
+            f=gens[3]
+            for k in range(5):
+                ww,yy=maps[2,k,"f0"]
+                for i in range(6):
+                    W[i]+=cs[k]*f*spec(ww[i])
+                    Y[i]+=cs[k]*f*spec(yy[i])
+        W=[w%mod for w in W];Y=[w%mod for w in Y]
+        A=[[W[i],W[i-1] if i else ctx.constant(0),Y[i]] for i in range(6)]
+        eq=[W[5],sum(W,ctx.constant(0))]
+        if n==3:
+            # K(0)=0 forces the left partner case (verified by the
+            # resultant gcd below). The forward correction vanishes at y.
+            eq.append((d*spec(at_y(F))-f*spec(at_y(D6)))%mod)
+        for i,j,k in combinations(range(6),3):
+            a,b,c=A[i];dd,ee,ff=A[j];h,l,o=A[k]
+            eq.append((a*(ee*o-ff*l)-b*(dd*o-ff*h)+c*(dd*l-ee*h))%mod)
+        grade=4
+        mons=homogeneous_monomials(n,grade)
+        index={a:i for i,a in enumerate(mons)}
+        rows=[]
+        for q in eq:
+            if q.is_zero():continue
+            terms=q.to_dict()
+            degrees={sum(a[1:]) for a in terms}
+            assert len(degrees)==1
+            degree=degrees.pop()
+            for h in homogeneous_monomials(n,grade-degree):
+                r=[0]*len(mons)
+                for a,c in terms.items():
+                    assert a[0]==0
+                    r[index[tuple(x+y for x,y in zip(a[1:],h))]]=int(c)%prime
+                rows.append(r)
+        assert nmod_mat(rows,prime).rank()==len(mons)
+        return len(mons)
+
+    # Each entry is (m,N), then left/right/zero residues and expected
+    # degrees of the three univariate candidate polynomials.
+    cases=(
+        (2,5,((1019,965),(1021,355),(1009,493)),(34,35,10)),
+        (3,6,((1009,763),(1009,80),(1009,991)),(34,35,10)),
+        (2,6,((1009,807),(1021,867),(1009,861)),(73,70,20)),
+    )
+    for m,N,residues,degrees in cases:
+        coeff={m:sp.S.One}
+        for i in range(m+1,N+1):
+            coeff[i]=sp.expand(coeff[i-1]*((i-1-N)*v
+                   +u*(sp.Rational(1,N+1)-sp.Rational(1,i)))/(i-m))
+        F=sum(c*X**i for i,c in coeff.items())
+        sat=sp.Poly(coeff[N]*u*v*(v-1),u,v,domain=sp.QQ)
+        cols=[]
+        for j in range(5):
+            H=(X-1)*X**j
+            cols.append([I(F*f) for f in
+                         (H,X*H,Js(H),X**2*H,X*Js(H),Js(X*H))])
+        M=sp.Matrix(cols).T
+        g=strip(M[:5,:].det(method="domain-ge"),sat)
+        # Monic in u over QQ[v], so reduction gives a finite free algebra.
+        assert sp.Poly(g.as_expr(),u).LC()==1
+        assert g.degree(u)==(10 if N-m==4 else 5)
+        GG=fl(g.as_expr())
+        cofs=[];K0=[];KP=[]
+        for inds in ((0,1,2,3),(0,1,2,4)):
+            A=M[list(inds),:]
+            cof=[sp.Poly((-1)**i*A[:,[j for j in range(5) if j!=i]]
+                         .det(method="domain-ge"),u,v,domain=sp.QQ)
+                 for i in range(5)]
+            # Remove only factors known nonzero from the model guard.
+            common=sp.Poly(sp.gcd_list([q.as_expr() for q in cof]),
+                           u,v,domain=sp.QQ)
+            guard=sp.gcd(common,sat)
+            cof=[q.exquo(guard) for q in cof]
+            cofs.append(cof)
+            H=sum(cof[i].as_expr()*(X-1)*X**i for i in range(5))
+            K=Js(H)
+            K0.append(fl(K.subs(X,0))%GG)
+            KP.append(fl(at_y(K-K.subs(X,0)*D6/D6.subs(X,0)))%GG)
+        FP=fl(at_y(F-F.subs(X,1)*D6/D6.subs(X,1)))%GG
+        resL=GG.resultant(FP,0)
+        resR=GG.resultant(KP[0],0).gcd(GG.resultant(KP[1],0))
+        resZ=GG.resultant(K0[0],0).gcd(GG.resultant(K0[1],0))
+        # A zero K(0) and right partner would require both disjoint factors.
+        facs=[factor_v(r) for r in (resL,resR,resZ)]
+        assert tuple(f.degree() for f in facs)==degrees
+        assert sp.gcd(facs[1],facs[2]).degree()==0
+        for mode,fac,pol,(prime,vv) in zip(
+                ("left","right","zero"),facs,(FP,KP[0],K0[0]),residues):
+            rank=residue_certificate(g,fac,pol,F,cofs[0],mode,prime,vv)
+            print(f"Single literal long model ({m},{N}), {mode}: "
+                  f"degree {fac.degree()}, residue ({prime},{vv}), "
+                  f"rank {rank}/{rank} in the partner quotient.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -2350,6 +2550,7 @@ if __name__ == "__main__":
         check_distinct_middle_literal_endpoints()
         check_distinct_middle_single_literal_monomial()
         check_distinct_middle_single_literal_short_models()
+        check_distinct_middle_single_literal_long_models()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

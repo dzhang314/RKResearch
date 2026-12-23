@@ -7034,3 +7034,150 @@ the three forward single-literal model families
 The result does not assume a location of the
 proper clocks relative to the interval of
 integration, nor restrict the split inventory.
+
+### Exclusion of the three remaining single-literal model families
+
+The three remaining families are also impossible.
+Here a second small number-field calculation
+replaces the short-model fixed-kernel argument.
+
+For \((m,N)=(2,5),(3,6),(2,6)\), use
+\(u=1/(ay)\), \(v=1/y\) in the forward
+second-primitive recurrence (where \(a\) is
+its nonzero quadratic coefficient). Then
+\[
+ F_m=1,\qquad
+ F_i=\frac{(i-1-N)v+
+       u((N+1)^{-1}-i^{-1})}{i-m}F_{i-1}.
+\]
+All of \(F_N,u,v,v-1\) are nonzero.
+The six joint moments give a 6-by-5 matrix
+on the coefficients of \(H=(X-1)h\).
+Its first five rows must have zero determinant.
+Removing only factors of the above nonzero
+guard gives a necessary monic polynomial
+\(g(u,v)=0\), of degree respectively 5, 5, 10
+in \(u\). Crucially, its leading coefficient in
+\(u\) is one over \(\mathbb Q[v]\).
+
+Take the signed maximal-minor vectors of
+the four-row submatrices with row sets
+\(\{0,1,2,3\}\) and \(\{0,1,2,4\}\), indexing
+from zero. Divide out only a common factor
+known to be nonzero by the same guard.
+Each resulting vector either is zero or
+represents a scalar multiple of the true
+\(H\). In particular every necessary
+homogeneous equation on \(H\) also holds
+on each of these vectors, even if its
+four-row matrix loses rank.
+
+Write \(H_0,H_1\) for these candidates and
+\(K_i=J^\ast H_i\). There are now three cases.
+
+* If the actual \(K(0)\ne0\) and the partner
+  of \(y\) is on the left, the forward
+  correction is fixed at one as before,
+  and \(F(y)-F(1)D_6(y)/D_6(1)=0\).
+* If the partner of \(y\) is on the right,
+  each \(K_i(y)-K_i(0)D_6(y)/D_6(0)=0\).
+* If the actual \(K(0)=0\), each \(K_i(0)=0\).
+
+Clear \(y=1/v\) denominators with \(v^6\)
+and take resultants in \(u\) against \(g\).
+In the last two cases take the gcd of the
+two resultants from the two cofactor vectors.
+Apart from the already excluded \(v=0,1\),
+each case gives a single nonconstant
+irreducible polynomial in \(v\).
+Their degrees are:
+
+| \((m,N)\) | Left | Right | Zero \(K(0)\) |
+|---|---:|---:|---:|
+| \((2,5)\) | 34 | 35 | 10 |
+| \((3,6)\) | 34 | 35 | 10 |
+| \((2,6)\) | 73 | 70 | 20 |
+
+The right and zero polynomials are coprime
+in all three rows. Thus when \(K(0)=0\),
+the partner of \(y\) must be on the left.
+
+For each irreducible polynomial \(q(v)\) in
+the table, work over the number field
+\(L=\mathbb Q[v]/(q)\), and the finite
+algebra \(L[u]/(g)\). Let \(l\) be the
+corresponding necessary equation, using
+the first cofactor when needed. Adjoin the
+equation \(l=0\). For the first two cases,
+apply the common hull identity with the
+first cofactor and binary homogeneous
+parameters \((d,e)=(1,\delta)\). For the
+zero case, keep the forward correction
+unknown, using homogeneous parameters
+\((d,e,f)=(1,\delta,\alpha')\), where
+\(\alpha' D_6=\alpha\Pi\).
+The polynomial for the hull test is then
+\[
+ v(dF-fD_6)R-e(vX-1)GH_0.
+\]
+Its coefficients are polynomial in the
+parameters; the additional left-partner
+condition is \(dF(y)-fD_6(y)=0\).
+As before use the degree-four bound, value
+at one, and three-column minors of the
+Jacobi remainder and quotient.
+
+The following residues certify the full
+degree-four homogeneous coefficient span.
+All rational denominators are checked for
+invertibility before reduction and the
+monic degree of \(g\) is preserved. In
+each residue, \(\gcd(g,l)\) has degree one.
+
+| \((m,N)\) | Case | Prime | Residue of \(v\) | Rank after \(l\) |
+|---|---|---:|---:|---:|
+| \((2,5)\) | Left | 1019 | 965 | 5/5 |
+| | Right | 1021 | 355 | 5/5 |
+| | Zero | 1009 | 493 | 15/15 |
+| \((3,6)\) | Left | 1009 | 763 | 5/5 |
+| | Right | 1009 | 80 | 5/5 |
+| | Zero | 1009 | 991 | 15/15 |
+| \((2,6)\) | Left | 1009 | 807 | 5/5 |
+| | Right | 1021 | 867 | 5/5 |
+| | Zero | 1009 | 861 | 15/15 |
+
+For clarity, the residue argument concerns a
+matrix rank over the original number field.
+Before reduction, form the span of the
+degree-four monomial multiples of the hull
+equations, multiplied by the powers of \(u\)
+below the degree of \(g\). Include the
+multiplication image of \(l\) in every
+homogeneous coordinate. Because \(g\) is
+monic, this is a matrix in a fixed finite
+free basis before and after reduction.
+The quotient by the multiplication image
+of \(l\) in the residue field is just the
+quotient by \(\gcd(g,l)\), of dimension one.
+The displayed ranks exhaust that quotient
+in each homogeneous coordinate. Thus the
+original matrix has a full-rank minor,
+and all degree-four homogeneous monomials
+vanish on any possible solution.
+This contradicts \(d=1\). Neither the
+reality of the finite-field roots nor an
+assumption that all points lift is used.
+
+The exact replay
+`check_distinct_middle_single_literal_long_models`
+under `--distinct-middle` constructs the
+moment determinants, cofactor vectors,
+resultants, irreducible factors, and
+residue rank certificates from scratch.
+Together with the preceding cases this
+**excludes a literal endpoint as either of
+the distinct middle labels** in the
+nonpure nonzero-product chart. The
+both-proper distinct middle clocks, and
+the other unrestricted DIRK14 configurations,
+remain open.

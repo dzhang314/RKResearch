@@ -11951,7 +11951,7 @@ are not excluded by them.
 
 #### A terminal label on the right: pure primitive and three-clock reconstruction
 
-Stay in the pure-forward, complete-origin inventory.
+Stay in the pure-forward inventory.
 If the last middle clock is \(y=1\), the actual
 opposite first primitive is zero at both copies of
 one, forcing its square correction to vanish.
@@ -11962,7 +11962,8 @@ give another double root at one. The repeated
 clock calculation above gives \(K(x)=0\), a
 seventh root counting multiplicity. This contradicts
 \(\deg K\le6\) and its nonzero actual read.
-Hence \(y=1\) is excluded without elimination.
+Hence \(y=1\) is excluded without elimination,
+regardless of whether zero is complete left or split.
 
 The only remaining complete-origin terminal placement
 has one as a complete right clock. Write
@@ -12101,3 +12102,57 @@ elimination variable in the last complete-origin
 placement. This reduces it to three proper clocks
 and a small set of scalar equalities; it is not
 yet an exclusion of that placement.
+
+#### Same reconstruction when zero is split and one is complete right
+
+The pure opposite primitive factorization and the
+cubic relation did not use the location of zero.
+For this placement still put \(P_R=(X-1)(X-t)\),
+\(K=(X-x)(X-y)P_R^2\), \(H=-K'\) and
+\(V=-K'/P_R\), \(N_0=(X-x)P_R\).
+Normalize the forward fifth to leading coefficient
+six and set \(U=G/P_L\). The reconstruction again gives
+\[
+                    U=-\theta V+6(1-\theta)N_0 .
+\]
+Now it is \(U\) rather than \(P_L\) that has zero
+as a root. Since \(N_0(0)=-xt\ne0\), the
+coefficient \(\theta\) is determined from
+\[
+                \theta=\frac{6N_0(0)}{V(0)+6N_0(0)}.
+\]
+The denominator cannot vanish and \(\theta\ne0,1\).
+The whole cubic is therefore fixed by the three
+proper clocks \(x,y,t\). Compute the monic Jacobi
+hull \(T\) from \(x,y\) as before and require
+\(T(t)=0\). The complete left quadratic is now
+determined by exact polynomial division:
+\[
+             P_L=\frac{6XT}{(X-x)(X-y)(X-t)U}.
+\]
+The quotient must be a monic quadratic with distinct
+proper roots, disjoint from all other specified
+labels. There is no separate root-selection
+ambiguity or free coefficient polynomial in
+this inventory. The original fifth is \(G=P_LU\).
+
+The true forward first primitive has a nonzero
+square correction: at the left active zero copy,
+the reduced cubic coefficient
+\(S=c(X-x)P_Lq_0\) is nonzero, the actual cube
+read is nonzero, and the primitive read is zero.
+Thus \(JG(0)-\alpha\Pi(0)\ne0\), so \(\alpha\ne0\).
+The repeated clock identifies that correction
+uniquely through \(\alpha\Pi(x)=JG(x)\),
+also forcing \(JG(x)\ne0\).
+The reduced constant coefficient must vanish at
+both roots of \(P_L\); equivalently require
+\[
+          (X-x)P_L\;\mid\; JG-
+                  \frac{JG(x)}{D_6(x)}D_6.
+\]
+The six disjoint primitive moments and the other
+original rooted and chronological constraints
+remain to be tested. This generalizes the previous
+three-clock parameter elimination to split origin
+without assuming zero correction in that case.

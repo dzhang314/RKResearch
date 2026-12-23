@@ -10461,3 +10461,97 @@ are strictly separated, \(\int PQ=\int XPQ=0\).
 These constraints supplement the ten-moment
 realization without any model for the cubic-pair
 values at individual stages.
+
+### Distinct one-gap clocks and the diagonal are recoverable from scalar moments
+
+For the one-row gap with all three clocks distinct, the
+three-column realization admits an exact inverse on its
+scalar moment data. In particular no middle clock,
+diagonal, or local tap product needs to be an independent
+unknown in this part of the analysis. Write
+\[
+ n_{i1}=\int_0^1 G(X)X^i J^*H(X)\,dX
+ \quad(0\le i\le2).
+\]
+The normal word relation and adjoint primitive give
+\[
+ n_{01}=m_{01},\quad n_{11}=m_{11}-m_{02},\quad
+ n_{21}=m_{21}-2m_{12}+2m_{03}.
+\]
+Then the actual internal diagonal and three chronological
+clocks are determined by
+\[
+ \begin{aligned}
+ a&=m_{03}/m_{02},&
+ z&=(m_{12}-m_{03})/m_{02},\\
+ y&=(m_{21}-zm_{11})/(m_{11}-zm_{01}),&
+ x&=(n_{21}-zn_{11})/(n_{11}-zn_{01}).
+ \end{aligned}
+\]
+Every denominator is nonzero in this branch. Indeed
+\(m_{02}=\beta(z-x)(y-z)/a^2\ne0\);
+the local characteristic polynomial gives the formula
+for \(a\); and the actual intersection of the two first
+primitives just at the intervening row gives
+\(\int XJGJ^*H=zm_{02}=m_{12}-m_{03}\).
+The first primitive has actual overlap reads only at
+the intermediate and last middle rows, so subtraction
+of its intermediate-clock moment gives
+\[
+ m_{11}-zm_{01}=
+ \frac{\beta(z-x)^2(y-z)}{a^2(y-x)}\ne0,
+ \qquad
+ m_{21}-zm_{11}=y(m_{11}-zm_{01}).
+\]
+Reflection gives the corresponding formula for \(x\).
+Finally recover
+\[
+ \beta=\frac{a^2m_{02}}{(z-x)(y-z)},\qquad
+ \theta=\frac{z-x-a}{a^2},\quad
+ \eta=\frac{y-z-a}{a^2}.
+\]
+
+In fact, given scalar models and the nonzero denominators
+and pairwise clock distinctions above, compatibility
+with the entire ten-moment local realization is equivalent
+to just three further scalar identities:
+\[
+ \begin{aligned}
+ m_{01}&=m_{02}\left(\frac1a-\frac1{y-x}\right),\\
+ m_{20}-(x+y)m_{10}+xy m_{00}
+   &=\beta\eta\theta(z-x)(z-y),\\
+ m_{30}-(x+y+z)m_{20}
+  +(xy+xz+yz)m_{10}-xyzm_{00}&=0.
+ \end{aligned}
+\]
+Here the equivalence concerns the ten scalar word
+moments, **not** existence of an RK tableau.
+
+For necessity, the first formula follows by multiplying
+the local first primitive against the local weighted row.
+The other two are the ordinary polynomials vanishing
+on the endpoint labels and on all three labels,
+respectively. For sufficiency, use the reconstructed
+parameters in the local block and choose the two endpoint
+products \(\alpha,\gamma\) so that its moments \(m_{00},m_{10}\)
+agree; this is uniquely possible since \(x\ne y\).
+The last two identities then give the remaining two
+pure-clock moments. The first identity gives the
+zeroth first-primitive moment; the second- and third-
+primitive moments agree by the reconstruction.
+To see that the remaining first-primitive moments agree,
+put \(P_0=m_{11}-zm_{01}\),
+\(Q_0=n_{11}-zn_{01}=P_0-m_{02}\).
+The definitions and normal word relations give
+\[
+ yP_0-xQ_0=2(m_{12}-m_{03})-zm_{02}
+          =zm_{02}.
+\]
+Thus \(P_0=m_{02}(z-x)/(y-x)\), exactly the
+local first-primitive difference. The defining
+formula for \(y\) now also gives the second clock
+moment of that primitive. This accounts for all
+ten entries. All recovered expressions are rational
+functions of the two anchored quintic scalar models;
+the remaining rooted/cubic and pivot constraints are
+separate.

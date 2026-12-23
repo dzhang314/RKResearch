@@ -12559,3 +12559,93 @@ cube product conditions, and the remaining
 chronology must still be imposed. This is a
 reconstruction and a necessary test, not yet
 an exclusion of the third placement.
+
+### A certified limitation of the scalar middle-gap moment bank
+
+The scalar disjoint-primitive bank by itself cannot
+exclude the remaining one-row repeat orientation,
+even over the reals with two distinct proper middle
+clocks, nonzero two-clock pools, and real-rooted
+scalar fifth models. The following is an exact
+existence certificate for the **scalar** constraints;
+it is not a tableau and does not impose the Jacobi
+clock hull or any of the actual cubic-pair laws.
+
+Set
+\[
+ \begin{aligned}
+ F&=X^2(1+a_3X+a_4X^2+a_5X^3+a_6X^4),\\
+ G&=F',\\
+ H&=(1-X)(h_0+h_1X+h_2X^2+h_3X^3+X^4),
+ \end{aligned}
+\]
+fixing \(a_5=-962181/50000\) and
+\(h_1=-2811/50000\). There are six remaining
+coefficients and six equations:
+\[
+ \int HF=\int HXF=\int HJF
+ =\int HX^2F=\int HXJF=\int HJ^2F=0 .
+\]
+These are bilinear equations in the two coefficient
+vectors. A numerical search locates a rational center
+for the six unknowns, approximately
+\[
+ (-7.218187,\ 18.160295,\ 7.330953,\
+  0.000416079,\ 0.516512,\ -1.348771).
+\]
+The center is not treated as an exact solution.
+
+Here is the exact verification. Let \(f:\mathbb
+R^6\to\mathbb R^6\) be the six moment polynomials,
+let \(z_0\) be the full rational center given in the
+checker, let \(A=f'(z_0)^{-1}\), and consider the
+closed infinity-norm box of radius \(r=10^{-18}\).
+Every derivative of \(f'\) is a constant rational
+matrix \(H_k\). The checker computes
+\[
+ L=r\max_i\sum_{j,k}|(AH_k)_{ij}|<1/1000,\qquad
+ \|Af(z_0)\|_\infty+rL<r .
+\]
+Thus \(z\mapsto z-Af(z)\) is a strict contraction
+mapping the box into itself. Its real fixed point
+is an exact root of all six polynomial equations.
+This uses only rational matrix inversion and bounds,
+and the elementary complete-space contraction theorem.
+
+Define \(m_j=\int X^jHG\) for \(0\le j\le3\).
+Exact interval bounds throughout the same box give
+\[
+ \delta=m_0m_2-m_1^2<0,\quad
+ s=\frac{m_0m_3-m_1m_2}{\delta},\quad
+ p=\frac{m_1m_3-m_2^2}{\delta},
+\]
+with \(s\) approximately \(1.275312225595105\),
+\(p\) approximately \(0.280654481634453\), and
+\(s^2-4p>1/2\). Also \(s<2\), \(s,p>0\),
+and \(1-s+p>0\). Hence the two distinct roots
+\(x,y\) of \(Z^2-sZ+p\) both belong to \((0,1)\).
+The two shifted-fifth equations with
+\(D=(X-x)(X-y)\) hold identically by the
+two moment recurrences. The two-pool weights
+are nonzero because \(\delta\ne0\).
+
+Moreover the checker isolates four distinct non-anchor
+roots of each of \(G,H\) in \((0,1)\) by rational
+sign brackets. Since the remaining factors are
+\(X\) and \(1-X\), respectively, both scalar models
+are real-rooted with simple roots in the closed
+unit interval. This is stronger than merely
+finding a numerical approximate five-power solution.
+
+The exact replay is
+ai-generated/tools/check-dirk14-repeat-scalar-countermodel.py.
+It verifies contraction, moment inequalities and
+root brackets using exact rational arithmetic.
+The resulting obstruction to a scalar-only strategy
+is precise: no contradiction can follow merely
+from those eight equations, two proper middle
+clocks with nonzero contact products, and
+real-rootedness of both scalar quintics. The
+actual pair support, primitive corrections,
+Jacobi hull, or other paid conditions must enter
+a proof that excludes the full repeat carrier.

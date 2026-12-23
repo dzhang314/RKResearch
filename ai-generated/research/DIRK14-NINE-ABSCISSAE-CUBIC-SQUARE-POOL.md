@@ -6414,3 +6414,109 @@ satisfies
 \]
 The scope remains the exact-eight, Schur-rank-zero
 nine-clock square-leak chart.
+
+### Common degree reduction for the nonzero mixed-product case
+
+Among the seven labels other than the middle two,
+let \(s\) be the number split across the two strict
+cuts (rows 2–9 and 12–19), and let \(k\) of the two
+partners of the middle sites occur on the left.
+Let \(P_L,P_R,Q\) be the monic hulls of the complete
+left, complete right and split labels, respectively.
+Let \(D_L,D_R\) be the monic hulls of the middle
+labels whose partners are on the left and right.
+Then
+\[
+ \deg P_L=(8-s-k)/2,\qquad
+ \deg P_R=(6-s+k)/2,\qquad
+ D_LD_R=(X-x)(X-y).
+\]
+Because both cubic coefficients \(p,q\) are nonzero,
+each complete-pair count is at most two. Thus the
+only possible \((s,k)\) are
+\[
+       (3,1),(4,0),(4,2),(5,1),(6,0),(6,2),(7,1).
+\]
+
+The two actual zero reads of a complete pair give
+\[
+ \begin{aligned}
+ (G,p)&=P_L(g,p_0),&
+ (H,q)&=P_R(h,q_0),\\
+ (R,S)&=P_LD_L(f,s_0),&
+ (K,T)&=P_RD_R(j,t_0).
+ \end{aligned}
+\]
+The additional middle factors in the last line use
+the zero tap and the actual partner reads; neither
+requires a formal primitive on a reduced tableau.
+Canceling these monic hulls in the product identities
+gives the common lower-degree system
+\[
+ \begin{aligned}
+ g q_0+h p_0+\Sigma p_0q_0&=\lambda Q,\\
+ f q_0+(h+\Sigma q_0)s_0&=0,\\
+ j p_0+(g+\Sigma p_0)t_0&=0,\\
+ s_0t_0&=\gamma p_0q_0,
+ \end{aligned}
+\]
+with \(\lambda,\gamma\ne0\). In particular the
+degree allowances for the four cubic coefficient
+quotients are
+\[
+ \begin{array}{c|c}
+ p_0&2-\deg P_L\\
+ q_0&2-\deg P_R\\
+ s_0&3-\deg P_L-k\\
+ t_0&1-\deg P_R+k .
+ \end{array}
+\]
+The combined degree upper bounds on the two
+sides of the last equation are equal. The identities
+are over the ordinary scalar polynomial ring,
+with no coprimality assumption on \(p_0,q_0\).
+
+There is a further useful restriction on shared roots
+of the unreduced coefficients \(p,q\).
+Every such root is a root of \(E=\lambda P_LP_RQ\),
+hence is a real noncentral label. If it were split,
+both simultaneous zero reads of the fifths would
+force \(G,H\) to vanish there as well, making
+\(E\) have a double root. Thus shared roots
+are possible only at complete labels. At a complete
+left shared root, the simple root of \(E\) forces
+\(p\) to have a simple root and \(H\) to be nonzero.
+Since \(R\) vanishes there, the identity
+\(Rq+(H+\Sigma q)S=0\) then forces the
+multiplicity of that root in \(S\) to be at least
+one more than its multiplicity in \(q\).
+The product identity makes that multiplicity
+exact and forces \(T\) to be nonzero at the root.
+Reflection gives the corresponding allocation at
+a complete right shared root.
+
+For instance, in the three-split case,
+\(\deg P_L=\deg P_R=2\) and \(D_L,D_R\)
+are linear, so all four coefficient quotients
+are nonzero constants. If the literal zero
+and one are complete on their correct sides,
+the scalar primitives satisfy
+\[
+ JG=P_L^2 D_L U,qquad J^\ast H=P_R^2 D_R V,
+                 \qquad \deg U,\deg V\le1 .
+\]
+Indeed the complete endpoints kill the two
+square corrections, and the complete-pair
+roots are double roots of their primitives.
+The split hull \(Q\) is then fixed by the
+linear-coefficient primitive pencil; for the
+first orientation it has the form, up to
+a nonzero constant,
+\[
+ Q=2P_L'D_L U+P_L(U+D_LU')-cP_L U
+\]
+for some nonzero scalar \(c\).
+The opposite orientation is its reflected
+counterpart. These reductions isolate the
+nonzero mixed-product cases; no exclusion of
+them is claimed.

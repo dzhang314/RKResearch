@@ -12679,3 +12679,111 @@ containing the middle clocks does not mend the
 scalar-only obstruction. No allocation of the
 other clock roots to complete/split fifth factors
 or actual cubic reads is asserted.
+
+### Finite reconstruction of the mixed cubic factors from scalar clock data
+
+The additional factor-allocation information missing
+from the scalar countermodel can be used before
+any primitive elimination. Suppose the two-nonpure
+case has specified scalar fifths \(G,H\), a Jacobi
+clock hull and a complete/split inventory. In
+particular \(G=P_Lg\), \(H=P_Rh\).
+Write \(\Pi=\eta D_6\) with \(D_6\) monic
+and \(\eta\ne0\).
+
+At every split label \(z\), the reduced constant
+coefficient of the actual product of the fifths
+is zero. Consequently
+\[
+             g(z)h(z)=\eta D_6(z)p_0(z)q_0(z).
+\]
+All \(D_6(z)\) are nonzero. Let \(B_1\) be the
+unique interpolant of \(gh/D_6\) on the split
+clock labels, with degree less than their number
+\(k=7-\ell-r\). The degree bounds give
+\[
+             B_1=\eta p_0q_0,\qquad
+             \deg B_1\le k-3.
+\]
+Equivalently the following two scalar conditions
+must hold:
+\[
+ \sum_{P_S(z)=0}\frac{g(z)h(z)}{D_6(z)P_S'(z)}
+ =
+ \sum_{P_S(z)=0}\frac{zg(z)h(z)}{D_6(z)P_S'(z)}
+ =0 .
+\]
+Indeed the Lagrange cofactor functionals on the
+degree-\(<k\) interpolation space remove its
+top two coefficients. Thus these are two
+independent necessary equations on the specified
+scalar and clock data, without any cubic
+coefficients. The vanishing interpolant is
+precisely the pure-product case; in the
+two-nonpure case \(B_1\ne0\).
+
+Factor the nonzero interpolant as
+\(B_1=b_1P_0Q_0\), with \(P_0,Q_0\) monic,
+of degrees at most \(2-\ell,2-r\) respectively.
+There are only finitely many factor allocations
+over the reals, including multiplicities.
+They account for every possible pair of cubic
+coefficients:
+\[
+            p_0=\rho P_0,\qquad q_0=\sigma Q_0,
+            \qquad \eta=b_1/(\rho\sigma),
+            \qquad \rho\sigma\ne0.
+\]
+Any split endpoint factor requirements from the
+previous argument can now be enforced directly on
+these monic factors.
+
+For each such factor allocation, write
+\(L=\lambda/(\rho\sigma)\), \(\xi=1/\rho\),
+\(\zeta=1/\sigma\). The polynomial pair law becomes
+\[
+  P_0Q_0\Sigma=L P_S-\xi g Q_0-\zeta h P_0 .
+\]
+Divisibility by \(P_0Q_0\) and the degree-three
+bound on the quotient are linear constraints on
+the three scalar parameters \(L,\xi,\zeta\).
+No independent polynomial \(\Sigma\) is needed.
+
+The decoupled primitive formulas now give even
+smaller coefficient-space tests independently of
+these three parameters. The first says that
+\(P_0JG\) must lie in the span of
+\[
+ \left\{
+ P_0D_6,\quad
+ (X-x)D_LQ_0G,\quad
+ (X-x)D_LP_LP_S
+ \right\}.
+\]
+The second says that \(Q_0J^*H\) lies in the span of
+\[
+ \left\{
+ Q_0D_6,\quad (X-y)Q_0H,\quad
+ D_RP_RP_S,\quad D_RP_0H
+ \right\}.
+\]
+These follow by substitution and cancellation of the
+nonzero constant scales \(\rho,\sigma\), never by
+division by a polynomial vanishing at a clock.
+In particular the required nonzero coefficient
+of the hull term must be kept when testing
+membership in these spans. If the displayed
+columns are independent, the scalar coefficients
+are uniquely recovered by linear algebra.
+The recovered coefficients must still agree
+with the shared scales and with the actual
+clock chronology. This is a finite-factor,
+linear-coefficient reduction of the two-nonpure
+case, not a sufficient test for a tableau.
+
+This reconstruction separates precisely the
+constraints that the scalar countermodel did
+not have: assignment of the actual complete/split
+clock labels and the weighted product on each
+pair. It does not rely on a global ansatz for
+either actual primitive.

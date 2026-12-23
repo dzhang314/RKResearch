@@ -108,3 +108,49 @@ def isolate_four(poly, pairs):
 isolate_four(g,[(165,167),(448,451),(693,696),(877,879)])
 isolate_four(hpoly,[(7,9),(169,172),(394,397),(774,777)])
 print("All non-anchor roots of G,H isolated in (0,1)")
+
+# Even the middle clocks can be embedded in a real proper Jacobi hull.
+# The hull is not asserted to have the required allocation of G,H zeros.
+def point(x):
+    x=s.Rational(x)
+    return x,x
+
+
+def evalpoly(poly, box):
+    q=point(0)
+    for c in s.Poly(poly,X).all_coeffs():
+        q=add(mul(q,box),point(c))
+    return q
+
+
+def clock_poly(z):
+    return add(sub(point(z*z),mul(sigma,point(z))),pi)
+
+
+ybox=(s.Rational("0.2827605836"),s.Rational("0.2827605839"))
+xbox=(s.Rational("0.9925516418"),s.Rational("0.9925516420"))
+for l,u in (xbox,ybox):
+    assert mul(clock_poly(l),clock_poly(u))[1]<0
+D6=s.Poly(s.diff(s.legendre(7,2*X-1),X),X).monic().as_expr()
+D5=s.Poly(s.diff(s.legendre(6,2*X-1),X),X).monic().as_expr()
+dx=div(evalpoly(D5,xbox),evalpoly(D6,xbox))
+dy=div(evalpoly(D5,ybox),evalpoly(D6,ybox))
+kappa=div(sub(xbox,ybox),sub(dx,dy))
+tau=sub(xbox,mul(kappa,dx))
+assert kappa[0]>0
+assert s.gcd(s.Poly(D6,X),s.Poly(D5,X)).degree()==0
+
+
+def hull(z):
+    return sub(mul(sub(point(z),tau),evalpoly(D6,point(z))),
+               mul(kappa,evalpoly(D5,point(z))))
+
+
+hull_brackets=[(-20,-17),(107,109),(282,284),(493,496),
+               (704,707),(879,882),(992,994)]
+for l,u in hull_brackets:
+    assert mul(hull(s.Rational(l,1000)),hull(s.Rational(u,1000)))[1]<0
+assert all(hull_brackets[i][1]<hull_brackets[i+1][0] for i in range(6))
+assert hull_brackets[0][1]<0<hull_brackets[1][0]
+assert hull_brackets[-1][1]<1000
+print("Seven distinct real proper Jacobi hull roots also isolated")

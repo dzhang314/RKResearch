@@ -12649,3 +12649,33 @@ real-rootedness of both scalar quintics. The
 actual pair support, primitive corrections,
 Jacobi hull, or other paid conditions must enter
 a proof that excludes the full repeat carrier.
+
+Even the requirement that the two middle clocks lie
+in a possible proper Jacobi clock hull is insufficient
+if separated from the actual fifth factor allocation.
+For the certified root, the smaller and larger clock
+lie respectively in \((0.2827605836,0.2827605839)\)
+and \((0.9925516418,0.9925516420)\).
+The same checker evaluates \(D_5/D_6\) on these
+rational intervals, recovering the Jacobi parameters
+\(\tau,\kappa\) by the two-clock formula with
+\(\kappa>0\). It then verifies sign changes of
+\(T=(X-\tau)D_6-\kappa D_5\) on seven disjoint
+rational intervals:
+\[
+ \begin{gathered}
+ (-20,-17)/1000,\quad(107,109)/1000,\quad
+ (282,284)/1000,\quad(493,496)/1000,\\
+ (704,707)/1000,\quad(879,882)/1000,\quad
+ (992,994)/1000.
+ \end{gathered}
+\]
+Thus all seven proper clock roots are distinct and
+real, and neither zero nor one is a root. They avoid
+the roots of \(D_6\), since \(\kappa\ne0\) and the
+two Jacobi polynomials have constant gcd.
+This shows that mere existence of a real hull
+containing the middle clocks does not mend the
+scalar-only obstruction. No allocation of the
+other clock roots to complete/split fifth factors
+or actual cubic reads is asserted.

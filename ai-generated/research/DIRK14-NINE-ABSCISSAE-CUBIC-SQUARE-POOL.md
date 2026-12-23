@@ -5618,99 +5618,90 @@ DIRK14 lower bound or Lean certificate.
 
 ### The remaining shared-root configuration has a finite center set
 
-The special-root exclusions are not needed for
-the following finiteness result. Homogenize the
-shared root as \((r:s)\), so that \(g=sX-r\).
-The physical moments are bilinear in the two
-nonzero quartics and affine in the center.
-The central calibration is homogeneous of degree
-four in \((r:s)\). Each of the five forward
-primitive minors is homogeneous of degree four
-in \(h\) and linear in \((r:s)\); the five
-reflected minors have the same degrees in the
-other quartic and the shared-root coordinates.
+Homogenize the shared root as \((r:s)\), so that
+\(g=sX-r\). The nine physical moments are bilinear
+in the two nonzero quartics and affine in the center.
+The five first-primitive maximal minors in either
+orientation are homogeneous quartics in the respective
+model and linear in the shared-root coordinates.
 
-Use tridegree \((4,4,4)\) in the two quartic
-coefficient groups and the shared-root coordinates.
-The full coefficient matrix has
+The second-primitive identities (*) give additional
+necessary equations. After division by the literal
+anchor factor,
 \[
-                  70\cdot70\cdot5=24500
+ JF/X\in\operatorname{span}\bigl(
+     (X-\xi)h,(X-\xi)Xh,(X-\xi)F/X,D_6\bigr),
 \]
-columns. At a genuine candidate, the evaluation
-vector of these monomials is nonzero, so every
-full-column minor must vanish at its center.
+and likewise after reflection. Projecting away \(D_6\)
+in degree at most six gives an augmented six-by-four
+matrix. Its fifteen maximal minors are homogeneous
+quartics in the corresponding model with center degree
+at most three.
 
-To establish that such a minor is not identically
-zero, specialize the center to 2 modulo 1009.
-The physical moment block in bidegree \((4,4)\)
-has 4,900 columns and nullity 70. Repeating it
-for the five shared-root monomials leaves
-a 350-dimensional nullspace. Instead of forming
-the entire 24,500-column matrix, restrict the
-remaining equations to this nullspace: the
-calibration rows contribute 1,225 equations, and
-the forward and reflected primitive minors
-contribute 2,800 equations after multiplication
-by the four cubic shared-root monomials.
-The resulting 4,025-by-350 matrix has rank 350
-over this residue field.
+#### A common calculation of the physical nullspace
 
-There is a small way to obtain the physical
-nullspace itself, without first forming even
-the full 4,900-column physical matrix. At
-bidegree (1,1) its dimension is 17. To increase
-the degree in one group, consider the five
-slices of the new monomial array obtained by
-multiplying the old monomials by each coordinate
-of that group. Each slice must lie in the
-previous nullspace. Conversely this implies
-every multiplied physical equation at the new
-degree, because its multiplier can be factored
-by such a coordinate. The slices need only
-agree at the shared monomials, a system of
-linear equations in five copies of the
-previous nullspace. Select one slice for each
-monomial and compose with the nullspace of
-these overlap equations. Alternating the two
-groups gives dimensions 17, 35, 53, 65, 69,
-70, 70, ending at bidegree (4,4).
-The largest overlap matrix has only 350
-columns. This iterative quotient construction
-and the direct physical-matrix nullspace both
-give the same final rank certificate. The implementation
-now explicitly aligns the degree-one monomial order
-with the original coefficient indices and checks that
-the resulting basis annihilates every multiplied
-physical equation. At tridegree (4,4,1), the correct
-projected primitive ranks are 110 and 108 at the two
-tested centers; the degree-four calibration is needed
-for this full-rank certificate.
+At bidegree \((1,1)\) the physical moment nullspace
+has dimension 17 at both tested residue centers
+\(2,1/2\) modulo 1009. To increase either degree,
+consider the five slices of the new monomial array
+obtained by multiplication by each coefficient of
+that model. Each slice must lie in the previous
+nullspace. Conversely, this implies every multiplied
+physical equation at the new degree, because its
+multiplier can be factored by such a coefficient.
+The slices need only agree at their common monomials.
+Select one slice for each monomial and compose with
+the nullspace of these overlap equations.
 
-It follows that one may select 24,150 physical
-pivot rows and 350 further rows giving a nonzero
-characteristic-zero determinant. Its degree in
-the center is at most
+Alternating the groups gives dimensions
 \[
-                      24150+5\cdot350=25900,
+                      17,35,53,65,69,70,70
 \]
-because the physical rows are affine in the
-center and the remaining rows have degree
-at most five. Thus the remaining configuration
-has at most 25,900 distinct center values, all
-algebraic of degree at most 25,900. This is
-a finiteness result, not an enumeration or an
-exclusion of these algebraic centers.
-The same full rank holds at residue 505 modulo
-1009, which excludes the exact rational center
-\(\xi=1/2\) for every shared root, not just
-for the special root placements.
+at successive bidegrees ending at \((4,4)\).
+The largest overlap matrix has only 350 columns;
+the final physical matrix has 4,900 columns and
+nullity 70. The replay explicitly aligns the
+degree-one monomials with the physical coefficient
+indices and independently checks every multiplied
+physical equation on the resulting basis.
 
-The modular rank computation is reproducible
-with `--shared-generic-center` in the same
-checker. This projection onto a small physical
-moment nullspace is also a way to reduce the
-size of the remaining elimination problem.
-No unconditional stage-count bound changes.
+#### Finite center and midpoint certificates
+
+At tridegree \((4,4,1)\) there are 9,800 monomials.
+Restrict the remaining equations to two copies of
+the 70-dimensional physical nullspace. The 700
+first-primitive rows alone have projected ranks
+110 and 108 at the two tested centers. The two
+second-primitive families, multiplied by each
+shared-root coordinate, add 4,200 rows.
+At center 2 modulo 1009, the resulting
+4,900-by-140 projected matrix has full column rank.
+
+Hence a selected 9,800-column minor, using 9,660
+physical and 140 primitive pivots, gives a nonzero
+characteristic-zero polynomial of center degree
+at most
+\[
+                         9660+4\cdot140=10220.
+\]
+Every genuine center is a zero, since its homogeneous
+monomial evaluation vector is nonzero. There are
+therefore at most 10,220 distinct centers, all
+algebraic of degree at most 10,220.
+
+The central calibration (**) provides the separate
+midpoint exclusion. Its homogeneous degree in
+\((r:s)\) is four. At tridegree \((4,4,4)\),
+the five copies of the physical nullspace leave
+350 dimensions from the 24,500 monomials.
+The 1,225 calibration rows and 2,800 first-primitive
+rows (multiplied by each cubic shared-root monomial)
+have projected rank 350 at both tested residues.
+This gives the earlier, weaker, degree bound
+\(24150+5\cdot350=25900\) and excludes the exact
+rational center \(1/2\) even without the second
+primitives. Both rank certificates are reproduced by
+`--shared-generic-center` in the same checker.
 
 #### Finiteness of the shared-root and center pair
 
@@ -5736,56 +5727,14 @@ at most 280, 235, and 235.
 For each eligible proper center at least one of
 these determinant polynomials in the shared root
 is not identically zero, because its value at
-root zero is nonzero. Any genuine shared root
+root zero is nonzero. Every genuine shared root
 must vanish on it. Consequently there are at
 most 280 shared-root values for each center,
 algebraic of degree at most 280 over the field
-generated by that center. In particular the
-number of candidate pairs is finite, with upper
-bound 7,252,000. This does not enumerate the
-pairs or assert that any of them is realizable.
-
-#### A smaller center certificate using both second primitives
-
-The full chart provides more than the first primitive
-constraints. The two second-primitive identities
-(*) imply, after division by the respective literal
-anchor factor, that
-\[
- JF/X\in\operatorname{span}\bigl(
-     (X-\xi)h,(X-\xi)Xh,(X-\xi)F/X,D_6\bigr),
-\]
-and the reflected condition holds for \(h^\ast\).
-Project away \(D_6\) in degree at most six.
-The projected span condition becomes an
-augmented six-by-four matrix whose fifteen
-maximal minors are homogeneous quartics in the
-corresponding model, with center degree at most
-three.
-
-Return to tridegree \((4,4,1)\).
-The first-primitive rows alone are insufficient,
-as noted above. Add the second-primitive minors
-from each orientation, multiplied by all
-bidegree complements and by each of the two
-root coordinates. The 70-dimensional physical
-nullspace is now repeated only twice. At center
-2 modulo 1009, the resulting 4,900-by-140
-projected matrix has full column rank.
-
-Consequently a selected 9,800-column minor,
-using 9,660 physical pivots and 140 primitive
-pivots, has center degree at most
-\[
-                     9660+4\cdot140=10220.
-\]
-This recovers the smaller degree bound for
-the actual chart, now with the needed
-second-primitive equations and the corrected
-monomial ordering. The earlier degree-four
-certificate with calibration remains the
-midpoint exclusion. Combining this smaller
-center bound with the shared-root bound above
-gives at most 2,861,600 candidate algebraic
-pairs. The checker `--shared-generic-center`
-reproduces both rank certificates.
+generated by that center. Together with the
+stronger center certificate, there are at most
+2,861,600 candidate algebraic pairs (the earlier
+25900 bound alone gave 7,252,000). This is a
+finiteness result, not an enumeration or an
+exclusion of all these algebraic pairs.
+No unconditional stage-count bound changes.

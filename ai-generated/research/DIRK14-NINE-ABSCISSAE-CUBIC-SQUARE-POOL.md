@@ -11248,3 +11248,103 @@ chronological repeat orientation without assigning
 independent coefficient polynomials to the two
 actual first primitives. Its exclusion, and the
 all-distinct and genuine two-row-gap cases, remain open.
+
+### The remaining repeat uses a nonzero mixed primitive coefficient
+
+In the remaining orientation \((9,11)\) with \(z=x\ne0\),
+the opposite fifth model \(H\) cannot be a monomial
+in its anchored coordinate \(1-X\). Otherwise the
+matched-contact theorem gives \(y=1\).
+The opposite strict suffix contains eight active rows,
+none at clock one (its pivot read forces \(q(1)\ne0\)).
+They must have distinct clocks: two zero reads at a
+non-unit label would force the nonzero monomial
+\(H\) to vanish there. But neither active copy of
+the repeated clock \(x\ne1\) is in that suffix,
+so there are at most seven distinct non-unit labels
+available. This contradiction is independent of all
+factor allocations.
+
+For the \(q\ne0\) reconstruction above, the coefficient
+\(\nu\) is necessarily nonzero. If it were zero,
+the two displayed reconstructed opposite primitive
+coefficients would read
+\[
+             K=(\mu/\lambda)(X-y)H,\qquad
+             T=(\mu/\lambda)(X-y)q .
+\]
+Since \(K=J^*H-\beta\Pi\), its value at the
+literal anchor one gives \(\beta=0\) by \(H(1)=0\).
+The primitive ratio is then affine; the nonzero
+anchored polynomial forces the ratio to vanish
+at one, so \(y=1\) and \(H\) is a monomial
+in the reflected coordinate, already impossible.
+
+It follows that after removing an affine clock
+multiple of the opposite fifth from its first
+primitive, the same scalar hull identity as in
+the adjacent distinct analysis is available.
+Define
+\[
+ K'=K-(\mu/\lambda)(X-y)H,\qquad
+ \varepsilon=-\nu/\lambda\ne0 .
+\]
+By the factor allocation,
+\(K'=(\nu/(c\lambda))P_RD_R(g+\Sigma p_0)\).
+Using the product-coefficient identity and
+\(D_LD_R=X-y\) gives
+\[
+             RK'-\varepsilon (X-x)(X-y)GH
+                         =-\nu\Sigma P_\Lambda .
+\]
+This is again a Jacobi hull divisibility test, with
+the *actual* opposite first primitive modified by
+a specified linear clock multiple of the fifth.
+The term \(\mu\) cannot in general be set to zero;
+it records the nonempty overlap of \(u\) and \(Nw\)
+at the repeated label. The two square corrections
+remain separate.
+
+The pure-opposite case \(q=0\) also has a fixed
+inventory. The two product identities give
+\(S=0\), hence \(\Delta=-pR\ne0\) and \(p\ne0\).
+Since \(w=H(C)\) is pure and has nonzero last
+read at \(y\), the other copy of \(y\) must be
+strictly to the left. Thus the complete-pair
+counts obey \(r=\ell+1\). The eight suffix
+rows have \(8-r\) distinct numerical labels,
+all zeros of \(H\) in degree at most five,
+so \(r\ge3\). But \(p\ne0\) in degree at most
+two forces \(\ell\le2\). Necessarily
+\[
+              (\ell,r,\#\text{splits})=(2,3,2).
+\]
+In this inventory
+\[
+ p=aP_L,\quad H=bP_RP_S,\quad
+ R=c(X-x)(X-y)P_LP_S,\qquad abc\ne0 .
+\]
+The first two follow from the complete-pair and suffix
+zeros. For the third, the reduced primitive is pure
+clock, vanishing on all strict-prefix labels and the
+two middle clocks, six distinct roots in degree at most
+six; it is nonzero by \(\Delta\ne0\).
+The opposite primitive coefficient \(T\) must vanish
+at the three complete right labels, so
+\(T=d_0 P_R\).
+If \(d_0=0\), the overlap identity
+\(GT+Kp+\Sigma pT=\mu(X-y)M\) forces
+\(K\) to be a multiple of \((X-y)H\), which
+would again imply zero square correction and a
+monomial opposite fifth. Thus \(d_0\ne0\).
+Writing \(G=P_L g\), the same identity now gives
+\[
+                    K=P_R\left[
+                \frac{\mu}{a}(X-y)P_S
+                   -\frac{d_0}{a}(g+a\Sigma)\right].
+\]
+In particular the coefficient of \(P_\Lambda\) in
+the reduced linear coefficient of \((Au)(Nw)\)
+is nonzero also in this case. These are necessary
+reductions of the only remaining one-row repeat
+orientation, not its full exclusion.

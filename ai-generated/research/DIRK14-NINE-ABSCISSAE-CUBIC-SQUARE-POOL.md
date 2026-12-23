@@ -11948,3 +11948,156 @@ These are scoped exclusions only; the complete-origin
 inventory with the label one on the strict right
 (including the last middle clock), and split origin,
 are not excluded by them.
+
+#### A terminal label on the right: pure primitive and three-clock reconstruction
+
+Stay in the pure-forward, complete-origin inventory.
+If the last middle clock is \(y=1\), the actual
+opposite first primitive is zero at both copies of
+one, forcing its square correction to vanish.
+Thus \(K=J^*H\). At the two complete right clocks
+both \(H\) and \(K\) vanish, so \(K\) has double
+roots at both. Anchoring at one and \(H(1)=0\)
+give another double root at one. The repeated
+clock calculation above gives \(K(x)=0\), a
+seventh root counting multiplicity. This contradicts
+\(\deg K\le6\) and its nonzero actual read.
+Hence \(y=1\) is excluded without elimination.
+
+The only remaining complete-origin terminal placement
+has one as a complete right clock. Write
+\(P_R=(X-1)(X-t)\). Again \(K=J^*H\) because
+the complete right pair at one has zero primitive
+reads. The two complete right labels are double
+roots of \(K\); the repeated label \(x\) and
+last label \(y\) are also roots, by the actual
+primitive transport and the right partner of \(y\).
+All four labels are distinct. Thus, after independent
+normalization of the two fifths and their primitives,
+\[
+ F=X^2(X-a)^2(X-x)(X-b),\quad G=F',\qquad
+ K=(X-x)(X-y)P_R^2,\quad H=-K'.
+\]
+This is a fully determined factor pattern, rather
+than independent quintic coefficients.
+
+The six disjoint primitive moments include
+\(\int HJF=\int HXJF=\int HJ^2F=0\).
+Integration by parts with \(K(1)=0\) gives
+\[
+                 \int KF=\int XKF=0 .
+\]
+But
+\[
+ FK=X^2(X-a)^2(X-x)^2P_R^2\,(X-b)(X-y).
+\]
+The first factor is nonnegative and positive almost
+everywhere on \((0,1)\). Consequently \((X-b)(X-y)\)
+is the monic quadratic orthogonal to \(1,X\) for
+that positive weight. It has two distinct roots
+in \((0,1)\). In particular both \(b,y\) are strictly
+interior, even though no such assumption was made
+about the tableau clocks.
+
+There is also no repeated root \(b=a\) of \(F\).
+If that happened, the three distinct roots of \(F\)
+would be \(0,a,x\). For a root \(r\) of \(F\),
+write \(I_r=\int FK/(X-r)\); these are polynomial
+integrands. The two established moments imply
+\(\int X^jFK/(X-r)=r^j I_r\) for \(0\le j\le2\).
+Using the three disjoint moments \(\int X^jHF=0\)
+and integrating by parts shows \(\int X^jKF'=0\)
+for the same \(j\). The logarithmic derivative of
+\(F\) and the invertible three-point Vandermonde
+matrix now give \(I_a=0\). On the other hand, when
+\(a=b\), this integral is \(\int W(X-y)\),
+where \(W=X^2(X-a)^2(X-x)^2P_R^2\).
+It cannot vanish: if it did, the other
+orthogonality identity \(\int W(X-b)(X-y)=0\)
+would give \(\int W(X-y)^2=0\).
+This proves \(b\ne a\); also \(b\ne0,x,y\).
+
+The remaining factor equations permit a direct
+reconstruction from just the three proper clocks
+\(x,y,t\). Define the cubics
+\[
+ U=G/[X(X-a)],\qquad V=-K'/P_R,\qquad N_0=(X-x)P_R.
+\]
+The previous opposite primitive reconstruction,
+with \(p_0=0\), \(q_0\ne0\), \(\mu\nu\ne0\),
+says exactly that \(U\) lies in the span of
+\(V,N_0\), with both coefficients nonzero.
+Their leading coefficients are \(6,-6,1\),
+respectively. Thus for one scalar \(\theta\ne0,1\),
+\[
+                    U=-\theta V+6(1-\theta)N_0 .
+\]
+Let \(T\) be the monic degree-seven proper Jacobi
+clock hull. Since all clocks in this inventory are
+distinct apart from their designated physical copies,
+\[
+ T=(X-a)(X-x)(X-y)(X-t)U/6.
+\]
+The proper distinct clocks \(x,y\) already recover
+both Jacobi parameters from \(D_5/D_6\), as in
+the previous hull calculation. Specifically, with
+\(d_z=D_5(z)/D_6(z)\),
+\[
+ \kappa=(x-y)/(d_x-d_y),\qquad \tau=x-\kappa d_x,
+ \qquad T=(X-\tau)D_6-\kappa D_5.
+\]
+The denominator is nonzero because \(x,y\) are
+distinct actual roots and \(\kappa\ne0\).
+
+Evaluation of the cubic relation exhibits three
+collinear scalar values. Define
+\[
+ \begin{aligned}
+ \rho_1&=\frac{3T(1)}{(1-x)^2(1-y)^2(1-t)^2},\\
+ \rho_t&=\frac{3T'(t)}{(t-x)^2(t-y)^2(t-1)},\\
+ \rho_x&=\frac{6T'(x)}{(x-y)^2(x-t)^2(x-1)} .
+ \end{aligned}
+\]
+At \(1,t,x\) the cubic \(N_0\) vanishes.
+Direct differentiation of the factored \(K\)
+gives
+\[
+       \rho_1=\theta(1-a),\qquad
+       \rho_t=\theta(t-a),\qquad
+       \rho_x=\theta(x-a).
+\]
+All the denominators are nonzero, and
+\(T(1),T'(x),T'(t)\ne0\). In particular the first
+two values recover
+\[
+ \theta=(\rho_1-\rho_t)/(1-t),\qquad a=1-\rho_1/\theta.
+\]
+A zero reconstructed \(\theta\) is inadmissible.
+At the fourth point \(y\), the remaining cubic
+identity reads
+\[
+ \frac{6T'(y)}{(y-x)^2(y-t)^2(y-1)}
+                  =(6-5\theta)(y-a).
+\]
+With \(T(a)=0\) and these four identities, the
+entire cubic relation follows by interpolation.
+Indeed the four evaluation points \(1,t,x,y\)
+are distinct and the quotient
+\(6T/[(X-a)(X-x)(X-y)(X-t)]\) is then a cubic.
+
+The last non-clock root \(b\) is recovered from the
+quadratic coefficient of that cubic:
+\[
+ U=6X^3-(4a+5b+5x)X^2+
+       (3ab+3ax+4bx)X-2abx.
+\]
+After computing \(b\) from this coefficient the
+two lower coefficients, the complete-origin
+primitive condition, and the positive orthogonal
+quadratic condition above remain to be tested.
+In particular none of \(a,b,\theta\), nor either
+Jacobi parameter, needs to be an independent
+elimination variable in the last complete-origin
+placement. This reduces it to three proper clocks
+and a small set of scalar equalities; it is not
+yet an exclusion of that placement.

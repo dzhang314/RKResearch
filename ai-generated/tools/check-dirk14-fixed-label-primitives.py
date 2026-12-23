@@ -2518,6 +2518,88 @@ def check_distinct_middle_single_literal_long_models():
                   f"degree {fac.degree()}, residue ({prime},{vv}), "
                   f"rank {rank}/{rank} in the partner quotient.")
 
+def check_distinct_middle_both_proper_monomial():
+    """Exclude proper distinct middle labels when either primitive is monomial."""
+    from flint import nmod_mpoly_ctx,nmod_mat
+    from itertools import product
+    x,y,d,e=sp.symbols("x y d e")
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    inv=sp.invert(D5,D6,X)
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    def proper(f):
+        p=sp.Poly(f,X,domain=sp.QQ).monic()
+        for a in (0,1):
+            while p.eval(a)==0:p=p.exquo(sp.Poly(X-a,X))
+        return p
+    prime=1009
+    ctx=nmod_mpoly_ctx.get(("y","x","d","e"),prime,"lex")
+    yy,xx,dd,ee=ctx.gens()
+    def red(q):
+        q=sp.Rational(q)
+        assert int(q.q)%prime
+        return int(q.p)*pow(int(q.q),-1,prime)%prime
+    def spec(f):
+        return ctx.from_dict({t:red(c) for t,c in
+                              sp.Poly(f,y,x,d,e,domain=sp.QQ).terms()})
+    for m in range(2,7):
+        F=X**m;G=sp.diff(F,X)
+        B=sp.Matrix([[I(X**k*(X-1)*X**j) for j in range(5)]
+                     for k in range(m-1,m+3)]).nullspace()
+        assert len(B)==1
+        H=sum(B[0][i]*(X-1)*X**i for i in range(5))
+        K=I(H)-primitive(sp.expand(H))
+        assert K.subs(X,0)!=0
+        for corr in (0,1):
+            R=F-corr*D6/D6.subs(X,1)
+            T=K-corr*K.subs(X,0)*D6/D6.subs(X,0)
+            if corr:
+                # No complete left or right pair; one middle partner
+                # on each side. Name the left-partner label x.
+                assert sp.gcd(T,H)==1
+                p,q=proper(R),proper(T)
+                px=p.as_expr().subs(X,x);qy=q.as_expr().subs(X,y)
+                nx,ny=p.degree(),q.degree()
+                assert (nx,ny)==(5,5)
+            else:
+                # Both proper middle partners on the right; distinct
+                # roots of the same quartic after endpoint removal.
+                p=proper(T);px=p.as_expr().subs(X,x)
+                qy=sp.cancel((p.as_expr().subs(X,y)-px)/(y-x))
+                nx,ny=p.degree(),p.degree()-1
+                assert (nx,ny)==(4,3)
+            assert sp.Poly(px,x).LC()==1 and sp.Poly(qy,y).LC()==1
+            P=d*R*T-e*(X-x)*(X-y)*G*H
+            W=sp.rem(sp.expand(inv*P),D6,X)
+            Y,err=sp.div(sp.expand(P-D5*W),D6,X)
+            assert err==0 and sp.Poly(Y,X).degree()<=6
+            WC=[sp.Poly(W,X).nth(i) for i in range(7)]
+            YC=[sp.Poly(Y,X).nth(i) for i in range(7)]
+            gx,gy=spec(px),spec(qy)
+            def mod(f):return f%gy%gx
+            A=[[mod(spec(WC[i])),mod(spec(WC[i-1])) if i else ctx.constant(0),
+                mod(spec(YC[i]))] for i in range(7)]
+            eq=[mod(spec(sum(WC))),mod(spec(WC[0]))]
+            for i,j,k in combinations(range(7),3):
+                a,b,c=A[i];l,t,n=A[j];h,o,r=A[k]
+                eq.append(mod(a*(t*r-n*o)-b*(l*r-n*h)+c*(l*o-t*h)))
+            grade=4;width=nx*ny*(grade+1);rows=[]
+            for z in eq:
+                if z.is_zero():continue
+                degs={i[2]+i[3] for i in z.to_dict()}
+                assert len(degs)==1
+                deg=degs.pop()
+                for i,j in product(range(ny),range(nx)):
+                    zz=mod(z*yy**i*xx**j)
+                    for a in range(grade-deg+1):
+                        row=[0]*width
+                        for (iy,ix,id,ie),cc in zz.to_dict().items():
+                            row[(iy*nx+ix)*(grade+1)+id+a]=int(cc)%prime
+                        rows.append(row)
+            assert nmod_mat(rows,prime).rank()==width
+            print(f"Both proper monomial m={m}, correction {corr}: "
+                  f"full degree-four finite-algebra rank {width}/{width}.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -2551,6 +2633,7 @@ if __name__ == "__main__":
         check_distinct_middle_single_literal_monomial()
         check_distinct_middle_single_literal_short_models()
         check_distinct_middle_single_literal_long_models()
+        check_distinct_middle_both_proper_monomial()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

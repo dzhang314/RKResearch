@@ -7181,3 +7181,119 @@ nonpure nonzero-product chart. The
 both-proper distinct middle clocks, and
 the other unrestricted DIRK14 configurations,
 remain open.
+
+### Both middle labels proper: exclusion of monomial primitives
+
+It remains to consider two proper distinct middle
+labels. In this case write \(D=(X-x)(X-y)\).
+The common primitive product identity gives, after
+multiplying by \(D_LD_R=D\),
+\[
+ P=RT-\delta DGH
+       =\delta\lambda\Sigma X(X-1)T_\Lambda,
+\]
+where \(R=F-\alpha\Pi\), \(T=K-\beta\Pi\),
+\(F=JG\), \(K=J^\ast H\).
+The corresponding Jacobi remainder and quotient
+satisfy \(W(0)=W(1)=0\) and the same three-column
+rank condition on \(W,XW,Y\). Here \(\deg W\le5\)
+and \(\deg Y\le6\).
+
+Suppose \(F=X^m\), \(2\le m\le6\); reflection
+covers the opposite monomial case. The six
+moments imply that \(H\) is orthogonal to
+\(X^m,X^{m+1},X^{m+2}\). The paid moment
+\(\int_0^1 DG H=0\) then gives
+\(\int_0^1 X^{m-1}H=0\), since \(xy\ne0\).
+Thus \(H\) lies in a one-dimensional rational
+kernel, with normalized generator satisfying
+\(K(0)\ne0\) in each of the five orders.
+
+Evaluating \(P\) at zero and one gives
+\[
+ \alpha\Pi(0)(K(0)-\beta\Pi(0))=0,
+ \qquad
+ \beta\Pi(1)(F(1)-\alpha\Pi(1))=0 .
+\]
+Since both \(F(1)\) and \(K(0)\) are nonzero,
+the corrections are either both zero, or
+both fixed by the opposite endpoint.
+This reduces the possible labels to finite
+polynomial algebras, with no enumeration of
+their real roots.
+
+* With both corrections zero, the forward
+  primitive \(R=X^m\) has no proper root.
+  Thus both middle partners are on the
+  right, and their distinct labels are
+  roots of the proper factor \(q\) of
+  \(T=K\). For each \(m\), this factor
+  has degree four after removing the
+  endpoint roots. The algebra of the
+  possible ordered pairs is obtained using
+  \(q(x)=0\) and
+  \((q(y)-q(x))/(y-x)=0\), two monic
+  relations of degrees 4 and 3 in \(x,y\).
+* With the two nonzero corrections fixed,
+  \(R(0)\ne0\) and \(G\) has no nonzero
+  root, so no label is complete on the
+  left. Likewise the rational gcd of
+  \(T,H\) is one, excluding every complete
+  right label. The split inventory therefore
+  has \(s=7,k=1\): one middle partner on
+  each side. Name the left-partner label
+  \(x\), the right-partner label \(y\).
+  They must be roots of the proper factors
+  of \(R\) and \(T\), respectively, each
+  of degree five.
+
+In each case replace \(P\) by its homogeneous
+version \(dRT-eDGH\), with actual
+\((d,e)=(1,\delta)\), and form the monomial
+multiples of the necessary hull equations
+of degree four in \((d,e)\), multiplied by
+the basis powers of \(x,y\) below the two
+monic degrees. The monic relations define
+a finite free rational algebra, of dimension
+12 or 25, even if the tensors are not fields.
+
+At prime 1009, all rational coefficient
+denominators are units. The coefficient
+matrices have full ranks 60/60 (zero
+corrections) and 125/125 (fixed corrections)
+for every \(m=2,3,4,5,6\).
+Therefore the original rational matrices
+have full rank too. Every homogeneous
+degree-four monomial must vanish on a
+solution, contradicting \(d=1\).
+
+The exact replay
+`check_distinct_middle_both_proper_monomial`
+checks the kernel, endpoint values, proper
+factor degrees, gcd, and all ten matrix
+ranks. Both forward and reflected primitive
+models must therefore be nonmonomial in
+the remaining proper distinct adjacent
+case.
+
+This also fixes their least and greatest
+nonzero exponents. Indeed, with both
+middle labels proper, \(D(0)\ne0\).
+In the forward second-primitive identity
+\[
+ JF=aDF'+(b_0+b_1X)F+kXD_6,
+\]
+if \(a=0\), the anchored coefficient
+comparison forces \(k=0\) and \(F\) a
+monomial. Otherwise, if its least exponent
+were at least three, the coefficient of
+\(X\) would force \(k=0\) and the
+lowest-degree derivative term would be
+uncancelled. Thus its least exponent is
+two and \(k\ne0\). Finally, if its
+highest exponent were at most five, the
+degree-seven terminal term would be
+uncancelled. Consequently both remaining
+polynomial primitives have least exponent
+two and highest exponent six in their
+respective anchored coordinates.

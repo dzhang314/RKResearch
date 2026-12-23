@@ -1860,6 +1860,54 @@ def check_shared_generic_center_finiteness(center=2):
           if center==2 else "center 1/2 excluded for every shared root."),
           flush=True)
 
+    # The actual second-primitive identities provide another
+    # rank certificate for the finite center set. Projecting
+    # away D6 after division by X gives four polynomial columns.
+    # Their augmented maximal minors have center degree <=3.
+    if center==2:
+        def project_second(v):
+            q=sp.Poly(sp.expand(v),X)
+            q=sp.Poly(sp.expand(q.as_expr()-q.nth(6)*D6),X)
+            assert q.degree()<=5
+            return sp.Matrix([q.nth(j) for j in range(6)])
+        def second_minors(tc,reflected):
+            M=sp.Matrix.hstack(project_second((X-tc)*h),
+                project_second((X-tc)*X*h),project_second((X-tc)*f/X),
+                project_second(primitive(f)/X))
+            pols=[]
+            for inds in combinations(range(6),4):
+                v=sp.expand(M[list(inds),:].det(method="domain-ge"))
+                if reflected:
+                    v=v.subs({hv[i]:(-1)**i*sum(sp.binomial(j,i)*hv[j]
+                                        for j in range(i,5))
+                              for i in range(5)},simultaneous=True)
+                pols.append(sp.Poly(sp.expand(v),*hv))
+            return pols
+        left2=second_minors(center,False)
+        right2=second_minors(1-center,True)
+        def second_rows():
+            for pol in left2:
+                for l,w in product(monomials(5,a-4),monomials(5,b)):
+                    yield {index[tuple(i+u for i,u in zip(m,l)),w]:red(c)
+                           for m,c in pol.terms()}
+            for pol in right2:
+                for l,w in product(monomials(5,a),monomials(5,b-4)):
+                    yield {index[l,tuple(i+u for i,u in zip(m,w))]:red(c)
+                           for m,c in pol.terms()}
+        S=project(second_rows())
+        rows=[[int(B[j][i,l]) for j in range(2) for l in range(k)]
+              for i in range(B[0].nrows())]
+        for block in range(2):
+            for i in range(S.nrows()):
+                row=[0]*(2*k)
+                row[block*k:(block+1)*k]=[int(S[i,l]) for l in range(k)]
+                rows.append(row)
+        assert S.nrows()==2100 and len(rows)==4900 and 2*k==140
+        assert nmod_mat(rows,prime).rank()==140
+        assert 2*(n-k)+140*4==10220
+        print("With the second primitives: center degree at most 10220.",
+              flush=True)
+
 
 if __name__ == "__main__":
     from sys import argv

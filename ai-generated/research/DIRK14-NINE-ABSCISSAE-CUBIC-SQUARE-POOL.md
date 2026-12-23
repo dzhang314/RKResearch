@@ -11077,3 +11077,48 @@ and the rank-one test above couples their kernel
 to the recovered quartic. This is an exact finite
 algebraic reduction of the repeated-clock boundary
 branch, not yet its exclusion.
+
+#### Exact exclusion of the repeated-nonzero tenth-row quotient
+
+The finite algebraic reduction is inconsistent even before
+any additional clock-hull constraints. The standalone exact
+replay
+`ai-generated/tools/check-dirk14-repeated-boundary-quotient.py`
+constructs the six-by-five rational moment matrix on the
+coefficients of \(H=(1-X)h\), using the recurrence above.
+It imposes its six maximal minors and the two tail equations.
+Over \(\mathbb Q[u_0,v_0,w_0]\) their Gröbner basis has
+21 members and is zero-dimensional.
+
+Choose rows \(0,1,2,3\) of that matrix in the ordering
+\(F,XF,JF,X^2F,XJF,J^2F\), and use their signed four-by-four
+cofactor vector as a candidate for the five coefficients of
+\(h\). For an actual solution of the six-by-five rank
+condition this vector is either zero or proportional to
+the true kernel vector: rank four gives the single line
+when the four selected rows are independent, and lower
+rank makes the cofactor vector zero. Thus the six homogeneous
+literal-corrected moment minors necessarily vanish on this
+cofactor vector, also covering every rank-deficient case
+without a division by a cofactor.
+
+Constructing the six polynomials, reducing them modulo
+the initial exact ideal, and adjoining the remainders gives
+the exact rational Gröbner basis \([1]\). The replay
+checks this over \(\mathbb Q\); no floating-point inference
+or lifting of modular zeros is used. The same reduced
+contradiction was independently obtained at prime 1009
+during development, but the committed replay does not
+require a residue-field certificate.
+
+This excludes \(z=x\ne0\) with the first middle pivot
+at row ten, in the stipulated one-row-gap chart.
+Together with the arithmetic-free anchored repeat exclusion
+it excludes **every** intermediate repeat of the first
+middle clock in position \((r_3,r_4)=(10,12)\).
+Its reflection excludes every intermediate repeat of the
+last middle clock in position \((9,11)\). The other
+chronological orientation of a nonzero repeat, the
+all-distinct one-row gap, and the genuine two-row gap
+remain open. This is an exact arithmetic proof, not
+a Lean certificate or an unrestricted width-twenty exclusion.

@@ -5738,3 +5738,180 @@ stronger center certificate, there are at most
 finiteness result, not an enumeration or an
 exclusion of all these algebraic pairs.
 No unconditional stage-count bound changes.
+
+### The shared-root lift problem
+
+The remaining six-split chart can be analysed by
+separating the physical moment equations from the
+primitive compatibility equations. All computations in
+this section use the same nine moments and the first,
+second and central-calibration identities above.
+
+Write \(E_{a,b}(h,h^\ast)\) for the column of all
+bihomogeneous monomials of bidegree \((a,b)\) in the
+coefficients of the two quartics. Every nonzero pair
+gives a nonzero column. Denote the physical moment
+matrix at this bidegree by \(P_{a,b}(\xi)\).
+We use polynomial columns in the kernel of this matrix
+over \(\mathbb Q[\xi]\), constructed by the slice
+overlap calculation above. In each polynomial-kernel
+calculation, take a polynomial column basis in
+column Popov form (distinct leading positions with
+monic leading entries, with all the other entries
+in a pivot row of degree less than its pivot).
+The following are the dimensions and column-degree
+sums for the exact bases through bidegree \((3,3)\).
+
+| Bidegree | Kernel columns | Maximum degree | Sum of column degrees |
+|---|---:|---:|---:|
+| (1,1) | 17 | 3 | 5 |
+| (2,1) | 35 | 3 | 25 |
+| (2,2) | 53 | 6 | 90 |
+| (3,2) | 65 | 6 | 200 |
+| (3,3) | 69 | 9 | 343 |
+
+For each basis, the square minor on the leading
+positions has degree equal to the column-degree sum,
+retaining that degree modulo 65521. Its reduced
+gcd with the additional minors selected at the
+endpoints is constant. Every multiplied original
+physical equation annihilates the basis exactly over
+the integers after constant denominator clearing.
+The following additional rank guards establish
+that these are the full physical nullspaces at every
+proper characteristic-zero center.
+
+* The initial physical matrix has rank eight.
+  An exact degree-five minor retains degree modulo
+  65521 and has reduced gcd one with an alternate minor.
+* The overlap ranks in the next four growth steps
+  are 50, 122, 200 and 256. For ranks 50, 122 and
+  200, the degree-preserving minors have degrees
+  20, 96 and 360 respectively; the reduced gcds
+  with the other selected minors are constant.
+* For rank 256 use the two endpoint-selected
+  minors. Their degree bounds are 817 and 895,
+  their reduced degrees 817 and 883. The exact
+  infinity valuation of the latter is 12; the
+  exact zero valuation of the former is 13 and
+  the exact one valuation of the latter is 12.
+  Divide the indicated monic endpoint powers.
+  The reduced gcd of these quotients and the
+  two additional selected minors is constant.
+
+These rank guards use the same exact local row
+division and degree-preserving modular gcd argument
+as in the preceding coprime exclusion. Hence the
+69-column polynomial basis \(U(\xi)\) at bidegree
+\((3,3)\) has full column rank and spans the entire
+physical nullspace at all proper centers.
+
+#### A degree-preserving joint slice determinant
+
+Multiply the bidegree \((3,3)\) by a coordinate
+from the first or second coefficient group.
+For each direction there are five slices in the
+69-dimensional coordinate space of \(U\). Require
+their overlaps to agree, as above. In the first
+direction impose the forward first- and
+second-primitive minors; in the second direction
+impose their reflected counterparts. Multiply by
+all opposite degree-three monomials and by the
+complementary root monomials to degree two in
+\((r:s)\). There are three copies of each slice
+space.
+
+Choose linear forms on the two coefficient groups
+with coefficient rows \((1,2,3,5,7)\) and
+\((11,13,17,19,23)\). Require the corresponding
+linear combinations of the five slices to agree
+between the two systems. These equalities are
+necessary for a nonzero pair of scaled monomial
+evaluation columns. Indeed, multiply the first
+evaluation column by the value of the second
+linear form and the second by the value of the
+first. If both values vanish, the nonzero first
+column and the zero second column suffice.
+Thus every genuine configuration gives a nonzero
+vector in this joint homogeneous linear system.
+
+The system has \(2\cdot5\cdot69\cdot3=2070\)
+columns. Reverse each column in the center using
+the degree of the corresponding column of \(U\),
+and each first- or second-primitive row using
+degree four or three, respectively. The overlap
+and equality rows have row degree zero.
+
+At infinity (the constant terms of this weighted
+reversal), modulo 65521 each overlap matrix has
+rank 275. The primitive rows on each of its
+70-dimensional kernels, with the three root
+monomials, leave dimension 85. The two linear
+combination maps from these residual spaces both
+have rank 85, and their images have zero intersection.
+Consequently the weighted leading matrix has full
+column rank 2070. Select 1650 overlap rows and,
+after projection, 180 first-primitive, 70
+second-primitive and 170 equality rows. Their
+full-column determinant has exact degree
+\[
+                    30\cdot343+180\cdot4+70\cdot3=11220.
+\]
+It retains that degree modulo 65521. No expansion
+of this integer determinant is needed.
+
+As before, the primitive minimal polynomial of
+any proper characteristic-zero center must divide
+this determinant. Its reduction consequently
+retains positive degree.
+
+#### All proper residue centers are excluded
+
+Over \(\mathbb F_{65521}[\xi]\) continue the
+physical slice construction to bidegrees
+\((4,3)\) and \((4,4)\). The two 70-column
+bases have column-degree sums 474 and 600.
+Independently check every multiplied physical
+equation and use the leading-position minor
+and two endpoint-selected minors in each case.
+Their reduced gcds are constant.
+
+The overlap ranks are 275 and 280. In the first
+case the selected minors of degrees 1372 and
+1359 have gcd \(\xi^{113}(\xi-1)^{43}\);
+in the second case degrees 2015 and 1906 give
+gcd \(\xi^{288}(\xi-1)^{39}\).
+Thus the final physical basis spans the entire
+physical nullspace at every proper center in the
+algebraic closure of this residue field.
+
+At tridegree \((4,4,1)\), project the first-
+and second-primitive rows onto the two copies
+of this basis. Select four 140-column minors at
+centers 2, 3, 4 and 5; their degrees are 1650,
+1698, 1700 and 1697. Their reduced gcd has degree
+1285 and 36 distinct irreducible factors, including
+the two endpoint factors. At the roots of every
+one of the 34 other factors, use tridegree
+\((4,4,4)\), with both primitive families and
+the central calibration. The two selected
+350-column row sets, taken together, have rank
+350 in every one of the 34 extension fields.
+Hence the full physical and primitive/calibration
+matrix has full column rank at every proper
+residue center, not only at rational residues.
+
+A characteristic-zero candidate's primitive
+minimal polynomial must divide every full-column
+minor of the corresponding unprojected matrix.
+Combining this with the preceding degree-preserving
+determinant, its reduction can have roots only at
+0 and 1. This is an endpoint-lift reduction, not
+by itself an exclusion in characteristic zero.
+
+The exact arithmetic checks in this section were performed
+with standalone polynomial-kernel and determinant
+replays; integration into the shared checker and Lean
+remains pending. The endpoint-lift guard is still open
+at this checkpoint. No unrestricted stage-count bound
+changes.

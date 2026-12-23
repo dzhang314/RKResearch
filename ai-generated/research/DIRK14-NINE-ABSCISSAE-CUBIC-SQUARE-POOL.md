@@ -7199,82 +7199,17 @@ satisfy \(W(0)=W(1)=0\) and the same three-column
 rank condition on \(W,XW,Y\). Here \(\deg W\le5\)
 and \(\deg Y\le6\).
 
-Suppose \(F=X^m\), \(2\le m\le6\); reflection
-covers the opposite monomial case. The six
-moments imply that \(H\) is orthogonal to
-\(X^m,X^{m+1},X^{m+2}\). The paid moment
-\(\int_0^1 DG H=0\) then gives
-\(\int_0^1 X^{m-1}H=0\), since \(xy\ne0\).
-Thus \(H\) lies in a one-dimensional rational
-kernel, with normalized generator satisfying
-\(K(0)\ne0\) in each of the five orders.
-
-Evaluating \(P\) at zero and one gives
-\[
- \alpha\Pi(0)(K(0)-\beta\Pi(0))=0,
- \qquad
- \beta\Pi(1)(F(1)-\alpha\Pi(1))=0 .
-\]
-Since both \(F(1)\) and \(K(0)\) are nonzero,
-the corrections are either both zero, or
-both fixed by the opposite endpoint.
-This reduces the possible labels to finite
-polynomial algebras, with no enumeration of
-their real roots.
-
-* With both corrections zero, the forward
-  primitive \(R=X^m\) has no proper root.
-  Thus both middle partners are on the
-  right, and their distinct labels are
-  roots of the proper factor \(q\) of
-  \(T=K\). For each \(m\), this factor
-  has degree four after removing the
-  endpoint roots. The algebra of the
-  possible ordered pairs is obtained using
-  \(q(x)=0\) and
-  \((q(y)-q(x))/(y-x)=0\), two monic
-  relations of degrees 4 and 3 in \(x,y\).
-* With the two nonzero corrections fixed,
-  \(R(0)\ne0\) and \(G\) has no nonzero
-  root, so no label is complete on the
-  left. Likewise the rational gcd of
-  \(T,H\) is one, excluding every complete
-  right label. The split inventory therefore
-  has \(s=7,k=1\): one middle partner on
-  each side. Name the left-partner label
-  \(x\), the right-partner label \(y\).
-  They must be roots of the proper factors
-  of \(R\) and \(T\), respectively, each
-  of degree five.
-
-In each case replace \(P\) by its homogeneous
-version \(dRT-eDGH\), with actual
-\((d,e)=(1,\delta)\), and form the monomial
-multiples of the necessary hull equations
-of degree four in \((d,e)\), multiplied by
-the basis powers of \(x,y\) below the two
-monic degrees. The monic relations define
-a finite free rational algebra, of dimension
-12 or 25, even if the tensors are not fields.
-
-At prime 1009, all rational coefficient
-denominators are units. The coefficient
-matrices have full ranks 60/60 (zero
-corrections) and 125/125 (fixed corrections)
-for every \(m=2,3,4,5,6\).
-Therefore the original rational matrices
-have full rank too. Every homogeneous
-degree-four monomial must vanish on a
-solution, contradicting \(d=1\).
-
-The exact replay
-`check_distinct_middle_both_proper_monomial`
-checks the kernel, endpoint values, proper
-factor degrees, gcd, and all ten matrix
-ranks. Both forward and reflected primitive
-models must therefore be nonmonomial in
-the remaining proper distinct adjacent
-case.
+The [matched-contact sparse-model obstruction](#matched-contacts-recover-the-endpoint-clocks-without-a-gap-assumption)
+below now excludes monomial and binomial fifth models
+at either proper middle pivot directly, by the
+sixth/fifth contact. The earlier, independent monomial
+exclusion by finite-algebra coefficient ranks is
+preserved in revision
+[e1defde](https://github.com/dzhang314/RKResearch/blob/e1defdedd2c8e69d6fb957c042adc71b416cd3e2/ai-generated/research/DIRK14-NINE-ABSCISSAE-CUBIC-SQUARE-POOL.md#both-middle-labels-proper-exclusion-of-monomial-primitives)
+and its exact replay
+`check_distinct_middle_both_proper_monomial`.
+No computation from that exclusion is needed for
+the subsequent reduction.
 
 This also fixes their least and greatest
 nonzero exponents. Indeed, with both
@@ -10638,3 +10573,78 @@ to \(u_4\), which cannot move its support earlier, and
 has total grade \(7+6=13\).
 These constraints are shared by all remaining middle-gap
 arrangements in the exact carrier.
+
+### A monomial fifth in the distinct one-gap case has an exact first primitive
+
+Assume the one-row gap has three distinct clocks and the
+forward fifth scalar model is a nonzero monomial
+\(G=kX^m\), \(1\le m\le5\). The matched-contact
+obstruction first gives \(x=0\). From the scalar moment
+reconstruction,
+\[
+ m_{12}=(m+3)m_{03},\qquad z=(m+2)a.
+\]
+The actual local transport now shows
+\((Au)_m=z u_m/(m+1)\) at the intervening row (here the
+physical row subscript denotes the sole intermediate
+site, not the scalar exponent). Indeed the two actual
+reads there are \((z-a)v u_r/a^2\) and \(zv u_r/a\),
+respectively. Since \(z-a=(m+1)a\), the claimed
+identity holds there. Both sides vanish through the
+first middle zero. The actual discrepancy
+\[
+ \Delta=Au-Cu/(m+1)
+\]
+has zero scalar model because \(JG=XG/(m+1)\).
+Its pairing with the opposite fifth \(w\) is paid
+and zero, and the only possible overlap remaining is
+the second middle zero \(s\). Its weight and opposite
+pivot entry are nonzero, so \(\Delta_s=0\).
+
+Thus the discrepancy, a true sixth pure
+\(d\,p_3(C)+\alpha d^2\), vanishes on at least ten
+active rows (through \(s\)). These include a complete
+pair with two distinct nonzero cubic reads. Dividing
+those two equations by their respective cubic reads
+and subtracting gives \(\alpha=0\).
+The at least five distinct labels then force
+\(p_3=0\) by its degree bound. Consequently the
+actual first primitive identity holds globally,
+\[
+                         Au=Cu/(m+1).
+\]
+The same argument reflects for a monomial opposite
+fifth. This rigidity is a statement about the actual
+primitive, not merely its scalar model.
+
+If the forward middle pivot is at physical ten, the
+next sixth kernel column necessarily has a nonzero
+cubic-square coefficient in this monomial branch.
+To see this, write \(u=G(C)+d p(C)\) with
+\(\deg p\le2\). The true read at \(x=0\) implies
+\(p(0)\ne0\). Every one of the eight strict-prefix
+active labels is nonzero, and these labels are
+distinct: a complete nonzero pair of zeros would force
+\(G\) to vanish there. The pair \((G,p)\) is coprime.
+Its weighted degree \(\max(\deg G,3+\deg p)\) is
+exactly five, since otherwise the actual fifth
+kernel column would already occur at grade four,
+contrary to the matched flag.
+
+If the next sixth has zero cubic-square coefficient,
+write its reduced pair as \((R,S)\) with
+\(R(0)=0,\ \deg R\le6,\ \deg S\le3\).
+Its determinant with \((G,p)\) vanishes at all
+eight strict-prefix labels, and at zero by the
+two scalar anchors. Its degree is at most eight,
+so vanishes identically. Coprimality then makes
+the actual sixth an affine clock multiple of
+the actual fifth (both representations have no
+square correction). The multiple must vanish at
+the first pivot clock zero. A nonzero multiple of
+\(Cu\), however, has nonzero read at the intermediate
+row by the local transport identity and nonzero
+tap proved earlier, whereas the true next sixth
+starts strictly later. This is impossible.
+The reflected conclusion applies when the opposite
+middle pivot is at physical eleven.

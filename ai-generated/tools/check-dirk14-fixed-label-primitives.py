@@ -1936,6 +1936,26 @@ def check_shared_generic_center_finiteness(center=2):
               flush=True)
 
 
+def check_distinct_center_one_pure_complete_origin():
+    """The one-pure distinct-middle chart with complete zero and one."""
+    a=sp.Symbol("a")
+    P=X*(X-1)*(X-a)
+    F=P**2
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    JF=primitive(F)
+    integral=sp.Poly(sp.cancel(
+        (JF.subs(X,a)*D6.subs(X,1)-a*JF.subs(X,1)*D6.subs(X,a))
+        /(a*(a-1))),a).monic()
+    M=(X-a)*sp.diff(P,X)
+    cols=[sp.Poly(sp.rem(v,M,X),X) for v in (X*D6,D6,D5)]
+    hull=sp.Poly(sp.Matrix([[q.nth(i) for q in cols]
+                           for i in range(3)]).det(),a).monic()
+    assert (integral.degree(),hull.degree())==(7,9)
+    assert sp.gcd(integral,hull).degree()==0
+    print("Distinct-center one-pure complete origin: exact gcd 1.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -1961,6 +1981,8 @@ if __name__ == "__main__":
     if "--shared-generic-center" in argv:
         check_shared_generic_center_finiteness()
         check_shared_generic_center_finiteness(pow(2,-1,1009))
+    if "--distinct-middle" in argv:
+        check_distinct_center_one_pure_complete_origin()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

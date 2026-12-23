@@ -6141,3 +6141,82 @@ product identity; the opposite genuine primitive
 has a pure reduced scalar model. These are
 necessary conditions on the one-pure case,
 not yet its exclusion.
+
+### The one-pure case cannot have a complete origin
+
+Use the orientation above, \(p=0,q\ne0\). Write \(P\)
+for the monic hull of the three complete left labels,
+and \(Q\) for the monic hull of the two split labels;
+normalize \(G=PQ\).
+
+First, \(K\ne0\), because \(K=0\) would give
+\(J^\ast H=\beta\Pi\), whose value at one forces
+\(\beta=0\), hence \(H=0\), contradicting the
+distinct zero reads of \(H+dq\) in its suffix.
+Since \(T=0\), the polynomial \(K\) vanishes
+at all six labels represented in rows 10 through 19:
+the two complete right labels, the two split labels,
+and \(x,y\). Thus \(K\) is a nonzero multiple of
+their degree-six hull. At each complete right label
+\(H=0\) and hence \((J^\ast H)'=0\).
+If \(\beta=0\), the two complete right labels would
+therefore be double roots of \(K\), impossible with
+its six distinct roots in degree six. Consequently
+\(\beta\ne0\) and \(K(1)=-\beta\Pi(1)\ne0\).
+The literal terminal clock is not among those
+six labels; it must be complete on the left.
+
+Suppose now that zero is also complete on the left:
+\(P=X(X-1)(X-a)\). The actual zero reads of \(Au\)
+at the three complete left labels give \(R=S=0\)
+there. At zero this forces \(\alpha=0\). Since
+\(G=0\) there too, all three roots of \(P\) are
+double roots of \(JG\). Hence \(JG\) is a nonzero
+multiple of \(P^2\). By differentiation, the two
+split labels are the roots of \(P'\).
+
+Put \(F=P^2\), absorbing the nonzero scale of
+\(JG\) into the fifth. The genuine seventh
+\(A(Cu)\) has reduced scalar model
+\(J(XG)-\Pi\ell\) with \(\ell\) affine, since
+the seventh scalar model after removing the
+square contribution has degree at most seven.
+It vanishes at all three complete left labels.
+At zero the affine correction vanishes, so
+\(\ell=cX\). Integration by parts gives
+\(J(XG)=XF-JF\). Evaluating at \(1,a\), where
+\(F=0\), now yields
+\[
+            JF(a)D_6(1)-a JF(1)D_6(a)=0.
+\]
+Here \(D_6\) is monic; its nonzero scale cancels.
+As \(a\notin\{0,1\}\), removing \(a(a-1)\)
+and constant content leaves a degree-seven
+polynomial in \(a\), namely
+\[
+3003a^7-9009a^6+11251a^5-7486a^4
++2827a^3-587a^2+59a-2.
+\]
+
+The three distinct proper labels \(a\) and the roots
+of \(P'\) must belong to the septic Jacobi hull
+\((X-\tau)D_6-\kappa D_5\).
+Therefore the three coefficient columns of
+\(XD_6,D_6,D_5\) reduced modulo
+\((X-a)P'\) cannot be independent.
+Their determinant, up to a nonzero constant,
+is
+\[
+(2a-1)(2145a^8-8580a^7+14430a^6-13260a^5
++7232a^4-2374a^3+453a^2-46a+2).
+\]
+The two displayed polynomials are coprime over
+\(\mathbb Q\). The exact check
+`--distinct-middle` in the shared primitive checker
+computes the determinant and the integrated
+polynomial directly and verifies gcd one.
+Thus the one-pure distinct-middle case must have
+zero split, the other split proper, and the
+literal terminal label complete on the left.
+No claim is made about the remaining one-pure
+or the two nonpure fifth cases.

@@ -5909,9 +5909,89 @@ determinant, its reduction can have roots only at
 0 and 1. This is an endpoint-lift reduction, not
 by itself an exclusion in characteristic zero.
 
-The exact arithmetic checks in this section were performed
-with standalone polynomial-kernel and determinant
-replays; integration into the shared checker and Lean
-remains pending. The endpoint-lift guard is still open
-at this checkpoint. No unrestricted stage-count bound
-changes.
+#### The endpoint-lift guard
+
+At the center zero, choose 275 rows of each overlap
+matrix, giving generic full row rank. Perform exact
+row subtractions and divisions by the center until
+their constant matrices have rank 275 modulo 65521.
+The accounted valuations for the two orientations
+are 21 and 33. These transformed rows remain
+necessary at every nonzero center. Select 275
+pivot columns in each constant matrix.
+
+For the local projection, normalize the 70
+remaining kernel coordinates by 70 physical
+monomial coordinates selected by modular rank.
+Equivalently append those 70 monomial rows to
+each transformed overlap matrix to obtain a
+345-by-345 polynomial matrix \(M(\xi)\) with
+unit determinant at zero modulo 65521. Solve
+\[
+                   M(\xi)B(\xi)=\begin{pmatrix}0\\I\end{pmatrix}
+\]
+as a Taylor series through degree ten. With
+\(M_j,B_j\) the coefficient matrices, this uses
+\[
+ B_0=M_0^{-1}\begin{pmatrix}0\\I\end{pmatrix},
+ \qquad
+ B_j=-M_0^{-1}\!\sum_{e=1}^j M_eB_{j-e}.
+\]
+The normalization is regular at the chosen residue
+and avoids the large artificial denominators of
+arbitrary overlap coordinates.
+
+Use the two copies of these 70-column local
+bases, repeated for the three quadratic root
+monomials. Restrict the selected primitive and
+linear combination rows to the resulting 420
+columns. The selected square local matrix has
+reduced rank sequence
+\[
+ 333,342,358,374,395,402,414,416,419,419,420.
+\]
+Its determinant valuation at zero is therefore
+\[
+ 87+78+62+46+25+18+6+4+1+1=328.
+\]
+In the exact arithmetic guard, the row
+dependencies of each constant-term matrix must
+hold over the rationals, not merely modulo the
+prime. Every one of those rational dependencies was
+checked exactly, using row scalings with
+denominators and contents prime to 65521.
+The final constant matrix has rank 420 modulo
+65521. The exact valuation is consequently 328,
+the same as its reduced valuation.
+
+A full-column determinant of the original
+joint system with the transformed overlap rows
+factors locally into the two overlap pivot
+determinants cubed and the projected determinant
+(up to a factor regular at zero with nonzero
+reduction there, due to the normalization).
+The pivot determinants are units at the chosen
+residue. Thus this integer determinant divided by
+\(\xi^{328}\) has reduction nonzero at zero.
+Only this monic center factor is removed, not
+the overlap pivot determinants. Every proper
+characteristic-zero candidate's minimal
+polynomial must still divide the quotient.
+Its reduction cannot have root zero. Reflection
+gives the same conclusion at one.
+
+The reduction of a proper candidate's minimal
+polynomial has positive degree, yet can have no
+root in the algebraic closure of the residue
+field: the proper residues are excluded by the
+global modular rank checks and the two endpoints
+by the local guards. This is impossible.
+
+This excludes the remaining shared-root case in
+characteristic zero, completing the adjacent
+common-center chart under its previously stated
+hypotheses. The exact arithmetic replays passed;
+integration of the standalone polynomial-kernel
+and endpoint checkers into the shared runner
+and Lean remains pending. This is not an
+unrestricted exclusion of twenty-stage DIRK14.

@@ -6316,3 +6316,101 @@ cases of distinct adjacent middle pivots**. The
 remaining distinct-adjacent case has two nonzero
 cubic coefficients. No unrestricted stage-count
 consequence or Lean claim is made.
+
+### The zero mixed-product case is impossible
+
+In the remaining two-nonpure case suppose \(E=0\).
+Then \(w_{10}=u_{11}=0\).
+The forward fifth \(u\) and its actual primitive
+\(Au\) both vanish on the nine active sites
+\[
+                  \mathcal S=\{2,\ldots,9,11\}.
+\]
+Although this is not a contiguous prefix, the
+middle-tap identity proves the required primitive
+zero read at row 11. No causality statement on
+an artificial reordered tableau is used.
+
+For any sixth with reduced pair \((R,S)\)
+vanishing on \(\mathcal S\), the determinant
+\(GS-pR\) is zero at each of these labels, with
+a double root when both active sites of a label
+belong to \(\mathcal S\). Its degree is at most
+eight, so the nine actual reads force it to
+vanish identically. As in the tenth-stage
+localization, divide \((G,p)\) by its polynomial gcd
+and multiply the relatively prime pair by the
+minimal product of linear factors needed to vanish
+on \(\mathcal S\). Denote the resulting pair by
+\((G_*,p_*)\), and set
+\[
+                 m=\max(\deg G_*,3+\deg p_*).
+\]
+Every reduced pair of a sixth vanishing on
+\(\mathcal S\) is a polynomial multiple of this
+minimal pair; the original fifth gives \(m\le5\).
+
+If \(m\le4\), the norm
+\(G_*^2+\Sigma G_*p_*+\Pi p_*^2\) has degree
+at most eight and nine roots counted with
+multiplicity on \(\mathcal S\), so it is zero.
+Then \(-G_*/p_*\) is a polynomial \(h\):
+a rational root of the monic quadratic
+\(h^2-\Sigma h+\Pi=0\) belongs to the polynomial
+ring. Both factors have degree three since
+\(\Pi=\eta D_6\) has degree six and
+\(\deg\Sigma\le3\). In particular \(h\)
+has three distinct nonzero roots. The actual
+primitive \(Au\) has the same minimal pair,
+so \(h\mid JG-\alpha\Pi\), and hence
+\(h\mid JG\). Also \(h\mid G\), and
+\(G(0)=JG(0)=0\). Therefore the three roots
+of \(h\) and zero are double roots of the
+nonzero polynomial \(JG\) of degree at most
+six, a contradiction.
+
+Thus \(m=5\). The actual sixths vanishing on
+\(\mathcal S\) have reduced pairs that are
+affine multiples of the actual fifth pair.
+For anchored sixths this is also equality of
+the full vectors, since both vanish at the
+literal origin and the terminal axis is not
+in \(E_6^+\). In particular
+\(Au=(\alpha+\beta C)u\).
+Its zero read at 10 and \(u_{10}\ne0\) imply
+\(\alpha=-\beta x\). Its nonzero scalar
+primitive implies \(\beta\ne0\). Taking
+scalar models gives
+\[
+                       JG=\beta(X-x)G .
+\]
+The anchored monomial comparison forces
+\(x=0\) and \(G\) a nonzero monomial in
+\(X\). The reflected argument, using the
+other nine disjoint active sites, forces
+\(y=1\) and \(H\) a nonzero monomial
+in \(1-X\).
+
+At row 11 we have \(w_{11}\ne0\) and
+\(H(1)=0\), hence \(q(1)\ne0\).
+The other active site of this label cannot
+belong to the nine zero sites of \(w\):
+its cubic read is nonzero and its clock is
+one. It therefore belongs to \(\mathcal S\),
+as does row 11. The two actual zero reads
+of \(u\) there have unequal cubic values,
+forcing \(G(1)=p(1)=0\). This contradicts
+the nonzero monomial \(G\).
+
+This excludes the zero mixed-product case
+without a new arithmetic replay. Combining
+with the preceding pure-case exclusions,
+every remaining adjacent distinct-middle
+configuration has \(p,q,E,S,T\ne0\) and
+satisfies
+\[
+                      ST=\gamma pq(X-x)(X-y),
+                    \qquad \gamma\ne0.
+\]
+The scope remains the exact-eight, Schur-rank-zero
+nine-clock square-leak chart.

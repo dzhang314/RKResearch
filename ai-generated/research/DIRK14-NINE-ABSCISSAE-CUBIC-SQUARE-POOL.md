@@ -9783,3 +9783,61 @@ unknown proper complete label,
 and the five-split pencil is just
 a proportionality test between
 two coefficient vectors.
+
+
+The kernel of each fixed-correction
+pencil is again exactly one-dimensional.
+To see this, write
+\(f=R/((X-1)P_LD_L)\), \(g=G/(XP_L)\)
+as in the last calculation, absorbing
+the nonzero scalar \(c\) into the
+second coefficient polynomial. Any
+kernel relation gives, after multiplying
+by \(P_LP_RD\), a polynomial in the
+Jacobi span divisible by the proper
+middle factor \(D\). The two middle
+labels determine the span's unique
+such line, so
+\[
+                  f a'-g b'=\lambda Q_{\mathrm{prop}}
+\]
+for any coefficient pair in the kernel.
+For the actual pair the multiplier
+is nonzero by the original nonzero
+fifth/sixth determinant.
+
+At a proper split clock the pair
+\((f,g)\) cannot vanish simultaneously:
+the two actual zero reads would force
+both reduced cubic coefficients to
+vanish there, contrary to the shared-root
+restriction. For the same reason the
+actual pair of coefficient polynomials
+is coprime, since any common factor
+would divide \(Q_{\mathrm{prop}}\).
+The determinant of any other kernel
+pair with the actual pair has degree
+at most \(2-a-b\), and vanishes at
+all \(5-a-b\) proper split labels.
+It is zero. At least one of the
+actual degree allowances is saturated
+(the nonzero constant allowances are
+already exact, and in the seven-split
+case two constants cannot produce
+the degree-five hull). Thus all kernel
+pairs are constant multiples of the
+actual one.
+
+Consequently the ranks in the
+five-, six- and seven-split inventories
+are respectively \(1,2,3\), with the
+same projective matching upon reflection
+as in the zero-correction proof. Their
+ranks, and not merely upper bounds on
+those ranks, recover the reduced
+cubic directions. The fifth-product
+remainder test also applies to the
+proper split hull with these recovered
+directions, using the original
+\(G H-\Pi pq\) before removing any
+complete-pair factors.

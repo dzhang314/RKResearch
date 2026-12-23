@@ -12243,3 +12243,86 @@ checks these facts. This excludes one complete
 right in the pure-opposite case. Only one split
 remains in that case, with zero necessarily
 complete right.
+
+#### The split terminal is also impossible
+
+For the last pure-opposite placement, put
+\(P=X^2-aX+b\), the monic hull of the two proper
+complete right clocks. Thus
+\[
+ P_R=XP,\qquad H=X(X-1)P(X-z),
+\]
+up to the nonzero normalization of the opposite
+fifth, and \(z\) is the proper split label. The
+three numbers \(b,1-a+b,a^2-4b\) are nonzero by
+the distinctness and properness of those two
+complete right clocks.
+
+Write \(F=J^*H\). The reduced constant coefficient
+\(K=F-\beta\Pi\) vanishes at all three complete
+right labels. Its zero at the origin determines
+\(\beta\Pi(0)=F(0)\). Hence
+\[
+ P\mid F-F(0)D_6/D_6(0).
+\]
+The two coefficients of this remainder are affine
+in \(z\), say \(u_0+zu_1\) and \(v_0+zv_1\).
+Their determinant \(D=u_0v_1-v_0u_1\) is zero.
+
+Independently the six-root forward primitive
+satisfies \(R\propto (X-1)T/P\). Its logarithmic
+derivative at zero gives
+\[
+                 bT'(0)+(26b+a)T(0)=0.
+\]
+Use two remainder coefficients modulo \(P\) and this
+last linear boundary functional on each of
+\(XD_6,D_6,D_5\). Their three-by-three determinant
+\(E\) is zero.
+
+After removing only factors of the specified
+nonzero guards, both \(D,E\) have degree five
+in \(b\). Their exact rational resultant in
+\(b\) is, up to a rational constant, a single
+irreducible polynomial of degree thirty in \(a\).
+Thus any actual \(a\) generates the same
+characteristic-zero number field, irrespective
+of its embedding.
+
+Here is a small residue calculation in that field.
+Modulo 251 its defining polynomial retains its
+leading coefficient and has the simple root
+\(a=76\). At this residue both degree-five equations
+retain their degrees and have monic gcd \(b-140\).
+More explicitly, multiply each equation by the
+first five powers \(1,b,\ldots,b^4\); their ten
+coefficient rows on the nine positive powers of
+\(b\) have rank nine modulo 251. Therefore a
+positive-power minor is a unit in the localized
+number field. The actual common root \(b\) and its
+powers are uniquely recovered by these linear
+equations in that field, and reduce to 140.
+The coefficient \(u_1\) reduces to 170, so
+\(z=-u_0/u_1\) is also recovered in the field
+and reduces to 111. This argument uses the
+irreducibility and the unit minor, not an
+inference from arbitrary modular solvability.
+
+The three distinct proper clocks described by
+\(P(X-z)\) must all be roots of the same Jacobi
+hull. Therefore the three remainder columns of
+\(XD_6,D_6,D_5\) modulo \(P(X-z)\) must have zero
+determinant. Its value in the above residue is
+68, a contradiction in the characteristic-zero
+number field. The shared exact replay
+`ai-generated/tools/check-dirk14-pure-opposite-origin.py`
+checks the resultant, irreducibility, residue,
+unit positive-power rank, and final nonzero
+determinant.
+
+This completes the exclusion of the entire
+pure-opposite case \(q=0\) in the remaining
+one-row repeat orientation. The pure-forward
+case and the two-nonpure inventories are
+separate; this is not an unrestricted stage
+lower bound.

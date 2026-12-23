@@ -3524,6 +3524,37 @@ def check_distinct_middle_both_proper_single_zero_both_right(
           "norm determinant; degree-245 factor, residue gcd degree one "
           "and hull rank 15/15. Single-zero chart excluded.")
 
+def check_distinct_middle_both_proper_opposite_derivatives():
+    """The two opposite endpoint derivatives cannot both vanish."""
+    z,a,b,d=sp.symbols("z a b d")
+    F=X**2+a*X**3+b*X**4-(2+3*a+4*b+6*d)*X**5/5+d*X**6
+    assert sp.diff(F,X).subs(X,1)==0
+    # H(0)=0 removes its constant quartic coordinate.
+    M=distinct_middle_joint_moment_matrix(F)[:,1:]
+    eq=[M[list(i),:].det(method="domain-ge")
+        for i in combinations(range(6),4)]
+    G=sp.groebner(eq+[1-z*d],z,a,b,d,domain=sp.QQ,order="grevlex")
+    assert G.is_zero_dimensional
+    L=G.fglm("lex")
+    assert len(L.polys)==4
+    q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+    assert q.degree()==20 and q.is_irreducible
+    prime,dd=1013,634
+    def coefficients(vals,d):
+        a,b=vals
+        return a,b,(-(2+3*a+4*b+6*d)*pow(5,-1,prime))%prime
+    FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(L,prime,dd,coefficients)
+    assert int(GG(1))==0 and int(H(0))==0
+    # With both opposite endpoint values nonzero, the corrections are
+    # either both zero or both fixed. The zero-value cases were excluded.
+    R=FF-int(FF(1))*pow(int(D6(1)),-1,prime)*D6
+    T=K-int(K(0))*pow(int(D6(0)),-1,prime)*D6
+    for product in (FF*K,R*T):
+        assert proper_scalar_hull_rank_mod(
+            [product,-D*GG*H],D5,D6,D,prime)==(5,5)
+    print("Both proper, two opposite derivatives zero: irreducible "
+          "degree 20, residue (1013,634), both hull ranks 5/5.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -3567,6 +3598,7 @@ if __name__ == "__main__":
         center_factors=check_distinct_middle_both_proper_single_zero_pivot()
         moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot()
         check_distinct_middle_both_proper_single_zero_both_right(center_factors,moment_factors)
+        check_distinct_middle_both_proper_opposite_derivatives()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

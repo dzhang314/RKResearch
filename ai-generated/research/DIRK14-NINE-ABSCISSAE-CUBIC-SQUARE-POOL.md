@@ -8086,3 +8086,61 @@ chart therefore has both
 The unrestricted DIRK14 bound
 is not changed by this scoped
 result.
+
+### Both opposite endpoint values nonzero: a derivative exception
+
+In the remaining proper nonmonomial
+chart, both \(F(1)\) and \(K(0)\)
+are nonzero. The two correction
+constants are therefore either both
+zero, or fixed at
+\[
+               \alpha=F(1)/D_6(1),\qquad
+               \beta=K(0)/D_6(0).
+\]
+In either case the two opposite
+endpoint derivatives cannot both
+vanish.
+
+To check the simultaneous condition
+\(F'(1)=H(0)=0\), put
+\[
+ F=X^2+aX^3+bX^4-
+       \frac{2+3a+4b+6d}{5}X^5+dX^6.
+\]
+The second condition removes the
+constant coefficient of the opposite
+quartic \(H/(X-1)\).
+The maximal minors of the
+restricted six-row moment matrix,
+with an inverse for \(d\),
+give a triangular exact rational
+basis whose univariate polynomial
+in \(d\) is irreducible of degree
+twenty.
+At the good residue \((1013,634)\)
+recover the scalar models and
+middle-label parameters as before.
+In each of the two correction
+choices, the degree-four binary
+hull coefficient matrix, including
+the middle-label remainder,
+has rank 5/5. This contradicts
+the nonzero homogeneous leading
+coordinate in both cases.
+
+The exact replay
+`check_distinct_middle_both_proper_opposite_derivatives`
+verifies this finite-field rank
+lift from the rational number
+field. In particular, when
+the corrections are fixed and
+nonzero, zero cannot be complete
+on the left and one cannot be
+complete on the right. If they
+were both complete on the
+opposite sides, then \(H(0)=0\)
+and \(F'(1)=0\), just excluded.
+Thus at least one of the two
+literal labels must be split in
+that correction case.

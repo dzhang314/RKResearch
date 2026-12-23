@@ -2600,6 +2600,80 @@ def check_distinct_middle_both_proper_monomial():
             print(f"Both proper monomial m={m}, correction {corr}: "
                   f"full degree-four finite-algebra rank {width}/{width}.")
 
+def check_distinct_middle_both_proper_primitive_rank():
+    """Exclude rank-deficient consistent second-primitive pencils."""
+    from flint import fmpq,fmpq_mpoly_ctx
+    a,b,c,d,L=sp.symbols("a b c d L")
+    F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
+    G=sp.diff(F,X)
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
+    polys=(-X*G,G-2*X*D6/D6.subs(X,0),F,X*F,-primitive(F),X**2*G)
+    A=sp.Matrix([[sp.Poly(q,X).nth(k) for q in polys] for k in range(2,8)])
+    i,j=[0,1,5],[2,3,4]
+    B=A[i,[2,3,4]]
+    assert B.det()==4*d/21
+    T=(A[j,[0,1,5]]-A[j,[2,3,4]]*B.inv()*A[i,[0,1,5]]).applyfunc(
+        lambda q:sp.factor(d*q))
+    assert T[:,0]==sp.Matrix([d*(9*a**2-32*b)/16,
+                             3*d*(a*b-10*c)/10,d*(a*c-32*d)/8])
+    assert T[:,2]==sp.Matrix([-3*a*d/4,-4*b*d/5,-c*d/2])
+    # If a=0, rank <=1 of the augmented projection first forces
+    # b=c=0, then contradicts the two nonzero entries in distinct columns.
+    assert T[0,1].subs({a:0,b:0,c:0})==1650*d
+    assert T[2,0].subs({a:0,b:0,c:0})==-4*d*d
+    # Otherwise rank <=1 makes the S column L times the constant column.
+    BB=a*(9*a+12*L)/32
+    CC=BB*(3*a+8*L)/30
+    DD=CC*(a+4*L)/32
+    Q=fmpq_mpoly_ctx.get(("a","L"),"lex")
+    def fl(f):
+        p=sp.Poly(f,a,L,domain=sp.QQ)
+        return Q.from_dict({t:fmpq(int(q.p),int(q.q)) for t,q in p.terms()})
+    def sy(f):
+        return sum(sp.Rational(int(q.numerator),int(q.denominator))
+                   *a**t[0]*L**t[1] for t,q in f.to_dict().items())
+    cols=[fl(T[k,1].subs({b:BB,c:CC,d:DD},simultaneous=True)) for k in range(3)]
+    aa,ll=Q.gens()
+    b0,c0,d0=map(fl,(BB,CC,DD))
+    # Divide out only the known nonzero a,b,c,d factors.
+    sat=aa*b0*c0*d0
+    def strip(f):
+        while True:
+            g=f.gcd(sat)
+            if g.is_constant():return f
+            f=f/g
+    E1=strip(cols[0]*(-4*b0/5)-cols[1]*(-3*aa/4))
+    E2=strip(cols[0]*(-c0/2)-cols[2]*(-3*aa/4))
+    res=E1.resultant(E2,"L")
+    expected={sp.Rational(-28,3),sp.Rational(-32,3),sp.Rational(-12),
+              sp.Rational(-40,3),sp.Rational(-44,3)}
+    roots=set()
+    for f,_ in res.factor()[1]:
+        q=sp.Poly(sy(f),a,domain=sp.QQ)
+        assert q.degree()==1
+        val=-q.nth(0)/q.nth(1)
+        if val!=0:roots.add(val)
+    assert roots==expected
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    Js=lambda f:I(f)-primitive(sp.expand(f))
+    for val in sorted(roots):
+        g=sp.gcd(sp.Poly(sy(E1).subs(a,val),L,domain=sp.QQ),
+                 sp.Poly(sy(E2).subs(a,val),L,domain=sp.QQ)).monic()
+        assert g.as_expr()==L+1
+        f=F.subs({b:BB,c:CC,d:DD},simultaneous=True).subs({a:val,L:-1})
+        M=sp.Matrix([[I(f*w) for w in ((X-1)*X**j,X*(X-1)*X**j,
+                      Js((X-1)*X**j),X**2*(X-1)*X**j,
+                      X*Js((X-1)*X**j),Js(X*(X-1)*X**j))]
+                     for j in range(5)]).T
+        H=[sum(t[j]*(X-1)*X**j for j in range(5)) for t in M.nullspace()]
+        assert H
+        # A nonmonomial opposite primitive in the proper chart
+        # requires degree five H and a simple zero at one.
+        assert (all(sp.Poly(h,X).degree()<5 for h in H) or
+                all(sp.diff(h,X).subs(X,1)==0 for h in H))
+    print("Both-proper rank-deficient primitive pencil: five rational "
+          "exceptional models, all excluded by six scalar moments.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -2634,6 +2708,7 @@ if __name__ == "__main__":
         check_distinct_middle_single_literal_short_models()
         check_distinct_middle_single_literal_long_models()
         check_distinct_middle_both_proper_monomial()
+        check_distinct_middle_both_proper_primitive_rank()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

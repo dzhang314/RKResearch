@@ -7297,3 +7297,102 @@ uncancelled. Consequently both remaining
 polynomial primitives have least exponent
 two and highest exponent six in their
 respective anchored coordinates.
+
+### A unique center-parameter pencil in each remaining orientation
+
+There is a further reduction that avoids
+retaining exceptional deficient linear systems.
+For the remaining proper distinct chart,
+normalize the forward primitive as
+\[
+                F=X^2+aX^3+bX^4+cX^5+dX^6,
+                \qquad d\ne0 .
+\]
+Put \(S=x+y\), \(P_0=xy\).
+The coefficient of \(X\) in the second-primitive
+identity determines its terminal-axis coefficient.
+Dividing by the nonzero coefficient of \(DF'\)
+in that identity gives
+\[
+ X^2 F'-S XF'
+ +P_0(F'-2XD_6/D_6(0))
+ +uF+vXF-rJF=0.
+\]
+This is a linear system in \(S,P_0,u,v,r\), with
+six coefficient rows (powers two through seven).
+The three columns for \(u,v,r\), at powers
+two, three and seven, have determinant
+\(4d/21\). Thus they can be eliminated
+unconditionally in this remaining chart.
+
+Multiply the remaining three-row augmented
+matrix by \(d\), and call its columns
+\(T_S,T_P,T_0\). Two columns have especially
+simple entries:
+\[
+ T_S=d\begin{pmatrix}
+ (9a^2-32b)/16\\
+ 3(ab-10c)/10\\
+ (ac-32d)/8
+ \end{pmatrix},
+ \qquad
+ T_0=d\begin{pmatrix}-3a/4\\-4b/5\\-c/2\end{pmatrix}.
+\]
+The remaining column is obtained by the
+same three-row elimination. If the center
+parameter columns are dependent, consistency
+requires the augmented rank to be at most
+one. If \(a=0\), the first two displayed
+columns force \(b=c=0\); with these values,
+the last row of \(T_S\) and the first row of
+\(T_P\) are nonzero while the latter row
+of \(T_S\) is zero. This is impossible.
+
+Thus \(a\ne0\) and we must have
+\(T_S=\ell T_0\) for some scalar \(\ell\).
+Comparing the three entries gives
+\[
+ b=\frac{a(9a+12\ell)}{32},\qquad
+ c=\frac{b(3a+8\ell)}{30},\qquad
+ d=\frac{c(a+4\ell)}{32}.
+\]
+All four coefficients \(a,b,c,d\) are
+nonzero. Substitute these into the two
+minors of \(T_P,T_0\) involving the first
+row. Remove only factors known nonzero
+from \(abcd\). The resultant in \(\ell\)
+then has, apart from a rational factor and
+a power of \(a\), exactly the factors
+\[
+ 3a+28,\quad 3a+32,\quad a+12,\quad
+ 3a+40,\quad 3a+44 .
+\]
+At each of their roots the two equations
+have gcd \(\ell+1\).
+
+The resulting five exact rational models
+are all excluded by the original six
+scalar moments. In the first two cases the
+kernel among \(H=(X-1)h\), \(\deg h\le4\),
+has degree at most two. In the other
+three cases every polynomial in the kernel
+has at least a double root at one.
+But the remaining opposite nonmonomial
+primitive has degree six and a double
+root at its anchor, so \(H\) must have
+degree five and a simple root at one.
+Both alternatives are impossible.
+
+Therefore the two center-parameter
+columns have rank two, in both the
+forward and reflected orientations.
+In particular **the scalar polynomial
+primitive determines the sum and product
+of the two middle labels uniquely**,
+as well as the three rescaled parameters
+of its second-primitive identity. The
+replay `check_distinct_middle_both_proper_primitive_rank`
+computes the projection, exact resultant,
+five rational models, and moment kernels.
+This does not exclude the remaining regular
+proper nonmonomial chart.

@@ -10374,3 +10374,90 @@ the normalized opposite primitive and clock \(1-C\).
 These equations are statements about actual local
 subblocks of the tableau and do not transport nonlinear
 rooted weights through an arbitrary change of basis.
+
+### A ten-moment realization on the one-row gap
+
+With one intervening row the two endpoint clocks are
+distinct and both strict taps are nonzero, as proved
+above. For the *linear word pairings only* conjugate
+the local three-by-three block by
+\(D=\operatorname{diag}(1,v,vh)\). This does not
+change any clock or any of the local bilinear word
+values, provided the forward column and opposite
+weighted row are transformed contragrediently.
+No claim is made that this is a change of RK tableau
+preserving rooted order conditions.
+
+The local realization is therefore
+\[
+ A_0=\begin{pmatrix}0&0&0\\1&a&0\\e_0&1&0\end{pmatrix},
+ \quad C_0=\operatorname{diag}(x,z,y),\quad
+ e_0=\frac{1-(y-z-a)(z-x-a)/a^2}{y-x}.
+\]
+Write \(\theta=(z-x-a)/a^2\) and
+\(\eta=(y-z-a)/a^2\).
+By the actual left and right commutator equations,
+the transformed column and row have forms
+\[
+ (U,\theta U,V)^{\mathsf T},\qquad
+ (R,\eta S,S),
+ \qquad US\ne0.
+\]
+All ten paid normal word moments
+\[
+ m_{ij}=\int_0^1 H(X)X^i J^j G(X)\,dX,
+ \quad i,j\ge0,\quad i+j\le3,
+\]
+are realized in the same local block. With
+\(W_{ij}=C_0^i A_0^j\) their explicit form is
+\[
+ m_{ij}=\alpha(W_{ij})_{11}+\gamma(W_{ij})_{33}
+   +\beta\bigl[
+    \eta\theta(W_{ij})_{22}
+    +\eta(W_{ij})_{21}
+    +\theta(W_{ij})_{32}
+    +(W_{ij})_{31}\bigr],
+ \qquad \beta\ne0,
+\]
+where \(\alpha=RU,\ \gamma=SV,\ \beta=SU\).
+In other words the ten-moment vector must lie in
+the span of three explicitly given columns depending
+only on the three clocks and the single interior
+diagonal, with the third coefficient nonzero.
+All other words of length at most three are covered:
+the scalar primitive satisfies \(XJ-JX=J^2\),
+and the actual correction \(L\) vanishes at either
+end of the pairing, including when multiplied by
+one clock or primitive. Thus moving an adjacent
+primitive past a clock in words of these lengths
+does not introduce an unpaid condition.
+
+A particularly useful three-coefficient-free
+consequence is
+\[
+ \int_0^1 H(X)\bigl(J^3G(X)-aJ^2G(X)\bigr)\,dX=0,
+\]
+since the local characteristic polynomial of \(A_0\)
+is \(T^2(T-a)\). The local clock polynomial gives
+\(\int H(X)(X-x)(X-z)(X-y)G(X)\,dX=0\).
+Both arise here from elementary finite-dimensional
+linear algebra and apply regardless of clock repetition.
+
+The adjacent sixth contacts add homogeneous
+endpoint moment constraints. For the true scalar
+models \(P,Q\) of \(u_4,w_3\), the support of
+\(u\) and \(w_3\) intersects only at the first
+middle zero, where \(Au\) vanishes by the zero
+diagonal. Thus
+\[
+ \int Q(X)(X-x)G(X)\,dX=
+ \int Q(X)X(X-x)G(X)\,dX=0,
+ \qquad
+ \int QJG=\int QXJG=\int QJ^2G=0.
+\]
+Reflect for \(P,H\), replacing \(x\) by \(y\) and
+\(J\) by \(J^*\). Since the actual sixths \(u_4,w_3\)
+are strictly separated, \(\int PQ=\int XPQ=0\).
+These constraints supplement the ten-moment
+realization without any model for the cubic-pair
+values at individual stages.

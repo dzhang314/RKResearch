@@ -1455,76 +1455,207 @@ def check_one_split_endpoint_joint_moments():
           "degree-preserving gcd 1 after removing the exceptional endpoint.")
 
 
-def check_correct_coprime_center_finiteness():
-    """A finite algebraic center set; half is excluded by exact rank."""
+def correct_coprime_pencil(a,b,primitive_minors):
+    """Sparse integer polynomial coefficient matrix in the center variable."""
     from itertools import product
-    from flint import nmod_mat
     t=sp.Symbol("t")
-    prime=1009
     rows=joint_moment_rows(X,X-1,5,5,t)
     F=[primitive(X**(i+1)) for i in range(5)]
     K=[-primitive((X-1)*X**j) for j in range(5)]
     K=[v-v.subs(X,1) for v in K]
-    # F(t)/t * h*_4 - K(t)/(t-1) * h_4 = 0.
-    # The leading coefficients are opposite in the actual normalization.
     calibration=[sp.div(F[i],X,X)[0].subs(X,t)*int(j==4)
                  -sp.div(K[j],X-1,X)[0].subs(X,t)*int(i==4)
                  for i in range(5) for j in range(5)]
     rows=rows.col_join(sp.Matrix([calibration]))
-    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
-           for n in (5,6)]
-    hv=sp.symbols("h0:5")
-    h=sum(hv[i]*X**i for i in range(5))
-    f=primitive(X*h)
-
-    def red(v):
-        v=sp.Rational(v)
-        return int(v.p)*pow(int(v.q),-1,prime)%prime
 
     def monomials(n,d):
         if n==1:return [(d,)]
         return [(j,*m) for j in range(d+1) for m in monomials(n-1,d-j)]
 
-    for a,b,c in [(4,2,2),(4,3,505)]:
-        cols=list(product(monomials(5,a),monomials(5,b)))
-        index={v:i for i,v in enumerate(cols)}
-        A=[];types=[]
-        for i,row in enumerate(rows.subs(t,c).tolist()):
-            rr=[red(v) for v in row]
-            for l,r in product(monomials(5,a-1),monomials(5,b-1)):
-                v=[0]*len(cols)
-                for j,k in product(range(5),repeat=2):
-                    m=list(l);m[j]+=1;n=list(r);n[k]+=1
-                    v[index[tuple(m),tuple(n)]]=rr[5*j+k]
-                A.append(v);types.append(1 if i<9 else 5)
-        # Forward primitive determinant: its five augmented minors
-        # have degree four in the coefficients of h and in t at most.
+    cols=list(product(monomials(5,a),monomials(5,b)))
+    index={v:i for i,v in enumerate(cols)}
+    A=[];types=[]
+    for i,row in enumerate(rows.tolist()):
+        pp=[sp.Poly(v,t,domain=sp.QQ) for v in row]
+        den=sp.ilcm(*[sp.denom(c) for p in pp for c in p.all_coeffs()])
+        pp=[tuple(int(den*p.nth(j)) for j in range(p.degree()+1))
+            if not p.is_zero else () for p in pp]
+        for l,r in product(monomials(5,a-1),monomials(5,b-1)):
+            d={}
+            for j,k in product(range(5),repeat=2):
+                m=list(l);m[j]+=1;n=list(r);n[k]+=1
+                if pp[5*j+k]:d[index[tuple(m),tuple(n)]]=pp[5*j+k]
+            A.append(d);types.append(1 if i<9 else 5)
+    if primitive_minors:
+        assert a>=4
+        D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+               for n in (5,6)]
+        hv=sp.symbols("h0:5")
+        h=sum(hv[i]*X**i for i in range(5))
+        f=primitive(X*h)
         M=sp.Matrix.hstack(*[
-            jacobi_quotient((X-c)*X**j*h,D5,D6) for j in range(3)],
-            jacobi_quotient((X-c)*f/X,D5,D6))
-        minors=[sp.Poly(sp.expand(M[list(i),:].det(method="domain-ge")),*hv)
-                for i in combinations(range(5),4)]
-        for p in minors:
+            jacobi_quotient((X-t)*X**j*h,D5,D6) for j in range(3)],
+            jacobi_quotient((X-t)*f/X,D5,D6))
+        for inds in combinations(range(5),4):
+            p=sp.Poly(sp.expand(M[list(inds),:].det(method="domain-ge")),
+                      *hv,t,domain=sp.QQ).clear_denoms()[1]
+            dd={}
+            for m,c in p.terms():dd.setdefault(m[:5],[0]*5)[m[-1]]=int(c)
             for l,r in product(monomials(5,a-4),monomials(5,b)):
-                v=[0]*len(cols)
-                for m0,coeff in p.terms():
-                    v[index[tuple(i+j for i,j in zip(m0,l)),r]]=red(coeff)
-                A.append(v);types.append(4)
-        # Full rank at a prime is enough for the *specialized rational*
-        # matrix, and proves that its unspecialized polynomial minor
-        # is not identically zero in characteristic zero.
+                A.append({index[tuple(i+j for i,j in zip(m,l)),r]:tuple(v)
+                          for m,v in dd.items()})
+                types.append(4)
+    return A,types,len(cols)
+
+
+def evaluate_sparse_pencil(A,n,t,prime,reduce_coefficients=True):
+    from flint import nmod_mat
+    M=nmod_mat(len(A),n,prime)
+    powers=[pow(t,k,prime) for k in range(6)]
+    for i,row in enumerate(A):
+        for j,v in row.items():
+            M[i,j]=sum(c*w for c,w in zip(v,powers))%prime
+    return M
+
+
+def select_sparse_minor(A,n,t,prime=1009):
+    rr,rank=evaluate_sparse_pencil(A,n,t,prime).transpose().rref()
+    assert rank==n
+    return [next(j for j in range(len(A)) if rr[i,j]) for i in range(n)]
+
+
+def sparse_determinant_poly(A,degree,prime):
+    from flint import nmod_poly
+    assert degree<prime
+    A=[{j:tuple(c%prime for c in v) for j,v in row.items()} for row in A]
+    n=len(A)
+    vals=[int(evaluate_sparse_pencil(A,n,c,prime).det())
+          for c in range(degree+1)]
+    F=nmod_poly([],prime);q=nmod_poly([1],prime);x=nmod_poly([0,1],prime)
+    for j in range(degree+1):
+        F+=vals[0]*q
+        vals=[v-u for u,v in zip(vals,vals[1:])]
+        if j<degree:q=q*(x-j)*pow(j+1,-1,prime)
+    return F
+
+
+def local_determinant_order_lower(A,types,location,goal,prime):
+    """Exact row dependencies and division by the local parameter.
+
+    location='infinity' reverses each row by its stated degree bound.
+    Finite locations are integers. Every verified zero constant row
+    permits division by the local parameter, proving a determinant
+    valuation lower bound. Modular ranks only select exact dependencies.
+    """
+    from flint import nmod_mat,fmpq_mat,fmpz_mat
+    from math import comb,gcd,lcm
+    n=len(A);degree=max(types)
+    rows=[]
+    for i,row in enumerate(A):
+        rr=[[0]*n for _ in range(degree+1)]
+        for j,v in row.items():
+            if location=="infinity":
+                for k,c in enumerate(v):rr[types[i]-k][j]=c
+            else:
+                for k,c in enumerate(v):
+                    for l in range(k+1):
+                        rr[l][j]+=comb(k,l)*location**(k-l)*c
+        rows.append(rr)
+    val=0
+    while val<goal:
+        L=[row[0] for row in rows]
+        rr,rank=nmod_mat(L,prime).transpose().rref()
+        basis=[next(j for j in range(n) if rr[i,j]) for i in range(rank)]
+        bset=set(basis)
+        dep=[i for i in range(n) if i not in bset]
+        assert dep
+        B0=[L[i] for i in basis];D0=[L[i] for i in dep]
+        rr,rk=nmod_mat(B0,prime).rref()
+        assert rk==rank
+        cols=[next(j for j in range(n) if rr[i,j]) for i in range(rank)]
+        sq=fmpq_mat([[row[j] for j in cols] for row in B0])
+        rhs=fmpq_mat([[row[j] for j in cols] for row in D0])
+        C=sq.transpose().solve(rhs.transpose()).transpose()
+        Cint=[];den=[]
+        for i in range(len(dep)):
+            d=lcm(*(int(C[i,j].denominator) for j in range(rank)))
+            den.append(d);Cint.append([int(C[i,j]*d) for j in range(rank)])
+        CI=fmpz_mat(Cint)
+        chk=CI*fmpz_mat(B0)
+        assert all(chk[i,j]==den[i]*D0[i][j]
+                   for i in range(len(dep)) for j in range(n))
+        val+=len(dep)
+        if val>=goal:break
+        new=[[] for _ in dep]
+        for k in range(1,degree+1):
+            product=CI*fmpz_mat([rows[i][k] for i in basis])
+            for i,di in enumerate(dep):
+                new[i].append([int(den[i]*rows[di][k][j]-product[i,j])
+                               for j in range(n)])
+        for i,di in enumerate(dep):
+            g=gcd(*(c for rr in new[i] for c in rr))
+            assert g
+            rows[di]=[[c//g for c in rr] for rr in new[i]]+[[0]*n]
+    return val
+
+
+def check_correct_coprime_center_finiteness():
+    """Fast rank checkpoints for the correct coprime chart."""
+    for a,b,c in [(4,2,2),(4,3,505)]:
+        A,types,n=correct_coprime_pencil(a,b,True)
+        inds=select_sparse_minor(A,n,c)
         if c==2:
-            rr,rank=nmod_mat(A,prime).transpose().rref()
-            assert rank==len(cols)==1050
-            inds=[next(j for j in range(len(A)) if rr[i,j]) for i in range(rank)]
+            assert n==1050
             bounds=[types[i] for i in inds]
             assert [bounds.count(d) for d in (1,5,4)]==[980,55,15]
             assert sum(bounds)==1315
         else:
-            assert c==pow(2,-1,prime)
-            assert nmod_mat(A,prime).rank()==len(cols)==2450
+            assert c==pow(2,-1,1009) and n==2450
     print("Correct coprime centers: nonzero degree-at-most-1315 "
           "pencil minor; center 1/2 excluded.")
+
+
+def check_correct_coprime_center_exclusion():
+    """Exclude the last coprime-linear proper-center configuration."""
+    from flint import nmod_poly
+    prime=65521
+    small,types,n=correct_coprime_pencil(5,1,False)
+    inds=select_sparse_minor(small,n,2)
+    small=[small[i] for i in inds];types=[types[i] for i in inds]
+    bound=sum(types)
+    assert n==630 and bound==910
+    F=sparse_determinant_poly(small,bound,prime)
+    assert F.degree()==660
+    # Exact degree and exact removal of the two known endpoint factors.
+    assert local_determinant_order_lower(small,types,"infinity",250,prime)==250
+    assert local_determinant_order_lower(small,types,0,148,prime)==148
+    assert local_determinant_order_lower(small,types,1,148,prime)==148
+    x=nmod_poly([0,1],prime)
+    factor=x**148*(x-1)**148
+    assert (F%factor).is_zero()
+    F=F//factor
+    assert F.degree()==364 and F(0)!=0 and F(1)!=0
+    print("Coprime center: exact degree and endpoint valuation guards passed.",
+          flush=True)
+
+    big,types,n=correct_coprime_pencil(4,2,True)
+    inds=select_sparse_minor(big,n,2)
+    big=[big[i] for i in inds]
+    bound=sum(types[i] for i in inds)
+    assert n==1050 and bound==1315
+    B=sparse_determinant_poly(big,bound,prime)
+    assert B.degree()==906
+    R=nmod_poly([],prime)
+    for j in range(B.degree(),-1,-1):
+        R=R*(1-x)+B[j]
+    G=F.gcd(B).gcd(R)
+    half=pow(2,-1,prime)
+    assert G==(x-half)**16
+    # Eliminate the remaining residue root, not just the rational point.
+    A,_,n=correct_coprime_pencil(4,3,True)
+    assert n==2450 and evaluate_sparse_pencil(A,n,half,prime).rank()==n
+    print("Correct coprime centers: exact degree preservation and "
+          "endpoint divisions, residual gcd removed by the half rank.")
 
 
 if __name__ == "__main__":
@@ -1544,6 +1675,8 @@ if __name__ == "__main__":
         check_double_anchored_joint_moments()
         check_one_split_endpoint_joint_moments()
         check_correct_coprime_center_finiteness()
+    if "--coprime-center" in argv:
+        check_correct_coprime_center_exclusion()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

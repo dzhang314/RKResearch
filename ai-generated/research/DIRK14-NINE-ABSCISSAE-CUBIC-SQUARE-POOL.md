@@ -5432,3 +5432,129 @@ endpoint cases. The rational center polynomial
 has not yet been explicitly constructed or
 factored, and the proper shared-factor case
 remains open. No unrestricted stage bound changes.
+
+### The correct coprime-linear configuration is entirely excluded
+
+The previous finite-center reduction can be completed
+by two polynomial minors and one rank specialization.
+This eliminates the remaining coprime-linear six-split
+configuration, not the shared-factor one.
+
+Use the same ten bilinear equations, including (**)
+in its leading-coefficient form, and the five
+forward primitive compatibility minors.
+There are two useful homogeneous coefficient matrices:
+
+* At bidegree \((5,1)\), use just the ten bilinear
+  equations. Multiplication by the left monomials of
+  degree four gives 700 rows and 630 columns.
+  Select a full-column minor \(S\) at the modular
+  specialization \(\xi=2\) (prime 1009).
+  The row-degree bound on its determinant is 910.
+* At bidegree \((4,2)\), include the five forward
+  primitive minors as in the finite-center proof.
+  Use the same selected 1,050-by-1,050 minor \(B\)
+  and bound 1,315 established there.
+
+Every proper candidate center is a common zero of
+\(S(\xi),B(\xi),B(1-\xi)\). The reflected determinant
+condition is valid because reflecting such a tableau
+gives another configuration with the same correct
+endpoint assignments in reversed coordinates.
+
+#### Exact removal of the endpoint factors
+
+The determinant polynomials \(S,B\) are reconstructed
+modulo 65521 by exact interpolation up to their
+stated row-degree bounds. Their reduced degrees
+are 660 and 906, respectively. For \(S\) we now
+prove over the integers that its degree is at most
+660 and that it contains both endpoint factors
+\(X^{148}(X-1)^{148}\).
+
+The following local row operation provides these
+valuation bounds without expanding the determinant.
+For a square polynomial matrix in a local parameter
+\(s\), take a basis of the rows of its constant-term
+matrix. Subtract from each other polynomial row
+the constant linear combination of basis rows that
+cancels its constant term. Divide each of these
+nonbasis rows by \(s\). The subtraction does not
+change the determinant, and this division accounts
+for one factor of \(s\) per divided row.
+Repeat as needed. The constant-term dependencies
+are checked exactly over the rationals. Nonzero
+constant row scalings used to normalize the
+intermediate integer rows affect neither the
+valuation nor the zero set.
+
+At infinity reverse each row by its degree bound
+\(d_i\), using \(s^{d_i}M_i(1/s)\).
+The determinant of this reversed matrix is
+\(s^{910}S(1/s)\). At the two finite endpoints
+use \(X=s\) and \(X=1+s\), respectively.
+The exact numbers of divided rows in successive
+rounds are:
+
+| Location | Numbers of divided rows | Valuation lower bound |
+|---|---|---:|
+| Infinity (row reversal) | 140, 70, 20, 12, 6, 2 | 250 |
+| Zero | 38, 31, 24, 20, 15, 10, 5, 3, 2 | 148 |
+| One | 43, 33, 27, 18, 13, 7, 4, 2, 1 | 148 |
+
+Thus \(\deg S\le910-250=660\), matching its
+modular degree, and the two claimed powers divide
+\(S\) exactly. Put
+\[
+                         \widehat S(X)
+              =S(X)/[X^{148}(X-1)^{148}] .
+\]
+This is an integer polynomial (the removed factor
+is monic), and it retains its full degree 364
+under reduction at 65521.
+
+#### Final residue rank
+
+The modular gcd of the three polynomials
+\(\widehat S(X),B(X),B(1-X)\) is
+\[
+                         (X-1/2)^{16}
+                         \quad\text{over }\mathbb F_{65521}.
+\]
+The residue \(1/2\) here is 32761, not an
+approximation. At that residue use the bidegree
+\((4,3)\) matrix including the primitive minors.
+It has 2,450 columns and full column rank in
+the **same residue field**.
+
+For clarity, this argument does not infer a
+characteristic-zero center from the modular gcd.
+If a proper center existed in characteristic
+zero, its primitive minimal polynomial would
+divide \(\widehat S\) and both \(B\)'s. Because
+\(\widehat S\) retains its full degree, that
+common factor would retain its positive degree
+on reduction. The gcd computation forces its
+reduction to have root \(1/2\). The same factor
+would divide every full-column minor of the
+\((4,3)\) matrix, contradicting the verified
+full rank at 32761. Thus no proper center exists.
+
+The shared checker reconstructs the two minors,
+uses exact row dependencies for the three
+valuation guards, interpolates the two finite-field
+determinants, and verifies the residue rank in
+check_correct_coprime_center_exclusion. Run with
+--coprime-center and python-flint. It involves no
+expanded integer determinant and no rational
+reconstruction of a modular zero. The previous
+finite-center certificate remains a useful quick
+check but is no longer needed for the exclusion.
+
+Consequently **only the shared-linear-factor
+six-split case with the correct complete endpoints
+remains** in the adjacent common-center chart.
+This exact characteristic-zero proof is still
+scoped to that chart's width-twenty hypotheses.
+No Lean verification or unrestricted DIRK14
+stage-count improvement is claimed.

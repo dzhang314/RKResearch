@@ -1703,6 +1703,65 @@ def check_correct_shared_special_center_exclusions(mode):
           flush=True)
 
 
+def homogeneous_monomials(n,d):
+    """Coefficient tuples in the common, last-coordinate-first order."""
+    if n==1:
+        return [(d,)]
+    return [(j,*m) for j in range(d+1)
+            for m in homogeneous_monomials(n-1,d-j)]
+
+
+def homogeneous_slice_plan(nleft,nright,lgrade,rgrade,left):
+    """Lift a bihomogeneous degree by one and record shared slices.
+
+    A monomial can have several representations as a coordinate times
+    a monomial of the old degree.  Return one representative and every
+    equality between its other representations and that representative.
+    The plan depends only on degrees, not on the field or moment matrix.
+    """
+    from itertools import product
+    old=list(product(homogeneous_monomials(nleft,lgrade),
+                     homogeneous_monomials(nright,rgrade)))
+    new=list(product(homogeneous_monomials(nleft,lgrade+left),
+                     homogeneous_monomials(nright,rgrade+(not left))))
+    index={v:i for i,v in enumerate(old)}
+    chosen=[];overlaps=[]
+    for l,w in new:
+        choices=[]
+        for j,m in enumerate(l if left else w):
+            if not m:
+                continue
+            v=list(l if left else w);v[j]-=1
+            i=index[tuple(v),w] if left else index[l,tuple(v)]
+            choices.append((j,i))
+        j0,i0=choices[0];chosen.append((j0,i0))
+        overlaps.extend((j,i,j0,i0) for j,i in choices[1:])
+    return chosen,overlaps
+
+
+def grow_homogeneous_nullspace(Q,nleft,nright,lgrade,rgrade,left,prime):
+    """Intersection of the coordinate-slice copies of a nullspace."""
+    from flint import nmod_mat
+    chosen,overlaps=homogeneous_slice_plan(
+        nleft,nright,lgrade,rgrade,left)
+    k=Q.ncols();width=nleft if left else nright
+    rows=[]
+    for j,i,j0,i0 in overlaps:
+        row=[0]*(width*k)
+        row[j*k:(j+1)*k]=[int(Q[i,c]) for c in range(k)]
+        row[j0*k:(j0+1)*k]=[-int(Q[i0,c]) for c in range(k)]
+        rows.append(row)
+    R=nmod_mat(rows,prime) if rows else nmod_mat(0,width*k,prime)
+    N,nk=R.nullspace()
+    B=nmod_mat([[N[i,j] for j in range(nk)]
+                for i in range(width*k)],prime)
+    assert R*B==nmod_mat(R.nrows(),nk,prime)
+    blocks=[Q*nmod_mat([[B[j*k+i,c] for c in range(nk)]
+                       for i in range(k)],prime) for j in range(width)]
+    return nmod_mat([[blocks[j][i,c] for c in range(nk)]
+                     for j,i in chosen],prime)
+
+
 def check_shared_generic_center_finiteness(center=2):
     """The generic shared chart has only finitely many possible centers.
 
@@ -1717,10 +1776,7 @@ def check_shared_generic_center_finiteness(center=2):
     assert center in (2,pow(2,-1,prime))
     a=b=4
     r=sp.Symbol("r")
-    def monomials(n,d):
-        if n==1:return [(d,)]
-        return [(j,*m) for j in range(d+1)
-                for m in monomials(n-1,d-j)]
+    monomials=homogeneous_monomials
     def red(v):
         v=sp.Rational(v)
         return int(v.p)*pow(int(v.q),-1,prime)%prime
@@ -1739,39 +1795,10 @@ def check_shared_generic_center_finiteness(center=2):
     Q=nmod_mat([[N[i,j] for j in range(k)] for i in range(25)],prime)
     assert k==17 and P*Q==nmod_mat(P.nrows(),k,prime)
 
-    def grow(Q,lgrade,rgrade,left):
-        old=list(product(monomials(5,lgrade),monomials(5,rgrade)))
-        new=list(product(monomials(5,lgrade+left),
-                         monomials(5,rgrade+(not left))))
-        index={v:i for i,v in enumerate(old)}
-        k=Q.ncols();rows=[];chosen=[]
-        for l,w in new:
-            choices=[]
-            for j,m in enumerate(l if left else w):
-                if not m:continue
-                v=list(l if left else w);v[j]-=1
-                i=index[tuple(v),w] if left else index[l,tuple(v)]
-                choices.append((j,i))
-            j0,i0=choices[0];chosen.append((j0,i0))
-            for j,i in choices[1:]:
-                row=[0]*(5*k)
-                row[j*k:(j+1)*k]=[int(Q[i,c]) for c in range(k)]
-                row[j0*k:(j0+1)*k]=[-int(Q[i0,c]) for c in range(k)]
-                rows.append(row)
-        R=nmod_mat(rows,prime)
-        N,nk=R.nullspace()
-        B=nmod_mat([[N[i,j] for j in range(nk)]
-                    for i in range(5*k)],prime)
-        assert R*B==nmod_mat(R.nrows(),nk,prime)
-        blocks=[Q*nmod_mat([[B[j*k+i,c] for c in range(nk)]
-                           for i in range(k)],prime) for j in range(5)]
-        return nmod_mat([[blocks[j][i,c] for c in range(nk)]
-                         for j,i in chosen],prime)
-
     lgrade=rgrade=1
     for left,dim in zip((True,False,True,False,True,False),
                         (35,53,65,69,70,70)):
-        Q=grow(Q,lgrade,rgrade,left)
+        Q=grow_homogeneous_nullspace(Q,5,5,lgrade,rgrade,left,prime)
         lgrade+=left;rgrade+=not left
         assert Q.ncols()==dim
     k=Q.ncols()

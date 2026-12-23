@@ -9451,12 +9451,10 @@ pivot for the other:
 \[
  y=\frac{m_2-xm_1}{m_1-xm_0}.
 \]
-Indeed, if the denominator vanished,
-\(\int DG H=0\) would also give
-\(m_2-xm_1=0\). This would force
-\(m_0m_2-m_1^2=0\), contradicting
-nonsingularity. The second moment
-equation then reduces to
+Indeed the denominator is simply
+\(\omega_y(y-x)\ne0\), by the
+two-site moment representation. The
+second moment equation then reduces to
 \[
        (m_3-xm_2)(m_1-xm_0)
                     -(m_2-xm_1)^2=0 .

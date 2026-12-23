@@ -8849,3 +8849,61 @@ It applies to either correction
 choice and any split inventory
 with two distinct proper middle
 clocks.
+
+### The endpoint remainder conditions in the zero-correction branch are automatic
+
+The two endpoint conditions in the
+Jacobi remainder test do not add
+any equations in the zero-correction
+branch. For monic \(D_5,D_6\) and
+an arbitrary polynomial \(P\) of
+degree at most twelve, put
+\[
+ W\coloneqq\operatorname{rem}_{D_6}(D_5^{-1}P).
+\]
+The endpoint functionals are exactly
+\[
+ \begin{aligned}
+ W(0)&=396P(0)-22176\int_0^1(1-X)P(X)\,dX,\\
+ W(1)&=22176\int_0^1 XP(X)\,dX-396P(1).
+ \end{aligned}
+\]
+In particular, they are ordinary
+scalar moment functionals, not
+independent nonlinear constraints.
+Both identities are linear in
+\(P\); the shared checker
+`check_proper_hull_endpoint_functionals`
+verifies the thirteen basis
+monomials over the rationals.
+
+For zero corrections use the two
+polynomials \(P=FK\) and \(P=DGH\).
+Both vanish at zero and one:
+the forward primitive and fifth
+vanish at zero, and the reflected
+primitive and fifth vanish at one.
+The already paid scalar pairings
+include \(\int FK=\int XFK=0\)
+and \(\int DGH=\int XDGH=0\).
+Thus \(W(0)=W(1)=0\) holds for
+each basis polynomial separately,
+before any choice of the mixed
+product coefficient. From
+\(P=D_5W+D_6Y\) and nonzero
+\(D_6(0),D_6(1)\), the same
+is true of \(Y\).
+
+Accordingly one may divide both
+remainder and quotient by
+\(X(X-1)\), and use degree at
+most three and four, respectively,
+in the fixed-hull coefficient
+test. The earlier endpoint
+equations may still be retained
+in replay checks, but they
+are redundant on this branch.
+No assumption on the position
+of any proper physical clock
+relative to the integration
+interval is used.

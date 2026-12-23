@@ -2793,6 +2793,19 @@ def proper_scalar_hull_rank_mod(Ps,D5,D6,D,prime):
     return nmod_mat(rows,prime).rank(),len(mons)
 
 
+def check_proper_hull_endpoint_functionals():
+    """The Jacobi remainder endpoint reads are ordinary scalar moments."""
+    D5=sp.Poly(sp.jacobi(5,1,1,2*X-1),X).monic()
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic()
+    inv=sp.invert(D5,D6)
+    # Both maps are linear on the degree-at-most-12 polynomial space.
+    for i in range(13):
+        W=(inv*sp.Poly(X**i,X)).rem(D6)
+        assert W.eval(0)==396*int(i==0)-sp.Rational(22176,(i+1)*(i+2))
+        assert W.eval(1)==sp.Rational(22176,i+2)-396
+    print("Jacobi remainder endpoint functionals: thirteen exact scalar moment identities.")
+
+
 def proper_scalar_fixed_hull_rank_mod(Ps,D5,D6,D,prime):
     """Linear rank test when both distinct middle labels are proper.
 
@@ -3964,6 +3977,7 @@ if __name__ == "__main__":
         check_shared_generic_center_finiteness()
         check_shared_generic_center_finiteness(pow(2,-1,1009))
     if "--distinct-middle" in argv:
+        check_proper_hull_endpoint_functionals()
         check_distinct_center_one_pure_complete_origin()
         check_distinct_center_one_pure_split_origin()
         check_distinct_middle_literal_endpoints()

@@ -7486,3 +7486,80 @@ the dimension. This is a useful
 reduction of the regular algebraic
 system, not an exclusion of that
 two-dimensional set or its real locus.
+
+### Simultaneously vanishing opposite endpoints
+
+For the remaining regular proper nonmonomial
+case let \(F=JG\), \(K=J^\ast H\), and absorb
+the nonzero factor in \(\Pi\) into the two
+correction constants, so
+\[
+                  R=F-\alpha D_6,\qquad T=K-\beta D_6.
+\]
+The hull identity at the two literal endpoints
+gives
+\[
+ \alpha(K(0)-\beta D_6(0))=0,\qquad
+ \beta(F(1)-\alpha D_6(1))=0 .
+\]
+The case \(F(1)=K(0)=0\) is entirely impossible.
+
+Indeed, \(F=X^2+aX^3+bX^4+cX^5+dX^6\).
+Adjoin the row for \(\int_0^1 H=0\) to the
+six-moment matrix. Its rank is still at most
+four. Form the ideal of its maximal minors,
+\(F(1)=0\), and an inverse variable for
+\(d\ne0\). Its exact lexicographic basis
+has a single irreducible polynomial
+\(q(d)\) of degree twenty together with
+expressions for the other variables
+as rational polynomials in \(d\).
+Thus all candidates lie in a single
+number field.
+
+At the residue \(d=645\) modulo 1009,
+the rational coefficient denominators
+in these expressions and both scalar
+linear systems are units. The forward
+primitive pencil has rank five and the
+moment matrix rank four at this residue;
+hence their unique scalar solutions
+(with a nonzero coordinate normalized
+in the opposite kernel) are defined
+over the localization at this residue.
+The sum and product of the middle labels
+reduce to 150 and 388.
+
+The two endpoint equations imply
+\(\alpha\beta=0\).
+In either orientation there is only one
+possibly nonzero correction coefficient.
+Homogenize the product for the hull test
+in three coordinates \((t,e,f)\),
+with actual \(t=1\):
+\[
+   P=tFK-eDG H-fFD_6
+   \quad\hbox{or}\quad
+   P=tFK-eDG H-fD_6K.
+\]
+The actual middle partners require \(D\mid RT\),
+and therefore \(D\mid P\). Include its two
+remainder equations with \(W(0)=W(1)=0\)
+and the three-column minors of the
+Jacobi remainder and quotient. In both
+orientations the degree-four homogeneous
+coefficient span at the indicated residue
+has rank 15/15. The corresponding number-field
+matrices therefore have full rank, forcing
+every degree-four monomial, including \(t^4\),
+to vanish. This contradicts \(t=1\).
+
+The exact replay
+`check_distinct_middle_both_proper_zero_endpoint_values`
+constructs the lexicographic basis, verifies
+irreducibility, denominator and pivot guards,
+and both full ranks. No real-root enumeration
+or finite-field point lifting is needed.
+This eliminates the simultaneous zero opposite
+endpoint case, not the other regular proper
+cases or an unrestricted DIRK14 configuration.

@@ -2750,6 +2750,130 @@ def check_distinct_middle_both_proper_moment_rank():
     print("Both-proper moment rank below four: four rational exceptional "
           "models, all excluded by simple-root or degree requirement.")
 
+def proper_scalar_hull_rank_mod(Ps,D5,D6,D,prime):
+    """Homogeneous hull equations for a scalar-linear polynomial P.
+
+    Include D|P as required by the two actual middle partners.
+    """
+    from flint import nmod_mpoly_ctx,nmod_mat
+    n=len(Ps)
+    ctx=nmod_mpoly_ctx.get(tuple("t%d"%i for i in range(n)),prime,"lex")
+    vs=ctx.gens()
+    gcd,inv,_=D5.xgcd(D6)
+    assert gcd.degree()==0 and int(gcd[0])==1
+    W=[ctx.constant(0) for _ in range(7)]
+    Y=W.copy();R=[ctx.constant(0),ctx.constant(0)]
+    for f,t in zip(Ps,vs):
+        w=inv*f%D6
+        y,err=divmod(f-D5*w,D6)
+        assert not err and y.degree()<=6
+        rr=f%D
+        for i in range(7):
+            if i<=w.degree():W[i]+=int(w[i])*t
+            if i<=y.degree():Y[i]+=int(y[i])*t
+        for i in range(2):
+            if i<=rr.degree():R[i]+=int(rr[i])*t
+    A=[[W[i],W[i-1] if i else ctx.constant(0),Y[i]] for i in range(7)]
+    eq=[sum(W,ctx.constant(0)),W[0]]+R
+    for i,j,k in combinations(range(7),3):
+        a,b,c=A[i];d,e,f=A[j];h,l,o=A[k]
+        eq.append(a*(e*o-f*l)-b*(d*o-f*h)+c*(d*l-e*h))
+    grade=4;mons=homogeneous_monomials(n,grade)
+    idx={a:i for i,a in enumerate(mons)}
+    rows=[]
+    for p in eq:
+        if p.is_zero():continue
+        terms=p.to_dict();degree=sum(next(iter(terms)))
+        assert all(sum(t)==degree for t in terms)
+        for e in homogeneous_monomials(n,grade-degree):
+            r=[0]*len(mons)
+            for t,c in terms.items():
+                r[idx[tuple(x+y for x,y in zip(t,e))]]=int(c)
+            rows.append(r)
+    return nmod_mat(rows,prime).rank(),len(mons)
+
+
+def check_distinct_middle_both_proper_zero_endpoint_values():
+    """Exclude simultaneous zero opposite endpoint values F(1)=K(0)=0."""
+    from flint import nmod_mat,nmod_poly
+    z,a,b,c,d=sp.symbols("z a b c d")
+    F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    augmented=M.col_join(sp.Matrix([[I((X-1)*X**j) for j in range(5)]]))
+    eq=[augmented[list(i),:].det(method="domain-ge")
+        for i in combinations(range(7),5)]
+    G=sp.groebner(eq+[1-z*d,F.subs(X,1)],z,a,b,c,d,
+                  domain=sp.QQ,order="grevlex")
+    assert G.is_zero_dimensional
+    L=G.fglm("lex")
+    assert len(L.polys)==5
+    q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+    assert q.degree()==20 and q.is_irreducible
+    prime,dd=1009,645
+    def red(v):
+        v=sp.Rational(v)
+        assert int(v.q)%prime
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
+    def eval_univariate(q):
+        p=sp.Poly(q,d,domain=sp.QQ)
+        return nmod_poly([red(p.nth(i)) for i in range(p.degree()+1)],
+                         prime)(dd)
+    assert eval_univariate(q)==0
+    vals=[]
+    for v,expr in zip((z,a,b,c),L.exprs[:-1]):
+        assert expr.free_symbols<={v,d}
+        p=sp.Poly(expr,v)
+        assert p.degree()==1 and p.LC()==1
+        vals.append(int(eval_univariate(-expr.subs(v,0))))
+    zz,aa,bb,cc=vals
+    assert zz*dd%prime==1
+
+    # Evaluate the rational matrices coefficient by coefficient, so
+    # all denominators used in the number-field residue map are units.
+    def evaluate(f):
+        out=0
+        for t,v in sp.Poly(f,a,b,c,d,domain=sp.QQ).terms():
+            term=red(v)
+            for x,k in zip((aa,bb,cc,dd),t):
+                term=term*pow(x,k,prime)%prime
+            out=(out+term)%prime
+        return out
+    def mat(A):
+        return nmod_mat([[evaluate(q) for q in row] for row in A.tolist()],prime)
+    AM=mat(proper_primitive_pencil(F))
+    ar,arank=AM.rref()
+    assert arank==5 and all(int(ar[i,j])==(i==j)
+                           for i in range(5) for j in range(5))
+    S=-int(ar[0,5])%prime;P=-int(ar[1,5])%prime
+    mr,mrank=mat(M).rref()
+    assert mrank==4
+    piv=[next(j for j in range(5) if mr[i,j]) for i in range(4)]
+    k=next(j for j in range(5) if j not in piv)
+    h=[0]*5;h[k]=1
+    for i,j in enumerate(piv):h[j]=-int(mr[i,k])%prime
+    xx=nmod_poly([0,1],prime)
+    FF=nmod_poly([0,0,1,aa,bb,cc,dd],prime)
+    GG=FF.derivative()
+    H=(xx-1)*nmod_poly(h,prime)
+    def J(f):
+        return nmod_poly([0]+[int(f[i])*pow(i+1,-1,prime)%prime
+                              for i in range(f.degree()+1)],prime)
+    K=J(H)(1)-J(H)
+    assert int(FF(1))==0 and int(K(0))==0
+    D=xx*xx-S*xx+P
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic()
+           for n in (5,6)]
+    D5,D6=[nmod_poly([red(f.nth(i)) for i in range(f.degree()+1)],prime)
+           for f in (D5,D6)]
+    # Endpoint constraints give alpha*beta=0. Each orientation leaves
+    # a single arbitrary correction, plus the mixed-product coefficient.
+    for correction in (-FF*D6,-D6*K):
+        assert proper_scalar_hull_rank_mod(
+            [FF*K,-D*GG*H,correction],D5,D6,D,prime)==(15,15)
+    print("Both proper, F(1)=K(0)=0: irreducible degree 20, "
+          "good residue (1009,645), both hull ranks 15/15.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -2786,6 +2910,7 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_monomial()
         check_distinct_middle_both_proper_primitive_rank()
         check_distinct_middle_both_proper_moment_rank()
+        check_distinct_middle_both_proper_zero_endpoint_values()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

@@ -11384,6 +11384,51 @@ simple in this notation:
 These are the earlier actual reconstruction,
 not a formal replacement for the primitive operator.
 
+In particular the two primitive equations decouple
+at the level of their scalar models. Multiply the
+forward equation by \(p_0\) and the modified opposite
+equation by \(q_0\), and use
+\(gq_0+hp_0+\Sigma p_0q_0=\lambda P_S\).
+The resulting polynomial equations are
+\[
+ \begin{aligned}
+ p_0(JG-\alpha\Pi)
+   &=c(X-x)D_L(q_0G-\lambda P_LP_S),\\
+ q_0\left[J^*H-\beta\Pi-\frac{\mu}{\lambda}(X-y)H\right]
+   &=\frac{\nu}{c\lambda}D_R(\lambda P_RP_S-p_0H).
+ \end{aligned}
+\]
+For fixed hulls and the low-degree cubic coefficients,
+these are linear equations for each of the two scalar
+quintics and its square correction. They avoid assigning
+independent scalar coefficient polynomials to their
+first primitives. The zero coefficient \(p_0=0\)
+is retained rather than divided out.
+
+For example, in the two-nonpure inventory
+\(\ell=r=2\), independent fifth scalings permit
+\(p_0=q_0=1\) and \(D_L=1,D_R=X-y\).
+The equations then read
+\[
+ \begin{aligned}
+ JG&=c(X-x)(G-\lambda P_LP_S)+\alpha\Pi,\\
+ J^*H&=\left(\frac{\mu}{\lambda}
+             -\frac{\nu}{c\lambda}\right)(X-y)H
+                      +\frac{\nu}{c}(X-y)P_RP_S+\beta\Pi.
+ \end{aligned}
+\]
+If the origin is complete left then \(\alpha=0\);
+the forward equation has at most one anchored
+polynomial solution for the fixed hull and parameters,
+because the difference of two would satisfy
+\(JF=c(X-x)F\) and a nonzero anchored \(F\) has
+\(JF/F\) vanishing at zero, while \(cx\ne0\).
+The opposite statement holds if one is complete
+right and \(y\ne1\). For general inventories no
+homogeneous uniqueness or nonzero square correction
+is asserted without these checks.
+
+
 The actual product \(u\odot Nw\) is supported only
 on the two physical copies of \(x\), and its weighted
 sum is zero because \(Au\) vanishes through the end

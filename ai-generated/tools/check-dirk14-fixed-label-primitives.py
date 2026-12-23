@@ -1286,45 +1286,7 @@ def check_proper_center_zero_axis():
             Q*xx**j for j in range(3)]+[f*f]
         mat=sp.Matrix([[v.nth(j) for v in cols] for j in range(9)])
         assert int(mat.det(method="domain-ge"))%prime==147
-    # Six shared-factor splits with one endpoint split. The common
-    # factor is that endpoint. Use the same templates and projection.
-    b=sp.Symbol("b")
-
-    def no_complete_clock(M,root):
-        """Exact gcd in b over every irreducible center number field."""
-        minors=[sp.Poly(sp.expand(M[list(i),:].det(method="domain-ge")),b)
-                for i in combinations(range(5),4)]
-        for fac,_ in root.factor_list()[1]:
-            K=(sp.QQ.algebraic_field(sp.CRootOf(fac.as_expr(),0))
-               if fac.degree()>1 else sp.QQ)
-
-            def convert(v):
-                r=sp.Poly(v,t,domain=sp.QQ).rem(fac)
-                if fac.degree()==1:
-                    return sp.QQ.convert(r.nth(0))
-                # Construct coefficients in the exact power basis,
-                # without numerical root evaluation.
-                return K([sp.QQ.convert(c) for c in r.all_coeffs()])
-
-            polys=[sp.Poly.from_dict({i:convert(v) for i,v in p.terms()},
-                                    b,domain=K) for p in minors]
-            assert reduce(sp.gcd,polys).degree()==0
-
-    for j0,n,F,G,root in templates():
-        # Split zero, complete right one: the unknown complete-left
-        # clock and alpha disappear in the Jacobi quotient.
-        h=sp.div(G,X,X)[0]
-        M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*F])
-        assert maximal_minor_gcd(M,t)==sp.Poly(t**3,t,domain=sp.QQ)
-
-        # Split one, complete left zero: the proper five-split
-        # hull has degree five and nonzero value at zero.
-        if (j0,n)==(2,6):
-            h=sp.div(G,X*(X-1),X)[0]
-            M=matrix([(X-t)*(X-b)*X**j*h for j in range(3)]
-                     +[(X-t)*(X-b)*sp.div(F,X,X)[0]])
-            no_complete_clock(M,root)
-    print("Proper-center zero-axis: all six-split "
+    print("Proper-center zero-axis: all surviving complete-endpoint "
           "configurations require the terminal axis.")
 
 
@@ -1353,7 +1315,8 @@ def joint_moment_rows(left_factor,right_factor,nleft,nright,t):
     return sp.Matrix(columns).T
 
 
-def homogeneous_pencil_certificate(rows,t,nleft,nright,schedule,prime=1009):
+def homogeneous_pencil_certificate(rows,t,nleft,nright,schedule,prime=1009,
+                                   exception=None):
     """Certify no projective bilinear solution at any finite t.
 
     Rows describe bilinear equations affine in t. Multiply each by all
@@ -1362,7 +1325,7 @@ def homogeneous_pencil_certificate(rows,t,nleft,nright,schedule,prime=1009):
     vector. Select square minors and prove they have no common zero
     over characteristic zero by degree-preserving modular gcd.
     """
-    from flint import nmod_mat,nmod_poly,fmpq_mat,fmpz_mat
+    from flint import nmod_mat,nmod_poly,fmpq_mat
     from itertools import product
     from random import Random
 
@@ -1407,6 +1370,19 @@ def homogeneous_pencil_certificate(rows,t,nleft,nright,schedule,prime=1009):
             if j<degree:q=q*(x-j)*pow(j+1,-1,prime)
         return F
 
+    def truncated_nullity(A,B,k):
+        # Multiplication by A+s B on column vectors modulo s^k.
+        # Its nullity is a lower bound on the determinant valuation,
+        # by the Smith form over the formal-power-series DVR.
+        n=len(A)
+        Z=[0]*n
+        C=[]
+        for i in range(k):
+            for row in range(n):
+                C.append([u for j in range(k) for u in
+                          (A[row] if i==j else B[row] if i==j+1 else Z)])
+        return n*k-fmpq_mat(C).rank()
+
     rng=Random(20261223)
     gcd=None
     results=[]
@@ -1422,21 +1398,25 @@ def homogeneous_pencil_certificate(rows,t,nleft,nright,schedule,prime=1009):
         degree=fmpq_mat(B).rank()
         F=determinant_poly(A,B,degree)
         assert not F.is_zero()
+        reduced_degree=F.degree()
         exact_degree=None
         if not guard:
-            # rank(B) bounds the degree of det(A+t B) over Q.
-            # Integer forward differences determine its exact degree.
-            vals=[fmpz_mat([[u+c*v for u,v in zip(ar,br)]
-                            for ar,br in zip(A,B)]).det()
-                  for c in range(degree+1)]
-            diff=[]
-            while vals:
-                diff.append(vals[0])
-                vals=[v-u for u,v in zip(vals,vals[1:])]
-            exact_degree=max(i for i,v in enumerate(diff) if v)
-            guard=(exact_degree==F.degree())
+            # Reverse the pencil at infinity. The exact truncated
+            # nullity bounds the determinant degree from above; the
+            # modular degree gives the matching lower bound.
+            exact_degree=rank-truncated_nullity(B,A,2)
+            assert exact_degree==reduced_degree
+            guard=True
+            if exception is not None:
+                point,multiplicity,steps=exception
+                C=[[u+point*v for u,v in zip(ar,br)] for ar,br in zip(A,B)]
+                assert truncated_nullity(C,B,steps)>=multiplicity
+                factor=nmod_poly([-point,1],prime)**multiplicity
+                assert (F%factor).is_zero()
+                F=F//factor
+                assert F(point)!=0
         gcd=F if gcd is None else gcd.gcd(F)
-        results.append((rank,degree,F.degree(),gcd.degree(),exact_degree))
+        results.append((rank,degree,reduced_degree,gcd.degree(),exact_degree))
     # A common primitive factor over Q would retain its degree modulo
     # prime because one whole determinant retains its exact degree.
     assert guard and gcd.degree()==0
@@ -1458,6 +1438,23 @@ def check_double_anchored_joint_moments():
           "degree-preserving modular gcd 1.")
 
 
+def check_one_split_endpoint_joint_moments():
+    """Exclude split zero / complete right one in the proper-center chart."""
+    t=sp.Symbol("t")
+    P=X*(X-1)
+    rows=joint_moment_rows(X,P,5,4,t)
+    # One extra Jacobi moment, proved from the five proper split clocks.
+    extra=[sp.Rational(1,i+j+4)-(1+t)*sp.Rational(1,i+j+3)
+           +t*sp.Rational(1,i+j+2) for i in range(5) for j in range(4)]
+    rows=rows.col_join(sp.Matrix([extra]))
+    results=homogeneous_pencil_certificate(
+        rows,t,5,4,[(3,2,0),(3,2,2)],exception=(1,20,5))
+    assert results==[(350,288,274,254,274),
+                     (350,293,286,0,None)]
+    print("One split endpoint: two pencil minors, "
+          "degree-preserving gcd 1 after removing the exceptional endpoint.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -1473,6 +1470,7 @@ if __name__ == "__main__":
         check_affine_b_census()
     if "--joint-moments" in argv:
         check_double_anchored_joint_moments()
+        check_one_split_endpoint_joint_moments()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

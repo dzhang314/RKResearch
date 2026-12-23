@@ -5054,70 +5054,9 @@ Six shared-factor configurations with one literal
 endpoint among the split clocks remain outside
 this zero-axis result.
 
-### The zero-axis exclusion covers the remaining split-endpoint placements
-
-Finally suppose six splits have a shared linear factor
-\(g\) and one literal endpoint is split. Both endpoints
-cannot be split because one common linear factor cannot
-vanish at both 0 and 1. The split endpoint is the root
-of \(g\), so \(g=X\) or \(X-1\).
-The other endpoint is complete on one of the two sides.
-The wrong-side placements are excluded below. Write \(Q_5\) for the
-five proper split clocks, so that \(Q\) is the product
-of \(Q_5\) and the split endpoint factor.
-
-Assume \(k=0\) and use the same ten scalar templates.
-The true primitive determinant
-\[
- g(F-\alpha D_6)-G\ell=\lambda(X-a)Q
-\]
-can be projected onto the Jacobi pencil in each
-remaining placement, with \(\deg\ell\le2\) as
-before.
-
-* Zero split, complete right one: divide by \(X\) and
-  multiply by \(X-\xi\). The term involving
-  \(\alpha D_6\) is in the pencil, and hence
-  \[
-                  (X-\xi)(F-\ell G/X)\in\mathcal T.
-  \]
-  The five-by-four augmented maximal-minor gcd in
-  \(\xi\) is \(\xi^3\) for each template. No
-  proper center satisfies it.
-
-The other wrong-side placements are excluded outright
-by the double-anchor argument below, so their separate
-zero-axis checks are no longer required.
-
-* One split, complete left zero: again divide by
-  \(X(X-1)\) and multiply by \((X-\xi)(X-b)\).
-  Here \(\alpha=0\), giving
-  \[
-  (X-\xi)(X-b)
-     \left[ F/X-\ell G/(X(X-1))\right]\in\mathcal T .
-  \]
-  The bracket is a nonzero multiple of \(Q_5\);
-  its degree five and nonzero value at zero force
-  \(N=6,j_0=2\). The same exact number-field gcd
-  for this template, with \(G(1)=0\) at the split
-  endpoint, is 1.
-
-The polynomial divisions by \(X-1\) above are
-valid at the roots of \(G(1)\), as in the preceding
-checks. All number-field coefficient operations in
-the shared checker use the exact power basis of an
-irreducible factor of the center polynomial; no
-numerical approximation or choice of a real
-embedding supplies a sign or rank test.
-
-We have thus excluded a zero literal-axis correction
-for either second primitive in **every surviving
-adjacent common-center configuration** of this
-rank-zero chart. Both scalar fifths must have degree
-exactly five, and each must have a nonzero linear
-term at its own literal anchor. This supplies uniform
-guards for the remaining proper-center analysis;
-the proper-center cases themselves remain open.
+The remaining split-endpoint zero-axis proof in revision
+60da9c3bd75a26572bf79d4b0fcbb7368a683813 is superseded
+by the full split-endpoint exclusion below.
 
 ### Nine joint scalar moments exclude double-anchored fifths
 
@@ -5199,13 +5138,28 @@ For a square pencil \(A+XB\), the determinant degree
 is at most \(\operatorname{rank}B\) by multilinearity.
 These bounds are computed over the rationals, and each
 reduced determinant polynomial is interpolated exactly
-in the residue field using that bound. The first
-minor's determinant has degree **exactly 68 over
-the integers**, independently verified by evaluating
-its integer determinant at sufficiently many consecutive
-integer arguments and taking forward differences.
-Its reduction therefore preserves the full exact
-degree.
+in the residue field using that bound.
+
+For the degree-preservation check, consider a general
+regular square pencil \(U+sV\) of size \(n\). Let
+\(\nu_k(U,V)\) be the nullity over the rationals of
+multiplication by \(U+sV\) on vectors modulo \(s^k\).
+Its matrix has \(k\) diagonal blocks \(U\) and
+subdiagonal blocks \(V\). By the Smith form over
+the formal power series ring, if the invariant
+factor valuations are \(e_i\), this nullity is
+\(\sum_i\min(k,e_i)\), at most the determinant
+valuation \(\sum_i e_i\). Thus
+\[
+ \operatorname{ord}_{s=0}\det(U+sV)\ge\nu_k(U,V),
+ \qquad
+ \deg\det(A+XB)\le n-\nu_k(B,A).
+\]
+The first selected minor has
+\(\nu_2(B,A)=32\) exactly. This limits its degree
+over characteristic zero to \(100-32=68\),
+matching the reduced degree. Its reduction
+therefore preserves the full exact degree.
 
 If there were any common finite zero of the four
 determinants in characteristic zero, they would
@@ -5249,13 +5203,107 @@ replay by a single homogeneous argument.
   there. Reflection excludes split one with complete
   right zero.
 
-Thus any surviving six-split proper-center configuration
-has the complete endpoints on their correct sides:
+This leaves six-split proper-center configurations
+with the complete endpoints on their correct sides:
 either both 0 and 1 are complete, or exactly one is
 split while the other is complete on its own anchored
-side. This conclusion is independent of the scalar
-degrees and requires no endpoint-axis calibration.
+side. The latter placements are excluded next.
+This conclusion is independent of the scalar degrees
+and requires no endpoint-axis calibration.
 
 All exclusions are scoped to the stated adjacent
 common-center chart. They are not a Lean verification
 or a new unrestricted DIRK14 stage-count bound.
+
+
+### One further Jacobi moment excludes either split endpoint
+
+It remains to examine the split-zero case with complete
+right clock 1; reflection handles the split-one case
+with complete left clock 0. The six-split shared-factor
+coefficients have the form
+\[
+                  p\propto X(X-a),\qquad q\propto P ,
+                 \qquad a\ne0,1,\xi ,
+\]
+where \(a\) is the complete left clock. The split-zero
+left read and \(G(0)=0\) force \(p(0)=0\); since
+\(a\ne0\), the common factor must be \(X\). Both \(p,q\) are quadratic by the previous
+shared-factor restriction.
+
+The scalar models now have the form
+\[
+             G=Xh,\quad H=Ph^\ast,\quad
+       0\ne h\in\mathcal P_4,\quad 0\ne h^\ast\in\mathcal P_3 .
+\]
+Indeed \(H(0)=0\) from the split zero and \(H(1)=0\)
+by its literal anchor. Also \(G(a)=0\) by the complete
+left pair, so \(h=(X-a)\widetilde h\) for a polynomial
+of degree at most three.
+
+The same nine genuine descendant pairings hold
+without alteration. An additional bilinear scalar
+condition follows from the five proper split clocks.
+At each of them the actual cubic values are
+proportional (with fixed nonzero normalizations)
+to \(\widetilde h\) and \(h^\ast\). Hence
+\[
+                  \widetilde h h^\ast-\eta D_6=L_1Q_5
+\]
+for some \(\eta\ne0\), an affine-or-lower polynomial
+\(L_1\), and the monic five-proper-split hull \(Q_5\).
+The seven-proper-clock hull is
+\(T=(X-\xi)(X-a)Q_5\). Multiplying the identity by
+\((X-\xi)(X-a)\), and using the Jacobi orthogonality
+of \(D_6\) and \(T\) against \(P\), gives in particular
+\[
+                         \int_0^1 P D h h^\ast=0 .
+\]
+This is the tenth equation; the other three moments
+of the same calculation, with powers \(X,X^2,X^3\),
+are already among the genuine descendant pairings.
+No division at a zero actual cubic value is needed.
+
+Use the same homogeneous pencil certificate with
+five coefficients of \(h\), four of \(h^\ast\),
+and bidegree \((3,2)\).
+There are 600 rows and 350 columns; take the two
+selected full-column minors. At prime 1009 the
+certificate is as follows.
+
+| Minor size | Degree upper bound | Reduced degree |
+|---|---:|---:|
+| 350 | 288 | 274 |
+| 350 | 293 | 286 |
+
+The two reduced determinant polynomials have gcd
+\((X-1)^{20}\) up to nonzero scalar.
+At the first minor the exact reversed-pencil
+nullity is \(\nu_2(B,A)=76\), so its degree
+over the integers is at most \(350-76=274\).
+It therefore preserves its full degree under
+reduction, just as before. At the exceptional
+clock one, the same first pencil has
+\(\nu_5(A+B,B)=20\); it follows that its
+integer determinant is divisible by \((X-1)^{20}\).
+Divide that first determinant by this exact
+factor. Its reduced polynomial is nonzero at 1,
+retains its full degree 254, and is coprime to
+the second reduced determinant. The characteristic-zero
+gcd argument now proves there is no common finite
+zero other than the already forbidden center 1.
+The exact ranks and reduced gcd are verified
+by check_one_split_endpoint_joint_moments under
+the shared --joint-moments replay.
+
+Thus both split-endpoint placements are excluded
+at a proper adjacent center. Together with the
+double-anchor obstruction this leaves **only
+six splits with complete left clock 0 and
+complete right clock 1** in the whole adjacent
+common-center chart. Both coprime-linear and
+shared-factor coefficient cases within that
+last placement are still open. These are
+written and exact computational exclusions;
+the unrestricted real DIRK14 stage interval
+remains 20--21.

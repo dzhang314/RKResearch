@@ -12156,3 +12156,62 @@ original rooted and chronological constraints
 remain to be tested. This generalizes the previous
 three-clock parameter elimination to split origin
 without assuming zero correction in that case.
+
+### Pure opposite fifth: the origin is necessarily complete right
+
+In the remaining one-row repeated-clock orientation
+with \(q=0\), use its fixed inventory
+\((\ell,r,\#\text{splits})=(2,3,2)\).
+The actual forward first primitive has zero reduced
+cubic coefficient, and its constant coefficient
+has six distinct roots:
+\[
+                  R=c(X-x)(X-y)P_LP_S,qquad c\ne0 .
+\]
+If zero were any of these six labels, the anchoring
+of \(JG=R+\alpha\Pi\) would force \(\alpha=0\).
+But \(G(0)=0\) means that \(JG\) has at least a
+double zero at the origin, contradicting the simple
+root of \(R\). Thus
+\[
+                        0\in P_R .
+\]
+In particular both literal endpoint labels are
+roots of the pure opposite fifth
+\(H=b_0P_RP_S\), since \(H(1)=0\).
+Neither middle pivot clock can be one; neither
+can be zero. The square correction of the forward
+primitive is nonzero and its value is fixed by
+\(\alpha\Pi(0)=-R(0)\). Differentiating the same
+identity at zero gives the additional
+coefficient-free restriction
+\[
+                \frac{R'(0)}{R(0)}
+                   =\frac{\Pi'(0)}{\Pi(0)}=-27 .
+\]
+Equivalently the sum of the reciprocals of the six
+distinct roots of \(R\) is exactly 27.
+It is important here that the polynomial \(R\)
+represents the actual primitive after square
+reduction, rather than the true scalar primitive
+\(JG\).
+
+If one also belongs to \(P_R\), the opposite square
+correction is zero by its complete terminal pair.
+The true model \(J^*H\) is then the reduced
+constant coefficient \(K\), and at all three
+complete right clocks, both \(K\) and its derivative
+\(-H\) vanish. The degree bound forces
+\[
+          K=k_0P_R^2,\qquad
+          H=-2k_0P_RP_R',\qquad k_0\ne0.
+\]
+Consequently the two split labels are precisely
+the two distinct critical points of the monic
+cubic \(P_R=X(X-1)(X-t)\), where \(t\) is its
+remaining proper clock. These are necessary
+conditions for the pure-opposite chart, including
+an elementary exclusion of every origin placement
+other than complete right; the cases with one
+split and one complete right are not claimed
+closed.

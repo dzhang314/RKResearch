@@ -12433,3 +12433,84 @@ one-row repeat orientation. The pure-forward
 case and the two-nonpure inventories are
 separate; this is not an unrestricted stage
 lower bound.
+
+#### The remaining pure-forward terminal-left placement
+
+By the anchor and the middle-clock exclusions above,
+only three pure-forward endpoint placements remain:
+one complete right with either placement of zero,
+and one complete left with zero split. The latter
+also admits a reconstruction without free scalar
+fifth coefficients.
+
+Put \(P_L=(X-1)(X-a)\), \(P_R=(X-t)(X-u)\).
+The four clocks \(x,y,t,u\) are distinct and proper.
+The reduced opposite primitive \(K\) vanishes at
+\(x,y\) and at both complete right labels. Its square
+correction cannot vanish: otherwise \(K=J^*H\)
+would have double roots at \(t,u\), roots at
+\(x,y\), and a further double root at one by
+anchoring, exceeding degree six.
+
+Normalize the nonzero square correction to the
+monic \(D_6\), so \(J^*H=K+D_6\), and put
+\[
+                  B_0=(X-x)(X-y)P_R,\qquad K=B_0 Q_2.
+\]
+The quadratic \(Q_2\) (degree at most two) is
+uniquely recovered by three evaluations:
+\[
+ Q_2(1)=-D_6(1)/B_0(1),\qquad
+ Q_2(t)=-D_6'(t)/B_0'(t),\qquad
+ Q_2(u)=-D_6'(u)/B_0'(u).
+\]
+These follow from the scalar anchor at one and
+\(H(t)=H(u)=0\), respectively. The fourth
+necessary condition is \(K'(1)=-D_6'(1)\).
+All displayed denominators are nonzero by distinctness.
+The true opposite fifth is recovered as
+\(H=-K'-D_6'\), divisible by \(P_R\); write \(h=H/P_R\).
+
+The cubic relation in the first-primitive
+reconstruction is
+\[
+          (X-x)Q_2=(\mu/\lambda)h+(\nu/(c\lambda))g.
+\]
+As zero is split, \(g(0)=0\). The opposite right
+zero read at its active zero copy, its nonzero
+cubic coefficient, and the nonzero actual cube
+read show \(h(0)\ne0\). Consequently the coefficient
+of \(h\) is determined by evaluation:
+\[
+                 \mu/\lambda=-xQ_2(0)/h(0).
+\]
+In particular \(Q_2(0)\ne0\). The split cubic
+\(g\), up to its nonzero scale, is now
+\((X-x)Q_2-(\mu/\lambda)h\); it must have degree
+exactly three. Take its monic normalization
+\(P_S\). Compute the proper monic Jacobi hull
+\(T\) from \(x,y\) and require that \(t,u\) be its
+roots. Then the remaining complete left label
+is determined by exact polynomial division:
+\[
+             X-a=\frac{XT}{(X-x)(X-y)P_RP_S}.
+\]
+The right side must be monic linear, with a
+proper root distinct from all the other labels.
+This exhausts all clock and polynomial model
+parameters in this placement except the four
+proper clocks \(x,y,t,u\) (two of them already
+determine the Jacobi hull).
+
+With \(G=P_LP_S\) up to normalization, the
+forward correction is recovered at \(x\), and
+the reduced first primitive must vanish at the
+other two complete left labels. Thus require
+\[
+ (X-x)P_L\mid JG-\frac{JG(x)}{D_6(x)}D_6.
+\]
+The six disjoint primitive moments, the actual
+cube product conditions, and the remaining
+chronology must still be imposed. This is a
+reconstruction and a necessary test, not yet
+an exclusion of the third placement.

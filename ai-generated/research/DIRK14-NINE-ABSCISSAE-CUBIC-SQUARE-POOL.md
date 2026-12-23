@@ -5558,3 +5558,219 @@ This exact characteristic-zero proof is still
 scoped to that chart's width-twenty hypotheses.
 No Lean verification or unrestricted DIRK14
 stage-count improvement is claimed.
+
+### The shared factor cannot vanish at an endpoint or at the center
+
+It remains to consider the shared linear factor
+\(g=X-r\), with \(p=Xg\) and \(q=(X-1)g\).
+We retain \(h=G/X\) and \(h^\ast=H/(X-1)\).
+The product-coefficient identity implies
+\[
+                       h+h^\ast=-\Sigma g .
+\]
+Hence \(h(r)+h^\ast(r)=0\). The central
+calibration (**) from the preceding argument is
+valid also when \(g(\xi)=0\): its derivation did
+not divide by that value. Consequently the
+following homogeneous bilinear equation is
+necessary, even if both evaluations at \(r\) vanish:
+\[
+ \frac{F(\xi)}{\xi}h^\ast(r)
+       -\frac{K(\xi)}{\xi-1}h(r)=0 .
+\]
+The forward primitive compatibility here is
+\[
+       (X-\xi)(gF-G\ell)/X
+                  \in\operatorname{span}(XD_6,D_6,D_5),
+                   \qquad \deg\ell\le2 .
+\]
+Its five projected augmented minors are homogeneous
+of degree four in the coefficients of \(h\).
+The reflected compatibility provides five analogous
+minors in the coefficients of \(h^\ast\).
+
+We now apply the same exact determinant method
+to the two special placements \(r=0\) and
+\(r=\xi\). Reflection also covers \(r=1\).
+There is no need to divide by either scalar
+model at the shared root.
+
+For each placement use the ten bilinear equations
+(the nine physical moments and the above
+calibration) at bidegree \((5,1)\) to obtain
+a selected 630-column minor \(S\).
+At bidegree \((4,2)\), include the forward
+primitive minors to obtain a selected 1,050-column
+minor \(B\). The same deterministic row selection
+at 2 modulo 1009 is used. For \(r=0\) also
+take a 1,050-column minor \(B_\ast\) at
+bidegree \((2,4)\) with the reflected primitive
+minors (substitute \(h^\ast(1-X)\) in the forward
+formula, using center \(1-\xi\) and root \(1-r\)).
+For \(r=\xi\), direct reflection preserves this
+placement, so \(B(1-\xi)\) is the third determinant.
+
+The exact and modular computations are summarized
+below. As before, all reductions and interpolations
+are at 65521. The valuation guards are over the
+integers, obtained by exact local row divisions.
+
+| Shared root | Row-degree bound for S | Reduced degree of S | Infinity valuation guard | Zero valuation guard | One valuation guard |
+|---|---:|---:|---:|---:|---:|
+| 0 | 910 | 684 | 226 | 193 | 50 |
+| center | 1190 | 940 | 250 | 185 | 185 |
+
+Thus both determinants retain their full degrees
+after reduction, even after division by the two
+monic endpoint factors of the indicated valuations.
+Write \(\widehat S\) for this exact quotient.
+Its degree is 441 for root zero and 570
+for the center; neither reduction vanishes at
+either endpoint.
+
+For root zero the selected forward and reflected
+primitive determinant degrees are 930 and 1013
+modulo 65521 (both row-degree bounds 1315).
+The reduced gcd
+\(\gcd(\widehat S,B,B_\ast)=1\).
+For the center, the forward determinant has
+reduced degree 1141 (row-degree bound 1550).
+The reduced gcd
+\(\gcd(\widehat S,B(X),B(1-X))=(X-1/2)^{16}\),
+and the bidegree \((4,3)\) forward matrix
+with 2,450 columns has full rank at that same
+residue. The degree-preservation argument above
+therefore excludes every characteristic-zero
+proper center in both placements.
+
+The shared checker uses the same polynomial
+matrix construction, local determinant-order
+guards and modular interpolation routine as the
+coprime case. Run with `--shared-special-centers`.
+The same determinant exclusion routine now handles
+the coprime and both special shared-root cases.
+
+**The remaining adjacent common-center chart is
+six proper splits with the correct complete
+endpoints, a shared linear factor, and a shared
+root different from 0, 1 and the center.**
+This is a scoped exclusion, not a new unrestricted
+DIRK14 lower bound or Lean certificate.
+
+### The remaining shared-root configuration has a finite center set
+
+The special-root exclusions are not needed for
+the following finiteness result. Homogenize the
+shared root as \((r:s)\), so that \(g=sX-r\).
+The physical moments are bilinear in the two
+nonzero quartics and affine in the center.
+The central calibration is homogeneous of degree
+four in \((r:s)\). Each of the five forward
+primitive minors is homogeneous of degree four
+in \(h\) and linear in \((r:s)\); the five
+reflected minors have the same degrees in the
+other quartic and the shared-root coordinates.
+
+Use tridegree \((4,4,1)\) in the two quartic
+coefficient groups and the shared-root coordinates.
+The full coefficient matrix has
+\[
+                  70\cdot70\cdot2=9800
+\]
+columns. At a genuine candidate, the evaluation
+vector of these monomials is nonzero, so every
+full-column minor must vanish at its center.
+
+To establish that such a minor is not identically
+zero, specialize the center to 2 modulo 1009.
+The physical moment block in bidegree \((4,4)\)
+has 4,900 columns and nullity 70. Repeating it
+for the two shared-root coordinates leaves
+a 140-dimensional nullspace. Instead of forming
+the entire 9,800-column matrix, restrict the
+forward and reflected primitive minors to this
+nullspace. Their 700 rows have rank 140
+over this residue field.
+
+There is a small way to obtain the physical
+nullspace itself, without first forming even
+the full 4,900-column physical matrix. At
+bidegree (1,1) its dimension is 17. To increase
+the degree in one group, consider the five
+slices of the new monomial array obtained by
+multiplying the old monomials by each coordinate
+of that group. Each slice must lie in the
+previous nullspace. Conversely this implies
+every multiplied physical equation at the new
+degree, because its multiplier can be factored
+by such a coordinate. The slices need only
+agree at the shared monomials, a system of
+linear equations in five copies of the
+previous nullspace. Select one slice for each
+monomial and compose with the nullspace of
+these overlap equations. Alternating the two
+groups gives dimensions 17, 35, 53, 65, 69,
+70, 70, ending at bidegree (4,4).
+The largest overlap matrix has only 350
+columns. This iterative quotient construction
+and the direct physical-matrix nullspace both
+give the same final rank certificate.
+
+It follows that one may select 9,660 physical
+pivot rows and 140 further rows giving a nonzero
+characteristic-zero determinant. Its degree in
+the center is at most
+\[
+                      9660+4\cdot140=10220,
+\]
+because the physical rows are affine in the
+center and the remaining rows have degree
+at most four. Thus the remaining configuration
+has at most 10,220 distinct center values, all
+algebraic of degree at most 10,220. The central
+calibration is not needed. This is a finiteness result, not an enumeration or
+an exclusion of these algebraic centers.
+The same full rank holds at residue 505 modulo
+1009, which excludes the exact rational center
+\(\xi=1/2\) for every shared root, not just
+for the special root placements.
+
+The modular rank computation is reproducible
+with `--shared-generic-center` in the same
+checker. This projection onto a small physical
+moment nullspace is also a way to reduce the
+size of the remaining elimination problem.
+No unconditional stage-count bound changes.
+
+#### Finiteness of the shared-root and center pair
+
+The root-zero exclusion gives a further consequence
+without another elimination. For any proper center
+at least one of the three selected root-zero
+determinants is nonzero: their normalized
+characteristic-zero gcd is constant after the
+proved endpoint factors are removed.
+
+Before specializing the shared root to zero,
+the same row selections define determinants
+in the two variables (center, shared root).
+The physical rows are independent of the shared
+root, the calibration rows have degree at most
+four in it, and the primitive-minor rows have
+degree at most one. The three selected minors
+have row counts, in those three categories,
+(560,70,0), (980,55,15), and (980,55,15).
+Their degrees in the shared root are therefore
+at most 280, 235, and 235.
+
+For each eligible proper center at least one of
+these determinant polynomials in the shared root
+is not identically zero, because its value at
+root zero is nonzero. Any genuine shared root
+must vanish on it. Consequently there are at
+most 280 shared-root values for each center,
+algebraic of degree at most 280 over the field
+generated by that center. In particular the
+number of candidate pairs is finite, with upper
+bound 2,861,600. This does not enumerate the
+pairs or assert that any of them is realizable.

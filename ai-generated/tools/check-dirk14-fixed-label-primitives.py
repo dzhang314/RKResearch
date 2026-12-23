@@ -1455,16 +1455,24 @@ def check_one_split_endpoint_joint_moments():
           "degree-preserving gcd 1 after removing the exceptional endpoint.")
 
 
-def correct_coprime_pencil(a,b,primitive_minors):
-    """Sparse integer polynomial coefficient matrix in the center variable."""
+def correct_coprime_pencil(a,b,primitive_minors,mode="coprime",reflected=False):
+    """Sparse integer polynomial coefficient matrix in the center variable.
+
+    Special shared-factor cases: mode="left" means g=X; "center"
+    means g=X-t. Reflected primitive rows use the reflected h*.
+    """
     from itertools import product
     t=sp.Symbol("t")
     rows=joint_moment_rows(X,X-1,5,5,t)
     F=[primitive(X**(i+1)) for i in range(5)]
     K=[-primitive((X-1)*X**j) for j in range(5)]
     K=[v-v.subs(X,1) for v in K]
-    calibration=[sp.div(F[i],X,X)[0].subs(X,t)*int(j==4)
-                 -sp.div(K[j],X-1,X)[0].subs(X,t)*int(i==4)
+    assert mode in ("coprime","left","center")
+    root=0 if mode=="left" else t
+    def evaluation(j):
+        return int(j==4) if mode=="coprime" else root**j
+    calibration=[sp.div(F[i],X,X)[0].subs(X,t)*evaluation(j)
+                 -sp.div(K[j],X-1,X)[0].subs(X,t)*evaluation(i)
                  for i in range(5) for j in range(5)]
     rows=rows.col_join(sp.Matrix([calibration]))
 
@@ -1485,33 +1493,50 @@ def correct_coprime_pencil(a,b,primitive_minors):
             for j,k in product(range(5),repeat=2):
                 m=list(l);m[j]+=1;n=list(r);n[k]+=1
                 if pp[5*j+k]:d[index[tuple(m),tuple(n)]]=pp[5*j+k]
-            A.append(d);types.append(1 if i<9 else 5)
+            A.append(d);types.append(1 if i<9 else (9 if mode=="center" else 5))
     if primitive_minors:
-        assert a>=4
+        assert (b if reflected else a)>=4
         D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
                for n in (5,6)]
         hv=sp.symbols("h0:5")
         h=sum(hv[i]*X**i for i in range(5))
         f=primitive(X*h)
+        tc=1-t if reflected else t
+        rc=1-root if reflected else root
+        g=1 if mode=="coprime" else X-rc
         M=sp.Matrix.hstack(*[
-            jacobi_quotient((X-t)*X**j*h,D5,D6) for j in range(3)],
-            jacobi_quotient((X-t)*f/X,D5,D6))
+            jacobi_quotient((X-tc)*X**j*h,D5,D6) for j in range(3)],
+            jacobi_quotient((X-tc)*g*f/X,D5,D6))
         for inds in combinations(range(5),4):
             p=sp.Poly(sp.expand(M[list(inds),:].det(method="domain-ge")),
                       *hv,t,domain=sp.QQ).clear_denoms()[1]
+            d=5 if mode=="center" else 4
+            if reflected:
+                p=sp.Poly(p.as_expr().subs({
+                    hv[i]:(-1)**i*sum(sp.binomial(j,i)*hv[j]
+                                     for j in range(i,5))
+                    for i in range(5)},simultaneous=True),
+                    *hv,t,domain=sp.QQ).clear_denoms()[1]
             dd={}
-            for m,c in p.terms():dd.setdefault(m[:5],[0]*5)[m[-1]]=int(c)
-            for l,r in product(monomials(5,a-4),monomials(5,b)):
-                A.append({index[tuple(i+j for i,j in zip(m,l)),r]:tuple(v)
-                          for m,v in dd.items()})
-                types.append(4)
+            for m,c in p.terms():dd.setdefault(m[:5],[0]*(d+1))[m[-1]]=int(c)
+            if reflected:
+                for l,r in product(monomials(5,a),monomials(5,b-4)):
+                    A.append({index[l,tuple(i+j for i,j in zip(m,r))]:tuple(v)
+                              for m,v in dd.items()})
+                    types.append(d)
+            else:
+                for l,r in product(monomials(5,a-4),monomials(5,b)):
+                    A.append({index[tuple(i+j for i,j in zip(m,l)),r]:tuple(v)
+                              for m,v in dd.items()})
+                    types.append(d)
+    assert all(len(v)<=d+1 for row,d in zip(A,types) for v in row.values())
     return A,types,len(cols)
 
 
-def evaluate_sparse_pencil(A,n,t,prime,reduce_coefficients=True):
+def evaluate_sparse_pencil(A,n,t,prime):
     from flint import nmod_mat
     M=nmod_mat(len(A),n,prime)
-    powers=[pow(t,k,prime) for k in range(6)]
+    powers=[pow(t,k,prime) for k in range(max(len(v) for row in A for v in row.values()))]
     for i,row in enumerate(A):
         for j,v in row.items():
             M[i,j]=sum(c*w for c,w in zip(v,powers))%prime
@@ -1617,45 +1642,184 @@ def check_correct_coprime_center_finiteness():
 
 def check_correct_coprime_center_exclusion():
     """Exclude the last coprime-linear proper-center configuration."""
+    check_correct_shared_special_center_exclusions("coprime")
+
+
+def check_correct_shared_special_center_exclusions(mode):
+    """Exclude the coprime chart and the two special shared-root charts."""
     from flint import nmod_poly
     prime=65521
-    small,types,n=correct_coprime_pencil(5,1,False)
-    inds=select_sparse_minor(small,n,2)
-    small=[small[i] for i in inds];types=[types[i] for i in inds]
-    bound=sum(types)
-    assert n==630 and bound==910
-    F=sparse_determinant_poly(small,bound,prime)
-    assert F.degree()==660
-    # Exact degree and exact removal of the two known endpoint factors.
-    assert local_determinant_order_lower(small,types,"infinity",250,prime)==250
-    assert local_determinant_order_lower(small,types,0,148,prime)==148
-    assert local_determinant_order_lower(small,types,1,148,prime)==148
     x=nmod_poly([0,1],prime)
-    factor=x**148*(x-1)**148
+
+    def selected(a,b,prim,ref=False):
+        A,types,n=correct_coprime_pencil(a,b,prim,mode,ref)
+        inds=select_sparse_minor(A,n,2)
+        return [A[i] for i in inds],[types[i] for i in inds],n
+
+    small,types,n=selected(5,1,False)
+    bound=sum(types)
+    if mode=="coprime":
+        assert n==630 and bound==910
+        deg,e0,e1=660,148,148
+    elif mode=="left":
+        assert n==630 and bound==910
+        assert types.count(1)==560 and types.count(5)==70
+        deg,e0,e1=684,193,50
+    else:
+        assert mode=="center" and n==630 and bound==1190
+        deg,e0,e1=940,185,185
+    F=sparse_determinant_poly(small,bound,prime)
+    assert F.degree()==deg
+    assert local_determinant_order_lower(
+        small,types,"infinity",bound-deg,prime)==bound-deg
+    assert local_determinant_order_lower(small,types,0,e0,prime)==e0
+    assert local_determinant_order_lower(small,types,1,e1,prime)==e1
+    factor=x**e0*(x-1)**e1
     assert (F%factor).is_zero()
     F=F//factor
-    assert F.degree()==364 and F(0)!=0 and F(1)!=0
-    print("Coprime center: exact degree and endpoint valuation guards passed.",
+    assert F.degree()==deg-e0-e1 and F(0)!=0 and F(1)!=0
+    print("Center chart",mode,": exact degree and endpoint guards passed.",
+          flush=True)
+    big,types,n=selected(4,2,True)
+    assert n==1050 and sum(types)==(1550 if mode=="center" else 1315)
+    B=sparse_determinant_poly(big,sum(types),prime)
+    assert B.degree()=={"coprime":906,"left":930,"center":1141}[mode]
+    if mode=="left":
+        assert [types.count(d) for d in (1,5,4)]==[980,55,15]
+        other,types,n=selected(2,4,True,True)
+        assert n==1050 and sum(types)==1315
+        assert [types.count(d) for d in (1,5,4)]==[980,55,15]
+        R=sparse_determinant_poly(other,sum(types),prime)
+        assert R.degree()==1013
+        assert F.gcd(B).gcd(R).degree()==0
+    else:
+        R=nmod_poly([],prime)
+        for j in range(B.degree(),-1,-1):R=R*(1-x)+B[j]
+        half=pow(2,-1,prime)
+        assert F.gcd(B).gcd(R)==(x-half)**16
+        A,_,n=correct_coprime_pencil(4,3,True,mode)
+        assert n==2450 and evaluate_sparse_pencil(A,n,half,prime).rank()==n
+    print("Center chart",mode,": exact characteristic-zero exclusion.",
           flush=True)
 
-    big,types,n=correct_coprime_pencil(4,2,True)
-    inds=select_sparse_minor(big,n,2)
-    big=[big[i] for i in inds]
-    bound=sum(types[i] for i in inds)
-    assert n==1050 and bound==1315
-    B=sparse_determinant_poly(big,bound,prime)
-    assert B.degree()==906
-    R=nmod_poly([],prime)
-    for j in range(B.degree(),-1,-1):
-        R=R*(1-x)+B[j]
-    G=F.gcd(B).gcd(R)
-    half=pow(2,-1,prime)
-    assert G==(x-half)**16
-    # Eliminate the remaining residue root, not just the rational point.
-    A,_,n=correct_coprime_pencil(4,3,True)
-    assert n==2450 and evaluate_sparse_pencil(A,n,half,prime).rank()==n
-    print("Correct coprime centers: exact degree preservation and "
-          "endpoint divisions, residual gcd removed by the half rank.")
+
+def check_shared_generic_center_finiteness(center=2):
+    """The generic shared chart has only finitely many possible centers.
+
+    A projective coefficient matrix in the two quartics and shared
+    root has full column rank at t=2 modulo 1009. Work in the
+    70-dimensional nullspace of the physical moment block rather
+    than allocating its two repeated copies.
+    """
+    from flint import nmod_mat
+    from itertools import product
+    prime=1009
+    assert center in (2,pow(2,-1,prime))
+    a=b=4
+    r=sp.Symbol("r")
+    def monomials(n,d):
+        if n==1:return [(d,)]
+        return [(j,*m) for j in range(d+1)
+                for m in monomials(n-1,d-j)]
+    def red(v):
+        v=sp.Rational(v)
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
+
+    cols=list(product(monomials(5,a),monomials(5,b)))
+    n=len(cols);assert n==4900
+    index={v:i for i,v in enumerate(cols)}
+    physical=joint_moment_rows(X,X-1,5,5,center)
+    P=nmod_mat([list(map(red,row)) for row in physical.tolist()],prime)
+    N,k=P.nullspace()
+    Q=nmod_mat([[N[i,j] for j in range(k)] for i in range(25)],prime)
+    assert k==17
+
+    def grow(Q,lgrade,rgrade,left):
+        old=list(product(monomials(5,lgrade),monomials(5,rgrade)))
+        new=list(product(monomials(5,lgrade+left),
+                         monomials(5,rgrade+(not left))))
+        index={v:i for i,v in enumerate(old)}
+        k=Q.ncols();rows=[];chosen=[]
+        for l,w in new:
+            choices=[]
+            for j,m in enumerate(l if left else w):
+                if not m:continue
+                v=list(l if left else w);v[j]-=1
+                i=index[tuple(v),w] if left else index[l,tuple(v)]
+                choices.append((j,i))
+            j0,i0=choices[0];chosen.append((j0,i0))
+            for j,i in choices[1:]:
+                row=[0]*(5*k)
+                row[j*k:(j+1)*k]=[int(Q[i,c]) for c in range(k)]
+                row[j0*k:(j0+1)*k]=[-int(Q[i0,c]) for c in range(k)]
+                rows.append(row)
+        N,nk=nmod_mat(rows,prime).nullspace()
+        B=nmod_mat([[N[i,j] for j in range(nk)]
+                    for i in range(5*k)],prime)
+        blocks=[Q*nmod_mat([[B[j*k+i,c] for c in range(nk)]
+                           for i in range(k)],prime) for j in range(5)]
+        return nmod_mat([[blocks[j][i,c] for c in range(nk)]
+                         for j,i in chosen],prime)
+
+    lgrade=rgrade=1
+    for left,dim in zip((True,False,True,False,True,False),
+                        (35,53,65,69,70,70)):
+        Q=grow(Q,lgrade,rgrade,left)
+        lgrade+=left;rgrade+=not left
+        assert Q.ncols()==dim
+    k=Q.ncols()
+    assert (lgrade,rgrade)==(a,b) and Q.nrows()==n and Q.rank()==k==70
+    # Projection of the remaining coefficient rows can be performed
+    # directly against this basis without a large dense matrix.
+    def project(rows):
+        rows=list(rows)
+        M=nmod_mat(len(rows),k,prime)
+        for i,row in enumerate(rows):
+            for j in range(k):
+                M[i,j]=sum(v*int(Q[c,j]) for c,v in row.items())%prime
+        return M
+
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    hv=sp.symbols("h0:5");h=sum(hv[i]*X**i for i in range(5))
+    f=primitive(X*h)
+    def minors(tc,rc,reflected):
+        M=sp.Matrix.hstack(*[
+            jacobi_quotient((X-tc)*X**j*h,D5,D6) for j in range(3)],
+            jacobi_quotient((X-tc)*(X-rc)*f/X,D5,D6))
+        pols=[]
+        for inds in combinations(range(5),4):
+            v=sp.expand(M[list(inds),:].det(method="domain-ge"))
+            if reflected:
+                v=v.subs({hv[i]:(-1)**i*sum(sp.binomial(j,i)*hv[j]
+                                              for j in range(i,5))
+                          for i in range(5)},simultaneous=True)
+            pols.append(sp.Poly(sp.expand(v),*hv,r))
+        return pols
+    left=minors(center,r,False)
+    right=minors(1-center,1-r,True)
+    def primitive_rows(j):
+        for pol in left:
+            for l,w in product(monomials(5,a-4),monomials(5,b)):
+                yield {index[tuple(i+u for i,u in zip(m[:5],l)),w]:red(c)
+                       for m,c in pol.terms() if m[-1]==j}
+        for pol in right:
+            for l,w in product(monomials(5,a),monomials(5,b-4)):
+                yield {index[l,tuple(i+u for i,u in zip(m[:5],w))]:red(c)
+                       for m,c in pol.terms() if m[-1]==j}
+    B=[project(primitive_rows(j)) for j in range(2)]
+    # The two coefficient blocks correspond to the projective
+    # root coordinates (r:s). No calibration row is needed.
+    rows=[[int(B[j][i,l]) for j in range(2) for l in range(k)]
+          for i in range(B[0].nrows())]
+    assert len(rows)==700 and 2*k==140
+    assert nmod_mat(rows,prime).rank()==140
+    # 2*(4900-70) physical pivots, plus 140 primitive pivots.
+    # Degree in the center at most 1 and 4, respectively.
+    assert 2*(n-k)+140*4==10220
+    print("Shared factor: "+("finite center set of degree at most 10220."
+          if center==2 else "center 1/2 excluded for every shared root."),
+          flush=True)
 
 
 if __name__ == "__main__":
@@ -1677,6 +1841,12 @@ if __name__ == "__main__":
         check_correct_coprime_center_finiteness()
     if "--coprime-center" in argv:
         check_correct_coprime_center_exclusion()
+    if "--shared-special-centers" in argv:
+        for mode in ("left","center"):
+            check_correct_shared_special_center_exclusions(mode)
+    if "--shared-generic-center" in argv:
+        check_shared_generic_center_finiteness()
+        check_shared_generic_center_finiteness(pow(2,-1,1009))
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

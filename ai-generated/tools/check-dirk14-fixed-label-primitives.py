@@ -1709,7 +1709,7 @@ def check_shared_generic_center_finiteness(center=2):
     A projective coefficient matrix in the two quartics and shared
     root has full column rank at t=2 modulo 1009. Work in the
     70-dimensional nullspace of the physical moment block rather
-    than allocating its two repeated copies.
+    than allocating its five repeated copies.
     """
     from flint import nmod_mat
     from itertools import product
@@ -1729,10 +1729,15 @@ def check_shared_generic_center_finiteness(center=2):
     n=len(cols);assert n==4900
     index={v:i for i,v in enumerate(cols)}
     physical=joint_moment_rows(X,X-1,5,5,center)
-    P=nmod_mat([list(map(red,row)) for row in physical.tolist()],prime)
+    # The physical constructor uses coefficient indices 0 through 4;
+    # monomials(5,1) enumerates the unit monomials in reverse order.
+    base=list(product(monomials(5,1),monomials(5,1)))
+    base_indices=[5*l.index(1)+w.index(1) for l,w in base]
+    P=nmod_mat([[red(row[j]) for j in base_indices]
+                for row in physical.tolist()],prime)
     N,k=P.nullspace()
     Q=nmod_mat([[N[i,j] for j in range(k)] for i in range(25)],prime)
-    assert k==17
+    assert k==17 and P*Q==nmod_mat(P.nrows(),k,prime)
 
     def grow(Q,lgrade,rgrade,left):
         old=list(product(monomials(5,lgrade),monomials(5,rgrade)))
@@ -1753,9 +1758,11 @@ def check_shared_generic_center_finiteness(center=2):
                 row[j*k:(j+1)*k]=[int(Q[i,c]) for c in range(k)]
                 row[j0*k:(j0+1)*k]=[-int(Q[i0,c]) for c in range(k)]
                 rows.append(row)
-        N,nk=nmod_mat(rows,prime).nullspace()
+        R=nmod_mat(rows,prime)
+        N,nk=R.nullspace()
         B=nmod_mat([[N[i,j] for j in range(nk)]
                     for i in range(5*k)],prime)
+        assert R*B==nmod_mat(R.nrows(),nk,prime)
         blocks=[Q*nmod_mat([[B[j*k+i,c] for c in range(nk)]
                            for i in range(k)],prime) for j in range(5)]
         return nmod_mat([[blocks[j][i,c] for c in range(nk)]
@@ -1808,16 +1815,48 @@ def check_shared_generic_center_finiteness(center=2):
                 yield {index[l,tuple(i+u for i,u in zip(m[:5],w))]:red(c)
                        for m,c in pol.terms() if m[-1]==j}
     B=[project(primitive_rows(j)) for j in range(2)]
-    # The two coefficient blocks correspond to the projective
-    # root coordinates (r:s). No calibration row is needed.
-    rows=[[int(B[j][i,l]) for j in range(2) for l in range(k)]
-          for i in range(B[0].nrows())]
-    assert len(rows)==700 and 2*k==140
-    assert nmod_mat(rows,prime).rank()==140
-    # 2*(4900-70) physical pivots, plus 140 primitive pivots.
-    # Degree in the center at most 1 and 4, respectively.
-    assert 2*(n-k)+140*4==10220
-    print("Shared factor: "+("finite center set of degree at most 10220."
+    def bilinear(row):
+        row=list(map(red,row))
+        for l,w in product(monomials(5,a-1),monomials(5,b-1)):
+            v={}
+            for i,j in product(range(5),repeat=2):
+                u=list(l);u[i]+=1;z=list(w);z[j]+=1
+                if row[5*i+j]:v[index[tuple(u),tuple(z)]]=row[5*i+j]
+            yield v
+    # Independently check that the recursive basis annihilates
+    # every original multiplied physical equation. This also
+    # protects the coordinate ordering at all degrees.
+    for row in physical.tolist():
+        assert project(bilinear(row))==nmod_mat(1225,k,prime)
+
+    F=[primitive(X**(i+1)) for i in range(5)]
+    K=[-primitive((X-1)*X**j) for j in range(5)]
+    K=[v-v.subs(X,1) for v in K]
+    calibration=[sp.Poly(
+        sp.div(F[i],X,X)[0].subs(X,center)*r**j
+        -sp.div(K[j],X-1,X)[0].subs(X,center)*r**i,r)
+        for i in range(5) for j in range(5)]
+    C=[project(bilinear([v.nth(j) for v in calibration]))
+       for j in range(5)]
+
+    # Homogenize the root in (r:s), multiplying the linear
+    # primitive rows by all cubics in these two coordinates.
+    d=4;rows=[]
+    for blocks in (C,B):
+        m=blocks[0].nrows();e=len(blocks)-1
+        for a0 in range(d-e+1):
+            for i in range(m):
+                row=[0]*(k*(d+1))
+                for j,M in enumerate(blocks):
+                    row[(a0+j)*k:(a0+j+1)*k]=[
+                        int(M[i,l]) for l in range(k)]
+                rows.append(row)
+    assert len(rows)==4025 and k*(d+1)==350
+    assert nmod_mat(rows,prime).rank()==350
+    # 5*(4900-70) physical pivots, plus 350 other pivots.
+    # Degree in the center at most 1 and 5, respectively.
+    assert 5*(n-k)+350*5==25900
+    print("Shared factor: "+("finite center set of degree at most 25900."
           if center==2 else "center 1/2 excluded for every shared root."),
           flush=True)
 

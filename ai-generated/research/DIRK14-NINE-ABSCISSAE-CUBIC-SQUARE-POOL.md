@@ -9382,3 +9382,65 @@ claim that they exhaust the generic
 projection still requires a separate
 exact certificate; the unrestricted
 stage bound is unchanged.
+
+
+### The two middle clocks form a signed Gaussian moment pair
+
+There are in fact only two independent
+quadratic moment equations. For
+\(j=0,1,2\), integration by parts gives
+\[
+ \int_0^1 X^j GK
+ =\int_0^1 X^j FH-j\int_0^1 X^{j-1}FK=0,
+\]
+with the last term omitted for \(j=0\).
+These are precisely paid moments;
+the boundary term is zero.
+Consequently \(\int DGK=0\) is
+automatic for every quadratic \(D\).
+
+Define
+\[
+                       m_i=\int_0^1 X^i GH,\qquad 0\le i\le3.
+\]
+The two remaining equations say
+\[
+ \begin{pmatrix}-m_1&m_0\\-m_2&m_1\end{pmatrix}
+ \begin{pmatrix}S\\P_0\end{pmatrix}
+             =-\begin{pmatrix}m_2\\m_3\end{pmatrix}.
+\]
+By the preceding equivalence and
+the established uniqueness of the regular
+center compatibility pencil, this matrix
+is nonsingular. The monic quadratic
+\(D\) is therefore the degree-two
+orthogonal polynomial for the signed
+measure \(GH\,dX\). Its distinct roots
+\(x,y\) are the two Gaussian quadrature
+nodes for these four moments; no
+positivity of that signed measure is
+asserted.
+
+If one middle clock \(x\) is known,
+there is a canonical nonzero linear
+pivot for the other:
+\[
+ y=\frac{m_2-xm_1}{m_1-xm_0}.
+\]
+Indeed, if the denominator vanished,
+\(\int DG H=0\) would also give
+\(m_2-xm_1=0\). This would force
+\(m_0m_2-m_1^2=0\), contradicting
+nonsingularity. The second moment
+equation then reduces to
+\[
+       (m_3-xm_2)(m_1-xm_0)
+                    -(m_2-xm_1)^2=0 .
+\]
+Thus a one-middle-root constraint is
+exactly a two-by-two Hankel determinant
+of the moments for \((X-x)GH\,dX\),
+with a guaranteed nonzero pivot.
+This formulation requires neither
+the three-row differentiated primitive
+pencil nor a choice of its pivot row.

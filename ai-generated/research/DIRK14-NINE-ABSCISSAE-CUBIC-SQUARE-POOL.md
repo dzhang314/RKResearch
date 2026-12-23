@@ -5998,10 +5998,12 @@ The physical ranks, degree-preserving infinity minor,
 all 34 proper extension-field factors, and exact
 endpoint valuation 328 have all passed the integrated
 checker using independently verified generated bases.
-The modular basis generator has also been replayed
-from the exact (3,3) basis. The replay generates the
-large bases in temporary scratch rather than storing
-them in Git. Lean formalization remains pending.
+The exact (3,3) and modular (4,4) bases were also
+regenerated from the original physical rows in a
+fresh scratch directory, yielding byte-identical
+bases to those used for the verified component checks.
+The replay generates the large bases in temporary
+scratch rather than storing them in Git. Lean formalization remains pending.
 This is not an unrestricted exclusion of twenty-stage
 DIRK14.
 

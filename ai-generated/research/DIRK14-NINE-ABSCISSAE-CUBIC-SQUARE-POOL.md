@@ -7732,3 +7732,95 @@ Thus in the single-zero branch there
 are only the two remaining inventories
 \(k=0,1\). No finite-field point
 enumeration is used for this exclusion.
+
+### A single vanishing opposite endpoint: one middle partner on the left
+
+The inventory \(k=1\) is likewise impossible.
+Name the middle label with its partner
+on the left \(x\), and the other label
+\(y\). Since \(R=F\), we have \(F(x)=0\).
+After scaling the normalized model by
+\(x\ne0\), write
+\[
+ F=X^2(X-1)(X-x)(qX^2+rX+1),\qquad q\ne0 .
+\]
+Its coefficient of \(X^2\) is \(x\).
+We retain the six joint scalar moments
+and the primitive relation. The latter
+uses the coefficient columns of
+\[
+ F,\quad XF,\quad -JF,\quad
+ (X-x)(X-y)F'-2x^2yXD_6/D_6(0).
+\]
+The first three columns in powers
+two, three and seven have determinant
+\(4x^2q/21\). Eliminate their coefficients
+using this nonsingular matrix.
+The three remaining equations are affine
+in \(y\), so their two-column coefficient
+matrix has rank at most one.
+
+Use the six moment maximal minors
+and these three 2-by-2 minors.
+Divide out only factors of the nonzero
+product \(qx(x-1)\), and adjoin an
+inverse for that product.
+This gives a rational ideal in the
+four variables \((z,q,r,x)\).
+The exact quotient is zero-dimensional
+of vector-space dimension 150.
+
+For computational efficiency we use
+a rational univariate parametrization
+in \(x\), but independently verify
+that it exhausts the quotient:
+its polynomial in \(x\) is irreducible
+of degree 150; the denominator of its
+coordinate representations is invertible
+in that field; and exact substitution,
+after clearing that denominator, makes
+every original generator vanish.
+These facts give a surjection from the
+original rational quotient onto the
+degree-150 field (the image contains
+its generator \(x\)). The independently
+computed dimension 150 implies this
+surjection is an isomorphism.
+Thus the parametrization omits no
+algebraic candidate.
+
+The good residue \(x=140\) modulo 1009
+then gives normalized scalar data with
+\(S=150\), \(P=391\).
+Recover the two center parameters and
+the opposite primitive from their
+full-rank linear systems.
+As \(\alpha=0\), the hull polynomial
+has three homogeneous coordinates:
+\[
+             P_{\rm hull}=tFK-eDGH-fFD_6 .
+\]
+Its degree-four hull and middle-partner
+remainder equations have coefficient
+rank 15/15 in this residue, hence full
+rank in the original number field.
+This contradicts \(t=1\).
+
+The replay
+`check_distinct_middle_both_proper_single_zero_one_left`
+uses Singular for the exact rational
+quotient dimension, msolve for fast
+generation of the parametrization
+(`RK_MSOLVE` can specify its executable),
+and FLINT for the independent exact
+substitution checks. The checker
+can also use a rational Groebner/
+FGLM fallback, which is substantially
+slower. This is not a conclusion
+based on finite-field nonexistence
+or on unchecked modular reconstruction.
+
+Only \(k=0\) remains in the single-zero
+case: zero complete on the left, no
+complete right label, both proper
+middle partners on the right.

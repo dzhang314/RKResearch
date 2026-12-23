@@ -2815,6 +2815,16 @@ def proper_scalar_good_residue(L,prime,dd,coefficients):
         vals.append(int(eval_univariate(-expr.subs(v,0))))
     assert vals[0]*dd%prime==1
     aa,bb,cc=coefficients(vals[1:],dd)
+    return proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
+
+
+def proper_scalar_from_coefficients(aa,bb,cc,dd,prime):
+    """Recover both scalar models from a normalized forward model residue."""
+    from flint import nmod_mat,nmod_poly
+    def red(v):
+        v=sp.Rational(v)
+        assert int(v.q)%prime
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
     a,b,c,d=sp.symbols("a b c d")
     F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
     M=distinct_middle_joint_moment_matrix(F)
@@ -2991,6 +3001,150 @@ def check_distinct_middle_both_proper_single_zero_both_left():
     print("Both proper, single zero, both partners left: "
           "exact rational unit ideal.")
 
+def exact_field_presentation(equations,variables,degree):
+    """A fast rational parametrization with independent exact completeness.
+
+    A dimension computation in the original rational quotient, together
+    with an explicitly checked surjection onto an irreducible field of
+    that dimension, proves that the parametrization loses no solutions.
+    """
+    import ast,math,os,shutil,subprocess,tempfile
+    from flint import fmpq_poly,fmpz_poly
+    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
+    msolve=os.getenv("RK_MSOLVE") or shutil.which("msolve")
+    ps=[sp.Poly(f,*variables,domain=sp.QQ).clear_denoms()[1]
+        for f in equations]
+    if singular and msolve:
+        polynomials=[str(p.as_expr()).replace("**","^") for p in ps]
+        script=("ring rr=0,("+",".join(map(str,variables))+"),dp;\n"
+                "option(redSB);\nideal I="+",".join(polynomials)+";\n"
+                'ideal G=std(I);\nif(dim(G)==0 && vdim(G)==%d){'
+                'print("RK_EXACT_DIMENSION");};\nquit;\n'%degree)
+        with tempfile.TemporaryDirectory() as tmp:
+            from pathlib import Path
+            tmp=Path(tmp)
+            (tmp/"check.sing").write_text(script)
+            run=subprocess.run([singular,"-q",str(tmp/"check.sing")],
+                               check=True,capture_output=True,text=True)
+            assert "?" not in run.stdout
+            assert "RK_EXACT_DIMENSION" in run.stdout.splitlines()
+            (tmp/"input").write_text(",".join(map(str,variables))+"\n0\n"+
+                ",\n".join(p.replace(" ","") for p in polynomials)+"\n")
+            subprocess.run([msolve,"-f",str(tmp/"input"),"-o",str(tmp/"output"),
+                            "-P","1","-l","2"],check=True,capture_output=True)
+            # Parse just the rational-parametrization list, not the
+            # illustrative real-root intervals printed afterwards.
+            full=(tmp/"output").read_text().rstrip().rstrip(":")
+            item=ast.parse(full,mode="eval").body.elts[1]
+            v=ast.literal_eval(ast.get_source_segment(full,item))
+        n=len(variables)
+        assert v[:3]==[0,n,degree] and v[3]==list(map(str,variables))
+        assert v[4]==[0]*(n-1)+[1] and v[5][0]==1
+        data=v[5][1]
+        g=fmpq_poly(data[0][1]);den=fmpz_poly(data[1][1])
+        assert len(data[2])==n-1
+        scale=math.lcm(*(abs(c) for _,c in data[2]))
+        nums=[-fmpz_poly(poly[1])*(scale//c) for poly,c in data[2]]
+        den*=scale
+    else:
+        # Pure-Python exact fallback; it may be much slower.
+        G=sp.groebner([p.as_expr() for p in ps],*variables,
+                      domain=sp.QQ,order="grevlex")
+        assert G.is_zero_dimensional
+        L=G.fglm("lex")
+        assert len(L.polys)==len(variables)
+        x=variables[-1]
+        g0=sp.Poly(L.exprs[-1],x,domain=sp.QQ)
+        g=fmpq_poly([str(g0.nth(i)) for i in range(g0.degree()+1)])
+        rationals=[]
+        for v,expr in zip(variables[:-1],L.exprs[:-1]):
+            assert expr.free_symbols<={v,x}
+            p=sp.Poly(expr,v)
+            assert p.degree()==1 and p.LC()==1
+            rationals.append(sp.Poly(-expr.subs(v,0),x,domain=sp.QQ))
+        scale=math.lcm(*(int(c.q) for r in rationals for c in r.all_coeffs()))
+        nums=[fmpz_poly([int(scale*r.nth(i)) for i in range(r.degree()+1)])
+              for r in rationals]
+        den=fmpz_poly([scale])
+    assert g.degree()==degree and fmpq_poly(den).gcd(g).degree()==0
+    x=variables[-1]
+    assert sp.Poly.from_list([sp.Rational(str(c)) for c in reversed(list(g))],
+                             x,domain=sp.QQ).is_irreducible
+    # Exact substitution of every original equation after clearing the
+    # common parameter denominator. No reliance on the reconstruction
+    # or on a finite-field-only basis/point computation.
+    vals=nums+[fmpz_poly([0,1]),den]
+    for p in ps:
+        power=max(sum(t[:-1]) for t,c in p.terms())
+        powers=[]
+        for val,n in zip(vals,list(p.degree_list())+[power]):
+            row=[fmpz_poly([1])]
+            for _ in range(n):row.append(row[-1]*val)
+            powers.append(row)
+        out=fmpz_poly()
+        for t,c in p.terms():
+            term=fmpz_poly([int(c)])
+            for row,k in zip(powers,t+(power-sum(t[:-1]),)):term*=row[k]
+            out+=term
+        assert (fmpq_poly(out)%g).is_zero()
+    return g,den,nums
+
+
+def check_distinct_middle_both_proper_single_zero_one_left():
+    """One left middle partner makes a verified degree-150 field."""
+    from flint import nmod_poly
+    z,q,r,x,y=sp.symbols("z q r x y")
+    D=(X-x)*(X-y)
+    F=X**2*(X-1)*(X-x)*(q*X**2+r*X+1)
+    M=distinct_middle_joint_moment_matrix(F)
+    eq=[M[list(i),:].det(method="domain-ge")
+        for i in combinations(range(6),5)]
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
+    A=sp.Matrix([[sp.Poly(w,X).nth(k) for w in
+                   (F,X*F,-primitive(F),
+                    D*sp.diff(F,X)-2*x*x*y*X*D6/D6.subs(X,0))]
+                 for k in range(2,8)])
+    B=A[[0,1,5],:3]
+    assert B.det()==4*x*x*q/21
+    T=(A[[2,3,4],3]-A[[2,3,4],:3]*B.inv()*A[[0,1,5],3]).applyfunc(
+        lambda f:sp.cancel(x*q*f))
+    # The remaining column is affine in the other middle label y.
+    TT=sp.Matrix([[sp.Poly(w,y).nth(i) for i in (0,1)] for w in T])
+    eq.extend(TT[list(i),:].det(method="domain-ge")
+              for i in combinations(range(3),2))
+    sat=q*x*(x-1)
+    guard=sp.Poly(sat,q,r,x,domain=sp.QQ)
+    def strip(f):
+        f=sp.Poly(sp.cancel(f).as_numer_denom()[0],q,r,x,domain=sp.QQ)
+        while not f.is_zero:
+            g=sp.gcd(f,guard)
+            if g.total_degree()==0:break
+            f=f.exquo(g)
+        return f.as_expr()
+    eq=[strip(f) for f in eq if f]+[1-z*sat]
+    g,den,num=exact_field_presentation(eq,(z,q,r,x),150)
+    prime,xx=1009,140
+    def mod(f):
+        cs=[sp.Rational(str(c)) for c in f]
+        assert all(int(c.q)%prime for c in cs)
+        return nmod_poly([int(c.p)*pow(int(c.q),-1,prime)%prime
+                          for c in cs],prime)
+    assert mod(g)(xx)==0
+    dv=int(mod(den)(xx));assert dv
+    zz,qq,rr=[int(mod(p)(xx))*pow(dv,-1,prime)%prime for p in num]
+    assert zz*qq*xx*(xx-1)%prime==1
+    Xp=nmod_poly([0,1],prime)
+    F0=Xp**2*(Xp-1)*(Xp-xx)*(qq*Xp**2+rr*Xp+1)*pow(xx,-1,prime)
+    assert F0.degree()==6
+    FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(
+        *(int(F0[i]) for i in range(3,7)),prime)
+    assert int(FF(1))==0
+    assert proper_scalar_hull_rank_mod(
+        [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+    print("Both proper, single zero, one left partner: exact quotient "
+          "dimension 150, irreducible field presentation verified, "
+          "good residue (1009,140), hull rank 15/15.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -3030,6 +3184,7 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_zero_endpoint_values()
         check_distinct_middle_both_proper_single_zero_exceptional()
         check_distinct_middle_both_proper_single_zero_both_left()
+        check_distinct_middle_both_proper_single_zero_one_left()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

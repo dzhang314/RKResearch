@@ -6650,3 +6650,54 @@ primitives and the paid word pairings.
 They do not assume the common-center
 calibration, which would be inappropriate
 when the central clocks are distinct.
+
+The rigid coefficient allocation also yields a
+common two-primitive reconstruction. Substitution
+of \(s_0=c q_0\) and \(t_0=c^\ast p_0\)
+in the first-primitive product identities gives
+\[
+                  f=-c(h+\Sigma q_0),\qquad
+                  j=-c^\ast(g+\Sigma p_0).
+\]
+Consequently
+\[
+                  fj-cc^\ast gh=cc^\ast\lambda\Sigma Q.
+\]
+In particular the split hull \(Q\) divides the
+difference of these two scalar primitive products,
+and the quotient has degree at most three.
+This identity removes the individual cubic
+coefficient quotients from that divisibility test.
+It still uses the actual middle-root factors
+\(D_L,D_R\) in the definitions of \(f,j\).
+
+If the distinct middle clocks are the two literal
+endpoints, the second primitive takes a simpler
+form in each orientation. For the forward one
+write \(F=JG\). Since \(G(0)=0\), the first,
+second and third terms in the second-primitive
+identity other than its terminal-axis term
+all vanish to order at least two at zero.
+This forces its coefficient \(k=0\), because
+\(XD_6\) has a simple root there. Thus
+\[
+                    JF=aX(X-1)F'+(b_0+b_1X)F .
+\]
+If \(a=0\), the anchored primitive comparison
+makes \(F\) a monomial. Otherwise let
+\(m,N\) denote its least and greatest nonzero
+exponents (\(2\le m\le N\le6\)), and
+normalize \(F_m=1\). Coefficient comparison gives
+\(b_0=am\), \(b_1=(N+1)^{-1}-aN\), and
+\[
+ F_i=\frac{i-1-N+a^{-1}((N+1)^{-1}-i^{-1})}{i-m}
+              F_{i-1},\qquad m<i\le N .
+\]
+The reflected family is identical in the
+reflected coordinate. These finite-degree
+one-parameter polynomial families can be
+inserted directly into the genuine joint
+moments, without solving for arbitrary
+quartic coefficients first. This is a
+reduction of the distinct endpoint case,
+not an exclusion.

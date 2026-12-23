@@ -2141,6 +2141,107 @@ def check_distinct_middle_literal_endpoints():
           " survivors, all excluded by exact Jacobi-hull minors.")
 
 
+def check_distinct_middle_single_literal_monomial():
+    """Number-field rank certificate for F = X^m at a literal zero center.
+
+    A full bihomogeneous coefficient span lifts from one good residue
+    of each irreducible quintic field to characteristic zero. It does
+    not merely assert that a system has no finite-field points.
+    """
+    from flint import nmod_mat
+
+    y,a,b,d,e=sp.symbols("y a b d e")
+    vs=(a,b,d,e)
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    inv=sp.invert(D5,D6,X)
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    Js=lambda f:I(f)-primitive(sp.expand(f))
+
+    def project(f):
+        return sp.Matrix([sp.Poly(sp.rem(sp.expand(f),D6,X),X).nth(i)
+                          for i in range(6)])
+
+    def rank(polys,prime):
+        # All monomials of bidegree (4,3) in (a,b),(d,e).
+        cols=list((u+v for u in homogeneous_monomials(2,4)
+                         for v in homogeneous_monomials(2,3)))
+        index={v:i for i,v in enumerate(cols)}
+        rows=[]
+        for f in polys:
+            q=sp.Poly(f,*vs,modulus=prime)
+            if q.is_zero:continue
+            terms=q.terms()
+            i,j=sum(terms[0][0][:2]),sum(terms[0][0][2:])
+            assert all(sum(t[:2])==i and sum(t[2:])==j for t,c in terms)
+            for u in homogeneous_monomials(2,4-i):
+                for v in homogeneous_monomials(2,3-j):
+                    r=[0]*len(cols)
+                    for t,c in terms:
+                        r[index[tuple(x+z for x,z in zip(t,u+v))]]=int(c)%prime
+                    rows.append(r)
+        assert len(cols)==20
+        return nmod_mat(rows,prime).rank()
+
+    residues=((1009,256),(1013,201),(1009,180),(1009,584),(1009,172))
+    for m,(prime,yy) in zip(range(2,7),residues):
+        F=X**m;G=sp.diff(F,X)
+        # Exact rational kernel of the six forward scalar moments.
+        cols=[]
+        for j in range(5):
+            H=(X-1)*X**j;K=Js(H)
+            cols.append([I(F*v) for v in
+                         (H,X*H,K,X**2*H,X*K,Js(X*H))])
+        B=sp.Matrix(cols).T.nullspace()
+        assert len(B)==2
+        H=sum((a*B[0][i]+b*B[1][i])*(X-1)*X**i for i in range(5))
+        K=Js(H)
+        # Reflected second-primitive compatibility modulo D6.
+        h=sp.cancel(H.subs(X,1-X)/X)
+        f=primitive(X*h)
+        M=sp.Matrix.hstack(project((X-1)*(X-1+y)*h),
+                           project(f/X),project(f),project(primitive(f)/X))
+        eq=[sp.expand(M[list(inds),:].det(method="domain-ge"))
+            for inds in combinations(range(6),4)]
+        P_y=sp.Poly(sp.cancel((D6.subs(X,y)-D6.subs(X,1)*y**m)/(y-1)),
+                    y,domain=sp.QQ)
+        assert P_y.degree()==5 and P_y.is_irreducible
+
+        # P is homogenized in (d,e); actual values are (1,delta).
+        R=sp.cancel((K-K.subs(X,0)*D6/D6.subs(X,0))/X)
+        P=sp.expand(d*(F-D6/D6.subs(X,1))*R-e*(X-y)*G*H)
+        W=sp.rem(sp.expand(inv*P),D6,X)
+        Y,err=sp.div(sp.expand(P-D5*W),D6,X)
+        assert err==0
+        WC=[sp.Poly(W,X).nth(i) for i in range(6)]
+        YC=[sp.Poly(Y,X).nth(i) for i in range(6)]
+        N=sp.Matrix([[WC[i],WC[i-1] if i else 0,YC[i]] for i in range(6)])
+
+        # All reductions are of rational coefficients whose denominators
+        # are explicitly checked to be units at the chosen prime.
+        def red(v):
+            v=sp.Rational(v)
+            assert int(v.q)%prime
+            return int(v.p)*pow(int(v.q),-1,prime)%prime
+
+        assert yy not in (0,1)
+        assert sp.Poly.from_list([red(v) for v in P_y.all_coeffs()],
+                                 y,modulus=prime).eval(yy)==0
+        def modpoly(f):
+            return sp.Poly.from_dict(
+                {t:red(c) for t,c in sp.Poly(f.subs(y,yy),*vs).terms()},
+                vs,modulus=prime).as_expr()
+
+        equations=[modpoly(q) for q in eq+[WC[5],sum(WC)]]
+        N=N.applyfunc(modpoly)
+        equations.extend(sp.Poly(N[list(inds),:].det(),*vs,
+                                 modulus=prime).as_expr()
+                         for inds in combinations(range(6),3))
+        assert rank(equations,prime)==20
+        print(f"Single literal center monomial m={m}: irreducible quintic, "
+              f"residue ({prime},{yy}), bidegree (4,3) rank 20/20.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -2170,6 +2271,7 @@ if __name__ == "__main__":
         check_distinct_center_one_pure_complete_origin()
         check_distinct_center_one_pure_split_origin()
         check_distinct_middle_literal_endpoints()
+        check_distinct_middle_single_literal_monomial()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

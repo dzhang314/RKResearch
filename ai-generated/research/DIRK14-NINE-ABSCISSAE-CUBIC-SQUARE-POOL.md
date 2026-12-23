@@ -6839,3 +6839,93 @@ has degree at most five after removal of
 \(y-1\). No root isolation or assumption
 about the numerical interval of the clocks
 is required for this restriction.
+
+### Exclusion of the one-literal-center monomials
+
+In fact the five monomial families just isolated
+are impossible. The argument uses the same
+Jacobi-hull test as for the two literal endpoints,
+together with the reflected second primitive.
+
+In this case all seven other labels are split,
+so \(P_L=P_R=1\), \(D_L=X-y\), \(D_R=X\).
+The split hull is
+\[
+                   (X-y)Q=(X-1)T_\Lambda .
+\]
+Put \(K=J^\ast H\) and define
+\[
+ L=\frac{F-D_6/D_6(1)}{X-y},\qquad
+ R=\frac{K-K(0)D_6/D_6(0)}{X}.
+\]
+The first quotient uses the monomial normalization
+\(F(1)=1\) and the quintic equation for \(y\).
+The second uses the zero middle partner and
+the scalar primitive correction at zero.
+The common primitive product identity now gives
+\[
+ P=(X-y)(LR-\delta GH)
+    =\delta\lambda\Sigma (X-1)T_\Lambda .
+\]
+Consequently for
+\[
+ W=\operatorname{rem}_{D_6}(D_5^{-1}P),
+ \qquad Y=(P-D_5W)/D_6
+\]
+we have \(\deg W\le4\), \(W(1)=0\), and
+\(Y\) is an affine multiple of \(W\).
+These conclusions also hold when the remainder
+is zero, in the sense that the three-column
+minors of \(W,XW,Y\) vanish.
+
+For each \(m=2,\ldots,6\), the six scalar
+moments with \(F=X^m\) give an exact
+two-dimensional rational kernel among the
+degree-at-most-five polynomials \(H\) with
+\(H(1)=0\). Write its coordinates as \((a,b)\).
+This pair is nonzero. The reflected second-primitive
+matrix, in the reflected variable, gives
+homogeneous quartic equations in \((a,b)\).
+Homogenize the product identity by replacing
+\(P\) with
+\[
+ d(F-D_6/D_6(1))R-e(X-y)GH ;
+\]
+its actual parameters are \((d,e)=(1,\delta)\).
+The hull constraints are bihomogeneous of
+bidegrees \((1,1)\) and \((3,3)\).
+
+Each of the five quintics for \(y\) is irreducible
+over \(\mathbb Q\). In its number field, form
+the coefficient span of all monomial multiples
+of these necessary equations of bidegree
+\((4,3)\). Reduction at the following primes
+and roots gives full rank:
+
+| \(m\) | Prime | Residue of \(y\) | Rank |
+|---:|---:|---:|---:|
+| 2 | 1009 | 256 | 20/20 |
+| 3 | 1013 | 201 | 20/20 |
+| 4 | 1009 | 180 | 20/20 |
+| 5 | 1009 | 584 | 20/20 |
+| 6 | 1009 | 172 | 20/20 |
+
+All rational coefficient denominators used in
+the reduction are units at these primes.
+Thus the coefficient span has full rank over
+each original number field: a nonzero residue
+minor certifies a nonzero minor in that field.
+Every monomial of bidegree \((4,3)\) must vanish
+on a solution, which is impossible for two
+nonzero coordinate pairs. This does not rely on
+lifting the nonexistence of finite-field points.
+
+The exact replay is
+`check_distinct_middle_single_literal_monomial`
+under `--distinct-middle`. It verifies the
+rational kernels, quintic irreducibility, residue
+roots, denominator guards, and all five ranks.
+The reflected literal-one case follows by
+reflection. The nonmonomial one-literal-center
+models remain separate, and no unrestricted
+stage-count change is claimed.

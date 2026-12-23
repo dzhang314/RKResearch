@@ -11612,22 +11612,22 @@ anchored \(G\) requires \(x=0\) and \(G\)
 monomial by coefficient comparison. These
 degenerate cases are retained explicitly.
 
-### The nonsingular two-row gap has a canonical four-dimensional realization
+### The nonsingular two-row gap has a four-dimensional moment realization
 
 This extends the interior moment pencil to the two actual
 zero-diagonal pivots. It eliminates all independent tap
-parameters from the generic two-row gap. Assume that
-\(x\ne y\), that \(M_0\) is invertible, and that neither
-interior clock equals either endpoint clock. The two
-interior clocks may equal one another.
+parameters whenever \(M_0\) is invertible, including
+repeated clocks after the linear compatibility checks
+below.
 
 Continue to use the signs of the preceding two-row
-pencil, in particular \(g_2=(y-X)H\). Set
+pencil, in particular \(g_2=(y-X)H\), and write
+\(m_{ij}=\int H X^iJ^jG\). Set
 \[
  Z_*=M_0^{-1}M_C,\qquad T_*=M_0^{-1}M_A,
  \qquad
- \xi=(Z_*-xI)^{-1}\mathbf e_2,\qquad
- \ell=\mathbf e_2^\mathsf T M_0(yI-Z_*)^{-1}.
+ (Z_*-xI)\xi=\mathbf e_2,\qquad
+ \ell(yI-Z_*)=\mathbf e_2^\mathsf T M_0.
 \]
 Here \(\mathbf e_1,\mathbf e_2\) are the two coordinate
 vectors in the interior basis. The actual interior
@@ -11636,6 +11636,14 @@ forward fifth has coordinates \(\xi\) in the basis
 \((C_{I,I}-xI)u_I\). Similarly the actual interior
 weighted opposite row has coordinates \(\ell\), since
 the second column of \(W_I\) is \((yI-C_{I,I})w_I\).
+If neither interior clock is an endpoint clock, both
+linear equations uniquely determine these coordinates.
+Otherwise solve the equations without dividing by a
+vanishing determinant. Inconsistency excludes the
+chart; a compatible repeated endpoint leaves at most
+one free parameter in each of the two equations
+(their nonzero right sides exclude a zero coefficient
+matrix).
 
 The paid fifth-by-sixth boundary differences
 \[
@@ -11644,11 +11652,15 @@ The paid fifth-by-sixth boundary differences
 \]
 are exactly \(b_sw_s U_{s,:}\) and
 \(b_ru_r W_{r,:}^{\mathsf T}\), respectively.
-Thus the endpoint products are
+If \(x\ne y\), the endpoint products are
 \[
  \alpha=\frac{a_2}{y-x},\qquad
  \gamma=\frac{d_2}{y-x}.
 \]
+If \(x=y\), require \(a_2=d_2=0\) and choose the
+endpoint products with \(\alpha+\gamma=m_{00}-\ell\xi\).
+This last sum is their only constraint from the ten
+word moments.
 In the four physical rows from \(r\) to \(s\),
 take the basis with first column \(u_r\mathbf e_r\),
 middle two columns \(U_I\), and last column
@@ -11663,7 +11675,8 @@ in this basis are
  \mathcal U=(1,\xi^{\mathsf T},\gamma)^{\mathsf T},
  \qquad \mathcal W=(\alpha,\ell,1).
 \]
-The local primitive is uniquely determined:
+For each choice of compatible coordinates the local
+primitive is uniquely determined:
 \[
  \mathcal A=
  \begin{pmatrix}
@@ -11686,9 +11699,10 @@ first-primitive coordinate is \(d_1\). These facts
 give the three displayed equations.
 
 There is also a scalar converse. Given the two anchored
-polynomials \(G,H\) and two distinct numbers \(x,y\),
-form the same integrals and matrices, assuming the
-three required inverses exist. Then the displayed
+polynomials \(G,H\) and two endpoint numbers \(x,y\),
+form the same integrals and matrices. Assume \(M_0\)
+is invertible and the indicated linear compatibility
+conditions admit solutions. Then the displayed
 realization automatically satisfies both endpoint
 commutator equations and realizes **all ten** normal
 word moments of lengths at most three. No additional
@@ -11732,17 +11746,18 @@ Consequently both commutators vanish at their
 respective actual input/row; no commutator constraint
 on the interior matrix alone is assumed.
 
-For completeness, write
-\(m_{ij}=\int H X^iJ^jG\). The zeroth and first pure
+For completeness, the zeroth and first pure
 clock moments agree by the endpoint products:
 \[
  \alpha+\gamma+\ell\xi=m_{00},\qquad
  x\alpha+y\gamma+\ell Z_*\xi=m_{10}.
 \]
-The first uses
+For distinct endpoints the first uses
 \(\mathbf e_2^\mathsf T M_0\xi+\ell\mathbf e_2
 =(y-x)\ell\xi\); the second follows from
 \((Z_*-xI)\xi=\mathbf e_2\).
+For equal endpoints the first was imposed directly,
+and the second follows from \(d_2=0\).
 The zeroth first-primitive moment agrees by the
 definition of \(d_1\). All the remaining normal
 moments agree using entries of the three
@@ -11763,7 +11778,8 @@ sixth read matrices are exactly the reconstructed
 ones). All rearrangements of words of length at
 most three are valid by the two commutator equations.
 
-Thus in this generic branch a local real triangular
+Thus, subject to the stated linear compatibility
+conditions, a local real triangular
 word realization exists precisely when the interior
 pair \((Z_*,T_*)\) has a common real basis with
 \(Z_*\) diagonal and \(T_*\) lower triangular with
@@ -11778,5 +11794,25 @@ rooted/cubic conditions remain necessary and can now
 be tested on the recovered data. This converse is
 only about the paid local linear words; it does not
 construct a full RK method or close the unrestricted
-stage bound. The singular pencil or a clock shared
-with an endpoint still requires its separate branch.
+stage bound. The singular moment pencil still requires its
+separate branch. No repeated clock was silently
+divided out in this construction.
+
+In the invertible pencil, repeated endpoint clocks
+are necessarily chronological: the first interior
+clock cannot equal \(x\), and the second cannot equal
+\(y\). In physical coordinates the first row of
+\(T(\zeta+k)=(Z-xI)k\) reads
+\(a_1(\zeta_1+k_1)=(z_1-x)k_1\).
+If \(z_1=x\) then \(\zeta_1=0\) by definition and
+\(k_1=0\) by the nonzero diagonal, making the whole
+first row of \(U_I\) zero. Reflection gives the second
+restriction. Further, if the second interior clock
+equals \(x\), the second row of \(U_I\) has
+\(\zeta_2=0\), \(k_2\ne0\), and
+\(a_2 k_2=-T_{21}(\zeta_1+k_1)\), forcing the strict
+interior tap \(T_{21}\ne0\). The first interior clock
+equal to \(y\) has the reflected consequence. Hence
+a repeat of either endpoint in a nonsingular
+two-row gap requires a genuine chain through the
+interior, not parallel paths.

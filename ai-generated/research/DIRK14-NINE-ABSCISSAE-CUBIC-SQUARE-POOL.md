@@ -10555,3 +10555,86 @@ ten entries. All recovered expressions are rational
 functions of the two anchored quintic scalar models;
 the remaining rooted/cubic and pivot constraints are
 separate.
+
+### Matched contacts recover the endpoint clocks without a gap assumption
+
+The two sixth/fifth contacts used above supply more than
+homogeneous vanishing equations. In the exact-eight
+rank-zero flag let \(u_i,w_i\) be the matched actual
+kernel columns of grades \(i+2,9-i\), starting and
+ending at the same physical zero-diagonal stage \(r_i\).
+Their scalar models, say \(G_i,H_i\), have paid pairing
+through total grade thirteen, hence
+\[
+ \int_0^1 H_i(X)X^jG_i(X)\,dX
+   = b_{r_i}(w_i)_{r_i}(u_i)_{r_i}c_{r_i}^j,
+ \qquad 0\le j\le2 .
+\]
+The prefactor is nonzero because every weight is live
+and the actual two matched pivot reads are nonzero.
+In particular both scalar models are automatically
+nonzero, and the physical pivot clock is the quotient
+of the first and zeroth moments. This proof also gives
+the second moment relation without any assumption
+about the sign of the weights or the pivot clock.
+
+In any word involving the forward primitive at the
+actual pivot, its read is zero: its strict input is zero
+and its current diagonal is zero. The same holds for
+the reflected primitive. Thus the following normal word
+moments are paid and vanish:
+\[
+ \int H_i JG_i
+ =\int H_i XJG_i
+ =\int H_i J^2G_i=0.
+\]
+The reflected statement uses \(1-X,J^*\) in place
+of \(X,J\). These are statements about the genuine
+descendants of the chosen columns, not arbitrary numerical
+representatives of higher scalar grades.
+
+A useful consequence is that if \(G_i\) has at most
+two occupied powers in its anchored polynomial expansion
+at zero, its pivot clock must be zero. For a monomial,
+\(JG_i=XG_i/(m+1)\), and the first moment gives the
+claim. For exactly two occupied powers \(m<n\), both
+\(XJG_i\) and \(J^2G_i\) have those same two powers
+shifted up by two, with respective nonzero multipliers
+\(1/(m+1)\) and \(1/((m+1)(m+2))\), and similarly
+for \(n\). The two pairs of multipliers are not
+proportional. Their span therefore contains \(X^2G_i\).
+The second moment now forces \(c_{r_i}^2=0\), hence
+\(c_{r_i}=0\). By reflection a non-unit pivot clock
+requires at least three occupied powers of the opposite
+scalar model in its expansion at one. In particular a
+proper matched pivot requires both models to have at
+least three occupied powers in their respective anchored
+coordinates.
+
+For the middle contacts this gives
+\[
+ x=\frac{\int XQG}{\int QG},\qquad
+ y=\frac{\int XPH}{\int PH},
+ \qquad \int QG\ne0,\quad \int PH\ne0,
+\]
+independent of the gap length or repetition of clocks.
+Once \(G,x\) are specified, \(Q\) is an anchored sextic
+annihilating the five tests
+\[
+ (X-x)G,\quad X(X-x)G,\quad JG,\quad XJG,\quad J^2G,
+\]
+with nonzero pairing against \(G\); similarly for
+\(P,H,y\). Thus a rank-five test matrix on the
+six-dimensional anchored-sextic space determines the
+opposite scalar model projectively by its kernel.
+The rank-deficient cases must instead be retained.
+Because the actual two sixths are strictly separated
+we also have the three paid equations
+\[
+ \int PQ=\int XPQ=\int QJP=0 .
+\]
+The last follows by applying the actual forward primitive
+to \(u_4\), which cannot move its support earlier, and
+has total grade \(7+6=13\).
+These constraints are shared by all remaining middle-gap
+arrangements in the exact carrier.

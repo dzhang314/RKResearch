@@ -160,3 +160,148 @@ python verify.py /tmp/arkode_butcher_dirk.def
 ```
 The source SHA-256, the number of exact sharp certificates,
 and all six strict vector inequalities are checked.
+
+## Follow-up: an exact semidefinite characterization
+
+The sector relaxation used for the upper bounds is in fact
+exact over all dimensions when the implicit stage clocks
+are distinct. In particular the worst-case gain does not
+require arbitrarily large spatial dimension.
+
+Let \(m\) be the number of implicit stages. Arrange the
+\(2m\) spatial residual and auxiliary vectors as columns of
+a real matrix. Their Gram matrix \(Z\) is positive
+semidefinite. The quadratic forms \(D,E,S_i\) defined
+above are now represented by real symmetric matrices.
+Writing \(\langle M,Z\rangle=\operatorname{tr}(MZ)\),
+the squared gain is precisely the optimum of
+\[
+ \begin{array}{ll}
+ \text{maximize}&\langle E,Z\rangle\\
+ \text{subject to}&Z\succeq0,\\
+ &\langle D,Z\rangle=1,\\
+ &\langle S_i,Z\rangle\ge0\quad(1\le i\le m).
+ \end{array}
+\tag{4}
+\]
+For any dissipative problem its residuals and errors give
+a feasible point (after normalization), proving the upper
+bound. Conversely, factor any feasible \(Z\) as a Gram
+matrix of real vectors. The recurrence from the preceding
+section defines the vectors \(\mathbf v_i\) and the sector
+inequality holds. For each \(i\) choose a linear contraction
+\(T_i\) taking \(\mathbf v_i\) to \(\mathbf u_i\):
+if \(\mathbf v_i\ne0\), one choice is
+\[
+ T_i\coloneqq
+ \frac{\mathbf u_i\mathbf v_i^\top}{\|\mathbf v_i\|^2};
+\]
+otherwise take zero. Replace \(T_i\) by
+\((1-\epsilon)T_i\), where \(0<\epsilon<1\), then
+recompute the triangular recurrence using
+\(\mathbf u_i=(1-\epsilon)T_i\mathbf v_i\).
+The resulting residual-to-output ratio approaches the
+original Gram value as \(\epsilon\to0\).
+Each strict contraction \(W_i=(1-\epsilon)T_i\)
+is the Cayley transform of the dissipative matrix
+\[
+ J_i\coloneqq\frac1{h\gamma_i}(W_i-I)(W_i+I)^{-1}.
+\]
+For example, on vectors of the form
+\(\mathbf y=(W_i+I)\mathbf w\), the dissipation inequality
+follows from
+\(h\gamma_i\langle\mathbf y,J_i\mathbf y\rangle
+=\|W_i\mathbf w\|^2-\|\mathbf w\|^2\le0\).
+The resolvent is \((I+W_i)/2\), giving exactly the
+recomputed stage recurrence. At distinct clocks prescribe
+these matrices by smooth convex interpolation of the
+\(J_i\) (normalized squared Lagrange polynomials give
+nonnegative weights summing to one). The linear ODE
+\(\mathbf y'=J(t)\mathbf y\) with zero exact starting data
+then realizes the ratio, with the stipulated residuals.
+This proves equality of the suprema.
+
+The feasible set in (4) is compact: normalization bounds
+the residuals, and triangular propagation and the sector
+inequalities successively bound every auxiliary vector.
+Moreover there is a positive definite feasible Gram
+matrix with strict sector inequalities (take the residuals
+orthogonal with equal norms and auxiliary vectors mutually
+orthogonal and sufficiently small, also orthogonal to the
+residuals). Thus standard semidefinite duality gives the
+same value by minimizing \(L\) subject to
+\[
+ LD-E-\sum_i\lambda_i S_i\succeq0,
+ \qquad\lambda_i\ge0.
+\]
+The certificate used earlier is precisely a feasible point
+of this dual, not a heuristic choice of norm.
+
+A rank reduction makes the dimension bound explicit.
+If an optimal Gram matrix has rank \(r\) with
+\(r(r+1)/2>m+1\), write it as \(U U^\top\) with \(U\)
+of full column rank. There is a nonzero real symmetric
+\(r\)-by-\(r\) matrix \(B\) such that
+\(U B U^\top\) has zero pairing with \(D\) and every
+\(S_i\): this imposes at most \(m+1\) linear equations.
+Both small signs of the perturbation
+\(U(I+tB)U^\top\) preserve feasibility; hence optimality
+forces the objective pairing with \(UBU^\top\) to be zero
+as well. Move in a sign of \(t\) until \(I+tB\) becomes
+singular while remaining positive semidefinite. The rank
+decreases with no value loss. Repetition proves that an
+optimal Gram matrix can be chosen with
+\[
+                 r(r+1)/2\le m+1.
+\]
+Consequently smooth linear dissipative problems in that
+dimension approach the unrestricted gain. For up to seven
+implicit stages, dimension three always suffices; for up
+to four, dimension two suffices. This is an actual
+dimension guarantee, not a numerical observation about
+a solver's returned matrix. With repeated clocks the SDP
+upper bound still applies, but the independent-clock
+realization proof does not.
+
+### Certified tight intervals and one additional vector gap
+
+A numerical SDP provided candidate dual multipliers for
+all seven cases where the scalar certificate failed.
+Rounding these to rationals and checking strict positive
+definiteness by exact elimination gives the following
+**upper** bounds. The lower bounds come from the previously
+certified rational phase witnesses, plus a new one with
+phases equal at the repeated clock of Kvaerno(7,4,5).
+
+| Method | RHS | Certified multidimensional gain interval |
+|---|---|---|
+| ARK436L2SA | reevaluated | [5.61830624, 5.61830625] |
+| ARK437L2SA | reevaluated | [16.23396669, 16.23396670] |
+| ARK437L2SA | deduced | [15.24666959, 15.24666960] |
+| ARK548L2SA | reevaluated | [24.75915938, 24.75915939] |
+| ARK548L2SA | deduced | [28.55170686, 28.55170687] |
+| ARK548L2SAb | reevaluated | [6.12244725, 6.12244726] |
+| Kvaerno(7,4,5) | deduced | [3.11948366, 3.12094166] |
+
+The Kvaerno example strictly exceeds the scalar upper
+bound 3.11136155, even with a common linear matrix at
+the two equal clocks. Its upper bound uses the sector
+relaxation, not equality of (4) at repeated clocks.
+The other six gaps are now enclosed to width \(10^{-8}\).
+In these cases a two-dimensional example is within
+\(10^{-8}\) of the unrestricted supremum; this does not prove
+that dimension two attains the exact supremum.
+
+The supplement `verify_sdp.py` uses only rational arithmetic
+to establish all seven bounds. Run it with the same pinned
+source file as above:
+```sh
+python verify_sdp.py /tmp/arkode_butcher_dirk.def
+```
+The output is in `sdp_intervals.jsonl`, with dual coefficients
+in `dual_certificates.json`. No numerical SDP solver is
+needed to replay the proofs. Together with the 24 scalar
+sharp certificates, this leaves just three named combinations
+with the repeated-clock realizability gap not separately
+tightened here. No new production ARKODE executions are
+claimed.

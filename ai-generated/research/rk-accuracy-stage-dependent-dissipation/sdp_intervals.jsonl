@@ -1,0 +1,7 @@
+{"name": "ARK436L2SA_DIRK_6_3_4", "mode": "reevaluated", "gain": ["5.61830624", "5.61830625"], "scalar_upper": "5.28067788", "distinct_clocks": true}
+{"name": "ARK437L2SA_DIRK_7_3_4", "mode": "reevaluated", "gain": ["16.23396669", "16.23396670"], "scalar_upper": "14.19947202", "distinct_clocks": true}
+{"name": "ARK437L2SA_DIRK_7_3_4", "mode": "deduced", "gain": ["15.24666959", "15.24666960"], "scalar_upper": "12.44894572", "distinct_clocks": true}
+{"name": "KVAERNO_7_4_5", "mode": "deduced", "gain": ["3.11948366", "3.12094166"], "scalar_upper": "3.11136155", "distinct_clocks": false}
+{"name": "ARK548L2SA_DIRK_8_4_5", "mode": "reevaluated", "gain": ["24.75915938", "24.75915939"], "scalar_upper": "21.57270640", "distinct_clocks": true}
+{"name": "ARK548L2SA_DIRK_8_4_5", "mode": "deduced", "gain": ["28.55170686", "28.55170687"], "scalar_upper": "24.12038982", "distinct_clocks": true}
+{"name": "ARK548L2SAb_DIRK_8_4_5", "mode": "reevaluated", "gain": ["6.12244725", "6.12244726"], "scalar_upper": "6.08114983", "distinct_clocks": true}

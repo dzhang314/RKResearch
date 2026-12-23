@@ -5995,3 +5995,98 @@ integration of the standalone polynomial-kernel
 and endpoint checkers into the shared runner
 and Lean remains pending. This is not an
 unrestricted exclusion of twenty-stage DIRK14.
+
+## Adjacent middle pivots with distinct abscissae
+
+**Scope.** Continue in the exact-eight, interior Schur-rank-zero
+nine-clock cubic-square-leak chart. Assume the two middle interior
+pivots are still at physical rows 10 and 11 but have distinct
+abscissae \(x=c_{10}\), \(y=c_{11}\). The preceding exclusion concerned
+equal abscissae. The following identities are necessary in the
+distinct-abscissa chart; this is not its exclusion.
+
+Let \(u,w\) be the same anchored forward and normalized opposite
+fifths, starting at row 10 and ending at row 11, with reduced active
+reads \(G+dp\) and \(H+dq\). Put
+\[
+             E=Gq+Hp+\Sigma pq.
+\]
+Let \(M\) be the monic hull of the seven labels other than \(x,y\).
+Then \(E\) is a scalar multiple of \(M\), including possibly zero.
+Indeed, the product of the two fifths vanishes pointwise outside
+rows 10 and 11. On every other active pair, reducing its product
+modulo \(d^2-\Sigma d+\Pi\) gives two equal zero reads at the two
+unequal cubic values. In particular its coefficient of \(d\) is zero
+there. Since that coefficient is \(E\) and has degree at most seven,
+the claim follows.
+
+In fact either both middle products \(u_{10}w_{10}\) and
+\(u_{11}w_{11}\) vanish, or both are nonzero. This uses the paid
+cubic-marked pairing
+\(\langle w,d\odot u\rangle_B=0\)
+of total grade thirteen and the nonzero original weights and
+cubic reads at both middle sites. In the former case \(E=0\)
+identically. Conversely, if \(E=0\), the reduced product is constant
+within each pair, while the other site of each of the two middle
+pairs is outside the overlap of the two supports; hence both middle
+products vanish.
+
+### Two further product identities with the genuine primitives
+
+The actual zero diagonals at 10 and 11 give
+\[
+ 0=(Lu)_{11}=(y-x)A_{11,10}u_{10},
+\]
+so \(A_{11,10}=0\). Thus \(Au\) vanishes through row 11,
+and by reflection \(Nw\) vanishes from row 10 onward. Write their
+reduced active reads as \(R+dS\) and \(K+dT\), where
+\[
+ R=JG-\alpha\Pi,\qquad K=J^\ast H-\beta\Pi,
+ \qquad \deg S,\deg T\le3.
+\]
+The signs of the scalar constants depend only on the direction of
+the square correction and can be absorbed into \(\alpha,\beta\).
+
+The three products \((Au)\odot w\), \(u\odot(Nw)\) and
+\((Au)\odot(Nw)\) vanish pointwise before any moment is taken.
+Their coefficients of \(d\) after reduction therefore vanish
+at all nine numerical abscissae. The first two have degree at
+most eight and the third has degree at most nine. Consequently
+\[
+ \begin{aligned}
+ Rq+HS+\Sigma Sq&=0,\\
+ GT+Kp+\Sigma pT&=0,\\
+ RT+KS+\Sigma ST&=\nu P_\Lambda
+ \end{aligned}
+\]
+for some scalar \(\nu\). Multiplying the last identity by \(pq\)
+and substituting the first two gives the polynomial identity
+\[
+                 pq\,\nu P_\Lambda=-ST E.
+\]
+This manipulation never divides by a model coefficient.
+
+If \(E=\lambda M\ne0\), cancel \(M\), using
+\(P_\Lambda=M(X-x)(X-y)\), to obtain
+\[
+            ST=-\frac{\nu}{\lambda}pq(X-x)(X-y).
+\]
+If both fifth cubic coefficients \(p,q\) are nonzero, then
+\(S,T\) are also nonzero. For example, \(S=0\) and \(q\ne0\)
+give \(R=0\) by the first product identity. Evaluating
+\(JG=\alpha\Pi\) at zero forces \(\alpha=0\), since
+\(JG(0)=0\) and \(\Pi(0)\ne0\). Hence \(G=0\),
+but the eight nonzero cubic reads before row 10 would
+then force \(p\) to have at least four distinct roots in
+degree two. This is impossible. Reflection gives the
+assertion for \(T\). Thus in this subcase \(\nu\ne0\) as well.
+
+Alternatively, if \(E=0\) and \(p,q\ne0\), the first two
+identities give
+\[
+                      pR=GS,\qquad qK=HT.
+\]
+The genuine primitive pairs are then proportional to their
+respective fifth pairs over the scalar rational-function field,
+just as in a common-clock proportional-pair argument. Neither
+proportionality is an assumption about a stage-deleted method.

@@ -11468,3 +11468,78 @@ is again essential in this formula.
 The case \(x=0\) with proportional primitive
 remains a separate branch. None of these pencil
 reductions asserts the all-distinct gap impossible.
+
+### The two-row gap: recover the actual local primitive and clock pencils
+
+For the remaining two-row gap use the two genuine
+sixth columns in either orientation
+\[
+ U=(Au,(C-xI)u),\qquad W=(Nw,(yI-C)w).
+\]
+This choice of sign in the opposite second column
+is only for convenience. Their scalar models are
+\[
+ f=(JG,(X-x)G)^{\mathsf T},\qquad
+ g=(J^*H,(y-X)H)^{\mathsf T}.
+\]
+Both have zero reads at their respective middle zero
+and beyond it on the strict exterior side. Put
+\(I=\{r+1,r+2\}\), the two interior nonzero-diagonal
+rows, and use the actual interior clock and primitive
+blocks \(Z=C_{I,I}\), \(T=A_{I,I}\).
+Since all strict inputs of \(U\) through \(r\)
+are zero, the interior restriction of \(AU\) is exactly
+\(T U_I\). This gives three paid two-by-two
+scalar moment matrices:
+\[
+ \begin{aligned}
+ M_0&=\int_0^1 g f^{\mathsf T}
+             =W_I^{\mathsf T}B_I U_I,\\
+ M_C&=\int_0^1 Xg f^{\mathsf T}
+             =W_I^{\mathsf T}B_I Z U_I,\\
+ M_A&=\int_0^1 g(Jf)^{\mathsf T}
+             =W_I^{\mathsf T}B_I T U_I .
+ \end{aligned}
+\]
+The last matrix, like the clock matrix, uses total
+grade at most thirteen. Thus if \(M_0\) is
+invertible, the actual two interior read matrices
+are both invertible. In the basis supplied by
+\(U_I\), the **actual** local clock and primitive
+matrices are exactly
+\[
+ C_\#=M_0^{-1}M_C=U_I^{-1}ZU_I,
+ \qquad A_\#=M_0^{-1}M_A=U_I^{-1}TU_I .
+\]
+In particular the interior clocks are the two
+real eigenvalues of the first matrix, and the
+interior diagonals are the two nonzero real eigenvalues
+of the second, with their chronological labels
+recovered by simultaneous triangularity. A further
+necessary scalar condition is
+\[
+                 \det(C_\# A_\#-A_\# C_\#)=0,
+ \qquad \det A_\#\ne0 .
+\]
+Indeed in physical coordinates the clock matrix
+is diagonal and \(T\) is lower triangular. This
+condition can be tested directly from the three
+scalar moments, clearing only powers of
+\(\det M_0\). If the interior clocks are distinct,
+write their two spectral projectors as
+\(E_{z_1},E_{z_2}\).
+Chronological triangularity requires
+\(E_{z_1}A_\# E_{z_2}=0\) for the actual earlier/later
+ordering; both possible orders can be tested.
+If the clocks coincide, the stronger equality
+\(C_\#=z_1I\) is required.
+
+These are actual local-block identifications,
+not numerical fits or an attempt to conjugate
+the entire RK tableau. They apply without
+assuming a chain or parallel-path sparsity pattern.
+The singular \(M_0\) case must remain separate:
+the two clock/primitive images may be observable
+only on a smaller subspace, and invertibility
+of the interior primitive by itself does not
+justify division by the moment matrix.

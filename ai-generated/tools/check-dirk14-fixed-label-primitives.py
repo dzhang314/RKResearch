@@ -2141,6 +2141,18 @@ def check_distinct_middle_literal_endpoints():
           " survivors, all excluded by exact Jacobi-hull minors.")
 
 
+def distinct_middle_joint_moment_matrix(F):
+    """Six scalar pairings against H=(X-1) times a quartic."""
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    Js=lambda f:I(f)-primitive(sp.expand(f))
+    cols=[]
+    for j in range(5):
+        H=(X-1)*X**j;K=Js(H)
+        cols.append([I(F*v) for v in
+                     (H,X*H,K,X**2*H,X*K,Js(X*H))])
+    return sp.Matrix(cols).T
+
+
 def bihomogeneous_binary_rank(polys,vs,prime,lgrade,rgrade):
     """Rank of monomial multiples of equations in two binary pairs."""
     from flint import nmod_mat
@@ -2216,12 +2228,7 @@ def check_distinct_middle_single_literal_monomial():
     for m,(prime,yy) in zip(range(2,7),residues):
         F=X**m;G=sp.diff(F,X)
         # Exact rational kernel of the six forward scalar moments.
-        cols=[]
-        for j in range(5):
-            H=(X-1)*X**j;K=Js(H)
-            cols.append([I(F*v) for v in
-                         (H,X*H,K,X**2*H,X*K,Js(X*H))])
-        B=sp.Matrix(cols).T.nullspace()
+        B=distinct_middle_joint_moment_matrix(F).nullspace()
         assert len(B)==2
         H=sum((a*B[0][i]+b*B[1][i])*(X-1)*X**i for i in range(5))
         K=Js(H)
@@ -2476,12 +2483,7 @@ def check_distinct_middle_single_literal_long_models():
                    +u*(sp.Rational(1,N+1)-sp.Rational(1,i)))/(i-m))
         F=sum(c*X**i for i,c in coeff.items())
         sat=sp.Poly(coeff[N]*u*v*(v-1),u,v,domain=sp.QQ)
-        cols=[]
-        for j in range(5):
-            H=(X-1)*X**j
-            cols.append([I(F*f) for f in
-                         (H,X*H,Js(H),X**2*H,X*Js(H),Js(X*H))])
-        M=sp.Matrix(cols).T
+        M=distinct_middle_joint_moment_matrix(F)
         g=strip(M[:5,:].det(method="domain-ge"),sat)
         # Monic in u over QQ[v], so reduction gives a finite free algebra.
         assert sp.Poly(g.as_expr(),u).LC()==1
@@ -2661,10 +2663,7 @@ def check_distinct_middle_both_proper_primitive_rank():
                  sp.Poly(sy(E2).subs(a,val),L,domain=sp.QQ)).monic()
         assert g.as_expr()==L+1
         f=F.subs({b:BB,c:CC,d:DD},simultaneous=True).subs({a:val,L:-1})
-        M=sp.Matrix([[I(f*w) for w in ((X-1)*X**j,X*(X-1)*X**j,
-                      Js((X-1)*X**j),X**2*(X-1)*X**j,
-                      X*Js((X-1)*X**j),Js(X*(X-1)*X**j))]
-                     for j in range(5)]).T
+        M=distinct_middle_joint_moment_matrix(f)
         H=[sum(t[j]*(X-1)*X**j for j in range(5)) for t in M.nullspace()]
         assert H
         # A nonmonomial opposite primitive in the proper chart
@@ -2673,6 +2672,66 @@ def check_distinct_middle_both_proper_primitive_rank():
                 all(sp.diff(h,X).subs(X,1)==0 for h in H))
     print("Both-proper rank-deficient primitive pencil: five rational "
           "exceptional models, all excluded by six scalar moments.")
+
+
+def check_distinct_middle_both_proper_moment_rank():
+    """The six scalar moments have rank four in the remaining chart."""
+    from flint import fmpq,fmpq_mpoly_ctx
+    from itertools import permutations
+    z,a,b,c,d=sp.symbols("z a b c d")
+    F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    Q=fmpq_mpoly_ctx.get(("a","b","c","d"),"lex")
+    def fl(f):
+        p=sp.Poly(f,a,b,c,d,domain=sp.QQ)
+        return Q.from_dict({t:fmpq(int(q.p),int(q.q)) for t,q in p.terms()})
+    def sy(f):
+        return sum(sp.Rational(int(q.numerator),int(q.denominator))
+                   *a**t[0]*b**t[1]*c**t[2]*d**t[3]
+                   for t,q in f.to_dict().items())
+    M=[[fl(x) for x in row] for row in M.tolist()]
+    eq=[]
+    for i in combinations(range(6),4):
+        for j in combinations(range(5),4):
+            p=Q.constant(0)
+            for perm in permutations(j):
+                term=Q.constant(1)
+                for k,l in zip(i,perm):term*=M[k][l]
+                p+=(-1)**sum(perm[k]>perm[l] for k in range(4)
+                             for l in range(k+1,4))*term
+            if not p.is_zero():eq.append(sy(p/p.leading_coefficient()))
+    G=sp.groebner(eq+[1-z*d],z,a,b,c,d,domain=sp.QQ,order="grevlex")
+    assert G.is_zero_dimensional
+    L=G.fglm("lex")
+    assert len(L.polys)==5
+    q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+    assert q.degree()==10
+    roots=sp.roots(q.as_expr(),d)
+    assert roots=={sp.Rational(22):1,sp.Rational(33):2,
+                   sp.Rational(143,3):3,sp.Rational(1001,15):4}
+    expected={(-sp.Rational(32,3),36,-48,22),
+              (-12,45,-66,33),(-sp.Rational(40,3),55,-88,sp.Rational(143,3)),
+              (-sp.Rational(44,3),66,-sp.Rational(572,5),sp.Rational(1001,15))}
+    found=set()
+    for val in roots:
+        sol={}
+        for v,p in zip((z,a,b,c),L.exprs[:-1]):
+            assert p.free_symbols<={v,d}
+            assert sp.Poly(p,v).degree()==1 and sp.Poly(p,v).LC()==1
+            sol[v]=-p.subs({v:0,d:val})
+        found.add((sol[a],sol[b],sol[c],val))
+    assert found==expected
+    # These four normalized F are already excluded by the exact
+    # exceptional primitive-pencils check; verify the moment reason too.
+    for (aa,bb,cc,dd) in found:
+        H=[sum(t[j]*(X-1)*X**j for j in range(5))
+           for t in distinct_middle_joint_moment_matrix(
+                       F.subs({a:aa,b:bb,c:cc,d:dd})).nullspace()]
+        assert H
+        assert (all(sp.Poly(h,X).degree()<5 for h in H) or
+                all(sp.diff(h,X).subs(X,1)==0 for h in H))
+    print("Both-proper moment rank below four: four rational exceptional "
+          "models, all excluded by simple-root or degree requirement.")
 
 
 if __name__ == "__main__":
@@ -2709,6 +2768,7 @@ if __name__ == "__main__":
         check_distinct_middle_single_literal_long_models()
         check_distinct_middle_both_proper_monomial()
         check_distinct_middle_both_proper_primitive_rank()
+        check_distinct_middle_both_proper_moment_rank()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

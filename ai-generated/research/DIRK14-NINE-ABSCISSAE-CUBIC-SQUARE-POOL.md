@@ -7396,3 +7396,73 @@ computes the projection, exact resultant,
 five rational models, and moment kernels.
 This does not exclude the remaining regular
 proper nonmonomial chart.
+
+### The remaining regular chart is determined by four scalar coefficients
+
+The six joint moment equations also have
+exactly a one-dimensional kernel in the
+opposite coefficient space.
+Indeed, retain
+\(F=X^2+aX^3+bX^4+cX^5+dX^6\), \(d\ne0\).
+If the moment matrix has rank below four,
+all of its 4-by-4 minors vanish.
+Generate these minors, together with an
+inverse variable for \(d\), over the rationals.
+The exact zero-dimensional ideal has a
+triangular lexicographic basis: its final
+polynomial in \(d\), up to multiplication
+by a nonzero constant, is
+\[
+  (d-22)(d-33)^2(3d-143)^3(15d-1001)^4 .
+\]
+The other coefficient values at its four
+roots give exactly the last four of the
+five exceptional models in the preceding
+section. Their opposite moment kernels
+are again incompatible with the degree
+and simple-root requirements. This is
+checked in
+\texttt{check\_distinct\_middle\_both\_proper\_moment\_rank}.
+Thus the rank is four, since the actual
+nonzero opposite fifth guarantees a kernel.
+
+This gives a compact parametrization of
+all remaining necessary scalar data by
+\((a,b,c,d)\) alone, up to the already
+fixed normalizations. Over the reals
+or any ordered field, no pivot case
+split is needed for this parametrization.
+Write \(U=[T_S,T_P]\) for the now
+full-column-rank 3-by-2 matrix of the
+preceding section. Then
+\[
+             \begin{pmatrix}S\\P_0\end{pmatrix}
+             =-(U^\top U)^{-1}U^\top T_0 .
+\]
+Write \(M\) for the 6-by-5 moment matrix
+and \(\mathbf h\) for the coefficient vector
+of \(H/(X-1)\). Normalize its nonzero
+derivative at one to one, so
+\(\mathbf 1^\top\mathbf h=1\).
+Since \(\ker M\) is one-dimensional and
+does not lie in this normalization
+hyperplane's parallel subspace,
+\(M^\top M+\mathbf1\mathbf1^\top\)
+is invertible. Hence
+\[
+        \mathbf h=(M^\top M+\mathbf1\mathbf1^\top)^{-1}
+                   \mathbf1 .
+\]
+These equations are consequences of the
+actual linear systems and not sufficient
+conditions for the remaining chart. They
+do eliminate the scalar models and center
+parameters as independent unknowns.
+
+Only the scalar endpoint corrections and
+mixed-product coefficient, together with
+the hull and chronology constraints, need
+now be imposed on this four-coefficient
+regular parametrization. No assertion of
+nonexistence for that final regular system
+is yet made.

@@ -1,4 +1,4 @@
-"""Exact rational replay for two pure-forward repeated-origin inventories.
+"""Exact rational replay for three pure-forward repeated-origin inventories.
 
 Use PYTHONPATH to select an optional python-flint installation; the
 identities and resultants are all over QQ, not finite-field tests.
@@ -15,7 +15,7 @@ def integrate(poly):
                         for (i,), c in s.Poly(s.expand(poly), X).terms()))
 
 
-def check(F, divisor, extra_factor, left, right, v, w, nonzero, expected):
+def check(F, divisor, extra_factor, left, right, v, w, nonzero, expected, expected_gcd=1):
     G = s.diff(F, X)
     quotient, remainder = s.div(G, divisor, X)
     assert remainder == 0
@@ -39,8 +39,8 @@ def check(F, divisor, extra_factor, left, right, v, w, nonzero, expected):
     resultants = [s.resultant(strip(M[list(I), :].det(method="domain-ge")),
                               primitive, w) for I in rows]
     assert [s.degree(R, v) for R in resultants] == [expected] * 2
-    assert s.gcd(*resultants) == 1
-    print(f"QQ resultant degrees {expected}, {expected}; gcd 1")
+    assert s.expand(s.gcd(*resultants) - expected_gcd) == 0
+    print(f"QQ resultant degrees {expected}, {expected}; gcd {expected_gcd}")
 
 
 # Both literal abscissae are complete left labels.
@@ -49,3 +49,12 @@ check(X**2 * (X-1)**2 * (X-x) * (X-b), X*(X-1), X-x,
 # The repeated middle zero has abscissa one.
 check(X**2 * (X-a)**2 * (X-1) * (X-b), X, 1,
       a, 1, a, b, a*(a-1)*(b-1)*D.subs(X, a), 36)
+
+# One is a strict-prefix split label, so F'(1)=0. The
+# leading coefficient of F is scaled by den to avoid division.
+den = 2*a*x - 3*a - 4*x + 5
+num = 3*a*x - 4*a - 5*x + 6
+check(X**2 * (X-a)**2 * (X-x) * (den*X-num), X*(X-1), X-x,
+      a, x, x, a,
+      a*(a-1)*x*(x-1)*(x-a)*D.subs(X,a)*D.subs(X,x)*den*(x*den-num),
+      180, (x-1)**8)

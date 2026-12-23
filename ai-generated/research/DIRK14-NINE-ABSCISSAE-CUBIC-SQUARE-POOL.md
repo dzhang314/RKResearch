@@ -11893,9 +11893,10 @@ force
 This one condition remains valid for arbitrary
 positions of all the other clock labels.
 
-Two inventories are excluded exactly already:
+Three inventories are excluded exactly:
 * \(a=1\), i.e. both literal labels are complete left;
-* \(x=1\), i.e. the repeated middle clock is one.
+* \(x=1\), i.e. the repeated middle clock is one;
+* one is a split label in the strict prefix.
 
 In the first inventory the four distinct nonendpoint
 roots of
@@ -11905,7 +11906,18 @@ roots of
 belong to the degree-seven proper Jacobi clock hull.
 In the second inventory the four distinct proper roots
 of \(Q=F'/X\) belong to the same hull.
-In both cases the hull must be \(Q\) times a cubic.
+In the third inventory \(a,x\ne1\) and \(F'(1)=0\).
+Since
+\[
+ (2ax-3a-4x+5)b=3ax-4a-5x+6,
+\]
+the coefficient on the left is nonzero: the difference
+of the two affine expressions is \(-(a-1)(x-1)\).
+Thus we may substitute this ratio for \(b\) or multiply
+\(F\) by its nonzero denominator. The same quartic
+\(Q=(X-x)F'/[X(X-1)]\) then has four distinct proper
+clock roots as in the first inventory.
+In all three cases the hull must be \(Q\) times a cubic.
 Since it is orthogonal to every degree-at-most-four
 polynomial under the weight \(X(1-X)\), the five-by-four
 matrix with entries
@@ -11918,16 +11930,21 @@ ordinary scalar moments and the proper clock hull.
 
 Take the minors on rows \((0,1,2,3)\) and
 \((0,1,2,4)\) and their resultants with the displayed
-primitive condition, eliminating \(b\).
+primitive condition, eliminating \(b\) in the first
+two inventories and \(a\) in the third.
 After stripping only factors known nonzero from
 distinctness, \(F'(x)\ne0\), and nonvanishing of
 \(D_6\) at actual clocks, the two rational
 resultants have degrees \(32,32\) in \(x\) in the
 first inventory and \(36,36\) in \(a\) in the second.
-Each pair has constant gcd one. This is an exact
-characteristic-zero contradiction in each inventory.
+Both pairs have constant gcd one. For the third
+inventory both resultants eliminate \(a\), have
+degree 180 in \(x\), and gcd \((x-1)^8\), which
+cannot vanish since \(x\ne1\) in this inventory.
+These are exact characteristic-zero contradictions.
 The shared replay is
 `ai-generated/tools/check-dirk14-pure-forward-complete-origin.py`.
 These are scoped exclusions only; the complete-origin
-inventory with the label one elsewhere, and split
-origin, are not excluded by them.
+inventory with the label one on the strict right
+(including the last middle clock), and split origin,
+are not excluded by them.

@@ -11305,6 +11305,144 @@ it records the nonempty overlap of \(u\) and \(Nw\)
 at the repeated label. The two square corrections
 remain separate.
 
+#### A common quadratic-algebra formulation of this repeat
+
+For \(q\ne0\), the complete/split factor allocation
+can be expressed in the quadratic polynomial algebra
+\[
+ \mathcal B=\mathbb R[X,d]/(d^2-\Sigma d+\Pi).
+\]
+Conjugation replaces \(d\) by \(\Sigma-d\);
+the norm of \(g+d p_0\) is
+\(g^2+\Sigma gp_0+\Pi p_0^2\). These operations
+are valid in this algebra even when its quadratic
+splits; they require no division by a cubic read.
+
+Set \(v=g+d p_0\), \(w_0=h+d q_0\).
+Every split label is a zero of the actual product
+of the fifths, so its two reduced coefficients
+are divisible by \(P_S\). Thus
+\[
+             vw_0=P_S(\omega+\lambda d),
+             \qquad \deg\omega\le3 .
+\]
+Each split label is also a root of each norm:
+one factor vanishes on the corresponding active
+cube. The last clock's other copy belongs to the
+left or right, respectively, giving the additional
+factors \(D_L,D_R\) of the two norms.
+The degree counts, using \(r-\ell=\deg D_L\), give
+\[
+ \operatorname{Nm}(v)=P_SD_L U,\qquad
+ \operatorname{Nm}(w_0)=P_SD_R V,
+ \qquad \deg U\le3,\quad \deg V\le2 .
+\]
+Taking norms of the product and cancelling the monic
+\(P_S^2\) gives the common low-degree identity
+\[
+             (X-y)UV=\omega^2+\lambda\Sigma\omega
+                              +\lambda^2\Pi.
+\]
+This packages all complete/split inventories
+in a cubic, a quadratic, and a cubic, rather than
+separate degree-ten product coefficients.
+
+There is a useful converse reconstruction identity
+without choosing any individual cubic values.
+Multiplying \(vw_0=P_S(\omega+\lambda d)\) by
+the conjugates and comparing the coefficients of
+\(d\) gives
+\[
+ \lambda g=\omega p_0+D_LUq_0,\qquad
+ \lambda h=\omega q_0+D_RVp_0.
+\]
+This requires only polynomial cancellation of
+\(P_S\), not inversion of a norm at a clock.
+Consequently the split hull also satisfies
+\[
+ \lambda^2P_S=
+ D_LUq_0^2+D_RVp_0^2+(2\omega+\lambda\Sigma)p_0q_0 .
+\]
+Once the low-degree norm quotients and the two
+cubic coefficients are specified, no independent
+scalar fifth coefficients or split hull remain.
+The scalar primitive equations, actual chronology,
+and common Jacobi clock hull are still separate
+conditions; the algebraic identities alone are
+not sufficient for tableau existence.
+
+The actual reduced first primitives are particularly
+simple in this notation:
+\[
+ \begin{aligned}
+ R+dS&=-c(X-x)P_LD_L\overline{w_0},\\
+ K+dT&=P_RD_R\left[
+       \frac{\mu D_L}{\lambda}w_0+
+       \frac{\nu}{c\lambda}\overline v\right].
+ \end{aligned}
+\]
+These are the earlier actual reconstruction,
+not a formal replacement for the primitive operator.
+
+The actual product \(u\odot Nw\) is supported only
+on the two physical copies of \(x\), and its weighted
+sum is zero because \(Au\) vanishes through the end
+of \(w\). Since the first cubic pool is zero and the
+sum of the pair weights is nonzero, the reduced
+constant coefficient \(GK-\Pi pT\) vanishes at \(x\).
+Substitution of the norm formulas gives
+\[
+                   \mu\omega(x)+(\nu/c)U(x)=0;
+\]
+indeed that reduced coefficient is
+\(P_LP_RP_S(X-y)[\mu\omega/\lambda+
+\nu U/(c\lambda)]\).
+The actual two forward fifth reads at \(x\) are
+both nonzero: the first is its pivot read and
+the second is \(-a_{mr}u_r/a_m\), from the nonzero
+strict tap and middle diagonal. Thus \(U(x)\ne0\)
+by its norm formula. Since \(\nu c\ne0\), both
+\(\mu\) and \(\omega(x)\) must be nonzero, and
+\(\mu/\nu\) is determined rather than an extra
+independent coefficient. This excludes zero mixed
+first-primitive coefficient throughout this orientation.
+
+The two middle clocks can likewise be recovered
+without the sixth contacts. The exact scalar moments
+\(m_j=\int_0^1 X^jGH\), \(0\le j\le3\), are
+supported on just \(x,y\). The pool at \(x\) is
+nonzero by \(\omega(x)\ne0\). At \(y\) only the
+middle pivot can contribute: if its product were
+zero, both active products at this clock would
+vanish, contradicting \(E(y)=\lambda M(y)\ne0\).
+Thus both coefficients of this two-clock moment
+sequence are nonzero. Put \(\delta=m_0m_2-m_1^2\).
+Then \(\delta\ne0\) and
+\[
+ x+y=\frac{m_0m_3-m_1m_2}{\delta},\qquad
+ xy=\frac{m_1m_3-m_2^2}{\delta}.
+\]
+These are two actual support pools and the ordinary
+paid moments, not a freely fitted two-node quadrature.
+The roots may be assigned to either chronological
+endpoint until further conditions distinguish them.
+
+Finally, split endpoint labels restrict the norm
+quotients themselves. If zero is split, the left
+zero read and \(G(0)=0\) imply \(g(0)=p_0(0)=0\).
+The forward norm has a double zero there, so
+\(X\mid U\). Reflection gives \((X-1)\mid V\)
+if one is split. In particular the respective
+endpoint cannot be split if its cubic coefficient
+\(p_0\) or \(q_0\) is a nonzero constant. No split
+label can be a common zero of both \(p_0,q_0\):
+both scalar factors would vanish there as well,
+contradicting the simple zero of the linear
+coefficient \(\lambda P_S\). These statements
+include the pure-forward case, with the zero
+coefficient treated separately from a nonzero
+constant.
+
 The pure-opposite case \(q=0\) also has a fixed
 inventory. The two product identities give
 \(S=0\), hence \(\Delta=-pR\ne0\) and \(p\ne0\).
@@ -11838,27 +11976,12 @@ the unique inventory
 The other copy of \(y\) is on the right. In particular
 the label zero belongs to \(P_LP_S\) by anchoring.
 
-There is also a useful primitive read at the repeated
-clock. In physical coordinates let the middle diagonal
-be \(a_m\ne0\) and the taps from the first pivot to
-the intervening row and from there to the last pivot
-be \(v,h\). Both strict taps are nonzero. Since
-\(u_r=u_m=G(x)\ne0\), the vanishing of \(Au\)
-through the last pivot forces \(v=-a_m\) and
-\(A_{s,r}=-h\).
-The weighted opposite first primitive restricted to
-the two copies of \(x\) consequently has opposite
-entries; neither is zero because the reflected
-middle transport gives a nonzero read proportional
-to \((y-x)h w_s\).
-Both copies are the entire nonliteral pool at \(x\).
-Their weighted scalar mean is zero, so the reduced
-opposite primitive constant coefficient satisfies
-\(K(x)=0\) (the sum of the pair weights is nonzero).
-Its cubic coefficient must be nonzero there;
-in the primitive reconstruction this also forces
-\(\mu\ne0\). This uses the actual repeated-stage
-block, not a condition on unrelated clock values.
+The common quadratic-algebra argument above gives
+\(\mu\ne0\) directly. Since \(p=0\), its zero
+constant coefficient at the repeated label is just
+\(G(x)K(x)=0\); as \(G(x)\ne0\), this gives
+\(K(x)=0\). No separate local calculation for pure
+fifths is needed.
 
 #### A complete origin gives a factored primitive
 
@@ -11893,77 +12016,61 @@ force
 This one condition remains valid for arbitrary
 positions of all the other clock labels.
 
-Three inventories are excluded exactly:
-* \(a=1\), i.e. both literal labels are complete left;
-* \(x=1\), i.e. the repeated middle clock is one;
-* one is a split label in the strict prefix.
-
-In the first inventory the four distinct nonendpoint
-roots of
+If \(a=1\), both literal labels are complete left.
+The four distinct proper roots of
 \[
  Q=(X-x)F'/[X(X-1)]
 \]
 belong to the degree-seven proper Jacobi clock hull.
-In the second inventory the four distinct proper roots
-of \(Q=F'/X\) belong to the same hull.
-In the third inventory \(a,x\ne1\) and \(F'(1)=0\).
-Since
-\[
- (2ax-3a-4x+5)b=3ax-4a-5x+6,
-\]
-the coefficient on the left is nonzero: the difference
-of the two affine expressions is \(-(a-1)(x-1)\).
-Thus we may substitute this ratio for \(b\) or multiply
-\(F\) by its nonzero denominator. The same quartic
-\(Q=(X-x)F'/[X(X-1)]\) then has four distinct proper
-clock roots as in the first inventory.
-In all three cases the hull must be \(Q\) times a cubic.
-Since it is orthogonal to every degree-at-most-four
+It must therefore be \(Q\) times a cubic. Since
+the hull is orthogonal to every degree-at-most-four
 polynomial under the weight \(X(1-X)\), the five-by-four
-matrix with entries
+matrix
 \[
-        M_{ij}=\int_0^1 X^{i+j+1}(1-X)Q(X)\,dX,
-        \qquad 0\le i\le4,\quad 0\le j\le3
+ M_{ij}=\int_0^1 X^{i+j+1}(1-X)Q(X)\,dX,
+ \quad 0\le i\le4,\quad 0\le j\le3
 \]
-must have rank less than four. This uses only exact
-ordinary scalar moments and the proper clock hull.
-
-Take the minors on rows \((0,1,2,3)\) and
-\((0,1,2,4)\) and their resultants with the displayed
-primitive condition, eliminating \(b\) in the first
-two inventories and \(a\) in the third.
-After stripping only factors known nonzero from
-distinctness, \(F'(x)\ne0\), and nonvanishing of
-\(D_6\) at actual clocks, the two rational
-resultants have degrees \(32,32\) in \(x\) in the
-first inventory and \(36,36\) in \(a\) in the second.
-Both pairs have constant gcd one. For the third
-inventory both resultants eliminate \(a\), have
-degree 180 in \(x\), and gcd \((x-1)^8\), which
-cannot vanish since \(x\ne1\) in this inventory.
-These are exact characteristic-zero contradictions.
+has rank less than four. Take its minors on rows
+\((0,1,2,3)\) and \((0,1,2,4)\) and their resultants
+with the displayed primitive condition, eliminating
+\(b\). After removing only known nonzero factors,
+the two rational resultants have degrees 32,32 in
+\(x\) and gcd one. This excludes \(a=1\) exactly.
 The shared replay is
 `ai-generated/tools/check-dirk14-pure-forward-complete-origin.py`.
-These are scoped exclusions only; the complete-origin
-inventory with the label one on the strict right
-(including the last middle clock), and split origin,
-are not excluded by them.
+
+The terminal split is impossible for either origin
+placement, directly from the anchor: the opposite
+coefficient \(q=q_0P_R\), \(q_0\ne0\) constant, cannot
+vanish at a split label one, whereas \(H(1)=0\)
+and the actual right zero read require it to vanish
+there. The earlier exact certificates for the
+complete-origin terminal split and repeated terminal
+(\(x=1\), excluded structurally below) are still
+available in the same checker and in historical
+revision `bdda236`. They are no longer needed
+for the logical argument.
 
 #### A terminal label on the right: pure primitive and three-clock reconstruction
 
 Stay in the pure-forward inventory.
-If the last middle clock is \(y=1\), the actual
-opposite first primitive is zero at both copies of
-one, forcing its square correction to vanish.
+If either middle clock equals one, its zero reduced
+constant coefficient \(K(1)=0\) forces the opposite
+square correction to vanish. For \(y=1\) this zero
+is from both actual opposite primitive reads; for
+\(x=1\) it is the repeated-pool identity just proved.
 Thus \(K=J^*H\). At the two complete right clocks
 both \(H\) and \(K\) vanish, so \(K\) has double
 roots at both. Anchoring at one and \(H(1)=0\)
-give another double root at one. The repeated
-clock calculation above gives \(K(x)=0\), a
-seventh root counting multiplicity. This contradicts
+give another double root at one. The other middle
+clock is also a root of \(K\), a seventh root
+counting multiplicity. This contradicts
 \(\deg K\le6\) and its nonzero actual read.
-Hence \(y=1\) is excluded without elimination,
-regardless of whether zero is complete left or split.
+Hence \(x=1\) and \(y=1\) are both excluded without
+elimination, regardless of whether zero is complete
+left or split. This subsumes the earlier rational
+resultant for complete origin and \(x=1\); its
+exact replay is preserved.
 
 The only remaining complete-origin terminal placement
 has one as a complete right clock. Write

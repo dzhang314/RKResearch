@@ -305,3 +305,172 @@ sharp certificates, this leaves just three named combinations
 with the repeated-clock realizability gap not separately
 tightened here. No new production ARKODE executions are
 claimed.
+
+## Repeated clocks: a separation criterion and complete enclosure of this sample
+
+The restriction to distinct clocks can be removed in many
+cases, including all repeated clocks in the 17 named
+tableaux above. The distinction is between a common time
+and a common **stage state**. Two stages at the same time
+can have different exact stage states, allowing different
+local dissipative behavior even for one smooth vector field.
+
+Here is a sufficient, directly computable condition. Let
+\(P\) be the clock-incidence matrix: its \(i\)-th row
+indicates the distinct abscissa of stage \(i\).
+If the rows of
+\[
+                  B\coloneqq(I+A)^{-1}AP
+\]
+are unequal for every pair of stages with the same
+abscissa, then the semidefinite characterization (4) is
+exact over smooth dissipative ODEs, with the same dimension
+bound. It also holds when there are no repeated clocks
+(the condition is then empty). An initial explicit stage
+is included in this separation check but carries no
+stage-solve residual. The matrix inverse exists because
+the implicit diagonals are positive.
+
+To prove the criterion, take any feasible Gram
+factorization in dimension \(r\) and first shrink the
+stage contractions as in the proof of (4). The resulting
+stage errors \(\mathbf e_i\) and true slope differences
+\(\boldsymbol\delta_i\) now satisfy
+\[
+ \langle\mathbf e_i,\boldsymbol\delta_i\rangle<0
+\]
+whenever the two vectors are not both zero. Indeed
+the inner product is a positive multiple of
+\(\|\mathbf u_i\|^2-\|\mathbf v_i\|^2\).
+We take step size one in the construction; for a
+different size rescale the right-hand side.
+
+Choose a vector \(\mathbf a\) of forcing values at the
+distinct clocks so that the scalar vector
+\(\mathbf z=B\mathbf a\) separates all stages sharing a
+clock. Such a choice exists because the excluded
+\(\mathbf a\)'s lie in finitely many proper hyperplanes.
+Define \(\mathbf k=P\mathbf a-\mathbf z\); then
+\(\mathbf z=A\mathbf k\), and
+\(k_i-k_j=-(z_i-z_j)\) at equal clocks.
+Choose any unit vector \(\mathbf w\) in the existing
+\(r\)-dimensional space. For a large positive scale \(M\),
+prescribe exact stage states and exact slopes
+\[
+ \mathbf Y_i=M z_i\mathbf w,\qquad
+ \mathbf f_i=M k_i\mathbf w.
+\]
+They satisfy the RK stage relations from zero starting
+data. At each implicit stage also prescribe the
+perturbed pair
+\[
+ (\widehat{\mathbf Y}_i,\widehat{\mathbf f}_i)
+   =(\mathbf Y_i+\mathbf e_i,
+     \mathbf f_i+\boldsymbol\delta_i).
+\]
+The within-stage differences retain their strict
+dissipation inequality (duplicate identical pairs are
+removed). For any cross-stage pair at the same time,
+the leading term of the dissipativity inner product is
+\[
+                     -M^2(z_i-z_j)^2.
+\]
+All remaining terms have degree at most one in \(M\).
+Since there are finitely many pairs, taking \(M\)
+large makes every such inequality strict. No additional
+spatial dimension is needed: the baseline lies along
+the arbitrary existing vector \(\mathbf w\).
+
+It remains to interpolate these finite values while
+preserving dissipativity and smoothness. At a fixed clock,
+write the prescribed state and slope pairs as
+\((\mathbf y_j,\mathbf f_j)\), and use the transformed
+data
+\[
+ \mathbf x_j=\mathbf y_j-\mathbf f_j,\qquad
+ \mathbf t_j=\mathbf y_j+\mathbf f_j.
+\]
+Strict pairwise dissipation says exactly that
+\(\|\mathbf t_j-\mathbf t_k\|<
+\|\mathbf x_j-\mathbf x_k\|\) for distinct points.
+Thus the finite map from the \(\mathbf x_j\)'s to the
+\(\mathbf t_j\)'s is Lipschitz with constant \(q<1\).
+By the Euclidean Kirszbraun extension theorem it extends
+to a global \(q\)-Lipschitz map. A smooth strict contraction
+\(T\) with the **same prescribed values** can be obtained
+as follows. Convolve the extension with a smooth compactly
+supported approximate identity; this preserves the
+Lipschitz constant and makes the errors at the finitely
+many input points arbitrarily small. Add smooth bump
+corrections supported in disjoint balls about those
+points to restore the exact values. The Lipschitz
+constant of the sum of corrections tends to zero with
+the errors, so the corrected map still has constant
+less than one.
+
+The map \(\mathbf x\mapsto(\mathbf x+T(\mathbf x))/2\)
+is a global smooth diffeomorphism, by the contraction
+mapping theorem and the inverse function theorem.
+Define the slope at its image by
+\[
+ f\bigl((\mathbf x+T(\mathbf x))/2\bigr)
+             =(T(\mathbf x)-\mathbf x)/2.
+\]
+This is smooth and dissipative: for two input points,
+four times the dissipation inner product is
+\(\|T(\mathbf x)-T(\mathbf x')\|^2
+-\|\mathbf x-\mathbf x'\|^2\le0\).
+The construction interpolates every prescribed
+state/slope pair exactly. For a clock with a single pair
+the same argument uses a constant extension. Interpolate
+the resulting fields smoothly in time by nonnegative
+weights summing to one, as before.
+
+The resulting smooth field has precisely the stipulated
+exact RK stages (uniqueness of each implicit stage
+follows from dissipativity and the positive diagonal).
+The perturbed stages satisfy the physical residual
+relations and the desired output convention by their
+construction. Letting the earlier contraction shrinkage
+tend to zero now proves equality with (4). The proof also
+realizes scalar endpoint suprema even when the signs
+at repeated clocks differ, using scalar nonlinear
+rather than scalar time-dependent linear examples.
+No assertion is made for coincident rows of \(B\)
+without a different construction.
+
+### Exact check on the three repeated-clock tableaux
+
+The supplement `verify_repeated.py` verifies the row
+separation criterion over the rationals for Kvaerno(4,2,3),
+Kvaerno(5,3,4), and Kvaerno(7,4,5). The prior universal
+PSD certificates then certify the three previously open
+scalar realizability cases without changing their upper
+bounds. The gains are
+
+| Method | RHS | Sharp scalar gain enclosure |
+|---|---|---|
+| Kvaerno(4,2,3) | reevaluated | [4.92207478, 4.92207479] |
+| Kvaerno(5,3,4) | reevaluated | [3.13679099, 3.13679100] |
+| Kvaerno(5,3,4) | deduced | [3.05141505, 3.05141506] |
+
+The previously separated Kvaerno(7,4,5) deduced gap
+now has interval **[3.12094165, 3.12094166]**, using
+independent phases at the two repeated stages and the
+nonlinear realization theorem. Its scalar supremum
+is unchanged at approximately 3.11136155.
+
+Thus all 34 named method/convention combinations in
+this rational-source sample now have certified gain
+enclosures of width \(10^{-8}\): 27 with sharp scalar
+endpoint certificates and seven with strictly greater
+vector gain. The proof of the latter gap is still exact;
+no claim that the two-dimensional witnesses attain
+the exact optimum is needed. The prior repeated-clock
+linear constraints and results remain relevant for
+the narrower time-dependent linear class.
+
+```sh
+python verify_repeated.py /tmp/arkode_butcher_dirk.def
+```
+The exact output is in `repeated_intervals.jsonl`.

@@ -1,0 +1,6 @@
+{"name": "KVAERNO_4_2_3", "mode": "reevaluated", "sharp_scalar_gain": ["4.92207478", "4.92207479"], "endpoint": [-1, -1, 1], "separated_pairs": [[3, 4]]}
+{"name": "KVAERNO_4_2_3", "mode": "deduced", "sharp_scalar_gain": ["4.55261562", "4.55261563"], "endpoint": [1, 1, 1], "separated_pairs": [[3, 4]]}
+{"name": "KVAERNO_5_3_4", "mode": "reevaluated", "sharp_scalar_gain": ["3.13679099", "3.13679100"], "endpoint": [-1, -1, -1, 1], "separated_pairs": [[4, 5]]}
+{"name": "KVAERNO_5_3_4", "mode": "deduced", "sharp_scalar_gain": ["3.05141505", "3.05141506"], "endpoint": [1, 1, -1, 1], "separated_pairs": [[4, 5]]}
+{"name": "KVAERNO_7_4_5", "mode": "reevaluated", "sharp_scalar_gain": ["4.06497284", "4.06497285"], "endpoint": [-1, 1, -1, -1, 1, 1], "separated_pairs": [[6, 7]]}
+{"name": "KVAERNO_7_4_5", "mode": "deduced", "gain": ["3.12094165", "3.12094166"], "scalar_upper": "3.11136155", "phase_witness": ["0", "-85/202", "1133/272", "2371/900", "-55/987", "0"], "separated_pairs": [[6, 7]]}

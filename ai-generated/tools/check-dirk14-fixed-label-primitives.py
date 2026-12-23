@@ -3265,7 +3265,7 @@ def check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=False)
           "four low-degree rational opposite models and degree-10/30 hull exclusions.")
     return {f.degree():f.monic() for f,_ in factors if f.degree()>1}
 
-def single_zero_right_norm_data():
+def proper_curve_norm_data(derivative=False):
     """Exact finite-algebra norm of a necessary both-right partner equation.
 
     Work over QQ(d), with a fixed free moment algebra of dimension 12.
@@ -3275,7 +3275,8 @@ def single_zero_right_norm_data():
     import os,shutil,subprocess,tempfile
     from flint import fmpq,fmpq_mpoly_ctx,fmpz_poly
     a,b,d=sp.symbols("a b d")
-    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    F=X**2+a*X**3+b*X**4+((-1-a-b-d) if not derivative
+                                  else -(2+3*a+4*b+6*d)/5)*X**5+d*X**6
     M=distinct_middle_joint_moment_matrix(F)
     A=proper_primitive_pencil(F);B=A[[0,1,5],[2,3,4]]
     T=(A[[2,3,4],[0,1,5]]-A[[2,3,4],[2,3,4]]*B.inv()*A[[0,1,5],[0,1,5]]
@@ -3292,32 +3293,61 @@ def single_zero_right_norm_data():
     assert common%fl(d)==0
     delta,sn,pn=delta/common,sn/common,pn/common
     D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
-    def rem(P):
-        # Homogeneous remainders modulo X^2-(sn/delta)X+pn/delta.
-        # Only powers of the already nonzero delta and rational
-        # constants are introduced.
+    def coeffs(P):
+        # Clear only rational denominators, preserving the scalar roots.
         f=sp.Poly(P,X,a,b,d,domain=sp.QQ).clear_denoms()[1].as_expr()
         coeff=sp.Poly(f,X)
+        return [fl(coeff.nth(i)) for i in reversed(range(coeff.degree()+1))]
+    def rem(cs):
+        # Homogeneous remainders modulo X^2-(sn/delta)X+pn/delta.
         A=Q.constant(0);B=Q.constant(0);Z=Q.constant(1)
-        for i in reversed(range(coeff.degree()+1)):
-            A,B=fl(coeff.nth(i))*Z-pn*B,delta*A+sn*B
+        for c in cs:
+            A,B=c*Z-pn*B,delta*A+sn*B
             Z*=delta
         return A,B
-    D0,D1=rem(D6)
     C=M[:4,:]
     cofs=[(-1)**i*C[:,[j for j in range(5) if j!=i]].det(method="domain-ge")
           for i in range(5)]
     H=(X-1)*sum(q*X**i for i,q in enumerate(cofs))
     K=primitive(H).subs(X,1)-primitive(H)
-    A0,A1=rem(K)
-    E=A0*D1-A1*D0
-    # The first center and moment pivots are already known nonzero.
-    while True:
-        g=E.gcd(delta)
-        if g.is_constant():break
-        E=E/g
-    E=E/E.leading_coefficient()
-    assert E.total_degree()==29
+    recipes={}
+    jobs=[]
+    if derivative:
+        # Evaluate factored remainders inside the moment algebra.
+        # This is much cheaper than reducing a fully expanded product.
+        prelude=(f"poly de=reduce({delta},G);poly sn=reduce({sn},G);"
+                 f"poly pn=reduce({pn},G);poly Z,A,B,U,V,R0,R1,T0,T1;\n")
+        def reduce_rem(name,cs):
+            lines=["Z=1;A=0;B=0;"]
+            for c in cs:
+                lines.append(f"U=reduce(({c})*Z-pn*B,G);"
+                             "V=reduce(de*A+sn*B,G);A=U;B=V;Z=reduce(Z*de,G);")
+            lines.append(f"{name}0=A;{name}1=B;")
+            return "\n".join(lines)+"\n"
+        for corr in (0,1):
+            R=F-(F.subs(X,1)*D6/D6.subs(X,1) if corr else 0)
+            T=K-(K.subs(X,0)*D6/D6.subs(X,0) if corr else 0)
+            rc=coeffs(sp.cancel(R/(X-1 if corr else X**2)))
+            tc=coeffs(sp.cancel(T/(X if corr else (X-1)**2)))
+            recipes[corr]=(delta,sn,pn,rc,tc)
+            jobs.append((str(corr)+"0",prelude+reduce_rem("R",rc)+reduce_rem("T",tc),
+                         "de*reduce(R0*T0,G)-pn*reduce(R1*T1,G)"))
+            prelude=""
+            jobs.append((str(corr)+"1","",
+                         "de*reduce(R0*T1+R1*T0,G)+sn*reduce(R1*T1,G)"))
+    else:
+        D0,D1=rem(coeffs(D6))
+        A0,A1=rem(coeffs(K))
+        E=A0*D1-A1*D0
+        # The first center and moment pivots are already known nonzero.
+        while True:
+            g=E.gcd(delta)
+            if g.is_constant():break
+            E=E/g
+        E=E/E.leading_coefficient()
+        assert E.total_degree()==29
+        recipes[0]=E
+        jobs.append(("00","",str(E)))
     eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
     polynomials=[str(sp.Poly(q,a,b,d,domain=sp.QQ).clear_denoms()[1]
                      .as_expr()).replace("**","^") for q in eq]
@@ -3332,8 +3362,8 @@ def single_zero_right_norm_data():
     script=("ring rr=(0,d),(a,b),dp;\noption(redSB);\n"
             "ideal I="+",".join(polynomials)+";\n"
             'ideal G=std(I);\nshort=0;\nprint("DIM:"+string(vdim(G)));\n'
-            'matrix C=lift(I,G);matrix B[1][size(I)]=I;'
-            'matrix GG[1][size(G)]=G;matrix EE=B*C-GG;\n'
+            'matrix C=lift(I,G);matrix MB[1][size(I)]=I;'
+            'matrix GG[1][size(G)]=G;matrix EE=MB*C-GG;\n'
             'int i,j;int ok=1;poly f;number c;\n'
             'for(j=1;j<=size(G);j++){if(EE[1,j]!=0){ok=0;};};\n'
             'print("DP_LIFT:"+string(ok));\n'
@@ -3346,12 +3376,15 @@ def single_zero_right_norm_data():
             'f=f-lead(f);};};\n'
             'ideal K=kbase(G);int hasone=0;for(i=1;i<=size(K);i++){'
             'if(K[i]==1){hasone=1;};};print("ONE:"+string(hasone));\n'
-            'poly E=reduce('+str(E)+',G);\n'
-            'for(i=1;i<=size(K);i++){f=reduce(E*K[i],G);'
-            'for(j=1;j<=size(K);j++){c=0;poly F=f;while(F!=0){'
-            'if(leadmonom(F)==K[j]){c=leadcoef(F);break;};F=F-lead(F);};'
-            'kill F;print("ENTRY:"+string(j)+":"+string(i)+":"+'
-            'string(numerator(c))+":"+string(denominator(c)));};};\n'
+            'poly E;\n')
+    for key,setup,expression in jobs:
+        script+=setup+f"E=reduce({expression},G);\n"
+        script+=('for(i=1;i<=size(K);i++){f=reduce(E*K[i],G);'
+                 'for(j=1;j<=size(K);j++){c=0;poly F=f;while(F!=0){'
+                 'if(leadmonom(F)==K[j]){c=leadcoef(F);break;};F=F-lead(F);};'
+                 'kill F;print("ENTRY:'+key+':"+string(j)+":"+string(i)+":"+'
+                 'string(numerator(c))+":"+string(denominator(c)));};};\n')
+    script+=(
             'ring rl=(0,d),(a,b),lp;ideal L=fglm(rr,G);short=0;\n'
             'ideal II=fetch(rr,I);matrix C=lift(II,L);'
             'matrix B[1][size(II)]=II;matrix LL[1][size(L)]=L;matrix EE=B*C-LL;\n'
@@ -3369,13 +3402,15 @@ def single_zero_right_norm_data():
         run=subprocess.run([singular,"-q",file.name],check=True,
                            capture_output=True,text=True)
     lines=run.stdout.splitlines()
-    assert "?" not in run.stdout
+    assert "?" not in run.stdout, "\n".join(l for l in lines if "?" in l)[:2000]
     assert all(t in lines for t in ("DIM:12","DP_LIFT:1","LEX_LIFT:1","ONE:1"))
     def zpoly(text):
         p=sp.Poly(sp.sympify(text.replace("^","**")),d,domain=sp.ZZ)
         return fmpz_poly([int(p.nth(i)) for i in range(p.degree()+1)])
-    quadratic=fl(2430*d**2-130977*d+847847)
-    cubic=fl(2430*d**3+2166021*d**2+17177160*d-716430715)
+    quadratic=fl(3672*d**2-371371*d+3006003 if derivative else
+                 2430*d**2-130977*d+847847)
+    cubic=fl(2916*d**3+3548259*d**2+49384335*d-1432861430 if derivative else
+             2430*d**3+2166021*d**2+17177160*d-716430715)
     guards=[zpoly(str(d)),zpoly(str(quadratic)),zpoly(str(cubic))]
     def supported(poly,allowed):
         assert not poly.is_zero()
@@ -3398,65 +3433,78 @@ def single_zero_right_norm_data():
     assert len(lex)==2 and lex[0].degree_list()[:2]==(0,12)
     assert lex[1].degree(a)==1
     assert sp.Poly(lex[1].as_expr(),a).LC().free_symbols<={d}
-    matrix=[[None]*12 for _ in range(12)]
+    matrices={key:[[None]*12 for _ in range(12)] for key,_,_ in jobs}
     for line in lines:
         if line.startswith("ENTRY:"):
-            _,i,j,n,q=line.split(":")
-            matrix[int(i)-1][int(j)-1]=(zpoly(n),zpoly(q))
-    assert all(e is not None for row in matrix for e in row)
-    integer=[]
-    for row in matrix:
-        den=fmpz_poly([1])
-        for n,q in row:
-            assert supported(q,guards)
-            den=den*q//den.gcd(q)
-        integer.append([n*(den//q) for n,q in row])
-        common=integer[-1][0]
-        for v in integer[-1][1:]:common=common.gcd(v)
-        assert common.degree()==0
-        integer[-1]=[v//common for v in integer[-1]]
-    # Fraction-free exact polynomial determinant.
-    previous=fmpz_poly([1]);sign=1
-    for k in range(11):
-        if not integer[k][k]:
-            i=next(i for i in range(k+1,12) if integer[i][k])
-            integer[k],integer[i]=integer[i],integer[k];sign=-sign
-        pivot=integer[k][k]
-        for i in range(k+1,12):
-            for j in range(k+1,12):
-                numerator=pivot*integer[i][j]-integer[i][k]*integer[k][j]
-                q,r=divmod(numerator,previous)
-                assert not r
-                integer[i][j]=q
-        for i in range(k+1,12):integer[i][k]=fmpz_poly()
-        previous=pivot
-    det=integer[-1][-1]*sign
-    assert det.degree()==678
-    factors=det.factor()[1]
-    assert sorted((p.degree(),e) for p,e in factors)==[
-        (1,299),(2,12),(10,1),(14,5),(30,1),(245,1)]
+            _,key,i,j,n,q=line.split(":")
+            matrices[key][int(i)-1][int(j)-1]=(zpoly(n),zpoly(q))
+
+    def determinant(matrix):
+        assert all(e is not None for row in matrix for e in row)
+        integer=[]
+        for row in matrix:
+            den=fmpz_poly([1])
+            for n,q in row:
+                assert supported(q,guards)
+                den=den*q//den.gcd(q)
+            integer.append([n*(den//q) for n,q in row])
+            common=integer[-1][0]
+            for v in integer[-1][1:]:common=common.gcd(v)
+            assert common.degree()==0
+            integer[-1]=[v//common for v in integer[-1]]
+        previous=fmpz_poly([1]);sign=1
+        for k in range(11):
+            if not integer[k][k]:
+                i=next(i for i in range(k+1,12) if integer[i][k])
+                integer[k],integer[i]=integer[i],integer[k];sign=-sign
+            pivot=integer[k][k]
+            for i in range(k+1,12):
+                for j in range(k+1,12):
+                    numerator=pivot*integer[i][j]-integer[i][k]*integer[k][j]
+                    q,r=divmod(numerator,previous)
+                    assert not r
+                    integer[i][j]=q
+            for i in range(k+1,12):integer[i][k]=fmpz_poly()
+            previous=pivot
+        return integer[-1][-1]*sign
+
     def sympoly(f):
         return sp.Poly.from_list(list(reversed(list(map(int,f)))),d,
                                  domain=sp.QQ).monic()
-    factors={f.degree():sympoly(f) for f,e in factors}
-    assert factors[1].as_expr()==d
-    assert factors[2]==sympoly(guards[1])
-    return factors,lex,E,guards
+    result={}
+    for corr in recipes:
+        det=determinant(matrices[str(corr)+"0"])
+        if derivative:
+            other=determinant(matrices[str(corr)+"1"])
+            assert (det.degree(),other.degree())==((1096,1118) if corr==0 else (1320,1320))
+            print(f"Derivative curve correction {corr}: norm degrees "
+                  f"{det.degree()}/{other.degree()}.",flush=True)
+            det=det.gcd(other)
+            expected=([(1,478),(2,12),(10,1),(14,9),(30,1),(45,2)] if corr==0
+                      else [(1,572),(2,12),(10,1),(14,11),(30,1),(45,2)])
+        else:
+            assert det.degree()==678
+            expected=[(1,299),(2,12),(10,1),(14,5),(30,1),(245,1)]
+        factors=det.factor()[1]
+        assert sorted((p.degree(),e) for p,e in factors)==expected
+        factors={f.degree():sympoly(f) for f,e in factors}
+        assert factors[1].as_expr()==d
+        assert factors[2]==sympoly(guards[1])
+        result[corr]=factors
+    return result,lex,recipes,guards
 
 def check_distinct_middle_both_proper_single_zero_both_right(
-        center_factors=None,moment_factors=None):
+        center_factors=None,moment_factors=None,derivative=False):
     """Exclude the last single-zero inventory by a verified curve norm."""
     from flint import nmod_poly
     a,b,d=sp.symbols("a b d")
     if center_factors is None:
-        center_factors=check_distinct_middle_both_proper_single_zero_pivot()
+        center_factors=check_distinct_middle_both_proper_single_zero_pivot(derivative=derivative)
     if moment_factors is None:
-        moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot()
-    factors,lex,E,guards=single_zero_right_norm_data()
-    assert factors[14]==center_factors[14]
-    assert factors[10]==moment_factors[10]
-    assert factors[30]==moment_factors[30]
-    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+        moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=derivative)
+    factor_sets,lex,recipes,guards=proper_curve_norm_data(derivative)
+    F=X**2+a*X**3+b*X**4+((-1-a-b-d) if not derivative
+                                  else -(2+3*a+4*b+6*d)/5)*X**5+d*X**6
     M=distinct_middle_joint_moment_matrix(F)
     eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
 
@@ -3465,11 +3513,22 @@ def check_distinct_middle_both_proper_single_zero_both_right(
         assert int(q.q)%prime
         return int(q.p)*pow(int(q.q),-1,prime)%prime
 
-    # The two nonliteral guard factors, which can obstruct
-    # the specialization of the moment-basis lifts and divisions,
-    # are treated separately without using the norm.
-    for guard,degree,prime,aa in ((guards[1],24,1013,999),
-                                   (guards[2],36,1019,227)):
+    def hull(aa,bb,dd,prime,corr=0):
+        cc=(-(2+3*aa+4*bb+6*dd)*pow(5,-1,prime) if derivative else
+            -1-aa-bb-dd)%prime
+        FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
+        if derivative:
+            R=FF-int(FF(1))*pow(int(D6(1)),-1,prime)*D6 if corr else FF
+            T=K-int(K(0))*pow(int(D6(0)),-1,prime)*D6 if corr else K
+            assert proper_scalar_hull_rank_mod([R*T,-D*GG*H],D5,D6,D,prime)==(5,5)
+        else:
+            assert proper_scalar_hull_rank_mod(
+                [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+
+    # Treat exceptional denominators separately, using the entire
+    # moment fiber, not just the particular branch of a failed pivot.
+    residues=((1021,671),(1009,663)) if derivative else ((1013,999),(1019,227))
+    for guard,degree,(prime,aa) in zip(guards[1:],(24,36),residues):
         guard=sp.Poly.from_list(list(reversed(list(map(int,guard)))),d,domain=sp.QQ)
         G=sp.groebner(eq+[guard.as_expr()],d,b,a,
                       domain=sp.QQ,order="grevlex")
@@ -3488,59 +3547,87 @@ def check_distinct_middle_both_proper_single_zero_both_right(
             assert p.free_symbols<={v,a}
             assert sp.Poly(p,v).degree()==1 and sp.Poly(p,v).LC()==1
             vals.append(ev(-p.subs(v,0)))
-        dd,bb=vals;cc=(-1-aa-bb-dd)%prime
-        FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
-        assert proper_scalar_hull_rank_mod(
-            [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
-        print(f"Single-zero both-right guard: degree {degree}, "
-              f"residue ({prime},{aa}), hull rank 15/15.")
+        dd,bb=vals
+        for corr in recipes:hull(aa,bb,dd,prime,corr)
+        print(f"Curve guard: degree {degree}, residue ({prime},{aa}), full hull rank.")
 
-    # After excluding the norm factors 10,14,30 (the fixed-pivot
-    # exceptions), d=0 and the two guard factors, only the irreducible
-    # degree-245 norm factor remains. Recover a,b at a good residue
-    # via the two lex relations whose exact lifts were verified.
-    q=factors[245]
-    assert q.is_irreducible
-    prime,dd=1019,874
-    def dp(p):
-        return nmod_poly([red(p.nth(i),prime) for i in range(p.degree()+1)],prime)
-    assert dp(q)(dd)==0
-    def spec(poly):
-        out={}
-        for (i,j,k),c in poly.terms():
-            out[i,j]=(out.get((i,j),0)+red(c,prime)*pow(dd,k,prime))%prime
-        return out
-    L1,L2=map(spec,lex)
-    def bpoly(terms):
-        return nmod_poly([terms.get((0,i),0)
-                          for i in range(max(i for _,i in terms)+1)],prime)
-    B=bpoly(L1);A0=bpoly(L2);A1=L2[1,0]
-    assert B.degree()==12 and A1
-    A=(-A0*pow(A1,-1,prime))%B
-    # In the actual degree-245 field, B can be made monic and the
-    # second relation eliminates a. The E multiplication map in
-    # that finite free algebra has a one-dimensional quotient
-    # at this residue. Any actual solution makes the quotient
-    # nonzero, so it is one-dimensional in the number field too.
-    Bb=nmod_poly([0,1],prime)
-    powsA=[nmod_poly([1],prime)];powsB=powsA.copy()
-    terms=E.to_dict()
-    for i in range(max(t[0] for t in terms)):powsA.append(powsA[-1]*A%B)
-    for i in range(max(t[1] for t in terms)):powsB.append(powsB[-1]*Bb%B)
-    R=nmod_poly([],prime)
-    for (i,j,k),c in terms.items():
-        R=(R+powsA[i]*powsB[j]*(red(sp.Rational(str(c)),prime)
-                               *pow(dd,k,prime)%prime))%B
-    g=B.gcd(R)
-    assert g.degree()==1
-    bb=-int(g[0])*pow(int(g[1]),-1,prime)%prime
-    aa=int(A(bb));cc=(-1-aa-bb-dd)%prime
-    FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
-    assert proper_scalar_hull_rank_mod(
-        [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
-    print("Both proper, single zero, both right: exact degree-678 "
-          "norm determinant; degree-245 factor, residue gcd degree one "
-          "and hull rank 15/15. Single-zero chart excluded.")
+    # A root of the projected pivot polynomial need not itself have
+    # a failed pivot. Resolve the whole specialized moment algebra at
+    # EACH norm factor. A residue with gcd degree one proves exact
+    # quotient dimension at most one; nonempty actual fibers therefore
+    # have dimension exactly one, and reduce to that unique residue.
+    candidates=({14:(1009,531),10:(1009,511),30:(1019,596),45:(1013,832)}
+                if derivative else
+                {14:(1009,709),10:(1009,923),30:(1013,732),245:(1019,874)})
+    for corr,factors in factor_sets.items():
+        assert factors[14]==center_factors[14]
+        assert factors[10]==moment_factors[10]
+        assert factors[30]==moment_factors[30]
+        for degree,(prime,dd) in candidates.items():
+            q=factors[degree]
+            assert q.is_irreducible
+            def dp(p):
+                return nmod_poly([red(p.nth(i),prime) for i in range(p.degree()+1)],prime)
+            assert dp(q)(dd)==0
+            def spec(poly):
+                out={}
+                for (i,j,k),c in poly.terms():
+                    out[i,j]=(out.get((i,j),0)+red(c,prime)*pow(dd,k,prime))%prime
+                return out
+            L1,L2=map(spec,lex)
+            def bpoly(terms):
+                return nmod_poly([terms.get((0,i),0)
+                                  for i in range(max(i for _,i in terms)+1)],prime)
+            B=bpoly(L1);A0=bpoly(L2);A1=L2[1,0]
+            assert B.degree()==12 and A1
+            A=(-A0*pow(A1,-1,prime))%B
+            Bb=nmod_poly([0,1],prime)
+            def evaluate(E):
+                powsA=[nmod_poly([1],prime)];powsB=powsA.copy()
+                terms=E.to_dict()
+                for i in range(max(t[0] for t in terms)):powsA.append(powsA[-1]*A%B)
+                for i in range(max(t[1] for t in terms)):powsB.append(powsB[-1]*Bb%B)
+                R=nmod_poly([],prime)
+                for (i,j,k),c in terms.items():
+                    R=(R+powsA[i]*powsB[j]*(red(sp.Rational(str(c)),prime)
+                                           *pow(dd,k,prime)%prime))%B
+                return R
+            if derivative:
+                delta,sn,pn,rc,tc=recipes[corr]
+                de,ss,pp=map(evaluate,(delta,sn,pn))
+                def rem(cs):
+                    U=nmod_poly([],prime);V=U;Z=nmod_poly([1],prime)
+                    for c in cs:
+                        U,V=(evaluate(c)*Z-pp*V)%B,(de*U+ss*V)%B
+                        Z=Z*de%B
+                    return U,V
+                R0,R1=rem(rc);T0,T1=rem(tc)
+                E0=(de*R0*T0-pp*R1*T1)%B
+                E1=(de*(R0*T1+R1*T0)+ss*R1*T1)%B
+                g=B.gcd(E0).gcd(E1)
+            else:
+                g=B.gcd(evaluate(recipes[corr]))
+            assert g.degree()==1
+            bb=-int(g[0])*pow(int(g[1]),-1,prime)%prime
+            aa=int(A(bb))
+            if degree==45:
+                # The exact triangular basis of the failed center
+                # pivot supplies one solution over this degree-45
+                # field with delta=0. Both homogeneous remainders
+                # vanish at delta=0: after the first two Horner steps
+                # U=V=Z=0. Thus that known solution is the unique
+                # candidate (by the residue gcd), and is excluded by
+                # the deficient-center proof.
+                assert derivative and q==center_factors[45]
+                assert len(rc)>=3 and len(tc)>=3
+                print(f"Derivative correction {corr}, degree 45: unique "
+                      "fiber candidate is the deficient-center branch.")
+            else:
+                hull(aa,bb,dd,prime,corr)
+                print(f"Curve norm correction {corr}, degree {degree}: residue "
+                      f"({prime},{dd}), gcd degree one and full hull rank.")
+    print("One-derivative-zero curve excluded, both corrections." if derivative else
+          "Single-zero both-right chart excluded by exact norm and all fiber checks.")
 
 def check_distinct_middle_both_proper_opposite_derivatives():
     """The two opposite endpoint derivatives cannot both vanish."""
@@ -3617,8 +3704,9 @@ if __name__ == "__main__":
         moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot()
         check_distinct_middle_both_proper_single_zero_both_right(center_factors,moment_factors)
         check_distinct_middle_both_proper_opposite_derivatives()
-        check_distinct_middle_both_proper_single_zero_pivot(derivative=True)
-        check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=True)
+        center=check_distinct_middle_both_proper_single_zero_pivot(derivative=True)
+        moment=check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=True)
+        check_distinct_middle_both_proper_single_zero_both_right(center,moment,derivative=True)
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

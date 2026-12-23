@@ -7975,18 +7975,23 @@ are
 The linear factor is \(d\); the
 quadratic is the guard above.
 The factors of degrees 10 and 30
-are exactly the previously excluded
+are exactly the projected
 moment-pivot factors, and the
 degree-14 factor is exactly the
-excluded center-pivot factor.
+projected center-pivot factor.
 Equality of the normalized
 irreducible polynomials, rather
 than just their degrees, is
 checked.
 
 It remains to exclude the two
-nonliteral guard factors and the
-degree-245 norm factor.
+nonliteral guard factors and all
+four remaining norm factors.
+A root of a projected pivot
+factor does not by itself imply
+that the particular moment model
+has that failed pivot. The entire
+fiber must be treated.
 For each guard, add its equation
 directly to the original moment
 minors, without using the norm.
@@ -7999,7 +8004,7 @@ scalar models give degree-four
 homogeneous hull ranks 15/15.
 Both are impossible.
 
-For the degree-245 factor, use
+For each remaining norm factor, use
 the exact lexicographic basis
 of the moment ideal over
 \(\mathbb Q(d)\), whose lifts
@@ -8052,15 +8057,27 @@ again have degree-four rank
 original number field contradicts
 \(t=1\).
 
+For degrees 10, 14 and 30,
+use respectively the residues
+\((1009,923)\), \((1009,709)\),
+and \((1013,732)\) in the same
+lex basis and multiplication
+quotient. The residue gcd degree
+is one in each case, and the
+recovered models have hull rank
+15/15. Thus all fibers, including
+any possible models with a
+nonzero pivot over those three
+projected factors, are excluded.
+
 The exact replay
 `check_distinct_middle_both_proper_single_zero_both_right`
 constructs the moment-basis lifts,
 the norm matrix and polynomial
 determinant, verifies its factor
 identifications, handles both
-guard fields, and checks the
-degree-245 residue quotient and
-hull rank. It requires Singular
+guard fields, and checks every remaining
+residue quotient and hull rank. It requires Singular
 for the exact rational-function
 basis calculations, with
 `RK_SINGULAR` as the optional
@@ -8262,3 +8279,180 @@ chart for eliminating the
 one-derivative-zero inventory;
 it does not yet eliminate that
 inventory entirely.
+
+
+### Exclusion of the one-derivative-zero curve
+
+The two simultaneous remainder equations
+give a simpler finite-algebra argument
+than a separate root classification in
+each correction case. On the normalized
+curve above, retain the same two fixed
+pivots and abbreviate the complementary
+primitives by
+\[
+ R=F-\alpha D_6,\qquad T=K-\beta D_6.
+\]
+In the zero-correction case, divide
+\(R,T\) by \(X^2,(X-1)^2\), respectively.
+For the fixed corrections divide them
+by \(X-1,X\), respectively.
+Neither division changes the required
+vanishing of their product at the two
+distinct proper middle labels. Thus
+the product of the two quotients is
+divisible by \(D\).
+
+For each quotient, calculate its
+homogeneous remainder \((U,V)\)
+using the recursion
+\[
+ (U,V,Z)\longmapsto
+ (cZ-pV,\ \Delta U+sV,\ \Delta Z)
+\]
+for successive polynomial coefficients
+\(c\), starting at \((0,0,1)\).
+This computes the remainder with a
+common power of the nonzero \(\Delta\),
+where \(S=s/\Delta\), \(P=p/\Delta\).
+If \((A_0,A_1)\), \((B_0,B_1)\) denote
+the two remainders, the required product
+remainder gives both equations
+\[
+ \begin{aligned}
+ E_0&=\Delta A_0B_0-pA_1B_1=0,\\
+ E_1&=\Delta(A_0B_1+A_1B_0)+sA_1B_1=0.
+ \end{aligned}
+\]
+No expanded multivariate product or
+rational parametrization is necessary:
+the same Horner recurrence can be
+performed directly in the finite
+moment algebra.
+
+As in the single-zero value case,
+the moment ideal over \(\mathbb Q(d)\)
+has a standard-monomial basis of
+dimension 12. The exact lifts,
+division coefficients and row
+denominators are guarded by
+\[
+ d(3672d^2-371371d+3006003)
+ (2916d^3+3548259d^2+49384335d-1432861430)
+ \ne0.
+\]
+Outside this locus the two integer
+determinants of multiplication by
+\(E_0,E_1\) must both vanish. Their
+degrees are 1096 and 1118 for
+zero corrections, or 1320 and
+1320 for fixed corrections. Their
+gcd has irreducible factor degrees
+and multiplicities
+\[
+ \begin{array}{c|rrrrrr}
+ &1&2&10&14&30&45\\ \hline
+ \alpha=\beta=0&478&12&1&9&1&2\\
+ \alpha\beta\ne0&572&12&1&11&1&2
+ \end{array}
+\]
+with the same degree-one and
+degree-two guard factors and the
+same four projected pivot factors
+of degrees 10, 14, 30 and 45
+in both rows. In particular the
+two high-degree regular factors
+of the separate norms are not
+shared, so no high-degree field
+construction is required.
+
+The exceptional quadratic and
+cubic guard fibers themselves
+have exact irreducible triangular
+presentations of degrees 24 and
+36, respectively. At the good
+residues \((1021,671)\) and
+\((1009,663)\) in the variable
+\(a\), both binary hull ranks
+are 5/5.
+
+For every remaining norm factor,
+the exact lifted lex relations
+give a monic degree-twelve
+algebra in \(b\) and express
+\(a\) in that algebra. Specialize
+at the following good residues
+in \(d\):
+\[
+ \begin{array}{c|rrrr}
+ \text{factor degree}&10&14&30&45\\
+ \text{prime}&1009&1009&1019&1013\\
+ d&511&531&596&832
+ \end{array}
+\]
+In all eight checks (four factors,
+two correction choices) the gcd
+of the degree-twelve polynomial
+and the two remainders has degree
+one. The common quotient over
+the corresponding number field
+has dimension at most one, by
+rank at the good residue. Any
+actual model would give a nonzero
+quotient, hence dimension one.
+For degrees 10, 14 and 30 the
+recovered models have binary
+hull rank 5/5, excluding them.
+
+For degree 45, the exact
+triangular basis of the failed
+center pivot already supplies a
+point with \(\Delta=0\) over
+that number field. At that point,
+both homogeneous product
+remainders necessarily vanish:
+after the first two Horner steps
+\(U=V=Z=0\) when \(\Delta=0\).
+The common quotient has dimension
+at most one, so the known
+deficient-center point is its
+only point. It is excluded by the
+consistent-pencil rank condition.
+This explicitly accounts for
+the entire norm fiber, not only
+the branch that originally
+produced the degree-45 factor.
+
+The shared exact norm checker
+verifies these facts, including
+polynomial factor identities,
+lifts and all residue ranks.
+Thus \(F'(1)=0\) is impossible
+in either correction choice in
+the remaining adjacent-distinct
+proper nonmonomial chart.
+Reflection excludes \(H(0)=0\)
+as well. In the fixed nonzero
+correction case neither literal
+label can be a complete pair on
+either side, so **both literal
+labels must be split**. Their
+left and right zero reads imply
+\(p_{\rm cubic}(0)=0\) and
+\(q_{\rm cubic}(1)=0\), respectively,
+because the scalar fifths vanish
+at their own anchored endpoints
+and the active cubic reads are
+nonzero. Neither literal is a
+complete label, so the degree
+bounds on these nonzero quadratic
+coefficients imply
+\(\deg P_L,\deg P_R\le1\).
+The remaining fixed-correction
+inventories are therefore only
+\[
+                 (s,k)=(5,1),(6,0),(6,2),(7,1).
+\]
+The unrestricted order-14 DIRK
+stage-count interval remains
+20--21.

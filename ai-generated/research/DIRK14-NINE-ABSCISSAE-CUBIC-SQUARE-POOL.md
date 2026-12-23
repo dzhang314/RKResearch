@@ -6613,3 +6613,40 @@ distinct central roots in the coefficient
 of the fifth. It reduces the second primitive
 to four scalar parameters independent of the
 split inventory.
+
+### Joint scalar moments for the distinct-center reduction
+
+The separated supports of \(Au\) and \(w\)
+give six genuine scalar pairings, after taking
+the indicated reflected descendants of grade
+at most seven:
+\[
+ \int_0^1 JG\,V=0,qquad
+ V\in\{H,XH,J^\ast H,X^2H,XJ^\ast H,J^\ast(XH)\}.
+\]
+The actual column \((C-xI)(C-yI)u\) also
+vanishes through row 11. Its grade is at most
+seven, so three further scalar pairings with
+the opposite fifth and its sixth descendants
+are paid:
+\[
+ \int_0^1 (X-x)(X-y)G\,V=0,qquad
+ V\in\{H,XH,J^\ast H\}.
+\]
+These give an analogue of the nine common-center
+moments. The center parameters occur here only
+as the sum and product of the two central labels.
+The two second-primitive identities give
+corresponding quartic compatibility minors:
+after division by the literal anchor factor
+and projection away from \(D_6\), the
+forward augmented matrix has columns
+\[
+ (X-x)(X-y)G/X,\qquad JG/X,\qquad JG,\qquad J^2G/X
+\]
+with the analogous reflected matrix.
+These identities use the actual anchored
+primitives and the paid word pairings.
+They do not assume the common-center
+calibration, which would be inappropriate
+when the central clocks are distinct.

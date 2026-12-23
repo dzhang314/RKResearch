@@ -6090,3 +6090,54 @@ The genuine primitive pairs are then proportional to their
 respective fifth pairs over the scalar rational-function field,
 just as in a common-clock proportional-pair argument. Neither
 proportionality is an assumption about a stage-deleted method.
+
+### Both fifths cannot be pure
+
+Suppose \(p=q=0\). Since the opposite fifth is pure
+and nonzero at row 11, the other active row of its label
+\(y\) must occur before row 10: it cannot occur after
+row 11, and row 10 has the distinct label \(x\).
+Among the eight active rows 2 through 9 there is
+therefore at least one incomplete pair, and by parity
+at least two. Their set of numerical labels has
+at least five elements.
+
+The nonzero pure polynomial \(G\), of degree at most
+five, vanishes at all these labels and at zero.
+Consequently there are exactly five such labels,
+including zero. But \(q=0\) and \(H\ne0\) in
+\(Rq+HS+\Sigma Sq=0\) give \(S=0\).
+The actual primitive \(Au\) vanishes at the same
+five prefix labels, so \(R=JG-\alpha\Pi\)
+vanishes there. At zero, this forces \(\alpha=0\).
+Hence every one of the five roots of \(G\)
+is a double root of \(JG\), which is nonzero
+and has degree at most six. This is impossible.
+
+Thus at least one middle fifth has a nonzero cubic
+coefficient. In the one-pure case, reflect if needed
+so \(p=0\), \(q\ne0\). Then \(E=Gq\ne0\),
+both middle products are nonzero and
+\[
+                   Gq=\lambda M,\qquad
+                   \deg G=5,\quad\deg q=2.
+\]
+The two middle labels have their other active sites
+strictly to the right of row 11, because the pure
+forward fifth is nonzero at both middle sites.
+If \(s\) of the other seven label pairs are split,
+the eight left sites comprise \((8-s)/2\) complete
+pairs and \(s\) split sites; their distinct-label
+count is \(4+s/2\). It is at most five because
+\(G\) vanishes there. On the right, the
+\((6-s)/2\) complete pairs force that many distinct
+roots of \(q\), so \(s\ge2\). Thus exactly two
+pairs are split, three are complete on the left,
+and two complete on the right. Zero belongs to
+the five left labels by the anchor of \(G\).
+The roots of \(q\) are exactly the two complete
+right labels. In particular \(T=0\) by the second
+product identity; the opposite genuine primitive
+has a pure reduced scalar model. These are
+necessary conditions on the one-pure case,
+not yet its exclusion.

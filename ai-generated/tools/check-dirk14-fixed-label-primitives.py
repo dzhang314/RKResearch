@@ -2793,24 +2793,10 @@ def proper_scalar_hull_rank_mod(Ps,D5,D6,D,prime):
     return nmod_mat(rows,prime).rank(),len(mons)
 
 
-def check_distinct_middle_both_proper_zero_endpoint_values():
-    """Exclude simultaneous zero opposite endpoint values F(1)=K(0)=0."""
+def proper_scalar_good_residue(L,prime,dd,coefficients):
+    """Recover the scalar model at a good residue of a triangular field basis."""
     from flint import nmod_mat,nmod_poly
-    z,a,b,c,d=sp.symbols("z a b c d")
-    F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
-    M=distinct_middle_joint_moment_matrix(F)
-    I=lambda f:primitive(sp.expand(f)).subs(X,1)
-    augmented=M.col_join(sp.Matrix([[I((X-1)*X**j) for j in range(5)]]))
-    eq=[augmented[list(i),:].det(method="domain-ge")
-        for i in combinations(range(7),5)]
-    G=sp.groebner(eq+[1-z*d,F.subs(X,1)],z,a,b,c,d,
-                  domain=sp.QQ,order="grevlex")
-    assert G.is_zero_dimensional
-    L=G.fglm("lex")
-    assert len(L.polys)==5
-    q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
-    assert q.degree()==20 and q.is_irreducible
-    prime,dd=1009,645
+    d=L.gens[-1]
     def red(v):
         v=sp.Rational(v)
         assert int(v.q)%prime
@@ -2819,15 +2805,19 @@ def check_distinct_middle_both_proper_zero_endpoint_values():
         p=sp.Poly(q,d,domain=sp.QQ)
         return nmod_poly([red(p.nth(i)) for i in range(p.degree()+1)],
                          prime)(dd)
+    q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
     assert eval_univariate(q)==0
     vals=[]
-    for v,expr in zip((z,a,b,c),L.exprs[:-1]):
+    for v,expr in zip(L.gens[:-1],L.exprs[:-1]):
         assert expr.free_symbols<={v,d}
         p=sp.Poly(expr,v)
         assert p.degree()==1 and p.LC()==1
         vals.append(int(eval_univariate(-expr.subs(v,0))))
-    zz,aa,bb,cc=vals
-    assert zz*dd%prime==1
+    assert vals[0]*dd%prime==1
+    aa,bb,cc=coefficients(vals[1:],dd)
+    a,b,c,d=sp.symbols("a b c d")
+    F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
 
     # Evaluate the rational matrices coefficient by coefficient, so
     # all denominators used in the number-field residue map are units.
@@ -2860,12 +2850,34 @@ def check_distinct_middle_both_proper_zero_endpoint_values():
         return nmod_poly([0]+[int(f[i])*pow(i+1,-1,prime)%prime
                               for i in range(f.degree()+1)],prime)
     K=J(H)(1)-J(H)
-    assert int(FF(1))==0 and int(K(0))==0
     D=xx*xx-S*xx+P
     D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic()
            for n in (5,6)]
     D5,D6=[nmod_poly([red(f.nth(i)) for i in range(f.degree()+1)],prime)
            for f in (D5,D6)]
+    return FF,GG,H,K,D,D5,D6
+
+
+def check_distinct_middle_both_proper_zero_endpoint_values():
+    """Exclude simultaneous zero opposite endpoint values F(1)=K(0)=0."""
+    from flint import nmod_mat,nmod_poly
+    z,a,b,c,d=sp.symbols("z a b c d")
+    F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    augmented=M.col_join(sp.Matrix([[I((X-1)*X**j) for j in range(5)]]))
+    eq=[augmented[list(i),:].det(method="domain-ge")
+        for i in combinations(range(7),5)]
+    G=sp.groebner(eq+[1-z*d,F.subs(X,1)],z,a,b,c,d,
+                  domain=sp.QQ,order="grevlex")
+    assert G.is_zero_dimensional
+    L=G.fglm("lex")
+    assert len(L.polys)==5
+    q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+    assert q.degree()==20 and q.is_irreducible
+    prime,dd=1009,645
+    FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(L,prime,dd,lambda vals,d:vals)
+    assert int(FF(1))==0 and int(K(0))==0
     # Endpoint constraints give alpha*beta=0. Each orientation leaves
     # a single arbitrary correction, plus the mixed-product coefficient.
     for correction in (-FF*D6,-D6*K):
@@ -2873,6 +2885,52 @@ def check_distinct_middle_both_proper_zero_endpoint_values():
             [FF*K,-D*GG*H,correction],D5,D6,D,prime)==(15,15)
     print("Both proper, F(1)=K(0)=0: irreducible degree 20, "
           "good residue (1009,645), both hull ranks 15/15.")
+
+
+def check_distinct_middle_both_proper_single_zero_exceptional():
+    """Three finite exceptional subcases when just F(1)=0."""
+    z,a,b,d=sp.symbols("z a b d")
+    F0=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    p=sp.cancel(F0/(X**2*(X-1)))
+    prime=1009
+    for case,degree,dd in (("double",15,767),("opposite_root",20,136),
+                           ("proper_multiple",48,830)):
+        if case=="double":
+            F=X**2+a*X**3+(d-2*a-3)*X**4+(2+a-2*d)*X**5+d*X**6
+            assert F.subs(X,1)==0 and sp.diff(F,X).subs(X,1)==0
+            vars=(z,a,d)
+        else:
+            F=F0;vars=(z,a,b,d)
+        M=distinct_middle_joint_moment_matrix(F)
+        if case=="opposite_root":
+            # H(0)=0 removes its constant quartic coordinate.
+            M=M[:,1:]
+        eq=[M[list(i),:].det(method="domain-ge")
+            for i in combinations(range(6),M.cols)]
+        if case=="proper_multiple":
+            eq.append(sp.discriminant(p,X))
+        G=sp.groebner(eq+[1-z*d],*vars,domain=sp.QQ,order="grevlex")
+        assert G.is_zero_dimensional
+        L=G.fglm("lex")
+        assert len(L.polys)==len(vars)
+        q=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+        assert q.degree()==degree and q.is_irreducible
+        def coefficients(vals,d):
+            a=vals[0]
+            if case=="double":
+                return a,(d-2*a-3)%prime,(2+a-2*d)%prime
+            b=vals[1]
+            return a,b,(-1-a-b-d)%prime
+        FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(L,prime,dd,coefficients)
+        assert int(FF(1))==0
+        if case=="double":assert int(GG(1))==0
+        if case=="opposite_root":assert int(H(0))==0
+        # The simultaneous zero F(1)=K(0)=0 branch has already been
+        # excluded. With F(1)=0 and K(0)!=0 the forward correction is zero.
+        assert proper_scalar_hull_rank_mod(
+            [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+        print(f"Both proper, single zero exceptional {case}: irreducible "
+              f"degree {degree}, good residue ({prime},{dd}), hull rank 15/15.")
 
 
 if __name__ == "__main__":
@@ -2911,6 +2969,7 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_primitive_rank()
         check_distinct_middle_both_proper_moment_rank()
         check_distinct_middle_both_proper_zero_endpoint_values()
+        check_distinct_middle_both_proper_single_zero_exceptional()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

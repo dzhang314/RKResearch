@@ -7563,3 +7563,105 @@ or finite-field point lifting is needed.
 This eliminates the simultaneous zero opposite
 endpoint case, not the other regular proper
 cases or an unrestricted DIRK14 configuration.
+
+### A single vanishing opposite endpoint: three exceptional intersections
+
+By reflection we may assume the single
+vanishing opposite endpoint is \(F(1)=0\),
+with \(K(0)\ne0\). The endpoint equations
+then force \(\alpha=0\), leaving only
+the reflected correction \(\beta\).
+The forward model is
+\[
+ F=X^2(X-1)p(X),\qquad
+ p(X)=dX^3-(1+a+b)X^2-(1+a)X-1.
+\]
+Three finite exceptional intersections of
+this single-zero moment curve are impossible:
+
+* \(F'(1)=0\);
+* \(H(0)=0\);
+* \(p\) has a multiple root.
+
+For the first, write
+\(F=X^2+aX^3+(d-2a-3)X^4+(2+a-2d)X^5+dX^6\)
+and impose the six-moment maximal minors.
+For the second, restrict the opposite
+moment matrix to the four coefficient
+columns with \(H(0)=0\), and impose its
+maximal minors. For the third, use the
+original six moments and the discriminant
+of the displayed cubic \(p\).
+Each calculation includes an inverse for
+\(d\ne0\).
+
+The resulting exact lexicographic bases
+are triangular, in each case with a
+single irreducible polynomial in \(d\)
+and polynomial expressions over the
+rationals for the remaining coefficients.
+Their degrees and good residues are:
+
+| Intersection | Degree | Prime | Residue of \(d\) |
+|---|---:|---:|---:|
+| \(F'(1)=0\) | 15 | 1009 | 767 |
+| \(H(0)=0\) | 20 | 1009 | 136 |
+| \(p\) has a multiple root | 48 | 1009 | 830 |
+
+At each residue, recover the two center
+parameters and opposite model from the
+same full-rank primitive and moment
+linear systems as in the simultaneous-zero
+calculation. The homogeneous polynomial
+for the hull is now always
+\[
+                    P=tFK-eDGH-fFD_6 .
+\]
+Include the remainder upon division by
+\(D\), the two endpoint values of the
+Jacobi remainder, and its three-column
+minors with the quotient.
+Each degree-four coefficient matrix has
+rank 15/15. As before, this gives a full
+rank number-field matrix and contradicts
+\(t=1\).
+The exact checker
+`check_distinct_middle_both_proper_single_zero_exceptional`
+verifies the three triangular bases and
+all residue guards and ranks using the
+shared scalar recovery and hull routines.
+
+There is a useful consequence for the
+actual split inventory. The zero literal
+label cannot be split. If it were split,
+its left zero read, \(G(0)=0\), and its
+nonzero cubic read would give \(p_{\rm cubic}(0)=0\).
+The forward primitive also has \(R(0)=0\),
+so its left zero read would make its
+cubic coefficient zero there. By the
+rigid coefficient allocation this gives
+\(q_{\rm cubic}(0)=0\), impossible at a
+split label. Nor can zero be complete on
+the right, since that would require
+\(H(0)=0\), just excluded. Therefore
+zero is complete on the left.
+Every additional proper complete-left
+label would be a common root of \(F\)
+and \(F'=G\), hence a multiple root
+of the proper cubic. The third exclusion
+rules these out. Thus **exactly one label
+is complete on the left**, namely zero.
+
+The opposite endpoint one cannot be
+complete on the left because \(F'(1)\ne0\).
+If \(\beta=0\), reflection of the split
+argument prohibits it from being split,
+so it must be complete on the right.
+If \(\beta\ne0\), \(T(1)\ne0\) prohibits a
+complete-right label, so one must be split.
+In the inventory notation of the common
+module reduction, the remaining single-zero
+case consequently has \(s+k=6\) and
+\(\deg P_R=k\). These are necessary
+restrictions only; the generic single-zero
+curve is not yet excluded.

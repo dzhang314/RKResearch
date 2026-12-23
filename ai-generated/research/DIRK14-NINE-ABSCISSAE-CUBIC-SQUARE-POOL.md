@@ -10887,3 +10887,110 @@ As \(\deg\Sigma p\le4\), the identity for \(H\)
 forces \(\deg H=5+\deg\ell\ge6\), contrary to
 the opposite fifth bound. This concludes the
 anchored-repeat exclusion.
+
+### A reusable prefix-division test for the sixth primitive
+
+The divisor step of the preceding proof can be used
+separately. Suppose a genuine column
+\(v=D(C)\mathbf1+dq(C)\) has grade at most four,
+is forward anchored, vanishes on at least seven active
+rows of a strict prefix, and has its first nonzero read
+at a zero diagonal. Then \(Lv=0\).
+Indeed \(Lv\) is a sixth pure, vanishing on that
+prefix and at its pivot. A complete pair forces its
+square coefficient zero and four distinct labels then
+detect it. Otherwise at the distinct prefix labels
+the same two genuine zero reads force
+\(qP_3-\gamma D=0\) identically, for
+\(Lv=dP_3+\gamma d^2\). If \(q=0\), the prefix
+would force \(D=0\) in degree at most four, impossible.
+If \(q\) is nonzero, at the pivot clock \(x\) either
+\(q(x)=0\) (hence \(D(x)\ne0\) and the identity
+forces \(\gamma=0\)), or the identity gives
+\[
+                   (Lv)_r=\gamma d_r v_r/q(x).
+\]
+Again \(\gamma=0\), since all three pivot factors
+are nonzero. Then \(P_3=0\). This proves the test
+with no hypothesis on the sign or whether the
+pivot clock is zero.
+
+Consequently for an actual grade-five kernel column
+\(u=G(C)+d p(C)\) starting at the third pivot, if
+\(Au=JG(C)+d S_0(C)\) has zero square coefficient
+and \(GS_0-pJG=0\), the gcd division of the preceding
+section forces \(G\mid JG\). Otherwise its coprime
+factors give an anchored grade-at-most-four column
+starting at the third pivot to which the prefix-division
+test applies, contrary to the matched flag. In particular
+a proportional first primitive with zero square
+coefficient is impossible at a nonzero third-pivot
+clock: it forces the monomial ratio
+\(Au=Cu/(m+1)\), contradicting the zero pivot read
+of \(Au\).
+
+### A repeated nonzero clock at the tenth row forces a one-factor quotient
+
+Now consider the one-row gap with the first middle
+pivot at physical ten, and \(z=x\ne0\).
+The actual \(Au\) vanishes through the second middle
+pivot. Write its reduced active pair
+\((R,S)=(JG-\alpha\Pi,S_0+\alpha\Sigma)\), and the
+forward fifth pair \((G,p)\). The determinant
+\(GS-pR\) vanishes on the eight strict-prefix
+active rows with multiplicity, and at the central
+label \(x\) since \(Au\) vanishes on both active
+copies there. That label is not in the prefix.
+Thus the degree-eight determinant vanishes identically.
+
+By the prefix-division test just proved, \(\alpha\ne0\).
+In particular \(R(0)=-\alpha\Pi(0)\ne0\), so
+\(p(0)=0\) by the determinant identity.
+Factor the proportional pairs over the polynomial ring,
+absorbing their common polynomial factor into a
+pair \((D,q)\), so that
+\[
+ (G,p)=g(D,q),\qquad (R,S)=k(D,q),
+ \qquad \gcd(g,k)=1.
+\]
+The nonzero reduced scalar at zero gives
+\(k(0)D(0)\ne0\) and \(g(0)=0\).
+The active strict-prefix reads of
+\(v=D(C)\mathbf1+dq(C)\) vanish because the
+two multipliers are coprime; its read at the actual
+first middle pivot is nonzero because that of \(u\)
+is nonzero. If \(\deg g\ge2\), the actual anchored
+column \(Cv\) has grade at most four, vanishes
+before the pivot (including the literal first row),
+and is nonzero there since \(x\ne0\).
+The prefix-division test would give \(L(Cv)=0\),
+contrary to the matched grade. Therefore after scaling
+\(g=X\), and the weighted degree of the pair
+\((D,q)\) is exactly four: otherwise \(u=Cv\)
+would be in grade four.
+
+The reduced primitive factor \(k\) has degree at
+most two and satisfies \(k(0)\ne0,k(x)=0\).
+Thus this repeated-clock branch necessarily has
+the actual form
+\[
+ u=Cv,\qquad
+ Au=k(C)v+\alpha\Pi(0)e_1+\alpha\Pi(1)e_{20},
+ \qquad v=D(C)\mathbf1+dq(C),\quad \deg D\le4,
+ \quad\deg q\le1.
+\]
+The endpoint terms are precisely the literal correction
+to reducing \(d^2\) on active pairs. The scalar equation
+is the much smaller polynomial identity
+\[
+ JD_X=kD+\alpha\Pi,\qquad D_X(X)=XD(X),
+\]
+or, after differentiation,
+\[
+                       (kD)' +\alpha\Pi'=XD .
+\]
+All multipliers are polynomials; the quotient column
+has nonzero literal read at zero and must not be
+treated as a forward-anchored kernel column.
+This reduction is necessary, not sufficient for
+the repeated-clock case.

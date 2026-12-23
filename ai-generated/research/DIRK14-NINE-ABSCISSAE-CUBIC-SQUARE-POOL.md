@@ -11122,3 +11122,129 @@ chronological orientation of a nonzero repeat, the
 all-distinct one-row gap, and the genuine two-row gap
 remain open. This is an exact arithmetic proof, not
 a Lean certificate or an unrestricted width-twenty exclusion.
+
+### The remaining repeated-clock orientation has a nonzero prefix determinant
+
+The one-factor quotient construction and its exact
+contradiction did not use physical stage ten except
+to force the proportional-pair determinant to vanish.
+Indeed the prefix-division test requires only seven
+active prefix rows; the quotient pairing and the
+scalar Gröbner replay do not use the prefix size at all.
+Therefore in the other one-row-gap orientation
+\((r_3,r_4)=(9,11)\), with the intermediate clock
+repeating the first middle clock \(z=x\ne0\), the
+determinant
+\[
+                         \Delta=GS-pR
+\]
+must be nonzero. Here
+\(u=G(C)+dp(C)\), \((R,S)\) are the reduced
+active-pair coefficients of the actual \(Au\), and
+\(R=JG-\alpha\Pi\).
+The determinant has degree exactly eight: its zero
+prefix includes seven active rows, complete pairs
+counted with multiplicity, and \(R,S\) vanish on the
+entire central pair at \(x\). These are eight
+prescribed roots and its degree is at most eight.
+
+Write the reduced opposite fifth and its actual
+primitive as \((H,q)\), \((K,T)\), respectively.
+Among the seven labels other than \(x,y\), let
+\(P_L,P_R,P_S\) be the monic hulls of complete
+left, complete right, and split pairs. Let
+\(D_L=X-y,D_R=1\) if the other copy of the last
+middle clock is on the strict left, and
+\(D_L=1,D_R=X-y\) otherwise. In particular
+\(D_LD_R=X-y\). Put
+\(M=P_LP_RP_S\). The strict prefix determinant
+and the linear cubic coefficient of \(uw\) satisfy
+\[
+ \Delta=\delta(X-x)P_L^2P_S D_L,\qquad
+ E=Gq+Hp+\Sigma pq=\lambda M,
+ \quad \delta\ne0 .
+\]
+The first identity counts the prescribed eight roots;
+the second uses vanishing of the product outside the
+two middle labels and the degree-seven linear
+coefficient. Neither identity assumes pointwise
+silence on the middle pair.
+
+The actual forward primitive vanishes through the
+end of the opposite fifth, so its product with that
+fifth is zero everywhere. Consequently
+\[
+                Rq+HS+\Sigma Sq=0,qquad ES=q\Delta .
+\]
+The remaining orientation has a particularly simple
+factor allocation if \(q\ne0\). In this case
+\(\lambda\ne0\), and \(S\ne0\):
+otherwise the first identity forces \(R=0\),
+which would force its scalar primitive to vanish by
+the anchor and \(\Pi(0)\ne0\).
+Writing \(c=\delta/\lambda\ne0\), cancellation of
+the hull gives
+\[
+ q=P_R q_0,\quad p=P_L p_0,\quad
+ G=P_L g,\quad H=P_R h,\quad
+ S=c(X-x)P_L D_L q_0,\qquad
+ R=-c(X-x)P_L D_L(h+\Sigma q_0).
+\]
+Here the divisibilities by complete-pair hulls
+come from unequal cubic reads on those pairs.
+The product coefficient reduces to
+\[
+                g q_0+h p_0+\Sigma p_0q_0=\lambda P_S.
+\]
+
+The opposite primitive \(Nw\) vanishes at the
+last middle zero and afterward. Thus its overlap
+with the forward fifth is confined to the central
+pair at \(x\), and its overlap with \(Au\) is empty.
+The actual pair-product identities are therefore
+\[
+ GT+Kp+\Sigma pT=\mu(X-y)M,\qquad
+ RT+KS+\Sigma ST=\nu(X-x)(X-y)M.
+\]
+Degrees are at most eight and nine respectively.
+Multiply the second by \(q\) and use
+\(Rq+HS+\Sigma Sq=0\), yielding
+\(S(qK-HT)=q\nu(X-x)(X-y)M\).
+Multiply the first by \(q\), substitute the same
+expression and cancel the hulls. The simultaneous
+primitive reconstruction is
+\[
+ \begin{aligned}
+ T&=P_RD_R\,t_0,\
+ t_0&=\frac{\mu D_L}{\lambda}q_0-
+                    \frac{\nu}{c\lambda}p_0,\\
+ K&=P_RD_R\left[
+       \frac{\mu D_L}{\lambda}h+
+       \frac{\nu}{c\lambda}(g+\Sigma p_0)
+                  \right].
+ \end{aligned}
+\]
+No division by \(p_0,\mu,\nu\) is involved, so
+this reconstruction includes the pure-forward case
+\(p=0\) and either vanishing scalar coefficient.
+The separate \(q=0\) case has \(S=0\) by
+\(HS=0\) and is not covered by this formula.
+
+If both fifth cubic coefficients are nonzero,
+the numbers of complete left/right pairs
+\(\ell,r\) satisfy
+\(\ell,r\le2\); and \(r-\ell=0\) when the
+last-label partner is on the right, \(r-\ell=1\)
+when it is on the left. This leaves only five
+outside inventories:
+\[
+ (\ell,r,\#\text{splits})=(0,0,7),(1,1,5),(2,2,3),
+                         (0,1,6),(1,2,4).
+\]
+The two lines with unequal complete-pair counts
+have the last-label partner on the left.
+These necessary identities reduce the one remaining
+chronological repeat orientation without assigning
+independent coefficient polynomials to the two
+actual first primitives. Its exclusion, and the
+all-distinct and genuine two-row-gap cases, remain open.

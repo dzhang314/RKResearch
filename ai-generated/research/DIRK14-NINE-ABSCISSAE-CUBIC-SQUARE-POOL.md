@@ -8677,3 +8677,98 @@ inventories in the present regular
 proper chart are \((4,0),(4,2),(5,1)\).
 The unrestricted DIRK14 interval
 remains 20--21.
+
+### Zero corrections: the two four-split inventories
+
+It remains to test the case of a
+proper complete left label and both
+middle partners on the right,
+\((s,k)=(4,0)\). Reflection gives
+\((4,2)\). Use the same repeated-root
+moment curve. Now both middle labels
+annihilate \(K\), so
+\[
+                       D\mid K/(X-1)^2 .
+\]
+In the preceding calculation we
+proved that the first center pivot
+\(\Delta\) cannot vanish anywhere
+on this curve. For the homogeneous
+Horner remainder of the quartic
+\(K/(X-1)^2\), both coefficients
+are divisible by \(\Delta\) as
+polynomials. Consequently its first
+coefficient divided by \(\Delta\)
+is a necessary polynomial equation.
+No additional parameter or
+specialization guard is needed.
+
+In the same 15-dimensional moment
+algebra the norm of this equation
+has degree 3591. The factors
+outside the four excluded guards
+have degrees and multiplicities
+\((5,6),(45,3),(132,1),(540,1)\).
+The degree-45 factor is the same
+one excluded over the entire
+fiber by the preceding norm.
+For the remaining factors, the
+lifted degree-15 lex relation
+and linear recovery of \(q\) give
+the following residue tests,
+using the two remainders of
+\(K/(X-1)^2\) alone.
+
+| Factor degree | Prime | Residue of \(z\) | Gcd degree |
+|---:|---:|---:|---:|
+| 132 | 1009 | 421 | 1 |
+| 540 | 1009 | 976 | 0 |
+| 5 | 1009 | 858 | 6 |
+
+The degree-540 quotient is zero.
+The degree-132 quotient has
+dimension at most one, and its
+possible point has residue
+\((q,r)=(408,923)\). Its binary
+hull has rank 5/5, excluding this
+fiber.
+
+For degree five, the first
+opposite cofactor vector was
+constructed from moment rows
+\((0,1,2,3)\) (zero-based
+indexing). Its vanishing on
+some of the moment fiber is
+not a contradiction. Construct
+a second cofactor vector from
+rows \((0,1,3,4)\). The actual
+opposite model satisfies the
+two remainder equations for
+both vectors, including when
+one vector is zero. At the same
+good residue the gcd of the
+two residue quotient polynomials
+is 1. Equivalently the combined
+multiplication images fill the
+whole 15-dimensional fiber
+algebra. Thus this entire
+degree-five fiber is impossible,
+without requiring one particular
+cofactor to be nonzero.
+
+The exact replay
+`check_distinct_middle_both_proper_repeated_root_both_right`
+shares the guarded norm and
+triangular residue routines,
+and consumes the previously
+verified norm to identify the
+already excluded fiber factors.
+This closes both four-split
+inventories by reflection. **Only
+\((s,k)=(5,1)\) remains in the
+zero-correction adjacent
+distinct-middle regular proper
+chart.** The fixed-correction
+inventories and unrestricted
+order-14 DIRK stage interval
+are unchanged.

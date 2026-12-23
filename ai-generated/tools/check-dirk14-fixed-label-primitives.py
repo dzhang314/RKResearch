@@ -3327,9 +3327,29 @@ def exact_curve_norm_matrices(eq,variables,dimension,jobs,guard_exprs,lex_guard_
     assert "?" not in run.stdout, "\n".join(l for l in lines if "?" in l)[:2000]
     assert all(t in lines for t in (f"DIM:{dimension}","DP_LIFT:1","LEX_LIFT:1","ONE:1","REVERSE:1"))
     def zpoly(text):
-        p=sp.Poly(sp.sympify(text.replace("^","**")),d,domain=sp.ZZ)
-        if p.is_zero:return fmpz_poly()
-        return fmpz_poly([int(p.nth(i)) for i in range(p.degree()+1)])
+        # Singular short=0 emits expanded univariate integer polynomials.
+        # Parse directly into FLINT, without building a large SymPy sum
+        # for each of the hundreds of numerator/denominator entries.
+        import re
+        value=text.replace(" ","").replace("**","^")
+        if value.startswith("(") and value.endswith(")"):value=value[1:-1]
+        terms=re.findall(r"[+-]?[^+-]+",value)
+        assert "".join(terms)==value and terms
+        out={}
+        variable=str(d)
+        for term in terms:
+            sign=-1 if term.startswith("-") else 1
+            t=term.lstrip("+-")
+            if variable in t:
+                head,tail=t.split(variable,1)
+                coeff=int(head.removesuffix("*")) if head else 1
+                assert not tail or tail.startswith("^")
+                degree=int(tail[1:]) if tail else 1
+            else:
+                coeff=int(t);degree=0
+            assert degree>=0
+            out[degree]=out.get(degree,0)+sign*coeff
+        return fmpz_poly([out.get(i,0) for i in range(max(out)+1)])
     guards=[zpoly(str(g)) for g in guard_exprs]
     lex_guards=[zpoly(str(g)) for g in lex_guard_exprs]
     def supported(poly,allowed):
@@ -3659,7 +3679,7 @@ def check_distinct_middle_both_proper_single_zero_both_right(
     print("One-derivative-zero curve excluded, both corrections." if derivative else
           "Single-zero both-right chart excluded by exact norm and all fiber checks.")
 
-def repeated_root_curve_data():
+def repeated_root_curve_data(rows=(0,1,2,3)):
     """Moment and product-remainder data for a proper complete left clock."""
     from flint import fmpq,fmpq_mpoly_ctx
     u,q,r,z=sp.symbols("u q r z")
@@ -3679,7 +3699,7 @@ def repeated_root_curve_data():
         return Q.from_dict({t:fmpq(str(c)) for t,c in
                             sp.Poly(f,q,r,z,domain=sp.QQ).terms()})
     delta,sn,pn=[fl(sp.cancel(v*den)) for v in ds]
-    C=M[:4,:]
+    C=M[list(rows),:]
     cofs=[(-1)**i*C[:,[j for j in range(5) if j!=i]].det(method="domain-ge")
           for i in range(5)]
     H=(X-1)*sum(v*X**i for i,v in enumerate(cofs))
@@ -3804,6 +3824,66 @@ def check_distinct_middle_both_proper_repeated_root_one_left():
     return norms["small"]
 
 
+def check_distinct_middle_both_proper_repeated_root_both_right(previous):
+    """Exclude zero corrections with a proper complete left clock and both partners right.
+
+    The previous norm excludes E=0 on the entire repeated-root curve,
+    so its first center pivot is now necessarily nonzero.
+    """
+    from flint import nmod_poly
+    (_,q,r,z),eq,recipe=repeated_root_curve_data()
+    delta,sn,pn,_,tc=recipe
+    A=tc[0]*0;B=A;Z=A+1
+    for c in tc:A,B,Z=c*Z-pn*B,delta*A+sn*B,Z*delta
+    assert (A%delta).is_zero() and (B%delta).is_zero()
+    A=A/delta
+    midpoint=2*z-1
+    quartic=143*z**4-286*z**3+187*z**2-44*z+3
+    quintic=1001*z**5-2145*z**4+1650*z**3-550*z**2+75*z-3
+    norms,lex,guards=exact_curve_norm_matrices(
+        eq,(q,r,z),15,[("K0","",str(A))],
+        [z,midpoint,quartic,quintic],[z,midpoint,quartic])
+    norm=norms["K0"]
+    assert norm.degree()==3591
+    factors=norm.factor()[1]
+    assert sorted((f.degree(),e) for f,e in factors)==[
+        (1,154),(1,262),(4,262),(5,6),(5,258),(45,3),(132,1),(540,1)]
+    residues={(132,1):(1009,421),(540,1):(1009,976),(5,6):(1009,858)}
+    # With constant first factor the product-remainder gcd tests K alone.
+    kre=(delta,sn,pn,[delta*0+1],tc)
+    for f,e in factors:
+        if any(f.gcd(g).degree()>0 for g in guards):continue
+        if previous%f==0:
+            # The preceding proof excluded every actual model over
+            # each of these factors, not only models with a Q-root.
+            continue
+        key=(f.degree(),e)
+        prime,zz=residues.pop(key)
+        assert nmod_poly(list(map(int,f)),prime)(zz)==0
+        g,A=proper_curve_residue_gcd(lex,kre,15,prime,zz)
+        if key==(540,1):
+            assert g.degree()==0
+        elif key==(5,6):
+            # The first cofactor can vanish on a moment fibre. A
+            # second row choice gives independent necessary readings.
+            assert g.degree()==6
+            _,_,alt=repeated_root_curve_data((0,1,3,4))
+            alt=(alt[0],alt[1],alt[2],[alt[0]*0+1],alt[4])
+            h,_=proper_curve_residue_gcd(lex,alt,15,prime,zz)
+            assert g.gcd(h).degree()==0
+        else:
+            assert key==(132,1) and g.degree()==1
+            rr=-int(g[0])*pow(int(g[1]),-1,prime)%prime;qq=int(A(rr))
+            iz=pow(zz,-1,prime)
+            aa=(rr-2*iz)%prime;bb=(qq-2*rr*iz+iz**2)%prime
+            cc=(rr*iz**2-2*qq*iz)%prime;dd=qq*iz**2%prime
+            FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
+            assert proper_scalar_hull_rank_mod([FF*K,-D*GG*H],D5,D6,D,prime)==(5,5)
+        print(f"Repeated proper root both-right factor {key}: residue ({prime},{zz}), gcd degree {g.degree()}.")
+    assert not residues
+    print("Zero-correction four-split inventories excluded by reflection.")
+
+
 def check_distinct_middle_both_proper_opposite_derivatives():
     """The two opposite endpoint derivatives cannot both vanish."""
     z,a,b,d=sp.symbols("z a b d")
@@ -3883,7 +3963,8 @@ if __name__ == "__main__":
         moment=check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=True)
         check_distinct_middle_both_proper_single_zero_both_right(center,moment,derivative=True)
         check_distinct_middle_both_proper_repeated_root_jacobi()
-        check_distinct_middle_both_proper_repeated_root_one_left()
+        small_norm=check_distinct_middle_both_proper_repeated_root_one_left()
+        check_distinct_middle_both_proper_repeated_root_both_right(small_norm)
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

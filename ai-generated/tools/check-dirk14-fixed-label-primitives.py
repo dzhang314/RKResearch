@@ -2851,15 +2851,46 @@ def proper_scalar_one_middle_hull_rank_mod(Ps,D5,D6,clock,prime):
                      for i in range(4)],prime).rank()
 
 
-def proper_scalar_left_split_rank_mod(F,D,D5,D6,clock,prime):
-    """Project the left scalar zero-read determinant onto the Jacobi quotient."""
+def proper_scalar_split_pencil_mod(F,D,D5,D6,clock,anchor,prime):
+    """Coefficient matrix of the two linear quotient polynomials."""
     from flint import nmod_poly,nmod_mat
     X=nmod_poly([0,1],prime)
-    f,errf=divmod(F,X*(X-clock));g,errg=divmod(F.derivative(),X)
+    f,errf=divmod(F,(X-anchor)*(X-clock))
+    # K is the integral from X to 1, so its derivative is -H.
+    G=F.derivative() if anchor==0 else -F.derivative()
+    g,errg=divmod(G,X-anchor)
     if errf or errg:return None
-    cols=[((P%D6)%D5) for P in (D*f,X*D*f,D*g,X*D*g)]
+    cols=[((P%D6)%D5) for P in (D*f,X*D*f,-D*g,-X*D*g)]
     return nmod_mat([[int(c[i]) if i<=c.degree() else 0 for c in cols]
-                     for i in range(5)],prime).rank()
+                     for i in range(5)],prime)
+
+
+def proper_scalar_left_split_rank_mod(F,D,D5,D6,clock,prime):
+    """Project the left scalar zero-read determinant onto the Jacobi quotient."""
+    M=proper_scalar_split_pencil_mod(F,D,D5,D6,clock,0,prime)
+    return None if M is None else M.rank()
+
+
+def proper_scalar_split_kernel_match_mod(F,K,D,D5,D6,x,y,prime):
+    """Necessary left/right projective coefficient matching in the five-split case.
+
+    A deficient rank at a residue is not by itself an exact exclusion.
+    Return the two ranks and, when both equal 3, the two cross products
+    between opposite coefficient blocks.
+    """
+    L=proper_scalar_split_pencil_mod(F,D,D5,D6,x,0,prime)
+    R=proper_scalar_split_pencil_mod(K,D,D5,D6,y,1,prime)
+    if L is None or R is None:return None
+    ranks=L.rank(),R.rank()
+    if ranks!=(3,3):return ranks,None
+    U,du=L.nullspace();V,dv=R.nullspace()
+    assert du==dv==1
+    u=[int(U[i,0]) for i in range(4)]
+    v=[int(V[i,0]) for i in range(4)]
+    if not all((any(u[:2]),any(u[2:]),any(v[:2]),any(v[2:]))):
+        return ranks,None
+    return ranks,((u[0]*v[3]-u[1]*v[2])%prime,
+                  (u[2]*v[1]-u[3]*v[0])%prime)
 
 
 def proper_scalar_good_residue(L,prime,dd,coefficients):

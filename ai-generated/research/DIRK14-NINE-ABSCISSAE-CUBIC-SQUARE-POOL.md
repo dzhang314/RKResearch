@@ -9011,3 +9011,99 @@ give the two linear tests at a
 good residue. These are necessary
 conditions, not an exclusion of
 the last five-split inventory.
+
+### The split-pencil kernels determine the cubic coefficients
+
+In the same five-split inventory, the
+left coefficient pencil has not just
+rank at most three, but **exactly three**.
+Moreover its kernel and the reflected
+kernel must identify the same two
+projective coefficient pairs. This gives
+a way to reconstruct the individual
+cubic coefficients without introducing
+them as additional unknowns.
+
+Write the actual left quotient relation
+as
+[
+                    fp_0-gs_0=cQ.
+]
+Here (c
+e0) by the nonzero
+determinant of the fifth and sixth
+columns. The rigid coefficient allocation
+gives (s_0) proportional to the
+opposite quotient (q_0). Thus (p_0,s_0)
+are nonzero and coprime: a common root
+would be a split label, contrary to the
+shared-root restriction proved above.
+At least one has degree one, since
+otherwise the left side would have
+degree at most four.
+
+At each of the five split clocks, (f,g)
+cannot both vanish. Indeed, the common
+left anchor and middle factors are
+nonzero at that clock. The two genuine
+zero reads, with a nonzero cubic value,
+would then give (p_0=s_0=0) there,
+which is impossible.
+
+Now take any pair ((p',s')) of
+polynomials of degree at most one in
+the four-column kernel. The polynomial
+(D(fp'-gs')) belongs to the three-dimensional
+Jacobi span and is divisible by (D).
+The intersection of that span with
+multiples of (D) is one-dimensional:
+the two distinct proper middle clocks
+determine the hull, as proved above.
+Consequently (fp'-gs') is also a
+multiple of (Q). At each split clock
+the two coefficient pairs therefore have
+zero determinant, since ((f,g)
+e(0,0)).
+The polynomial
+[
+                        p_0s'-s_0p'
+]
+has degree at most two and five distinct
+roots. It is zero. Coprimality, together
+with the exact degree-one allowance,
+proves that ((p',s')) is a constant
+multiple of ((p_0,s_0)). Hence the
+kernel dimension is exactly one.
+
+Reflection gives the same result for
+the pencil with
+[
+ j=rac{K}{(X-1)(X-y)},qquad
+ h=rac{H}{X-1}
+]
+in place of (f,g), with its kernel
+represented by ((q_0,t_0)).
+The rigid allocation (s_0=c_1q_0),
+(t_0=c_2p_0), with (c_1,c_2
+e0),
+now gives two projective matching tests:
+the first coefficient block of the left
+kernel is proportional to the second
+block of the right kernel, and the second
+block of the left to the first of the right.
+These are two two-by-two determinants
+of coefficient vectors. The kernel vectors
+can be taken as the signed maximal minors
+of any three independent rows of each
+pencil.
+
+The utility
+`proper_scalar_split_kernel_match_mod`
+computes the ranks and these two cross
+products at good residues, using the same
+linear quotient projection as before.
+A rank drop at a residue is not an exact
+exclusion on its own. This is an exact
+structural necessity for the regular
+five-split zero-correction chart, not a
+closure of that chart.

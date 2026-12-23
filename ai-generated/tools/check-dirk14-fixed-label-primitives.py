@@ -2793,6 +2793,26 @@ def proper_scalar_hull_rank_mod(Ps,D5,D6,D,prime):
     return nmod_mat(rows,prime).rank(),len(mons)
 
 
+def proper_scalar_fixed_hull_rank_mod(Ps,D5,D6,D,prime):
+    """Linear rank test when both distinct middle labels are proper.
+
+    The two middle labels determine the entire proper Jacobi hull;
+    no unknown affine multiplier in the remainder test is needed.
+    """
+    from flint import nmod_poly,nmod_mat
+    X=nmod_poly([0,1],prime)
+    a,b,c=D6%D,D5%D,(X*D6)%D
+    de=(int(a[0])*int(b[1])-int(a[1])*int(b[0]))%prime
+    if not de:return None
+    tn=(int(c[0])*int(b[1])-int(c[1])*int(b[0]))%prime
+    kn=(int(a[0])*int(c[1])-int(a[1])*int(c[0]))%prime
+    hull=X*(X-1)*(de*X*D6-tn*D6-kn*D5)
+    assert hull%D==0
+    rem=[f%hull for f in Ps]
+    return nmod_mat([[int(f[i]) if i<=f.degree() else 0 for f in rem]
+                     for i in range(hull.degree())],prime).rank()
+
+
 def proper_scalar_good_residue(L,prime,dd,coefficients):
     """Recover the scalar model at a good residue of a triangular field basis."""
     from flint import nmod_mat,nmod_poly
@@ -3818,6 +3838,7 @@ def check_distinct_middle_both_proper_repeated_root_one_left():
                 cc=(rr*iz**2-2*qq*iz)%prime;dd=qq*iz**2%prime
                 FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
                 assert proper_scalar_hull_rank_mod([FF*K,-D*GG*H],D5,D6,D,prime)==(5,5)
+                assert proper_scalar_fixed_hull_rank_mod([FF*K,-D*GG*H],D5,D6,D,prime)==2
         print(f"Repeated proper root one-left factor {key}: residue ({prime},{zz}), gcd degree {g.degree()}.")
     assert not residues
     print("Zero-correction three-split inventory excluded.")
@@ -3879,6 +3900,7 @@ def check_distinct_middle_both_proper_repeated_root_both_right(previous):
             cc=(rr*iz**2-2*qq*iz)%prime;dd=qq*iz**2%prime
             FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
             assert proper_scalar_hull_rank_mod([FF*K,-D*GG*H],D5,D6,D,prime)==(5,5)
+            assert proper_scalar_fixed_hull_rank_mod([FF*K,-D*GG*H],D5,D6,D,prime)==2
         print(f"Repeated proper root both-right factor {key}: residue ({prime},{zz}), gcd degree {g.degree()}.")
     assert not residues
     print("Zero-correction four-split inventories excluded by reflection.")

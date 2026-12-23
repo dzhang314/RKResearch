@@ -8772,3 +8772,80 @@ chart.** The fixed-correction
 inventories and unrestricted
 order-14 DIRK stage interval
 are unchanged.
+
+### The middle labels determine the Jacobi hull
+
+There is a simpler form of the
+binary hull test in every remaining
+chart with distinct proper middle
+labels. The proper numerical
+clocks are the seven roots of
+\[
+            T_\Lambda=(X-\tau)D_6-\kappa D_5 .
+\]
+In particular \(D=(X-x)(X-y)\)
+divides this polynomial. The
+two active cubic values at
+every numerical clock are
+nonzero, with product
+\(\eta D_6\); hence
+\(D_6(x)D_6(y)\ne0\).
+The equations at \(x,y\) give
+\[
+ x-\tau=\kappa D_5(x)/D_6(x),\qquad
+ y-\tau=\kappa D_5(y)/D_6(y).
+\]
+Since \(x\ne y\), the two ratios
+are different. Thus \(\tau,\kappa\)
+are determined uniquely by \(D\)
+without extracting either root.
+
+Explicitly, represent the
+remainders of \(D_6,D_5,XD_6\)
+modulo \(D\) by their
+two-dimensional coefficient
+vectors \(a,b,c\). Then
+\[
+               [a\ b]\binom{\tau}{\kappa}=c
+\]
+is nonsingular. Cramer's rule
+constructs the full clock hull,
+up to its nonzero leading coefficient,
+as
+\[
+ X(X-1)\bigl(\det(a,b)XD_6
+             -\det(c,b)D_6
+             -\det(a,c)D_5\bigr).
+\]
+The common primitive product
+identity requires this degree-nine
+polynomial to divide
+\(RT-\delta DGH\). Consequently
+the two coefficient vectors of
+the remainders of \(RT\) and
+\(DGH\) must be linearly dependent.
+This is a **linear rank test in
+the two homogeneous coefficients**
+rather than a degree-four span
+test of the three-column
+Jacobi remainder equations.
+It also respects the fact that
+the hull parameters must give
+the actual middle clocks.
+
+The utility
+`proper_scalar_fixed_hull_rank_mod`
+implements this test. At the
+degree-45 and degree-132
+repeated-root residue fields above
+it already gives rank two, so the
+simpler condition alone suffices
+for these two residue exclusions.
+The test requires a good residue
+of the two-by-two determinant;
+a zero determinant at a chosen
+prime is not an exclusion.
+It applies to either correction
+choice and any split inventory
+with two distinct proper middle
+clocks.

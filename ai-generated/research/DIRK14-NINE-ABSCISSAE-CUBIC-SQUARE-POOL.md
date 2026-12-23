@@ -11816,3 +11816,118 @@ equal to \(y\) has the reflected consequence. Hence
 a repeat of either endpoint in a nonsingular
 two-row gap requires a genuine chain through the
 interior, not parallel paths.
+
+### Pure forward fifth at the remaining repeated middle clock
+
+Return to the one-row repeat \((r_3,r_4)=(9,11)\),
+\(z=x\ne0\), with nonzero \(\Delta\). Suppose
+\(p=0\), so that the genuine forward fifth is the
+pure clock vector \(u=G(C)\mathbf1\).
+The seven active strict prefix rows use \(7-\ell\)
+distinct labels, each a zero of \(G\). As \(G\)
+has degree at most five, \(\ell\ge2\).
+The opposite cubic coefficient cannot vanish (else
+the product allocation gives \(\Delta=0\)).
+Its degree at most two implies \(r\le2\).
+The pair count \(r-\ell\in\{0,1\}\) therefore gives
+the unique inventory
+\[
+ \ell=r=2,\quad \#\text{splits}=3,\quad D_L=1,
+ \qquad G=g_0P_LP_S,\quad q=q_0P_R,\quad g_0q_0\ne0.
+\]
+The other copy of \(y\) is on the right. In particular
+the label zero belongs to \(P_LP_S\) by anchoring.
+
+There is also a useful primitive read at the repeated
+clock. In physical coordinates let the middle diagonal
+be \(a_m\ne0\) and the taps from the first pivot to
+the intervening row and from there to the last pivot
+be \(v,h\). Both strict taps are nonzero. Since
+\(u_r=u_m=G(x)\ne0\), the vanishing of \(Au\)
+through the last pivot forces \(v=-a_m\) and
+\(A_{s,r}=-h\).
+The weighted opposite first primitive restricted to
+the two copies of \(x\) consequently has opposite
+entries; neither is zero because the reflected
+middle transport gives a nonzero read proportional
+to \((y-x)h w_s\).
+Both copies are the entire nonliteral pool at \(x\).
+Their weighted scalar mean is zero, so the reduced
+opposite primitive constant coefficient satisfies
+\(K(x)=0\) (the sum of the pair weights is nonzero).
+Its cubic coefficient must be nonzero there;
+in the primitive reconstruction this also forces
+\(\mu\ne0\). This uses the actual repeated-stage
+block, not a condition on unrelated clock values.
+
+#### A complete origin gives a factored primitive
+
+If zero is a complete left clock, write the other
+complete left clock as \(a\ne0\). The actual first
+primitive vanishes on both copies of zero, \(a\),
+and \(x\). Its constant reduced coefficient
+is \(JG-\alpha\Pi\). Evaluation at zero forces
+\(\alpha=0\), since \(JG(0)=0\) and \(\Pi(0)\ne0\).
+As \(G\) vanishes at zero and \(a\) but not at \(x\),
+the scalar first primitive, up to a nonzero scale,
+has the exact form
+\[
+ F=JG=X^2(X-a)^2(X-x)(X-b),\qquad x\ne b.
+\]
+The remaining factor \(b\) need not be a clock.
+
+The actual seventh \(A(Cu)\) also vanishes at the
+three complete labels: on the strict prefix all
+\(u\) reads are zero, and in the middle block the
+two equal-clock contributions cancel exactly as
+for \(Au\).
+Its reduced scalar coefficient has the form
+\(J(XG)-D_6(\alpha_0+\alpha_1 X)\), with the usual
+Jacobi polynomial normalized monic; here \(\alpha_0=0\)
+by the same complete-zero read. Since
+\(J(XG)=XF-JF\), the remaining two complete labels
+force
+\[
+       aD_6(a)JF(x)-xD_6(x)JF(a)=0.
+\]
+This one condition remains valid for arbitrary
+positions of all the other clock labels.
+
+Two inventories are excluded exactly already:
+* \(a=1\), i.e. both literal labels are complete left;
+* \(x=1\), i.e. the repeated middle clock is one.
+
+In the first inventory the four distinct nonendpoint
+roots of
+\[
+ Q=(X-x)F'/[X(X-1)]
+\]
+belong to the degree-seven proper Jacobi clock hull.
+In the second inventory the four distinct proper roots
+of \(Q=F'/X\) belong to the same hull.
+In both cases the hull must be \(Q\) times a cubic.
+Since it is orthogonal to every degree-at-most-four
+polynomial under the weight \(X(1-X)\), the five-by-four
+matrix with entries
+\[
+        M_{ij}=\int_0^1 X^{i+j+1}(1-X)Q(X)\,dX,
+        \qquad 0\le i\le4,\quad 0\le j\le3
+\]
+must have rank less than four. This uses only exact
+ordinary scalar moments and the proper clock hull.
+
+Take the minors on rows \((0,1,2,3)\) and
+\((0,1,2,4)\) and their resultants with the displayed
+primitive condition, eliminating \(b\).
+After stripping only factors known nonzero from
+distinctness, \(F'(x)\ne0\), and nonvanishing of
+\(D_6\) at actual clocks, the two rational
+resultants have degrees \(32,32\) in \(x\) in the
+first inventory and \(36,36\) in \(a\) in the second.
+Each pair has constant gcd one. This is an exact
+characteristic-zero contradiction in each inventory.
+The shared replay is
+`ai-generated/tools/check-dirk14-pure-forward-complete-origin.py`.
+These are scoped exclusions only; the complete-origin
+inventory with the label one elsewhere, and split
+origin, are not excluded by them.

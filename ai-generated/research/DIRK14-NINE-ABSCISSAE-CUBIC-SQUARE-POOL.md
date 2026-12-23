@@ -6220,3 +6220,99 @@ zero split, the other split proper, and the
 literal terminal label complete on the left.
 No claim is made about the remaining one-pure
 or the two nonpure fifth cases.
+
+### The remaining one-pure case is impossible
+
+The complete left labels must now be \(1,a,b\) and
+the split labels \(0,z\), with all labels distinct.
+Put
+\[
+ \sigma=a+b,\quad \pi=ab,\quad
+ P=(X-1)(X^2-\sigma X+\pi),\quad G=PX(X-z).
+\]
+This normalizes the pure fifth. Both \(a,b\) are
+proper nonendpoint labels, so
+\(\pi(1-\sigma+\pi)(\sigma^2-4\pi)\ne0\).
+
+Use degree-two remainder columns modulo \(P\).
+Denote these columns for
+\[
+ J(PX^2),\quad J(PX),\quad D_6,\quad
+ J(PX^3),\quad XD_6
+\]
+by \(A_0,B_0,D_0,C_0,D_1\), respectively.
+The genuine primitive \(Au\) vanishes at the
+three complete left labels, so
+\[
+             A_0-zB_0-\alpha D_0=0.
+\]
+Evaluating at the complete label one and using
+\(D_6(1)\ne0\) eliminates \(\alpha\).
+Write \(\widetilde A,\widetilde B\) for the resulting
+columns, each obtained by subtracting the
+appropriate multiple of \(D_0\); their entries sum
+to zero. Thus the first two entries of
+\(\widetilde A-z\widetilde B\) must vanish.
+
+The genuine seventh \(A(Cu)\) also vanishes at
+the three complete left labels. Its scalar model
+is \(J(XG)\) minus an affine multiple of \(D_6\).
+It follows that
+\[
+          \det(C_0-zA_0,D_0,D_1)=0.
+\]
+These give three exact affine equations in the
+second split label \(z\), with coefficients in
+\(\mathbb Q[\sigma,\pi]\). Clear constant
+denominators and take the three two-column
+minors of their constant and linear coefficients.
+Remove factors of
+\(\pi(1-\sigma+\pi)(\sigma^2-4\pi)\), which
+cannot vanish for the actual distinct proper
+labels. The resulting polynomials have degrees
+\((5,9,9)\) in \(\pi\).
+The greatest common divisor of the resultants
+of the first with the other two in \(\pi\)
+is, up to a constant, irreducible of degree 51
+in \(\sigma\).
+
+Thus any candidate's \(\sigma\) is a zero of
+this irreducible polynomial. Work in its
+characteristic-zero number field.
+Modulo 1019 the value \(\sigma=215\) is a
+simple root. Multiply the three polynomials in
+\(\pi\) by all powers of \(\pi\) fitting degree
+at most eighteen. The coefficient rows on the
+positive powers of \(\pi\) have rank eighteen
+at this residue. The full rows vanish when
+\(\pi=834\). As the positive-power minor is
+nonzero in the number field, the actual value
+of \(\pi\) must lie in that field and specialize
+to 834. The three original affine equations in
+\(z\) have a nonzero linear coefficient at this
+residue and give \(z=528\). Hence the actual
+\(z\) likewise lies in the number field and
+specializes to 528; the denominators used to
+reconstruct these values are units at the
+selected residue.
+
+Finally \(a,b,z\) are three distinct proper
+Jacobi-hull labels. The coefficient columns of
+\(XD_6,D_6,D_5\) reduced modulo
+\((X^2-\sigma X+\pi)(X-z)\) must be dependent.
+Their determinant has value 865 modulo 1019 at
+\((\sigma,\pi,z)=(215,834,528)\).
+It is therefore nonzero in the characteristic-zero
+number field, contradicting that necessary
+dependence under every embedding.
+
+The exact replay is the second check under
+`--distinct-middle` in the shared primitive checker.
+The resultant gcd, irreducibility, positive-power
+rank, simple root, affine reconstruction and
+final nonvanishing are all checked. This completes
+the exclusion of **both the both-pure and one-pure
+cases of distinct adjacent middle pivots**. The
+remaining distinct-adjacent case has two nonzero
+cubic coefficients. No unrestricted stage-count
+consequence or Lean claim is made.

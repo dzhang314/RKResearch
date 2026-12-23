@@ -1956,6 +1956,95 @@ def check_distinct_center_one_pure_complete_origin():
     print("Distinct-center one-pure complete origin: exact gcd 1.")
 
 
+def check_distinct_center_one_pure_split_origin():
+    """Exclude the remaining one-pure distinct-center mask.
+
+    Complete left labels are 1,a,b, split labels 0,z. Work with
+    U=a+b and V=ab; all eliminations in Q[U,V] and the final
+    residue-field nonvanishing argument in the degree-51 number field.
+    """
+    U,V,z=sp.symbols("U V z")
+    P=(X-1)*(X**2-U*X+V)
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+
+    def column(f,h=P):
+        q=sp.Poly(sp.rem(sp.expand(f),sp.expand(h),X),X)
+        return sp.Matrix([q.nth(i) for i in range(3)])
+    A,B,D,C,DX=[column(f) for f in (
+        primitive(P*X**2),primitive(P*X),D6,
+        primitive(P*X**3),X*D6)]
+    # JG = A-z B modulo P. Remove the scalar square correction
+    # by its value at the complete label 1.
+    AA=A-D*sum(A)/D6.subs(X,1)
+    BB=B-D*sum(B)/D6.subs(X,1)
+    L=sp.Matrix.hstack(C,D,DX).det()
+    M=sp.Matrix.hstack(A,D,DX).det()
+    def numerator(f):
+        num,den=sp.fraction(sp.cancel(f))
+        assert not den.free_symbols
+        return sp.expand(num)
+    eq=[sp.Poly(numerator(AA[i]-z*BB[i]),z) for i in (0,1)]
+    eq.append(sp.Poly(numerator(L-z*M),z))
+    assert all(q.degree()==1 for q in eq)
+
+    # The three two-column minors eliminate the remaining split z.
+    # Removing factors of the following polynomial is allowed because
+    # a,b are distinct proper labels, neither zero nor one.
+    forbidden=sp.Poly(V*(1-U+V)*(U**2-4*V),U,V,domain=sp.QQ)
+    minors=[]
+    for i,j in combinations(range(3),2):
+        q=sp.Poly(eq[i].nth(0)*eq[j].nth(1)-
+                  eq[j].nth(0)*eq[i].nth(1),U,V,domain=sp.QQ)
+        while True:
+            g=sp.gcd(q,forbidden)
+            if g.total_degree()==0:break
+            q=q.exquo(g)
+        minors.append(q.as_expr())
+    resultants=[sp.resultant(minors[0],q,V) for q in minors[1:]]
+    Pu=sp.Poly(sp.gcd(*resultants),U,domain=sp.QQ).monic()
+    assert Pu.degree()==51 and Pu.is_irreducible
+
+    # Work over Q[U]/(Pu). A common root of the remainders in V
+    # determines its powers uniquely: a nonzero positive-power
+    # minor is established by reduction at a simple root mod 1019.
+    from flint import nmod_mat
+    prime,uu,vv,zz=1019,215,834,528
+    def red(v):
+        v=sp.Rational(v)
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
+    assert red(Pu.eval(uu))==0
+    assert red(Pu.diff().eval(uu))!=0
+    assert int(forbidden.eval({U:uu,V:vv}))%prime
+    degree=18
+    rows=[]
+    for q in minors:
+        pol=sp.Poly(q,V)
+        assert pol.degree()<=degree
+        for k in range(degree-pol.degree()+1):
+            rows.append([red(pol.nth(j-k).subs(U,uu))
+                         if 0<=j-k<=pol.degree() else 0
+                         for j in range(degree+1)])
+    assert nmod_mat([row[1:] for row in rows],prime).rank()==degree
+    assert all(sum(c*pow(vv,j,prime) for j,c in enumerate(row))%prime==0
+               for row in rows)
+    # This gives V uniquely in the number field. A coefficient of z
+    # is a unit at the residue and hence is nonzero in that field.
+    values=[(red(q.nth(0).subs({U:uu,V:vv})),
+             red(q.nth(1).subs({U:uu,V:vv}))) for q in eq]
+    assert any(b for a,b in values)
+    assert all((a+b*zz)%prime==0 for a,b in values)
+
+    # The three proper labels a,b,z determine a singular Jacobi
+    # hull matrix. Its determinant is nonzero in the number field:
+    # the computed residue of its value at the unique V,z is nonzero.
+    hull=(X**2-U*X+V)*(X-z)
+    cols=[column(f,hull) for f in (X*D6,D6,D5)]
+    H=sp.Matrix.hstack(*cols).det()
+    assert red(H.subs({U:uu,V:vv,z:zz}))==865
+    print("Distinct-center one-pure split origin: degree-51 field excluded.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -1983,6 +2072,7 @@ if __name__ == "__main__":
         check_shared_generic_center_finiteness(pow(2,-1,1009))
     if "--distinct-middle" in argv:
         check_distinct_center_one_pure_complete_origin()
+        check_distinct_center_one_pure_split_origin()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

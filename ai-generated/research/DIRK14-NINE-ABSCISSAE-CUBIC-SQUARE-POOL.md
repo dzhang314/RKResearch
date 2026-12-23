@@ -10050,3 +10050,100 @@ chart cannot be physical rows 10 and 11
 simultaneously. The separated-middle
 chart and the unrestricted DIRK14
 stage bound remain open.
+
+## The sixth and seventh pivots sharpen the middle localization
+
+**Result.** In the exact-eight, interior-Schur-rank-zero, width-twenty
+nine-clock square-leak chart, the middle interior zeros satisfy
+\(9\le r_3\le10<r_4\le12\). Together with the adjacent-middle
+exclusion, the remaining ordered positions are \((9,11),(9,12),(10,12)\).
+Reflection exchanges the first and last of these. This is a necessary
+condition in the stated chart, not an unrestricted DIRK14 bound.
+
+We use the same polynomial-pair module argument as in the earlier
+middle localization, but one grade higher. Assume \(r_4\ge13\)
+and take the actual sixth kernel column \(u=u_4\), starting at
+\(r_4\), and seventh kernel column \(u_5\), starting at \(r_5\).
+The prefix strictly before \(r_4\) contains at least eleven active
+rows. Write the actual sixth in its unreduced form
+\[
+ u=P(C)\mathbf1+d\,p(C)+\alpha d^2,
+ \qquad \deg P\le6,\quad\deg p\le3,\quad P(0)=0.
+\]
+Here and below products with \(d\) are entrywise. Its reduced pair
+on the active rows is \((G,S)=(P-\alpha\Pi,p+\alpha\Sigma)\).
+For any seventh vanishing on the same strict prefix, its reduced
+pair \((R,T)\) has degrees at most \((7,4)\).
+The determinant \(GT-SR\) has degree at most ten, and each prefix
+row contributes a zero, counting both rows of a complete pair as a
+double zero. It therefore vanishes identically.
+
+The sixth has a nonzero reduced pair: otherwise
+\(P=\alpha\Pi\) and the anchor \(P(0)=0\), with \(\Pi(0)\ne0\),
+give \(P=p=\alpha=0\).
+As in the earlier middle localization, divide this pair by its
+gcd and multiply by the product of the distinct prefix labels
+at which its primitive pair does not vanish on every prefix row.
+The resulting minimal pair \((G_*,S_*)\) generates all polynomial
+pairs vanishing on the prefix and proportional to \((G,S)\).
+Put \(t=\max(\deg G_*,3+\deg S_*)\), omitting zero components.
+Then \(t\le6\).
+
+If \(t\le5\), the norm
+\[
+ G_*^2+\Sigma G_*S_*+\Pi S_*^2
+\]
+has degree at most ten and at least eleven zeros with multiplicity,
+so vanishes identically. Consequently \(S_*\ne0\) and
+\(h=-G_*/S_*\) is a polynomial, since it satisfies the monic
+equation \(h^2-\Sigma h+\Pi=0\).
+The pair law \(\Pi=\eta D_6\), with its six distinct proper roots,
+and \(\deg\Sigma\le3\) imply that \(h\) and \(\Sigma-h\)
+are cubics, each with three distinct nonzero roots.
+
+The actual primitive \(Au\) also vanishes on the strict prefix.
+Its unreduced scalar model is \(JP\) and its reduced scalar
+part has form \(JP-Q\Pi\), \(\deg Q\le1\).
+Both reduced scalar parts, \(G\) and \(JP-Q\Pi\), are
+divisible by \(h\) by proportionality. Since \(h\mid\Pi\),
+both \(P\) and \(JP\) are divisible by \(h\).
+Furthermore \(P\ne0\): if \(P=0\), the eleven zero active
+reads include a complete pair, whose unequal cubic values force
+\(\alpha=0\) because \(\Pi\) is nonzero at every active label.
+Then the at least six distinct prefix labels force \(p=0\).
+Thus the primitive \(JP\) is nonzero, with double zeros at the
+three roots of \(h\) and at zero, using \((JP)'=P\) and
+\(P(0)=JP(0)=0\). This contradicts \(\deg JP\le7\).
+
+It follows that \(t=6\). Every prefix-zero seventh has its
+reduced pair equal to an affine polynomial times the reduced
+pair of \(u\). In particular \(Au\) and \(u_5\) have this form.
+The forward literal origin read is zero throughout, so the only
+possible correction in the full vectors is a multiple of
+\(e_{20}\). Put \(x=c_{r_4}\).
+Since \(Au\) and \(u_5\) vanish at \(r_4\), whereas
+\(u_{r_4}\ne0\), their affine factors vanish at \(x\). Thus, with
+\(v=(C-xI)u\),
+\[
+ Au=\beta v+\gamma e_{20},\qquad
+ u_5=\delta v+\epsilon e_{20}.
+\]
+The nonzero pivot read of \(u_5\) at \(r_5<20\) implies
+\(\delta\ne0\), and that \(v\) starts exactly at \(r_5\).
+In particular \(c_{r_5}\ne x\). The zero diagonal at \(r_5\)
+forces \((Av)_{r_5}=0\).
+
+Use the actual commutator equation \(Lu=0\), with
+\(L=CA-AC-A^2\), and the literal terminal relations
+\(Ae_{20}=0\), \(Ce_{20}=e_{20}\). Substitution gives
+\[
+ (1+\beta)Av=\beta(C-xI)v+\gamma(1-x)e_{20}.
+\]
+Evaluation at \(r_5\) forces \(\beta=0\).
+Hence \(Au=\gamma e_{20}\). The true scalar model of
+\(e_{20}\) in the seventh space is proportional to \(XD_6\),
+which has a simple zero at zero, while \(JP\) has a double
+zero there. Taking scalar models forces \(\gamma=0\) and
+\(P=0\), contradicting the preceding nonzero-model argument.
+This rules out \(r_4\ge13\). Paid reflection rules out
+\(r_3\le8\), proving the sharper localization.

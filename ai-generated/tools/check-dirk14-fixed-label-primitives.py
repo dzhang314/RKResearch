@@ -2806,21 +2806,27 @@ def check_proper_hull_endpoint_functionals():
     print("Jacobi remainder endpoint functionals: thirteen exact scalar moment identities.")
 
 
-def proper_scalar_fixed_hull_rank_mod(Ps,D5,D6,D,prime):
-    """Linear rank test when both distinct middle labels are proper.
-
-    The two middle labels determine the entire proper Jacobi hull;
-    no unknown affine multiplier in the remainder test is needed.
-    """
-    from flint import nmod_poly,nmod_mat
+def proper_scalar_hull_from_middle_mod(D5,D6,D,prime):
+    """Proper Jacobi hull numerator determined by two distinct middle labels."""
+    from flint import nmod_poly
     X=nmod_poly([0,1],prime)
     a,b,c=D6%D,D5%D,(X*D6)%D
     de=(int(a[0])*int(b[1])-int(a[1])*int(b[0]))%prime
     if not de:return None
     tn=(int(c[0])*int(b[1])-int(c[1])*int(b[0]))%prime
     kn=(int(a[0])*int(c[1])-int(a[1])*int(c[0]))%prime
-    hull=X*(X-1)*(de*X*D6-tn*D6-kn*D5)
-    assert hull%D==0
+    proper=de*X*D6-tn*D6-kn*D5
+    assert proper%D==0
+    return proper
+
+
+def proper_scalar_fixed_hull_rank_mod(Ps,D5,D6,D,prime):
+    """Linear rank test on the full hull determined by the middle labels."""
+    from flint import nmod_poly,nmod_mat
+    X=nmod_poly([0,1],prime)
+    proper=proper_scalar_hull_from_middle_mod(D5,D6,D,prime)
+    if proper is None:return None
+    hull=X*(X-1)*proper
     rem=[f%hull for f in Ps]
     return nmod_mat([[int(f[i]) if i<=f.degree() else 0 for f in rem]
                      for i in range(hull.degree())],prime).rank()
@@ -2893,6 +2899,24 @@ def proper_scalar_split_kernel_match_mod(F,K,D,D5,D6,x,y,prime):
                   (u[2]*v[1]-u[3]*v[0])%prime)
 
 
+
+
+def proper_scalar_split_fifth_rank_mod(F,G,H,D,D5,D6,x,prime):
+    """Compare GH and the recovered cubic product on the proper split labels."""
+    from flint import nmod_poly,nmod_mat
+    X=nmod_poly([0,1],prime)
+    L=proper_scalar_split_pencil_mod(F,D,D5,D6,x,0,prime)
+    proper=proper_scalar_hull_from_middle_mod(D5,D6,D,prime)
+    if L is None or L.rank()!=3 or proper is None:return None
+    U,n=L.nullspace()
+    assert n==1
+    p=nmod_poly([int(U[i,0]) for i in range(2)],prime)
+    s=nmod_poly([int(U[i,0]) for i in range(2,4)],prime)
+    Q,e=divmod(proper,D)
+    g,eg=divmod(G,X);h,eh=divmod(H,X-1)
+    if e or eg or eh or Q.degree()!=5 or not p or not s:return None
+    A,B=(g*h)%Q,(D6*p*s)%Q
+    return nmod_mat([[int(A[i]),int(B[i])] for i in range(5)],prime).rank()
 
 def proper_scalar_center_from_split_mod(F,D5,D6,x,prime):
     """Recover kappa and second middle factor from one forward primitive.

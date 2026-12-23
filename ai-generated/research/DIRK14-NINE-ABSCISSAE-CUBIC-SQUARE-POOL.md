@@ -9466,3 +9466,43 @@ with a guaranteed nonzero pivot.
 This formulation requires neither
 the three-row differentiated primitive
 pencil nor a choice of its pivot row.
+
+
+### Recovering the fifth mixed-product direction from the left pencil
+
+The causal support of the product of the
+two actual fifths gives another linear
+test in the five-split chart. At a
+noncentral proper split label, both
+physical products vanish. Their weighted
+sum is
+\(\beta_z(GH-\Pi pq)(z)\), by the
+zero cubic mean and the pair's square
+pool. Since \(\beta_z\ne0\), and the
+literal endpoint factors are nonzero
+at these five labels, their hull \(Q\)
+divides
+\[
+                          gh-\eta D_6 p_0q_0 .
+\]
+By rigid coefficient allocation,
+\(s_0\) is a nonzero scalar multiple of
+\(q_0\). By the unique split-pencil
+kernel, the direction of the polynomial
+\(p_0s_0\) is already known from the
+forward scalar model. Therefore the
+two remainder vectors
+\[
+                gh\bmod Q,\qquad D_6p_0s_0\bmod Q
+\]
+must be proportional. It is not necessary
+to introduce an arbitrary quadratic
+multiplier of \(D_6\) in this test.
+
+The shared utility
+\texttt{proper\_scalar\_split\_fifth\_rank\_mod}
+implements this condition. For the
+exploratory residue models at \(x=64\)
+and \(x=592\) modulo 1009, the rank is
+two. These residue checks are not
+a new exact projection certificate.

@@ -3201,6 +3201,7 @@ def check_distinct_middle_both_proper_single_zero_pivot():
                 assert ev(sp.cancel(T[i,0]*T[j,1]-T[j,0]*T[i,1])).is_zero()
     print("Single-zero first center pivot: degree-14 hull exclusion "
           "and degree-45 deficient-center component.")
+    return {f.degree():f.monic() for f,_ in factors}
 
 def check_distinct_middle_both_proper_single_zero_moment_pivot():
     """The first four rows and columns give a nonzero opposite pivot."""
@@ -3244,6 +3245,284 @@ def check_distinct_middle_both_proper_single_zero_moment_pivot():
                    sp.Rational(143,5)}
     print("Single-zero first moment pivot: four low-degree rational "
           "opposite models and degree-10/30 hull exclusions.")
+    return {f.degree():f.monic() for f,_ in factors if f.degree()>1}
+
+def single_zero_right_norm_data():
+    """Exact finite-algebra norm of a necessary both-right partner equation.
+
+    Work over QQ(d), with a fixed free moment algebra of dimension 12.
+    Singular supplies exact division and explicit lifts into the moment
+    ideal. FLINT computes the cleared polynomial determinant.
+    """
+    import os,shutil,subprocess,tempfile
+    from flint import fmpq,fmpq_mpoly_ctx,fmpz_poly
+    a,b,d=sp.symbols("a b d")
+    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    A=proper_primitive_pencil(F);B=A[[0,1,5],[2,3,4]]
+    T=(A[[2,3,4],[0,1,5]]-A[[2,3,4],[2,3,4]]*B.inv()*A[[0,1,5],[0,1,5]]
+       ).applyfunc(lambda q:sp.cancel(d*q))
+    Q=fmpq_mpoly_ctx.get(("a","b","d"),"lex")
+    def fl(f):
+        return Q.from_dict({t:fmpq(int(c.p),int(c.q)) for t,c in
+                            sp.Poly(f,a,b,d,domain=sp.QQ).terms()})
+    delta=fl(T[:2,:2].det())
+    sn=fl(-T[0,2]*T[1,1]+T[1,2]*T[0,1])
+    pn=fl(-T[0,0]*T[1,2]+T[1,0]*T[0,2])
+    common=delta.gcd(sn).gcd(pn)
+    assert common.total_degree()==1
+    assert common%fl(d)==0
+    delta,sn,pn=delta/common,sn/common,pn/common
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
+    def rem(P):
+        # Homogeneous remainders modulo X^2-(sn/delta)X+pn/delta.
+        # Only powers of the already nonzero delta and rational
+        # constants are introduced.
+        f=sp.Poly(P,X,a,b,d,domain=sp.QQ).clear_denoms()[1].as_expr()
+        coeff=sp.Poly(f,X)
+        A=Q.constant(0);B=Q.constant(0);Z=Q.constant(1)
+        for i in reversed(range(coeff.degree()+1)):
+            A,B=fl(coeff.nth(i))*Z-pn*B,delta*A+sn*B
+            Z*=delta
+        return A,B
+    D0,D1=rem(D6)
+    C=M[:4,:]
+    cofs=[(-1)**i*C[:,[j for j in range(5) if j!=i]].det(method="domain-ge")
+          for i in range(5)]
+    H=(X-1)*sum(q*X**i for i,q in enumerate(cofs))
+    K=primitive(H).subs(X,1)-primitive(H)
+    A0,A1=rem(K)
+    E=A0*D1-A1*D0
+    # The first center and moment pivots are already known nonzero.
+    while True:
+        g=E.gcd(delta)
+        if g.is_constant():break
+        E=E/g
+    E=E/E.leading_coefficient()
+    assert E.total_degree()==29
+    eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+    polynomials=[str(sp.Poly(q,a,b,d,domain=sp.QQ).clear_denoms()[1]
+                     .as_expr()).replace("**","^") for q in eq]
+    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
+    assert singular, "The QQ(d) norm check requires Singular (RK_SINGULAR)."
+
+    # Verify exact lifts of both bases into I. To specialize division,
+    # record all nonconstant denominators of their coefficients and of
+    # the lifts, and the leading coefficients of the bases. The lex
+    # leading a coefficient is not a division guard here; that relation
+    # is only used at the final good residue.
+    script=("ring rr=(0,d),(a,b),dp;\noption(redSB);\n"
+            "ideal I="+",".join(polynomials)+";\n"
+            'ideal G=std(I);\nshort=0;\nprint("DIM:"+string(vdim(G)));\n'
+            'matrix C=lift(I,G);matrix B[1][size(I)]=I;'
+            'matrix GG[1][size(G)]=G;matrix EE=B*C-GG;\n'
+            'int i,j;int ok=1;poly f;number c;\n'
+            'for(j=1;j<=size(G);j++){if(EE[1,j]!=0){ok=0;};};\n'
+            'print("DP_LIFT:"+string(ok));\n'
+            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
+            'f=C[i,j];while(f!=0){c=denominator(leadcoef(f));'
+            'print("GUARD:"+string(c));f=f-lead(f);};};};\n'
+            'for(i=1;i<=size(G);i++){'
+            'print("GUARD:"+string(numerator(leadcoef(G[i]))));'
+            'f=G[i];while(f!=0){print("GUARD:"+string(denominator(leadcoef(f))));'
+            'f=f-lead(f);};};\n'
+            'ideal K=kbase(G);int hasone=0;for(i=1;i<=size(K);i++){'
+            'if(K[i]==1){hasone=1;};};print("ONE:"+string(hasone));\n'
+            'poly E=reduce('+str(E)+',G);\n'
+            'for(i=1;i<=size(K);i++){f=reduce(E*K[i],G);'
+            'for(j=1;j<=size(K);j++){c=0;poly F=f;while(F!=0){'
+            'if(leadmonom(F)==K[j]){c=leadcoef(F);break;};F=F-lead(F);};'
+            'kill F;print("ENTRY:"+string(j)+":"+string(i)+":"+'
+            'string(numerator(c))+":"+string(denominator(c)));};};\n'
+            'ring rl=(0,d),(a,b),lp;ideal L=fglm(rr,G);short=0;\n'
+            'ideal II=fetch(rr,I);matrix C=lift(II,L);'
+            'matrix B[1][size(II)]=II;matrix LL[1][size(L)]=L;matrix EE=B*C-LL;\n'
+            'int i,j;int ok=1;poly f;number c;\n'
+            'for(j=1;j<=size(L);j++){if(EE[1,j]!=0){ok=0;};};'
+            'print("LEX_LIFT:"+string(ok));\n'
+            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
+            'f=C[i,j];while(f!=0){print("LEXGUARD:"+string(denominator(leadcoef(f))));'
+            'f=f-lead(f);};};};\n'
+            'for(i=1;i<=size(L);i++){print("LEX:"+string(L[i]));f=L[i];'
+            'while(f!=0){print("LEXGUARD:"+string(denominator(leadcoef(f))));'
+            'f=f-lead(f);};};\nquit;\n')
+    with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as file:
+        file.write(script);file.flush()
+        run=subprocess.run([singular,"-q",file.name],check=True,
+                           capture_output=True,text=True)
+    lines=run.stdout.splitlines()
+    assert "?" not in run.stdout
+    assert all(t in lines for t in ("DIM:12","DP_LIFT:1","LEX_LIFT:1","ONE:1"))
+    def zpoly(text):
+        p=sp.Poly(sp.sympify(text.replace("^","**")),d,domain=sp.ZZ)
+        return fmpz_poly([int(p.nth(i)) for i in range(p.degree()+1)])
+    quadratic=fl(2430*d**2-130977*d+847847)
+    cubic=fl(2430*d**3+2166021*d**2+17177160*d-716430715)
+    guards=[zpoly(str(d)),zpoly(str(quadratic)),zpoly(str(cubic))]
+    def supported(poly,allowed):
+        assert not poly.is_zero()
+        while poly.degree()>0:
+            g=fmpz_poly([1])
+            for q in allowed:
+                g*=poly.gcd(q)
+            # Recompute one factor at a time, in case they overlap.
+            if g.degree()==0:return False
+            g=poly.gcd(g)
+            poly=poly//g
+        return True
+    for line in lines:
+        if line.startswith("GUARD:"):
+            assert supported(zpoly(line[6:]),guards)
+        elif line.startswith("LEXGUARD:"):
+            assert supported(zpoly(line[9:]),guards[:1])
+    lex=[sp.Poly(sp.sympify(l[4:].replace("^","**")),a,b,d,domain=sp.QQ)
+         for l in lines if l.startswith("LEX:")]
+    assert len(lex)==2 and lex[0].degree_list()[:2]==(0,12)
+    assert lex[1].degree(a)==1
+    assert sp.Poly(lex[1].as_expr(),a).LC().free_symbols<={d}
+    matrix=[[None]*12 for _ in range(12)]
+    for line in lines:
+        if line.startswith("ENTRY:"):
+            _,i,j,n,q=line.split(":")
+            matrix[int(i)-1][int(j)-1]=(zpoly(n),zpoly(q))
+    assert all(e is not None for row in matrix for e in row)
+    integer=[]
+    for row in matrix:
+        den=fmpz_poly([1])
+        for n,q in row:
+            assert supported(q,guards)
+            den=den*q//den.gcd(q)
+        integer.append([n*(den//q) for n,q in row])
+        common=integer[-1][0]
+        for v in integer[-1][1:]:common=common.gcd(v)
+        assert common.degree()==0
+        integer[-1]=[v//common for v in integer[-1]]
+    # Fraction-free exact polynomial determinant.
+    previous=fmpz_poly([1]);sign=1
+    for k in range(11):
+        if not integer[k][k]:
+            i=next(i for i in range(k+1,12) if integer[i][k])
+            integer[k],integer[i]=integer[i],integer[k];sign=-sign
+        pivot=integer[k][k]
+        for i in range(k+1,12):
+            for j in range(k+1,12):
+                numerator=pivot*integer[i][j]-integer[i][k]*integer[k][j]
+                q,r=divmod(numerator,previous)
+                assert not r
+                integer[i][j]=q
+        for i in range(k+1,12):integer[i][k]=fmpz_poly()
+        previous=pivot
+    det=integer[-1][-1]*sign
+    assert det.degree()==678
+    factors=det.factor()[1]
+    assert sorted((p.degree(),e) for p,e in factors)==[
+        (1,299),(2,12),(10,1),(14,5),(30,1),(245,1)]
+    def sympoly(f):
+        return sp.Poly.from_list(list(reversed(list(map(int,f)))),d,
+                                 domain=sp.QQ).monic()
+    factors={f.degree():sympoly(f) for f,e in factors}
+    assert factors[1].as_expr()==d
+    assert factors[2]==sympoly(guards[1])
+    return factors,lex,E,guards
+
+def check_distinct_middle_both_proper_single_zero_both_right(
+        center_factors=None,moment_factors=None):
+    """Exclude the last single-zero inventory by a verified curve norm."""
+    from flint import nmod_poly
+    a,b,d=sp.symbols("a b d")
+    if center_factors is None:
+        center_factors=check_distinct_middle_both_proper_single_zero_pivot()
+    if moment_factors is None:
+        moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot()
+    factors,lex,E,guards=single_zero_right_norm_data()
+    assert factors[14]==center_factors[14]
+    assert factors[10]==moment_factors[10]
+    assert factors[30]==moment_factors[30]
+    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+
+    def red(q,prime):
+        q=sp.Rational(q)
+        assert int(q.q)%prime
+        return int(q.p)*pow(int(q.q),-1,prime)%prime
+
+    # The two nonliteral guard factors, which can obstruct
+    # the specialization of the moment-basis lifts and divisions,
+    # are treated separately without using the norm.
+    for guard,degree,prime,aa in ((guards[1],24,1013,999),
+                                   (guards[2],36,1019,227)):
+        guard=sp.Poly.from_list(list(reversed(list(map(int,guard)))),d,domain=sp.QQ)
+        G=sp.groebner(eq+[guard.as_expr()],d,b,a,
+                      domain=sp.QQ,order="grevlex")
+        assert G.is_zero_dimensional
+        L=G.fglm("lex")
+        assert len(L.polys)==3
+        q=sp.Poly(L.exprs[-1],a,domain=sp.QQ)
+        assert q.degree()==degree and q.is_irreducible
+        def ev(p):
+            p=sp.Poly(p,a,domain=sp.QQ)
+            return int(nmod_poly([red(p.nth(i),prime) for i in range(p.degree()+1)],
+                                 prime)(aa))
+        assert ev(q.as_expr())==0
+        vals=[]
+        for v,p in zip((d,b),L.exprs[:-1]):
+            assert p.free_symbols<={v,a}
+            assert sp.Poly(p,v).degree()==1 and sp.Poly(p,v).LC()==1
+            vals.append(ev(-p.subs(v,0)))
+        dd,bb=vals;cc=(-1-aa-bb-dd)%prime
+        FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
+        assert proper_scalar_hull_rank_mod(
+            [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+        print(f"Single-zero both-right guard: degree {degree}, "
+              f"residue ({prime},{aa}), hull rank 15/15.")
+
+    # After excluding the norm factors 10,14,30 (the fixed-pivot
+    # exceptions), d=0 and the two guard factors, only the irreducible
+    # degree-245 norm factor remains. Recover a,b at a good residue
+    # via the two lex relations whose exact lifts were verified.
+    q=factors[245]
+    assert q.is_irreducible
+    prime,dd=1019,874
+    def dp(p):
+        return nmod_poly([red(p.nth(i),prime) for i in range(p.degree()+1)],prime)
+    assert dp(q)(dd)==0
+    def spec(poly):
+        out={}
+        for (i,j,k),c in poly.terms():
+            out[i,j]=(out.get((i,j),0)+red(c,prime)*pow(dd,k,prime))%prime
+        return out
+    L1,L2=map(spec,lex)
+    def bpoly(terms):
+        return nmod_poly([terms.get((0,i),0)
+                          for i in range(max(i for _,i in terms)+1)],prime)
+    B=bpoly(L1);A0=bpoly(L2);A1=L2[1,0]
+    assert B.degree()==12 and A1
+    A=(-A0*pow(A1,-1,prime))%B
+    # In the actual degree-245 field, B can be made monic and the
+    # second relation eliminates a. The E multiplication map in
+    # that finite free algebra has a one-dimensional quotient
+    # at this residue. Any actual solution makes the quotient
+    # nonzero, so it is one-dimensional in the number field too.
+    Bb=nmod_poly([0,1],prime)
+    powsA=[nmod_poly([1],prime)];powsB=powsA.copy()
+    terms=E.to_dict()
+    for i in range(max(t[0] for t in terms)):powsA.append(powsA[-1]*A%B)
+    for i in range(max(t[1] for t in terms)):powsB.append(powsB[-1]*Bb%B)
+    R=nmod_poly([],prime)
+    for (i,j,k),c in terms.items():
+        R=(R+powsA[i]*powsB[j]*(red(sp.Rational(str(c)),prime)
+                               *pow(dd,k,prime)%prime))%B
+    g=B.gcd(R)
+    assert g.degree()==1
+    bb=-int(g[0])*pow(int(g[1]),-1,prime)%prime
+    aa=int(A(bb));cc=(-1-aa-bb-dd)%prime
+    FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
+    assert proper_scalar_hull_rank_mod(
+        [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+    print("Both proper, single zero, both right: exact degree-678 "
+          "norm determinant; degree-245 factor, residue gcd degree one "
+          "and hull rank 15/15. Single-zero chart excluded.")
 
 
 if __name__ == "__main__":
@@ -3285,8 +3564,9 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_single_zero_exceptional()
         check_distinct_middle_both_proper_single_zero_both_left()
         check_distinct_middle_both_proper_single_zero_one_left()
-        check_distinct_middle_both_proper_single_zero_pivot()
-        check_distinct_middle_both_proper_single_zero_moment_pivot()
+        center_factors=check_distinct_middle_both_proper_single_zero_pivot()
+        moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot()
+        check_distinct_middle_both_proper_single_zero_both_right(center_factors,moment_factors)
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

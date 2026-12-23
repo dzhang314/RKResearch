@@ -7886,3 +7886,203 @@ These results permit a single rational
 coordinate chart for the remaining
 both-right partner case instead of a
 union over pivot possibilities.
+
+### A single vanishing opposite endpoint: the last both-right inventory
+
+The remaining single-zero case has both
+middle partners on the right, zero
+complete on the left, and no complete
+right label. One is split, so
+\(\beta\ne0\), although the following
+elimination does not need this last
+nonzero guard.
+
+The two proper middle labels are roots
+of \(T=K-\beta D_6\). Consequently the
+two remainders of \(K,D_6\) modulo
+\(D=X^2-SX+P\) must be proportional.
+We compute this determinant on the
+single-zero moment curve, using the
+two now-fixed nonsingular pivots.
+
+Specifically, write
+\[
+ F=X^2+aX^3+bX^4-(1+a+b+d)X^5+dX^6.
+\]
+The first two projected primitive rows
+give \(S=s/\Delta\), \(P=p/\Delta\),
+with \(\Delta\ne0\); the opposite model
+is the signed cofactor vector of the
+first four moment rows. The coefficient
+of its highest power is nonzero.
+Compute remainders of \(K,D_6\) by
+homogeneous Horner recursion, using
+\(\Delta X^2=sX-p\), then take their
+two-column determinant.
+After removing only factors of the
+nonzero \(\Delta\), this gives a
+necessary polynomial equation
+\(E(a,b,d)=0\) of total degree 29.
+
+A direct exact elimination of this
+relatively large polynomial is avoidable.
+Instead consider the moment ideal
+\(I\) over \(\mathbb Q(d)[a,b]\).
+Its rational standard basis has
+quotient dimension 12. In its
+standard-monomial basis, form the
+multiplication matrix of \(E\).
+The lifts of the basis generators
+into the original moment ideal are
+verified by exact polynomial
+multiplication. Specialization of
+these identities and of the
+basis divisions is valid when
+\[
+ d\bigl(2430d^2-130977d+847847\bigr)
+  \bigl(2430d^3+2166021d^2+17177160d-716430715\bigr)
+ \ne0.
+\]
+Indeed, the checker verifies that
+every nonconstant coefficient
+denominator, lift denominator and
+leading coefficient needed for
+these exact divisions has factors
+only among these three polynomials.
+In particular this argument does
+not assume the specialized
+standard-monomial basis remains a
+basis of the specialized ideal.
+
+At any actual candidate outside
+these guards the monomial
+evaluation vector is nonzero
+(it includes the constant one).
+The multiplication relations of
+\(E\), together with \(E=0\),
+make it a left kernel vector of
+the specialized matrix. Clear its
+row denominators and compute the
+integer polynomial determinant by
+fraction-free elimination. Its
+degree is 678, and the irreducible
+factor degrees and multiplicities
+are
+\[
+ (1,299),\ (2,12),\ (10,1),\ (14,5),
+ \ (30,1),\ (245,1).
+\]
+The linear factor is \(d\); the
+quadratic is the guard above.
+The factors of degrees 10 and 30
+are exactly the previously excluded
+moment-pivot factors, and the
+degree-14 factor is exactly the
+excluded center-pivot factor.
+Equality of the normalized
+irreducible polynomials, rather
+than just their degrees, is
+checked.
+
+It remains to exclude the two
+nonliteral guard factors and the
+degree-245 norm factor.
+For each guard, add its equation
+directly to the original moment
+minors, without using the norm.
+The exact lexicographic bases
+have irreducible degrees 24
+and 36, in \(a\), respectively.
+At residues \((1013,999)\) and
+\((1019,227)\) their recovered
+scalar models give degree-four
+homogeneous hull ranks 15/15.
+Both are impossible.
+
+For the degree-245 factor, use
+the exact lexicographic basis
+of the moment ideal over
+\(\mathbb Q(d)\), whose lifts
+into the original ideal have
+denominators supported only at
+\(d=0\). It consists of a
+degree-twelve polynomial in
+\(b\) and a second polynomial
+linear in \(a\) with coefficient
+depending only on \(d\).
+At the good residue
+\(d=874\) modulo 1019, both
+leading coefficients are nonzero.
+Thus in the degree-245 number
+field the first polynomial can
+be made monic, and the second
+eliminates \(a\).
+
+Substitution of that expression
+for \(a\) into \(E\) gives a
+multiplication map in the finite
+free algebra defined by the
+monic degree-twelve polynomial.
+At the indicated residue, the
+gcd has degree one. Therefore
+the corresponding multiplication
+matrix has rank at least eleven
+in the original number field.
+An actual solution requires a
+nonzero quotient, hence that
+quotient has dimension exactly
+one. Its normalized evaluation
+functional is determined by a
+nonzero residue minor, since the
+residue gcd is linear. The
+possible normalized coefficients
+therefore reduce to
+\[
+                  (a,b,c,d)=(652,938,592,874).
+\]
+Recover the center parameters
+and the opposite polynomial
+using the same exact linear
+systems as above. At this
+residue the hull equations in
+\((t,e,f)\), with
+\(P_{\rm hull}=tFK-eDGH-fFD_6\),
+again have degree-four rank
+15/15. The full rank in the
+original number field contradicts
+\(t=1\).
+
+The exact replay
+`check_distinct_middle_both_proper_single_zero_both_right`
+constructs the moment-basis lifts,
+the norm matrix and polynomial
+determinant, verifies its factor
+identifications, handles both
+guard fields, and checks the
+degree-245 residue quotient and
+hull rank. It requires Singular
+for the exact rational-function
+basis calculations, with
+`RK_SINGULAR` as the optional
+executable override; FLINT is
+used for the polynomial
+fraction-free determinant.
+There is no unchecked rational
+parametrization or inference
+from an empty finite-field
+point set.
+
+Together with the preceding
+exclusions, this eliminates
+**every single-zero opposite
+endpoint configuration** in the
+adjacent distinct middle-clock
+chart. Simultaneously zero
+opposite endpoint values were
+also excluded earlier. The
+remaining proper nonmonomial
+chart therefore has both
+\(F(1)\ne0\) and \(K(0)\ne0\).
+The unrestricted DIRK14 bound
+is not changed by this scoped
+result.

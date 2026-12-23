@@ -11543,3 +11543,71 @@ the two clock/primitive images may be observable
 only on a smaller subspace, and invertibility
 of the interior primitive by itself does not
 justify division by the moment matrix.
+
+### Singular two-row moment pencil and a shifted disjoint primitive
+
+If the two-row moment matrix \(M_0\) is singular,
+at least one of the physical two-by-two read matrices
+\(U_I,W_I\) is singular (every interior weight is
+nonzero). Reflect as necessary and suppose \(U_I\)
+is singular. Use the normalized forward interior
+vectors \(k,\zeta\) of the block transport formula.
+
+If \(k=0\), that formula gives \(T\zeta=0\),
+hence \(\zeta=0\) by the nonzero interior diagonals.
+Therefore any nonzero value of \(u_I\) must lie at
+an interior clock equal to \(x\). If no such repeat
+exists, \(u_I=0\), and \(k=v+T\theta=0\) forces
+the actual input column \(v=A_{I,r}\) to vanish.
+Neither intermediate vertex is then on a strict
+dependency path from the first middle zero to the
+second. This contradicts the canonical genuine
+two-row-gap reduction. In particular the case
+\(k=0\) is excluded when the four central clocks
+are all distinct, or when the two middle-zero
+clocks coincide (their two active copies already
+exhaust that label). If \(x\ne y\) and \(k=0\)
+in a surviving repeated branch, the terminal
+transport also gives \((Au)_s=0\), so the six
+disjoint-primitive scalar moments apply unchanged.
+
+Otherwise \(k\ne0\), and singularity means precisely
+\(\zeta=\lambda k\) for some scalar \(\lambda\).
+The actual grade-six vector
+\[
+                       V=(C-xI)u-\lambda Au
+\]
+vanishes through both intermediate rows. The
+commutator equation for \(u\) gives
+\(AV=(C-xI)Au-(1+\lambda)A^2u\).
+At the second middle zero the block transport gives
+\[
+ (y-x)(Au)_s = (1+\lambda)h k u_r
+                           =(1+\lambda)(A^2u)_s.
+\]
+Thus both \(AV\) and \((C-yI)V\) vanish through
+the second middle zero, irrespective of whether
+\(V_s\) is zero. Their scalar models
+\[
+ J((X-x)G-\lambda JG),\qquad
+ (X-y)((X-x)G-\lambda JG)
+\]
+are each orthogonal to \(H,XH,J^*H\) by the
+paid grade-seven by grade-six pairings.
+These are six explicit scalar tests for a
+singular physical read matrix, rather than a
+transfer through an inverse moment matrix.
+
+The local relation now reads
+\[
+                 (1+\lambda)T k=(Z-xI)k.
+\]
+If \(\lambda=-1\), every nonzero component of
+\(k\) is at an interior clock equal to \(x\);
+in particular this cannot happen in the all-distinct
+case. If the actual vector \(V\) is zero,
+then its scalar model forces
+\((X-x)G=\lambda JG\), which for a nonzero
+anchored \(G\) requires \(x=0\) and \(G\)
+monomial by coefficient comparison. These
+degenerate cases are retained explicitly.

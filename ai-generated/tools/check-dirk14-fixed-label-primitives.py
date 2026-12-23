@@ -3145,12 +3145,31 @@ def check_distinct_middle_both_proper_single_zero_one_left():
           "dimension 150, irreducible field presentation verified, "
           "good residue (1009,140), hull rank 15/15.")
 
-def check_distinct_middle_both_proper_single_zero_pivot():
+def check_proper_curve_pivot_hull(L,prime,dd,derivative):
+    """Common finite-field rank check for the two endpoint curves."""
+    def coef(vals,d):
+        a,b=vals
+        c=(-(2+3*a+4*b+6*d)*pow(5,-1,prime) if derivative else -1-a-b-d)
+        return a,b,c%prime
+    FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(L,prime,dd,coef)
+    if not derivative:
+        assert proper_scalar_hull_rank_mod(
+            [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+    else:
+        R=FF-int(FF(1))*pow(int(D6(1)),-1,prime)*D6
+        T=K-int(K(0))*pow(int(D6(0)),-1,prime)*D6
+        for product in (FF*K,R*T):
+            assert proper_scalar_hull_rank_mod(
+                [product,-D*GG*H],D5,D6,D,prime)==(5,5)
+
+
+def check_distinct_middle_both_proper_single_zero_pivot(derivative=False):
     """The first two projected rows give a nonzero center determinant."""
     from flint import fmpq,fmpq_poly
     from types import SimpleNamespace
     z,a,b,d=sp.symbols("z a b d")
-    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    F=X**2+a*X**3+b*X**4+((-1-a-b-d) if not derivative
+                                  else -(2+3*a+4*b+6*d)/5)*X**5+d*X**6
     M=distinct_middle_joint_moment_matrix(F)
     A=proper_primitive_pencil(F);B=A[[0,1,5],[2,3,4]]
     T=(A[[2,3,4],[0,1,5]]-A[[2,3,4],[2,3,4]]*B.inv()*A[[0,1,5],[0,1,5]]
@@ -3175,11 +3194,8 @@ def check_distinct_middle_both_proper_single_zero_pivot():
         if f.degree()==14:
             LL=SimpleNamespace(gens=L.gens,exprs=[
                 v-c.as_expr() for v,c in zip((z,a,b),cs)]+[f.as_expr()])
-            prime,dd=1009,709
-            FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(
-                LL,prime,dd,lambda vals,d:(vals[0],vals[1],(-1-sum(vals)-d)%prime))
-            assert proper_scalar_hull_rank_mod(
-                [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+            prime,dd=(1009,531) if derivative else (1009,709)
+            check_proper_curve_pivot_hull(LL,prime,dd,derivative)
         else:
             # This entire degree-45 component loses rank of the two
             # center-parameter columns. The consistent deficient
@@ -3199,15 +3215,16 @@ def check_distinct_middle_both_proper_single_zero_pivot():
                 return out
             for i,j in combinations(range(3),2):
                 assert ev(sp.cancel(T[i,0]*T[j,1]-T[j,0]*T[i,1])).is_zero()
-    print("Single-zero first center pivot: degree-14 hull exclusion "
-          "and degree-45 deficient-center component.")
+    print(f"{'Derivative-zero' if derivative else 'Single-zero'} first center pivot: "
+          "degree-14 hull exclusion and degree-45 deficient-center component.")
     return {f.degree():f.monic() for f,_ in factors}
 
-def check_distinct_middle_both_proper_single_zero_moment_pivot():
+def check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=False):
     """The first four rows and columns give a nonzero opposite pivot."""
     from types import SimpleNamespace
     z,a,b,d=sp.symbols("z a b d")
-    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    F=X**2+a*X**3+b*X**4+((-1-a-b-d) if not derivative
+                                  else -(2+3*a+4*b+6*d)/5)*X**5+d*X**6
     M=distinct_middle_joint_moment_matrix(F)
     eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
     eq.append(M[:4,:4].det(method="domain-ge"))
@@ -3236,15 +3253,16 @@ def check_distinct_middle_both_proper_single_zero_moment_pivot():
         else:
             LL=SimpleNamespace(gens=L.gens,exprs=[
                 v-c.as_expr() for v,c in zip((z,a,b),cs)]+[f.as_expr()])
-            prime,dd=(1009,923) if f.degree()==10 else (1013,732)
-            FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(
-                LL,prime,dd,lambda vals,d:(vals[0],vals[1],(-1-sum(vals)-d)%prime))
-            assert proper_scalar_hull_rank_mod(
-                [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
-    assert linear=={sp.Rational(12),sp.Rational(33,2),sp.Rational(22),
-                   sp.Rational(143,5)}
-    print("Single-zero first moment pivot: four low-degree rational "
-          "opposite models and degree-10/30 hull exclusions.")
+            if derivative:
+                prime,dd=(1009,511) if f.degree()==10 else (1019,596)
+            else:
+                prime,dd=(1009,923) if f.degree()==10 else (1013,732)
+            check_proper_curve_pivot_hull(LL,prime,dd,derivative)
+    assert linear==({sp.Rational(10),sp.Rational(55,4),sp.Rational(55,3),
+                     sp.Rational(143,6)} if derivative else
+                    {sp.Rational(12),sp.Rational(33,2),sp.Rational(22),sp.Rational(143,5)})
+    print(f"{'Derivative-zero' if derivative else 'Single-zero'} first moment pivot: "
+          "four low-degree rational opposite models and degree-10/30 hull exclusions.")
     return {f.degree():f.monic() for f,_ in factors if f.degree()>1}
 
 def single_zero_right_norm_data():
@@ -3599,6 +3617,8 @@ if __name__ == "__main__":
         moment_factors=check_distinct_middle_both_proper_single_zero_moment_pivot()
         check_distinct_middle_both_proper_single_zero_both_right(center_factors,moment_factors)
         check_distinct_middle_both_proper_opposite_derivatives()
+        check_distinct_middle_both_proper_single_zero_pivot(derivative=True)
+        check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=True)
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

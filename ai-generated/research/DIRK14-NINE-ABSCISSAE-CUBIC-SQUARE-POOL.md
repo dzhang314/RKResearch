@@ -8199,3 +8199,66 @@ least one literal label must
 be split. No whole nonzero-value
 correction choice has yet been
 excluded.
+
+### Fixed pivots on the remaining one-derivative-zero curve
+
+The previous endpoint derivative exception
+excludes two wrong-side literal complete
+pairs when the corrections are fixed.
+For a single wrong-side pair, reflection
+allows us to take \(F'(1)=0\).
+On this curve we can fix the same
+two nonsingular pivots as in the
+single-zero opposite-value analysis.
+
+Use the normalized polynomial
+\[
+ F=X^2+aX^3+bX^4-
+       \frac{2+3a+4b+6d}{5}X^5+dX^6.
+\]
+Appending the zero equation for the
+first center pivot to the moment
+maximal minors and inverse for
+\(d\) again yields an exact
+triangular basis with irreducible
+factors of degrees 14 and 45.
+At the degree-14 factor, the good
+residue \((1009,531)\) gives
+binary hull ranks 5/5 for each
+of the two correction choices.
+The degree-45 factor makes all
+three two-row center minors
+vanish identically in its number
+field, contradicting the previously
+proved consistent-pencil rank.
+
+Similarly, append the first
+four-by-four moment pivot's zero
+equation. The four rational
+factor roots are
+\(10,55/4,55/3,143/6\);
+their opposite model kernels
+are again spanned by respective
+powers one through four of
+\(X-1\), of insufficient degree.
+The other irreducible factors
+have degrees 10 and 30, with
+good residues \((1009,511)\)
+and \((1019,596)\) and binary
+hull ranks 5/5 for both correction
+choices. Thus neither pivot
+vanishes in the remaining
+derivative-zero chart.
+
+These are the same pivot
+replay functions as for the
+single-zero value curve,
+with the derivative parametrization
+selected. The exact triangular
+bases and finite-field rank
+lifts have been checked.
+This prepares a single coordinate
+chart for eliminating the
+one-derivative-zero inventory;
+it does not yet eliminate that
+inventory entirely.

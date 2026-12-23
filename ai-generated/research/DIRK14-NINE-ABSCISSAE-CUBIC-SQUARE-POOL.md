@@ -5990,11 +5990,20 @@ by the local guards. This is impossible.
 This excludes the remaining shared-root case in
 characteristic zero, completing the adjacent
 common-center chart under its previously stated
-hypotheses. The exact arithmetic replays passed;
-integration of the standalone polynomial-kernel
-and endpoint checkers into the shared runner
-and Lean remains pending. This is not an
-unrestricted exclusion of twenty-stage DIRK14.
+hypotheses. The integrated exact-arithmetic replay is
+`python ai-generated/tools/check-dirk14-shared-center.py`
+with the dependencies listed in
+[the polynomial-kernel README](../tools/polynomial-kernel/README.md).
+The physical ranks, degree-preserving infinity minor,
+all 34 proper extension-field factors, and exact
+endpoint valuation 328 have all passed the integrated
+checker using independently verified generated bases.
+The modular basis generator has also been replayed
+from the exact (3,3) basis. The replay generates the
+large bases in temporary scratch rather than storing
+them in Git. Lean formalization remains pending.
+This is not an unrestricted exclusion of twenty-stage
+DIRK14.
 
 ## Adjacent middle pivots with distinct abscissae
 

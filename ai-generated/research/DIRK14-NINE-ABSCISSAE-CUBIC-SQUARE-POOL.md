@@ -6703,3 +6703,95 @@ moments, without solving for arbitrary
 quartic coefficients first. This is a
 reduction of the distinct endpoint case,
 not an exclusion.
+
+### Distinct literal endpoints are impossible as the two middle clocks
+
+Assume the set of the two central abscissae is
+\(\{0,1\}\), in either chronological order, in
+the remaining nonpure nonzero-product case.
+Both central products are nonzero. At the
+middle site with numerical zero, the nonzero
+forward fifth read and \(G(0)=0\) imply
+\(p(0)\ne0\). Its active partner cannot occur
+on the strict left, where \(u\) vanishes.
+Likewise the partner of the middle label one
+must occur on the strict left. Thus
+\(D_L=X-1\), \(D_R=X\). All seven other labels
+are proper.
+
+Write \(F=JG\), \(K=J^\ast H\).
+The scalar first primitive corrections are
+\[
+ \alpha=F(1)/\Pi(1),\qquad \beta=K(0)/\Pi(0),
+\]
+since \(R\) and \(K-\beta\Pi\) vanish at
+the corresponding complete central partner
+labels. Define the two scalar polynomials
+\[
+ L_0=\frac{F-F(1)D_6/D_6(1)}{X-1},\qquad
+ L_1=\frac{K-K(0)D_6/D_6(0)}{X}.
+\]
+Multiplying the scalar primitive product
+identity above by \(P_LP_R\) gives
+the following additional necessary condition,
+**independent of how many of the proper labels
+are split**:
+\[
+            L_0 L_1-\delta GH
+                       =\delta\lambda\Sigma T_\Lambda ,
+                \qquad \delta=cc^\ast\ne0,
+\]
+where \(T_\Lambda=(X-\tau)D_6-\kappa D_5\)
+is the proper septic hull.
+
+For any polynomial \(Z=L_0L_1-\delta GH\),
+define
+\[
+ W=\operatorname{rem}_{D_6}(D_5^{-1}Z),
+ \qquad
+ Y=\frac{Z-D_5W}{D_6}.
+\]
+The inverse is taken in the quotient by
+\(D_6\); the Jacobi polynomials are coprime.
+The hull identity implies \(\deg W\le3\)
+and \(Y\) is an affine multiple of \(W\).
+Indeed \(W=-\kappa\delta\lambda\Sigma\)
+and \(Y=(X-\tau)\delta\lambda\Sigma\).
+Thus the degree-four and degree-five
+coefficients of \(W\) vanish and all
+three-column minors of the coefficient
+matrix of \(W,XW,Y\) vanish.
+
+Use the fifteen scalar model families in
+each direction from the preceding recurrence.
+For each of the 225 ordered pairs, impose
+the nine genuine scalar moments and require
+nonzero highest coefficients (and nonzero
+reciprocal second-primitive parameter in
+each nonmonomial family). These conditions
+are polynomial, using an auxiliary inverse
+variable for the product of the specified
+nonzero factors. Over \(\mathbb Q\), 187 of
+the model-family pairs already have the
+unit ideal under these constraints.
+The remaining 38 all have the unit ideal
+after adjoining the two higher-coefficient
+and augmented-minor equations for the
+Jacobi-hull test above. No nonzero condition
+on \(\delta\) is needed for that elimination,
+so the test is slightly weaker than the
+necessary hull identity.
+
+The exact replay
+`check_distinct_middle_literal_endpoints`
+under `--distinct-middle` enumerates
+these bounded-degree families, constructs
+the scalar integrals and polynomial
+remainders, and checks the resulting
+Groebner bases over \(\mathbb Q\).
+This rules out both literal endpoints
+as the adjacent distinct middle clocks
+in the remaining nonpure case. The
+scope is still the exact-eight,
+Schur-rank-zero nine-clock square-leak
+configuration, not unrestricted DIRK14.

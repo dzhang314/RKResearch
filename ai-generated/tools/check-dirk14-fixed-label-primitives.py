@@ -2051,6 +2051,96 @@ def check_distinct_center_one_pure_split_origin():
     print("Distinct-center one-pure split origin: degree-51 field excluded.")
 
 
+def check_distinct_middle_literal_endpoints():
+    """Exact exclusion of both literal endpoints in the nonpure distinct chart.
+
+    The second primitives have no terminal-axis correction, so each
+    scalar model belongs to one of fifteen one-parameter families.
+    Use the genuine joint moments and the Jacobi-hull product
+    divisibility, not a lift from finite-field infeasibility.
+    """
+    from itertools import product
+    v,w,z,delta=sp.symbols("v w z delta")
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    Jstar=lambda f:primitive(sp.expand(f)).subs(X,1)-primitive(sp.expand(f))
+    D=X*(X-1)
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    inv=sp.invert(D5,D6,X)
+    moments={};hull={}
+    for j,k in product(range(2,7),repeat=2):
+        G=j*X**(j-1);H=k*(1-X)**(k-1)
+        F=X**j;K=(1-X)**k
+        moments[j,k]=[I(F*g) for g in (H,X*H,K,X**2*H,X*K,Jstar(X*H))]
+        moments[j,k]+=[I(D*G*g) for g in (H,X*H,K)]
+        L=sp.cancel((F-D6/D6.subs(X,1))/(X-1))
+        R=sp.cancel((K-D6/D6.subs(X,0))/X)
+        hull[j,k]=[]
+        for f in (L*R,G*H):
+            rem=sp.rem(sp.expand(f*inv),D6,X)
+            quo,err=sp.div(sp.expand(f-D5*rem),D6,X)
+            assert err==0
+            hull[j,k].append(([sp.Poly(rem,X).nth(i) for i in range(6)],
+                               [sp.Poly(quo,X).nth(i) for i in range(5)]))
+
+    def models(t):
+        out={}
+        for m in range(2,7):
+            for N in range(m,7):
+                cs={m:sp.S.One}
+                for j in range(m+1,N+1):
+                    cs[j]=sp.expand(cs[j-1]*(j-1-N+t*(
+                        sp.Rational(1,N+1)-sp.Rational(1,j)))/(j-m))
+                out[m,N]=cs
+        return out
+
+    def unit(G):
+        return len(G.polys)==1 and G.polys[0].as_expr()==1
+
+    A,B=models(v),models(w)
+    remaining=0
+    for left,right in product(A,B):
+        f,g=A[left],B[right]
+        eq=[sp.Poly(sp.expand(sum(c*b*moments[j,k][i]
+              for j,c in f.items() for k,b in g.items())),v,w,
+              domain=sp.QQ).clear_denoms()[1].as_expr() for i in range(9)]
+        eq=[e for e in eq if e]
+        if any(e.is_number for e in eq):continue
+        # Nonzero leading coefficients, and nonzero reciprocal of a
+        # when the family is not monomial.
+        lead=f[left[1]]*g[right[1]]
+        if left[0]<left[1]:lead*=v
+        if right[0]<right[1]:lead*=w
+        G=sp.groebner(eq+[1-z*lead],z,v,w,domain=sp.QQ,order="grevlex")
+        if unit(G):continue
+        remaining+=1
+
+        # Let P=L R-delta G H. If P is a Jacobi hull times a
+        # cubic or lower polynomial, W = D5^{-1} P mod D6
+        # has degree <=3, and Z=(P-D5 W)/D6 is an affine multiple
+        # of W. These necessary equations also allow delta=0.
+        def reduced(q,i):
+            a=sum(c*b*hull[j,k][0][q][i] for j,c in f.items() for k,b in g.items())
+            b=-sum(c*d*hull[j,k][1][q][i] for j,c in f.items() for k,d in g.items())
+            return G.reduce(sp.expand(a))[1]+delta*G.reduce(sp.expand(b))[1]
+        W=[reduced(0,i) for i in range(6)]
+        Z=[reduced(1,i) for i in range(5)]
+        extra=[W[4],W[5]]
+        M=sp.Matrix([[W[i] if i<4 else 0,W[i-1] if i>=1 else 0,Z[i]]
+                     for i in range(5)])
+        for inds in combinations(range(5),3):
+            q=sp.Poly(M[list(inds),:].det(),delta)
+            extra.append(sp.expand(sum(G.reduce(c)[1]*delta**j
+                                      for (j,),c in q.terms())))
+        extra=[e for e in extra if e]
+        if any(e.is_number for e in extra):continue
+        assert unit(sp.groebner([*G.exprs,*extra],z,delta,v,w,
+                                domain=sp.QQ,order="grevlex"))
+    assert remaining==38
+    print("Distinct literal endpoints: 225 model-family pairs, 38 joint-moment"
+          " survivors, all excluded by exact Jacobi-hull minors.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -2079,6 +2169,7 @@ if __name__ == "__main__":
     if "--distinct-middle" in argv:
         check_distinct_center_one_pure_complete_origin()
         check_distinct_center_one_pure_split_origin()
+        check_distinct_middle_literal_endpoints()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

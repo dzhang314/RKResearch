@@ -9188,3 +9188,197 @@ division is justified there. The new
 criterion is a necessary consequence
 of the actual split chronology,
 not a completed exclusion.
+
+
+### The middle-clock equations are bilateral moment conditions
+
+The forward and reflected second-primitive
+compatibility conditions are not independent.
+In the present nonmonomial regular chart
+they are equivalent to three scalar moment
+equations. This explains their otherwise
+rather intricate common dependence on the
+middle clock polynomial.
+
+Let \(J P(X)=\int_0^X P\) and
+\(J^\ast P(X)=\int_X^1 P\).
+As above \(F=JG\), \(K=J^\ast H\).
+Consider the three linear functionals
+\[
+ P\longmapsto
+ \left(\int_0^1 PH,\ \int_0^1 PXH,\
+                         \int_0^1 PK\right)
+\]
+on \(X\mathbb R[X]_{\le6}\), a space of
+dimension seven. They are independent:
+\(H,XH,K\) are independent polynomials of
+degree at most six. Otherwise
+\(K=(a+bX)H\); the simple opposite anchor
+of \(H\) and double anchor of \(K\) force
+\(K=b(X-1)H\), and the reflected
+primitive comparison makes \(K\) a
+monomial in \(1-X\), already excluded.
+The pairing with weight \(X\) is
+nondegenerate on polynomials of degree
+at most six by positivity. Therefore
+the common kernel has dimension four.
+
+It contains
+\[
+                       F,\quad XF,\quad JF,\quad XD_6.
+\]
+For the first three this follows from the
+six paid moments and their integral
+adjoints. In particular,
+\(J^\ast K=J^\ast(XH)-XK\), so
+\(\int JF\,K=0\) as well.
+For the last, use the Jacobi orthogonality
+for weight \(X(1-X)\): each of
+\(H,XH,K\) vanishes at one, and the
+quotients by \(1-X\) have degree at most five.
+
+These four polynomials are independent.
+The fourth has lowest degree one, whereas
+the first three have lowest degree at
+least two. Dependence of the first three
+would require \(JF=(a+bX)F\), which again
+forces a monomial. Hence they form a basis
+of the common kernel.
+
+For a monic quadratic \(D\), the exact
+equivalence is consequently
+\[
+ \begin{split}
+ DG\in\operatorname{span}(F,XF,JF,XD_6)
+ \quad\Longleftrightarrow\quad
+ \int_0^1 DGH=\int_0^1 DXGH
+              =\int_0^1 DGK=0 .
+ \end{split}
+\]
+The left side is precisely the scalar
+second-primitive compatibility equation
+before solving its linear coefficients.
+In particular, once the regular rank-two
+center pencil has been established,
+the three equations on the right determine
+\(D=X^2-SX+P_0\) uniquely. They are linear
+in \(S,P_0\).
+
+The six paid moments are also preserved
+by swapping the two orientations. For
+example, \(J(XG)=XF-JF\) and
+\(J(X^2G)=X^2F-2J(XF)\), so the
+reflected first three moments follow by
+integration by parts. The other three
+follow from \(JG=F\),
+\(\int XF K=0\), and
+\(\int JF K=0\). Replacing \(X\) by
+\(1-X\) only takes linear combinations
+of these moments.
+
+Moreover, the first two quadratic
+moment equations are unchanged by
+swapping \(G,H\), up to a linear
+combination under reflection. For the
+third, integration by parts gives
+\[
+ \int_0^1 FDH
+   =\int_0^1 DGK+\int_0^1 FD'K .
+\]
+The boundary term vanishes, and the
+last integral vanishes because \(D'\)
+is linear and the six paid moments
+include \(\int FK=\int XFK=0\).
+Thus the very same quadratic also
+satisfies the reflected moment equations,
+and so its reflected second-primitive
+compatibility. No separate reflected
+elimination is needed in this chart.
+
+This is a statement about scalar moments
+of the actual regular nonmonomial model;
+it does not assert that these necessary
+moment equations suffice for a tableau.
+
+
+### Five exceptional middle-clock fibers are excluded
+
+Five low-degree Jacobi factors arise as
+candidates in the remaining five-split
+scalar elimination. Each can be excluded
+without a dense exact norm calculation.
+The four quartics are proportional to
+\(P_4^{(i,2)}(2X-1)\), \(i=1,2,3,4\);
+the quintic is proportional to
+\(P_5^{(2,1)}(2X-1)\).
+
+Let \(x\) be the middle clock whose
+partner is on the left and write
+\(F=X^2(X-x)(qX^3+rX^2+tX-1)\).
+The six maximal moment minors and the
+three minors of the one-middle center
+pencil define a guarded 46-dimensional
+standard-monomial space over \(\mathbb Q(x)\).
+Use the polynomial \(E\) obtained by
+homogeneous evaluation of \(K/(X-1)^2\)
+at the opposite middle clock, and the
+four-column left split-pencil minor above.
+Both vanish in an actual five-split model.
+
+For each quartic the exact check uses
+the two multiplication-image matrices
+at a good residue. Their combined rank
+is 45. This bounds the dimension of the
+space of possible evaluations annihilating
+both images by one, over the exact
+quartic field: the standard-basis lifts
+and all division denominators are checked.
+A known exact evaluation is the normalized
+rank-deficient model from the earlier
+moment-pencil calculation. If its
+coefficients are \(a,b,c,d\), then
+\[
+ q=dx,\qquad r=x(c+q),\qquad t=x(b+r).
+\]
+Its normalized quartic \(F/X^2\)
+vanishes at \(x\). The replay verifies
+that this evaluation satisfies the base
+equations and annihilates both images.
+Thus every actual evaluation is that one:
+both take the constant monomial to one.
+The moment matrix of the known model
+has rank below four, impossible here.
+
+| Quartic (integer normalization) | \(d\) | Good residue \(x\) modulo 1009 |
+|---|---:|---:|
+| \(66X^4-144X^3+108X^2-32X+3\) | 22 | 941 |
+| \(33X^4-66X^3+45X^2-12X+1\) | 33 | 177 |
+| \(143X^4-264X^3+165X^2-40X+3\) | \(143/3\) | 247 |
+| \(1001X^4-1716X^3+990X^2-220X+15\) | \(1001/15\) | 263 |
+
+For the quintic
+\[
+             429X^5-990X^4+825X^3-300X^2+45X-2,
+\]
+use the alternative opposite cofactor
+rows \((0,1,3,4)\), zero based.
+At residue \(265\) modulo 1009 its
+homogeneous evaluation multiplication
+matrix already has rank \(46/46\).
+Hence its exact image contains the full
+standard-monomial space; an actual
+evaluation cannot annihilate it and
+send one to one.
+
+The check is
+\texttt{check\_five\_split\_exceptional\_middle\_fibers};
+it verifies the five irreducible factors,
+guarded rational reduction identities,
+modular ranks and exact exceptional
+evaluations. These five exclusions are
+exact and do not depend on the original
+modular discovery of the factors. The
+claim that they exhaust the generic
+projection still requires a separate
+exact certificate; the unrestricted
+stage bound is unchanged.

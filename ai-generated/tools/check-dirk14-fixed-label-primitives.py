@@ -3454,29 +3454,7 @@ def exact_curve_norm_matrices(eq,variables,dimension,jobs,guard_exprs,lex_guard_
     assert "?" not in run.stdout, "\n".join(l for l in lines if "?" in l)[:2000]
     assert all(t in lines for t in (f"DIM:{dimension}","DP_LIFT:1","LEX_LIFT:1","ONE:1","REVERSE:1"))
     def zpoly(text):
-        # Singular short=0 emits expanded univariate integer polynomials.
-        # Parse directly into FLINT, without building a large SymPy sum
-        # for each of the hundreds of numerator/denominator entries.
-        import re
-        value=text.replace(" ","").replace("**","^")
-        if value.startswith("(") and value.endswith(")"):value=value[1:-1]
-        terms=re.findall(r"[+-]?[^+-]+",value)
-        assert "".join(terms)==value and terms
-        out={}
-        variable=str(d)
-        for term in terms:
-            sign=-1 if term.startswith("-") else 1
-            t=term.lstrip("+-")
-            if variable in t:
-                head,tail=t.split(variable,1)
-                coeff=int(head.removesuffix("*")) if head else 1
-                assert not tail or tail.startswith("^")
-                degree=int(tail[1:]) if tail else 1
-            else:
-                coeff=int(t);degree=0
-            assert degree>=0
-            out[degree]=out.get(degree,0)+sign*coeff
-        return fmpz_poly([out.get(i,0) for i in range(max(out)+1)])
+        return singular_integer_univariate(text,str(d))
     guards=[zpoly(str(g)) for g in guard_exprs]
     lex_guards=[zpoly(str(g)) for g in lex_guard_exprs]
     def supported(poly,allowed):
@@ -4013,6 +3991,235 @@ def check_distinct_middle_both_proper_repeated_root_both_right(previous):
     print("Zero-correction four-split inventories excluded by reflection.")
 
 
+def single_middle_curve_data():
+    """The moment-curve equations and two scalar tests for one proper left middle clock."""
+    from flint import fmpq, fmpq_mpoly_ctx
+    q,r,t,x=sp.symbols("q r t x")
+    F=X**2*(X-x)*(q*X**3+r*X**2+t*X-1)
+    M=distinct_middle_joint_moment_matrix(F)
+    A=proper_primitive_pencil(F/x)
+    B=A[[0,1,5],[2,3,4]]
+    T=(A[[2,3,4],[0,1,5]]-A[[2,3,4],[2,3,4]]*B.inv()*A[[0,1,5],[0,1,5]]).applyfunc(sp.cancel)
+    L=T[:,0]+x*T[:,1];R=T[:,2]-x*x*T[:,1]
+    Q=fmpq_mpoly_ctx.get(("q","r","t","x"),"lex")
+    def fl(f):
+        return Q.from_dict({e:fmpq(str(c)) for e,c in
+                            sp.Poly(f,q,r,t,x,domain=sp.QQ).terms()})
+    sat=fl(q*x*(x-1)*(q+r+t-1))
+    eq=[]
+    for expr in ([M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]+
+                 [L[i]*R[j]-L[j]*R[i] for i,j in combinations(range(3),2)]):
+        f=fl(sp.cancel(expr).as_numer_denom()[0])
+        if f.is_zero():continue
+        while True:
+            g=f.gcd(sat)
+            if g.is_constant():break
+            f=f/g
+        eq.append(f/f.leading_coefficient())
+    U0,V0=sp.cancel(-R[0]-x*L[0]),sp.cancel(L[0])
+    den=sp.lcm([U0.as_numer_denom()[1],V0.as_numer_denom()[1]],q,r,t,x)
+    U,V=fl(sp.cancel(U0*den)),fl(sp.cancel(V0*den))
+    h=U.gcd(V);s0=fl(q*x*(x-1))
+    while True:
+        g=h.gcd(s0)
+        if g.is_constant():break
+        U,V,h=U/g,V/g,h/g
+    def opposite_coefficients(rows):
+        C=M[list(rows),:]
+        cof=[(-1)**i*C[:,[j for j in range(5) if j!=i]].det(method="domain-ge")
+             for i in range(5)]
+        H=(X-1)*sum(cof[i]*X**i for i in range(5))
+        K=primitive(H).subs(X,1)-primitive(H)
+        K4=sp.Poly(sp.Poly(sp.cancel(K/(X-1)**2),X,q,r,t,x,domain=sp.QQ)
+                   .clear_denoms()[1].as_expr(),X)
+        return [fl(K4.nth(i)) for i in reversed(range(5))]
+    kc=opposite_coefficients((0,1,2,3))
+    kc_alt=opposite_coefficients((0,1,3,4))
+    D5=sp.Poly(sp.jacobi(5,1,1,2*X-1),X).monic()
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic()
+    weights=[[fmpq(str(sp.Poly(X**i,X).rem(D6).rem(D5).nth(j)))
+              for j in range(5)] for i in range(8)]
+    def coefficients(P):
+        P=sp.Poly(P,X)
+        return [fl(P.nth(i)) for i in range(P.degree()+1)]
+    def conv(a,b):
+        out=[Q.constant(0) for _ in range(len(a)+len(b)-1)]
+        for i,c in enumerate(a):
+            for j,d in enumerate(b):
+                out[i+j]+=c*d
+        return out
+    def project(c):
+        return [sum((v*weights[i][j] for i,v in enumerate(c)),Q.constant(0))
+                for j in range(5)]
+    D=[fl(x)*U,-U-fl(x)*V,V]
+    f,g=coefficients(sp.cancel(F/(X*(X-x)))),coefficients(sp.cancel(sp.diff(F,X)/X))
+    A,B=conv(D,f),conv(D,g)
+    cols=[project(A),project([Q.constant(0)]+A),project(B),project([Q.constant(0)]+B)]
+    return eq,U,V,kc,kc_alt,cols
+
+
+def singular_integer_univariate(text,variable):
+    """Read Singular's expanded integer coefficient polynomial."""
+    import re
+    from flint import fmpz_poly
+    value=text.replace(" ","").replace("**","^")
+    if value.startswith("(") and value.endswith(")"):value=value[1:-1]
+    terms=re.findall(r"[+-]?[^+-]+",value)
+    assert "".join(terms)==value and terms
+    out={}
+    for term in terms:
+        sign=-1 if term.startswith("-") else 1
+        t=term.lstrip("+-")
+        if variable in t:
+            head,tail=t.split(variable,1)
+            coeff=int(head.removesuffix("*")) if head else 1
+            assert not tail or tail.startswith("^")
+            degree=int(tail[1:]) if tail else 1
+        else:
+            coeff=int(t);degree=0
+        assert degree>=0
+        out[degree]=out.get(degree,0)+sign*coeff
+    return fmpz_poly([out.get(i,0) for i in range(max(out)+1)])
+
+
+def guarded_dp_multiplication(eq,variables,parameter,dimension):
+    """Guarded exact reduction identities in standard monomials, not full norms."""
+    import os,shutil,subprocess,tempfile
+    from flint import fmpz_poly
+    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
+    assert singular
+    script=(f"ring rr=(0,{parameter}),({','.join(variables)}),dp;option(redSB);"
+            "ideal I="+",".join(map(str,eq))+";ideal G=std(I);short=0;"
+            'ideal K=kbase(G);print("DIM:"+string(size(K)));'
+            'for(int i=1;i<=size(K);i++){print("MON:"+string(K[i]));};'
+            'matrix C=lift(I,G);matrix B[1][size(I)]=I;'
+            'matrix GG[1][size(G)]=G;matrix EE=B*C-GG;'
+            'int i,j;number c;poly f;int ok=1;'
+            'for(j=1;j<=size(G);j++){if(EE[1,j]!=0){ok=0;};};'
+            'print("LIFT:"+string(ok));'
+            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
+            'f=C[i,j];while(f!=0){print("GUARD:"+string(denominator(leadcoef(f))));f=f-lead(f);};};};'
+            'for(i=1;i<=size(G);i++){print("GUARD:"+string(numerator(leadcoef(G[i]))));'
+            'f=G[i];while(f!=0){print("GUARD:"+string(denominator(leadcoef(f))));f=f-lead(f);};};')
+    for v in variables:
+        script+=(f'for(i=1;i<=size(K);i++){{f=reduce({v}*K[i],G);while(f!=0){{'
+                 'poly lm=leadmonom(f);c=leadcoef(f);int good=0;'
+                 f'for(j=1;j<=size(K);j++){{if(lm==K[j]){{good=1;print("M:{v}:"+string(j)+":"+string(i)+":"+'
+                 'string(numerator(c))+":"+string(denominator(c)));};};'
+                 'if(good==0){print("BADMON");};f=f-lead(f);};};')
+    script+="quit;"
+    with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as file:
+        file.write(script);file.flush()
+        run=subprocess.run([singular,"-q",file.name],check=True,capture_output=True,text=True)
+    lines=run.stdout.splitlines()
+    assert "?" not in run.stdout and "BADMON" not in lines
+    assert f"DIM:{dimension}" in lines and "LIFT:1" in lines
+    mons=[l[4:] for l in lines if l.startswith("MON:")]
+    assert len(mons)==len(set(mons))==dimension and "1" in mons
+    read=lambda s:singular_integer_univariate(s,parameter)
+    guards=set(l[6:] for l in lines if l.startswith("GUARD:"))
+    matrices={v:[] for v in variables}
+    for l in lines:
+        if l.startswith("M:"):
+            _,v,i,j,a,b=l.split(":")
+            matrices[v].append((int(i)-1,int(j)-1,read(a),read(b)))
+            guards.add(b)
+    return mons,[read(g) for g in guards],matrices
+
+
+def check_five_split_exceptional_middle_fibers():
+    """Exclude four Jacobi quartics and a quintic by guarded finite-algebra rank."""
+    from flint import fmpq,fmpq_poly,fmpz_poly,nmod_mat,nmod_poly
+    from itertools import permutations
+    eq,U,V,kc,kc_alt,cols=single_middle_curve_data()
+    mons,guards,mats=guarded_dp_multiplication(eq,("q","r","t"),"x",46)
+    p=1009;Z=fmpq_poly([0,1])
+    params=[(-sp.Rational(32,3),36,-48,22,941),
+            (-12,45,-66,33,177),
+            (-sp.Rational(40,3),55,-88,sp.Rational(143,3),247),
+            (-sp.Rational(44,3),66,-sp.Rational(572,5),sp.Rational(1001,15),263)]
+    def det4(A,zero,one,mul,add):
+        ans=zero
+        for perm in permutations(range(4)):
+            v=one
+            for i,j in enumerate(perm):v=mul(v,A[i][j])
+            if sum(perm[i]>perm[j] for i in range(4) for j in range(i+1,4))%2:v=-v
+            ans=add(ans,v)
+        return ans
+    for job in params+[None]:
+        if job is None:
+            J=[-2,45,-300,825,-990,429];xx=265
+        else:
+            a,b,c,d,xx=job;J=[1,a,b,c,d]
+        P=sp.Poly(sum(z*X**i for i,z in enumerate(J)),X,domain=sp.QQ)
+        assert P.is_irreducible
+        J=fmpq_poly([fmpq(str(z)) for z in J])
+        def mp(a):
+            return nmod_poly([int(c)%p for c in a],p)
+        assert not mp(J.numer())(xx) and int(J.denom())%p
+        for g in guards:
+            assert mp(g)(xx) and fmpq_poly(g).gcd(J).degree()==0
+        # Actual reductions specialize, because all lift and division guards are units.
+        mm={}
+        for v,entries in mats.items():
+            A=[[0]*46 for _ in range(46)]
+            for i,j,num,den in entries:
+                A[i][j]=int(mp(num)(xx))*pow(int(mp(den)(xx)),-1,p)%p
+            mm[v]=nmod_mat(A,p)
+        one=nmod_mat([[int(i==j) for j in range(46)] for i in range(46)],p)
+        zero=nmod_mat(46,46,p)
+        def red(a):
+            return int(a.numerator)*pow(int(a.denominator),-1,p)%p
+        def eval_poly(poly):
+            terms={}
+            for e,v in poly.to_dict().items():
+                e0=e[:3];terms[e0]=(terms.get(e0,0)+red(v)*pow(xx,e[3],p))%p
+            def horner(terms,k):
+                if not terms:return zero
+                if k==3:return one*next(iter(terms.values()))
+                gs={}
+                for e,v in terms.items():gs.setdefault(e[k],{})[e]=v
+                out=zero
+                for i in reversed(range(max(gs)+1)):
+                    out=out*mm["qrt"[k]]
+                    if i in gs:out=out+horner(gs[i],k+1)
+                return out
+            return horner(terms,0)
+        u,v=eval_poly(U),eval_poly(V);E=zero;W=one
+        for z in (kc if job is not None else kc_alt):E=E*u+eval_poly(z)*W;W=W*v
+        if job is None:
+            assert E.rank()==46
+            print(f"Five-split Jacobi quintic, residue ({p},{xx}): full alternate-cofactor rank.")
+            continue
+        L=det4([[eval_poly(cols[j][i]) for j in range(4)] for i in range(4)],
+               zero,one,lambda a,b:a*b,lambda a,b:a+b)
+        rank=nmod_mat([[int(A[i,j]) for A in (E,L) for j in range(46)]
+                       for i in range(46)],p).rank()
+        assert rank==45
+        # An exact known evaluation annihilates these same reductions.
+        q0=(Z*fmpq(str(d)))%J;r0=(Z*(fmpq_poly([fmpq(str(c))])+q0))%J
+        t0=(Z*(fmpq_poly([fmpq(str(b))])+r0))%J
+        # F/x has precisely the exceptional normalized coefficients.
+        assert (1+Z*(fmpq_poly([fmpq(str(a))])+t0))%J==0
+        vals=[q0,r0,t0,Z]
+        def ev(poly):
+            out=fmpq_poly()
+            for e,z in poly.to_dict().items():
+                v=fmpq_poly([z])
+                for w,i in zip(vals,e):v=(v*w**i)%J
+                out=(out+v)%J
+            return out
+        assert all(not ev(z) for z in eq)
+        u,v=ev(U),ev(V);E=fmpq_poly();W=fmpq_poly([1])
+        for z in kc:E=(E*u+ev(z)*W)%J;W=(W*v)%J
+        L=det4([[ev(cols[j][i]) for j in range(4)] for i in range(4)],
+               fmpq_poly(),fmpq_poly([1]),lambda a,b:(a*b)%J,lambda a,b:(a+b)%J)
+        assert not E and not L
+        F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
+        assert distinct_middle_joint_moment_matrix(F).rank()<4
+        print(f"Five-split Jacobi quartic d={d}, residue ({p},{xx}): unique deficient model.")
+
+
 def check_distinct_middle_both_proper_opposite_derivatives():
     """The two opposite endpoint derivatives cannot both vanish."""
     z,a,b,d=sp.symbols("z a b d")
@@ -4095,6 +4302,8 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_repeated_root_jacobi()
         small_norm=check_distinct_middle_both_proper_repeated_root_one_left()
         check_distinct_middle_both_proper_repeated_root_both_right(small_norm)
+    if "--five-split-exceptional" in argv:
+        check_five_split_exceptional_middle_fibers()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

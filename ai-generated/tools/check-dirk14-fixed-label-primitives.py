@@ -3493,6 +3493,62 @@ def proper_curve_norm_data(derivative=False):
         result[corr]=factors
     return result,lex,recipes,guards
 
+def proper_curve_residue_gcd(lex,recipe,degree,prime,clock):
+    """Reduce the necessary equations in a triangular finite fiber.
+
+    The first relation defines the monic polynomial in the second
+    coordinate; the second solves for the first coordinate. A residue
+    gcd bounds the exact number-field quotient dimension from above.
+    """
+    from flint import nmod_poly
+    def red(q):
+        q=sp.Rational(q)
+        assert int(q.q)%prime
+        return int(q.p)*pow(int(q.q),-1,prime)%prime
+    assert all(i==0 for i,j,k in lex[0].monoms())
+    assert all(i==0 or (i==1 and j==0) for i,j,k in lex[1].monoms())
+    def spec(poly):
+        out={}
+        for (i,j,k),c in poly.terms():
+            out[i,j]=(out.get((i,j),0)+red(c)*pow(clock,k,prime))%prime
+        return out
+    L1,L2=map(spec,lex)
+    def bpoly(terms):
+        return nmod_poly([terms.get((0,i),0)
+                          for i in range(max(i for _,i in terms)+1)],prime)
+    B=bpoly(L1);A0=bpoly(L2);A1=L2[1,0]
+    assert B.degree()==degree and A1
+    A=(-A0*pow(A1,-1,prime))%B
+    Bb=nmod_poly([0,1],prime)
+    def evaluate(E):
+        terms=E.to_dict()
+        if not terms:return nmod_poly([],prime)
+        powsA=[nmod_poly([1],prime)];powsB=powsA.copy()
+        for i in range(max(t[0] for t in terms)):powsA.append(powsA[-1]*A%B)
+        for i in range(max(t[1] for t in terms)):powsB.append(powsB[-1]*Bb%B)
+        R=nmod_poly([],prime)
+        for (i,j,k),c in terms.items():
+            R=(R+powsA[i]*powsB[j]*(red(sp.Rational(str(c)))
+                                   *pow(clock,k,prime)%prime))%B
+        return R
+    if isinstance(recipe,tuple):
+        delta,sn,pn,rc,tc=recipe
+        de,ss,pp=map(evaluate,(delta,sn,pn))
+        def rem(cs):
+            U=nmod_poly([],prime);V=U;Z=nmod_poly([1],prime)
+            for c in cs:
+                U,V=(evaluate(c)*Z-pp*V)%B,(de*U+ss*V)%B
+                Z=Z*de%B
+            return U,V
+        R0,R1=rem(rc);T0,T1=rem(tc)
+        E0=(de*R0*T0-pp*R1*T1)%B
+        E1=(de*(R0*T1+R1*T0)+ss*R1*T1)%B
+        g=B.gcd(E0).gcd(E1)
+    else:
+        g=B.gcd(evaluate(recipe))
+    return g,A
+
+
 def check_distinct_middle_both_proper_single_zero_both_right(
         center_factors=None,moment_factors=None,derivative=False):
     """Exclude the last single-zero inventory by a verified curve norm."""
@@ -3569,44 +3625,7 @@ def check_distinct_middle_both_proper_single_zero_both_right(
             def dp(p):
                 return nmod_poly([red(p.nth(i),prime) for i in range(p.degree()+1)],prime)
             assert dp(q)(dd)==0
-            def spec(poly):
-                out={}
-                for (i,j,k),c in poly.terms():
-                    out[i,j]=(out.get((i,j),0)+red(c,prime)*pow(dd,k,prime))%prime
-                return out
-            L1,L2=map(spec,lex)
-            def bpoly(terms):
-                return nmod_poly([terms.get((0,i),0)
-                                  for i in range(max(i for _,i in terms)+1)],prime)
-            B=bpoly(L1);A0=bpoly(L2);A1=L2[1,0]
-            assert B.degree()==12 and A1
-            A=(-A0*pow(A1,-1,prime))%B
-            Bb=nmod_poly([0,1],prime)
-            def evaluate(E):
-                powsA=[nmod_poly([1],prime)];powsB=powsA.copy()
-                terms=E.to_dict()
-                for i in range(max(t[0] for t in terms)):powsA.append(powsA[-1]*A%B)
-                for i in range(max(t[1] for t in terms)):powsB.append(powsB[-1]*Bb%B)
-                R=nmod_poly([],prime)
-                for (i,j,k),c in terms.items():
-                    R=(R+powsA[i]*powsB[j]*(red(sp.Rational(str(c)),prime)
-                                           *pow(dd,k,prime)%prime))%B
-                return R
-            if derivative:
-                delta,sn,pn,rc,tc=recipes[corr]
-                de,ss,pp=map(evaluate,(delta,sn,pn))
-                def rem(cs):
-                    U=nmod_poly([],prime);V=U;Z=nmod_poly([1],prime)
-                    for c in cs:
-                        U,V=(evaluate(c)*Z-pp*V)%B,(de*U+ss*V)%B
-                        Z=Z*de%B
-                    return U,V
-                R0,R1=rem(rc);T0,T1=rem(tc)
-                E0=(de*R0*T0-pp*R1*T1)%B
-                E1=(de*(R0*T1+R1*T0)+ss*R1*T1)%B
-                g=B.gcd(E0).gcd(E1)
-            else:
-                g=B.gcd(evaluate(recipes[corr]))
+            g,A=proper_curve_residue_gcd(lex,recipes[corr],12,prime,dd)
             assert g.degree()==1
             bb=-int(g[0])*pow(int(g[1]),-1,prime)%prime
             aa=int(A(bb))
@@ -3619,7 +3638,7 @@ def check_distinct_middle_both_proper_single_zero_both_right(
                 # candidate (by the residue gcd), and is excluded by
                 # the deficient-center proof.
                 assert derivative and q==center_factors[45]
-                assert len(rc)>=3 and len(tc)>=3
+                assert len(recipes[corr][3])>=3 and len(recipes[corr][4])>=3
                 print(f"Derivative correction {corr}, degree 45: unique "
                       "fiber candidate is the deficient-center branch.")
             else:
@@ -3628,6 +3647,82 @@ def check_distinct_middle_both_proper_single_zero_both_right(
                       f"({prime},{dd}), gcd degree one and full hull rank.")
     print("One-derivative-zero curve excluded, both corrections." if derivative else
           "Single-zero both-right chart excluded by exact norm and all fiber checks.")
+
+def check_distinct_middle_both_proper_repeated_root_jacobi():
+    """Exclude a proper complete zero-correction clock on three natural fibers."""
+    import os,shutil,subprocess,tempfile
+    from flint import fmpq,fmpq_mpoly_ctx,nmod_poly
+    u,q,r,z=sp.symbols("u q r z")
+    F=X**2*(X-z)**2*(q*X**2+r*X+1)
+    M=distinct_middle_joint_moment_matrix(F)
+    A=proper_primitive_pencil(F/z**2)
+    B=A[[0,1,5],[2,3,4]]
+    T=(A[[2,3,4],[0,1,5]]-A[[2,3,4],[2,3,4]]*B.inv()*A[[0,1,5],[0,1,5]]
+       ).applyfunc(sp.cancel)
+    ds=[sp.cancel(v) for v in (T[:2,:2].det(),
+                              -T[0,2]*T[1,1]+T[1,2]*T[0,1],
+                              -T[0,0]*T[1,2]+T[1,0]*T[0,2])]
+    den=sp.lcm([v.as_numer_denom()[1] for v in ds],q,r,z)
+    assert den==40*q*z**6
+    Q=fmpq_mpoly_ctx.get(("q","r","z"),"lex")
+    def fl(f):
+        return Q.from_dict({t:fmpq(str(c)) for t,c in
+                            sp.Poly(f,q,r,z,domain=sp.QQ).terms()})
+    delta,sn,pn=[fl(sp.cancel(v*den)) for v in ds]
+    C=M[:4,:]
+    cofs=[(-1)**i*C[:,[j for j in range(5) if j!=i]].det(method="domain-ge")
+          for i in range(5)]
+    H=(X-1)*sum(v*X**i for i,v in enumerate(cofs))
+    K=primitive(H).subs(X,1)-primitive(H)
+    def coeffs(P):
+        f=sp.Poly(P,X,q,r,z,domain=sp.QQ).clear_denoms()[1].as_expr()
+        c=sp.Poly(f,X)
+        return [fl(c.nth(i)) for i in reversed(range(c.degree()+1))]
+    recipe=(delta,sn,pn,coeffs(q*X**2+r*X+1),coeffs(sp.cancel(K/(X-1)**2)))
+    eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+    def tex(f):
+        return str(sp.Poly(f,u,q,r,z,domain=sp.QQ).clear_denoms()[1]
+                   .as_expr()).replace("**","^")
+    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
+    assert singular
+    # These are the middle root and quartic factor of shifted P_5^(2,2),
+    # and the shifted P_5^(3,1), up to nonzero scalar multipliers.
+    guards=[2*z-1,143*z**4-286*z**3+187*z**2-44*z+3,
+            1001*z**5-2145*z**4+1650*z**3-550*z**2+75*z-3]
+    P=sp.Poly(sp.jacobi(5,2,2,2*z-1),z)
+    assert P.monic()==sp.Poly(guards[0]*guards[1],z).monic()
+    assert sp.Poly(sp.jacobi(5,3,1,2*z-1),z).monic()==sp.Poly(guards[2],z).monic()
+    for guard,deg,prime,zz in zip(guards,(14,14,13),(1009,1019,1009),(505,1015,433)):
+        pol=sp.Poly(guard,z,domain=sp.QQ)
+        assert pol.is_irreducible
+        assert nmod_poly([int(pol.nth(i))%prime for i in range(pol.degree()+1)],
+                         prime)(zz)==0
+        script=("ring rr=0,(u,q,r,z),dp;option(redSB);ideal I="+
+                ",".join(map(tex,eq+[guard,1-u*q*z*(z-1)]))+
+                ";ideal G=std(I);print(\"DIM:\"+string(vdim(G)));\n"
+                "ring rl=0,(u,q,r,z),lp;ideal L=fglm(rr,G);short=0;"
+                "for(int j=1;j<=size(L);j++){print(\"LEX:\"+string(L[j]));};"
+                "setring rr;ideal Lp=fetch(rl,L);"
+                "int ok=1;for(int j=1;j<=size(Lp);j++){if(reduce(Lp[j],G)!=0){ok=0;};};"
+                "print(\"MEMBER:\"+string(ok));quit;\n")
+        with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as f:
+            f.write(script);f.flush()
+            run=subprocess.run([singular,"-q",f.name],check=True,
+                               capture_output=True,text=True)
+        lines=run.stdout.splitlines()
+        assert "?" not in run.stdout, "\n".join(l for l in lines if "?" in l)[:2000]
+        assert f"DIM:{pol.degree()*deg}" in lines and "MEMBER:1" in lines
+        basis=[sp.Poly(sp.sympify(l[4:].replace("^","**")),u,q,r,z,domain=sp.QQ)
+               for l in lines if l.startswith("LEX:")]
+        assert len(basis)==4
+        assert sp.Poly(basis[0].as_expr(),z).monic()==pol.monic()
+        assert not any(p.degree(u) for p in basis[1:3])
+        lex=[sp.Poly(p.as_expr(),q,r,z,domain=sp.QQ) for p in basis[1:3]]
+        g,_=proper_curve_residue_gcd(lex,recipe,deg,prime,zz)
+        assert g.degree()==0
+        print(f"Repeated proper root Jacobi guard degree {pol.degree()}, "
+              f"fiber dimension {deg}, residue ({prime},{zz}), gcd degree zero.")
+
 
 def check_distinct_middle_both_proper_opposite_derivatives():
     """The two opposite endpoint derivatives cannot both vanish."""
@@ -3707,6 +3802,7 @@ if __name__ == "__main__":
         center=check_distinct_middle_both_proper_single_zero_pivot(derivative=True)
         moment=check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=True)
         check_distinct_middle_both_proper_single_zero_both_right(center,moment,derivative=True)
+        check_distinct_middle_both_proper_repeated_root_jacobi()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

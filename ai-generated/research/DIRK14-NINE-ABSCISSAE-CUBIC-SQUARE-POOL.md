@@ -8456,3 +8456,77 @@ inventories are therefore only
 The unrestricted order-14 DIRK
 stage-count interval remains
 20--21.
+
+### Zero corrections: proper complete clocks at Jacobi roots
+
+A further restriction on the
+zero-correction inventories follows
+from the same finite-fiber test.
+Suppose a proper label \(z\) is
+complete on the left. Then \(F(z)\)
+and \(F'(z)\) vanish. Up to a
+nonzero normalization,
+\[
+        F=X^2(X-z)^2(qX^2+rX+1),
+        \qquad qz(z-1)\ne0.
+\]
+The two proper distinct middle
+labels are different from \(z\).
+Hence the necessary product
+divisibility is
+\[
+                  D\mid(qX^2+rX+1)K/(X-1)^2 .
+\]
+Here the quotient by \((X-1)^2\)
+is polynomial, since the opposite
+primitive has a double root at
+one. Use the same two homogeneous
+remainder equations as on the
+derivative-zero curve, with the
+center pencil normalized by
+\(F_2=z^2\). Clearing the center
+denominators introduces only
+\(40qz^6\). These equations
+remain necessary when the chosen
+pivot vanishes (the scaled
+remainders then vanish), or the
+chosen cofactor vector is zero.
+
+In particular, a proper complete
+label cannot be a root of either
+of the following shifted Jacobi
+polynomials:
+\[
+                  P_5^{(2,2)}(2z-1),
+                  \qquad P_5^{(3,1)}(2z-1).
+\]
+For the three irreducible factors
+of degrees 1, 4 and 5, respectively,
+the exact rational moment bases
+give triangular fibers of degrees
+14, 14 and 13 in \(r\), with
+\(q\) recovered linearly. The
+three good residues in \(z\) are
+\((1009,505)\), \((1019,1015)\)
+and \((1009,433)\). In each, the
+gcd of the fiber polynomial and
+both homogeneous product
+remainders has degree **zero**.
+This is a full-rank finite-algebra
+certificate; it proves the exact
+number-field quotient is zero,
+not merely the absence of points
+over the residue field. Reflection
+gives the corresponding right
+complete-label exclusions.
+
+The checker
+`check_distinct_middle_both_proper_repeated_root_jacobi`
+uses the same residue quotient
+routine as the two preceding
+curve checks. It verifies the
+exact membership of the triangular
+relations and all three gcds. The generic proper
+complete-label curve, and the
+unrestricted stage bound, remain
+open.

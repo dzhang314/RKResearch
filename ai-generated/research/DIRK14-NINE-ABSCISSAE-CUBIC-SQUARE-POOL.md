@@ -10301,3 +10301,76 @@ one-row gap with all three clocks distinct has
 uniquely recovered from the first entry of the
 moment pencil by the quotient of its first and
 zeroth moments.
+
+### Canonical gap reduction by stage-order freedom
+
+Stage permutation can remove every intermediate row
+that is not forced to lie between the two middle zero
+diagonals by the strict dependency graph. This gives
+a more useful canonical distinction than an inventory
+of zero entries.
+
+In the contiguous block from \(r\) to \(s\), put a
+directed edge \(i\to j\), \(i<j\), if \(A_{ji}\ne0\).
+Let \(K\) consist of the intermediate vertices reachable
+from \(r\) that can also reach \(s\), using only this
+block. Every vertex in \(K\) is necessarily between
+\(r\) and \(s\) in any topological ordering of the
+block. Conversely one may arrange exactly these vertices
+between them: place intermediate vertices not reachable
+from \(r\) before \(r\); place the vertices of \(K\)
+between \(r\) and \(s\); place the remaining intermediate
+vertices after \(s\). Each group retains chronological
+order. No edge goes from a later group to an earlier
+one: reachability from \(r\) is preserved along edges,
+and reachability to \(s\) is preserved backwards
+along edges. The earlier and later stages outside
+the block are not moved. The resulting simultaneous
+stage permutation therefore preserves lower triangularity
+and every original order condition. The chart invariants
+are unchanged as in the preceding stage-swap argument.
+
+If \(K\) is empty, the middle zeros become adjacent,
+which is impossible. If \(|K|=1\), the resulting tableau
+has the already reduced one-row gap. In particular its
+two adjacent strict taps are nonzero and its two middle
+clocks distinct. Thus the two-row gap \((9,12)\) need
+only be investigated separately when **both** intermediate
+stages lie on actual strict dependency paths from the
+first middle zero to the second. This does not presume
+that every possible tap is nonzero; the two intermediate
+stages may be on a common chain or on parallel paths.
+
+### Block primitive transport independent of the gap length
+
+The previous local transport formulas also have a
+block form that handles the two-row gap without expanding
+all tap products. Use the actual inner block \(T=A_{I,I}\)
+with \(I=\{r+1,\ldots,s-1\}\), clock matrix
+\(Z=C_{I,I}\), column \(v=A_{I,r}\), row \(h=A_{s,I}\).
+Every diagonal in \(T\) is nonzero, so \(T\) is invertible.
+Normalize the actual kernel values by \(u_r\ne0\) and set
+\[
+ \theta=u_I/u_r,\qquad
+ k=(Au)_I/u_r=v+T\theta,\qquad
+ \zeta=(Z-xI)\theta.
+\]
+The restriction of \(Lu=0\) to \(I\) is exactly
+\[
+ T(\zeta+k)=(Z-xI)k.
+\]
+At the other middle zero the same commutator equation
+gives the terminal transport
+\[
+ (y-x)\frac{(Au)_s}{u_r}
+    =h(\zeta+k)
+    =hT^{-1}(Z-xI)k.
+\]
+For one intermediate row this specializes to the preceding
+scalar formula. Both equations remain valid for two
+intermediate rows with any real nonzero diagonals.
+The reflected block identity is obtained by using
+the normalized opposite primitive and clock \(1-C\).
+These equations are statements about actual local
+subblocks of the tableau and do not transport nonlinear
+rooted weights through an arbitrary change of basis.

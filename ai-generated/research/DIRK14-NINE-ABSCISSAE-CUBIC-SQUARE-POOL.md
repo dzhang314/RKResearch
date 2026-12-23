@@ -10667,6 +10667,55 @@ The latter two follow from the actual clock-shifted
 fifth. No use of the cubic product law is needed in
 this paragraph.
 
+There is also a shared obstruction in terms of the
+roots of the actual scalar primitives, rather than
+the occupied exponents. Put \(K=J^*H\). Integration
+by parts (with the literal boundary values
+\(F(0)=K(1)=0\)) gives
+\[
+ \int FK=\int XFK=0,\qquad
+ \int X^jF'K=\int X^jFK'=0\quad(0\le j\le2).
+\]
+The first two equations use the three moments
+with \(JF,XJF,J^2F\); the last six use those
+with \(F,XF,X^2F\) and the first two equations.
+
+**Primitive root-count test.** If either \(F\) or \(K\)
+has at most three distinct complex roots, then
+\(FK\) has at least three sign changes in \((0,1)\).
+If both have at most three distinct complex roots,
+then \(FK\) has at least four sign changes there.
+
+Indeed, let the distinct roots of \(F\) be \(r_i\),
+with multiplicities \(e_i\), and set
+\[
+ I_i=\int_0^1\frac{FK}{X-r_i}\,dX.
+\]
+These are polynomial integrands, including at real
+roots. The first two product moments allow
+\(\int X^jFK/(X-r_i)=r_i^jI_i\) for \(j\le2\).
+The logarithmic derivative of \(F\) therefore gives
+\(\sum_i e_i r_i^j I_i=0\) for \(j=0,1,2\).
+If there are at most three roots, the Vandermonde
+matrix over \(\mathbb C\) is injective, and hence
+every \(I_i=0\). In particular the root zero gives
+\(\int FK/X=0\). Thus the real polynomial \(FK/X\)
+is orthogonal to every polynomial of degree at most
+two. It must have at least three sign changes on
+the open interval: otherwise the product of its
+sign-changing linear factors is a test polynomial
+of degree at most two giving a nonzero integral.
+Division by \(X\) does not change those signs.
+
+The reflected argument for \(K\) gives
+\(\int FK/(1-X)=0\) whenever its root count is at
+most three. When both tests apply,
+\(FK/[X(1-X)]\) is orthogonal to all cubics, since
+\(1-X,X,X(1-X),X^2(1-X)\) span that polynomial
+space. The same sign test gives four sign changes.
+This argument does not require the tableau clocks
+or even all the primitive roots to lie in \([0,1]\).
+
 Suppose that \(F=\sum_{i=1}^3 a_i X^{n_i}\) has
 exactly three occupied exponents
 \(2\le n_1<n_2<n_3\le6\).
@@ -12153,22 +12202,11 @@ interior, even though no such assumption was made
 about the tableau clocks.
 
 There is also no repeated root \(b=a\) of \(F\).
-If that happened, the three distinct roots of \(F\)
-would be \(0,a,x\). For a root \(r\) of \(F\),
-write \(I_r=\int FK/(X-r)\); these are polynomial
-integrands. The two established moments imply
-\(\int X^jFK/(X-r)=r^j I_r\) for \(0\le j\le2\).
-Using the three disjoint moments \(\int X^jHF=0\)
-and integrating by parts shows \(\int X^jKF'=0\)
-for the same \(j\). The logarithmic derivative of
-\(F\) and the invertible three-point Vandermonde
-matrix now give \(I_a=0\). On the other hand, when
-\(a=b\), this integral is \(\int W(X-y)\),
-where \(W=X^2(X-a)^2(X-x)^2P_R^2\).
-It cannot vanish: if it did, the other
-orthogonality identity \(\int W(X-b)(X-y)=0\)
-would give \(\int W(X-y)^2=0\).
-This proves \(b\ne a\); also \(b\ne0,x,y\).
+In that case \(F\) would have at most three distinct
+roots, while \(FK=W(X-b)(X-y)\) could have at most
+two sign changes. The shared primitive root-count
+test excludes this immediately. Also \(b\ne0,x,y\)
+by the preceding quadratic orthogonality.
 
 The remaining factor equations permit a direct
 reconstruction from just the three proper clocks
@@ -12787,3 +12825,50 @@ not have: assignment of the actual complete/split
 clock labels and the weighted product on each
 pair. It does not rely on a global ansatz for
 either actual primitive.
+
+
+### Root-count restrictions in the largest two-nonpure inventory
+
+In the inventory \(\ell=r=2\) with zero complete on
+the left and one complete on the right, normalize
+\(p_0=q_0=1\). Here \(\alpha=\beta=0\), since
+the actual first primitives vanish at the corresponding
+complete endpoint pairs and \(\Pi\) is nonzero there.
+The decoupled primitive equations then imply
+\[
+ F=JG=f_0(X-x)P_L^2(X-b),\qquad
+ K=J^*H=k_0(X-y)P_R^2(X-d),
+\]
+where \(f_0,k_0\ne0\) if both models have degree
+six. In fact the equations first give divisibility
+by \((X-x)P_L\) and \((X-y)P_R\); each root of
+\(P_L\) is a root of \(F'=G\), and each root of
+\(P_R\) a root of \(K'=-H\). Thus there are double
+roots on the complete pairs, independently of the
+split reads. The same argument admits lower degree
+with the final linear factors absent.
+
+There are at most four sign changes in \(FK\),
+all coming from the residual factors
+\(X-x,X-y,X-b,X-d\) (omit absent factors).
+If either residual linear factor coalesces with
+its own middle clock, e.g. \(b=x\), the corresponding
+primitive has at most three distinct roots and
+the product has at most two sign changes.
+The shared primitive root-count test excludes
+either such repeated middle root.
+Both primitives cannot have degree five, since
+that gives at most two residual factors and both
+root counts at most three. If exactly one has
+degree five, all three remaining residual factors
+must have distinct interior roots.
+If both primitive root counts are at most three,
+every one of the four residual factors must be
+present and have distinct roots in \((0,1)\).
+In particular simultaneous root-count collapse
+with a residual root at a literal endpoint,
+or with any coinciding residual roots, is impossible.
+
+These are elementary necessary restrictions
+on this inventory, not an exclusion of the
+entire inventory or a new stage lower bound.

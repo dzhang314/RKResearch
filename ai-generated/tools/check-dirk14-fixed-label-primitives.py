@@ -3265,6 +3265,131 @@ def check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=False)
           "four low-degree rational opposite models and degree-10/30 hull exclusions.")
     return {f.degree():f.monic() for f,_ in factors if f.degree()>1}
 
+def exact_curve_norm_matrices(eq,variables,dimension,jobs,guard_exprs,lex_guard_exprs):
+    """Exact specialized finite-algebra multiplication norms with guarded lifts."""
+    import os,shutil,subprocess,tempfile
+    from flint import fmpz_poly
+    a,b,d=variables
+    polynomials=[str(sp.Poly(q,a,b,d,domain=sp.QQ).clear_denoms()[1]
+                     .as_expr()).replace("**","^") for q in eq]
+    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
+    assert singular, "The rational-function norm check requires Singular (RK_SINGULAR)."
+
+    # Verify exact lifts of both bases into I. To specialize division,
+    # record all nonconstant denominators of their coefficients and of
+    # the lifts, and the leading coefficients of the bases. The lex
+    # leading a coefficient is not a division guard here; that relation
+    # is only used at the final good residue.
+    script=(f"ring rr=(0,{d}),({a},{b}),dp;\noption(redSB);\n"
+            "ideal I="+",".join(polynomials)+";\n"
+            'ideal G=std(I);\nshort=0;\nprint("DIM:"+string(vdim(G)));\n'
+             'ideal R=reduce(I,G);int reverse=1;for(int i=1;i<=size(R);i++){if(R[i]!=0){reverse=0;};};print("REVERSE:"+string(reverse));\n'
+            'matrix C=lift(I,G);matrix MB[1][size(I)]=I;'
+            'matrix GG[1][size(G)]=G;matrix EE=MB*C-GG;\n'
+            'int i,j;int ok=1;poly f;number c;\n'
+            'for(j=1;j<=size(G);j++){if(EE[1,j]!=0){ok=0;};};\n'
+            'print("DP_LIFT:"+string(ok));\n'
+            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
+            'f=C[i,j];while(f!=0){c=denominator(leadcoef(f));'
+            'print("GUARD:"+string(c));f=f-lead(f);};};};\n'
+            'for(i=1;i<=size(G);i++){'
+            'print("GUARD:"+string(numerator(leadcoef(G[i]))));'
+            'f=G[i];while(f!=0){print("GUARD:"+string(denominator(leadcoef(f))));'
+            'f=f-lead(f);};};\n'
+            'ideal K=kbase(G);int hasone=0;for(i=1;i<=size(K);i++){'
+            'if(K[i]==1){hasone=1;};};print("ONE:"+string(hasone));\n'
+            'poly E;\n')
+    for key,setup,expression in jobs:
+        script+=setup+f"E=reduce({expression},G);\n"
+        script+=('for(i=1;i<=size(K);i++){f=reduce(E*K[i],G);'
+                 'for(j=1;j<=size(K);j++){c=0;poly F=f;while(F!=0){'
+                 'if(leadmonom(F)==K[j]){c=leadcoef(F);break;};F=F-lead(F);};'
+                 'kill F;print("ENTRY:'+key+':"+string(j)+":"+string(i)+":"+'
+                 'string(numerator(c))+":"+string(denominator(c)));};};\n')
+    script+=(
+            f'ring rl=(0,{d}),({a},{b}),lp;ideal L=fglm(rr,G);short=0;\n'
+            'ideal II=fetch(rr,I);matrix C=lift(II,L);'
+            'matrix B[1][size(II)]=II;matrix LL[1][size(L)]=L;matrix EE=B*C-LL;\n'
+            'int i,j;int ok=1;poly f;number c;\n'
+            'for(j=1;j<=size(L);j++){if(EE[1,j]!=0){ok=0;};};'
+            'print("LEX_LIFT:"+string(ok));\n'
+            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
+            'f=C[i,j];while(f!=0){print("LEXGUARD:"+string(denominator(leadcoef(f))));'
+            'f=f-lead(f);};};};\n'
+            'for(i=1;i<=size(L);i++){print("LEX:"+string(L[i]));f=L[i];'
+            'while(f!=0){print("LEXGUARD:"+string(denominator(leadcoef(f))));'
+            'f=f-lead(f);};};\nquit;\n')
+    with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as file:
+        file.write(script);file.flush()
+        run=subprocess.run([singular,"-q",file.name],check=True,
+                           capture_output=True,text=True)
+    lines=run.stdout.splitlines()
+    assert "?" not in run.stdout, "\n".join(l for l in lines if "?" in l)[:2000]
+    assert all(t in lines for t in (f"DIM:{dimension}","DP_LIFT:1","LEX_LIFT:1","ONE:1","REVERSE:1"))
+    def zpoly(text):
+        p=sp.Poly(sp.sympify(text.replace("^","**")),d,domain=sp.ZZ)
+        if p.is_zero:return fmpz_poly()
+        return fmpz_poly([int(p.nth(i)) for i in range(p.degree()+1)])
+    guards=[zpoly(str(g)) for g in guard_exprs]
+    lex_guards=[zpoly(str(g)) for g in lex_guard_exprs]
+    def supported(poly,allowed):
+        assert not poly.is_zero()
+        while poly.degree()>0:
+            g=fmpz_poly([1])
+            for q in allowed:
+                g*=poly.gcd(q)
+            # Recompute one factor at a time, in case they overlap.
+            if g.degree()==0:return False
+            g=poly.gcd(g)
+            poly=poly//g
+        return True
+    for line in lines:
+        if line.startswith("GUARD:"):
+            assert supported(zpoly(line[6:]),guards)
+        elif line.startswith("LEXGUARD:"):
+            assert supported(zpoly(line[9:]),lex_guards)
+    lex=[sp.Poly(sp.sympify(l[4:].replace("^","**")),a,b,d,domain=sp.QQ)
+         for l in lines if l.startswith("LEX:")]
+    assert len(lex)==2 and lex[0].degree_list()[:2]==(0,dimension)
+    assert lex[1].degree(a)==1
+    assert sp.Poly(lex[1].as_expr(),a).LC().free_symbols<={d}
+    matrices={key:[[None]*dimension for _ in range(dimension)] for key,_,_ in jobs}
+    for line in lines:
+        if line.startswith("ENTRY:"):
+            _,key,i,j,n,q=line.split(":")
+            matrices[key][int(i)-1][int(j)-1]=(zpoly(n),zpoly(q))
+
+    def determinant(matrix):
+        assert all(e is not None for row in matrix for e in row)
+        integer=[]
+        for row in matrix:
+            den=fmpz_poly([1])
+            for n,q in row:
+                assert supported(q,guards)
+                den=den*q//den.gcd(q)
+            integer.append([n*(den//q) for n,q in row])
+            common=integer[-1][0]
+            for v in integer[-1][1:]:common=common.gcd(v)
+            assert common.degree()==0
+            integer[-1]=[v//common for v in integer[-1]]
+        previous=fmpz_poly([1]);sign=1
+        for k in range(dimension-1):
+            if not integer[k][k]:
+                i=next(i for i in range(k+1,dimension) if integer[i][k])
+                integer[k],integer[i]=integer[i],integer[k];sign=-sign
+            pivot=integer[k][k]
+            for i in range(k+1,dimension):
+                for j in range(k+1,dimension):
+                    numerator=pivot*integer[i][j]-integer[i][k]*integer[k][j]
+                    q,r=divmod(numerator,previous)
+                    assert not r
+                    integer[i][j]=q
+            for i in range(k+1,dimension):integer[i][k]=fmpz_poly()
+            previous=pivot
+        return integer[-1][-1]*sign
+
+    return {key:determinant(matrix) for key,matrix in matrices.items()},lex,guards
+
 def proper_curve_norm_data(derivative=False):
     """Exact finite-algebra norm of a necessary both-right partner equation.
 
@@ -3272,8 +3397,7 @@ def proper_curve_norm_data(derivative=False):
     Singular supplies exact division and explicit lifts into the moment
     ideal. FLINT computes the cleared polynomial determinant.
     """
-    import os,shutil,subprocess,tempfile
-    from flint import fmpq,fmpq_mpoly_ctx,fmpz_poly
+    from flint import fmpq,fmpq_mpoly_ctx
     a,b,d=sp.symbols("a b d")
     F=X**2+a*X**3+b*X**4+((-1-a-b-d) if not derivative
                                   else -(2+3*a+4*b+6*d)/5)*X**5+d*X**6
@@ -3349,133 +3473,20 @@ def proper_curve_norm_data(derivative=False):
         recipes[0]=E
         jobs.append(("00","",str(E)))
     eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
-    polynomials=[str(sp.Poly(q,a,b,d,domain=sp.QQ).clear_denoms()[1]
-                     .as_expr()).replace("**","^") for q in eq]
-    singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
-    assert singular, "The QQ(d) norm check requires Singular (RK_SINGULAR)."
-
-    # Verify exact lifts of both bases into I. To specialize division,
-    # record all nonconstant denominators of their coefficients and of
-    # the lifts, and the leading coefficients of the bases. The lex
-    # leading a coefficient is not a division guard here; that relation
-    # is only used at the final good residue.
-    script=("ring rr=(0,d),(a,b),dp;\noption(redSB);\n"
-            "ideal I="+",".join(polynomials)+";\n"
-            'ideal G=std(I);\nshort=0;\nprint("DIM:"+string(vdim(G)));\n'
-            'matrix C=lift(I,G);matrix MB[1][size(I)]=I;'
-            'matrix GG[1][size(G)]=G;matrix EE=MB*C-GG;\n'
-            'int i,j;int ok=1;poly f;number c;\n'
-            'for(j=1;j<=size(G);j++){if(EE[1,j]!=0){ok=0;};};\n'
-            'print("DP_LIFT:"+string(ok));\n'
-            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
-            'f=C[i,j];while(f!=0){c=denominator(leadcoef(f));'
-            'print("GUARD:"+string(c));f=f-lead(f);};};};\n'
-            'for(i=1;i<=size(G);i++){'
-            'print("GUARD:"+string(numerator(leadcoef(G[i]))));'
-            'f=G[i];while(f!=0){print("GUARD:"+string(denominator(leadcoef(f))));'
-            'f=f-lead(f);};};\n'
-            'ideal K=kbase(G);int hasone=0;for(i=1;i<=size(K);i++){'
-            'if(K[i]==1){hasone=1;};};print("ONE:"+string(hasone));\n'
-            'poly E;\n')
-    for key,setup,expression in jobs:
-        script+=setup+f"E=reduce({expression},G);\n"
-        script+=('for(i=1;i<=size(K);i++){f=reduce(E*K[i],G);'
-                 'for(j=1;j<=size(K);j++){c=0;poly F=f;while(F!=0){'
-                 'if(leadmonom(F)==K[j]){c=leadcoef(F);break;};F=F-lead(F);};'
-                 'kill F;print("ENTRY:'+key+':"+string(j)+":"+string(i)+":"+'
-                 'string(numerator(c))+":"+string(denominator(c)));};};\n')
-    script+=(
-            'ring rl=(0,d),(a,b),lp;ideal L=fglm(rr,G);short=0;\n'
-            'ideal II=fetch(rr,I);matrix C=lift(II,L);'
-            'matrix B[1][size(II)]=II;matrix LL[1][size(L)]=L;matrix EE=B*C-LL;\n'
-            'int i,j;int ok=1;poly f;number c;\n'
-            'for(j=1;j<=size(L);j++){if(EE[1,j]!=0){ok=0;};};'
-            'print("LEX_LIFT:"+string(ok));\n'
-            'for(i=1;i<=nrows(C);i++){for(j=1;j<=ncols(C);j++){'
-            'f=C[i,j];while(f!=0){print("LEXGUARD:"+string(denominator(leadcoef(f))));'
-            'f=f-lead(f);};};};\n'
-            'for(i=1;i<=size(L);i++){print("LEX:"+string(L[i]));f=L[i];'
-            'while(f!=0){print("LEXGUARD:"+string(denominator(leadcoef(f))));'
-            'f=f-lead(f);};};\nquit;\n')
-    with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as file:
-        file.write(script);file.flush()
-        run=subprocess.run([singular,"-q",file.name],check=True,
-                           capture_output=True,text=True)
-    lines=run.stdout.splitlines()
-    assert "?" not in run.stdout, "\n".join(l for l in lines if "?" in l)[:2000]
-    assert all(t in lines for t in ("DIM:12","DP_LIFT:1","LEX_LIFT:1","ONE:1"))
-    def zpoly(text):
-        p=sp.Poly(sp.sympify(text.replace("^","**")),d,domain=sp.ZZ)
-        return fmpz_poly([int(p.nth(i)) for i in range(p.degree()+1)])
-    quadratic=fl(3672*d**2-371371*d+3006003 if derivative else
-                 2430*d**2-130977*d+847847)
-    cubic=fl(2916*d**3+3548259*d**2+49384335*d-1432861430 if derivative else
-             2430*d**3+2166021*d**2+17177160*d-716430715)
-    guards=[zpoly(str(d)),zpoly(str(quadratic)),zpoly(str(cubic))]
-    def supported(poly,allowed):
-        assert not poly.is_zero()
-        while poly.degree()>0:
-            g=fmpz_poly([1])
-            for q in allowed:
-                g*=poly.gcd(q)
-            # Recompute one factor at a time, in case they overlap.
-            if g.degree()==0:return False
-            g=poly.gcd(g)
-            poly=poly//g
-        return True
-    for line in lines:
-        if line.startswith("GUARD:"):
-            assert supported(zpoly(line[6:]),guards)
-        elif line.startswith("LEXGUARD:"):
-            assert supported(zpoly(line[9:]),guards[:1])
-    lex=[sp.Poly(sp.sympify(l[4:].replace("^","**")),a,b,d,domain=sp.QQ)
-         for l in lines if l.startswith("LEX:")]
-    assert len(lex)==2 and lex[0].degree_list()[:2]==(0,12)
-    assert lex[1].degree(a)==1
-    assert sp.Poly(lex[1].as_expr(),a).LC().free_symbols<={d}
-    matrices={key:[[None]*12 for _ in range(12)] for key,_,_ in jobs}
-    for line in lines:
-        if line.startswith("ENTRY:"):
-            _,key,i,j,n,q=line.split(":")
-            matrices[key][int(i)-1][int(j)-1]=(zpoly(n),zpoly(q))
-
-    def determinant(matrix):
-        assert all(e is not None for row in matrix for e in row)
-        integer=[]
-        for row in matrix:
-            den=fmpz_poly([1])
-            for n,q in row:
-                assert supported(q,guards)
-                den=den*q//den.gcd(q)
-            integer.append([n*(den//q) for n,q in row])
-            common=integer[-1][0]
-            for v in integer[-1][1:]:common=common.gcd(v)
-            assert common.degree()==0
-            integer[-1]=[v//common for v in integer[-1]]
-        previous=fmpz_poly([1]);sign=1
-        for k in range(11):
-            if not integer[k][k]:
-                i=next(i for i in range(k+1,12) if integer[i][k])
-                integer[k],integer[i]=integer[i],integer[k];sign=-sign
-            pivot=integer[k][k]
-            for i in range(k+1,12):
-                for j in range(k+1,12):
-                    numerator=pivot*integer[i][j]-integer[i][k]*integer[k][j]
-                    q,r=divmod(numerator,previous)
-                    assert not r
-                    integer[i][j]=q
-            for i in range(k+1,12):integer[i][k]=fmpz_poly()
-            previous=pivot
-        return integer[-1][-1]*sign
-
+    quadratic=(3672*d**2-371371*d+3006003 if derivative else
+               2430*d**2-130977*d+847847)
+    cubic=(2916*d**3+3548259*d**2+49384335*d-1432861430 if derivative else
+           2430*d**3+2166021*d**2+17177160*d-716430715)
+    dets,lex,guards=exact_curve_norm_matrices(
+        eq,(a,b,d),12,jobs,[d,quadratic,cubic],[d])
     def sympoly(f):
         return sp.Poly.from_list(list(reversed(list(map(int,f)))),d,
                                  domain=sp.QQ).monic()
     result={}
     for corr in recipes:
-        det=determinant(matrices[str(corr)+"0"])
+        det=dets[str(corr)+"0"]
         if derivative:
-            other=determinant(matrices[str(corr)+"1"])
+            other=dets[str(corr)+"1"]
             assert (det.degree(),other.degree())==((1096,1118) if corr==0 else (1320,1320))
             print(f"Derivative curve correction {corr}: norm degrees "
                   f"{det.degree()}/{other.degree()}.",flush=True)
@@ -3648,10 +3659,9 @@ def check_distinct_middle_both_proper_single_zero_both_right(
     print("One-derivative-zero curve excluded, both corrections." if derivative else
           "Single-zero both-right chart excluded by exact norm and all fiber checks.")
 
-def check_distinct_middle_both_proper_repeated_root_jacobi():
-    """Exclude a proper complete zero-correction clock on three natural fibers."""
-    import os,shutil,subprocess,tempfile
-    from flint import fmpq,fmpq_mpoly_ctx,nmod_poly
+def repeated_root_curve_data():
+    """Moment and product-remainder data for a proper complete left clock."""
+    from flint import fmpq,fmpq_mpoly_ctx
     u,q,r,z=sp.symbols("u q r z")
     F=X**2*(X-z)**2*(q*X**2+r*X+1)
     M=distinct_middle_joint_moment_matrix(F)
@@ -3680,6 +3690,14 @@ def check_distinct_middle_both_proper_repeated_root_jacobi():
         return [fl(c.nth(i)) for i in reversed(range(c.degree()+1))]
     recipe=(delta,sn,pn,coeffs(q*X**2+r*X+1),coeffs(sp.cancel(K/(X-1)**2)))
     eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+    return (u,q,r,z),eq,recipe
+
+
+def check_distinct_middle_both_proper_repeated_root_jacobi():
+    """Exclude a proper complete zero-correction clock on three natural fibers."""
+    import os,shutil,subprocess,tempfile
+    from flint import nmod_poly
+    (u,q,r,z),eq,recipe=repeated_root_curve_data()
     def tex(f):
         return str(sp.Poly(f,u,q,r,z,domain=sp.QQ).clear_denoms()[1]
                    .as_expr()).replace("**","^")
@@ -3722,6 +3740,68 @@ def check_distinct_middle_both_proper_repeated_root_jacobi():
         assert g.degree()==0
         print(f"Repeated proper root Jacobi guard degree {pol.degree()}, "
               f"fiber dimension {deg}, residue ({prime},{zz}), gcd degree zero.")
+
+
+def check_distinct_middle_both_proper_repeated_root_one_left():
+    """Exclude zero corrections with a proper complete left clock and one middle partner left."""
+    from flint import nmod_poly
+    (_,q,r,z),eq,recipe=repeated_root_curve_data()
+    delta,sn,pn,_,_=recipe
+    setup=(f"poly de=reduce({delta},G);poly sn=reduce({sn},G);poly pn=reduce({pn},G);"
+           "poly A=reduce(de-q*pn,G);poly B=reduce(q*sn+r*de,G);")
+    jobs=[("small",setup,"de*reduce(A*A,G)+sn*reduce(A*B,G)+pn*reduce(B*B,G)"),
+          ("delta","","de")]
+    midpoint=2*z-1
+    quartic=143*z**4-286*z**3+187*z**2-44*z+3
+    quintic=1001*z**5-2145*z**4+1650*z**3-550*z**2+75*z-3
+    norms,lex,guards=exact_curve_norm_matrices(
+        eq,(q,r,z),15,jobs,[z,midpoint,quartic,quintic],[z,midpoint,quartic])
+    assert norms["small"].degree()==2843 and norms["delta"].degree()==961
+    factors=norms["small"].factor()[1]
+    assert sorted((f.degree(),e) for f,e in factors)==[
+        (1,116),(1,220),(4,220),(5,1),(5,206),(10,1),(10,2),
+        (45,3),(150,1),(277,1)]
+    residues={(5,1):(1013,1006),(10,1):(1019,368),(150,1):(1013,891),
+              (277,1):(1019,793),(10,2):(1009,723),(45,3):(1009,1001)}
+    def rd(c,p):
+        c=sp.Rational(str(c));assert int(c.q)%p
+        return int(c.p)*pow(int(c.q),-1,p)%p
+    for f,e in factors:
+        if any(f.gcd(g).degree()>0 for g in guards):
+            # All four guard polynomials are excluded separately.
+            continue
+        key=(f.degree(),e)
+        prime,zz=residues.pop(key)
+        assert nmod_poly(list(map(int,f)),prime)(zz)==0
+        g,A=proper_curve_residue_gcd(lex,recipe,15,prime,zz)
+        if key not in ((150,1),(45,3)):
+            assert g.degree()==0
+        else:
+            assert g.degree()==1
+            rr=-int(g[0])*pow(int(g[1]),-1,prime)%prime;qq=int(A(rr))
+            if key==(150,1):
+                # The norm of delta vanishes on this same irreducible
+                # factor. In the guarded specialized finite algebra,
+                # a delta-zero point exists. The scaled product
+                # remainders vanish there, and the residue quotient
+                # has dimension at most one, so any actual candidate
+                # is that point. Nonzero Cramer numerators prohibit
+                # consistency at this point.
+                assert norms["delta"]%f==0
+                def ev(P):
+                    return sum(rd(c,prime)*pow(qq,i,prime)*pow(rr,j,prime)*
+                               pow(zz,k,prime) for (i,j,k),c in P.to_dict().items())%prime
+                assert ev(delta)==0 and (ev(sn) or ev(pn))
+            else:
+                iz=pow(zz,-1,prime)
+                aa=(rr-2*iz)%prime;bb=(qq-2*rr*iz+iz**2)%prime
+                cc=(rr*iz**2-2*qq*iz)%prime;dd=qq*iz**2%prime
+                FF,GG,H,K,D,D5,D6=proper_scalar_from_coefficients(aa,bb,cc,dd,prime)
+                assert proper_scalar_hull_rank_mod([FF*K,-D*GG*H],D5,D6,D,prime)==(5,5)
+        print(f"Repeated proper root one-left factor {key}: residue ({prime},{zz}), gcd degree {g.degree()}.")
+    assert not residues
+    print("Zero-correction three-split inventory excluded.")
+    return norms["small"]
 
 
 def check_distinct_middle_both_proper_opposite_derivatives():
@@ -3803,6 +3883,7 @@ if __name__ == "__main__":
         moment=check_distinct_middle_both_proper_single_zero_moment_pivot(derivative=True)
         check_distinct_middle_both_proper_single_zero_both_right(center,moment,derivative=True)
         check_distinct_middle_both_proper_repeated_root_jacobi()
+        check_distinct_middle_both_proper_repeated_root_one_left()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

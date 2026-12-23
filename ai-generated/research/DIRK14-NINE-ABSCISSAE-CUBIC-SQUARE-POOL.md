@@ -8530,3 +8530,150 @@ relations and all three gcds. The generic proper
 complete-label curve, and the
 unrestricted stage bound, remain
 open.
+
+### Zero corrections: the three-split inventory
+
+The zero-correction inventory \((s,k)=(3,1)\)
+has precisely one proper complete clock
+on the left, and one middle partner on
+the left. Use the repeated-root
+parametrization above for the complete
+clock \(z\). Write \(Q=qX^2+rX+1\).
+The middle label on the left differs
+from \(0,1,z\), and its zero primitive
+value therefore forces \(Q\) to have
+a common root with \(D\).
+
+Let \(\Delta,s_0,p_0\) be the cleared
+center determinant and Cramer
+numerators, so that at a nonzero
+pivot \(S=s_0/\Delta\) and
+\(P=p_0/\Delta\). Set
+\[
+  A_0=\Delta-qp_0,\qquad
+  B_0=qs_0+r\Delta.
+\]
+The remainder of \(\Delta Q\) modulo
+\(D=X^2-SX+P\) is \(A_0+B_0X\).
+The common root forces
+\[
+ E\coloneqq\Delta A_0^2+s_0A_0B_0+p_0B_0^2=0.
+\]
+This remains necessary at \(\Delta=0\),
+when the two surviving terms cancel
+identically. The two homogeneous
+product-remainder equations for
+\(D\mid QK/(X-1)^2\) are also necessary.
+
+Over \(\mathbb Q(z)\) the moment ideal
+in \(q,r\) has standard-monomial
+dimension 15. Exact basis lifts and
+reverse reduction of the original
+generators establish equality with
+the moment ideal. All denominators
+and leading coefficients needed for
+division are guarded by
+\[
+ z(2z-1)(143z^4-286z^3+187z^2-44z+3)
+ (1001z^5-2145z^4+1650z^3-550z^2+75z-3).
+\]
+The specialization of the basis is
+therefore a standard basis outside
+these factors: its leading monomials
+and the zero reductions of its
+S-polynomials persist. The original
+ideal has the same specialization by
+the two verified inclusions. These
+exceptional factors are already
+excluded by \(z\ne0\) and the Jacobi
+fiber checks above.
+
+Clearing the guarded row denominators
+in the multiplication matrix of
+\(E\) gives a determinant of degree
+2843. Its four guard factors have
+degree/multiplicity pairs
+\((1,116),(1,220),(4,220),(5,206)\).
+For the six other irreducible factors,
+the lifted lex relations recover
+\(q\) linearly in a degree-15
+quotient in \(r\). The following table
+gives the good residues and the
+degrees of the gcd with the two
+product remainders.
+
+| Factor degree | Multiplicity | Prime | Residue of \(z\) | Gcd degree |
+|---:|---:|---:|---:|---:|
+| 5 | 1 | 1013 | 1006 | 0 |
+| 10 | 1 | 1019 | 368 | 0 |
+| 10 | 2 | 1009 | 723 | 0 |
+| 45 | 3 | 1009 | 1001 | 1 |
+| 150 | 1 | 1013 | 891 | 1 |
+| 277 | 1 | 1019 | 793 | 0 |
+
+A zero gcd proves the exact
+number-field quotient vanishes:
+the residue calculation is a
+full-rank multiplication-matrix
+test. The degree-45 factor has
+quotient dimension at most one;
+if it has an actual point, that
+point specializes to \((q,r)=(473,237)\).
+Its binary hull has rank 5/5,
+excluding it as well.
+
+The degree-150 factor requires
+a different argument, since the
+chosen center determinant is
+zero at the good residue. The
+norm of multiplication by
+\(\Delta\) in the same guarded
+finite algebra has degree 961 and
+shares this very irreducible factor
+with the first norm. Thus in the
+degree-150 field, multiplication
+by \(\Delta\) is singular; in the
+specialized, nonzero finite algebra,
+there exists a point over the
+algebraic closure with \(\Delta=0\).
+At such a point both homogeneous
+product remainders vanish (their
+Horner recurrences become zero
+after two steps).
+
+But the quotient with those two
+remainder equations has dimension
+at most one by the residue gcd.
+The existence of the determinant-zero
+point implies the quotient has
+dimension exactly one, and every
+candidate is this point. Its residue
+has \((q,r)=(168,765)\) and
+\((\Delta,s_0,p_0)=(0,984,64)\).
+The nonzero Cramer numerator
+proves inconsistency of the first
+two center equations at the exact
+point with zero determinant, since
+a consistent pair would have both
+numerators zero.
+
+In fact the argument excludes the scalar
+equation \(E=0\) itself on every
+remaining zero-correction curve with
+a proper complete left clock. Since
+\(E=0\) automatically if \(\Delta=0\), the
+first center pivot is nonzero throughout
+that curve. Also \(D\) and \(Q\) are
+coprime. In particular this excludes **the entire
+three-split inventory** when both
+corrections vanish. The checker
+`check_distinct_middle_both_proper_repeated_root_one_left`
+uses the same exact finite-algebra
+norm and residue routines as the
+earlier endpoint curves, with
+dimension 15 instead of 12.
+The remaining zero-correction
+inventories in the present regular
+proper chart are \((4,0),(4,2),(5,1)\).
+The unrestricted DIRK14 interval
+remains 20--21.

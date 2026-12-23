@@ -7466,3 +7466,23 @@ now be imposed on this four-coefficient
 regular parametrization. No assertion of
 nonexistence for that final regular system
 is yet made.
+
+In fact the four normalized coefficients
+lie on a two-dimensional algebraic set:
+the ideal of the six maximal moment
+minors, saturated by the nonzero
+coefficient \(d\), has Krull dimension
+two. Its rational Groebner basis also
+reduces the compatibility determinant
+of the six-row second-primitive pencil
+to zero. Thus once its rank-five
+condition is established, consistency
+of that scalar pencil is already a
+consequence of the six moments.
+Both statements are verified by the
+same exact moment-rank replay, using
+the initial monomial ideal to compute
+the dimension. This is a useful
+reduction of the regular algebraic
+system, not an exclusion of that
+two-dimensional set or its real locus.

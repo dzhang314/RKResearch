@@ -2602,15 +2602,20 @@ def check_distinct_middle_both_proper_monomial():
             print(f"Both proper monomial m={m}, correction {corr}: "
                   f"full degree-four finite-algebra rank {width}/{width}.")
 
+def proper_primitive_pencil(F):
+    """Six coefficient rows of the normalized scalar second-primitive identity."""
+    G=sp.diff(F,X)
+    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
+    polys=(-X*G,G-2*X*D6/D6.subs(X,0),F,X*F,-primitive(F),X**2*G)
+    return sp.Matrix([[sp.Poly(q,X).nth(k) for q in polys] for k in range(2,8)])
+
+
 def check_distinct_middle_both_proper_primitive_rank():
     """Exclude rank-deficient consistent second-primitive pencils."""
     from flint import fmpq,fmpq_mpoly_ctx
     a,b,c,d,L=sp.symbols("a b c d L")
     F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
-    G=sp.diff(F,X)
-    D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic().as_expr()
-    polys=(-X*G,G-2*X*D6/D6.subs(X,0),F,X*F,-primitive(F),X**2*G)
-    A=sp.Matrix([[sp.Poly(q,X).nth(k) for q in polys] for k in range(2,8)])
+    A=proper_primitive_pencil(F)
     i,j=[0,1,5],[2,3,4]
     B=A[i,[2,3,4]]
     assert B.det()==4*d/21
@@ -2681,6 +2686,18 @@ def check_distinct_middle_both_proper_moment_rank():
     z,a,b,c,d=sp.symbols("z a b c d")
     F=X**2+a*X**3+b*X**4+c*X**5+d*X**6
     M=distinct_middle_joint_moment_matrix(F)
+    # The rank-at-most-four moment variety itself is a surface.
+    # Its ideal already implies compatibility of the primitive pencil.
+    eq5=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+    B=sp.groebner(eq5+[1-z*d],z,a,b,c,d,domain=sp.QQ,order="grevlex")
+    assert B.reduce(proper_primitive_pencil(F).det(method="domain-ge"))[1]==0
+    supports=[{i for i,e in enumerate(p.LM(order=B.order).exponents) if e}
+              for p in B.polys]
+    dimension=max(len(i) for j in range(6) for i in combinations(range(5),j)
+                  if all(not t.issubset(i) for t in supports))
+    assert dimension==2
+    print("Normalized six-moment model variety: dimension two, "
+          "primitive compatibility determinant belongs to its ideal.")
     Q=fmpq_mpoly_ctx.get(("a","b","c","d"),"lex")
     def fl(f):
         p=sp.Poly(f,a,b,c,d,domain=sp.QQ)

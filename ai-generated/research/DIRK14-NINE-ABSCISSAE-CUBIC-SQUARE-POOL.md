@@ -8144,3 +8144,58 @@ and \(F'(1)=0\), just excluded.
 Thus at least one of the two
 literal labels must be split in
 that correction case.
+
+### Endpoint inventory when neither opposite value vanishes
+
+The zero-correction choice in the
+remaining proper nonmonomial chart
+also determines the orientation
+of both literal labels.
+If \(\alpha=\beta=0\), the same
+split-read argument used above
+prohibits zero from being split.
+It cannot be complete on the
+right, because \(T(0)=K(0)\ne0\).
+Hence zero is complete on the
+left. By reflection, one is
+complete on the right.
+The inventory therefore has
+\(\deg P_L\ge1\), \(\deg P_R\ge1\).
+Of the earlier seven inventories,
+only
+\[
+                       (s,k)=(3,1),(4,0),(4,2),(5,1)
+\]
+remain for the zero-correction
+choice.
+
+In particular, if both proper
+middle partners are on the
+same side, the opposite side
+has two complete pairs, one
+at its literal endpoint and
+one proper. Its scalar primitive
+has a multiple root at that
+proper complete label: both
+the primitive and its derivative
+vanish there. In the three-split
+inventory both scalar primitives
+have an additional proper
+multiple root. These restrictions
+are useful when cutting the
+regular moment surface, and do
+not invoke a new numerical
+assumption.
+
+For the nonzero fixed-correction
+choice, the two literal labels
+cannot be complete on their
+respective anchored sides, as
+above. The simultaneous opposite
+derivative exclusion shows they
+cannot both be complete on the
+opposite sides either. Thus at
+least one literal label must
+be split. No whole nonzero-value
+correction choice has yet been
+excluded.

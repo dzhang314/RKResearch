@@ -11348,3 +11348,123 @@ the reduced linear coefficient of \((Au)(Nw)\)
 is nonzero also in this case. These are necessary
 reductions of the only remaining one-row repeat
 orientation, not its full exclusion.
+
+### The all-distinct gap: a second-primitive pencil from the long prefix
+
+By reflection it suffices in the all-distinct one-row gap
+to take the first middle zero at physical ten and the
+second at twelve. Retain their respective clocks \(x,y\),
+the intervening clock \(z\), diagonal \(a\), and the
+nonzero local primitive reads derived above.
+The eight strict-prefix active rows define a monic
+degree-eight hull counted with multiplicity of
+complete pairs. The determinant of any two reduced
+pairs of grades five and six vanishing on this prefix
+is divisible by this hull; its degree is at most eight.
+If the determinant is nonzero it is a scalar multiple
+of the hull.
+
+In particular suppose the reduced pairs of \(u,Au\)
+have nonzero determinant. Cramer's rule applied to
+any prefix-zero seventh shows that its active reduced
+pair is a polynomial combination of those two pairs,
+with degrees at most two and one on the coefficients,
+respectively. Indeed the coefficient numerator
+determinants are divisible by the same hull, with
+degrees at most ten and nine. The same argument in
+grade six gives degrees at most one and zero.
+For the full forward-anchored sixth, a difference
+supported only on the literal endpoints is zero:
+its reduced pair zero forces scalar model proportional
+to \(\Pi\), and the literal origin anchor eliminates it.
+For a seventh the corresponding anchored difference can
+only be a multiple of the literal terminal axis.
+
+It follows that the actual sixth kernel column starting
+at the second middle zero is a nonzero multiple of
+\[
+          (C-xI)u-\lambda Au,qquad
+                          \lambda=(z-x-a)/a.
+\]
+In fact its affine coefficient on \(u\) vanishes at
+the first pivot, and the middle-row read of \(Au\)
+is nonzero. The preceding local primitive formulas
+give exactly the indicated ratio at the intermediate row,
+including \(\lambda=0\). In particular this is an
+actual commutator-kernel vector, not just a scalar model.
+
+Applying the same module description to the actual
+second primitive gives
+\[
+ A^2u=(C-xI)(d_0+d_1C)u+(e_0+e_1C)Au+\gamma e_{20}.
+\]
+Here the factor \(C-xI\) follows by evaluating at
+the first middle zero.
+At the intervening row and the second pivot respectively,
+the actual reads give the further linear equations
+\[
+ \begin{aligned}
+ \lambda(d_0+d_1z)+e_0+e_1z&=a,\\
+ (y-x)(d_0+d_1y)u_s+(e_0+e_1y)(Au)_s
+             &=\frac{y-x}{1+\lambda}(Au)_s .
+ \end{aligned}
+\]
+The second follows either from the kernel vector just
+displayed and the zero diagonal at its first nonzero
+row, or directly from the local block transport.
+The factor \(1+\lambda=(z-x)/a\) is nonzero.
+The true scalar model equation is
+\[
+ J^2G=(X-x)(d_0+d_1X)G+(e_0+e_1X)JG+kXD_6 .
+\]
+All the clock and diagonal parameters here were recovered
+from the ten scalar words in the preceding distinct-gap
+section. The ratio \(u_s/(Au)_s\) is also fixed by that
+three-column realization, and the denominator is nonzero
+by the strict taps and distinct clocks. These equations
+give a finite coefficient-pencil test on the remaining
+scalar models, without choosing any interior cubic reads.
+
+There is a separate rank-one branch. If the determinant
+of the reduced pairs of \(u,Au\) is zero and \(x\ne0\),
+the prefix-division test rules out zero square correction.
+The same coprime multiplier argument as for the repeated
+boundary then forces
+\[
+ u=Cv,\quad Au=k(C)v+\alpha\Pi(0)e_1+\alpha\Pi(1)e_{20},
+ \quad v=D(C)+dq(C),\quad \deg D=4,\ \deg q\le1,
+ \quad \deg k\le2,\quad k(0)D(0)\ne0,\ k(x)=0 .
+\]
+This reduction uses proportionality and the actual
+strict prefix, not equality of two middle clocks.
+If the reduced pair of the next sixth kernel column
+had nonzero determinant with that of \(u\), the
+grade-six module would express \(Au\) as an affine
+clock multiple of \(u\) plus a constant times that
+sixth; the latter coefficient would be zero by the
+first determinant. This would force scalar \(JG\)
+to be an affine multiple of \(G\), impossible with
+\(x\ne0\) and the zero pivot read.
+Hence the next sixth is also proportional to the
+reduced pair of \(v\). If this pair is coprime,
+its coefficient is a polynomial of degree at most
+two and must vanish at \(x\) and \(z\), where
+\(v\) has nonzero reads (at \(z\)
+because \(Au\) does). It is therefore a nonzero
+scalar multiple of \((X-x)(X-z)\).
+After scaling that sixth, its true scalar model is
+\[
+ P=(X-x)(X-z)D-xzD(0)\Pi/\Pi(0).
+\]
+It must satisfy the nonzero matched-sixth contact
+at \(y\) proved earlier. If the pair has a common
+factor \(h\), divide it out first: the new multiplier
+has degree at most \(2+\deg h\) and still vanishes
+at \(x,z\), since both actual reads there are nonzero.
+One cannot substitute the quadratic multiplier of the
+coprime case without excluding this shared-factor case.
+The literal correction
+is again essential in this formula.
+The case \(x=0\) with proportional primitive
+remains a separate branch. None of these pencil
+reductions asserts the all-distinct gap impossible.

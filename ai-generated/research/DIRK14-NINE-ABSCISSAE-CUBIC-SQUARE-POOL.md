@@ -10994,3 +10994,86 @@ has nonzero literal read at zero and must not be
 treated as a forward-anchored kernel column.
 This reduction is necessary, not sufficient for
 the repeated-clock case.
+
+### The quotient/opposite pairing is supported at just one active clock
+
+Continue with the repeated nonzero first clock at physical
+ten and its one-factor model. The quotient \(v\) need not
+be anchored at the literal origin; normalize \(D(0)=1\)
+by scaling the forward fifth and the square coefficient.
+Its polynomial degree is exactly four: otherwise
+\(J(XD)=kD+\alpha\Pi\) would have an uncancelled
+degree-six term on the right. Write \(w=H(C)+d q_w(C)\).
+The product \((Au)w\) is zero on every actual row,
+by support. On active pairs its reduced linear cubic
+coefficient is
+\[
+                   k(D q_w+Hq+\Sigma q q_w).
+\]
+This has degree at most eight and vanishes at all
+nine labels. Therefore
+\(D q_w+Hq+\Sigma q q_w=0\) identically.
+In particular \(vw\) has the same value at both
+active sites of every numerical clock.
+
+For any nonzero label except the repeated middle
+label \(x\), at least one of the two active sites is
+outside the overlap of \(u,w\): the two middle
+rows at \(x\) consume both active sites there, and
+the only remaining row of the overlap is at \(y\).
+Since \(u=Cv\), the product \(vw\) is zero at the
+outside site and hence at both. At numerical zero
+the actual active representation \(Au=k(C)v\)
+and \(k(0)\ne0\) give the same conclusion directly.
+Thus all active pairings of \(v,w\) are confined to
+clock \(x\). The only further possible contribution
+is the literal first stage, where \(v_1=D(0)=1\),
+\(w_1=H(0)\) and \(b_1=1/56\). At the literal
+terminal, \(w_{20}=0\).
+
+The genuine quotient is grade four and the opposite
+fifth has grade five. Its scalar pairing is paid
+through four clock advances. Consequently for
+\(0\le j\le4\) the actual scalar moments
+\[
+ N_j=\int_0^1 X^j D(X)H(X)\,dX
+                 -\mathbf1_{\{j=0\}} H(0)/56
+\]
+satisfy \(N_j=\lambda x^j\) for one scalar \(\lambda\),
+possibly zero. In particular
+\[
+                    N_iN_{j+1}-N_{i+1}N_j=0
+                    \qquad(0\le i<j\le3).
+\]
+The literal-origin term here is essential; omitting it
+would incorrectly treat the quotient as anchored.
+This scalar-only rank-one test supplements the six
+disjoint-primitive moments without retaining any of
+the individual cubic reads or the clock hull.
+
+For exact polynomial elimination one may normalize
+the Jacobi polynomial as
+\[
+ P(X)=\Pi(X)/\Pi(0)=
+ 1-27X+225X^2-825X^3+1485X^4-1287X^5+429X^6 .
+\]
+Put \(u_0=1/k(0)\), \(v_0=k_1/k(0)\),
+\(w_0=k_2/k(0)\) for the coefficients of \(k\).
+The scalar primitive equation and literal anchor
+give \(\alpha\Pi=-k(0)P\). If
+\(D=\sum_{i=0}^4 d_iX^i\), then
+\[
+ d_0=1,\qquad
+ d_i=P_i-v_0d_{i-1}+(u_0/i-w_0)d_{i-2}
+ \quad(1\le i\le6),
+\]
+where \(d_{-1}=0\), and the two tail coefficients
+\(d_5,d_6\) must vanish.
+The six disjoint-primitive test rows in the five
+coefficients of \(H=(1-X)h\) now have polynomial
+entries in only the three parameters
+\(u_0,v_0,w_0\). Their rank must be at most four,
+and the rank-one test above couples their kernel
+to the recovered quartic. This is an exact finite
+algebraic reduction of the repeated-clock boundary
+branch, not yet its exclusion.

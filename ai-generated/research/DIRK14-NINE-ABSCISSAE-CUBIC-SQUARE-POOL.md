@@ -10750,3 +10750,140 @@ separates the two unshifted moments. The union of
 the three exponent sets contains at least five
 distinct exponents unless the two original powers
 are consecutive, giving the same contradiction.
+
+### Exclusion of an intermediate repeat at the anchored zero clock
+
+**Result.** In the remaining one-row gap of the exact-eight
+rank-zero nine-clock square-leak chart, the intermediate
+clock cannot equal the first middle clock if that clock is
+zero. By reflection it cannot equal the last middle clock
+if that clock is one. This excludes the anchored-endpoint
+repeat at either orientation, without a scalar-support
+case analysis or a replay. Other repeats and the all-distinct
+case remain open.
+
+Suppose \(z=x=0\) and \(y\ne0\). The one-row transport
+already proves that the actual \(Au\) vanishes through
+the second middle pivot \(s\). The two consecutive
+active zero-clock rows are exactly the two nonliteral
+members of that clock fibre. In the genuine sixth
+representation
+\[
+ Au=JG(C)\mathbf1+d\,S_0(C)+\alpha d^2
+\]
+their two zero reads, \(JG(0)=0\), and their distinct
+nonzero cube values force \(S_0(0)=\alpha=0\).
+Write \(u=G(C)\mathbf1+d p(C)\), with \(p(0)\ne0\)
+by the pivot read. The polynomial
+\[
+                        GS_0-pJG
+\]
+has degree at most eight. It vanishes on the entire
+strict prefix before the first middle pivot, counting
+complete pairs twice as before, and has at least a
+double root at zero since \(G(0)=S_0(0)=0\) and
+\(JG\) has a double anchor. The strict prefix contains
+at least seven active rows, none at numerical zero.
+The determinant must therefore be identically zero.
+
+We show that this forces the true scalar model \(G\)
+to be a monomial. Write \(F=JG\), \(D=\gcd(G,F)\),
+\(G=DR\), \(F=DT\), with \(R,T\) coprime. The
+determinant identity gives \(p=Rq\), \(S_0=Tq\).
+If \(R\) is nonconstant, \(\deg D\le4\),
+\(\deg q\le1\), and the genuine column
+\[
+                        v=D(C)\mathbf1+dq(C)
+\]
+has grade at most four. Both \(u=R(C)v\) and
+\(Au=T(C)v\) vanish on the strict prefix, so coprimality
+forces \(v\) to vanish there too. The root at zero
+of \(F\) has multiplicity one higher than that of
+\(G=F'\); hence \(D(0)=0\), \(R(0)\ne0\),
+and \(q(0)\ne0\) by \(p(0)\ne0\).
+Thus \(v\) has its first nonzero actual read at
+the first middle zero.
+
+Now \(Lv\) lies in the genuine sixth pure space
+\(d\mathcal P_3+\mathbb R d^2\), and vanishes on that
+strict prefix and at the pivot by causality and the
+zero diagonal of \(L\). If the prefix contains a
+complete pair, its at least four distinct labels
+detect the entire sixth pure: the pair forces the
+square coefficient zero and the four labels detect
+the cubic polynomial multiplier. Otherwise the
+prefix consists of at least seven distinct labels.
+Write \(Lv=dP_3(C)+\gamma d^2\). On every prefix
+label the two zero reads of \(v,Lv\) imply
+\[
+                       qP_3-\gamma D=0 .
+\]
+Its degree is at most four, so this is a polynomial
+identity. At zero it gives \(P_3(0)=0\) since
+\(q(0)\ne0\) and \(D(0)=0\). The actual pivot
+read of \(Lv\) now forces \(\gamma=0\) because
+the active cubic there is nonzero. Hence \(P_3=0\)
+and \(Lv=0\) also in this case.
+
+We have obtained an actual anchored grade-at-most-four
+kernel column with the first read at the third
+interior zero, contrary to the matched flag.
+Consequently \(R\) is constant and \(G\mid JG\).
+The anchored polynomial primitive ratio is affine
+and vanishes at zero; coefficient comparison then
+makes \(G=kX^m\), \(k\ne0\). The determinant
+identity gives the actual equality
+\[
+                         Au=Cu/(m+1).
+\]
+Here the square correction was removed before the
+proportional-pair argument. Since \(Au\) vanishes
+through the second middle zero and \(y\ne0\),
+we have \(u_s=0\).
+
+It remains to rule out this monomial. Every strict-prefix
+active label is nonzero and they are all distinct: two
+zero reads on a nonzero pair would force the monomial
+to vanish there. None of these labels can be \(y\),
+since \(u_s=0\) as well. There are exactly eight
+nonzero labels overall. Thus the strict prefix has
+exactly seven active rows and uses all the nonzero
+labels other than \(y\); otherwise there is already
+a contradiction. In particular there is an actual
+zero read of \(u\) at numerical one (either in that
+prefix or at \(s\)).
+
+The actual pointwise product \(uw\) can be nonzero
+only at the two middle active zero-clock rows, because
+the forward fifth starts at \(r\), the opposite fifth
+ends at \(s\), and \(u_s=0\). Write
+\(w=H(C)\mathbf1+dq_0(C)\), \(\deg q_0\le2\).
+Its product with the forward fifth has reduced linear
+cubic coefficient
+\[
+                       Gq_0+Hp+\Sigma p q_0 .
+\]
+This polynomial of degree at most seven is zero at
+all eight nonzero labels by the actual pair law, so
+is identically zero. As \(\gcd(G,p)=1\) (the forward
+scalar is monomial and \(p(0)\ne0\)), it follows that
+\(q_0=p\ell\), and
+\[
+                         H=-\ell(G+\Sigma p).
+\]
+The polynomial \(\ell\) is nonzero since \(H\ne0\).
+It must vanish at one: otherwise \(H(1)=0\) gives
+\(G(1)+\Sigma(1)p(1)=0\), while the actual active
+zero read of \(u\) at clock one gives
+\(G(1)+d_i p(1)=0\) with \(p(1)\ne0\).
+The complementary cube \(\Sigma(1)-d_i\) would
+be zero, forbidden by the leak carrier.
+
+Thus \(\deg\ell\ge1\) and \(\deg p\le1\) by
+\(\deg q_0\le2\). The actual forward fifth is not
+in grade four, since it begins at the third kernel
+pivot. Its monomial must therefore have \(m=5\).
+As \(\deg\Sigma p\le4\), the identity for \(H\)
+forces \(\deg H=5+\deg\ell\ge6\), contrary to
+the opposite fifth bound. This concludes the
+anchored-repeat exclusion.

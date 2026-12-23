@@ -2893,6 +2893,33 @@ def proper_scalar_split_kernel_match_mod(F,K,D,D5,D6,x,y,prime):
                   (u[2]*v[1]-u[3]*v[0])%prime)
 
 
+
+def proper_scalar_center_from_split_mod(F,D5,D6,x,prime):
+    """Recover kappa and second middle factor from one forward primitive.
+
+    Return None at a bad residue or a deficient center pencil. A returned
+    gcd of degree other than 1 violates the regular split condition only
+    when the residue computation has been justified by an exact replay.
+    """
+    from flint import nmod_poly
+    X=nmod_poly([0,1],prime)
+    f,ef=divmod(F,X*(X-x));g,eg=divmod(F.derivative(),X)
+    if ef or eg or f.degree()!=4 or g.degree()!=4:return None
+    d,inv,_=f.xgcd(g)
+    if d.degree()!=0 or not D6(x):return None
+    inv*=pow(int(d[0]),-1,prime)
+    B,e=divmod(int(D6(x))*D5-int(D5(x))*D6,X-x)
+    assert not e
+    a0=(inv*D6)%g;a1=(inv*B)%g
+    ell0=int(a0[3]) if a0.degree()>=3 else 0
+    ell1=int(a1[3]) if a1.degree()>=3 else 0
+    if not ell1:return None
+    ratio=ell0*pow(ell1,-1,prime)%prime
+    a=a0-ratio*a1
+    b,e=divmod(f*a-(D6-ratio*B),g)
+    assert not e and a.degree()<=2 and b.degree()<=2
+    return (ratio*int(D6(x))%prime,a.gcd(b))
+
 def proper_scalar_good_residue(L,prime,dd,coefficients):
     """Recover the scalar model at a good residue of a triangular field basis."""
     from flint import nmod_mat,nmod_poly

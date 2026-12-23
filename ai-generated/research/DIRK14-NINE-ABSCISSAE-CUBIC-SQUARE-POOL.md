@@ -9107,3 +9107,84 @@ exclusion on its own. This is an exact
 structural necessity for the regular
 five-split zero-correction chart, not a
 closure of that chart.
+
+
+### A polynomial-division formulation of the split pencil
+
+The actual scalar polynomials \(f,g\) in
+the five-split chart are coprime as well.
+A nonconstant common divisor would divide
+\(fp_0-gs_0=cQ\), hence would have a
+proper split clock as a root, but their
+simultaneous vanishing there has just
+been excluded. In particular, write
+\(F=X^2(X-x)U\) as before,
+where \(U\) has degree three. Then
+\[
+ f=XU,\qquad
+ g=(3X-2x)U+X(X-x)U'.
+\]
+Because \(U(0)\ne0\) and \(x\ne0\),
+coprimality implies \(U(x)\ne0\) and
+that \(U\) is squarefree. Reflection
+gives the same conclusion for the
+opposite primitive. Repeated proper
+primitive roots are thus excluded
+in this inventory, even if they are
+not numerical clocks.
+
+The degree-four coprime pair \(f,g\)
+also permits a scalar polynomial-division
+formulation of the center test. For
+\(\deg P\le6\), define
+\[
+ \ell(P)=[X^3]\operatorname{rem}_g(f^{-1}P),
+\]
+where the inverse is in the quotient
+by \(g\). Then
+\[
+ P=fa-gb,\quad\deg a,\deg b\le2
+ \quad\Longleftrightarrow\quad
+ \ell(P)=0.
+\]
+Indeed the unique possible \(a\) of
+degree below four is the indicated
+remainder. Its degree is at most two
+exactly when \(\ell(P)=0\). In that
+case \(b=(fa-P)/g\) has degree at most
+two. This is the degree-six version
+of the split-pencil condition.
+
+Put
+\[
+ B_x=\frac{D_6(x)D_5-D_5(x)D_6}{X-x}.
+\]
+The full proper hull divided by
+\(X-x\) is \(D_6-\kappa B_x/D_6(x)\).
+The actual split relation, multiplied
+by \(X-y\), expresses this polynomial
+as \(fa-gb\) with both coefficient
+polynomials divisible by \(X-y\).
+In particular
+\[
+ D_6(x)\ell(D_6)-\kappa\ell(B_x)=0.
+\]
+When \(\ell(B_x)\ne0\), this determines
+\(\kappa\) from the forward primitive and
+one proper middle clock alone, without
+the second-primitive center pencil or
+opposite cofactor. With this value,
+recover \(a,b\) by the two polynomial
+divisions above. Their gcd must have
+the other proper middle clock as a
+root; in fact that gcd is proportional
+to \(X-y\), since the actual
+\(p_0,s_0\) are coprime.
+
+If \(\ell(B_x)=0\), necessarily
+\(\ell(D_6)=0\); that deficient case
+must be retained. No nonzero
+division is justified there. The new
+criterion is a necessary consequence
+of the actual split chronology,
+not a completed exclusion.

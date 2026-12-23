@@ -5307,3 +5307,128 @@ last placement are still open. These are
 written and exact computational exclusions;
 the unrestricted real DIRK14 stage interval
 remains 20--21.
+
+### A common central calibration without dividing by a fifth coefficient
+
+Only the correct complete endpoints now remain:
+\(a=0,b=1\). Normalize \(p=Xg,q=(X-1)g\),
+where \(g=1\) in the coprime case and is linear in
+the shared-factor case. This normalization uses only
+nonzero rescalings of the two fifths. In either case
+the central primitive models satisfy
+\[
+                    \frac{F(\xi)}{\xi}
+                    +\frac{K(\xi)}{\xi-1}=0,
+                 \qquad F=JG,\quad K=J^\ast H .
+\tag{**}
+\]
+In particular this is also valid when \(g(\xi)=0\).
+No division at that root, or at a zero fifth coefficient,
+is needed.
+
+Indeed both reduced scalar corrections of the first
+primitives vanish because there is a complete pair
+at their own literal anchor. Write the active reads
+of \(Au,Nw\) as \(F+dS,K+dS^\ast\), respectively.
+Put \(\Delta=d_{11}-d_{10}\ne0\).
+The two zero reads are
+\[
+ F(\xi)+d_{10}S(\xi)=0,\qquad
+ K(\xi)+d_{11}S^\ast(\xi)=0 .
+\]
+The nonzero central tap makes the complementary reads
+\(\Delta S(\xi)\) and \(-\Delta S^\ast(\xi)\) nonzero.
+Writing \(v=A_{11,10}\), the exact actual equations are
+\[
+ vu_{10}=\Delta S(\xi),\qquad
+ (b_{11}/b_{10})vw_{11}=-\Delta S^\ast(\xi).
+\]
+With the zero first cubic pool at \(\xi\), these give
+\(F(\xi)w_{11}=K(\xi)u_{10}\).
+Meanwhile divide the polynomial identity
+\(Gq+Hp+\Sigma pq=0\) by the polynomial \(g\).
+At \(\xi\) use \(d_{10}+d_{11}=\Sigma(\xi)\) to obtain
+\[
+                     (\xi-1)u_{10}+\xi w_{11}=0.
+\]
+Both matched leading reads are nonzero and the
+center is proper. The last two equations imply (**).
+
+### Finite algebraic center set for the correct coprime-linear case
+
+For coprime linears write \(G=Xh,H=(X-1)h^\ast\),
+with the now-pinned degrees \(\deg h=\deg h^\ast=4\).
+Their leading coefficients \(h_4,h_4^\ast\) are
+opposite because \(h+h^\ast=-\Sigma\) has degree at
+most three. Consequently (**) gives a homogeneous
+bilinear calibration valid after arbitrary independent
+rescaling of the scalar polynomials:
+\[
+         h^\ast_4\,F(\xi)/\xi
+                        -h_4\,K(\xi)/(\xi-1)=0 .
+\]
+Both quotients appearing here are polynomials
+of degree at most five in \(\xi\), linear in the
+respective coefficient group. This calibration
+is specific to the coprime normalization; no
+opposite-leading-coefficient condition is assumed
+for the shared-factor case.
+
+Combine the nine physical descendant equations with
+this tenth bilinear equation. Add the forward primitive
+compatibility already used in the endpoint screens:
+\[
+                   (X-\xi)(F-\ell G)/X\in\mathcal T ,
+                       \qquad\deg\ell\le2 .
+\]
+The projected five-by-four matrix is linear in
+the coefficients of \(h\) and affine in \(\xi\).
+Its five augmented maximal minors must vanish.
+Each is homogeneous of degree four in that left
+coefficient group and of degree at most four in \(\xi\).
+
+Use the same homogeneous coefficient matrices with
+five coefficient variables on each side. At bidegree
+\((4,2)\), multiply the ten bilinear equations by
+all monomials of bidegree \((3,1)\), and the five
+primitive minors by all monomials of bidegree
+\((0,2)\). This gives 1,825 rows and 1,050 columns.
+The matrix has full column rank at \(\xi=2\)
+modulo 1009. A selected square submatrix has
+980 physical rows, 55 calibration rows and 15
+primitive rows, of degree at most 1, 5 and 4
+in \(\xi\), respectively. Its determinant is
+therefore a nonzero polynomial over the rationals
+of degree at most
+\[
+                       980+55\cdot5+15\cdot4=1315 .
+\]
+At any actual candidate the evaluated bidegree
+monomial vector is nonzero and annihilated by
+this square matrix. Thus every candidate center
+is algebraic of degree at most 1,315, and there
+are at most 1,315 distinct possible centers for
+this entire correct-endpoint coprime-linear case.
+This is finiteness, not enumeration or a claim
+that any of the roots is a viable tableau.
+
+The special midpoint can already be excluded.
+At \(\xi=1/2\) and bidegree \((4,3)\) the same
+construction gives 5,425 rows and 2,450 columns.
+This matrix also has full column rank modulo
+1009 (using the residue 505 for \(1/2\)).
+All coefficients are reductions of the specialized
+rational equations with denominators invertible
+at that prime. A full-rank reduced square minor
+therefore proves full column rank of the rational
+matrix at the actual midpoint. No real solution
+at that center is possible.
+
+Both finite-rank computations are reproduced by
+check_correct_coprime_center_finiteness under
+--joint-moments. This uses the same homogeneous
+matrix principle as the two smaller closed
+endpoint cases. The rational center polynomial
+has not yet been explicitly constructed or
+factored, and the proper shared-factor case
+remains open. No unrestricted stage bound changes.

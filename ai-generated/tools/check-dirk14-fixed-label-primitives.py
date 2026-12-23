@@ -1455,6 +1455,78 @@ def check_one_split_endpoint_joint_moments():
           "degree-preserving gcd 1 after removing the exceptional endpoint.")
 
 
+def check_correct_coprime_center_finiteness():
+    """A finite algebraic center set; half is excluded by exact rank."""
+    from itertools import product
+    from flint import nmod_mat
+    t=sp.Symbol("t")
+    prime=1009
+    rows=joint_moment_rows(X,X-1,5,5,t)
+    F=[primitive(X**(i+1)) for i in range(5)]
+    K=[-primitive((X-1)*X**j) for j in range(5)]
+    K=[v-v.subs(X,1) for v in K]
+    # F(t)/t * h*_4 - K(t)/(t-1) * h_4 = 0.
+    # The leading coefficients are opposite in the actual normalization.
+    calibration=[sp.div(F[i],X,X)[0].subs(X,t)*int(j==4)
+                 -sp.div(K[j],X-1,X)[0].subs(X,t)*int(i==4)
+                 for i in range(5) for j in range(5)]
+    rows=rows.col_join(sp.Matrix([calibration]))
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    hv=sp.symbols("h0:5")
+    h=sum(hv[i]*X**i for i in range(5))
+    f=primitive(X*h)
+
+    def red(v):
+        v=sp.Rational(v)
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
+
+    def monomials(n,d):
+        if n==1:return [(d,)]
+        return [(j,*m) for j in range(d+1) for m in monomials(n-1,d-j)]
+
+    for a,b,c in [(4,2,2),(4,3,505)]:
+        cols=list(product(monomials(5,a),monomials(5,b)))
+        index={v:i for i,v in enumerate(cols)}
+        A=[];types=[]
+        for i,row in enumerate(rows.subs(t,c).tolist()):
+            rr=[red(v) for v in row]
+            for l,r in product(monomials(5,a-1),monomials(5,b-1)):
+                v=[0]*len(cols)
+                for j,k in product(range(5),repeat=2):
+                    m=list(l);m[j]+=1;n=list(r);n[k]+=1
+                    v[index[tuple(m),tuple(n)]]=rr[5*j+k]
+                A.append(v);types.append(1 if i<9 else 5)
+        # Forward primitive determinant: its five augmented minors
+        # have degree four in the coefficients of h and in t at most.
+        M=sp.Matrix.hstack(*[
+            jacobi_quotient((X-c)*X**j*h,D5,D6) for j in range(3)],
+            jacobi_quotient((X-c)*f/X,D5,D6))
+        minors=[sp.Poly(sp.expand(M[list(i),:].det(method="domain-ge")),*hv)
+                for i in combinations(range(5),4)]
+        for p in minors:
+            for l,r in product(monomials(5,a-4),monomials(5,b)):
+                v=[0]*len(cols)
+                for m0,coeff in p.terms():
+                    v[index[tuple(i+j for i,j in zip(m0,l)),r]]=red(coeff)
+                A.append(v);types.append(4)
+        # Full rank at a prime is enough for the *specialized rational*
+        # matrix, and proves that its unspecialized polynomial minor
+        # is not identically zero in characteristic zero.
+        if c==2:
+            rr,rank=nmod_mat(A,prime).transpose().rref()
+            assert rank==len(cols)==1050
+            inds=[next(j for j in range(len(A)) if rr[i,j]) for i in range(rank)]
+            bounds=[types[i] for i in inds]
+            assert [bounds.count(d) for d in (1,5,4)]==[980,55,15]
+            assert sum(bounds)==1315
+        else:
+            assert c==pow(2,-1,prime)
+            assert nmod_mat(A,prime).rank()==len(cols)==2450
+    print("Correct coprime centers: nonzero degree-at-most-1315 "
+          "pencil minor; center 1/2 excluded.")
+
+
 if __name__ == "__main__":
     from sys import argv
     check()
@@ -1471,6 +1543,7 @@ if __name__ == "__main__":
     if "--joint-moments" in argv:
         check_double_anchored_joint_moments()
         check_one_split_endpoint_joint_moments()
+        check_correct_coprime_center_finiteness()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

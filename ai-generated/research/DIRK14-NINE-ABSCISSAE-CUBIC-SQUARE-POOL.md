@@ -4957,23 +4957,10 @@ determinant requires
 \]
 Here the complete left 0 forces the scalar correction of
 the primitive to vanish, and \(T=(X-\xi)Q\).
-For the crossed placement, complete left 1 and complete
-right 0, we must additionally have \(G(1)=0\) and
-\[
-   (X-\xi)\frac{F-\alpha D_6-\ell G}{X-1}
-     \in\mathcal T,\qquad
-           \alpha=F(1)/D_6(1).
-\]
-Both conditions are again five-by-four projected
-augmented matrices. In the correct placement the monic
-gcd of the maximal minors in \(\xi\) is \(\xi^2\)
-for every one of the ten models. In the crossed placement
-the gcd together with \(G(1)\) is 1 in every model.
-When taking the polynomial quotient by \(X-1\), the
-checker verifies the remainder vanishes modulo the
-polynomial \(G(1)\), so no divisibility is assumed before
-specializing the center. Neither placement admits a
-proper center with \(k=0\).
+The five-by-four projected augmented matrix has
+monic maximal-minor gcd \(\xi^2\) for all ten models.
+The crossed placement is excluded outright by the
+double-anchor moment argument below.
 
 The exact gcds are reproduced in
 `check_proper_center_zero_axis` of the shared fixed-label
@@ -5013,24 +5000,9 @@ As above the true primitive determinant yields
  \quad\deg\ell\le2 .
 \]
 
-If the complete left endpoint is 1, multiply this
-equation divided by \(X-1\) by \(X-\xi\).
-Since \(T=(X-\xi)Q\), the projected condition is
-\[
- (X-\xi)\left[g\frac{F-\alpha D_6}{X-1}
-                      -\ell\frac{G}{X-1}\right]
-           \in\mathcal T,qquad
- \alpha=F(1)/D_6(1).
-\]
-Eliminating \(r\) from the five affine maximal minors
-and taking the gcd with the required \(G(1)=0\)
-gives 1 for each template with \(N>j_0+1\).
-For the other four templates the only center is
-\(\xi=(N+1)/j_0\), and the affine minors force \(r=1\).
-The three coefficient columns have rank three there.
-Putting \(h=G/(X-1)\), the unique projected solution is
-\(\ell=F/h\), of degree at most two. Substitution
-would give a hull divisible by \(D_6\), impossible.
+The crossed endpoint placement is excluded by the
+double-anchor obstruction below. It suffices to
+establish the zero-axis guard in the correct placement.
 
 If the complete left endpoint is 0, the correction
 \(\alpha=0\), so the six-split hull is proportional to
@@ -5090,7 +5062,7 @@ cannot be split because one common linear factor cannot
 vanish at both 0 and 1. The split endpoint is the root
 of \(g\), so \(g=X\) or \(X-1\).
 The other endpoint is complete on one of the two sides.
-Thus there are four placements. Write \(Q_5\) for the
+The wrong-side placements are excluded below. Write \(Q_5\) for the
 five proper split clocks, so that \(Q\) is the product
 of \(Q_5\) and the split endpoint factor.
 
@@ -5099,8 +5071,8 @@ The true primitive determinant
 \[
  g(F-\alpha D_6)-G\ell=\lambda(X-a)Q
 \]
-can be projected onto the Jacobi pencil in each of
-the four placements, with \(\deg\ell\le2\) as
+can be projected onto the Jacobi pencil in each
+remaining placement, with \(\deg\ell\le2\) as
 before.
 
 * Zero split, complete right one: divide by \(X\) and
@@ -5113,36 +5085,9 @@ before.
   \(\xi\) is \(\xi^3\) for each template. No
   proper center satisfies it.
 
-* One split, complete right zero: divide by \(X-1\)
-  and multiply by \(X-\xi\). Similarly
-  \[
-                (X-\xi)(F-\ell G/(X-1))\in\mathcal T.
-  \]
-  Now \(G(1)=0\), because one is the shared root
-  at a split clock. Combining this zero with the
-  augmented minors gives gcd 1 for all
-  \(N>j_0+1\). For the other four templates the only
-  center is \(\xi=(N+1)/j_0\), where \(G\) has
-  just one distinct nonzero root at 1. That is
-  impossible since \(G(a)=0\) at the distinct
-  proper complete-left clock.
-
-* Zero split, complete left one: divide the full
-  equation by \(X(X-1)\) and multiply by
-  \((X-\xi)(X-b)\). Since
-  \(T=(X-\xi)(X-b)Q_5\), the condition is
-  \[
-  (X-\xi)(X-b)
-     \left[\frac{F-\alpha D_6}{X-1}
-                    -\ell\frac{G}{X(X-1)}\right]\in\mathcal T,
-             \qquad \alpha=F(1)/D_6(1).
-  \]
-  The ten templates impose \(G(1)=0\) here.
-  Factor this polynomial of the center over the
-  rationals and take the gcd of the five augmented
-  minors as polynomials of \(b\) in each center
-  number field. Every gcd is 1, excluding the
-  required complete-right clock.
+The other wrong-side placements are excluded outright
+by the double-anchor argument below, so their separate
+zero-axis checks are no longer required.
 
 * One split, complete left zero: again divide by
   \(X(X-1)\) and multiply by \((X-\xi)(X-b)\).
@@ -5174,139 +5119,143 @@ term at its own literal anchor. This supplies uniform
 guards for the remaining proper-center analysis;
 the proper-center cases themselves remain open.
 
-### Ten joint scalar moments exclude the proper eight-split case
+### Nine joint scalar moments exclude double-anchored fifths
 
-**Result.** The entire adjacent common-center eight-split
-configuration is impossible. This proof covers all
-nonzero degrees of the polynomial quotients, and does
-not need the second primitive or the nonzero endpoint-axis
-correction. Combined with the preceding results, only
-six splits remain in the adjacent common-center
-rank-zero chart.
+**Result.** In the adjacent common-center chart, the two
+nonzero scalar fifth models cannot both vanish at both
+literal endpoint clocks. The proof uses nine genuine
+descendant pairings and homogeneous coefficient matrices,
+rather than the cubic pair-product relation or either
+second primitive. This is a common scalar obstruction
+that excludes several of the remaining configurations
+at once.
 
-The endpoint-center eight-split cases were excluded
-above. At a proper center, proportionality of the
-fifth coefficients forces them both to be multiples of
-\(P=X(X-1)\). Normalize the two fifths independently
-and write their scalar models as
-\[
- G=Ph,\qquad H=Ph^\ast,qquad
- 0\ne h,h^\ast\in\mathcal P_3 .
-\]
-Here \(h,h^\ast\) are signed scalar quotients
-(the signs and independent normalizations are immaterial
-to the following homogeneous bilinear conditions).
-Write \(D=X-\xi\), and continue to use \(J,J^\ast\)
-for integration anchored at 0 and 1, respectively.
+Write \(G=Ph,H=Ph^\ast\), \(P=X(X-1)\),
+where the nonzero quotients \(h,h^\ast\) have degree at
+most three. Put \(D=X-\xi\); use \(J,J^\ast\) for the
+primitives anchored at 0 and 1.
 
 The actual vector \((C-\xi I)u\) vanishes through
-stage 11, including both copies of the shared central
-clock. All genuine reflected descendants of \(w\)
-end at or before 11 by causality. Their products
-with this shifted forward vector are therefore zero.
-In particular the grade budget gives **six** paid
-scalar pairings
+stage 11, including both copies of the central clock.
+Every reflected descendant of \(w\) ends at or before
+11 by causality. Hence their products with this shifted
+vector vanish. The following six scalar pairings are
+paid by the order conditions:
 \[
  \int_0^1 DG\,V=0,\qquad
- V\in \{H,XH,J^\ast H,X^2H,XJ^\ast H,J^\ast(XH)\}.
+ V\in\{H,XH,J^\ast H,X^2H,XJ^\ast H,J^\ast(XH)\}.
 \]
 The highest total grade is \(6+7=13\).
 Likewise the shifted reflected vector \((C-\xi I)w\)
-vanishes at and after 10, and its opposite primitive
-descendants do too. With the forward fifth this
-gives **two** further paid pairings
+vanishes at and after 10. Its reflected primitive
+descendants have the same zero suffix, while \(u\)
+starts at 10. The three further paid pairings are
 \[
- \int_0^1 G J^\ast(DH)=0,\qquad
- \int_0^1 G J^\ast(XDH)=0 .
+ \int_0^1 GJ^\ast(DH)=0,\qquad
+ \int_0^1 GXJ^\ast(DH)=0,\qquad
+ \int_0^1 GJ^\ast(XDH)=0 .
 \]
-The latter has total grade \(5+8=13\).
-These are pairings of particular genuine descendants,
-so no unique scalar-model representative of the
-entire eighth space is needed.
+The last two total grade 13. These are scalar models
+of particular genuine descendants: no unique scalar
+representative of the entire eighth space is needed.
 
-For the final **two** conditions use the actual cubic
-product at the six proper split clocks. With the
-original coefficient normalizations restored,
-\(hh^\ast\) is a nonzero scalar multiple of the
-product of the actual two cubic values at these
-clocks, because both coefficients are nonzero there.
-Consequently \(hh^\ast-\eta D_6\) is a constant
-multiple of their monic degree-six hull \(Q\), for
-some real \(\eta\) (absorbing the coefficient scales).
-This conclusion includes the case where the hull
-coefficient is zero. As \(DQ=T\) is the seven-proper-clock
-hull and \(DD_6\in\mathcal T\), we have
+#### A homogeneous coefficient certificate
+
+The nine displayed integrals are bilinear in the
+four coefficients of \(h\) and the four coefficients
+of \(h^\ast\); their coefficients are affine in \(\xi\).
+Clear denominators independently in each equation.
+For integers \(r,s\ge1\), multiply each resulting
+equation by every monomial of bidegree \((r-1,s-1)\)
+in the two groups of coefficients. The coefficient
+matrix of the resulting equations has
 \[
-                       Dhh^\ast\in\mathcal T .
+ 9\binom{r+2}{3}\binom{s+2}{3}\ \text{rows},
+ \qquad
+ \binom{r+3}{3}\binom{s+3}{3}\ \text{columns}.
 \]
-The Jacobi orthogonality, or just the scalar
-quadrature, gives
-\[
- \int_0^1 P Dhh^\ast=0,\qquad
- \int_0^1 XP Dhh^\ast=0 .
-\]
-No primitive determinant or endpoint-axis term was
-used in these last two equations.
+Every entry is affine in \(\xi\). If the original
+equations had a solution with both coefficient groups
+nonzero, the vector of all monomials of bidegree
+\((r,s)\) evaluated at that pair would be a nonzero
+null vector. Thus all full-column minors would vanish
+at the same \(\xi\). No degree pair or monic
+normalization needs to be enumerated.
 
-It remains a finite polynomial identity check, in at
-most seven variables. Since the ten equations are
-homogeneous separately in \(h,h^\ast\), scale each
-nonzero polynomial to be monic. For each of the
-sixteen degree pairs \((j,k)\in\{0,1,2,3\}^2\),
-put
-\[
- h=X^j+\sum_{i<j}a_iX^i,\qquad
- h^\ast=X^k+\sum_{i<k}b_iX^i.
-\]
-The ten displayed integrals become polynomials with
-rational coefficients in the indicated coefficients
-and \(\xi\). Their ideal contains 1 in every degree
-pair. This is certified by exact linear arithmetic,
-without nonlinear root finding.
+The exact checker constructs the above matrices and
+selects four full-column minors \(F_i\in\mathbb Z[X]\).
+The selection uses fixed row permutations and ordinary
+modular elimination; the following is the full
+certificate census, with reductions at prime 1009.
 
-Specifically, clear denominators in the ten equations
-and form all monomial multiples whose total degree
-does not exceed the corresponding entry of the
-following table (rows \(j\), columns \(k\)):
-\[
- \begin{pmatrix}
- 1&2&2&2\\
- 2&3&3&4\\
- 2&3&4&5\\
- 2&4&5&6
- \end{pmatrix}.
-\]
-For each pair, the coefficient vector of the
-constant 1 lies in their exact rational span. The
-checker `check_eight_split_joint_moments` constructs
-these ten explicit integrals, picks a nonsingular
-square subsystem modulo 1009, solves that subsystem
-over the rationals, and verifies **every coefficient**
-of the resulting polynomial identity, including all
-coordinates outside the chosen subsystem. For the
-largest pair \((3,3)\) there are 1,200 monomial multiples,
-1,716 coefficient coordinates, and 1,040 rows of
-the selected rational subsystem. These figures are
-a size report, not an assumption of full matrix rank.
-The rational identity with constant 1 is exact; the
-modular calculation only selects equations for the
-rational solve. There is no inference from modular
-inconsistency to characteristic-zero inconsistency.
+| Bidegree | Minor size | Degree upper bound | Reduced degree | Cumulative reduced gcd degree |
+|---|---:|---:|---:|---:|
+| (2,2) | 100 | 79 | 68 | 68 |
+| (2,2) | 100 | 76 | 70 | 45 |
+| (2,2) | 100 | 80 | 74 | 45 |
+| (3,2) | 200 | 163 | 158 | 0 |
 
-Run the shared fixed-label primitive checker with
-`--joint-moments` and python-flint to reproduce all
-sixteen identities. The generic exact monomial-multiple
-certificate helper is kept in that checker for reuse,
-rather than storing large expanded rational
-certificates. This excludes every possible pair of
-nonzero quotients, including lower-degree ones;
-in particular it supersedes the separate proper
-eight-split zero-axis screen.
+For a square pencil \(A+XB\), the determinant degree
+is at most \(\operatorname{rank}B\) by multilinearity.
+These bounds are computed over the rationals, and each
+reduced determinant polynomial is interpolated exactly
+in the residue field using that bound. The first
+minor's determinant has degree **exactly 68 over
+the integers**, independently verified by evaluating
+its integer determinant at sufficiently many consecutive
+integer arguments and taking forward differences.
+Its reduction therefore preserves the full exact
+degree.
 
-The argument reduces the eight-split obstruction to
-a small common set of actual descendant pairings and
-two scalar quadrature moments. It does not use
-individual clockwise chronology beyond the central
-cut, nor does it require a computed list of stage
-coefficients. It is a scoped exact proof, not yet a
-Lean certificate or an unrestricted DIRK14 bound.
+If there were any common finite zero of the four
+determinants in characteristic zero, they would
+share a primitive nonconstant integer polynomial
+factor. Since the first determinant retains its exact
+degree modulo 1009, that factor must retain its degree
+too: its leading coefficient divides the leading
+coefficient of the first determinant. Its reduction
+would then divide all four reduced determinants,
+contradicting their gcd 1. This proves the homogeneous
+obstruction exactly, not by interpreting modular
+inconsistency as an exclusion over the reals.
+
+The shared fixed-label checker reconstructs the
+coefficient pencils and all four selected minors in
+check_double_anchored_joint_moments; run with
+--joint-moments and python-flint. No expanded
+determinant or large coefficient certificate needs
+to be stored. The previous ten-moment, sixteen-degree
+Macaulay proof is preserved in revision
+e1a3cd35f6f3d629c60f19a46024cb612a0164ab;
+this stronger result replaces its separate active
+replay by a single homogeneous argument.
+
+#### Consequences for the remaining configurations
+
+* Eight splits with a proper center have proportional
+  fifth coefficients with roots 0 and 1, so both
+  scalar models vanish at both endpoints. Together
+  with the earlier endpoint-center exclusion this
+  closes every eight-split configuration.
+* Six splits with complete left clock 1 and complete
+  right clock 0 have \(G(1)=H(0)=0\) from the
+  two complete pairs, in addition to the respective
+  literal-anchor zeros. This excludes both the
+  coprime-linear and shared-factor crossed placements.
+* Six splits with split endpoint zero and complete
+  left endpoint one also give \(G(1)=H(0)=0\):
+  the latter follows from the vanishing reflected
+  coefficient at split zero and its actual zero read
+  there. Reflection excludes split one with complete
+  right zero.
+
+Thus any surviving six-split proper-center configuration
+has the complete endpoints on their correct sides:
+either both 0 and 1 are complete, or exactly one is
+split while the other is complete on its own anchored
+side. This conclusion is independent of the scalar
+degrees and requires no endpoint-axis calibration.
+
+All exclusions are scoped to the stated adjacent
+common-center chart. They are not a Lean verification
+or a new unrestricted DIRK14 stage-count bound.

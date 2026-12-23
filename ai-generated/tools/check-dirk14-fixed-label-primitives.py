@@ -1233,18 +1233,6 @@ def check_proper_center_zero_axis():
                  +[(X-t)*sp.div(F,X,X)[0]])
         assert maximal_minor_gcd(M,t)==sp.Poly(t*t,t,domain=sp.QQ)
 
-        # Crossed endpoint placement. The quotients need only
-        # agree at roots of G(1)=0; F-alpha D6 divides exactly.
-        alpha=F.subs(X,1)/D6.subs(X,1)
-        h,rem=sp.div(G,X-1,X)
-        assert all(sp.Poly(v,t,domain=sp.QQ).rem(root).is_zero
-                   for v in sp.Poly(rem,X).all_coeffs())
-        B,rem=sp.div(F-alpha*D6,X-1,X)
-        assert rem==0
-        M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*B])
-        gcd=sp.gcd(root,maximal_minor_gcd(M,t))
-        assert gcd==sp.Poly(1,t,domain=sp.QQ)
-
     # Six shared-factor splits with both endpoints complete.
     r=sp.Symbol("r")
 
@@ -1258,27 +1246,6 @@ def check_proper_center_zero_axis():
         return gcd,pairs
 
     for j0,n,F,G,root in templates():
-        # Crossed: complete left 1, complete right 0.
-        h=sp.div(G,X-1,X)[0]
-        alpha=F.subs(X,1)/D6.subs(X,1)
-        B=sp.div(F-alpha*D6,X-1,X)[0]
-        M=matrix([(X-t)*X**j*h for j in range(3)]
-                 +[(X-t)*(X-r)*B])
-        gcd,pairs=affine(M)
-        gcd=sp.gcd(gcd,root)
-        if n>j0+1:
-            assert gcd==sp.Poly(1,t,domain=sp.QQ)
-        else:
-            tau=sp.Rational(n+1,j0)
-            assert gcd==root==sp.Poly(t-tau,t,domain=sp.QQ)
-            assert any(e.subs(t,tau)!=0 and
-                       (c0+e).subs(t,tau)==0 for c0,e in pairs)
-            M0=M.subs(t,tau)
-            assert M0[:,:3].rank()==3
-            ell,rem=sp.div(F.subs(t,tau),h.subs(t,tau),X)
-            assert rem==0 and sp.degree(ell,X)<=2
-            # r=1 and ell=F/h leaves a forbidden D6 factor.
-
         # Correct endpoint placement: Q=(gF-G ell)/X must have
         # degree six and Q(0) nonzero. Thus n=6 and j0=2.
         if (j0,n)!=(2,6):
@@ -1350,28 +1317,10 @@ def check_proper_center_zero_axis():
         M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*F])
         assert maximal_minor_gcd(M,t)==sp.Poly(t**3,t,domain=sp.QQ)
 
-        # Split one, complete right zero: G(1)=0 and an additional
-        # distinct proper complete-left root are necessary.
-        h=sp.div(G,X-1,X)[0]
-        M=matrix([(X-t)*X**j*h for j in range(3)]+[(X-t)*F])
-        gcd=sp.gcd(root,maximal_minor_gcd(M,t))
-        if n>j0+1:
-            assert gcd==sp.Poly(1,t,domain=sp.QQ)
-        else:
-            assert gcd==root==sp.Poly(t-sp.Rational(n+1,j0),t,domain=sp.QQ)
-            # G then has only one distinct nonzero root, at one.
-
-        # Split zero, complete left one.
-        h=sp.div(G,X*(X-1),X)[0]
-        alpha=F.subs(X,1)/D6.subs(X,1)
-        B=sp.div(F-alpha*D6,X-1,X)[0]
-        M=matrix([(X-t)*(X-b)*X**j*h for j in range(3)]
-                 +[(X-t)*(X-b)*B])
-        no_complete_clock(M,root)
-
         # Split one, complete left zero: the proper five-split
         # hull has degree five and nonzero value at zero.
         if (j0,n)==(2,6):
+            h=sp.div(G,X*(X-1),X)[0]
             M=matrix([(X-t)*(X-b)*X**j*h for j in range(3)]
                      +[(X-t)*(X-b)*sp.div(F,X,X)[0]])
             no_complete_clock(M,root)
@@ -1379,65 +1328,8 @@ def check_proper_center_zero_axis():
           "configurations require the terminal axis.")
 
 
-def exact_unit_certificate(polys,degree,prime=1009):
-    """Construct and verify a rational monomial-multiple identity 1.
-
-    Modular elimination only chooses independent rows and a square
-    subsystem. Every coefficient of the resulting rational identity
-    is checked, including coefficients outside that subsystem.
-    """
-    from flint import nmod_mat,fmpq_mat
-    n=len(polys[0].gens)
-
-    def homogeneous(n,d):
-        if n==1:
-            return [(d,)]
-        return [(j,*m) for j in range(d+1)
-                for m in homogeneous(n-1,d-j)]
-
-    def monomials(d):
-        return [m for j in range(d+1) for m in homogeneous(n,j)]
-
-    ms=monomials(degree)
-    index={m:i for i,m in enumerate(ms)}
-    rows=[]
-    for p in polys:
-        if p.is_zero:
-            continue
-        assert all(v.is_Integer for v in p.coeffs())
-        for m in monomials(degree-p.total_degree()):
-            rows.append({index[tuple(a+b for a,b in zip(m,j))]:int(c)
-                         for j,c in p.terms()})
-    nr=len(rows)
-    A=[[0]*(nr+1) for _ in ms]
-    for j,row in enumerate(rows):
-        for i,v in row.items():
-            A[i][j]=v%prime
-    A[0][-1]=1
-    E,rank=nmod_mat(A,prime).rref()
-    piv=[next(j for j in range(nr+1) if E[i,j])
-         for i in range(rank)]
-    assert piv[-1]!=nr
-    B=nmod_mat([[rows[j].get(i,0)%prime for i in range(len(ms))]
-                for j in piv],prime)
-    rr,rk=B.rref()
-    assert rk==len(piv)
-    cols=[next(k for k in range(len(ms)) if rr[i,k]) for i in range(rk)]
-    A=fmpq_mat([[rows[j].get(k,0) for j in piv] for k in cols])
-    sol=A.solve(fmpq_mat([[int(k==0)] for k in cols]))
-    exact=[sum(sol[i,0]*rows[j].get(k,0) for i,j in enumerate(piv))
-           for k in range(len(ms))]
-    assert exact[0]==1 and all(not v for v in exact[1:])
-    return rank,len(ms),nr
-
-
-def check_eight_split_joint_moments():
-    """Ten paid scalar equations exclude all nonzero proper-center cubics."""
-    t=sp.Symbol("t")
-    aa=sp.symbols("a0:3")
-    bb=sp.symbols("b0:3")
-    P=X*(X-1)
-
+def joint_moment_rows(left_factor,right_factor,nleft,nright,t):
+    """The nine paid physical pairings of shifted fifth descendants."""
     def J(v):
         return sum(c*X**(i[0]+1)/(i[0]+1)
                    for i,c in sp.Poly(sp.expand(v),X).terms())
@@ -1448,26 +1340,122 @@ def check_eight_split_joint_moments():
 
     def I(v):return J(v).subs(X,1)
 
-    degrees=((1,2,2,2),(2,3,3,4),(2,3,4,5),(2,4,5,6))
-    ranks=((2,4,6,8),(4,8,10,55),(6,10,60,250),(7,55,253,1040))
-    for j in range(4):
-        for k in range(4):
-            h=X**j+sum(aa[i]*X**i for i in range(j))
-            hs=X**k+sum(bb[i]*X**i for i in range(k))
-            G=P*h
-            H=P*hs
-            D=X-t
-            rows=[I(D*G*v) for v in
-                  (H,X*H,K(H),X**2*H,X*K(H),K(X*H))]
-            rows.extend([I(G*K(D*H)),I(G*K(X*D*H)),
-                         I(P*D*h*hs),I(X*P*D*h*hs)])
-            z=[*aa[:j],*bb[:k],t]
-            eq=[sp.Poly(v,*z).clear_denoms()[1].primitive()[1] for v in rows]
-            rank,ncols,nrows=exact_unit_certificate(eq,degrees[j][k])
-            assert rank==ranks[j][k]
-            print(f"Eight splits joint moments ({j},{k}): "
-                  f"degree {degrees[j][k]}, selected rank {rank}, "
-                  f"{nrows} multiples x {ncols} coefficients.")
+    D=X-t
+    columns=[]
+    for i in range(nleft):
+        for j in range(nright):
+            G=left_factor*X**i
+            H=right_factor*X**j
+            col=[I(D*G*v) for v in
+                 (H,X*H,K(H),X**2*H,X*K(H),K(X*H))]
+            col.extend([I(G*K(D*H)),I(G*X*K(D*H)),I(G*K(X*D*H))])
+            columns.append(col)
+    return sp.Matrix(columns).T
+
+
+def homogeneous_pencil_certificate(rows,t,nleft,nright,schedule,prime=1009):
+    """Certify no projective bilinear solution at any finite t.
+
+    Rows describe bilinear equations affine in t. Multiply each by all
+    bihomogeneous monomials of the specified complementary degrees.
+    Every nonzero left/right pair gives a nonzero homogeneous evaluation
+    vector. Select square minors and prove they have no common zero
+    over characteristic zero by degree-preserving modular gcd.
+    """
+    from flint import nmod_mat,nmod_poly,fmpq_mat,fmpz_mat
+    from itertools import product
+    from random import Random
+
+    def monomials(n,d):
+        if n==1:return [(d,)]
+        return [(j,*m) for j in range(d+1) for m in monomials(n-1,d-j)]
+
+    integer_rows=[]
+    for row in rows.tolist():
+        coeffs=[sp.Poly(v,t,domain=sp.QQ) for v in row]
+        assert all(v.degree()<=1 for v in coeffs)
+        den=sp.ilcm(*[sp.denom(c) for p in coeffs for c in p.all_coeffs()])
+        integer_rows.append([(int(den*p.nth(0)),int(den*p.nth(1)))
+                             for p in coeffs])
+
+    def pencil(a,b):
+        cols=list(product(monomials(nleft,a),monomials(nright,b)))
+        index={v:i for i,v in enumerate(cols)}
+        A=[];B=[]
+        for row in integer_rows:
+            for l,r in product(monomials(nleft,a-1),monomials(nright,b-1)):
+                v0=[0]*len(cols);v1=[0]*len(cols)
+                for i,j in product(range(nleft),range(nright)):
+                    m=list(l);m[i]+=1;n=list(r);n[j]+=1
+                    k=index[tuple(m),tuple(n)]
+                    v0[k],v1[k]=row[nright*i+j]
+                A.append(v0);B.append(v1)
+        return A,B
+
+    def evaluated(A,B,c):
+        return nmod_mat([[(u+c*v)%prime for u,v in zip(ar,br)]
+                         for ar,br in zip(A,B)],prime)
+
+    def determinant_poly(A,B,degree):
+        # Newton forward interpolation, exact in F_prime[t].
+        assert degree<prime
+        vals=[int(evaluated(A,B,c).det()) for c in range(degree+1)]
+        F=nmod_poly([],prime);q=nmod_poly([1],prime);x=nmod_poly([0,1],prime)
+        for j in range(degree+1):
+            F+=vals[0]*q
+            vals=[(v-u)%prime for u,v in zip(vals,vals[1:])]
+            if j<degree:q=q*(x-j)*pow(j+1,-1,prime)
+        return F
+
+    rng=Random(20261223)
+    gcd=None
+    results=[]
+    guard=False
+    for a,b,center in schedule:
+        A,B=pencil(a,b)
+        order=list(range(len(A)));rng.shuffle(order)
+        A=[A[i] for i in order];B=[B[i] for i in order]
+        rr,rank=evaluated(A,B,center).transpose().rref()
+        assert rank==len(A[0])
+        inds=[next(j for j in range(len(A)) if rr[i,j]) for i in range(rank)]
+        A=[A[i] for i in inds];B=[B[i] for i in inds]
+        degree=fmpq_mat(B).rank()
+        F=determinant_poly(A,B,degree)
+        assert not F.is_zero()
+        exact_degree=None
+        if not guard:
+            # rank(B) bounds the degree of det(A+t B) over Q.
+            # Integer forward differences determine its exact degree.
+            vals=[fmpz_mat([[u+c*v for u,v in zip(ar,br)]
+                            for ar,br in zip(A,B)]).det()
+                  for c in range(degree+1)]
+            diff=[]
+            while vals:
+                diff.append(vals[0])
+                vals=[v-u for u,v in zip(vals,vals[1:])]
+            exact_degree=max(i for i,v in enumerate(diff) if v)
+            guard=(exact_degree==F.degree())
+        gcd=F if gcd is None else gcd.gcd(F)
+        results.append((rank,degree,F.degree(),gcd.degree(),exact_degree))
+    # A common primitive factor over Q would retain its degree modulo
+    # prime because one whole determinant retains its exact degree.
+    assert guard and gcd.degree()==0
+    return results
+
+
+def check_double_anchored_joint_moments():
+    """Nine physical moments exclude two nonzero double-anchored fifths."""
+    t=sp.Symbol("t")
+    P=X*(X-1)
+    rows=joint_moment_rows(P,P,4,4,t)
+    results=homogeneous_pencil_certificate(
+        rows,t,4,4,[(2,2,0),(2,2,1),(2,2,2),(3,2,505)])
+    assert results==[(100,79,68,68,68),
+                     (100,76,70,45,None),
+                     (100,80,74,45,None),
+                     (200,163,158,0,None)]
+    print("Double-anchored joint moments: four pencil minors, "
+          "degree-preserving modular gcd 1.")
 
 
 if __name__ == "__main__":
@@ -1484,7 +1472,7 @@ if __name__ == "__main__":
         check_asymmetric_center()
         check_affine_b_census()
     if "--joint-moments" in argv:
-        check_eight_split_joint_moments()
+        check_double_anchored_joint_moments()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

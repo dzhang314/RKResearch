@@ -4015,7 +4015,7 @@ def check_distinct_middle_both_proper_repeated_root_both_right(previous):
     print("Zero-correction four-split inventories excluded by reflection.")
 
 
-def single_middle_curve_data():
+def single_middle_curve_data(projection=False):
     """The moment-curve equations and two scalar tests for one proper left middle clock."""
     from flint import fmpq, fmpq_mpoly_ctx
     q,r,t,x=sp.symbols("q r t x")
@@ -4040,14 +4040,17 @@ def single_middle_curve_data():
             if g.is_constant():break
             f=f/g
         eq.append(f/f.leading_coefficient())
-    U0,V0=sp.cancel(-R[0]-x*L[0]),sp.cancel(L[0])
-    den=sp.lcm([U0.as_numer_denom()[1],V0.as_numer_denom()[1]],q,r,t,x)
-    U,V=fl(sp.cancel(U0*den)),fl(sp.cancel(V0*den))
-    h=U.gcd(V);s0=fl(q*x*(x-1))
-    while True:
-        g=h.gcd(s0)
-        if g.is_constant():break
-        U,V,h=U/g,V/g,h/g
+    def pivot(i):
+        U0,V0=sp.cancel(-R[i]-x*L[i]),sp.cancel(L[i])
+        den=sp.lcm([U0.as_numer_denom()[1],V0.as_numer_denom()[1]],q,r,t,x)
+        U,V=fl(sp.cancel(U0*den)),fl(sp.cancel(V0*den))
+        h=U.gcd(V);s0=fl(q*x*(x-1))
+        while True:
+            g=h.gcd(s0)
+            if g.is_constant():break
+            U,V,h=U/g,V/g,h/g
+        return U,V
+    U,V=pivot(0)
     def opposite_coefficients(rows):
         C=M[list(rows),:]
         cof=[(-1)**i*C[:,[j for j in range(5) if j!=i]].det(method="domain-ge")
@@ -4056,9 +4059,9 @@ def single_middle_curve_data():
         K=primitive(H).subs(X,1)-primitive(H)
         K4=sp.Poly(sp.Poly(sp.cancel(K/(X-1)**2),X,q,r,t,x,domain=sp.QQ)
                    .clear_denoms()[1].as_expr(),X)
-        return [fl(K4.nth(i)) for i in reversed(range(5))]
-    kc=opposite_coefficients((0,1,2,3))
-    kc_alt=opposite_coefficients((0,1,3,4))
+        return [fl(K4.nth(i)) for i in reversed(range(5))],H,K
+    kc,H,K=opposite_coefficients((0,1,2,3))
+    kc_alt,_,_=opposite_coefficients((0,1,3,4))
     D5=sp.Poly(sp.jacobi(5,1,1,2*X-1),X).monic()
     D6=sp.Poly(sp.jacobi(6,1,1,2*X-1),X).monic()
     weights=[[fmpq(str(sp.Poly(X**i,X).rem(D6).rem(D5).nth(j)))
@@ -4079,13 +4082,54 @@ def single_middle_curve_data():
     f,g=coefficients(sp.cancel(F/(X*(X-x)))),coefficients(sp.cancel(sp.diff(F,X)/X))
     A,B=conv(D,f),conv(D,g)
     cols=[project(A),project([Q.constant(0)]+A),project(B),project([Q.constant(0)]+B)]
-    return eq,U,V,kc,kc_alt,cols
+    if not projection:return eq,U,V,kc,kc_alt,cols
+    # Four-column hull pencil from the same F,H,K, with the other
+    # primitive-product column homogenized by the selected center pivot.
+    inv=sp.invert(D5,D6)
+    WY=[]
+    for i in range(13):
+        P=sp.Poly(X**i,X);W=(inv*P).rem(D6);Y,e=(P-D5*W).div(D6)
+        assert not e
+        WY.append(([fmpq(str(W.nth(j))) for j in range(7)],
+                   [fmpq(str(Y.nth(j))) for j in range(7)]))
+    def trans(c,k):
+        return [sum((v*WY[i][k][j] for i,v in enumerate(c)),Q.constant(0))
+                for j in range(7)]
+    def divide_linear(cs,a):
+        out=[Q.constant(0)]*(len(cs)-1);carry=Q.constant(0)
+        for i in reversed(range(1,len(cs))):
+            carry=cs[i]+a*carry;out[i-1]=carry
+        return out,cs[0]+a*carry
+    def trimmed(W,Y):
+        T=[fl(D6.as_expr().subs(X,x))*Y[i]+fl(D5.as_expr().subs(X,x))*W[i]
+           for i in range(7)]
+        T,e=divide_linear(T,fl(x));assert e.is_zero()
+        W=W[:6]
+        for a in (Q.constant(0),Q.constant(1)):
+            W,_=divide_linear(W,a);T,_=divide_linear(T,a)
+        return W,T
+    A=conv(coefficients(F),coefficients(K))
+    B=conv(D,conv(coefficients(sp.diff(F,X)),coefficients(H)))
+    W0,Z0=trimmed(trans(A,0),trans(A,1))
+    W1,Z1=trimmed(trans(B,0),trans(B,1))
+    # Center-free split pencil: its first quadratic block must have
+    # the second middle label as a root. Signed maximal minors retain
+    # this homogeneous condition even if its rank drops.
+    f=sp.cancel(F/(X*(X-x)));g=sp.cancel(sp.diff(F,X)/X)
+    Bx=sp.cancel((D6.as_expr().subs(X,x)*D5.as_expr()-
+                  D5.as_expr().subs(X,x)*D6.as_expr())/(X-x))
+    polys=[f,X*f,X**2*f,-g,-X*g,-X**2*g,-D6.as_expr(),-Bx]
+    A=sp.Matrix(7,8,lambda i,j:sp.Poly(polys[j],X).nth(i))
+    quad=[fl((-1)**i*A[:,[j for j in range(8) if j!=i]].det(method="domain-ge"))
+          for i in range(3)]
+    return eq,(U,V),pivot(1),kc,kc_alt,cols,(W0,W1,Z0,Z1),quad
 
 
-def singular_integer_univariate(text,variable):
-    """Read Singular's expanded integer coefficient polynomial."""
+def singular_integer_univariate(text,variable,rational=False):
+    """Read an expanded univariate coefficient polynomial from Singular."""
     import re
-    from flint import fmpz_poly
+    from flint import fmpz_poly,fmpq_poly,fmpq
+    scalar=fmpq if rational else int
     value=text.replace(" ","").replace("**","^")
     if value.startswith("(") and value.endswith(")"):value=value[1:-1]
     terms=re.findall(r"[+-]?[^+-]+",value)
@@ -4096,17 +4140,17 @@ def singular_integer_univariate(text,variable):
         t=term.lstrip("+-")
         if variable in t:
             head,tail=t.split(variable,1)
-            coeff=int(head.removesuffix("*")) if head else 1
+            coeff=scalar(head.removesuffix("*")) if head else 1
             assert not tail or tail.startswith("^")
             degree=int(tail[1:]) if tail else 1
         else:
-            coeff=int(t);degree=0
+            coeff=scalar(t);degree=0
         assert degree>=0
         out[degree]=out.get(degree,0)+sign*coeff
-    return fmpz_poly([out.get(i,0) for i in range(max(out)+1)])
+    return (fmpq_poly if rational else fmpz_poly)([out.get(i,0) for i in range(max(out)+1)])
 
 
-def guarded_dp_multiplication(eq,variables,parameter,dimension):
+def guarded_dp_multiplication(eq,variables,parameter,dimension,minpoly=None):
     """Guarded exact reduction identities in standard monomials, not full norms."""
     import os,shutil,subprocess,tempfile
     from flint import fmpz_poly
@@ -4131,6 +4175,15 @@ def guarded_dp_multiplication(eq,variables,parameter,dimension):
                  f'for(j=1;j<=size(K);j++){{if(lm==K[j]){{good=1;print("M:{v}:"+string(j)+":"+string(i)+":"+'
                  'string(numerator(c))+":"+string(denominator(c)));};};'
                  'if(good==0){print("BADMON");};f=f-lead(f);};};')
+    if minpoly is not None:
+        # In a number field Singular prints rational-polynomial
+        # representatives, not rational-function numerators/denominators.
+        script=script.replace("dp;option(redSB);","dp;minpoly="+str(minpoly).replace("**","^")+";option(redSB);",1)
+        script=script.replace('print("GUARD:"+string(denominator(leadcoef(f))))',
+                              'print("COEFF:"+string(leadcoef(f)))')
+        script=script.replace('print("GUARD:"+string(numerator(leadcoef(G[i]))))',
+                              'print("LEAD:"+string(leadcoef(G[i])))')
+        script=script.replace('string(numerator(c))+":"+string(denominator(c))','string(c)+":1"')
     script+="quit;"
     with tempfile.NamedTemporaryFile(mode="w",suffix=".sing") as file:
         file.write(script);file.flush()
@@ -4140,7 +4193,7 @@ def guarded_dp_multiplication(eq,variables,parameter,dimension):
     assert f"DIM:{dimension}" in lines and "LIFT:1" in lines
     mons=[l[4:] for l in lines if l.startswith("MON:")]
     assert len(mons)==len(set(mons))==dimension and "1" in mons
-    read=lambda s:singular_integer_univariate(s,parameter)
+    read=lambda s:singular_integer_univariate(s,parameter,rational=minpoly is not None)
     guards=set(l[6:] for l in lines if l.startswith("GUARD:"))
     matrices={v:[] for v in variables}
     for l in lines:
@@ -4148,6 +4201,12 @@ def guarded_dp_multiplication(eq,variables,parameter,dimension):
             _,v,i,j,a,b=l.split(":")
             matrices[v].append((int(i)-1,int(j)-1,read(a),read(b)))
             guards.add(b)
+    if minpoly is not None:
+        coeffs=set(l[6:] for l in lines if l.startswith("COEFF:"))|guards
+        # Numerator entries also have rational coefficients.
+        coeffs.update(l.split(":")[4] for l in lines if l.startswith("M:"))
+        leads=set(l[5:] for l in lines if l.startswith("LEAD:"))
+        return mons,[read(g) for g in coeffs],[read(g) for g in leads],matrices
     return mons,[read(g) for g in guards],matrices
 
 

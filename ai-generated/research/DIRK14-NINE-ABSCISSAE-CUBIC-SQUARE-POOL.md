@@ -9506,3 +9506,280 @@ exploratory residue models at \(x=64\)
 and \(x=592\) modulo 1009, the rank is
 two. These residue checks are not
 a new exact projection certificate.
+
+
+### Exact projection for the remaining zero-correction five-split inventory
+
+The exceptional fields identified above
+exhaust the good specialization of the
+one-middle moment curve. The base
+specialization guards can also be
+resolved separately. This closes the
+remaining zero-correction inventory in
+the regular proper adjacent distinct-middle
+chart.
+
+Here is the finite-algebra certificate.
+Use the standard monomials of the
+guarded rational-function moment algebra
+introduced in the exceptional-fiber check.
+They consist of 45 nonconstant monomials
+in \(q,r,t\), and the constant monomial.
+The former span an ideal: multiplication
+by each of \(q,r,t\) preserves that
+subspace, as verified by the exact
+reduction matrices. At an actual point
+\(q\ne0\), evaluation on that ideal is
+nonzero. For each necessary scalar
+equation \(E=0\), this evaluation
+annihilates multiplication by \(E\).
+Consequently the determinant of that
+45-dimensional multiplication matrix
+must vanish. Clear each column's
+denominator, all supported on the
+base guards, to obtain an integer
+polynomial determinant.
+
+Use the following five equations: the
+first two center rows of the first
+opposite cofactor, the first center row
+of the alternate opposite cofactor,
+the four-column Jacobi hull determinant,
+and the left split-pencil determinant.
+The latter has a particularly useful
+degree certificate. After extracting
+and retaining its row and column
+contents, its integer polynomial matrix
+has determinant of exact degree 15150;
+the retained contents have total degree
+321. Thus the full degree is 15471.
+All these degrees are unchanged modulo
+the prime 65537.
+
+A second, smaller determinant is useful
+for two of the base guards. In the
+degree-six split-pencil formulation use
+the seven coefficient rows of
+\[
+ f,\ Xf,\ X^2f,\ -g,\ -Xg,\ -X^2g,\ -D_6,\ -B_x .
+\]
+Take the signed maximal minors as the
+eight kernel coordinates. In rank seven,
+the first three coordinates represent
+the quadratic coefficient multiplying
+\(f\); it vanishes at \(y\), because
+the actual linear relation was multiplied
+by \(X-y\). In lower rank all maximal
+minors vanish. Thus homogeneous
+evaluation of this quadratic at the
+center pivot \(y=U/V\) is a necessary
+equation in either case. Its restricted
+multiplication matrix gives the second
+determinant. After content removal its
+exact degree is 9635; the contents again
+have degree 321, with no degree drop
+modulo 65537.
+
+The common modular determinant divisor
+is supported on the base guards and the
+four exceptional quartics. To lift that
+support assertion to characteristic zero,
+it is important not merely to compute
+a modular greatest common divisor.
+The following table gives the exact
+valuations of a degree-preserving
+determinant after removal of its
+contents. For the two quintic base
+guards indicated, use the second
+determinant; otherwise use the left
+split-pencil determinant.
+
+| Polynomial | Guard or exceptional index | Exact valuation | Content valuation |
+|---|---:|---:|---:|
+| \(X\) | 0 | 643 | 243 |
+| \(7X+1\) | 1 | 70 | 0 |
+| \(2X-1\) | 2 | 811 | 5 |
+| \(9X+14\) | 3 | 158 | 0 |
+| base cubic | 4 | 0 | 0 |
+| base quartic | 5 | 811 | 5 |
+| first base quintic | 6 | 423 | 5 |
+| second base quintic | 7 | 503 | 5 |
+| base degree 15 | 8 | 0 | 0 |
+| \(17X+5\) | 9 | 996 | 3 |
+| base degree 10 | 10 | 0 | 0 |
+| exceptional quartics | \(11,12,13,14\) | \(2,4,6,8\) | 0 |
+
+The base guard polynomials themselves
+are listed in the replay. The exact
+degree and valuation checks exploit
+a reusable local block argument.
+At each local layer reduce the matrix
+modulo the given irreducible
+polynomial. Select independent rows at
+a good residue and check the remaining
+dependencies exactly over its rational
+number field. The corresponding row
+change is a unit in the local ring.
+The dependent rows are divisible by
+the local polynomial; divide them
+and count one determinant factor per
+row. Repeat until the constant matrix
+has full rank at the good residue.
+This proves the exact valuation without
+reconstructing a large integer norm.
+At infinity the same calculation
+applies to the reversed, degree-shifted
+matrix; for the first determinant the
+valuation is 482 from initial upper
+degree 15632.
+
+The modular valuations of the selected
+determinant witnesses coincide with
+the exact valuations in the table, and
+the reductions of the listed
+irreducible factors are mutually
+coprime and squarefree. If an
+unrecognized irreducible common
+factor existed over \(\mathbb Q\),
+its reduction would have positive
+degree: the determinant degree is
+preserved at the prime. Its reduction
+would have to divide the modular
+common divisor, thus be supported
+on the listed factors. But the
+corresponding exact determinant
+already exhausts every such modular
+multiplicity. This is impossible.
+Hence outside the base guards all
+actual middle labels belong to the
+four exceptional quartic fields,
+which were excluded above.
+
+It remains to deal with the base
+guards, rather than assuming them
+nonzero. Zero is not a proper middle
+label. At every other guard we work
+directly in the corresponding
+rational number field, recomputing
+and lifting the specialized
+standard basis. The finite-algebra
+rank checks are:
+
+| Guard index | Good prime and residue | Dimension and excluded rank |
+|---:|---:|---:|
+| 1 | (1009,144) | 45/45 |
+| 2 | (1009,505) | 45/45 |
+| 3 | (1009,559) | 45/45 |
+| 4 | (1009,254) | 46/46 |
+| 5 | (1019,1015) | 45/45 |
+| 6 | (1009,433) | 45/45 |
+| 7 | (1009,615) | 45/45 |
+| 8 | (1009,810) | 46/46 |
+| 9 | (1009,890) | 45/45 |
+| 10 | (1009,965) | 46/46 |
+
+All but guard 6 use the first
+opposite-cofactor root equation;
+guard 6 uses the four-column hull
+determinant. The rank lifts from
+the good residues are exact, so
+there is no actual evaluation on
+any of the guard fibers either.
+
+The replay
+\texttt{check-dirk14-five-split-projection.py}
+generates the scalar equations,
+verifies the rational basis lifts,
+and performs the determinant degree,
+local valuation and specialized
+rank certificates. No large
+precomputed norm is required.
+
+Together with the previous three-
+and four-split arguments, this
+excludes the entire zero-correction
+choice in the regular proper adjacent
+distinct-middle nonmonomial case.
+This is an exact arithmetic result
+in that scope; the nonzero fixed
+corrections and the unrestricted
+20--21 stage interval are separate.
+
+
+### A small split pencil for the fixed-correction inventories
+
+The same linear projection also
+simplifies the fixed nonzero correction
+case. Both literal labels are split,
+as established above, and the complete
+pair counts \(a=\deg P_L\),
+\(b=\deg P_R\) are at most one.
+The proper split hull
+\(Q_{\mathrm{prop}}\) has degree
+\(s-2=5-a-b\).
+
+Use the general rigid coefficient
+allocation. The two literal zero
+reads give
+\[
+ p_0=X\bar p,\qquad
+ s_0=c(X-1)\bar q,\qquad
+ \deg\bar p\le1-a,\quad
+ \deg\bar q\le1-b ,
+\]
+with both quotients nonzero and \(c\ne0\).
+Here \(p_0=p/P_L\) and \(s_0=S/(P_LD_L)\)
+as in the common degree reduction.
+Indeed \(s_0\) is proportional to the
+opposite quotient \(q_0\), and the
+literal labels are not complete
+labels in this correction choice.
+
+In the fixed-correction branch
+\(R(1)=0\) and \(G(0)=0\).
+The left determinant equation on
+the split labels therefore gives
+\[
+ \frac{R}{(X-1)P_LD_L}\bar p
+   -c\frac{G}{XP_L}\bar q
+                 =\nu Q_{\mathrm{prop}},
+ \qquad \nu\ne0 .
+\]
+The divisions are exact: \(P_L\)
+is the complete-left factor and
+\(D_L\) is the middle-partner factor
+on the left. Multiplying by \(P_LP_RD\)
+gives the simpler condition
+\[
+ \frac{P_RD_R R}{X-1}\bar p
+    -c\frac{P_R D G}{X}\bar q
+        \in\operatorname{span}(D_5,D_6,XD_6).
+\]
+It depends on the opposite complete
+hull \(P_R\), not the unknown complete
+label on the left. Both terms have
+degree at most seven because
+\(k=1-a+b\).
+
+Project the coefficient columns of
+\(P_RD_R R/(X-1)\) and its allowable
+clock multiples, and of \(P_R D G/X\)
+and its allowable clock multiples,
+onto the five-dimensional Jacobi
+quotient. There must be a nonzero
+linear relation. The number of
+columns is only \(4-a-b=s-3\):
+two for the five-split inventory,
+three for either six-split inventory,
+and four for the seven-split
+inventory. Reflection gives the
+corresponding right pencil.
+
+This is a common necessary condition
+for all four fixed-correction
+inventories. In particular the
+seven-split pencil contains no
+unknown proper complete label,
+and the five-split pencil is just
+a proportionality test between
+two coefficient vectors.

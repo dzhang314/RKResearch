@@ -6795,3 +6795,47 @@ in the remaining nonpure case. The
 scope is still the exact-eight,
 Schur-rank-zero nine-clock square-leak
 configuration, not unrestricted DIRK14.
+
+### A one-literal-center monomial screen
+
+Suppose the distinct middle labels are zero and
+a proper \(y\) (reflect for a single literal one).
+The second primitive again has zero terminal-axis
+coefficient on the forward side: \(D=X(X-y)\)
+and the other scalar terms all vanish to order
+at least two at zero. In the nonmonomial family
+the coefficient recurrence above has denominator
+\(y(i-m)\) instead of \(i-m\), with
+\(b_0=aym\), \(b_1=(N+1)^{-1}-aN\).
+
+The monomial family has a further elementary
+restriction. Suppose \(F=JG=X^m\), \(2\le m\le6\),
+after scaling. The central label zero has its
+other active read on the right: otherwise
+the nonzero middle read and the strict zero
+at its partner would contradict \(G(0)=0\).
+No label can be complete on the left because
+\(G=mX^{m-1}\) has no nonzero root. Since
+at most one middle partner is on the left,
+the split inventory forces \(s=7,k=1\).
+Thus every other label is split and the
+middle label \(y\) has its partner on the left.
+
+The split label one has \(q(1)=0\), since
+\(H(1)=0\) and its right active read of
+\(w\) vanishes. In the common module identity
+\(R=-c(X-y)(H+\Sigma q)\), this gives
+\(R(1)=0\); also \(R(y)=0\) by the
+middle partner. Since \(R=F-\alpha\Pi\),
+we obtain
+\[
+                         D_6(y)=D_6(1)y^m .
+\]
+This restricts the proper middle clock to
+the finite set of roots of the degree-six
+equation other than zero and one. In
+particular, its remaining candidate polynomial
+has degree at most five after removal of
+\(y-1\). No root isolation or assumption
+about the numerical interval of the clocks
+is required for this restriction.

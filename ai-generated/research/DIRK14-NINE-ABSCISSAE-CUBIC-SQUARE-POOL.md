@@ -11611,3 +11611,172 @@ then its scalar model forces
 anchored \(G\) requires \(x=0\) and \(G\)
 monomial by coefficient comparison. These
 degenerate cases are retained explicitly.
+
+### The nonsingular two-row gap has a canonical four-dimensional realization
+
+This extends the interior moment pencil to the two actual
+zero-diagonal pivots. It eliminates all independent tap
+parameters from the generic two-row gap. Assume that
+\(x\ne y\), that \(M_0\) is invertible, and that neither
+interior clock equals either endpoint clock. The two
+interior clocks may equal one another.
+
+Continue to use the signs of the preceding two-row
+pencil, in particular \(g_2=(y-X)H\). Set
+\[
+ Z_*=M_0^{-1}M_C,\qquad T_*=M_0^{-1}M_A,
+ \qquad
+ \xi=(Z_*-xI)^{-1}\mathbf e_2,\qquad
+ \ell=\mathbf e_2^\mathsf T M_0(yI-Z_*)^{-1}.
+\]
+Here \(\mathbf e_1,\mathbf e_2\) are the two coordinate
+vectors in the interior basis. The actual interior
+forward fifth has coordinates \(\xi\) in the basis
+\(U_I\), since the second column of \(U_I\) is
+\((C_{I,I}-xI)u_I\). Similarly the actual interior
+weighted opposite row has coordinates \(\ell\), since
+the second column of \(W_I\) is \((yI-C_{I,I})w_I\).
+
+The paid fifth-by-sixth boundary differences
+\[
+ d=\int_0^1 H f^\mathsf T-\ell,\qquad
+ a=\int_0^1 gG-M_0\xi
+\]
+are exactly \(b_sw_s U_{s,:}\) and
+\(b_ru_r W_{r,:}^{\mathsf T}\), respectively.
+Thus the endpoint products are
+\[
+ \alpha=\frac{a_2}{y-x},\qquad
+ \gamma=\frac{d_2}{y-x}.
+\]
+In the four physical rows from \(r\) to \(s\),
+take the basis with first column \(u_r\mathbf e_r\),
+middle two columns \(U_I\), and last column
+\(\mathbf e_s/(b_sw_s)\).
+Both endpoint basis factors are nonzero by the matched
+pivot property. This is only a change of basis for
+linear word pairings, not a change of the RK tableau.
+The local clock, forward fifth and weighted opposite row
+in this basis are
+\[
+ \mathcal C=\operatorname{diag}(x,Z_*,y),\qquad
+ \mathcal U=(1,\xi^{\mathsf T},\gamma)^{\mathsf T},
+ \qquad \mathcal W=(\alpha,\ell,1).
+\]
+The local primitive is uniquely determined:
+\[
+ \mathcal A=
+ \begin{pmatrix}
+  0&0&0\\
+  v&T_*&0\\
+  e&h&0
+ \end{pmatrix},
+ \qquad
+ \begin{aligned}
+ v&=\mathbf e_1-T_*\xi,\\
+ h&=\mathbf e_1^\mathsf T M_0-\ell T_*,\\
+ e&=d_1-h\xi.
+ \end{aligned}
+\]
+Indeed the interior forward first primitive has
+coordinates \(\mathbf e_1\), the interior weighted
+opposite first primitive has row
+\(\mathbf e_1^\mathsf T M_0\), and the last forward
+first-primitive coordinate is \(d_1\). These facts
+give the three displayed equations.
+
+There is also a scalar converse. Given the two anchored
+polynomials \(G,H\) and two distinct numbers \(x,y\),
+form the same integrals and matrices, assuming the
+three required inverses exist. Then the displayed
+realization automatically satisfies both endpoint
+commutator equations and realizes **all ten** normal
+word moments of lengths at most three. No additional
+unknown tap, endpoint product, or independent word
+residual is necessary at this level.
+
+For the proof, the primitive identity
+\(XJ-JX=J^2\) and its adjoint give
+\[
+ T_*(\mathbf e_1+\mathbf e_2)=(Z_*-xI)\mathbf e_1,
+ \qquad
+ (\mathbf e_1+\mathbf e_2)^\mathsf T M_0T_*
+     =\mathbf e_1^\mathsf T M_0(yI-Z_*).
+\]
+These are the two interior commutator equations.
+By construction
+\[
+ \mathcal A\mathcal U=(0,\mathbf e_1^\mathsf T,d_1)^\mathsf T,
+ \qquad
+ \mathcal W\mathcal A=(a_1,\mathbf e_1^\mathsf T M_0,0).
+\]
+For the first coordinate of the second identity, use
+\(\int HJG=\int (J^*H)G\): it gives
+\(e+\ell v=d_1+\ell\mathbf e_1-\mathbf e_1^\mathsf T M_0\xi=a_1\).
+The last coordinate of the forward commutator vanishes
+because
+\[
+ \begin{aligned}
+ h(\mathbf e_1+\mathbf e_2)
+ &=\int H(X-x)JG-\ell(Z_*-xI)\mathbf e_1\\
+ &=(y-x)(\int HJG-\ell\mathbf e_1)=(y-x)d_1.
+ \end{aligned}
+\]
+The second equality uses
+\(\ell(yI-Z_*)\mathbf e_1=(M_0)_{21}
+=\int(y-X)HJG\).
+The first coordinate of the opposite commutator
+vanishes by the reflected calculation (or directly
+using \((Z_*-xI)\xi=\mathbf e_2\)).
+Consequently both commutators vanish at their
+respective actual input/row; no commutator constraint
+on the interior matrix alone is assumed.
+
+For completeness, write
+\(m_{ij}=\int H X^iJ^jG\). The zeroth and first pure
+clock moments agree by the endpoint products:
+\[
+ \alpha+\gamma+\ell\xi=m_{00},\qquad
+ x\alpha+y\gamma+\ell Z_*\xi=m_{10}.
+\]
+The first uses
+\(\mathbf e_2^\mathsf T M_0\xi+\ell\mathbf e_2
+=(y-x)\ell\xi\); the second follows from
+\((Z_*-xI)\xi=\mathbf e_2\).
+The zeroth first-primitive moment agrees by the
+definition of \(d_1\). All the remaining normal
+moments agree using entries of the three
+reconstructed two-by-two matrices:
+\[
+ \begin{array}{ll}
+ (M_0)_{11}=m_{02}, & (M_0)_{21}=ym_{01}-m_{11},\\
+ (M_0)_{22}=-m_{20}+(x+y)m_{10}-xy m_{00},
+     & (M_A)_{11}=m_{03},\\
+ (M_A)_{21}=ym_{02}-m_{12},
+     & (M_C)_{21}=ym_{11}-m_{21},\\
+ (M_C)_{22}=-m_{30}+(x+y)m_{20}-xy m_{10}.&
+ \end{array}
+\]
+These equalities hold for the realization as well as
+the scalar moments (its two forward and opposite
+sixth read matrices are exactly the reconstructed
+ones). All rearrangements of words of length at
+most three are valid by the two commutator equations.
+
+Thus in this generic branch a local real triangular
+word realization exists precisely when the interior
+pair \((Z_*,T_*)\) has a common real basis with
+\(Z_*\) diagonal and \(T_*\) lower triangular with
+nonzero diagonal. Distinct real interior eigenvalues
+reduce this to the two spectral-projector tests; a
+repeated interior clock requires \(Z_*\) scalar and
+real nonzero eigenvalues of \(T_*\).
+The additional chronological requirement that both
+interior rows lie on an actual strict dependency
+path, the Jacobi clock hull, and the original
+rooted/cubic conditions remain necessary and can now
+be tested on the recovered data. This converse is
+only about the paid local linear words; it does not
+construct a full RK method or close the unrestricted
+stage bound. The singular pencil or a clock shared
+with an endpoint still requires its separate branch.

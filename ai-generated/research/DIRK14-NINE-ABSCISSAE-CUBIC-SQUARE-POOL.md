@@ -10648,3 +10648,105 @@ tap proved earlier, whereas the true next sixth
 starts strictly later. This is impossible.
 The reflected conclusion applies when the opposite
 middle pivot is at physical eleven.
+
+### The nine disjoint-primitive moments exclude every trinomial model
+
+This is a scalar obstruction shared by the former adjacent
+distinct-center case and the remaining one-row gap in which
+the intermediate clock equals the first middle clock
+(plus reflection). In these cases the actual \(Au\) and
+\((C-xI)(C-yI)u\) vanish through the second middle zero.
+Write \(F=JG\), \(D=(X-x)(X-y)\), where \(x\ne y\).
+The six paid primitive moments are
+\[
+ \int HF=\int HXF=\int HJF=\int HX^2F
+       =\int HXJF=\int HJ^2F=0,
+\]
+and we also have \(\int HD F'=\int HX D F'=0\).
+The latter two follow from the actual clock-shifted
+fifth. No use of the cubic product law is needed in
+this paragraph.
+
+Suppose that \(F=\sum_{i=1}^3 a_i X^{n_i}\) has
+exactly three occupied exponents
+\(2\le n_1<n_2<n_3\le6\).
+For the nonzero opposite anchored quintic \(H\),
+define \(M(t)=\int_0^1 X^tH(X)\,dX\).
+Writing \(H=(1-X)h\), \(\deg h\le4\), gives
+\[
+ M(t)=\frac{R(t)}{(t+1)(t+2)(t+3)(t+4)(t+5)(t+6)},
+ \qquad \deg R\le4 .
+\]
+The numerator is nonzero, since zero moments at
+\(t=0,1,2,3,4\) would force
+\(\int(1-X)h^2=0\). Thus five distinct nonnegative
+zero-moment exponents are impossible.
+
+From the three moments with two primitive/clock
+advances, the vector \((a_i M(n_i+2))_i\) is
+annihilated by the rows
+\[
+              1,\quad (n_i+1)^{-1},\quad
+                          ((n_i+1)(n_i+2))^{-1}.
+\]
+The three-by-three matrix is invertible: multiply
+each column by \((n_i+1)(n_i+2)\) to obtain a
+polynomial basis of degrees zero, one and two
+evaluated at three distinct integers. Consequently
+all three \(M(n_i+2)\) vanish. The two first-advance
+moments say that \((a_iM(n_i+1))_i\) is annihilated
+by the first two rows. If any two occupied powers
+are consecutive, one of these first-advance moments
+is already zero, so both remaining entries are
+zero by a two-by-two minor. The union of the two
+shifted exponent sets then has at least five
+members, except in the three-consecutive-power
+case. In that case the unshifted moment
+\(\int HF=0\) supplies the additional smallest
+exponent. Both possibilities contradict the
+degree-four numerator.
+
+The only remaining three nonconsecutive occupied
+powers in the range two through six are
+\(2,4,6\). The two-step moments give
+\(M(4)=M(6)=M(8)=0\); the unshifted moment gives
+\(M(2)=0\). Up to independent nonzero scaling of
+\(H\) and \(F\), their moment function and
+coefficients are now fixed by the two first-advance
+equations:
+\[
+ M(t)=\frac{(t-2)(t-4)(t-6)(t-8)}
+                    {(t+1)(t+2)(t+3)(t+4)(t+5)(t+6)},
+ \qquad
+ F=X^2+\frac{275}{9}X^4+\frac{143}{3}X^6 .
+\]
+Put \(S=x+y\), \(P_0=xy\).
+For these two normalized models the two rational sums
+\[
+ \sum_i a_i n_i M(n_i+1)=-\frac1{1512},
+ \qquad
+ \sum_i a_i n_i M(n_i-1)=\frac{433}{22680}
+\]
+are nonzero. In \(\int HX D F'=0\), the terms
+with \(M(n_i+2)\) and \(M(n_i)\) vanish,
+so \(S=0\). The other shifted-fifth moment
+\(\int HD F'=0\) then forces \(P_0=15/433>0\).
+Real clocks with sum zero cannot have positive
+product. This eliminates all three-power models,
+including the nonconsecutive case, with just
+rational arithmetic and no chart-specific coefficient
+recurrence.
+
+The same moment bank excludes a binomial \(F\) with
+nonconsecutive powers if either middle clock is zero.
+Indeed the two-advance moments separate the two
+moments at \(n_i+2\), and the first advances separate
+those at \(n_i+1\). If \(P_0=0\), \(S\ne0\),
+the two shifted-fifth conditions reduce to
+\(\sum a_i n_i M(n_i+1)=0\) (already true) and
+\(\sum a_i n_i M(n_i)=0\).
+Together with \(\sum a_i M(n_i)=0\), this
+separates the two unshifted moments. The union of
+the three exponent sets contains at least five
+distinct exponents unless the two original powers
+are consecutive, giving the same contradiction.

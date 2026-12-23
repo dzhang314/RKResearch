@@ -10147,3 +10147,157 @@ zero there. Taking scalar models forces \(\gamma=0\) and
 \(P=0\), contradicting the preceding nonzero-model argument.
 This rules out \(r_4\ge13\). Paid reflection rules out
 \(r_3\le8\), proving the sharper localization.
+
+### Moment pencil across the remaining one- or two-row gap
+
+Use \(r=r_3\), \(s=r_4\), \(x=c_r\), \(y=c_s\), and the
+actual fifths \(u=u_3,w=w_4\) with forward and opposite scalar
+models \(G,H\). The opposite scalar primitive is
+\(J^*H(X)=\int_X^1 H(t)\,dt\).
+Define the three actual columns in each orientation
+\[
+ U=(Au,\ (C-xI)u,\ u_4),\qquad
+ W=(Nw,\ (C-yI)w,\ w_3).
+\]
+Every column of \(U\) is zero through row \(r\): the first
+by the actual zero diagonal, the second by its clock factor,
+and the third by its later pivot. Every column of \(W\)
+is zero from row \(s\) onward by the reflected facts. In
+particular their support intersection is confined to the
+one or two actual intermediate rows. The last column of
+\(U\) and the last column of \(W\) have no overlap with
+any column in the opposite family.
+
+Let \(P,Q\) be the true sixth scalar models of \(u_4,w_3\)
+respectively, and put
+\[
+ f=(JG,(X-x)G,P)^{\mathsf T},\qquad
+ g=(J^*H,(X-y)H,Q)^{\mathsf T}.
+\]
+The paid sixth-by-sixth scalar model pairing, including its
+first clock advance, gives the two actual moment matrices
+\[
+ M_j=\int_0^1 X^j g(X)f(X)^{\mathsf T}\,dX
+     =W^{\mathsf T}BC^jU
+     =\sum_{r<i<s}b_i c_i^j W_{i,:}^{\mathsf T}U_{i,:},
+ \qquad j=0,1.
+\]
+Thus the last row and column of both matrices vanish, and
+the effective two-by-two pencils have a common realization
+on at most \(s-r-1\) actual intermediate clocks. No
+grade-fourteen pairing has been used.
+
+* With one intermediate row \(m\), write \(z=c_m\).
+  Both matrices have rank at most one and \(M_1=zM_0\),
+  including in the case \(M_0=0\). In particular the
+  two-by-two minor of \(M_0\) vanishes without any
+  assumption about a repeated central clock.
+* With two intermediate rows of clocks \(z_1,z_2\),
+  if the effective \(M_0\) is invertible then both
+  chronological factor matrices are invertible. The
+  characteristic polynomial of \(M_1M_0^{-1}\) is
+  exactly \((T-z_1)(T-z_2)\). If the two clocks agree,
+  the stronger identity \(M_1=z_1 M_0\) holds even
+  with singular \(M_0\). These conclusions concern
+  the actual pencil, not a freely chosen quadrature.
+
+The two first primitive rows also have paid second clock
+moments against the opposite fifth. In the one-row gap,
+causal support and the actual endpoint diagonals imply
+\[
+ \int_0^1 (X-z)(X-y)H(X)JG(X)\,dX=0,\qquad
+ \int_0^1 (X-x)(X-z)G(X)J^*H(X)\,dX=0.
+\]
+These are scalar consequences of the actual cut. They
+do not require the first primitive to vanish across the
+gap, which was available in the adjacent distinct-clock
+case but not here.
+
+### One intermediate row: exact local primitive transport
+
+Continue with the one-row gap \(r<m<s\), where \(s=r+2\).
+Let the actual three-row primitive block be
+\[
+ A_{[r,s],[r,s]}=
+ \begin{pmatrix}0&0&0\\ v&a&0\\ e&h&0\end{pmatrix},
+ \qquad a\ne0.
+\]
+All strict inputs of \(u\) before \(r\) are zero, and
+all strict reflected inputs of \(w\) after \(s\) are zero.
+The actual equation \(Lu=0\), with \(L=CA-AC-A^2\),
+at row \(m\) gives
+\[
+ u_m=\frac{(z-x-a)v}{a^2}u_r,\qquad
+ (Au)_m=\frac{(z-x)v}{a}u_r.
+\]
+At row \(s\) the same equation yields the division-free
+identity
+\[
+ (y-x)e=hv-\frac{(y-z-a)(z-x-a)}{a^2}hv.
+\]
+Consequently
+\[
+ (y-x)(Au)_s=\frac{(z-x)^2hv}{a^2}u_r.
+\]
+Reflection supplies the exact corresponding original-coordinate
+identities
+\[
+ w_m=\frac{b_s}{b_m}\frac{(y-z-a)h}{a^2}w_s,
+ \qquad
+ (Nw)_m=\frac{b_s}{b_m}\frac{(y-z)h}{a}w_s,
+ \qquad
+ (y-x)(Nw)_r=\frac{b_s}{b_r}\frac{(y-z)^2hv}{a^2}w_s .
+\]
+In particular the first entry of the moment pencil satisfies
+\[
+ \int_0^1 JG(X)J^*H(X)\,dX
+ =b_su_rw_s\,\frac{(z-x)(y-z)hv}{a^2}.
+\]
+Since both pivot reads and \(b_s\) are nonzero, this
+entry vanishes exactly when at least one strict tap vanishes
+or the intervening clock equals a central clock. If \(x=y\),
+the endpoint identity forces \((z-x)^2hv=0\).
+The pair inventory forbids \(z=x=y\), so at least one strict
+tap must vanish in this common-center one-row gap.
+These are exact chronological constraints for the remaining
+cases, not their exclusion.
+
+### A zero strict tap is impossible in the one-row gap
+
+The off-diagonal tap \(v\) between \(r\) and \(m\)
+cannot vanish. If it did, interchange those two adjacent
+stages by a simultaneous permutation of the rows and
+columns of \(A\) and entries of \(b\). The only lower
+triangularity condition that changes is this zero tap,
+so the permuted tableau remains DIRK. Its order, clock
+inventory, leak, number of zero diagonals, and rank of
+the interior Schur complement are unchanged: the
+actual commutator and its eliminated nonzero-diagonal
+block are simultaneously permuted. The two interior
+middle zero diagonals are now adjacent. This
+contradicts the adjacent-middle exclusion and the
+middle straddle, which apply to *every* tableau in
+this chart. The same argument interchanging \(m,s\)
+shows \(h\ne0\).
+
+In particular, **a one-row gap cannot have equal
+central clocks**: the preceding transport equation
+would force \(hv=0\), since the three nonliteral
+rows cannot share a single clock. Thus in the
+remaining one-row gap \(x\ne y\) and both strict
+taps are nonzero.
+
+If the intermediate clock equals \(x\), the
+forward primitive vanishes through \(s\) by the
+transport equations. If it equals \(y\), the reflected
+primitive vanishes through \(r\). In the former
+case the nine joint scalar moments of the adjacent
+distinct-center reduction apply unchanged: the actual
+\(Au\) and \((C-xI)(C-yI)u\) both vanish through
+\(s\), which is all that their support proof uses.
+For the latter case use reflection. The converse
+one-row gap with all three clocks distinct has
+\(\int JG J^*H\ne0\), and the intermediate clock is
+uniquely recovered from the first entry of the
+moment pencil by the quotient of its first and
+zeroth moments.

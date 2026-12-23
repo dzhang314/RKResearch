@@ -2141,47 +2141,74 @@ def check_distinct_middle_literal_endpoints():
           " survivors, all excluded by exact Jacobi-hull minors.")
 
 
-def check_distinct_middle_single_literal_monomial():
-    """Number-field rank certificate for F = X^m at a literal zero center.
-
-    A full bihomogeneous coefficient span lifts from one good residue
-    of each irreducible quintic field to characteristic zero. It does
-    not merely assert that a system has no finite-field points.
-    """
+def bihomogeneous_binary_rank(polys,vs,prime,lgrade,rgrade):
+    """Rank of monomial multiples of equations in two binary pairs."""
     from flint import nmod_mat
+    cols=[u+v for u in homogeneous_monomials(2,lgrade)
+              for v in homogeneous_monomials(2,rgrade)]
+    index={v:i for i,v in enumerate(cols)}
+    rows=[]
+    for f in polys:
+        q=sp.Poly(f,*vs,modulus=prime)
+        if q.is_zero:continue
+        terms=q.terms()
+        i,j=sum(terms[0][0][:2]),sum(terms[0][0][2:])
+        assert all(sum(t[:2])==i and sum(t[2:])==j for t,c in terms)
+        for u in homogeneous_monomials(2,lgrade-i):
+            for v in homogeneous_monomials(2,rgrade-j):
+                r=[0]*len(cols)
+                for t,c in terms:
+                    r[index[tuple(x+z for x,z in zip(t,u+v))]]=int(c)%prime
+                rows.append(r)
+    return nmod_mat(rows,prime).rank()
 
+
+def single_literal_hull(P,D5,D6):
+    """Necessary remainder and bordered matrix for the single-literal hull."""
+    W=sp.rem(sp.expand(sp.invert(D5,D6,X)*P),D6,X)
+    Y,err=sp.div(sp.expand(P-D5*W),D6,X)
+    assert err==0
+    assert sp.Poly(Y,X).degree()<=5
+    WC=[sp.Poly(W,X).nth(i) for i in range(6)]
+    YC=[sp.Poly(Y,X).nth(i) for i in range(6)]
+    N=sp.Matrix([[WC[i],WC[i-1] if i else 0,YC[i]] for i in range(6)])
+    return [WC[5],sum(WC)],N
+
+
+def single_literal_residue_rank(P_y,y,yy,prime,vs,eq,N,lgrade,rgrade):
+    """A good residue full-rank minor is nonzero in the quintic field."""
+    assert P_y.degree()==5 and P_y.is_irreducible
+    def red(v):
+        v=sp.Rational(v)
+        assert int(v.q)%prime
+        return int(v.p)*pow(int(v.q),-1,prime)%prime
+    assert yy not in (0,1)
+    assert sp.Poly.from_list([red(v) for v in P_y.all_coeffs()],
+                             y,modulus=prime).eval(yy)==0
+    def modpoly(f):
+        return sp.Poly.from_dict(
+            {t:red(c) for t,c in sp.Poly(f.subs(y,yy),*vs).terms()},
+            vs,modulus=prime).as_expr()
+    equations=[modpoly(q) for q in eq]
+    N=N.applyfunc(modpoly)
+    equations.extend(sp.Poly(N[list(inds),:].det(),*vs,
+                             modulus=prime).as_expr()
+                     for inds in combinations(range(6),3))
+    return bihomogeneous_binary_rank(equations,vs,prime,lgrade,rgrade)
+
+
+def check_distinct_middle_single_literal_monomial():
+    """Number-field rank certificate for F = X^m at a literal zero center."""
     y,a,b,d,e=sp.symbols("y a b d e")
     vs=(a,b,d,e)
     D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
            for n in (5,6)]
-    inv=sp.invert(D5,D6,X)
     I=lambda f:primitive(sp.expand(f)).subs(X,1)
     Js=lambda f:I(f)-primitive(sp.expand(f))
 
     def project(f):
         return sp.Matrix([sp.Poly(sp.rem(sp.expand(f),D6,X),X).nth(i)
                           for i in range(6)])
-
-    def rank(polys,prime):
-        # All monomials of bidegree (4,3) in (a,b),(d,e).
-        cols=list((u+v for u in homogeneous_monomials(2,4)
-                         for v in homogeneous_monomials(2,3)))
-        index={v:i for i,v in enumerate(cols)}
-        rows=[]
-        for f in polys:
-            q=sp.Poly(f,*vs,modulus=prime)
-            if q.is_zero:continue
-            terms=q.terms()
-            i,j=sum(terms[0][0][:2]),sum(terms[0][0][2:])
-            assert all(sum(t[:2])==i and sum(t[2:])==j for t,c in terms)
-            for u in homogeneous_monomials(2,4-i):
-                for v in homogeneous_monomials(2,3-j):
-                    r=[0]*len(cols)
-                    for t,c in terms:
-                        r[index[tuple(x+z for x,z in zip(t,u+v))]]=int(c)%prime
-                    rows.append(r)
-        assert len(cols)==20
-        return nmod_mat(rows,prime).rank()
 
     residues=((1009,256),(1013,201),(1009,180),(1009,584),(1009,172))
     for m,(prime,yy) in zip(range(2,7),residues):
@@ -2210,36 +2237,86 @@ def check_distinct_middle_single_literal_monomial():
         # P is homogenized in (d,e); actual values are (1,delta).
         R=sp.cancel((K-K.subs(X,0)*D6/D6.subs(X,0))/X)
         P=sp.expand(d*(F-D6/D6.subs(X,1))*R-e*(X-y)*G*H)
-        W=sp.rem(sp.expand(inv*P),D6,X)
-        Y,err=sp.div(sp.expand(P-D5*W),D6,X)
-        assert err==0
-        WC=[sp.Poly(W,X).nth(i) for i in range(6)]
-        YC=[sp.Poly(Y,X).nth(i) for i in range(6)]
-        N=sp.Matrix([[WC[i],WC[i-1] if i else 0,YC[i]] for i in range(6)])
-
-        # All reductions are of rational coefficients whose denominators
-        # are explicitly checked to be units at the chosen prime.
-        def red(v):
-            v=sp.Rational(v)
-            assert int(v.q)%prime
-            return int(v.p)*pow(int(v.q),-1,prime)%prime
-
-        assert yy not in (0,1)
-        assert sp.Poly.from_list([red(v) for v in P_y.all_coeffs()],
-                                 y,modulus=prime).eval(yy)==0
-        def modpoly(f):
-            return sp.Poly.from_dict(
-                {t:red(c) for t,c in sp.Poly(f.subs(y,yy),*vs).terms()},
-                vs,modulus=prime).as_expr()
-
-        equations=[modpoly(q) for q in eq+[WC[5],sum(WC)]]
-        N=N.applyfunc(modpoly)
-        equations.extend(sp.Poly(N[list(inds),:].det(),*vs,
-                                 modulus=prime).as_expr()
-                         for inds in combinations(range(6),3))
-        assert rank(equations,prime)==20
+        hull,N=single_literal_hull(P,D5,D6)
+        assert single_literal_residue_rank(P_y,y,yy,prime,vs,
+                                           eq+hull,N,4,3)==20
         print(f"Single literal center monomial m={m}: irreducible quintic, "
               f"residue ({prime},{yy}), bidegree (4,3) rank 20/20.")
+
+
+def check_distinct_middle_single_literal_short_models():
+    """Exclude the gap-one and gap-two nonmonomial forward models."""
+    y,a,b,d,e,t,delta=sp.symbols("y a b d e t delta")
+    D5,D6=[sp.Poly(sp.jacobi(n,1,1,2*X-1),X).monic().as_expr()
+           for n in (5,6)]
+    I=lambda f:primitive(sp.expand(f)).subs(X,1)
+    Js=lambda f:I(f)-primitive(sp.expand(f))
+    # The middle coefficient of the gap-two model is nonzero by
+    # the recurrence and its nonzero highest coefficient.
+    for m in range(2,5):
+        F=X**m*(a+b*X+t*X**2)
+        J=primitive(F)
+        M=sp.Matrix([[sp.Poly(q,X).nth(i) for i in range(m,m+5)]
+                      for q in (F,X*F,X**2*F,X*J,primitive(X*F))])
+        assert sp.cancel(M.det()/(a**3*b*t)).is_Rational
+        assert M.det()!=0
+        gram=sp.Matrix([[I(X**(m+i+j)*(X-1)) for j in range(5)]
+                        for i in range(5)])
+        assert gram.det()!=0
+        print(f"Single literal center gap two m={m}: full five-moment rank.")
+
+    residues=((1009,101),(1009,561),(1009,857),(1013,170))
+    for m,(prime,yy) in zip(range(2,6),residues):
+        B=sp.Matrix([[I(X**k*(X-1)*X**j) for j in range(5)]
+                     for k in range(m,m+4)]).nullspace()
+        assert len(B)==1
+        H=sum(B[0][i]*(X-1)*X**i for i in range(5))
+        K=Js(H)
+        assert K.subs(X,0)!=0
+        R=sp.cancel((K-K.subs(X,0)*D6/D6.subs(X,0))/X)
+        # If the y-partner is on the right, R(y)=0.
+        P_y=sp.Poly(R.subs(X,y),y,domain=sp.QQ)
+        assert P_y.degree()==5 and P_y.is_irreducible
+        F=a*X**m+b*X**(m+1)
+        P=d*(F-F.subs(X,1)*D6/D6.subs(X,1))*R-e*(X-y)*sp.diff(F,X)*H
+        hull,N=single_literal_hull(P,D5,D6)
+        assert single_literal_residue_rank(P_y,y,yy,prime,(a,b,d,e),
+                                           hull,N,4,4)==25
+
+        # If the y-partner is on the left, the forward correction
+        # vanishes at y. Its two nonzero coefficients are fixed up
+        # to scale by this relation (y != 0,1).
+        D=D6.subs(X,y)/D6.subs(X,1)
+        A=sp.cancel((y**(m+1)-D)/(y-1))
+        B=sp.cancel((D-y**m)/(y-1))
+        F=A*X**m+B*X**(m+1)
+        P=(F-F.subs(X,1)*D6/D6.subs(X,1))*R-delta*(X-y)*sp.diff(F,X)*H
+        hull,N=single_literal_hull(P,D5,D6)
+        eq=hull+[sp.expand(N[list(inds),:].det())
+                 for inds in combinations(range(6),3)]
+        sat=sp.Poly(y*(y-1)*A*B*delta,y,delta,domain=sp.QQ)
+        def strip(f):
+            p=sp.Poly(f,y,delta,domain=sp.QQ)
+            while not p.is_zero:
+                g=sp.gcd(p,sat)
+                if g.total_degree()==0:break
+                p=p.exquo(g)
+            return p.as_expr()
+        eq=[strip(q) for q in eq if q]
+        # Common finite delta implies every pairwise resultant is
+        # zero, even under a leading-coefficient drop.
+        g=None
+        used=0
+        for i,j in combinations(range(len(eq)),2):
+            r=sp.resultant(eq[i],eq[j],delta)
+            if r==0:continue
+            r=sp.Poly(strip(r),y,domain=sp.QQ)
+            g=r if g is None else sp.gcd(g,r)
+            used+=1
+            if g.degree()==0:break
+        assert g is not None and g.degree()==0
+        print(f"Single literal center gap one m={m}: right-partner field "
+              f"rank 25/25, left-partner resultant gcd 1 ({used} resultants).")
 
 
 if __name__ == "__main__":
@@ -2272,6 +2349,7 @@ if __name__ == "__main__":
         check_distinct_center_one_pure_split_origin()
         check_distinct_middle_literal_endpoints()
         check_distinct_middle_single_literal_monomial()
+        check_distinct_middle_single_literal_short_models()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

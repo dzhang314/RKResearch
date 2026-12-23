@@ -6929,3 +6929,108 @@ The reflected literal-one case follows by
 reflection. The nonmonomial one-literal-center
 models remain separate, and no unrestricted
 stage-count change is claimed.
+
+### Exclusion of the short nonmonomial one-literal-center models
+
+Continue with middle labels zero and proper \(y\).
+Let \(m<N\) be the first and last nonzero
+exponents of \(F=JG\). The recurrence forces
+every coefficient between them to be nonzero.
+The cases \(N-m=1,2\) admit particularly short
+reductions, and both can be excluded.
+
+The six joint scalar moments say that \(H\)
+is orthogonal under integration to
+\[
+ F,\ XF,\ X^2F,\ JF,\ XJF,\ J(XF).
+\]
+This follows by reversing the integration order
+in the three moments with an opposite primitive.
+
+If \(N=m+2\), write
+\(F=X^m(a+bX+cX^2)\).
+The five polynomials \(F,XF,X^2F,XJF,J(XF)\)
+have a coefficient determinant in the basis
+\(X^m,\ldots,X^{m+4}\) equal to a nonzero rational
+multiple of \(a^3bc\). Thus all five monomials
+are orthogonal to \(H\).
+Writing \(H=(X-1)h\), \(\deg h\le4\), yields
+\[
+                 \int_0^1 X^m(1-X)h^2=0,
+\]
+impossible for a nonzero real polynomial.
+Equivalently the rational weighted moment matrix
+is nonsingular, so the linear argument works in
+any characteristic-zero field. The checker
+verifies these three small determinants and
+rational Gram matrices for \(m=2,3,4\).
+
+If \(N=m+1\), write \(F=X^m(a+bX)\).
+The two polynomials \(XF,JF\) separate
+\(X^{m+1},X^{m+2}\); then \(F,X^2F\) also
+give \(X^m,X^{m+3}\).
+These four moment equations and \(H(1)=0\)
+leave a one-dimensional rational space for \(H\).
+Its normalized generator has \(K(0)\ne0\),
+where \(K=J^\ast H\), for all four
+\(m=2,3,4,5\).
+
+There is a useful common hull identity that
+does not depend on the split inventory.
+The zero middle label has its partner on
+the right, so the reflected correction has
+\(\beta\Pi=K(0)D_6/D_6(0)\).
+Put \(R=(K-K(0)D_6/D_6(0))/X\).
+From the common primitive product identity,
+multiplying by \(D_LD_R=X(X-y)\), we obtain
+\[
+ (F-\alpha\Pi)R-\delta(X-y)GH
+       =\delta\lambda\Sigma(X-1)T_\Lambda .
+\]
+Evaluation at one gives \(\alpha\Pi=F(1)D_6/D_6(1)\),
+because \(H(1)=0\) and \(R(1)\ne0\).
+Hence the left side is precisely the same
+polynomial \(P\) used in the monomial hull
+test. Again \(\deg W\le4\), \(W(1)=0\),
+and the three-column minors of \(W,XW,Y\)
+vanish.
+
+Only the location of the partner of \(y\)
+remains relevant.
+
+* If it is on the right, \(R(y)=0\). Each
+  normalized \(R\) is an irreducible quintic
+  over the rationals. Homogenize the hull
+  equations in \((a,b)\) and \((d,e)=(1,\delta)\).
+  At bidegree \((4,4)\), the respective
+  residue ranks are 25/25 at \((1009,101)\),
+  \((1009,561)\), \((1009,857)\), and
+  \((1013,170)\). The same number-field
+  full-span argument excludes all four cases.
+* If it is on the left, \(F(y)=F(1)D_6(y)/D_6(1)\).
+  Up to nonzero scaling the two coefficients
+  are
+  \[
+  a=\frac{y^{m+1}-D_6(y)/D_6(1)}{y-1},
+  \qquad
+  b=\frac{D_6(y)/D_6(1)-y^m}{y-1}.
+  \]
+  The numerators cannot both vanish at a proper
+  \(y\). After substitution, the hull equations
+  are polynomials in \(y,\delta\). Remove
+  factors of \(y(y-1)ab\delta\), known nonzero
+  in this chart, and take their pairwise
+  resultants in \(\delta\). In each of the
+  four cases, two nonzero resultants, with
+  the permitted nonzero factors removed,
+  already have gcd one.
+
+These computations are checked by
+`check_distinct_middle_single_literal_short_models`
+under `--distinct-middle`. Thus, after the
+monomial, gap-one and gap-two exclusions, only
+the three forward single-literal model families
+\((m,N)=(2,5),(2,6),(3,6)\) remain.
+The result does not assume a location of the
+proper clocks relative to the interval of
+integration, nor restrict the split inventory.

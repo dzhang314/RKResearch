@@ -9258,9 +9258,9 @@ equivalence is consequently
 The left side is precisely the scalar
 second-primitive compatibility equation
 before solving its linear coefficients.
-In particular, once the regular rank-two
-center pencil has been established,
-the three equations on the right determine
+In particular, the direct two-site
+pairing below proves that the equations
+on the right determine
 \(D=X^2-SX+P_0\) uniquely. They are linear
 in \(S,P_0\).
 
@@ -9409,17 +9409,41 @@ The two remaining equations say
  \begin{pmatrix}S\\P_0\end{pmatrix}
              =-\begin{pmatrix}m_2\\m_3\end{pmatrix}.
 \]
-By the preceding equivalence and
-the established uniqueness of the regular
-center compatibility pencil, this matrix
-is nonsingular. The monic quadratic
-\(D\) is therefore the degree-two
-orthogonal polynomial for the signed
-measure \(GH\,dX\). Its distinct roots
-\(x,y\) are the two Gaussian quadrature
-nodes for these four moments; no
-positivity of that signed measure is
-asserted.
+Its determinant is nonzero for a
+direct causal reason. The paid pairings
+of the two actual fifths give, for
+\(0\le i\le3\),
+\[
+ m_i=\sum_j b_j c_j^i u_j w_j
+     =\omega_x x^i+\omega_y y^i ,
+\]
+where
+\(\omega_x=b_{10}u_{10}w_{10}\) and
+\(\omega_y=b_{11}u_{11}w_{11}\).
+In the first equality, the scalar
+quadrature is exact, the cubic first
+pools vanish, and the remaining cubic
+square term has degree at most seven
+in the clock and hence vanishes by the
+paid square moments. In the second,
+the actual zero prefix and suffix
+restrict the product to stages ten and
+eleven. Both products and both weights
+are nonzero in the nonzero mixed-product
+chart. Thus
+\[
+              m_0m_2-m_1^2
+                  =\omega_x\omega_y(x-y)^2\ne0 .
+\]
+This gives center uniqueness directly,
+without the earlier derivative-pencil
+rank calculation. The monic quadratic
+\(D\) is the degree-two orthogonal
+polynomial for the signed measure
+\(GH\,dX\): its distinct roots are the
+two Gaussian quadrature nodes for these
+four moments. No positivity of that
+signed measure is asserted.
 
 If one middle clock \(x\) is known,
 there is a canonical nonzero linear

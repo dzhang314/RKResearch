@@ -2826,6 +2826,42 @@ def proper_scalar_fixed_hull_rank_mod(Ps,D5,D6,D,prime):
                      for i in range(hull.degree())],prime).rank()
 
 
+def proper_scalar_one_middle_hull_rank_mod(Ps,D5,D6,clock,prime):
+    """Four-column linear obstruction using only one proper middle clock.
+
+    Requires the scalar-moment endpoint conditions and a zero of both
+    polynomial columns at the selected actual middle clock.
+    """
+    from flint import nmod_poly,nmod_mat
+    X=nmod_poly([0,1],prime);endpoint=X*(X-1)
+    g,inv,_=D5.xgcd(D6)
+    assert g.degree()==0 and int(g[0])==1
+    W=[];Z=[]
+    for P in Ps:
+        w=inv*P%D6;y,err=divmod(P-D5*w,D6)
+        assert not err
+        z,err=divmod(int(D6(clock))*y+int(D5(clock))*w,X-clock)
+        if err:return None
+        w,errw=divmod(w,endpoint);z,errz=divmod(z,endpoint)
+        if errw or errz:return None
+        W.append(w);Z.append(z)
+    cols=W+Z
+    assert all(f.degree()<=3 for f in cols)
+    return nmod_mat([[int(f[i]) if i<=f.degree() else 0 for f in cols]
+                     for i in range(4)],prime).rank()
+
+
+def proper_scalar_left_split_rank_mod(F,D,D5,D6,clock,prime):
+    """Project the left scalar zero-read determinant onto the Jacobi quotient."""
+    from flint import nmod_poly,nmod_mat
+    X=nmod_poly([0,1],prime)
+    f,errf=divmod(F,X*(X-clock));g,errg=divmod(F.derivative(),X)
+    if errf or errg:return None
+    cols=[((P%D6)%D5) for P in (D*f,X*D*f,D*g,X*D*g)]
+    return nmod_mat([[int(c[i]) if i<=c.degree() else 0 for c in cols]
+                     for i in range(5)],prime).rank()
+
+
 def proper_scalar_good_residue(L,prime,dd,coefficients):
     """Recover the scalar model at a good residue of a triangular field basis."""
     from flint import nmod_mat,nmod_poly

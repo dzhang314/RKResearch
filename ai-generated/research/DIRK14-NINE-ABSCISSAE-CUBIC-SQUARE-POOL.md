@@ -8907,3 +8907,107 @@ No assumption on the position
 of any proper physical clock
 relative to the integration
 interval is used.
+
+### Two low-degree linear tests for the five-split inventory
+
+For the remaining zero-correction inventory
+\((s,k)=(5,1)\), the literal labels are
+complete on their respective sides, and
+all five split labels are proper. Let
+\(x\) be the middle label whose partner
+is on the left. Thus \(F(x)=0\), and
+\(D=(X-x)(X-y)\).
+
+It is possible to use the proper
+Jacobi hull without recovering its
+parameters \(\tau,\kappa\).
+Put \(P_0=FK\), \(P_1=-DGH\), and
+write \(P_i=D_5 W_i+D_6 Y_i\) as
+above. Each \(P_i\) vanishes at \(x\),
+so
+\[
+ Z_i\coloneqq
+ \frac{D_6(x)Y_i+D_5(x)W_i}{X-x}
+\]
+is a polynomial. Since
+\(x-\tau=\kappa D_5(x)/D_6(x)\),
+the actual primitive product condition
+implies
+\[
+ Z_0+\delta Z_1
+ =-\frac{D_6(x)}{\kappa}(W_0+\delta W_1).
+\]
+Here \(\kappa\ne0\), since the two
+distinct proper middle labels have
+different Jacobi ratios. The endpoint
+functional identities prove that each
+\(W_i,Z_i\) vanishes at both literal
+endpoints. Consequently the four
+degree-at-most-three polynomials
+\[
+ \frac{W_0}{X(X-1)},\quad
+ \frac{W_1}{X(X-1)},\quad
+ \frac{Z_0}{X(X-1)},\quad
+ \frac{Z_1}{X(X-1)}
+\]
+are linearly dependent. Their
+four-by-four coefficient determinant
+is a necessary scalar equation.
+Unlike the fixed-hull test, this
+condition only uses one middle clock
+and does not evaluate the Jacobi
+polynomials at the other clock.
+
+There is also a separate test that
+uses only the forward primitive and
+the chronology of the five split
+pairs. Write
+\[
+ f\coloneqq\frac{F}{X(X-x)},\qquad
+ g\coloneqq\frac{G}{X}.
+\]
+The first quotient is polynomial
+since \(x\) is a zero primitive read,
+and both have degree at most four.
+The genuine left zero reads give
+\(Rp-GS=0\) at every proper split
+clock. Here
+\[
+ R=F,\qquad p=Xp_0,\qquad
+ S=X(X-x)s_0,\qquad
+ \deg p_0,\deg s_0\le1.
+\]
+Since \(X^2(X-x)\) is nonzero at
+these five clocks, their monic
+hull \(Q\) divides
+\(fp_0-gs_0\). The degree is
+at most five, so for some real
+constant \(c\),
+\[
+ Dfp_0-Dgs_0=cT_\Lambda
+ \in\operatorname{span}(D_5,D_6,XD_6).
+\]
+The quotient projection
+\(P\mapsto (P\bmod D_6)\bmod D_5\)
+has exactly this kernel in degree
+at most seven. The four projected
+columns from
+\[
+                    Df,\quad XDf,\quad Dg,\quad XDg
+\]
+must therefore be dependent in
+the five-dimensional coefficient
+space. The relation is nonzero
+because \(p_0\ne0\).
+This rank obstruction only involves
+the forward model and the middle
+clocks; it does not require any
+opposite cofactor reconstruction.
+
+The utilities
+`proper_scalar_one_middle_hull_rank_mod`
+and `proper_scalar_left_split_rank_mod`
+give the two linear tests at a
+good residue. These are necessary
+conditions, not an exclusion of
+the last five-split inventory.

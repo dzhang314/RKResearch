@@ -7824,3 +7824,65 @@ Only \(k=0\) remains in the single-zero
 case: zero complete on the left, no
 complete right label, both proper
 middle partners on the right.
+
+### Fixed nonsingular pivots on the single-zero regular curve
+
+Two further finite exclusions simplify the
+last single-zero inventory's elimination.
+In the normalized coefficients
+\(F=X^2+aX^3+bX^4+(-1-a-b-d)X^5+dX^6\),
+let \(T\) be the three-row projected
+primitive pencil used above, and \(M\) the
+six-row moment matrix in its fixed row order.
+
+First, the determinant of the first two rows
+of the center-parameter columns of \(T\) is
+nonzero. To see this, append its zero equation
+(with the known nonzero factor \(d\) removed)
+to the six-moment maximal minors and the
+inverse variable for \(d\).
+The resulting exact triangular basis has
+two irreducible factors of degrees 14 and 45
+in \(d\). At the degree-14 factor, the
+good residue \((1009,709)\) gives full
+single-correction hull rank 15/15.
+At the degree-45 factor, exact reduction
+in that number field shows that
+**all three** two-row minors of the
+center-parameter columns vanish,
+contradicting the consistent-pencil rank
+requirement already established.
+Thus the first two-row pivot is valid
+on the whole remaining single-zero curve.
+
+Second, the first four rows and first four
+columns of \(M\) give a nonsingular minor.
+Appending its vanishing to the moment
+equations gives a triangular basis with
+four rational values
+\(d=12,33/2,22,143/5\), and two
+irreducible factors of degrees 10 and 30.
+The four rational models have opposite
+kernels spanned respectively by
+\(X-1,(X-1)^2,(X-1)^3,(X-1)^4\),
+incompatible with degree five.
+The degree-10 and degree-30 factors
+have full hull ranks 15/15 at residues
+\((1009,923)\) and \((1013,732)\).
+Therefore the first four-row cofactor
+vector is nonzero with nonzero highest
+coefficient, and suffices to recover
+the opposite model throughout the
+remaining single-zero chart.
+
+The two exact replays
+`check_distinct_middle_both_proper_single_zero_pivot`
+and
+`check_distinct_middle_both_proper_single_zero_moment_pivot`
+verify the triangular bases, all factors,
+deficient-center identities and the
+three number-field rank certificates.
+These results permit a single rational
+coordinate chart for the remaining
+both-right partner case instead of a
+union over pivot possibilities.

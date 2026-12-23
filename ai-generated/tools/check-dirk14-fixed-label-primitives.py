@@ -3009,7 +3009,7 @@ def exact_field_presentation(equations,variables,degree):
     that dimension, proves that the parametrization loses no solutions.
     """
     import ast,math,os,shutil,subprocess,tempfile
-    from flint import fmpq_poly,fmpz_poly
+    from flint import fmpq,fmpq_poly,fmpz_poly
     singular=os.getenv("RK_SINGULAR") or shutil.which("Singular")
     msolve=os.getenv("RK_MSOLVE") or shutil.which("msolve")
     ps=[sp.Poly(f,*variables,domain=sp.QQ).clear_denoms()[1]
@@ -3055,7 +3055,7 @@ def exact_field_presentation(equations,variables,degree):
         assert len(L.polys)==len(variables)
         x=variables[-1]
         g0=sp.Poly(L.exprs[-1],x,domain=sp.QQ)
-        g=fmpq_poly([str(g0.nth(i)) for i in range(g0.degree()+1)])
+        g=fmpq_poly([fmpq(str(g0.nth(i))) for i in range(g0.degree()+1)])
         rationals=[]
         for v,expr in zip(variables[:-1],L.exprs[:-1]):
             assert expr.free_symbols<={v,x}
@@ -3145,6 +3145,106 @@ def check_distinct_middle_both_proper_single_zero_one_left():
           "dimension 150, irreducible field presentation verified, "
           "good residue (1009,140), hull rank 15/15.")
 
+def check_distinct_middle_both_proper_single_zero_pivot():
+    """The first two projected rows give a nonzero center determinant."""
+    from flint import fmpq,fmpq_poly
+    from types import SimpleNamespace
+    z,a,b,d=sp.symbols("z a b d")
+    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    A=proper_primitive_pencil(F);B=A[[0,1,5],[2,3,4]]
+    T=(A[[2,3,4],[0,1,5]]-A[[2,3,4],[2,3,4]]*B.inv()*A[[0,1,5],[0,1,5]]
+       ).applyfunc(lambda q:sp.cancel(d*q))
+    delta=sp.cancel(T[:2,:2].det()/d)
+    eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+    G=sp.groebner(eq+[1-z*d,delta],z,a,b,d,domain=sp.QQ,order="grevlex")
+    assert G.is_zero_dimensional
+    L=G.fglm("lex")
+    assert len(L.polys)==4
+    p=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+    factors=p.factor_list()[1]
+    assert sorted((f.degree(),e) for f,e in factors)==[(14,1),(45,1)]
+    for f,_ in factors:
+        # Reduce the rational coefficient expressions modulo each
+        # irreducible factor before taking a good number-field residue.
+        cs=[]
+        for v,expr in zip((z,a,b),L.exprs[:-1]):
+            assert expr.free_symbols<={v,d}
+            assert sp.Poly(expr,v).degree()==1 and sp.Poly(expr,v).LC()==1
+            cs.append(sp.Poly(-expr.subs(v,0),d,domain=sp.QQ).rem(f))
+        if f.degree()==14:
+            LL=SimpleNamespace(gens=L.gens,exprs=[
+                v-c.as_expr() for v,c in zip((z,a,b),cs)]+[f.as_expr()])
+            prime,dd=1009,709
+            FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(
+                LL,prime,dd,lambda vals,d:(vals[0],vals[1],(-1-sum(vals)-d)%prime))
+            assert proper_scalar_hull_rank_mod(
+                [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+        else:
+            # This entire degree-45 component loses rank of the two
+            # center-parameter columns. The consistent deficient
+            # primitive pencils have already been excluded.
+            def fp(f):
+                p=sp.Poly(f,d,domain=sp.QQ)
+                return fmpq_poly([fmpq(str(p.nth(i))) for i in range(p.degree()+1)])
+            g=fp(f.as_expr());aa,bb=map(lambda c:fp(c.as_expr()),cs[1:])
+            dd=fmpq_poly([0,1])
+            def ev(f):
+                p=sp.Poly(f,a,b,d,domain=sp.QQ)
+                out=fmpq_poly()
+                for exps,c in p.terms():
+                    term=fmpq_poly([fmpq(str(c))])
+                    for v,k in zip((aa,bb,dd),exps):term=term*v**k%g
+                    out=(out+term)%g
+                return out
+            for i,j in combinations(range(3),2):
+                assert ev(sp.cancel(T[i,0]*T[j,1]-T[j,0]*T[i,1])).is_zero()
+    print("Single-zero first center pivot: degree-14 hull exclusion "
+          "and degree-45 deficient-center component.")
+
+def check_distinct_middle_both_proper_single_zero_moment_pivot():
+    """The first four rows and columns give a nonzero opposite pivot."""
+    from types import SimpleNamespace
+    z,a,b,d=sp.symbols("z a b d")
+    F=X**2+a*X**3+b*X**4+(-1-a-b-d)*X**5+d*X**6
+    M=distinct_middle_joint_moment_matrix(F)
+    eq=[M[list(i),:].det(method="domain-ge") for i in combinations(range(6),5)]
+    eq.append(M[:4,:4].det(method="domain-ge"))
+    G=sp.groebner(eq+[1-z*d],z,a,b,d,domain=sp.QQ,order="grevlex")
+    assert G.is_zero_dimensional
+    L=G.fglm("lex")
+    assert len(L.polys)==4
+    p=sp.Poly(L.exprs[-1],d,domain=sp.QQ)
+    factors=p.factor_list()[1]
+    assert sorted((f.degree(),e) for f,e in factors)==[
+        (1,1),(1,2),(1,3),(1,4),(10,2),(30,1)]
+    linear=set()
+    for f,_ in factors:
+        cs=[]
+        for v,expr in zip((z,a,b),L.exprs[:-1]):
+            assert expr.free_symbols<={v,d}
+            assert sp.Poly(expr,v).degree()==1 and sp.Poly(expr,v).LC()==1
+            cs.append(sp.Poly(-expr.subs(v,0),d,domain=sp.QQ).rem(f))
+        if f.degree()==1:
+            dd=-f.nth(0)/f.nth(1);linear.add(dd)
+            zz,aa,bb=[p.eval(dd) for p in cs]
+            model=F.subs({a:aa,b:bb,d:dd})
+            H=[sum(t[j]*(X-1)*X**j for j in range(5))
+               for t in distinct_middle_joint_moment_matrix(model).nullspace()]
+            assert H and all(sp.Poly(h,X).degree()<5 for h in H)
+        else:
+            LL=SimpleNamespace(gens=L.gens,exprs=[
+                v-c.as_expr() for v,c in zip((z,a,b),cs)]+[f.as_expr()])
+            prime,dd=(1009,923) if f.degree()==10 else (1013,732)
+            FF,GG,H,K,D,D5,D6=proper_scalar_good_residue(
+                LL,prime,dd,lambda vals,d:(vals[0],vals[1],(-1-sum(vals)-d)%prime))
+            assert proper_scalar_hull_rank_mod(
+                [FF*K,-D*GG*H,-FF*D6],D5,D6,D,prime)==(15,15)
+    assert linear=={sp.Rational(12),sp.Rational(33,2),sp.Rational(22),
+                   sp.Rational(143,5)}
+    print("Single-zero first moment pivot: four low-degree rational "
+          "opposite models and degree-10/30 hull exclusions.")
+
 
 if __name__ == "__main__":
     from sys import argv
@@ -3185,6 +3285,8 @@ if __name__ == "__main__":
         check_distinct_middle_both_proper_single_zero_exceptional()
         check_distinct_middle_both_proper_single_zero_both_left()
         check_distinct_middle_both_proper_single_zero_one_left()
+        check_distinct_middle_both_proper_single_zero_pivot()
+        check_distinct_middle_both_proper_single_zero_moment_pivot()
     if "--quadratic-curve" in argv:
         check_quadratic_b_curve()
         check_two_split_both_endpoints()

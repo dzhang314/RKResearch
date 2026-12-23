@@ -6520,3 +6520,87 @@ The opposite orientation is its reflected
 counterpart. These reductions isolate the
 nonzero mixed-product cases; no exclusion of
 them is claimed.
+
+### A common module basis and second primitive
+
+In the nonzero mixed-product case the allocation of
+the cubic coefficient factors is in fact rigid.
+Use the notation \(U=(G,p)\), \(W=(R,S)\) for the
+forward fifth and its genuine primitive. Their
+determinant satisfies
+\[
+                 q\det(U,W)=S E.
+\]
+This follows by subtracting the identity for the first
+primitive product from the coefficient of the
+original fifth product. All factors on the right
+are nonzero, so \(\det(U,W)\ne0\).
+
+Both columns vanish on the eight strict left active
+rows. The determinant therefore has a root for
+each represented label, counted twice at a complete
+pair. Since its degree is at most eight, it must
+be a nonzero multiple of
+\[
+                      M_L=P_L^2 QD_L .
+\]
+The same argument applies in the reflected
+orientation with \(M_R=P_R^2 QD_R\).
+Substituting \(E=\lambda P_LP_RQ\) and the complete
+pair factors into \(q\det(U,W)=SE\) proves
+\[
+                     S=cP_LD_Lq_0,qquad
+                     T=c^\ast P_RD_Rp_0
+\]
+for nonzero constants \(c,c^\ast\). Thus the
+two cubic coefficient quotients are not merely
+related by a product equation: \(s_0\) is proportional
+to \(q_0\), and \(t_0\) to \(p_0\). This uses all
+eight actual zero reads without assuming either
+model pair is relatively prime.
+
+Moreover \(U,W\) generate the full polynomial
+module of reduced pairs vanishing on the strict
+left cut. For any such pair \(Y\), each of
+\(\det(Y,W)\) and \(\det(U,Y)\) is divisible
+by \(M_L\) by the same simple/double root
+argument. Cramer's rule gives
+\[
+ Y=aU+bW,\qquad a,b\in\mathbb R[X].
+\]
+If the reduced pair has grade at most \(j\),
+the determinant degrees give
+\(\deg a\le j-5,\ \deg b\le j-6\).
+The literal origin read removes the initial
+axis, as in the corresponding common-center
+module argument.
+
+Apply this to the actual second primitive
+\(A^2u\), a genuine seventh. It vanishes through
+both central sites because \(Au\) does.
+Its reduced pair has the form
+\[
+                    aU+bW,\qquad
+                    \deg a\le2,\quad\deg b\le1.
+\]
+At both middle sites the actual \(Au\) read is
+zero and the actual \(u\) read is nonzero.
+Consequently \(a(x)=a(y)=0\). Since \(x\ne y\),
+\(a=a_0(X-x)(X-y)\). The difference between
+the full seventh vectors is supported only
+on the literal endpoints; the forward anchor
+removes the initial axis and the terminal
+axis has scalar model proportional to \(XD_6\).
+Taking scalar models gives the actual
+second-primitive identity
+\[
+                J^2G=a_0(X-x)(X-y)G
+                     +(b_0+b_1X)JG+kXD_6 .
+\]
+Its reflection holds for \(H\), with the literal
+anchor at one. This is the same module method
+used in the common-center closure, with two
+distinct central roots in the coefficient
+of the fifth. It reduces the second primitive
+to four scalar parameters independent of the
+split inventory.

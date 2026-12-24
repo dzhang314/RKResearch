@@ -13055,3 +13055,108 @@ moments after the preceding within-primitive root-count
 exclusion. A shared simple root is not excluded in general;
 in particular the fully interior-clock allocations still
 require further cubic and chronological constraints.
+
+#### Eliminate the two residual roots simultaneously by linear algebra
+
+In this same largest two-nonpure inventory, the two middle
+clocks \(x,y\) and complete companion clocks \(a,t\) determine
+**at most two** pairs of residual roots \((b,d)\) satisfying
+the scalar disjoint-primitive and shifted-fifth conditions.
+There is no shared-root assumption. This gives a rank-free
+four-clock search, without a continuous search in the
+additional two primitive roots.
+
+To prove this, normalize as before and write
+\[
+ \begin{aligned}
+ L&=X^2(X-a)^2(X-x),& M&=(X-1)^2(X-t)^2(X-y),\\
+ F&=L(X-b),& K&=M(X-d),\\
+ S&=b+d,& P&=bd,\qquad Q=X^2-SX+P .
+ \end{aligned}
+\]
+Here \(S,P\) are only scalar unknowns in this calculation,
+not actual cubic coefficients. In terms of the three
+unknowns \((S,P,d)\), the requisite products are affine:
+\[
+ \begin{aligned}
+ FK&=LMQ,\\
+ F'K&=L'MQ+LM(X-d),\\
+ F'K'&=L'M'Q+L'M(X-S+d)+LM'(X-d)+LM .
+ \end{aligned}
+\]
+Thus use the two moments of the first row against \(1,X\),
+three moments of the second against \(1,X,X^2\), and two
+moments of the third against \(D,XD\), where
+\(D=(X-x)(X-y)\). This is a single seven-row affine
+linear system in three unknowns with rational polynomial
+coefficients in the four specified clocks. The only
+remaining nonlinear equation is
+\[
+                         d(S-d)=P .
+\]
+The reflected first derivative moments are redundant
+by integration by parts and the two product moments.
+The second-pole identities used above therefore follow
+from these seven rows on any solution of the quadratic.
+
+If the linear system is inconsistent, the specified
+clocks are excluded. Otherwise, put
+\(m_j=\int X^j LM\). The first ordinary moment requires
+\(m_2-Sm_1+Pm_0=0\). In particular \(m_0,m_1\)
+cannot both vanish, since that would give \(m_2=0\),
+contradicting
+\[
+ \int LM D
+ =\int X^2(X-a)^2(X-1)^2(X-t)^2 D^2>0 .
+\]
+The ordinary moment coefficient rows thus have a nonzero
+part in the first two columns and zero third column.
+The first derivative rows have third-column entries
+\(-m_0,-m_1,-m_2\), not all zero. Hence the linear system
+has rank at least two, even if the two ordinary moments
+alone have a singular coefficient matrix.
+
+Rank three determines the only candidate. Rank two
+leaves an affine line, on which the quadratic can have at
+most two roots unless it vanishes identically. In the
+identically vanishing case, the quadratic's leading
+coefficient along that line is \(d'(S'-d')=0\), where
+the primes here mean constant slopes along the parameter
+line. One of \(b=S-d\) and \(d\) is then constant and
+the other varies nontrivially. Suppose \(d\) is fixed.
+Subtract the valid moment identities for two different
+\(b\)'s; by linearity the pair \((L,K)\) satisfies the
+same seven moments. The first primitive \(L\) has three
+distinct roots and two repeated real roots (zero and
+\(a\)) off \(D\). The stronger one-sided second-pole
+test above forces \(LK\) to have at least six sign
+changes. But
+\[
+ LK=X^2(X-a)^2(X-1)^2(X-t)^2(X-x)(X-y)(X-d)
+\]
+has at most three. This is impossible. The case of fixed
+\(b\) is its reflected argument. Thus the affine-line
+quadratic is never identically zero.
+
+The solve can be carried out over the field of the
+specified clocks, adjoining at most a square root. Check
+the root distinctness requirements, the Jacobi hull from
+the middle clock pair and exact division by
+\((X-a)(X-t)D\) to recover the split cubic \(P_S\).
+The reconstructed primitives must additionally satisfy
+the two decoupled span tests, now using only the cubics
+\[
+ \begin{aligned}
+ P_S &\in \operatorname{span}
+ \{F'/P_L,\ P_L(X-b)\},\\
+ P_S &\in \operatorname{span}
+ \{-K'/P_R,\ P_R(X-d)\}.
+ \end{aligned}
+\]
+These follow directly by division of the decoupled
+first-primitive formulas by \((X-x)P_L\) or
+\((X-y)P_R\), respectively; shared scales, nonzero
+coefficient guards and chronology still apply. This
+reduction is necessary, not sufficient; it does not
+exclude the entire four-clock search or change the
+unrestricted DIRK14 floor.

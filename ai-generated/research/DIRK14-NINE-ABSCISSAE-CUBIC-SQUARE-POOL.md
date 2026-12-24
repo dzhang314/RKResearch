@@ -14004,3 +14004,75 @@ or endpoint. These are interval certificates for
 this one inventory, not a claim about exterior
 hulls, negative coupling, or the unrestricted
 stage bound.
+
+#### Exterior positive-coupling clocks as compact parameters
+
+The refined interval replay also excludes
+\(|\tau|\le2,\ 0<\kappa\le2\), including exterior
+proper clocks: mode `26 wide` gives 10,467 boxes,
+zero unresolved allocations and maximum depth 24.
+The unbounded parameter domain is not covered yet.
+
+There is a natural compactification of that domain.
+For positive coupling let \(l<\lambda_1\) and
+\(r>\lambda_6\) be the two outermost proper roots,
+and write \(R=D_5/D_6\). The extreme roots determine
+the pencil through
+\[
+ \kappa=\frac{r-l}{R(r)-R(l)},\qquad
+ \tau=r-\kappa R(r).
+\]
+Both denominators have the required positive sign.
+For each of the five inner roots \(z\), implicit
+differentiation gives
+\[
+ \frac{\partial z}{\partial r}
+ =\frac{f'(r)(z-l)}{\kappa f'(z)(R(r)-R(l))}>0,
+ \qquad
+ \frac{\partial z}{\partial l}
+ =\frac{f'(l)(r-z)}{\kappa f'(z)(R(r)-R(l))}>0.
+\]
+Thus corner enclosures also work using the extreme
+roots rather than the original pencil parameters.
+Reflection permits \(r\ge-l\); if any root is
+exterior then \(r>1\) on this reflected half.
+Set \(u=1/r,\ v=-1/l\).
+The parameter domain becomes bounded:
+\(0<u\le1,\ u\le v<-1/\lambda_1\).
+The five interior roots decrease with \(u\) and
+increase with \(v\).
+
+These inner roots have a polynomial representation
+that extends to infinity. Put
+\(A(q)=q^6D_6(1/q)\), \(B(q)=q^5D_5(1/q)\).
+The interpolating-line identity for every proper root is
+\[
+ R(z) = \frac{r-z}{r-l}R(l)+\frac{z-l}{r-l}R(r).
+\]
+After clearing denominators and removing the two
+outer factors, the inner polynomial is
+\[
+ \frac{(u+v)A(u)A(v)D_5(z)
+ -D_6(z)\bigl[-v^2(1-uz)B(v)A(u)
+             +u^2(1+vz)B(u)A(v)\bigr]}
+ {(u+v)(uz-1)(vz+1)} .
+\]
+The displayed quotient is a polynomial of degree five
+in \(z\), with rational polynomial coefficients in
+\(u,v\), verified exactly by
+`tools/check-jacobi-outer-clock-compactification.py`.
+At \(u=v=0\) it is \(-D_5\), not the zero polynomial.
+When only \(r\) tends to infinity at fixed \(l\),
+the five roots tend to the unique solutions of
+\(R(z)=R(l)\) in their pole intervals; the reflected
+statement holds for \(l\to-\infty\).
+If \(l\to\lambda_1\) at fixed or diverging right
+root, the inner roots tend to the right-hand poles
+of their respective intervals.
+
+The compactification removes the unbounded Jacobi
+parameters from the root-enclosure problem.
+The remaining task is to homogenize the primitive
+and cofactor tests in the extreme clocks without
+introducing spurious common zeros at infinity.
+No unbounded-domain exclusion is claimed yet.

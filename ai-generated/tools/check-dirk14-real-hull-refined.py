@@ -70,6 +70,7 @@ def screen(box,ids):
  return ids[keep]
 def run(depth,region):
  box=(F(0),F(1),F(0),F(1,64)) if region=="zero" else (F(0),F(1),F(1,256),F(8,13))
+ if region=="wide":box=(F(0),F(2),F(0),F(2))
  stack=[(box,np.arange(len(alloc)),0)]
  total=0; unresolved=0; maxd=0;nleft=0
  while stack:
@@ -90,5 +91,5 @@ def run(depth,region):
  return unresolved
 if __name__=='__main__':
  region=sys.argv[2] if len(sys.argv)>2 else 'box'
- assert region in ('triangle','full','zero')
+ assert region in ('triangle','full','zero','wide')
  sys.exit(bool(run(int(sys.argv[1]),region)))

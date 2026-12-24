@@ -13506,3 +13506,35 @@ This is a reduction of an order-type search, not
 an interval exclusion; tied residual roots and
 residual roots coinciding with opposite complete
 labels need separate treatment.
+
+**Exact polynomial system for a characteristic-zero
+elimination.** Instead of expanding the rational boundary
+formulas and clearing their denominators, introduce only
+\(c_0=(6-u)^{-1}\) and \(w_0=(6-v)^{-1}\).
+Then the monic split cubic is
+\[
+ P_S=U+c_0(F_0'/P_L-6U)
+     =V+w_0(K_0'/P_R-6V).
+\]
+The coefficient equality gives three equations.
+The monic septic \(P_S(X-a)(X-t)(X-x)(X-y)\)
+must be in the Jacobi pencil. Its two highest
+non-leading coefficients recover \(\tau,\kappa\)
+linearly, leaving five further coefficient equations.
+The remainder of \(UV-\theta D_6\) modulo the monic
+\(P_S\) gives three more equations. The last two are
+\(c_0 UV(x)=(6c_0-1)\theta D_6(x)\) and
+\(w_0 UV(y)=(6w_0-1)\theta D_6(y)\).
+Thus this is a 13-polynomial necessary system in nine
+variables, of total degrees
+\(2,3,4,4,5,6,7,8,9,10,11,8,8\)
+in that order. No polynomial denominator is discarded:
+all monic remainders are exact, and the saturation
+guard contains only factors already proved nonzero.
+
+`tools/generate-dirk14-two-clock-ideal.py 0` emits
+the exact rational system and saturation commands for
+Singular; a prime argument is for modular discovery
+only. The generator is provided for elimination work.
+No unit-ideal or characteristic-zero exclusion
+certificate is asserted at this stage.

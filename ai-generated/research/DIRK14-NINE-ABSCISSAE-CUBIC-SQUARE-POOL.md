@@ -13333,3 +13333,40 @@ pair discrimination, nonzero guard and chronology
 remain necessary separately. This is a reduction of
 the indicated two-clock inventory, not yet its
 exclusion.
+
+**Exact prime-field diagnostic.** The two-clock system can
+be enumerated cheaply on completely split Jacobi hulls
+over a prime field, without solving the moment equations.
+For each nonzero \(\kappa\), group the admissible field
+elements \(z\) by \(\tau=z-\kappa D_5(z)/D_6(z)\).
+A group of seven distinct elements avoiding zero and one
+is precisely a fully split admissible proper hull. Test
+every ordered allocation of four of those roots to
+\((x,y,a,t)\), reconstruct both residuals from the
+boundary evaluations and test the cubic identities at
+the three remaining split roots. Then apply the five
+cofactor evaluations. The cubic equality check is exact:
+both sides have leading coefficient six, so agreement
+at three distinct roots determines the remaining
+coefficients.
+
+The replay in
+`tools/check-dirk14-two-clock-cofactor-mod.py` gives
+
+| Prime | Hulls | Allocations | Forward cubic and guards | Both cubics and guards | Split cofactor | Middle cofactor |
+|---:|---:|---:|---:|---:|---:|---:|
+| 101 | 6 | 5,040 | 54 | 0 | 0 | 0 |
+| 251 | 12 | 10,080 | 51 | 2 | 0 | 0 |
+| 509 | 60 | 50,400 | 110 | 0 | 0 | 0 |
+| 1009 | 211 | 177,240 | 177 | 0 | 0 | 0 |
+| 2039 | 898 | 754,320 | 342 | 1 | 0 | 0 |
+
+This is an exact **prime-field point census** of 997,080
+ordered allocations. It does not exclude points in
+extensions of these prime fields, reductions in which
+a required denominator or distinctness guard vanishes,
+or arbitrary real clocks. In particular it is not a
+characteristic-zero ideal certificate. Its purpose is
+to test the algebraic filters and identify the small
+cubic system, not to claim closure from modular
+nonexistence alone.

@@ -12974,3 +12974,84 @@ distinct from the other primitive's roots.
 These are elementary necessary restrictions
 on this inventory, not an exclusion of the
 entire inventory or a new stage lower bound.
+
+#### A shared simple primitive root forces interior placement
+
+Continue the same largest two-nonpure inventory, where
+both primitives now have four distinct roots. Suppose that
+one of the two simple roots of the forward primitive is
+also a simple root of the opposite primitive. Denote that
+common root by \(s\), and the two remaining simple roots
+by \(u,v\), respectively. After normalization,
+\[
+ F=X^2(X-a)^2(X-s)(X-u),\qquad
+ K=(X-1)^2(X-t)^2(X-s)(X-v).
+\]
+If \(u=v\), their product is a nonzero square, contradicting
+\(\int FK=0\). Otherwise all of the following are necessary:
+\[
+  s,u,v\in(0,1),\qquad a>0,\quad t<1,\qquad
+  a<1\ \text{or}\ t>0.
+\]
+These statements are nontrivial restrictions on the actual
+numerical clock placements when the corresponding simple
+roots are middle clocks. No range restriction on arbitrary
+RK abscissae has been assumed.
+
+Indeed, set \(Q=(X-u)(X-v)\). The product is \(FK=WQ\)
+with \(W=X^2(X-a)^2(X-1)^2(X-t)^2(X-s)^2\) nonnegative
+and positive almost everywhere on the integration interval.
+The two ordinary product moments make \(Q\) the monic
+quadratic orthogonal to \(1,X\) for this weight. Hence
+\(u,v\) are distinct and strictly interior.
+
+For any root \(r\) of either primitive, write
+\(I_r=\int FK/(X-r)\), as before. At an exterior root
+\(r\le0\) or \(r\ge1\), the two ordinary moments give
+\[
+ Q(r)I_r=\int\frac{WQ^2}{X-r}.
+\]
+Here \(Q(r)>0\), and the integrand has a fixed sign; hence
+\(I_r>0\) on the left and \(I_r<0\) on the right.
+
+The three first-pole identities for each primitive, which
+now has exactly four distinct roots, give a one-dimensional
+Vandermonde kernel. If \(R\) is the monic polynomial of its
+four distinct roots and \(e_r\) their multiplicities, then
+\[
+                 e_r I_r=\frac{\lambda}{R'(r)} .
+\]
+The scalar is nonzero because the forward root zero has
+\(I_0>0\) and the opposite root one has \(I_1<0\).
+Consequently the signs of the four \(I_r\)'s strictly
+alternate in increasing root order in each primitive.
+There cannot be two roots of a primitive on the same
+exterior side, since those exterior roots would form a
+consecutive block having the same sign. As zero is already
+a forward root and one an opposite root, the common root
+\(s\) must be interior, \(a>0\), and \(t<1\).
+
+Finally, if \(a\ge1\) and \(t\le0\), the forward roots
+are ordered as zero, the two interior roots \(s,u\), then
+\(a\); the opposite roots as \(t\), the two interior
+roots \(s,v\), then one. In both lists the signs are
+\(+,-,+,-\), because the endpoint signs fix the
+alternating orientation. The common root has the same
+\(I_s\) in both lists and therefore must occupy the same
+position. This gives the same sign for \(I_u\) and \(I_v\).
+But
+\[
+ I_u=\int W(X-v),\qquad I_v=\int W(X-u)
+\]
+have opposite signs: the mean of \(X\) for the positive
+weight \(W\) lies strictly between the two roots of its
+monic orthogonal quadratic. For completeness this also
+follows from \(\int WQ=0\), which puts the variance of
+\(X\) equal to minus \(Q\) evaluated at that mean.
+This contradiction proves the last placement restriction.
+
+This argument uses only the actual disjoint-primitive
+moments after the preceding within-primitive root-count
+exclusion. A shared simple root is not excluded in general;
+in particular the fully interior-clock allocations still
+require further cubic and chronological constraints.

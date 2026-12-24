@@ -13538,3 +13538,56 @@ Singular; a prime argument is for modular discovery
 only. The generator is provided for elimination work.
 No unit-ideal or characteristic-zero exclusion
 certificate is asserted at this stage.
+
+#### Exact exclusion of the reflected complete/middle allocation
+
+For the largest two-nonpure complete-endpoint inventory,
+suppose the proper Jacobi hull is reflection invariant,
+the complete companions are reflected and the two middle
+clocks are reflected: \(t=1-a,\ y=1-x\) in the original
+coordinate. This case is impossible.
+
+Use the centered coordinate \(Z=2X-1\) and rename the
+forward complete and middle clocks \(a,x\). The opposite
+ones are \(-a,-x\), and the split hull is a monic odd
+cubic. The unique boundary reconstruction of the residuals
+and derivative coefficients respects reflection, so the
+opposite residual root is \(-b\) and the two derivative
+coefficients agree. All identities have the same form
+after this affine coordinate change, with endpoints
+\(-1,1\) and monic orthogonal polynomials \(D_j\) for
+\((1-Z^2)dZ\).
+
+Put \(P_L=(Z+1)(Z-a)\), \(U=P_L(Z-b)\),
+\(V=-U(-Z)\), and
+\[
+ g=\frac{(P_L^2(Z-x)(Z-b))'}{P_L},\qquad
+ P_S=U+c_0(g-6U).
+\]
+The coefficients of \(Z^2,1\) in this monic cubic
+vanish. Write \(P=Z^3+[Z]P_S\,Z\). The actual septic
+must be \(P(Z^2-a^2)(Z^2-x^2)=ZD_6-\kappa D_5\);
+the coefficient of \(Z^5\) determines \(\kappa\),
+and the coefficients of \(Z^3,Z\) give two equations.
+Since the midpoint is split, \(\theta=U(0)V(0)/D_6(0)\),
+and the remainder of \(UV-\theta D_6\) modulo \(P\)
+gives one further equation. The middle cofactor
+condition gives
+\[
+ c_0 U(x)V(x)-(6c_0-1)\theta D_6(x)=0.
+\]
+These six polynomials in \(a,x,b,c_0\), of total degrees
+2, 4, 5, 7, 10 and 11, generate the unit ideal over
+\(\mathbb Q\) by exact Gröbner reduction in Singular 4.4.1.
+The direct generator/replay is
+`tools/check-dirk14-two-clock-reflected-allocation.py`;
+it verifies the reduced standard basis is exactly
+\(\{1\}\), with no saturation or modular inference.
+All equations are necessary, so even complex solutions
+of this reduced polynomial system are impossible.
+
+This closes only the reflected complete/middle allocation
+of the symmetric hull, not all symmetric assignments,
+the general two-nonpure chart or the unrestricted
+stage bound. It is an exact rational replay, not a
+Lean-native certificate.

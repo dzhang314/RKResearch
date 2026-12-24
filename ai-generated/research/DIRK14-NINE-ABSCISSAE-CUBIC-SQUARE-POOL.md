@@ -13796,3 +13796,91 @@ Generator:
 with characteristic 0 and phase 1 emits the full
 rational ideal; phase 0 omits the cofactor equations.
 Prime-characteristic runs are diagnostic only.
+
+#### Exact real-hull parameter bands
+
+A separate restriction on the remaining nonsymmetric
+clock search follows from the real-root geometry of the
+Jacobi pencil. Work in the centered coordinate, with
+proper endpoints \(-1,1\) and monic Jacobi polynomials
+\(D_6,D_5\) orthogonal for \((1-Z^2)dZ\).
+Write the pencil as
+\[
+ (Z-\tau)D_6-\kappa D_5.
+\]
+Let \(\lambda_1<\cdots<\lambda_6\) be the zeros of \(D_6\).
+The partial fractions of \(D_5/D_6\) are
+\[
+ \frac{D_5(Z)}{D_6(Z)}=
+ \sum_{i=1}^6\frac{\rho_i}{Z-\lambda_i},
+ \qquad \rho_i=\frac{13}{48}(1-\lambda_i^2)>0.
+\]
+The residue formula follows by evaluating
+\((1-Z^2)D_6'=-6ZD_6+(48/13)D_5\) at each zero.
+
+For \(\kappa>0\), the function
+\(f(Z)=Z-\kappa D_5(Z)/D_6(Z)\) is strictly increasing
+on each of its seven intervals. Its endpoint limits
+give exactly one root of \(f(Z)=\tau\) on each
+interval. All proper roots lie strictly inside
+\((-1,1)\) precisely when
+\[
+ 0<\kappa<8/13,\qquad |\tau|<1-13\kappa/8,
+\]
+since \(D_5(1)/D_6(1)=13/8\).
+
+For \(\kappa=-\delta<0\), every bounded interval
+between consecutive poles contains at least one root:
+the limits of \(f\) are \(+\infty,-\infty\).
+Moreover
+\[
+ f'=1-\delta\sum_i\frac{\rho_i}{(Z-\lambda_i)^2},
+ \qquad f'''=-6\delta\sum_i\frac{\rho_i}{(Z-\lambda_i)^4}<0.
+\]
+Thus \(f'\) is strictly concave on every bounded
+interval and has at most two zeros. An interval
+has three distinct roots precisely when its two
+critical points exist and \(\tau\) lies strictly
+between their critical values (away from tangency).
+On either exterior interval there is a unique
+critical point: a maximum on the left and a minimum
+on the right, giving zero or two roots depending
+on \(\tau\). Consequently seven distinct real roots
+require one extra pair, either in a single bounded
+interval (three roots there) or in one exterior
+interval (two roots there). This classifies the
+negative-coupling real-hull bands by critical values,
+without making any range assumption on the clocks.
+
+There is a uniform rational bound on the bounded
+interval alternative. If a bounded interval
+\((\lambda_i,\lambda_{i+1})\) contains three roots,
+then \(f'>0\) somewhere. Minimizing the two neighboring
+terms of the derivative sum gives the necessary
+inequality
+\[
+ \delta<
+ \frac{(\lambda_{i+1}-\lambda_i)^2}
+ {(\rho_i^{1/3}+\rho_{i+1}^{1/3})^3}<\frac9{100}.
+\]
+The last strict bound follows from exact root brackets
+\((209,210)/1000,(591,592)/1000,(871,872)/1000\)
+and their negatives, with cube-root residue lower
+bounds \(63/100,56/100,40/100\).
+If instead the extra pair occurs in an exterior
+interval and both roots lie inside \((-1,1)\),
+its critical point must lie inside the endpoints.
+This implies \(f'(-1)>0\) or \(f'(1)>0\), respectively.
+Since \((D_5/D_6)'(1)=-91/16\), it follows that
+\(\delta<16/91\). In particular the entire
+all-interior real hull satisfies
+\[
+ -16/91<\kappa<8/13,\qquad \kappa\ne0.
+\]
+The rational arithmetic, root brackets and constants
+are checked by `tools/check-jacobi-seven-real-hull.py`.
+This is a parameter-domain restriction, not exclusion
+of nonsymmetric hulls or an improved unrestricted
+stage lower bound. The centered coordinate scales
+the coupling by four relative to the original
+\([0,1]\) coordinate.

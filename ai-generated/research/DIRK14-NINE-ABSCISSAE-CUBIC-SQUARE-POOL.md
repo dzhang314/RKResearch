@@ -13642,3 +13642,76 @@ hull for this inventory. An asymmetric split allocation
 in a symmetric hull is not covered; neither is a
 nonsymmetric hull. This is exact rational algebra, not
 a Lean-native certificate or an unrestricted stage bound.
+
+#### All asymmetric split allocations of the symmetric hull
+
+The symmetric proper Jacobi hull is now impossible for
+the largest two-nonpure inventory, even when the split
+labels themselves are not reflection invariant.
+
+Write its seven distinct proper clocks as
+\(0,\pm u,\pm v,\pm w\), none equal to the literal
+endpoints \(\pm1\). The ordered four labels
+\((a,t,x,y)\) determine the remaining three split labels.
+Relabeling the three pairs and choosing their signs
+does not change the algebraic problem. Reflection of
+the whole tableau data interchanges the forward and
+opposite primitive identities; combined with a sign
+relabeling this interchanges \(a,t\) and \(x,y\).
+Consequently the asymmetric allocations have exactly
+12 orbit representatives. The replay enumerates the
+orbits directly from all ordered four-label selections.
+
+For each representative use its actual monic split cubic
+\(P\), not an assumed odd cubic. The preceding boundary
+reconstruction applies verbatim. For efficiency, store
+the numerator of each scaled cubic over a common
+denominator. In detail, for a complete pair \(r,z\) and
+middle clock \(m\), set
+\[
+ d=2(r-z)(r-m)(z-m)(z-r),\quad
+ S_0=P(r)(z-m),\quad T_0=-P(z)(r-m),
+\]
+\[
+ c_1=T_0-S_0,\quad b_1=rc_1-S_0(z-r),\quad
+ H=(Z-r)(Z-z)(c_1Z-b_1).
+\]
+Then \(c_0=c_1/d\), \(H/d=c_0 U\), with
+\(d\ne0\). The cubic identity becomes
+\[
+ c_1\left(dP-
+ \frac{((Z-r)(Z-z)(Z-m)H)'}{(Z-r)(Z-z)}
+ +6H\right)-dH=0.
+\]
+The derivative quotient is polynomial. Using opposite
+boundary data likewise yields a numerator cubic for
+the opposite primitive. Their product absorbs both
+nonzero denominators into the common cofactor scale.
+Determine that scale using a split root, multiplying
+by its nonzero \(D_6\) value instead of dividing.
+The other two split and both middle identities give
+four polynomial equations. The two Jacobi coefficient
+identities come from the monic septic
+\[
+ Z(Z^2-u^2)(Z^2-v^2)(Z^2-w^2)=ZD_6-\kappa D_5.
+\]
+Before computing each exact standard basis, remove
+only factors of the distinct-clock guard
+\[
+ uvw(u^2-1)(v^2-1)(w^2-1)
+ (u^2-v^2)(u^2-w^2)(v^2-w^2).
+\]
+Every such factor is necessarily nonzero. The 12
+rational ideals all yield the unit ideal in Singular
+4.4.1 using incremental degree-sorted standard bases,
+without a final saturation or modular inference.
+
+Replay: run
+`python tools/check-dirk14-two-clock-asymmetric-split.py i 0 | Singular -q`
+for indices \(i=0,\ldots,11\); each returns `UNIT`.
+The reflection-invariant split cases were excluded
+above. This closes the symmetric Jacobi hull for this
+particular repeated-middle inventory, not the general
+nonsymmetric hull, other inventories, or the unrestricted
+DIRK14 stage bound. These are exact rational calculations,
+not Lean-native certificates.

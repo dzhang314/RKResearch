@@ -13715,3 +13715,84 @@ particular repeated-middle inventory, not the general
 nonsymmetric hull, other inventories, or the unrestricted
 DIRK14 stage bound. These are exact rational calculations,
 not Lean-native certificates.
+
+#### A single boundary equation per primitive, without reflection
+
+The general two-nonpure inventory can be reduced further
+without an assumption about the symmetry of its proper
+clocks. Let \(P=X^3+p_2X^2+p_1X+p_0\) be its
+split cubic, and retain the previous boundary notation
+\(r,z,m,W=(X-r)(X-z),d,c_1,b_1\).
+Here \(b_1/d=c_0 b\), not the residual root itself.
+The coefficient of \(X^2\) in
+\[
+ \frac{(W^2(X-m)(X-b))'}{W}-6W(X-b)
+\]
+is \(b-5m+2r+2z\). Hence the residual root
+is recovered independently of division by \(c_0\):
+\[
+ b_2=d(-r-z-p_2)+b_1+c_1(-5m+2r+2z).
+\]
+The entire cubic identity is equivalent to the single
+scalar equality
+\[
+ b_1d=c_1b_2,
+\]
+with \(b=b_2/d\), \(c_0=c_1/d\).
+Necessity follows from the coefficient identity and the
+two boundary evaluations. Conversely, the cubic
+difference has degree at most two; the scalar equality
+makes its boundary evaluations and its quadratic
+coefficient vanish. It is therefore identically zero
+since \(r\ne z\). This uses only the same nonzero
+distinct-clock denominators as before.
+
+For the general hull, divide
+\((X-\tau)D_6-\kappa D_5\) by the monic quartic
+\((X-a)(X-t)(X-x)(X-y)\); the quotient is the
+candidate \(P\) and the four remainder coefficients
+must vanish. Apply the single boundary equation
+at \((0,a,x)\) and \((1,t,y)\). Let
+\(H_L=W_L(d_L X-b_{2,L})\), and similarly \(H_R\),
+so these cubics are the actual monic residual cubics
+times their known nonzero denominators. Their product
+\(B=H_LH_R\) has a rescaled cofactor \(\eta\).
+If \(E=\operatorname{rem}_P B\) and
+\(J=\operatorname{rem}_P D_6\), the remaining constraints
+say that the following two columns are proportional:
+\[
+ \begin{pmatrix}
+ E_0 & J_0\\
+ E_1 & J_1\\
+ E_2 & J_2\\
+ c_{1,L} B(x) & (6c_{1,L}-d_L)D_6(x)\\
+ c_{1,R} B(y) & (6c_{1,R}-d_R)D_6(y)
+ \end{pmatrix}.
+\]
+The second column is nonzero because \(D_6\) does
+not vanish at any actual split root. The three minors
+within its first three rows and the six minors
+connecting those rows to the two middle rows suffice:
+one of \(J_0,J_1,J_2\) is nonzero.
+
+This produces six clock/hull variables and eliminates
+the residual roots, derivative coefficients and common
+cofactor as independent unknowns. It can be viewed as a
+rational four-variable system as well: the two middle
+clocks determine \(\tau,\kappa\) uniquely by
+\[
+ \kappa=\frac{x-y}{D_5(x)/D_6(x)-D_5(y)/D_6(y)},\qquad
+ \tau=x-\kappa D_5(x)/D_6(x).
+\]
+The denominator is nonzero because the two distinct
+middle clocks satisfy the same Jacobi pencil.
+The six-variable form avoids expanding these rational
+denominators. It is a reduction of the necessary
+polynomial system, not a claim that this chart or its
+remaining nonsymmetric hull has been excluded.
+
+Generator:
+`tools/generate-dirk14-two-clock-reconstructed-ideal.py`
+with characteristic 0 and phase 1 emits the full
+rational ideal; phase 0 omits the cofactor equations.
+Prime-characteristic runs are diagnostic only.

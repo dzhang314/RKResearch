@@ -14217,3 +14217,10 @@ includes a box with seven separated unit-capacity
 bands and another with only five unit-capacity bands,
 which is excluded for all-interior roots.
 It is not yet a complete negative-coupling cover.
+
+The independent restricted replay `26 combined`
+subsequently completed with 13,733 boxes and zero
+unresolved allocations. Thus the positive-coupling
+exclusion also has a direct compact-half-rectangle
+cover with no need to inspect the 79 older
+overlapping leaves.

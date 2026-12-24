@@ -13591,3 +13591,54 @@ of the symmetric hull, not all symmetric assignments,
 the general two-nonpure chart or the unrestricted
 stage bound. It is an exact rational replay, not a
 Lean-native certificate.
+
+#### Remaining reflection-invariant split allocations
+
+If the seven proper clocks form a symmetric Jacobi hull
+and the three split clocks are reflection invariant,
+the other two pairings are also impossible. In the centered
+coordinate, the remaining four clocks form two pairs:
+either \(x=-a,\ y=-t\), or \(x=-t,\ y=-a\).
+The preceding reflected complete/middle allocation covers
+the third pairing.
+
+No symmetry of the two primitive polynomials is assumed
+in the crossed cases. Write \(P=Z^3+kZ\) for the split
+cubic. For a complete pair \(r,z\) and middle clock \(m\),
+use respectively \((-1,a,x)\), \((1,t,y)\). Put
+\(W=(Z-r)(Z-z)\), and let \(c_0\) be the corresponding
+reciprocal derivative coefficient. The boundary identities
+uniquely recover the scaled residual cubic:
+\[
+ S=\frac{P(r)}{2(r-z)(r-m)},\qquad
+ T=\frac{P(z)}{2(z-r)(z-m)},\qquad
+ c_0=\frac{T-S}{z-r},\qquad
+ H=W(c_0 Z-r c_0+S).
+\]
+Indeed \(S=c_0(r-b)\), \(T=c_0(z-b)\) for residual
+root \(b\); all denominators here are nonzero by
+distinctness of the clocks. Then the remaining cubic
+identity is
+\[
+ c_0\left(P-\frac{(W(Z-m)H)'}{W}+6H\right)-H=0.
+\]
+Apply this to both pairs, recovering the scaled cubics
+\(H_L=c_0 U,H_R=w_0 V\). Substitute their product in
+the three split and two middle cofactor equations; the
+common scale is absorbed into \(\theta\), determined at
+the split midpoint. The septic identity
+\(P(Z^2-a^2)(Z^2-t^2)=ZD_6-\kappa D_5\)
+determines \(\kappa\) from its next coefficient.
+
+Thus, after clearing the proven nonzero denominators,
+only three variables \(a,t,k\) remain. In both allocations
+the rational polynomial ideal has reduced standard
+basis \(\{1\}\), without saturation. Replay:
+`tools/check-dirk14-two-clock-crossed-allocation.py`
+with argument 1 or 2, piped to Singular 4.4.1.
+Together with the preceding case this excludes every
+reflection-invariant split allocation in the symmetric
+hull for this inventory. An asymmetric split allocation
+in a symmetric hull is not covered; neither is a
+nonsymmetric hull. This is exact rational algebra, not
+a Lean-native certificate or an unrestricted stage bound.

@@ -14143,3 +14143,77 @@ prospective search, not a completed certificate.
 This is a scoped exclusion of simultaneously large
 opposite exterior clocks; no general stage lower
 bound changes.
+
+#### Completing the positive-coupling search
+
+Only a bounded region needs the original parameter
+replay. For \(\tau\ge0\), the extreme clocks satisfy
+\(r\ge-l\). Since all poles lie strictly inside
+\((-1,1)\) and the residues sum to one,
+\[
+ R(r)>\frac1{r+1},\qquad -R(l)>\frac1{-l+1}.
+\]
+Consequently
+\[
+ \kappa<r(r+1),\qquad 0\le\tau<r.
+\]
+These imply that \(r\le2\) lies within the already
+excluded bounded parameter box \(|\tau|\le8\),
+\(0<\kappa\le8\). The exterior case \(r\ge2\)
+therefore needs only the compact half-rectangle
+\(0\le u\le1/2,\ 0\le v\le7/6,\ u\le v\).
+
+The original full projective replay at depth 26
+completed with 17,721 boxes and just 79 unresolved
+allocation/box pairs. Every one belonged to the
+single allocation \((6,1,3,4)\) in zero-based sorted
+proper-clock indices, with \(u\) in
+\([0.693603515625,0.7032470703125]\).
+This is wholly within the already excluded
+\(r\le2\) region. Together these two finite covers
+exclude every positive-coupling hull, with no
+assumption on whether the proper abscissae are
+interior or exterior, for the largest repeated-middle
+two-nonpure inventory. The optional `26 combined`
+mode performs only the previously uncovered compact
+half-rectangle; it does not need to reach the old
+unresolved boxes. Negative coupling remains open.
+No unrestricted stage bound or Lean claim follows
+from this scoped computation.
+
+#### Real-root enclosures without assuming simple corner roots
+
+Negative coupling requires a different enclosure
+argument because parameter boxes may straddle the
+discriminant. The pencil \((Z-\tau)D_6+\delta D_5\)
+is affine in the two parameters. At each fixed
+real \(Z\), its values over any parameter rectangle
+are contained between the four corner evaluations.
+Isolate **all real roots** of each corner polynomial
+by rational Sturm brackets, retaining multiplicities.
+Sort and merge their brackets. In a gap between
+brackets, all four corner signs are constant.
+If they agree strictly, the gap contains no possible
+root for any parameters in the rectangle. The
+remaining connected bands contain every actual
+real root, even if a corner has only five real roots
+or a repeated root.
+
+A band has capacity at most \(j\) if its
+\(j\)-th derivative is nonzero throughout the band
+for all box parameters (by Rolle's theorem).
+Every derivative is still affine in the parameters.
+Convert each of the four corner derivative
+polynomials to Bernstein coefficients on the band;
+if all four sets of coefficients share a strict
+sign, their convex combinations prove the required
+nonvanishing. Enumerating integer occupancies of
+the bands within their capacities and totaling
+seven yields valid sorted-root enclosures. If no
+occupancy exists, no seven-real-root hull exists
+within the parameter box. The exact prototype
+`tools/check-jacobi-negative-hull-envelope.py`
+includes a box with seven separated unit-capacity
+bands and another with only five unit-capacity bands,
+which is excluded for all-interior roots.
+It is not yet a complete negative-coupling cover.

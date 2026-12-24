@@ -30,6 +30,7 @@ def inner(a,b):
 # reciprocal outer scales. No division by an interval containing zero.
 class H:
  U=V=None
+ powers={}
  def __init__(self,i,e=0,f=0):self.i=ii(i);self.e=np.asarray(e);self.f=np.asarray(f)
  def __neg__(a):return H(-a.i,a.e,a.f)
  def __add__(a,b):
@@ -46,16 +47,18 @@ def hh(x):return x if isinstance(x,H) else H(x)
 def power(a,n):
  if not np.any(n):return ii(1)
  # use repeated outward multiplies, then select by integer exponent.
- l=np.ones_like(n,dtype=float);h=l.copy();p=ii(1)
+ l=np.ones_like(n,dtype=float);h=l.copy()
+ pp=H.powers.setdefault(id(a),[ii(1)])
  for i in range(1,int(np.max(n))+1):
-  p=p*a
+  if i==len(pp):pp.append(pp[-1]*a)
+  p=pp[i]
   l=np.where(n==i,p.l,l);h=np.where(n==i,p.h,h)
  return I(l,h)
 def screen(box,ids):
  a,b,c,d=box
  ilo,ihi=inner(b,c)[0],inner(a,d)[1]
  lo=np.r_[-1,ilo,1];hi=np.r_[-1,ihi,1]
- H.U=I(coeff(a).l,coeff(b).h);H.V=I(coeff(c).l,coeff(d).h)
+ H.U=I(coeff(a).l,coeff(b).h);H.V=I(coeff(c).l,coeff(d).h);H.powers={}
  def cl(j):return H(I(lo[j],hi[j]),(j==6).astype(int),(j==0).astype(int))
  q=alloc[ids];sp=split[ids]
  a,t,x,y=[cl(q[:,i]) for i in range(4)]
@@ -73,6 +76,12 @@ def screen(box,ids):
  c,dc,b,r=rec(-1,a,x);v,dv,d,s=rec(1,t,y)
  keep=~(r.nz()|s.nz())
  if not keep.any():return ids[keep]
+ ids=ids[keep]
+ def restrict(q):
+  return H(core["take"](q.i,keep),np.broadcast_to(q.e,keep.shape)[keep],np.broadcast_to(q.f,keep.shape)[keep])
+ a,t,x,y,c,dc,b,v,dv,d=[restrict(q) for q in (a,t,x,y,c,dc,b,v,dv,d)]
+ z=[restrict(q) for q in z]
+ keep=np.ones(len(ids),dtype=bool)
  def B(z):return (z+1)*(z-a)*(dc*z-b)*(z-1)*(z-t)*(dv*z-d)
  def D(z):
   p=hh(1)
@@ -87,6 +96,8 @@ def screen(box,ids):
 def run(depth,region):
  # focus on double-infinity corner first, v<=1/8, u<=v.
  box=(F(0),F(1,8),F(0),F(1,8)) if region=="tail" else (F(0),F(1),F(0),F(7,6))
+ if region=="combined":box=(F(0),F(1,2),F(0),F(7,6))
+ if region=="single":box=(F(0),F(1,64),F(0),F(7,6))
  stack=[(box,np.arange(len(alloc)),0)]
  total=0;unresolved=0;left=0
  while stack:
@@ -105,5 +116,5 @@ def run(depth,region):
  return unresolved
 if __name__=='__main__':
  region=sys.argv[2] if len(sys.argv)>2 else 'tail'
- assert region in ('tail','full')
+ assert region in ('tail','full','combined','single')
  sys.exit(bool(run(int(sys.argv[1]),region)))

@@ -14,7 +14,7 @@ def read(out):
   _,t,h,*cnt=line.split();end=v();st=np.stack([v() for _ in range(s)])
   steps.append((float(t),float(h),list(map(int,cnt)),y,end,st[:,0],st[:,1:]));y=end
  return A,b,c,steps
-def reference(A,b,h,y,ts,adv,k):
+def reference(A,b,h,y,ts,adv,k,return_slopes=False):
  ss=[]
  for i,t in enumerate(ts):
   p=y+h*sum((A[i,j]*ss[j] for j in range(i)),np.zeros_like(y));g=h*A[i,i];d,a,q=coeff(t,adv,k)
@@ -26,15 +26,16 @@ def reference(A,b,h,y,ts,adv,k):
    if np.linalg.norm(dx)<2e-15*max(1,np.linalg.norm(Y)):break
   else:raise RuntimeError('Newton')
   ss.append(rhs(t,Y,adv,k))
- return Y if np.array_equal(b,A[-1]) else y+h*np.asarray(b)@np.stack(ss)
-def residual(A,b,h,y,ts,st,adv,k,ded):
+ out=Y if np.array_equal(b,A[-1]) else y+h*np.asarray(b)@np.stack(ss)
+ return (out,np.stack(ss)) if return_slopes else out
+def residual(A,b,h,y,ts,st,adv,k,ded,return_slopes=False):
  ss=[];ds=[]
  for i,t in enumerate(ts):
   p=y+h*sum((A[i,j]*ss[j] for j in range(i)),np.zeros_like(y))
   f=rhs(t,st[i],adv,k);d=st[i]-p-h*A[i,i]*f;ds.append(d)
   ss.append((st[i]-p)/(h*A[i,i]) if ded else f)
  out=st[-1] if np.array_equal(b,A[-1]) else y+h*np.asarray(b)@np.stack(ss)
- return np.linalg.norm(ds),out
+ return (np.linalg.norm(ds),out,np.stack(ss)) if return_slopes else (np.linalg.norm(ds),out)
 gains=((1.11803399,1.),(3.74556773,3.68889743),(62.35462259,64.58393817))
 def run(args):
  meth,ded,adv,k,profile,tol,pc,ncoef=args

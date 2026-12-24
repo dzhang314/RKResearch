@@ -121,3 +121,89 @@ SPGMR, and Python with NumPy, SciPy and gmpy2:
 ```sh
 SUNDIALS_PREFIX=/path/to/install ./reproduce.sh results.jsonl mpfr.jsonl
 ```
+
+## Embedded estimators can miss solve error
+
+The embedded estimator is a different output from the returned solution.
+Write its weights as \(\widehat{\mathbf b}\). With stage slope
+perturbations \(\mathbf q\) on the scalar linear test, the estimator
+perturbation is \(h(\mathbf b-\widehat{\mathbf b})^T\mathbf q\).
+In particular, for SDIRK-5-4 with deduced RHS, \(h=1\), and \(y'=0\),
+the supplied slope perturbations are four times the physical
+residuals (the diagonal is \(1/4\)). Define the residual rows
+\[
+ L=\tfrac1{24}(100,-98,750,-680,24),\qquad
+ H=\tfrac1{24}(-18,-81,75,0,24).
+\]
+The returned solution changes by \(L\mathbf r\) and the estimator
+changes by \(H\mathbf r\). Stage 4 alone gives exactly zero estimator
+perturbation and a returned solution perturbation of \(-85r_4/3\).
+The sharp gain subject to \(H\mathbf r=0\) is the norm of the
+orthogonal projection of \(L\) onto \(\ker H\):
+\[
+ \sqrt{LL^T-\frac{(LH^T)^2}{HH^T}}
+ =\sqrt{1873351/1454}\approx35.89446.
+\]
+The unrestricted gain **on this same zero-Jacobian test** is
+\(\sqrt{14515/8}\approx42.59548\). This is a prescribed-residual
+calculation, not a claim that a Newton solve on the zero RHS
+actually produces such residuals. A separate two-stage
+SDIRK-2-1-2 example on \(y'=-y\), in both RHS modes, gives
+unit output error and identically zero estimator perturbation.
+Both fixtures are replayed in exact rational arithmetic by
+`verify_estimator_blindness.py`.
+
+For any scalar linear test with fixed argument \(z\), if \(L,H\)
+are the respective physical residual rows, the same projection
+formula gives its sharp invisible gain, with value \(\|L\|_2\)
+when \(H=0\). No scaling of the estimator alone can bound solve
+error when that gain is nonzero.
+
+### Accepted-step diagnostic of the same native panel
+
+The optional `ESTIMATOR_TRACE` build records the actual embedded
+weights, signed estimator vector (ARKodeGetEstLocalErrors), and
+error weights (ARKodeGetErrWeights). All 96 runs reproduce the
+13,404 accepted steps. Every returned error weight agrees with
+the start-state tolerance formula, the reconstructed embedded
+estimate agrees with the native one to weighted RMS error at most
+3.33e-10, and every native weighted RMS estimate is at most one.
+We compare vectors before taking norms, using the same step,
+starting state, and production error weights, against the tightly
+solved stored-tableau replay.
+
+| Method | RHS mode | Steps with solve error >1e-7 (WRMS) | Estimator perturbation <10% of solve error | Median run median ratio |
+|---|---|---:|---:|---:|
+| SDIRK-2-1-2 | reevaluated | 5470 | 0 | 0.887 |
+| SDIRK-2-1-2 | deduced | 5736 | 0 | 0.944 |
+| Cash(5,2,4) | reevaluated | 700 | 559 | 0.0805 |
+| Cash(5,2,4) | deduced | 700 | 7 | 0.315 |
+| SDIRK-5-4 | reevaluated | 266 | 175 | 0.0730 |
+| SDIRK-5-4 | deduced | 266 | 30 | 0.195 |
+
+For SDIRK-5-4, the smallest recorded perturbation/output-error
+ratio is about 3.53e-5 (reevaluated) and 0.00245 (deduced).
+This is evidence of weak estimator sensitivity in real execution,
+not just a possible nullspace. However, there are **zero**
+counterfactual acceptance flips in these accepted-step traces:
+the ideally solved weighted RMS estimate never exceeds one.
+The largest actual outgoing solve error in the panel is 0.0133
+in the controller's weighted RMS units. Thus the dramatic
+worst-case gain does not translate into evidence of material
+error-test failures here. Rejected attempts, and changed adaptive
+trajectories following different decisions, are not assessed.
+
+Reproduce the diagnostic with the same SUNDIALS build as above:
+
+```sh
+python verify_estimator_blindness.py
+p="$SUNDIALS_PREFIX"
+libdir=${SUNDIALS_LIBDIR:-"$p/lib"}
+cc -O2 -DESTIMATOR_TRACE -I"$p/include" native.c -L"$libdir" \
+  -Wl,-rpath,"$libdir" -lsundials_arkode -lsundials_nvecserial \
+  -lsundials_sunlinsolspgmr -lsundials_core -lm -o /tmp/rk-estimator-native
+OPENBLAS_NUM_THREADS=1 python estimator_panel.py /tmp/rk-estimator-native > estimator_results.jsonl
+```
+
+The numerical replay is a targeted adaptive-execution diagnostic,
+not a new tableau-intrinsic accuracy measure.

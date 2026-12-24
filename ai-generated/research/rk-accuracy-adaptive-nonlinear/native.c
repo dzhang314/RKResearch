@@ -40,7 +40,11 @@ int main(int argc,char**argv){
  SUNLinearSolver ls=SUNLinSol_SPGMR(y,pc?SUN_PREC_LEFT:SUN_PREC_NONE,12,ctx);if(!ls)return 4;
  CK(SUNLinSol_SPGMRSetMaxRestarts(ls,5));CK(ARKodeSetLinearSolver(m,ls,NULL));CK(ARKodeSetJacTimes(m,NULL,jt));if(pc)CK(ARKodeSetPreconditioner(m,NULL,prec));
  ARKodeButcherTable bi=NULL,be=NULL;CK(ARKStepGetCurrentButcherTables(m,&bi,&be));if(!bi)return 5;int s=bi->stages;
- printf("%d %d\n",s,N);for(int i=0;i<s;i++)vec(bi->A[i],s);vec(bi->b,s);vec(bi->c,s);vec(y0,N);
+ printf("%d %d\n",s,N);for(int i=0;i<s;i++)vec(bi->A[i],s);vec(bi->b,s);vec(bi->c,s);
+#ifdef ESTIMATOR_TRACE
+  vec(bi->d,s);N_Vector est=N_VClone(y),ew=N_VClone(y);
+#endif
+  vec(y0,N);
  double t=0,hl;long nstep,nrhs,nlin,ntry,nfail,nnon;int flag;
  for(int q=0;q<10000 && t<.5-1e-14;q++){
   long prev=p.ns;
@@ -49,8 +53,14 @@ int main(int argc,char**argv){
   CK(ARKodeGetLastStep(m,&hl));CK(ARKodeGetNumSteps(m,&nstep));CK(ARKodeGetNumRhsEvals(m,1,&nrhs));CK(ARKodeGetNumLinIters(m,&nlin));CK(ARKodeGetNumStepAttempts(m,&ntry));CK(ARKodeGetNumErrTestFails(m,&nfail));CK(ARKodeGetNumNonlinSolvConvFails(m,&nnon));
   printf("STEP %.17g %.17g %ld %ld %ld %ld %ld %ld\n",t,hl,nstep,nrhs,nlin,ntry,nfail,nnon);
   vec(N_VGetArrayPointer(y),N);
+#ifdef ESTIMATOR_TRACE
+  CK(ARKodeGetEstLocalErrors(m,est));CK(ARKodeGetErrWeights(m,ew));vec(N_VGetArrayPointer(est),N);vec(N_VGetArrayPointer(ew),N);
+#endif
   for(int i=0;i<s;i++){int k=(p.ns-s+i)%MAXS;printf("%.17g ",p.ts[k]);vec(p.stages[k],N);}
  }
  if(t<.5-1e-14)return 7;
+ #ifdef ESTIMATOR_TRACE
+ N_VDestroy(est);N_VDestroy(ew);
+#endif
  ARKodeFree(&m);SUNLinSolFree(ls);N_VDestroy(y);SUNContext_Free(&ctx);return 0;
 }

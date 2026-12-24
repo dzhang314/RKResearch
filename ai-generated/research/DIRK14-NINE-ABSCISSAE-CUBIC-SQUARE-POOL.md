@@ -14285,3 +14285,92 @@ parameter domain; a completed certificate is
 not yet claimed. The bounded-gap triple alternative
 also remains open. No unrestricted lower bound
 changes.
+
+#### Negative-coupling completion by divided-difference weights
+
+The exterior-pair projective replay `26 negative`
+completed with 14,871 boxes and no unresolved
+allocations. It covers all remaining right-pair
+hulls, including unbounded abscissae.
+
+For the bounded-gap triple, let \(l<r\) be the
+outer two of its three clocks in the gap
+\((\lambda_j,\lambda_{j+1})\). The divided
+difference of the rational function \(R\) shows
+that the remaining five clocks are exactly the
+zeros of
+\[
+ S(Z)=\sum_i\frac{\sigma_i}{Z-\lambda_i},
+ \qquad
+ \sigma_i=\frac{\rho_i}{(l-\lambda_i)(r-\lambda_i)}>0 .
+\]
+Indeed these are the zeros of the second divided
+difference \(R[l,r,Z]\), since the actual
+seven clocks lie on one affine line in the graph
+of \(R\). The positive residues give exactly
+one simple zero per bounded pole gap, even in the
+gap containing \(l,r\). In that gap its zero must
+lie between \(l,r\). Also
+\[
+ \delta=(\sum_i\sigma_i)^{-1},\qquad
+ \tau=l+r-\frac{\sum_i\sigma_i\lambda_i}{\sum_i\sigma_i}.
+\]
+Reflection reduces the five gaps to the central
+gap and the two positive gaps.
+
+For interval evaluation multiply all residues by
+\(A B\), where
+\(A=(l-\lambda_j)(r-\lambda_j)\) and
+\(B=(\lambda_{j+1}-l)(\lambda_{j+1}-r)\).
+The two adjacent weights become \(\rho_j B\)
+and \(\rho_{j+1}A\), and all other denominators
+are bounded away from zero. For each gap, choose
+lower and upper sign envelopes of \(S\) by
+monotonicity in the positive weights and the
+pole coordinates (within the gap); numerical
+bisection merely proposes bounds, which are
+checked by directed-rounding sign evaluation.
+This gives all five root enclosures and the
+weighted-mean enclosure of \(\tau\) needed for
+the shared primitive/cofactor residuals.
+
+The only troublesome limiting boxes have \(l,r\)
+near the opposite poles, where both normalized
+adjacent weights become small. Instead relax
+their ratio to an independent interval variable
+\(h\in[0,1]\), normalizing their sum to one.
+For every nonadjacent pole the normalized weight
+then satisfies both exact formulas
+\[
+ \frac{\rho_i}{\rho_j}
+ \frac{Ah}{(l-\lambda_i)(r-\lambda_i)},\qquad
+ \frac{\rho_i}{\rho_{j+1}}
+ \frac{B(1-h)}{(l-\lambda_i)(r-\lambda_i)} .
+\]
+Intersect the two enclosures, using \(h,1-h\)
+for the adjacent weights. This is a relaxation
+rather than an assumption about the ratio.
+It works uniformly even when both clocks tend
+to their opposite poles.
+
+Run `tools/check-dirk14-negative-triple-pair.py`
+for gap indices 2, 3, 4 (zero-based):
+`20 j tail` covers the three small rational
+opposite-pole rectangles in 25, 25, 55 boxes
+respectively, with no unresolved allocations.
+The preceding full two-clock runs at depth 24
+visited 1,901, 3,875, 2,725 boxes; their only
+remaining boxes (10, 6, 26 respectively) lie
+strictly inside those covered rectangles. Mode
+`24 j full` directly checks the complementary
+domain, skipping only boxes contained in the
+exact tail rectangles.
+
+Together with the positive-coupling and the
+exterior-pair results, this excludes the entire
+largest two-nonpure repeated-middle inventory
+with complete literal endpoints and rank-zero
+interior Schur chart. No other inventory or
+unrestricted DIRK14 stage-count result is
+implied, and these exact interval replays are
+not Lean-native certificates.

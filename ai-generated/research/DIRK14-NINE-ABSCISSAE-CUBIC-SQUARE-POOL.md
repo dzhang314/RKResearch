@@ -14374,3 +14374,88 @@ interior Schur chart. No other inventory or
 unrestricted DIRK14 stage-count result is
 implied, and these exact interval replays are
 not Lean-native certificates.
+
+### Pure-forward complete-origin/terminal-right placement excluded
+
+The same Jacobi-hull covers apply to a second, distinct
+inventory, the pure-forward case with complete left
+zero and complete right one. In the centered coordinate
+let \(a,t,x,y\) be the four nonsplit proper labels,
+\(P=Z^3+p_2Z^2+p_1Z+p_0\) the monic split cubic,
+and \(W_L=(Z+1)(Z-a), W_R=(Z-1)(Z-t)\).
+The preceding complete-endpoint reconstruction gives
+\[
+ F=W_L^2(Z-x)(Z-b),\qquad
+ K=W_R^2(Z-x)(Z-y).
+\]
+The two product moments make \(b,y\) distinct interior
+roots of an orthogonal quadratic for a positive weight.
+The shared-simple-root first-pole argument above then
+also gives \(x\in(-1,1)\), \(a>-1\), \(t<1\),
+and excludes \(a\ge1,t\le-1\) simultaneously.
+No global abscissa range assumption is needed.
+
+There are only five scalar polynomial residuals to test.
+Put \(N=(Z-x)W_R\). The cubic relation is
+\[
+ 6(P-N)=\theta(K'/W_R-6N).
+\]
+Both sides have degree at most two. Eliminate
+\(\theta\) by the three two-by-two coefficient minors.
+The coefficients of the second column in descending
+order are
+\[
+ \begin{pmatrix}
+ 2t+x-5y+2\\
+ -3tx+3ty-4t+4xy-3x+3y\\
+ -2txy+5tx-ty-2xy
+ \end{pmatrix}.
+\]
+The pure forward identity \(F'/W_L=6P\)
+recovers its residual root from
+\(b_5=5b=-6p_2-4a+4-5x\). The two remaining
+coefficient equations are
+\[
+ \begin{aligned}
+ 3ab_5-10a+15ax-3b_5+4b_5x-15x&=30p_1,\\
+ ab_5-2ab_5x+5ax+2b_5x&=30p_0.
+ \end{aligned}
+\]
+These polynomial necessary conditions need no
+division by a variable coefficient and no additional
+moment integration.
+
+Reuse the previous real-hull covers, replacing only
+the polynomial test: evaluate the five residuals
+and the root-placement inequalities above. Because
+this placement is asymmetric, evaluate both
+clock reflections at every box, retaining an
+allocation if either survives. The projective
+arithmetic evaluates the same homogeneous residual
+numerators and sign inequalities. The completed
+replays of
+`tools/check-dirk14-pure-forward-endpoints.py`
+are as follows:
+
+| Mode | Depth limit | Boxes | Unresolved |
+|---|---:|---:|---:|
+| wide8 | 28 | 2,983 | 0 |
+| combined | 28 | 351 | 0 |
+| negative | 28 | 865 | 0 |
+| right | 28 | 25 | 0 |
+| triple gap 2 | 30 | 1,083 | 0 |
+| triple gap 3 | 30 | 561 | 0 |
+| triple gap 4 | 30 | 419 | 0 |
+
+The corresponding `tail 24 j` replays cover the
+three exact delegated limiting rectangles, each
+with zero unresolved allocations. The other
+replay coverage arguments (including the bounded
+positive-coupling box and compactified exterior
+domain) are unchanged. Thus the pure-forward
+complete-origin/terminal-right endpoint placement
+is impossible. The remaining two pure-forward
+placements, and other two-nonpure inventories,
+are not excluded by this result. This is a
+shared exact interval proof, not a Lean-native
+certificate or new unrestricted stage bound.

@@ -1,0 +1,123 @@
+# Adaptive nonlinear dissipative ARKODE pilot
+
+This follows the exact [stage-dependent residual gain study](../rk-accuracy-stage-dependent-dissipation/README.md)
+with actual SUNDIALS 7.4.0 execution. The question is
+whether implicit solve errors are negligible compared to
+truncation and what deduced RHS saves at comparable error.
+It is a targeted nonlinear sparse spatial pilot, not an
+estimate across all ODE applications or a change to the
+intrinsic tableau accuracy scorecard.
+
+## Setup
+
+The 24-component ODE has homogeneous zero boundary values,
+time-varying diffusion \(d(t)=4(1+0.5\sin(13t))\),
+upwind advection \(a(t)=a_0(1+0.4\cos(7t))\),
+and componentwise damping
+\(k(t)=k_0(1+0.25\cos(11t))\):
+\[
+ y_i'=d(t)(y_{i-1}-2y_i+y_{i+1})
+       +a(t)(y_{i-1}-y_i)-k(t)y_i^3.
+\]
+Both \((a_0,k_0)=(0,1),(20,5)\) are dissipative
+by the symmetric part of the tridiagonal linear operator
+and the monotonicity of the cube. We use two initial
+profiles (sine and Gaussian), integrate to time 0.5, and
+vary the relative tolerances \(10^{-3},10^{-5}\)
+(absolute tolerance 1/100 of the relative tolerance).
+The methods are SDIRK-2-1-2, Cash(5,2,4), and SDIRK-5-4.
+Both RHS conventions use nonlinear Newton iteration,
+SPGMR(12), up to five restarts, analytic Jacobian action,
+up to eight nonlinear iterations and nonlinear convergence
+coefficient 0.1. The preconditioner is either absent
+or the diagonal of the current Newton operator.
+The initial proposed step is 0.1; ARKODE adapts and rejects.
+
+At every accepted step, the native callback stores the
+last complete bank of stage states and actual stage times.
+We reconstruct the physical stage residuals using the
+predecessor RHS convention actually supplied. A tight
+same-stored-tableau tridiagonal Newton replay from the
+same starting state estimates solve error separately
+from time truncation. It uses the actual stored step and
+stage times, not idealized source-decimal constants.
+For the first, middle and last accepted steps of each run,
+a tighter independent DOP853 flow (relative tolerance
+2e-13, absolute 2e-15) provides an estimate of the local
+truncation error. A separate full-interval DOP853 run
+provides a global endpoint reference. These flow references
+are numerical estimates, not rigorous error enclosures.
+
+## Observations
+
+All 96 runs finished, with 13,404 accepted steps, 13,660
+attempts, 248 error-test failures and eight nonlinear
+convergence failures. The reconstructed versus returned
+outcome differs by at most \(4.22\times10^{-16}\) in absolute
+Euclidean norm. Every observed same-tableau solve error
+was below the previously certified source-coefficient
+gain times the reconstructed residual norm, with minimum
+slack about \(8.89\times10^{-12}\). This is a numerical
+check at stored binary64 coefficients, not an exact
+certificate for their tiny differences from source decimals.
+
+| Method | RHS mode | Median run median of error/bound | Largest error/bound |
+|---|---|---:|---:|
+| SDIRK-2-1-2 | reevaluated | 0.0127 | 0.1632 |
+| SDIRK-2-1-2 | deduced | 0.5182 | 0.6872 |
+| Cash(5,2,4) | reevaluated | 0.0702 | 0.1906 |
+| Cash(5,2,4) | deduced | 0.1376 | 0.5514 |
+| SDIRK-5-4 | reevaluated | 0.0103 | 0.0721 |
+| SDIRK-5-4 | deduced | 0.0375 | 0.3760 |
+
+The sharp uniform bound is safe but can substantially
+overstate ordinary observed amplification: the particularly
+large SDIRK-5-4 worst-case gain is seldom approached here.
+
+Restricting the local comparison to the sampled steps with
+estimated truncation error above \(10^{-11}\), solve error
+exceeded truncation error in 22/142 reevaluated cases and
+44/142 deduced cases. This is a sample of accepted steps,
+not a random distribution. Global endpoint errors can
+change in either direction. At the same tolerance, the
+median ratios of deduced to reevaluated RHS calls are
+0.714, 0.673, 0.703 respectively; their median global
+error ratios are 0.976, 1.219, 1.018. Cash in particular
+has up to about 3.99 times larger endpoint error in this
+panel. The matched-error comparison on the **two tested
+tolerances only**, taking the cheapest run meeting each
+target in each mode, gives 38 eligible paired comparisons
+at global thresholds 1e-4, 1e-6, 1e-8; deduction saves RHS
+calls in all 38. This does not show a universal work or
+wall-clock advantage.
+
+## Precision control
+
+The independent MPFR replay uses gmpy2, tridiagonal
+Newton solves and 24, 53, 113 and 200-bit precision.
+It re-evaluates the residual and tightly solved reference
+for 18 sampled accepted steps: first/middle/last for all
+three methods and both RHS conventions in the stronger
+advection-damping regime, Gaussian profile, relative
+tolerance 1e-5 and preconditioning on.
+The originally executed stages remain binary64 inputs;
+this is a precision sweep of **diagnostics**, not a claim
+of native ARKODE at all four precisions.
+
+Relative to 200-bit recomputation, the median relative
+deviations in residual norm and solve-error norm are
+about 29.9 and 15.7 at 24 bits, versus
+1.46e-9 and 1.25e-8 at 53 bits. The 113-bit and
+200-bit results agree after conversion to binary64 in
+all 18 samples. This confirms that low-precision
+diagnostics can be dominated by arithmetic even when
+the actual binary64 nonlinear solve error is real.
+
+The full records are in `results.jsonl` and `mpfr.jsonl`.
+Reproduce with the pinned [SUNDIALS v7.4.0 source](https://github.com/LLNL/sundials/tree/v7.4.0),
+a binary64 build including ARKODE, serial vectors and
+SPGMR, and Python with NumPy, SciPy and gmpy2:
+
+```sh
+SUNDIALS_PREFIX=/path/to/install ./reproduce.sh results.jsonl mpfr.jsonl
+```

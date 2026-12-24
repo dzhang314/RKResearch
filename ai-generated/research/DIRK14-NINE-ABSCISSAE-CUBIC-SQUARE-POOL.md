@@ -14224,3 +14224,64 @@ unresolved allocations. Thus the positive-coupling
 exclusion also has a direct compact-half-rectangle
 cover with no need to inspect the 79 older
 overlapping leaves.
+
+#### Negative coupling: the right exterior-pole pair
+
+Reflection permits \(\tau\ge0\), so negative coupling
+cannot have its extra pair in the left exterior pole
+interval (there \(f<0\)). Suppose it has two roots
+\(l<r\) in the right exterior pole interval
+\((\lambda_6,\infty)\). The other five roots are
+in the five bounded pole gaps. Parametrize by this
+pair itself, rather than a box crossing the
+discriminant:
+\[
+ \delta=\frac{r-l}{R(l)-R(r)},\qquad
+ \tau=l+\delta R(l).
+\]
+The formula extends continuously to \(l=r\) by
+\(\delta=-1/R'(l)\). For each of the other roots
+\(z<l\), implicit differentiation gives
+\[
+ z_l=\frac{f'(l)(r-z)}{(r-l)f'(z)}>0,qquad
+ z_r=\frac{f'(r)(z-l)}{(r-l)f'(z)}>0.
+\]
+Here \(f'(l)<0<f'(r)\), and all five other
+derivatives \(f'(z)\) are negative because each
+gap has exactly one simple root and the crossing is
+from positive to negative. Similarly \(\tau\)
+increases in both pair coordinates, using
+\(R(l)>R(r)>0\). Thus corner enclosures apply
+even on the closure of the pair-coordinate region.
+As either pair coordinate tends to \(\lambda_6\)
+with the other fixed or tending to the same pole,
+the five inner roots tend to the left poles of
+their gaps.
+
+For both pair clocks interior to the integration
+interval, use \(\lambda_6<l<r<1\), with the
+rational lower bound \(871/1000<\lambda_6\).
+At each rational corner divide the exact septic
+by both known linear factors, checking zero
+remainders, then exactly bracket the five roots
+of the quotient. At the pole boundary use the
+limiting left poles. The two pair clocks themselves
+are enclosed directly. Evaluate the shared two
+boundary and cofactor tests on all assignments.
+`python tools/check-dirk14-negative-right-pair.py 26`
+completed with 2,183 boxes, zero unresolved
+allocations, maximum depth 18. This excludes
+every negative-coupling right-pair hull having
+both pair clocks interior.
+
+For an exterior pair with \(r\ge1\), the same
+compactification as in the positive case uses
+\(u=1/r,v=1/l\), and the earlier polynomial
+\(Q(z,u,-v)\) has precisely the other five roots.
+The monotonicity is decreasing in both reciprocal
+coordinates. The shared projective replay has a
+prospective `negative` mode for this bounded
+parameter domain; a completed certificate is
+not yet claimed. The bounded-gap triple alternative
+also remains open. No unrestricted lower bound
+changes.

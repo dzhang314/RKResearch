@@ -45,12 +45,12 @@ def cap(ps,a,b):
   ps=[der(p) for p in ps]
   if fixed_sign(ps,a,b):return k
  return 7
-def bands(box):
+def bands(box,lower=F(-1),upper=F(1)):
  a,b,c,d=box
  C=list(it.product((a,b),(c,d)));ps=[poly(*q) for q in C]
- br=merge((max(F(-1),x),min(F(1),y)) for q in C for x,y in brackets(*q))
+ br=merge((max(lower,x),min(upper,y)) for q in C for x,y in brackets(*q))
  out=br[:]
- cuts=[(F(-1),F(-1))]+br+[(F(1),F(1))]
+ cuts=[(lower,lower)]+br+[(upper,upper)]
  for x,y in zip(cuts,cuts[1:]):
   l,r=x[1],y[0]
   if l>=r:continue

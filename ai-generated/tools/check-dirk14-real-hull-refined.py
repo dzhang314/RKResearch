@@ -34,6 +34,9 @@ def screen(box,ids):
  t0,t1,k0,k1=box
  corners=[roots(t,k) for t,k in it.product((t0,t1),(k0,k1))]
  lo=np.minimum.reduce([r[0] for r in corners]);hi=np.maximum.reduce([r[1] for r in corners])
+ return screen_enclosed(box,ids,lo,hi)
+def screen_enclosed(box,ids,lo,hi):
+ t0,t1,k0,k1=box
  q=alloc[ids];sp=split[ids]
  a,t,x,y=[I(lo[q[:,i]],hi[q[:,i]]) for i in range(4)]
  z=[I(lo[sp[:,i]],hi[sp[:,i]]) for i in range(3)]

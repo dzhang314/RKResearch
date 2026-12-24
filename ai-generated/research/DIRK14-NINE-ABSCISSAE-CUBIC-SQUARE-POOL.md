@@ -14080,3 +14080,66 @@ No unbounded-domain exclusion is claimed yet.
 The larger bounded replay also passed: mode `28 wide8` excludes
 \(|\tau|\le8,\ 0<\kappa\le8\), with 22,145 boxes, zero
 unresolved allocations, and maximum depth 28.
+
+#### Projective residuals and the double-infinity corner
+
+The compactified search has a genuine exclusion at
+infinity: both extreme proper clocks cannot satisfy
+\(l\le-8,\ r\ge8\) in this inventory. In the
+coordinates above, this is the closed corner
+\(0\le u,v\le1/8\) after reflection.
+
+For a polynomial expression in the numerical clocks,
+evaluate a pair of nonnegative integer exponents
+\((i,j)\) along with its interval numerator. The
+numerator encloses the expression multiplied by
+\(u^iv^j\). The extreme clock inputs are thus
+\((-1,0,1)\) and \((1,1,0)\) (numerator followed
+by the two exponents); the finite inner clocks have
+both exponents zero. Multiplication adds the
+exponents. Addition takes their coordinatewise
+maximum, multiplying each summand's numerator by
+the missing nonnegative powers before adding.
+This never divides by an interval containing zero.
+A numerator bounded away from zero rules out the
+necessary equality at every actual \(u,v>0\).
+
+One cancellation in the single primitive boundary
+equation is critical. In its earlier notation,
+\[
+ 2c_1-d=-2(r-m)
+ \bigl[(p_2+2r+m)z^2+(p_1-r^2-2rm)z
+                 +p_0+r^2m\bigr]-2P(r)(z-m).
+\]
+Here \(r\) denotes the literal endpoint of this
+primitive, \(z\) its complete companion and \(m\)
+its middle clock. Use the equivalent reconstruction
+\[
+ b_2=d(-r-p_2)+b_1+c_1(-5m+2r)+z(2c_1-d).
+\]
+The right-hand side of the first identity is
+quadratic, not cubic, in \(z\); the second
+identity therefore avoids a spurious common
+reciprocal-scale factor in the projective boundary
+residual. No true finite solution is removed.
+In particular at the double-infinity corner the
+old expression leaves 40 possible allocations,
+whereas the new one excludes them.
+
+The five inner roots at parameter corners are
+certified by the exact compactified degree-five
+polynomial and rational sign brackets. The earlier
+monotonicity gives their interval bounds, with
+continuity at \(u=0\) or \(v=0\). Use the
+two primitive boundary residuals and all ten pairwise
+cofactor minors, evaluated with the projective
+numerators. The root and interval arithmetic
+kernel is shared with the preceding replays.
+
+`python tools/check-dirk14-outer-projective.py 14 tail`
+completed in 37 boxes, zero unresolved allocations.
+The optional full compact-domain mode is still a
+prospective search, not a completed certificate.
+This is a scoped exclusion of simultaneously large
+opposite exterior clocks; no general stage lower
+bound changes.

@@ -13884,3 +13884,58 @@ of nonsymmetric hulls or an improved unrestricted
 stage lower bound. The centered coordinate scales
 the coupling by four relative to the original
 \([0,1]\) coordinate.
+
+#### Certified exclusion on a positive-coupling parameter rectangle
+
+The largest two-nonpure repeated-middle inventory is
+impossible on the following closed rectangle of the
+centered Jacobi parameters:
+\[
+ |\tau|\le1/4,\qquad 1/32\le\kappa\le3/8 .
+\]
+All proper roots of these hulls are interior.
+Reflection reduces the computation to \(\tau\ge0\).
+
+The root enclosure is particularly simple here. For
+positive coupling all seven roots are simple and ordered,
+one in each pole interval. Each root is increasing in
+\(\tau\); implicitly differentiating \(f(Z)=\tau\)
+also gives
+\[
+ \frac{\partial Z}{\partial\kappa}
+ =\frac{Z-\tau}{\kappa f'(Z)}.
+\]
+For fixed \(\tau\), the sign cannot change unless the
+root equals \(\tau\); in that event \(D_5(\tau)=0\)
+and the same root is constant for all positive coupling.
+Each root is therefore monotone in coupling at fixed
+\(\tau\). Its extremal values over any rectangular
+parameter box occur at the four corners. At each corner,
+the replay proposes seven numerical brackets, then
+checks exact rational septic signs and disjointness.
+The brackets, rather than the numerical approximations,
+certify root enclosures.
+
+For every box enumerate all 840 ordered assignments
+of four nonsplit proper clocks. Evaluate the two
+single boundary equations and the split and middle
+cofactor equations using outward-rounded binary64
+interval arithmetic. A nonzero enclosure of any one
+necessary residual excludes that allocation throughout
+the box. Subdivide only for surviving allocations.
+The root brackets and dyadic parameter coordinates are
+exact rationals. Every floating arithmetic operation
+used for interval endpoints is rounded outwards with
+`nextafter`, including conversion of the rational
+Jacobi coefficients. No floating root approximation
+is accepted without the exact sign check.
+
+Replay `python tools/check-dirk14-real-hull-box.py 20`:
+2,549 boxes, zero unresolved allocations, deepest
+exclusion at depth 16. The optional `triangle` mode
+is intended for the wider positive-coupling region;
+no claim about its completion is made here.
+This excludes a genuine two-dimensional parameter
+region, including nonsymmetric hulls. It is not an
+exclusion of all positive-coupling hulls, nor a Lean
+certificate or changed unrestricted stage bound.

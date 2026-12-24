@@ -13220,3 +13220,116 @@ and it cannot be any actual numerical clock. If it
 occurs, the preceding sign argument places it strictly
 inside \((0,1)\). This does not exclude that remaining
 shared root or the general all-distinct allocation.
+
+#### Remove the scalar integrations from the two-clock test
+
+In the same inventory, the actual cubic-span tests
+permit a second, still simpler rational reconstruction.
+It also reduces the scalar primitive moment bank to
+five evaluations on the Jacobi hull. Use the monic
+primitive normalization and write
+\[
+ U=P_L(X-b),\qquad V=P_R(X-d),\qquad B_0=UV.
+\]
+The span tests and leading coefficients give
+\[
+ \frac{F'}{P_L}=uU+(6-u)P_S,\qquad
+ \frac{K'}{P_R}=vV+(6-v)P_S .
+\]
+Here \(u,v,6-u,6-v\) are nonzero by the two actual
+decoupled formulas and disjoint complete/split hulls.
+The sign of the second scalar has been absorbed by
+writing \(K'\) rather than \(-K'\).
+
+**Recover the residual roots without moments.** The
+forward cubic identity at zero and \(a\) reads
+\[
+ (6-u)P_S(0)=-2axb,qquad
+ (6-u)P_S(a)=2a(a-x)(a-b).
+\]
+Consequently
+\[
+ b=\frac{a(a-x)P_S(0)}
+          {(a-x)P_S(0)-xP_S(a)},\qquad
+ u=6+\frac{2axb}{P_S(0)}.
+\]
+The denominator is nonzero on every actual solution
+because the numerator is nonzero: \(a,x,0\) are
+distinct and the split cubic avoids zero. The
+opposite formulas follow by the reflection
+\(X\mapsto1-X\): use \(1-t,1-y,-P_S(1-X)\) in
+place of \(a,x,P_S\), and recover \(1-d,v\) in
+place of \(b,u\).
+The two remaining coefficients of each cubic equality
+must still agree; the two evaluations are not themselves
+sufficient. These formulas are an alternative to the
+moment reconstruction, with smaller polynomial degrees.
+
+**Scalar moment equivalence under the cubic equalities.**
+There must be a common nonzero scalar \(\theta\) such that
+\[
+ \begin{aligned}
+ B_0(z)&=\theta D_6(z)\quad(P_S(z)=0),\\
+ B_0(x)&=u\theta D_6(x),\\
+ B_0(y)&=v\theta D_6(y).
+ \end{aligned}
+\]
+In fact, under the displayed cubic equalities, these
+five evaluations are equivalent to the two product
+moments, three first derivative moments in each
+orientation, and the two shifted-fifth moments of
+\(F'K'\). No continuous integration or large moment
+matrix is needed to replay them.
+
+To see this, use the actual quadrature through degree
+thirteen. Its active-pair weights are a common
+nonzero scalar \(\xi\) divided by
+\(D_6(z)P_\Lambda'(z)\), with
+\(P_\Lambda=P_LP_R D P_S\). All literal endpoint
+contributions vanish in these moments, since
+\(F(0)=F'(0)=K(1)=K'(1)=0\).
+The product \(FK=P_LP_R D B_0\) vanishes off the
+three split clocks. At a split clock \(z\) its weighted
+value is
+\[
+                 \frac{\xi B_0(z)}{D_6(z)P_S'(z)}.
+\]
+The two product moments thus give exactly the
+one-dimensional Lagrange cofactor kernel on the
+three split labels, i.e. the asserted common ratio
+\(\theta\). It is nonzero by the preceding actual
+support restrictions on \(b,d\).
+
+The product \(F'K\) vanishes at every actual clock
+except the split labels and possibly \(x\).
+At split labels the forward cubic equality gives
+\(F'K=uFK/(X-x)\). The three first derivative moments
+are therefore precisely the cofactor condition on
+the four labels given by the split hull and \(x\), with
+common numerator \(u\xi\theta\). At \(x\) its actual
+weighted value is
+\[
+               \frac{\xi B_0(x)}{D_6(x)P_S(x)}
+\]
+by direct differentiation of the simple factor of
+\(F\). Equating to the four-label cofactor gives the
+required evaluation at \(x\). The reflected calculation
+for \(FK'\) gives the evaluation at \(y\) with \(v\).
+Finally \(DF'K'\) vanishes off the split labels, and
+there it is \(uvFK\), by the two cubic equalities.
+Both shifted-fifth moments are thus automatic from
+the product moments. All degrees in this replay are
+at most thirteen. No restriction on arbitrary clock
+signs or their membership in the integration interval
+has been used.
+
+For an algebraic search it suffices to impose the two
+cubic equalities, find the constant remainder of
+\(B_0/D_6\) modulo \(P_S\) (using the coprime inverse),
+and test the two extra evaluations at \(x,y\).
+This replaces the scalar moment equations rather than
+adding redundant constraints to them. The actual cubic
+pair discrimination, nonzero guard and chronology
+remain necessary separately. This is a reduction of
+the indicated two-clock inventory, not yet its
+exclusion.

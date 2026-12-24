@@ -13954,3 +13954,53 @@ The remaining interior positive-coupling problem is
 confined to the thin strips near zero coupling or
 the two endpoint boundaries. Exterior hulls and
 negative coupling are not covered by this result.
+
+#### All interior positive-coupling hulls
+
+The interval treatment also closes the two boundary
+strips omitted by the regular triangle. In addition
+to the original cofactor equations, for every split
+or middle label \(q\) write its equation in the form
+\(L_q=\eta R_q D_6(q)\), with the scalar \(R_q\)
+absorbing the middle coefficient if present.
+Since the actual septic vanishes at every such label,
+\[
+ (q-\tau)L_q=\eta\kappa R_q D_5(q).
+\]
+All pairwise proportionality minors of this second
+form vanish, alongside those of the original form.
+These polynomial tests remain meaningful even when
+\(q=\tau\), and avoid a common small factor \(\kappa\)
+in the original cofactor comparison. No division by
+a possibly zero parameter is involved.
+
+In the refined replay, evaluate \(D_6\) as a product
+over its six exact rationally bracketed poles; compute
+the extra cofactor minors only for surviving allocations.
+The root enclosures extend to \(\kappa=0\) by continuity:
+the limiting sorted roots are the six poles together
+with \(\tau\), allowing a coincident limiting root.
+Sorting the lower and upper interval endpoints
+separately contains each corresponding ordered root.
+Monotonicity for positive coupling therefore gives
+the same corner enclosure even at a zero-coupling
+edge. No actual admissible hull has \(\kappa=0\).
+
+The refined generator
+`tools/check-dirk14-real-hull-refined.py`
+shares the original interval and exact-root kernel.
+Its two complete covers are:
+* \(0\le\tau\le1,\ 0<\kappa\le1/64\)
+  (including the closure for interval evaluation);
+* \(1/256\le\kappa\le8/13,
+  0\le\tau,\ \tau+13\kappa/8\le1\).
+Run with arguments `20 zero` and `26 full`
+respectively: 2,233 and 5,395 boxes, zero unresolved allocations,
+maximum depths 17 and 20. Reflection covers negative \(\tau\).
+Their union covers every positive-coupling hull
+with all seven proper clocks strictly interior,
+without removing any neighborhood of a collision
+or endpoint. These are interval certificates for
+this one inventory, not a claim about exterior
+hulls, negative coupling, or the unrestricted
+stage bound.

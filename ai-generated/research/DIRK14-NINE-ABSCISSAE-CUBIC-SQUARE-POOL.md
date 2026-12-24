@@ -13939,3 +13939,18 @@ This excludes a genuine two-dimensional parameter
 region, including nonsymmetric hulls. It is not an
 exclusion of all positive-coupling hulls, nor a Lean
 certificate or changed unrestricted stage bound.
+
+The wider triangular replay also completed:
+`python tools/check-dirk14-real-hull-box.py 22 triangle`
+(using the same enclosures and exact rational domain
+pruning), with 14,165 boxes, zero unresolved allocations,
+and maximum exclusion depth 22. Thus the rectangle
+can be enlarged to
+\[
+ \kappa\ge1/64,\qquad
+ |\tau|+13\kappa/8\le63/64.
+\]
+The remaining interior positive-coupling problem is
+confined to the thin strips near zero coupling or
+the two endpoint boundaries. Exterior hulls and
+negative coupling are not covered by this result.

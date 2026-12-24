@@ -10716,6 +10716,91 @@ space. The same sign test gives four sign changes.
 This argument does not require the tableau clocks
 or even all the primitive roots to lie in \([0,1]\).
 
+The two shifted-fifth conditions strengthen this
+root-count obstruction. In fact they are
+\(\int X^j D F'K'=0\) for \(j=0,1\), with
+\(D=(X-x)(X-y)\). Both \(F'(0)=0\) and
+\(K'(1)=0\) hold by the scalar anchors. Integration
+by parts, using the already established first
+derivative moments, gives
+\[
+ \int X^j D F''K=\int X^j D FK''=0
+                  \qquad(j=0,1).
+\]
+
+**Second-pole test.** Suppose that \(F\) has at most
+three distinct complex roots, zero is a repeated
+root with \(D(0)\ne0\), and at most two of its
+repeated roots are not roots of \(D\). Then
+\(FK\) has at least four sign changes in \((0,1)\).
+If the reflected conditions also hold for \(K\)
+at one, then there are at least six sign changes.
+
+To prove this, the preceding root-count argument
+already gives \(I_r=\int FK/(X-r)=0\) at every
+distinct root of \(F\). Put
+\(J_r=\int FK/(X-r)^2\) for repeated roots.
+Consider the rational functions
+\(X^j D F''/F\), \(j=0,1\). Their polynomial
+parts have degree at most one, since
+\(F''/F=O(X^{-2})\) at infinity. Their simple
+poles give zero after integration against
+\(FK\), by the \(I_r=0\) identities, and the
+polynomial parts give zero by the two ordinary
+product moments. The double-pole coefficient
+at a root of multiplicity \(e_r\ge2\) is
+\(r^jD(r)e_r(e_r-1)\).
+Consequently the two second-derivative moments
+reduce to
+\[
+ \sum_{e_r\ge2}r^j D(r)e_r(e_r-1)J_r=0,
+                             \qquad j=0,1.
+\]
+All integrations here have polynomial integrands:
+the double poles occur only at repeated roots.
+At most two nonzero coefficient columns remain,
+and their Vandermonde matrix is injective.
+Thus \(J_0=0\). Along with \(I_0=0\) and the
+two ordinary product moments, this says that
+\(FK/X^2\) is orthogonal to all cubics, giving at
+least four sign changes.
+
+There is a stronger one-sided version when the
+two repeated roots outside \(D\) are distinct
+real numbers \(r,s\). The same Vandermonde
+calculation gives both \(J_r=J_s=0\), and the
+first-pole calculation gives \(I_r=I_s=0\).
+The two ordinary moments and these four pole
+moments say that
+\[
+                 \frac{FK}{(X-r)^2(X-s)^2}
+\]
+is orthogonal to every polynomial of degree
+at most five, by the same partial-fraction
+basis argument. The denominator's sign is
+positive away from the two roots, so division
+does not change the number of sign changes.
+Hence there must be at least six, even without
+any root-count hypothesis on \(K\). This version
+allows either repeated root to be in the open
+interval; it is still a polynomial division.
+
+If the reflected test also applies, then
+\(\int FK/(1-X)=\int FK/(1-X)^2=0\).
+The six functions
+\[
+ 1,\quad X,\quad X^{-1},\quad X^{-2},
+       \quad (1-X)^{-1},\quad (1-X)^{-2}
+\]
+become a basis of the polynomials through degree
+five after multiplication by \(X^2(1-X)^2\);
+independence follows from the distinct partial
+fractions. Therefore \(FK/[X^2(1-X)^2]\)
+is orthogonal to all quintics, forcing six
+sign changes. The argument uses the actual
+shifted-fifth equations, not an extra assumed
+positive moment.
+
 Suppose that \(F=\sum_{i=1}^3 a_i X^{n_i}\) has
 exactly three occupied exponents
 \(2\le n_1<n_2<n_3\le6\).
@@ -12857,17 +12942,34 @@ primitive has at most three distinct roots and
 the product has at most two sign changes.
 The shared primitive root-count test excludes
 either such repeated middle root.
-Both primitives cannot have degree five, since
-that gives at most two residual factors and both
-root counts at most three. If exactly one has
-degree five, all three remaining residual factors
-must have distinct interior roots.
-If both primitive root counts are at most three,
-every one of the four residual factors must be
-present and have distinct roots in \((0,1)\).
-In particular simultaneous root-count collapse
-with a residual root at a literal endpoint,
-or with any coinciding residual roots, is impossible.
+The second-pole test improves this further. In
+this inventory neither endpoint is a middle
+clock, since the endpoints belong to the
+complete hulls. Thus \(D(0)D(1)\ne0\).
+If \(F\) has at most three distinct roots, its
+only repeated roots outside \(D\) are the two
+complete left roots: the residual root may
+coalesce with a complete root or with the
+middle clock, but it cannot introduce another
+repeated root of degree at most six. Likewise
+for \(K\) and the two complete right roots.
+
+The stronger one-sided version applies using
+the two complete roots of the deficient primitive.
+It forces six sign changes of the product,
+contradicting the upper bound of four. Consequently
+**both primitives have four distinct roots and
+degree six**:
+\[
+ b\notin\{0,a,x\},\qquad
+ d\notin\{1,t,y\},
+ \qquad P_L=X(X-a),\quad P_R=(X-1)(X-t).
+\]
+This excludes every degree loss or root coalescence
+within either primitive in this endpoint inventory,
+not just simultaneous coalescences. There is no
+assumption here that the residual roots are
+distinct from the other primitive's roots.
 
 These are elementary necessary restrictions
 on this inventory, not an exclusion of the

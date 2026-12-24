@@ -14076,3 +14076,7 @@ The remaining task is to homogenize the primitive
 and cofactor tests in the extreme clocks without
 introducing spurious common zeros at infinity.
 No unbounded-domain exclusion is claimed yet.
+
+The larger bounded replay also passed: mode `28 wide8` excludes
+\(|\tau|\le8,\ 0<\kappa\le8\), with 22,145 boxes, zero
+unresolved allocations, and maximum depth 28.

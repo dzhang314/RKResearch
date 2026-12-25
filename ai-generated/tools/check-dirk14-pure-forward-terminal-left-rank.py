@@ -58,6 +58,29 @@ def check(a,x,y,t,u,s1,s2,tau_pair=None):
   n,d=tau_pair
   eq.append(Fa*(a*d-n)*D5f(x)-Fx*(x*d-n)*D5f(a))
  return eq
+def cubic_reads(a,x,y,t,u,s1,s2):
+ # Reconstruct the scaled quadratic from either complete-right derivative.
+ # The cubic dependence requires proportional evaluations on all split roots.
+ L=(1-x)*(1-y)*(1-t)*(1-u)
+ Lp=peval(der(polyroots(x,y,t,u)),1)
+ D61=coeff(F(1)-F(15,13)+F(45,143)-F(5,429))
+ D6p1=coeff(F(6)-F(60,13)+F(90,143))
+ A0=L*(-D61);A1=L*(-D6p1)+Lp*D61
+ eq=[]
+ for z,dt in [(t,(t-x)*(t-y)*(t-u)),(u,(u-x)*(u-y)*(u-t))]:
+  N=-L*L*D6p(z)-dt*(A0+A1*(z-1));E=dt*(z-1)*(z-1)
+  d=L*L*E
+  rows=[]
+  for r in [-1,s1,s2]:
+   R=r-1
+   Q=(A0+A1*R)*E+N*R*R;Qp=A1*E+2*N*R
+   # evaluate the derivative using factored B; no quotient by a clock difference
+   B1=(r-y)*(r-t)*(r-u)
+   B1p=(r-t)*(r-u)+(r-y)*(r-u)+(r-y)*(r-t)
+   Kp=(B1+(r-x)*B1p)*Q+(r-x)*B1*Qp
+   rows.append(((r-x)*Q*(r-t)*(r-u),Kp+d*D6p(r)))
+  for (A,B),(C,D) in it.combinations(rows,2):eq.append(A*D-B*C)
+ return eq
 def initgauss(bracket):
  c=[F(429,16),F(0),F(-693,16),F(0),F(315,16),F(0),F(-35,16),F(0)]
  nodes=bracket(c)
@@ -165,7 +188,12 @@ def sc_values(vals,tau):
  # preserve full subset indexing
  vv=[I(v.l[keep],v.h[keep]) for v in vals]
  ok=np.ones(len(vv[0].l),bool)
- for e in shifted(*vv,tau=tau):ok &= ~e.nz()
+ for e in cubic_reads(*vv):ok &= ~e.nz()
+ if ok.any():
+  ww=[I(v.l[ok],v.h[ok]) for v in vv]
+  rest=np.ones(len(ww[0].l),bool)
+  for e in shifted(*ww,tau=tau):rest &= ~e.nz()
+  ok[ok]=rest
  keep[keep]=ok
  return keep
 def screen(box,ids,lo,hi):
@@ -218,9 +246,18 @@ if mode in ('combined','negative'):
    if not keep.any():return ids[keep]
    vv=[H(I(v.i.l[keep],v.i.h[keep]),np.broadcast_to(v.e,keep.shape)[keep],np.broadcast_to(v.f,keep.shape)[keep]) for v in vals]
    ok=np.ones(len(vv[0].i.l),bool)
-   for e in primitive(*vv):ok &= ~e.nz()
+   def restrict(v,mask):return H(I(v.i.l[mask],v.i.h[mask]),np.broadcast_to(v.e,mask.shape)[mask],np.broadcast_to(v.f,mask.shape)[mask])
+   for e in cubic_reads(*vv):ok &= ~e.nz()
    if ok.any():
-    for e in shifted(*vv,tau_pair=(-N if ref else N,D)):ok &= ~e.nz()
+    ww=[restrict(v,ok) for v in vv]
+    rest=np.ones(len(ww[0].i.l),bool)
+    for e in primitive(*ww):rest &= ~e.nz()
+    if rest.any():
+     rr=[restrict(v,rest) for v in ww]
+     last=np.ones(len(rr[0].i.l),bool)
+     for e in shifted(*rr,tau_pair=(-N if ref else N,D)):last &= ~e.nz()
+     rest[rest]=last
+    ok[ok]=rest
    keep[keep]=ok
    return ids[keep]
   return np.union1d(one(False),one(True))

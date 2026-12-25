@@ -14744,3 +14744,31 @@ respectively, all with zero unresolved allocations
 additional shifted moment and forward relation).
 The updated runner includes the projective rows;
 the remaining full covers are still in progress.
+
+#### Factored split-root cubic test
+
+The decoupled identity has a particularly small replay in
+this placement. At each split root \(r\in\{-1,s_1,s_2\}\),
+the two values \((r-x)Q_2(r)\) and \(-W'(r)/P_R(r)\)
+are proportional, with the same proportionality factor.
+Thus the rows
+\[
+ \bigl((r-x)P_R(r)\widehat Q_2(r),
+          (B\widehat Q_2)'(r)+L^2E_zD_6'(r)\bigr)
+\]
+have rank at most one. Here \(\widehat Q_2\) is the scaled
+quadratic from either complete-right derivative pivot
+\(z=t,u\), as above. All three pair minors must vanish
+for each pivot. This is the original cubic condition
+evaluated at the split roots instead of expanded as a
+coefficient determinant; no interval division is used.
+The factored derivative formula was checked symbolically
+over the rationals. The runner screens these six minors
+before the integral rank tests and evaluates the expensive
+rows only on surviving allocations.
+
+Earlier full-cover attempts with only the moment tests
+had unresolved boxes in the second and fourth negative
+triple gaps and near the exterior same-side pole. These
+are interval inconclusives, not candidates for actual
+tableaux. The stronger combined replays are in progress.

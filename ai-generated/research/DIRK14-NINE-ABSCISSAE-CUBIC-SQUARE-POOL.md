@@ -15046,3 +15046,83 @@ Together with the earlier exact tail replay, this
 closes gap four in this placement, for both reflected
 clock orientations. It does not exclude the other
 bounded gaps or positive/projective regions.
+
+#### Direct reconstruction of the second scalar fifth
+
+There is no need to retain two independent scalar
+quintics in a two-nonpure search once the clock hull
+and the two cubic coefficients are fixed.
+
+First, comparison of degrees in the pair law shows
+that at least one of \(p_0,q_0\) has its maximal
+allowed degree. If both were deficient, every term
+on the left would have degree less than
+\(\deg P_S=7-\ell-r\). If exactly one is deficient,
+the scalar polynomial on that side must have its
+maximal degree: the leading term of the entire pair
+law comes from its product with the other, full-degree
+cubic coefficient.
+
+As before set \(L_0=\gcd(p_0,P_S)\),
+\(R_0=\gcd(q_0,P_S)\). Since each actual cubic read
+at a split clock is nonzero, the vanishing scalar
+read condition is exactly
+\(g(z)=-d_i p_0(z)\) on its left copy and
+\(h(z)=-d_j q_0(z)\) on its right copy. In particular,
+\[
+        \gcd(g,P_S)=L_0,\qquad \gcd(h,P_S)=R_0.
+\]
+Define the reduced polynomials by division:
+\[
+ g=L_0\widehat g,\quad p_0=L_0\widehat p,\quad
+ h=R_0\widehat h,\quad q_0=R_0\widehat q,\quad
+ P_S=L_0R_0 S_0 .
+\]
+The two product laws, with these common factors
+removed, give two congruences for the remaining
+unknown \(\widehat h\):
+\[
+ \begin{aligned}
+ \widehat h&\equiv
+       \Pi\widehat p\widehat q\widehat g^{-1}
+                                      &&\pmod{S_0},\\
+ \widehat h&\equiv
+       \lambda(P_S/R_0)p_0^{-1}
+                                      &&\pmod{\widehat q}.
+ \end{aligned}
+\]
+The first is the reduced constant product law;
+the second follows from the linear coefficient pair
+law after dividing by \(R_0\). Every inverse is
+valid in the indicated quotient: \(\widehat g\)
+is coprime to \(S_0\), and \(p_0\) is coprime to
+\(\widehat q\). Furthermore \(S_0\) and
+\(\widehat q\) are coprime. Thus the two congruences
+specify a unique remainder modulo \(S_0\widehat q\).
+The convention of a zero remainder modulo a
+nonzero constant applies again.
+
+The degree bound for \(\widehat h\) is
+\(5-r-\deg R_0\). Subtracting the degree of the
+combined modulus gives
+\[
+ \bigl(5-r-\deg R_0\bigr)-\deg(S_0\widehat q)
+       =\ell+\deg L_0-2-\deg\widehat q\le0.
+\]
+Consequently, for specified \(g,p_0,q_0,\Pi,\lambda\)
+and clock hull, **the opposite scalar fifth is unique**
+unless \(\deg L_0=2-\ell\) and
+\(\deg\widehat q=0\). In that exceptional case
+there is at most one affine scalar parameter, the
+coefficient multiplying the combined modulus.
+If the unique remainder exceeds the degree bound,
+there is no candidate at all. The reflected statement
+holds when the opposite fifth is specified instead.
+
+In particular, choosing the scalar fifth on one side
+determines the other by modular inversion and a degree
+test in every nonexceptional inventory, not by a
+new multivariate nonlinear solve. Any remaining
+parameters must still satisfy the two primitive
+equations, norm and chronological constraints;
+this reconstruction is a necessary reduction only.

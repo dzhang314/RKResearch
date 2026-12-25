@@ -15227,3 +15227,100 @@ the divided residual whenever its strict gap guard
 permits the literal-anchor test. The first five
 previously inconclusive positive boxes were
 excluded without further bisection.
+
+#### Primitive scales are determined after the scalar pair reconstruction
+
+In the two-nonpure inventories the primitive equations
+can be reduced to two anchored rank-one tests. In
+particular the two square corrections and the mixed
+primitive coefficients need not remain independent
+unknowns in a scalar-model search.
+
+Suppose the scalar/cubic pairs and their common
+polynomial laws have been reconstructed:
+\(g,h,p_0,q_0,\Sigma,\Pi,\lambda\) and the clock hulls.
+The product and norm quotients
+\[
+ \omega=\frac{gh-\Pi p_0q_0}{P_S},\qquad
+ U=\frac{g^2+\Sigma gp_0+\Pi p_0^2}{P_SD_L}
+\]
+are then determined by polynomial division; these
+quotients must be exact. In this orientation the
+actual overlap law previously gave
+\(\omega(x)U(x)\ne0\) and
+\(\mu\omega(x)+(\nu/c)U(x)=0\).
+
+Define the two polynomials
+\[
+ \begin{aligned}
+ R_0&=-(X-x)D_LP_L(h+\Sigma q_0),\\
+ K_0&=\omega(x)D_RP_R(g+\Sigma p_0)
+              -U(x)(X-y)H .
+ \end{aligned}
+\]
+The original decoupled formulas, with the overlap
+identity substituted, are precisely
+\[
+ JG=cR_0+\alpha\Pi,\qquad
+ J^*H=sK_0+\beta\Pi,qquad
+ s=\frac{\nu}{c\lambda\omega(x)}\ne0 .
+\]
+In particular no rootwise inverse of either cubic
+coefficient is needed in these formulas.
+
+Since \(JG(0)=J^*H(1)=0\) and \(\Pi\) is nonzero
+at both endpoints, the square corrections are
+forced to be
+\[
+         \alpha=-cR_0(0)/\Pi(0),\qquad
+         \beta=-sK_0(1)/\Pi(1).
+\]
+Eliminate them by the endpoint projections
+\[
+ \begin{aligned}
+ \widetilde R&=\Pi(0)R_0-R_0(0)\Pi,\\
+ \widetilde K&=\Pi(1)K_0-K_0(1)\Pi .
+ \end{aligned}
+\]
+The necessary and sufficient conditions for the
+decoupled primitive equations and the overlap
+coefficient identity at this scalar level are now
+that each pair
+\[
+       (JG,\widetilde R),\qquad
+       (J^*H,\widetilde K)
+\]
+consist of nonzero proportional polynomials.
+The models are nonzero by the actual fifth-rank
+conditions, so the projected polynomials cannot be
+zero. The tests are elementary rank-one coefficient
+conditions. They determine the two nonzero
+proportionality constants uniquely. With the
+normalizations above these determine \(c,s\),
+and then
+\[
+             \mu=-\lambda s U(x),\qquad
+             \nu=c\lambda s\omega(x)
+\]
+as well as the two displayed square corrections.
+
+This reconstruction includes the derivative anchors:
+since \(G(0)=H(1)=0\), the two projected polynomials
+must themselves have derivative zero at their
+respective endpoints. Equivalently
+\[
+ \Pi(0)R_0'(0)-R_0(0)\Pi'(0)=0,\qquad
+ \Pi(1)K_0'(1)-K_0(1)\Pi'(1)=0.
+\]
+These are inexpensive scalar tests before the full
+coefficient proportionalities.
+
+Together with the coprime congruence reconstruction
+of the opposite scalar fifth, the two endpoint
+projections eliminate all independent primitive
+scale and square-correction parameters from this
+part of the mixed search. The clocks, cubic pair
+laws, actual rooted moment identities and chronology
+still require verification. This is a scalar
+reconstruction equivalence, not a tableau existence
+criterion.

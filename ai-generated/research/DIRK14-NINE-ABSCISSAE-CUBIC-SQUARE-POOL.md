@@ -15380,3 +15380,69 @@ with the endpoint rank-one projections it eliminates
 both independent scalar fifths, the common cubic
 sum, and the primitive scales from a search over
 the norm quotients and cubic coefficient factors.
+
+#### An affine parameter space before the square test
+
+The divisibility and degree requirements of the
+square test can themselves be solved linearly.
+Keep the hull, \(p_0,q_0,\lambda,\Pi\) fixed, and put
+\(m=\deg p_0,\ n=\deg q_0\). By the coprimality
+results, \(D_Lq_0^2\) is invertible modulo \(p_0\)
+and \(D_Rp_0^2\) is invertible modulo \(q_0\).
+Form the two remainders
+\[
+ \begin{aligned}
+ U_0&=\operatorname{rem}_{p_0}
+       (\lambda^2P_S(D_Lq_0^2)^{-1}),\\
+ V_0&=\operatorname{rem}_{q_0}
+       (\lambda^2P_S(D_Rp_0^2)^{-1}).
+ \end{aligned}
+\]
+As before a constant modulus has zero remainder.
+All norm quotient candidates for which the required
+division is exact, with their original degree
+bounds, are precisely
+\[
+ U=U_0+p_0E,\qquad V=V_0+q_0F,\qquad
+ \deg E\le3-m,\quad\deg F\le2-n.
+\]
+The resulting polynomial \(T\) is affine:
+\[
+ T=T_0-D_Lq_0E-D_Rp_0F,\qquad
+ T_0=\frac{\lambda^2P_S-D_LU_0q_0^2-D_RV_0p_0^2}
+                 {p_0q_0}.
+\]
+
+There is a uniform count of the free scalar
+coefficients, even for deficient residual degrees.
+Put \(d_p=2-\ell-m,\ d_q=2-r-n\).
+At least one is zero by the pair-law degree comparison.
+Use \(\deg D_L=r-\ell,\ \deg D_R=1-r+\ell\).
+The three terms in the expression for \(T\) have
+degree bounds \(3+d_p+d_q,\ 3+d_p-d_q,\ 3+d_q-d_p\),
+respectively. If \(d_p>0\), the top \(d_p\)
+coefficients of \(E\) are uniquely and successively
+fixed by the condition \(\deg T\le3\), because
+\(D_Lq_0\) has nonzero leading coefficient and the
+\(F\)-term has degree at most three. If \(d_q>0\),
+the symmetric statement fixes the top \(d_q\)
+coefficients of \(F\). When both deficiencies are
+zero there is no additional degree constraint.
+
+Hence the affine space on which the square test
+must be imposed has dimension exactly
+\[
+ (4-m)+(3-n)-d_p-d_q=3+\ell+r.
+\]
+This is the space satisfying the linear division and
+degree conditions, not the dimension of the actual
+tableau variety. The five possible allocations
+have dimensions \(3,5,7,4,6\), respectively for
+\((\ell,r)=(0,0),(1,1),(2,2),(0,1),(1,2)\).
+An exact rational replay of the coefficient ranks
+for all 15 permitted degree patterns confirms the
+count. No independent scalar quintics, common
+cubic sum or primitive scaling parameters need
+be introduced into this affine search. The square
+test, the endpoint projections, and the remaining
+actual conditions are nonlinear restrictions of it.

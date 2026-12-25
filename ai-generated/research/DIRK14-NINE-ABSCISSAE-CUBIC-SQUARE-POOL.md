@@ -15717,3 +15717,63 @@ must have the origin outside the forcing hull.
 These conditions are exact first-membership tests;
 passing them does not by itself give the later
 invariance or an actual tableau.
+
+The second Krylov membership in this same finite
+factor case is a linear test on the opposite residual
+coefficient. The preceding clock-only tests determine
+\(f_0\) up to the fixed overall normalization. Since
+\(p_0,q_0\) are coprime, polynomial divisibility of
+\(M_1(f_0,\alpha_0)\) by \(p_0\) is equivalent to
+\[
+                  p_0\mid (X-x)D_L f_0'.
+\]
+In particular if the optional second root \(z\ne0,x\)
+of \(p_0\) is a split label, then \(f_0'(z)=0\)
+is an additional clock-only test. It is automatic
+for a complete-left root and unnecessary for \(z=x\).
+
+After this division put \(K_0=(X-x)D_L f_0'/p_0\).
+The next anchored polynomial must be
+\[
+       f_1=q_0K_0-\frac{q_0(0)K_0(0)}{\Pi(0)}\Pi .
+\]
+The necessary and sufficient conditions for this
+membership are now its degree bound and
+\(f_1'(a)=0\) for \(a=0\) and every complete-left
+label. They are all linear in the coefficients
+of \(q_0\). In particular its origin equation is
+\[
+ K_0(0)q_0'(0)
+       +\left(K_0'(0)-\frac{\Pi'(0)}{\Pi(0)}K_0(0)\right)
+               q_0(0)=0.
+\]
+Here \(q_0(0)\ne0\). If \(K_0(0)\ne0\), the
+equation fixes the logarithmic derivative of
+\(q_0\) at zero. After normalizing \(q_0(0)=1\)
+(using the independent opposite fifth scaling),
+there is at most one candidate when \(r\ge1\),
+and at most one affine parameter when \(r=0\).
+If \(K_0(0)=0\), it instead requires \(K_0'(0)=0\).
+
+The latter exceptional clock condition also has
+a reciprocal-moment form. Since \(p_0\) has a simple
+origin root and \((X-x)D_L\) is nonzero there,
+\(K_0(0)=K_0'(0)=0\) holds precisely when
+\(f_0\) has vanishing multiplicity at least four.
+Since the first membership already gives equality
+of the normalized values and first derivatives
+of \(H_0\) and \(\Pi\), the additional two vanishing
+derivatives are equivalent to
+\[
+ \sum_{H_0(z)=0}\frac1{z^2}=279,\qquad
+ \sum_{H_0(z)=0}\frac1{z^3}=3933 .
+\]
+These exact integers follow from the first three
+logarithmic derivatives of the shifted Jacobi
+polynomial, whose normalized derivatives at zero
+are \(-27,450,-4950\); the values were checked by
+exact rational differentiation. Thus this exceptional
+second membership requires three clock reciprocal
+power sums to match the Jacobi hull. Passing these
+tests still requires subsequent memberships and
+the remaining actual tableau conditions.

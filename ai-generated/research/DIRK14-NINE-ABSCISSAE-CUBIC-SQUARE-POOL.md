@@ -15777,3 +15777,50 @@ second membership requires three clock reciprocal
 power sums to match the Jacobi hull. Passing these
 tests still requires subsequent memberships and
 the remaining actual tableau conditions.
+
+#### Completion of bounded-gap two
+
+The full terminal-left gap-two cover
+(\(\texttt{triple 30 2}\) in
+\(\texttt{check-dirk14-pure-forward-terminal-left-rank.py}\))
+terminated after 546,479 visited boxes, with
+10,068 inconclusive boxes carrying 33,714 allocation
+entries and 83 boxes delegated to the previously
+excluded small pole rectangle. The checkpoint
+stack is empty.
+
+The base log contains 10,172 inconclusive records,
+of which 10,068 are distinct: 104 duplicates were
+written while resuming interrupted checkpoints.
+The supplementary replay covers the entire log,
+including these duplicates. In particular the
+five consecutive input batches (the fourth split
+into fourteen subbatches for runtime) concatenate
+byte-for-byte to the full inconclusive log.
+The exact secondary corner/refinement covers were:
+\[
+ \begin{array}{c|r|r}
+ \text{batch}&\text{logged records}&\text{refined boxes}\\
+ 1&51&331\\
+ 2&621&729\\
+ 3&2617&14099\\
+ 4&6832&41454\\
+ 5&51&151\\ \hline
+ \text{total}&10172&56764
+ \end{array}
+\]
+Every subbatch terminated with zero unresolved
+allocations using
+\(\texttt{rk_negative_triple_corner.py 2}\).
+The SHA-256 of the concatenated input log is
+\(\texttt{702f61aae79b7affac571b71f6f55c52655e301af951e6532c9e077445ea71f2}\);
+the SHA-256 of its sorted distinct lines is
+\(\texttt{ab53c5fe2193aa169f3429145ff1cd6aea0e401bcb2977d72dcc063879377adc}\).
+The earlier 11,805-box tail proof covers the 83
+delegated rectangles. Thus all three bounded-gap
+triple covers in the remaining pure-forward
+placement are closed, for both reflections.
+Positive-coupling and projective covers remain
+in progress. This is still a scoped exact
+interval exclusion, not a global DIRK stage
+bound or a Lean certificate.

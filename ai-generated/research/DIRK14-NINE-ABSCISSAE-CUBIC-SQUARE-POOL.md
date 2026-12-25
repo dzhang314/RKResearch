@@ -15534,3 +15534,50 @@ conditions must be imposed; neither outcome alone
 excludes the tableau. Small exact rational pencil
 tests confirm the immediate-failure, delayed-failure
 and invariant cases.
+
+Two common situations force the finite-scale outcome
+without actually constructing the Krylov span.
+
+First, if the forward residual cubic coefficient
+is degree deficient, \(d_p>0\), the forcing
+polynomial \(v\) has degree \(8-\ell\), whereas
+every polynomial in \(\operatorname{im}M_0\) has
+degree at most \(6+\deg p_0=8-\ell-d_p\).
+Thus the very first membership test fails.
+
+Second, suppose \(p_0(0)q_0(0)\ne0\).
+If the first membership test succeeds, write
+\(z_0=(f_0,\alpha_0)\).
+Here \(f_0\ne0\): otherwise \(v\) would be a
+scalar multiple of \(p_0\Pi\), which is impossible.
+Indeed \(v\) vanishes at the \(8-r\ge6\) distinct
+labels of \((X-x)P_LP_S\), while \(\Pi\) is nonzero
+at all those labels and \(p_0\) has degree at most two.
+
+Now each subsequent membership equation, if
+solvable, says
+\[
+ f_{j+1}-\alpha_{j+1}\Pi
+       =\frac{(X-x)D_Lq_0}{p_0}f_j'.
+\]
+The rational coefficient on the right is regular
+and nonzero at zero. The anchor \(f_j'(0)=0\)
+and \(\Pi(0)\ne0\) imply \(\alpha_{j+1}=0\).
+The vanishing multiplicity of the nonzero polynomial
+\(f_{j+1}\) at zero is therefore exactly one less
+than that of \(f_j\). Every member of \(\mathcal V\)
+must instead have multiplicity at least two.
+Starting from a nonzero polynomial of degree at
+most six, this cannot continue for more than five
+iterations. In particular no invariant Krylov
+span is possible under this nonzero-endpoint
+hypothesis, and again there are at most \(d\le6\)
+candidate nonzero forward scales.
+
+The generic-scale case can consequently arise only
+when the forward residual coefficient has full degree
+and at least one of the two residual coefficients
+vanishes at the origin. They cannot both vanish,
+by coprimality. The two remaining endpoint cases
+must use the original membership test; no conclusion
+is asserted merely from the presence of a zero.

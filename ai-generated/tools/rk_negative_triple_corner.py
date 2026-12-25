@@ -40,6 +40,33 @@ def bounds(box,j):
  assert np.all(lo<=hi)
  tlo=sum(map(lambda z:F(float(z)),lo));thi=sum(map(lambda z:F(float(z)),hi))
  return (max(old[0],tlo),min(old[1],thi),F(0),F(0)),lo,hi
+def anchor_screen(box,j,ids,en):
+ # On a strict bounded-gap rectangle recover a certified coupling interval.
+ a,b,c,d=box
+ if not F(float(poles[j].h))<a<=b<c<=d<F(float(poles[j+1].l)):
+  return ids
+ I,coeff=g['I'],g['coeff']
+ lower=(c-b)/(R(a)-R(d));upper=(d-a)/(R(b)-R(c))
+ K=I(coeff(-upper).l,coeff(-lower).h)
+ tau,lo,hi=en
+ T=I(coeff(tau[0]).l,coeff(tau[1]).h)
+ d1=coeff(F(1)-F(15,13)+F(45,143)-F(5,429))
+ def one(ref):
+  l,h=(-hi[::-1],-lo[::-1]) if ref else (lo,hi)
+  q=g['alloc'][ids]
+  a,x,y,t,u,s1,s2=[I(l[q[:,i]],h[q[:,i]]) for i in range(7)]
+  A,B,C,D=a+1,2,s1+1,s2+1
+  e1=A+B+C+D;e2=A*B+A*C+A*D+B*C+B*D+C*D
+  e3=A*B*C+A*B*D+A*C*D+B*C*D;e4=A*B*C*D
+  Y=x+1;Fx=Y*Y*((((10*Y-12*e1)*Y+15*e2)*Y-20*e3)*Y+30*e4)
+  def at(Y,s):
+   u,v,w=g['es3'](*s)
+   return Y*Y*Y*((-2*Y+3*u)*Y*Y-5*v*Y+10*w)
+  Fa,F1=at(A,[B,C,D]),at(B,[A,C,D]);tt=-T if ref else T
+  E=Fa*(a-tt)*d1-F1*K*g['D5f'](a)
+  J=Fx*(x-tt)*d1-F1*K*g['D5f'](x)
+  return ids[~(E.nz()|J.nz())]
+ return np.union1d(one(False),one(True))
 if __name__=='__main__':
  j=int(sys.argv[1]);assert j in (2,3,4)
  f=pathlib.Path(sys.argv[2]);depth=int(sys.argv[3]) if len(sys.argv)>3 else 10;pairs=[]
@@ -53,6 +80,8 @@ if __name__=='__main__':
   box,ids,d=pairs.pop();total+=1
   en=bounds(box,j)
   if en is None:continue
+  ids=anchor_screen(box,j,ids,en)
+  if not len(ids):continue
   rr=g['screen'](en[0],ids,en[1],en[2])
   if not len(rr):continue
   if d==depth:unresolved+=1;print('LEFT',tuple(map(float,box)),g['alloc'][rr].tolist(),flush=True);continue

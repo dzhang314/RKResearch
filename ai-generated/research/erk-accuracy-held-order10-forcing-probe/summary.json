@@ -1,0 +1,87 @@
+{
+  "runs": 736,
+  "forcing_configs": 108,
+  "forcing": {
+    "shared": {
+      "false_accepts": 181,
+      "configs_with_false_accept": 45,
+      "rhs_calls": 28723,
+      "extra_forcing_samples": 0,
+      "median_work_ratio_equal_unit": 0.3404255319148936,
+      "less_work_than_doubling": 105,
+      "matched_endpoint_target": {
+        "jointly_feasible": 74,
+        "less_work": 74,
+        "median_ratio": 0.3404255319148936
+      }
+    },
+    "zero_probe": {
+      "false_accepts": 0,
+      "configs_with_false_accept": 0,
+      "rhs_calls": 33335,
+      "extra_forcing_samples": 0,
+      "median_work_ratio_equal_unit": 0.3404255319148936,
+      "less_work_than_doubling": 105,
+      "matched_endpoint_target": {
+        "jointly_feasible": 95,
+        "less_work": 95,
+        "median_ratio": 0.3404255319148936
+      }
+    },
+    "one_probe": {
+      "false_accepts": 0,
+      "configs_with_false_accept": 0,
+      "rhs_calls": 33098,
+      "extra_forcing_samples": 2074,
+      "median_work_ratio_equal_unit": 0.3617021276595745,
+      "less_work_than_doubling": 103,
+      "matched_endpoint_target": {
+        "jointly_feasible": 95,
+        "less_work": 95,
+        "median_ratio": 0.3617021276595745
+      }
+    },
+    "doubling": {
+      "false_accepts": 0,
+      "configs_with_false_accept": 0,
+      "rhs_calls": 58852,
+      "extra_forcing_samples": 0,
+      "median_work_ratio_equal_unit": 1.0,
+      "less_work_than_doubling": 0
+    }
+  },
+  "roundoff_pairs": 260,
+  "roundoff": {
+    "8": {
+      "one_smaller": 51,
+      "zero_below_10pct": 0,
+      "one_below_10pct": 0
+    },
+    "12": {
+      "one_smaller": 52,
+      "zero_below_10pct": 0,
+      "one_below_10pct": 0
+    },
+    "16": {
+      "one_smaller": 52,
+      "zero_below_10pct": 4,
+      "one_below_10pct": 8
+    },
+    "30": {
+      "one_smaller": 50,
+      "zero_below_10pct": 24,
+      "one_below_10pct": 24
+    },
+    "55": {
+      "one_smaller": 52,
+      "zero_below_10pct": 52,
+      "one_below_10pct": 52
+    }
+  },
+  "calibration": -1.4291910315425549e-06,
+  "sample_noise_gain": [
+    225.3250774545861,
+    5.455451992854106
+  ],
+  "grade3_full_derivative_pollution": -0.00010086226056832142
+}

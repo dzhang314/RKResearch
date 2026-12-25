@@ -15615,3 +15615,16 @@ with zero unresolved allocations. The positive-coupling
 projective exterior and the remaining negative projective
 region still require their complete covers. This result
 does not change the unrestricted stage-count interval.
+
+The exact rational helper
+\(\texttt{tools/rk_mixed_scalar_core.py}\) implements the
+affine norm reconstruction, rational square-root branches,
+anchored forward pencil and Krylov/minor alternative.
+Its self-test checks three pencil alternatives, two
+square-root branches, affine norm recovery, and an anchored
+coefficient pencil. This is a reusable scalar search kernel,
+not a certificate of the actual chart. In particular the
+square-root routine works over \(\mathbb Q\); absence of a
+rational square root cannot be used to exclude real
+coefficients. The mathematical square test above is over
+the reals.

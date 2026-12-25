@@ -107,7 +107,10 @@ def run(depth,region):
  if region=="single":box=(F(0),F(1,64),F(0),F(7,6))
  stack=[(box,np.arange(len(alloc)),0)]
  total=0;unresolved=0;left=0
+ cp=runpy.run_path(str(Path(__file__).with_name("rk_interval_checkpoint.py")))["CoverCheckpoint"]("check-dirk14-outer-projective.py")
+ stack,total,unresolved,left=cp.load(stack,total,unresolved,left)
  while stack:
+  cp.save(stack,total,unresolved,left)
   b,ids,d=stack.pop();total+=1
   if b[0]>b[3]:continue
   rest=screen(b,ids,region=="negative")
@@ -119,6 +122,7 @@ def run(depth,region):
   else:m=(c+e)/2;bs=[(a,b,c,m),(a,b,m,e)]
   stack.extend((q,rest,d+1) for q in bs)
   if total%100==0:print('progress',total,len(stack),unresolved,left,flush=True)
+ cp.save(stack,total,unresolved,left,final=True)
  print('boxes',total,'unresolved',unresolved,'allocations',left)
  return unresolved
 if __name__=='__main__':

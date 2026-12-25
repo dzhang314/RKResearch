@@ -14772,3 +14772,23 @@ had unresolved boxes in the second and fourth negative
 triple gaps and near the exterior same-side pole. These
 are interval inconclusives, not candidates for actual
 tableaux. The stronger combined replays are in progress.
+
+Retesting the 505 previously inconclusive boxes in gap
+two and 45 in gap four with the combined cubic and
+moment screen excludes all of them. This is a targeted
+diagnostic, not a completed full cover.
+
+The shared interval drivers now support an optional
+`RK_INTERVAL_CHECKPOINT` environment variable giving
+a unique local JSON path per invocation. Every 256
+processed boxes they atomically record their exact
+rational pending boxes, surviving allocation indices
+and counters. The source digest and command arguments
+guard against resuming with modified equations or
+a different subdivision depth. A stopped run can
+therefore resume the same cover rather than restarting.
+Checkpoints are trusted local progress artifacts, not
+independent certificates; a fresh run without the
+variable still verifies the complete cover from scratch.
+On a short test, the restarted run reproduced the
+same terminal counts exactly.

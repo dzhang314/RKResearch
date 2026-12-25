@@ -33,7 +33,10 @@ def corner(l,r):
 def run(depth):
  stack=[((F(871,1000),F(1),F(871,1000),F(1)),np.arange(len(alloc)),0)]
  total=unresolved=left=0;maxd=0
+ cp=runpy.run_path(str(Path(__file__).with_name("rk_interval_checkpoint.py")))["CoverCheckpoint"]("check-dirk14-negative-right-pair.py")
+ stack,total,unresolved,left,maxd=cp.load(stack,total,unresolved,left,maxd)
  while stack:
+  cp.save(stack,total,unresolved,left,maxd)
   box,ids,d=stack.pop();total+=1
   a,b,c,e=box
   if a>e or pol(D6,b)<=0 or pol(D6,e)<=0:continue
@@ -46,6 +49,7 @@ def run(depth):
   else:m=(c+e)/2;bs=[(a,b,c,m),(a,b,m,e)]
   stack.extend((q,r,d+1) for q in bs)
   if total%100==0:print('progress',total,len(stack),unresolved,left,flush=True)
+ cp.save(stack,total,unresolved,left,maxd,final=True)
  print('boxes',total,'unresolved',unresolved,'allocations',left,'max depth',maxd)
  return unresolved
 if __name__=='__main__':sys.exit(bool(run(int(sys.argv[1]))))

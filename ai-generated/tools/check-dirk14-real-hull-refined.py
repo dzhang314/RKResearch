@@ -77,7 +77,10 @@ def run(depth,region):
  if region=="wide8":box=(F(0),F(8),F(0),F(8))
  stack=[(box,np.arange(len(alloc)),0)]
  total=0; unresolved=0; maxd=0;nleft=0
+ cp=runpy.run_path(str(Path(__file__).with_name("rk_interval_checkpoint.py")))["CoverCheckpoint"]("check-dirk14-real-hull-refined.py")
+ stack,total,unresolved,maxd,nleft=cp.load(stack,total,unresolved,maxd,nleft)
  while stack:
+  cp.save(stack,total,unresolved,maxd,nleft)
   box,ids,d=stack.pop();total+=1
   if region in ("triangle","full") and box[0]+F(13,8)*box[2]>(F(255,256) if region=="triangle" else F(1)):continue
   rest=screen(box,ids)
@@ -91,6 +94,7 @@ def run(depth,region):
    m=(c+e)/2;bs=[(a,b,c,m),(a,b,m,e)]
   stack.extend((q,rest,d+1) for q in bs)
   if total%1000==0:print('progress',total,len(stack),unresolved,nleft,flush=True)
+ cp.save(stack,total,unresolved,maxd,nleft,final=True)
  print('boxes',total,'unresolved',unresolved,'allocations',nleft,'max excluded depth',maxd)
  return unresolved
 if __name__=='__main__':

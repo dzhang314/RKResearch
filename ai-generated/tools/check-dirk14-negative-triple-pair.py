@@ -115,7 +115,10 @@ def run_full(depth,j):
  a,b=br[j][0],br[j+1][1]
  stack=[((a,b,a,b),np.arange(len(alloc)),0)]
  total=unresolved=left=covered=0;maxd=0;T=rectangle(j)
+ cp=runpy.run_path(str(Path(__file__).with_name("rk_interval_checkpoint.py")))["CoverCheckpoint"]("check-dirk14-negative-triple-pair.py")
+ stack,total,unresolved,left,covered,maxd=cp.load(stack,total,unresolved,left,covered,maxd)
  while stack:
+  cp.save(stack,total,unresolved,left,covered,maxd)
   box,ids,d=stack.pop();total+=1
   a,b,c,e=box
   if a>e:continue
@@ -129,6 +132,7 @@ def run_full(depth,j):
   else:m=(c+e)/2;bs=[(a,b,c,m),(a,b,m,e)]
   stack.extend((x,q,d+1) for x in bs)
   if total%100==0:print('progress',j,total,len(stack),unresolved,left,flush=True)
+ cp.save(stack,total,unresolved,left,covered,maxd,final=True)
  print('gap',j,'boxes',total,'unresolved',unresolved,'allocations',left,'depth',maxd,'covered tail boxes',covered)
  return unresolved
 if __name__=='__main__':

@@ -15648,3 +15648,72 @@ nonzero roots of the denominator after reduction.
 The other endpoint case \(p_0(0)=0\) may have
 nonzero square corrections and is not covered
 by this eigenpolynomial argument.
+
+#### Clock-only first membership tests in the remaining endpoint case
+
+There is no continuous residual-factor parameter
+in the generic-scale case \(p_0(0)=0\), for a
+specified clock hull. Indeed the necessary first
+membership \(v\in\operatorname{im}M_0\) requires
+\(p_0\mid v\). The polynomial \(v\) is a nonzero
+multiple of the squarefree clock product
+\[
+                (X-x)D_LP_LP_S.
+\]
+Consequently \(p_0\) itself is squarefree and all
+its roots are among these real labels. Coprimality
+with \(D_L\) removes that factor from the inventory.
+The degree test requires \(\deg p_0=2-\ell\).
+If \(\ell=1\), the only choice up to scale is \(X\);
+if \(\ell=0\), it is \(X(X-z)\), where \(z\ne0\)
+belongs to the remaining allowed hull labels.
+The case \(\ell=2\) cannot have \(p_0(0)=0\).
+A repeated origin root, or any nonreal root of
+\(p_0\), automatically forces the finite-scale
+alternative instead.
+
+The first membership test has a useful direct
+form for these finite choices. Write \(H_0=v/p_0\).
+The only possible anchored polynomial component is
+\[
+             f_0=H_0-\frac{H_0(0)}{\Pi(0)}\Pi .
+\]
+Its degree is at most six; the remaining requirements
+are precisely
+\[
+ \begin{aligned}
+ \Pi(0)H_0'(0)-H_0(0)\Pi'(0)&=0,\\
+ \Pi(0)H_0'(a)-H_0(0)\Pi'(a)&=0
+                 &&(P_L(a)=0).
+ \end{aligned}
+\]
+The equation at the origin is redundant if zero
+belongs to \(P_L\). Since \(v\) has a simple
+origin root and \(p_0\) cancels it, \(H_0(0)\ne0\).
+The first equation therefore becomes a relation
+among the remaining distinct clock labels:
+\[
+ \sum_{H_0(z)=0}\frac1z
+       =-\frac{\Pi'(0)}{\Pi(0)}=27 .
+\]
+The value 27 is the logarithmic derivative of the
+same shifted Jacobi degree-six square-pool
+polynomial used above, not an extra assumption
+on the numerical coefficients of the tableau.
+The derivative tests at the complete-left labels
+likewise depend only on the fixed hull and choice
+of cancelled factors.
+
+Relatedly, if \(p_0(0)\ne0\) and the origin occurs
+in the forcing hull, the first membership is already
+impossible: if \(p_0\mid v\), the polynomial \(H_0\)
+then has a simple origin root, so that the unique
+anchored choice is \(f_0=H_0\) with \(f_0'(0)\ne0\).
+This applies irrespective of whether \(q_0(0)\)
+vanishes. Thus any generic-scale endpoint case
+either passes these finite clock-only tests or
+must have the origin outside the forcing hull.
+
+These conditions are exact first-membership tests;
+passing them does not by itself give the later
+invariance or an actual tableau.

@@ -14531,3 +14531,90 @@ correction equations) alone. The full exterior
 and positive-coupling replays are still being
 completed; no full placement exclusion is
 claimed from this step.
+
+The split-origin/terminal-right cover subsequently
+completed. The stronger correction tests gave
+24,795 boxes in `wide8 28`, 9,999 in
+`combined 28`, and 7,859 in `negative 28`,
+all with zero unresolved allocations. The interior
+negative-coupling replays with the first five
+residuals had already finished: 223 right-pair
+boxes, and 3,275 / 1,903 / 1,349 bounded-gap
+boxes in the three reflected gaps, with their
+delegated tail boxes also excluded. Thus the
+split-origin terminal-right placement is impossible.
+Only the split-origin terminal-left placement
+remains in the pure-forward branch.
+
+### Pure-forward split-origin/terminal-left reduction
+
+For the last placement, the complete left labels
+are \(1,a\), the complete right labels are \(t,u\),
+and the split cubic is \((Z+1)(Z-s_1)(Z-s_2)\).
+The same forward correction conditions must hold,
+now at \(1,a,x\), where the monic fifth is
+\(G=(Z-1)(Z-a)P_S\). Its anchored primitive may
+be computed using the preceding formula with
+the four shifted factors \(2,a+1,s_1+1,s_2+1\).
+All three pairwise cofactor minors at \(1,a,x\)
+must vanish.
+
+For the opposite primitive normalize the nonzero
+square correction to \(D_6\), write
+\(B=(Z-x)(Z-y)(Z-t)(Z-u)\), \(K=BQ_2\)
+and \(W=K+D_6=J^*H\). There are no free
+opposite primitive coefficients: the anchor and
+the complete right pair conditions give
+\[
+ W(1)=W'(1)=W'(t)=W'(u)=0.
+\]
+A reconstruction centered at the anchor avoids
+a Vandermonde denominator involving \(t-u\).
+Write \(L=B(1)\) and
+\[
+ A_0=-D_6(1)L,\qquad
+ A_1=-D_6'(1)L+D_6(1)B'(1).
+\]
+The first two Taylor coefficients of \(Q_2\)
+about one are \(A_0/L^2,A_1/L^2\).
+For \(z=t,u\), put
+\[
+ N_z=-D_6'(z)L^2-B'(z)(A_0+A_1(z-1)),
+ \quad E_z=B'(z)(z-1)^2.
+\]
+All denominators \(L,E_t,E_u\) are nonzero
+on actual distinct clocks. The third coefficient
+must be \(N_z/(L^2E_z)\); hence
+\(N_tE_u-N_uE_t=0\).
+For either choice of pivot, multiply through to
+recover a polynomial numerator
+\[
+ \widehat Q_2=A_0E_z+A_1E_z(Z-1)+N_z(Z-1)^2.
+\]
+The common scale is \(L^2E_z\). This gives
+both \(\widehat K=B\widehat Q_2\) and
+\(\widehat W=\widehat K+L^2E_z D_6\). The
+opposite fifth is the negative derivative
+of \(\widehat W\), divisible by \(P_R\);
+the earlier decoupled cubic identity is exactly
+the condition that the three cubics
+\((Z-x)\widehat Q_2,-\widehat W'/P_R,P_S\)
+be linearly dependent. Check all four coefficient
+minors, using either pivot.
+
+In addition the existing six primitive moments
+imply \(\int FW=\int ZFW=0\), and
+\(\int Z^j GW=0\) for \(0\le j\le2\).
+These follow by integration by parts using
+the anchors. They are checked on the scaled
+polynomials by termwise integration, without
+any variable denominator. Both pivot forms
+are used so a poor normalization near a clock
+collision cannot invalidate an exclusion.
+
+The generator
+`tools/check-dirk14-pure-forward-terminal-left.py`
+implements this reduction with the same hull
+enclosures. The last placement is not yet
+excluded; some narrow opposite-pole limiting
+boxes still require stronger tests.

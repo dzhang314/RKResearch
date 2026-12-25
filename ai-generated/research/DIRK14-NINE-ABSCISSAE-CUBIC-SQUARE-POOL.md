@@ -15325,458 +15325,212 @@ still require verification. This is a scalar
 reconstruction equivalence, not a tableau existence
 criterion.
 
-#### Square test for reconstructing the common cubic law
+#### Affine norm-quotient reconstruction and square test
 
-The norm formulation also permits reconstruction in
-the opposite direction. Fix the clock hull and the
-coprime residual coefficients \(p_0,q_0\), the nonzero
-pair scale \(\lambda\), and the square-pool polynomial
-\(\Pi\). Specify just the norm quotients \(U,V\).
-Write \(a=D_LU, b=D_RV\). The split-hull identity
-forces the polynomial
+Fix the hulls, coprime nonzero residual coefficients \(p_0,q_0\),
+pair scale \(\lambda\ne0\), and square-pool polynomial \(\Pi\).
+For norm quotients \(U,V\), put \(a=D_LU,\ b=D_RV\). Then
 \[
- T=\frac{\lambda^2P_S-aq_0^2-bp_0^2}{p_0q_0}.
+ T=\frac{\lambda^2P_S-aq_0^2-bp_0^2}{p_0q_0}
+   =2\omega+\lambda\Sigma .
 \]
-Reject the candidate unless division is exact and
-\(\deg T\le3\). Indeed \(T=2\omega+\lambda\Sigma\).
-The norm product now forces
+The exact division and degree bound \(\deg T\le3\) can be
+imposed linearly. Define the remainders
 \[
- \lambda^2\Sigma^2=T^2-4ab+4\lambda^2\Pi .
+ U_0=\operatorname{rem}_{p_0}(\lambda^2P_S(D_Lq_0^2)^{-1}),
+ \quad V_0=\operatorname{rem}_{q_0}(\lambda^2P_S(D_Rp_0^2)^{-1}).
 \]
-The right side must be a polynomial square; a
-nonzero polynomial square has precisely two square
-roots over the reals, differing only in sign.
-Consequently there are at most two choices of the
-common cubic sum, rather than an independent cubic
-polynomial to search. For each choice,
+The inverses exist by the preceding coprimality results;
+a constant modulus has zero remainder.
+All candidates satisfying the division and norm degree bounds are
 \[
- \omega=(T-\lambda\Sigma)/2,\qquad
- g=(\omega p_0+aq_0)/\lambda,\qquad
+ U=U_0+p_0E,\quad V=V_0+q_0F,\quad
+ \deg E\le3-m,\quad\deg F\le2-n,
+\]
+where \(m=\deg p_0,\ n=\deg q_0\). In particular
+\[
+ T=T_0-D_Lq_0E-D_Rp_0F,\qquad
+ T_0=\frac{\lambda^2P_S-D_LU_0q_0^2-D_RV_0p_0^2}{p_0q_0}.
+\]
+Put \(d_p=2-\ell-m,\ d_q=2-r-n\). At least one is zero.
+The three terms have degree bounds
+\(3+d_p+d_q,\ 3+d_p-d_q,\ 3+d_q-d_p\), since
+\(\deg D_L=r-\ell,\ \deg D_R=1-r+\ell\).
+If \(d_p>0\), the top \(d_p\) coefficients of \(E\) are
+successively fixed by \(\deg T\le3\), with nonzero leading
+coefficient of \(D_Lq_0\); if \(d_q>0\) the same holds for \(F\).
+Thus the affine space before nonlinear tests has dimension
+\(3+\ell+r\) (exact rational coefficient ranks checked for all 15
+permitted degree patterns). This is not the tableau dimension.
+
+The residual norm product law is precisely the square test
+\[
+ \lambda^2\Sigma^2=T^2-4ab+4\lambda^2\Pi.
+\]
+There are at most two polynomial choices of \(\Sigma\); for each,
+\[
+ \omega=(T-\lambda\Sigma)/2,\quad
+ g=(\omega p_0+aq_0)/\lambda,\quad
  h=(\omega q_0+bp_0)/\lambda .
 \]
-
-Conversely these formulas, whenever the division
-and square tests pass, satisfy the four pair and
-norm identities exactly:
+By substitution these satisfy all four scalar pair and norm laws
 \[
  \begin{aligned}
  gq_0+hp_0+\Sigma p_0q_0&=\lambda P_S,\\
  gh-\Pi p_0q_0&=P_S\omega,\\
  g^2+\Sigma gp_0+\Pi p_0^2&=P_Sa,\\
- h^2+\Sigma hq_0+\Pi q_0^2&=P_Sb .
+ h^2+\Sigma hq_0+\Pi q_0^2&=P_Sb.
  \end{aligned}
 \]
-This follows by expanding the displayed formulas;
-all four identities have also been checked by exact
-symbolic substitution. The two choices, if distinct,
-are related by changing the sign of the cubic sum
-and shifting both scalars by the corresponding cubic
-coefficient; they must still be tested separately
-against the primitive and actual chronology laws.
-This equivalence concerns only the scalar pair and
-norm equations, with the original degree and
-nonvanishing constraints retained. In combination
-with the endpoint rank-one projections it eliminates
-both independent scalar fifths, the common cubic
-sum, and the primitive scales from a search over
-the norm quotients and cubic coefficient factors.
+All four identities were checked symbolically. The two signs,
+if distinct, shift the scalars by the corresponding cubic
+coefficients and must be tested separately in the primitive
+equations. With the prior anchored projections, this removes
+independent scalar fifths, cubic sum and primitive scales from
+the norm-quotient search. All nonvanishing, degree and actual
+chronological conditions still apply.
 
-#### An affine parameter space before the square test
+#### Forward primitive as an injective linear pencil
 
-The divisibility and degree requirements of the
-square test can themselves be solved linearly.
-Keep the hull, \(p_0,q_0,\lambda,\Pi\) fixed, and put
-\(m=\deg p_0,\ n=\deg q_0\). By the coprimality
-results, \(D_Lq_0^2\) is invertible modulo \(p_0\)
-and \(D_Rp_0^2\) is invertible modulo \(q_0\).
-Form the two remainders
+Alternatively, for fixed hulls, cubic coefficients and
+\(\lambda\), consider the possible nonzero forward scales \(c\).
+Let \(\mathcal V\) be the space of polynomials \(f\) of degree
+at most six with \(f(0)=f'(0)=0\) and \(P_L\mid f'\).
+The decoupled primitive equation for \(f=JG\) is
 \[
- \begin{aligned}
- U_0&=\operatorname{rem}_{p_0}
-       (\lambda^2P_S(D_Lq_0^2)^{-1}),\\
- V_0&=\operatorname{rem}_{q_0}
-       (\lambda^2P_S(D_Rp_0^2)^{-1}).
- \end{aligned}
-\]
-As before a constant modulus has zero remainder.
-All norm quotient candidates for which the required
-division is exact, with their original degree
-bounds, are precisely
-\[
- U=U_0+p_0E,\qquad V=V_0+q_0F,\qquad
- \deg E\le3-m,\quad\deg F\le2-n.
-\]
-The resulting polynomial \(T\) is affine:
-\[
- T=T_0-D_Lq_0E-D_Rp_0F,\qquad
- T_0=\frac{\lambda^2P_S-D_LU_0q_0^2-D_RV_0p_0^2}
-                 {p_0q_0}.
-\]
-
-There is a uniform count of the free scalar
-coefficients, even for deficient residual degrees.
-Put \(d_p=2-\ell-m,\ d_q=2-r-n\).
-At least one is zero by the pair-law degree comparison.
-Use \(\deg D_L=r-\ell,\ \deg D_R=1-r+\ell\).
-The three terms in the expression for \(T\) have
-degree bounds \(3+d_p+d_q,\ 3+d_p-d_q,\ 3+d_q-d_p\),
-respectively. If \(d_p>0\), the top \(d_p\)
-coefficients of \(E\) are uniquely and successively
-fixed by the condition \(\deg T\le3\), because
-\(D_Lq_0\) has nonzero leading coefficient and the
-\(F\)-term has degree at most three. If \(d_q>0\),
-the symmetric statement fixes the top \(d_q\)
-coefficients of \(F\). When both deficiencies are
-zero there is no additional degree constraint.
-
-Hence the affine space on which the square test
-must be imposed has dimension exactly
-\[
- (4-m)+(3-n)-d_p-d_q=3+\ell+r.
-\]
-This is the space satisfying the linear division and
-degree conditions, not the dimension of the actual
-tableau variety. The five possible allocations
-have dimensions \(3,5,7,4,6\), respectively for
-\((\ell,r)=(0,0),(1,1),(2,2),(0,1),(1,2)\).
-An exact rational replay of the coefficient ranks
-for all 15 permitted degree patterns confirms the
-count. No independent scalar quintics, common
-cubic sum or primitive scaling parameters need
-be introduced into this affine search. The square
-test, the endpoint projections, and the remaining
-actual conditions are nonlinear restrictions of it.
-
-#### A finite-scale test for the forward primitive
-
-There is another way to use the decoupled forward
-equation before the nonlinear norm tests. For fixed
-hulls, residual cubic coefficients and \(\lambda\ne0\),
-the nonzero forward scale \(c\) is either confined to
-a finite algebraic list, or a specified finite-dimensional
-linear invariance condition must hold.
-
-Let \(\mathcal V\) consist of polynomials \(f\) of
-degree at most six with \(f(0)=f'(0)=0\) and
-\(P_L\mid f'\). Use the unknown \((f,\alpha)\) in
-\(\mathcal V\oplus\mathbb R\), writing \(f=JG\).
-The forward equation is exactly
-\[
- (M_0-cM_1)(f,\alpha)=c v,
-\]
-where the maps into the polynomial coefficient space are
-\[
+ (M_0-cM_1)(f,\alpha)=cv,\qquad
  \begin{aligned}
  M_0(f,\alpha)&=p_0(f-\alpha\Pi),\\
  M_1(f,\alpha)&=(X-x)D_Lq_0 f',\\
  v&=-\lambda(X-x)D_LP_LP_S.
  \end{aligned}
 \]
-The map \(M_0\) is injective: evaluation of
-\(f-\alpha\Pi=0\) at zero gives \(\alpha=0\),
-and hence \(f=0\). The domain dimension is \(d=7-\deg\operatorname{lcm}(X,P_L)\le6\), by differentiation and integration with the fixed anchor. A consistent system at nonzero
-\(c\) requires all order-\((d+1)\) minors of
-\([M_0-cM_1\mid v]\) to vanish. Each such minor
-has degree at most \(d\) in \(c\).
+The map \(M_0\) on \(\mathcal V\oplus\mathbb R\) is injective
+by evaluation at zero, since \(\Pi(0)\ne0\).
+Its domain dimension is \(d=7-\deg\operatorname{lcm}(X,P_L)\le6\).
+Every consistent nonzero \(c\) annihilates all \((d+1)\)-minors
+of \([M_0-cM_1\mid v]\), each of degree at most \(d\).
+If any minor is nonzero as a polynomial, this yields at most
+\(d\) candidate real scales, each tested in the original system.
 
-In particular if \(v\notin\operatorname{im}M_0\)
-then at least one minor is nonzero at \(c=0\).
-That polynomial leaves at most \(d\) possible
-real scales; test its roots in the original system.
-A cheap sufficient test is
+The alternative (all minors identically zero) can be decided
+without expanding symbolic determinants. Attempt the unique
+successive membership solves
 \[
-             p_0\nmid (X-x)D_LP_LP_S.
+ M_0 z_0=v,\quad M_0 z_{j+1}=M_1z_j .
 \]
-Even if division is exact, the anchor and derivative
-conditions for the quotient give the complete linear
-test \(v\in\operatorname{im}M_0\).
+If a solve fails, the augmented pencil has a nonzero maximal
+minor: a square minor of \(M_0\) is invertible at zero, so the
+corresponding rows have a unique formal series solution of
+\((M_0-cM_1)z=v\), with exactly these series coefficients.
+Failure of a coefficient proves generic inconsistency.
+If a linear dependence occurs first, the preceding independent
+vectors span an invariant subspace for \(M_0^{-1}M_1\),
+with a rational generic solution obtained from
+\(I-cM_0^{-1}M_1\) on that span. This decides between the two
+alternatives in at most \(d+1\) membership tests. Singular
+exceptional values of \(c\) are tested directly. Exact rational
+toy pencils verified immediate failure, delayed failure, and
+invariance.
 
-The following finite procedure decides whether any
-nonzero minor exists, including when the initial
-membership test passes. Starting with \(v\), attempt
-to solve successively
+#### Endpoint and degree restrictions on generic scales
+
+First membership requires \(p_0\mid v\). If so, put
+\(H_0=v/p_0\); the unique possible anchored component is
 \[
- M_0 z_0=v,\qquad M_0 z_{j+1}=M_1z_j .
+ f_0=H_0-H_0(0)\Pi/\Pi(0).
 \]
-Each solution, if it exists, is unique. If one fails
-before the vectors \(z_0,\ldots,z_j\) become linearly
-dependent, the augmented pencil has a nonzero
-maximal minor. To see this, choose a square minor
-of \(M_0\) with nonzero determinant. That minor
-defines a unique formal power series solution of
-the corresponding rows of
-\((M_0-cM_1)z=v\). Consistency of all rows is
-equivalent to existence of all the displayed series
-coefficients. A failed coefficient thus proves
-inconsistency over \(\mathbb R(c)\), so a nonzero
-augmented minor exists.
+The linear test consists of its degree bound and
+\(\Pi(0)H_0'(a)-H_0(0)\Pi'(a)=0\) at \(a=0\) and each
+root \(a\) of \(P_L\). In particular:
 
-Conversely if a linear dependence first occurs
-among the constructed \(z_j\), the span of the
-preceding independent vectors is invariant under
-\(M_0^{-1}M_1\): the preceding images and the
-last image are precisely the next vectors in the
-sequence. On that span the pencil has a rational
-solution for generic \(c\), by inverting the square
-operator \(I-cM_0^{-1}M_1\). All augmented minors
-then vanish identically. The procedure terminates
-after at most \(d+1\) membership tests, without
-computing large symbolic determinants. Exceptional
-singular scales can still be tested directly.
+* If \(d_p>0\), \(\deg v=8-\ell>6+\deg p_0\);
+  first membership fails.
+* If \(p_0(0)\ne0\) and zero belongs to the forcing hull,
+  \(H_0\) has a simple zero there, violating \(f_0'(0)=0\).
+* If \(p_0(0)q_0(0)\ne0\), let \(Q=(X-x)D_Lq_0\).
+  Subsequent components satisfy
+  \(f_{j+1}-\alpha_{j+1}\Pi=(Q/p_0)f_j'\).
+  Evaluation at zero gives \(\alpha_{j+1}=0\).
+  The initial \(f_0\ne0\): otherwise \(v\) is a multiple of
+  \(p_0\Pi\), impossible because \(v\) has at least \(8-r\ge6\)
+  distinct clock roots where \(\Pi\ne0\), but \(\deg p_0\le2\).
+  The regular nonzero factor \(Q/p_0\) at zero lowers
+  vanishing multiplicity by one at each nonzero iteration,
+  forcing failure within five steps.
 
-This supplies a finite algebraic forward-scale
-enumeration whenever the invariance condition
-fails, and a rational parametrization of the
-forward primitive in the complementary case.
-The opposite fifth can subsequently be reconstructed
-by the earlier modular tests. All remaining actual
-conditions must be imposed; neither outcome alone
-excludes the tableau. Small exact rational pencil
-tests confirm the immediate-failure, delayed-failure
-and invariant cases.
+Thus generic scale freedom requires full-degree \(p_0\) and
+exactly one of \(p_0,q_0\) vanishing at zero.
 
-Two common situations force the finite-scale outcome
-without actually constructing the Krylov span.
-
-First, if the forward residual cubic coefficient
-is degree deficient, \(d_p>0\), the forcing
-polynomial \(v\) has degree \(8-\ell\), whereas
-every polynomial in \(\operatorname{im}M_0\) has
-degree at most \(6+\deg p_0=8-\ell-d_p\).
-Thus the very first membership test fails.
-
-Second, suppose \(p_0(0)q_0(0)\ne0\).
-If the first membership test succeeds, write
-\(z_0=(f_0,\alpha_0)\).
-Here \(f_0\ne0\): otherwise \(v\) would be a
-scalar multiple of \(p_0\Pi\), which is impossible.
-Indeed \(v\) vanishes at the \(8-r\ge6\) distinct
-labels of \((X-x)P_LP_S\), while \(\Pi\) is nonzero
-at all those labels and \(p_0\) has degree at most two.
-
-Now each subsequent membership equation, if
-solvable, says
+**Case \(p_0(0)\ne0,\ q_0(0)=0\).**
+Subsequent corrections again vanish, and the operator is
+\(Lf=(Q/p_0)f'\). A double zero of \(q_0\) strictly increases
+the origin multiplicity each iteration; a degree-deficient
+\(q_0\) strictly decreases degree. Both preclude indefinite
+continuation in the anchored space. Otherwise \(q_0\) is
+full-degree with a simple zero at zero,
+\(\deg Q=\deg p_0+1\). On an invariant subspace the
+degree-echelon matrix of \(L\) is triangular with distinct
+diagonals \(nk\), where \(k=\operatorname{lc}(Q)/
+\operatorname{lc}(p_0)\) and \(2\le n\le6\).
+Every invariant subspace is therefore spanned by eigenpolynomials
+among the five candidates
 \[
- f_{j+1}-\alpha_{j+1}\Pi
-       =\frac{(X-x)D_Lq_0}{p_0}f_j'.
+                   u_n'/u_n=n k p_0/Q.
 \]
-The rational coefficient on the right is regular
-and nonzero at zero. The anchor \(f_j'(0)=0\)
-and \(\Pi(0)\ne0\) imply \(\alpha_{j+1}=0\).
-The vanishing multiplicity of the nonzero polynomial
-\(f_{j+1}\) at zero is therefore exactly one less
-than that of \(f_j\). Every member of \(\mathcal V\)
-must instead have multiplicity at least two.
-Starting from a nonzero polynomial of degree at
-most six, this cannot continue for more than five
-iterations. In particular no invariant Krylov
-span is possible under this nonzero-endpoint
-hypothesis, and again there are at most \(d\le6\)
-candidate nonzero forward scales.
+Each exists up to scale precisely when the reduced rational
+function has positive integral simple-pole residues and no
+polynomial part, and the resulting polynomial meets the anchor
+and \(P_L\mid u_n'\). The sum of these invariant lines is the
+maximal invariant subspace. Generic scale freedom is equivalent
+to the first two memberships succeeding and \(f_1=Lf_0\)
+belonging to this span; this handles repeated nonzero poles
+after reduction.
 
-The generic-scale case can consequently arise only
-when the forward residual coefficient has full degree
-and at least one of the two residual coefficients
-vanishes at the origin. They cannot both vanish,
-by coprimality. The two remaining endpoint cases
-must use the original membership test; no conclusion
-is asserted merely from the presence of a zero.
-
-#### The residual zero at the origin: a finite eigenpolynomial list
-
-Consider the endpoint case \(p_0(0)\ne0,\ q_0(0)=0\).
-As in the preceding argument the initial polynomial
-\(f_0\) is nonzero whenever the first membership
-test succeeds. All subsequent square corrections
-are zero by evaluation at the anchor, and all
-successive nonzero polynomials must be obtained
-by the operator
+**Case \(p_0(0)=0\).**
+The squarefree product \(v\) forces \(p_0\) squarefree, with
+all roots among its labels outside \(D_L\) by coprimality.
+Up to scale it is \(X\) for \(\ell=1\) or \(X(X-z)\) for
+\(\ell=0\), with \(z\ne0\) an allowed hull label; \(\ell=2\)
+is impossible. With \(H_0(0)\ne0\), the first anchor equation
+becomes the clock-only condition
 \[
- L f=\frac{Q}{p_0}f',\qquad Q=(X-x)D_Lq_0.
+             \sum_{H_0(z)=0}1/z=-\Pi'(0)/\Pi(0)=27.
 \]
-If \(q_0\) has a double root at zero, each application
-strictly increases the vanishing multiplicity at zero,
-and cannot give the zero polynomial. This cannot
-continue in degree at most six. If \(q_0\) is degree
-deficient, while \(p_0\) is full degree, each application
-instead strictly decreases the degree of a nonconstant
-polynomial: \(\deg Q-\deg p_0=1-d_q\).
-Again the sequence must eventually fail its anchor
-or polynomial condition. Thus the generic-scale
-case here requires \(q_0\) to be full degree with
-a simple root at zero.
-
-In that case \(\deg Q=\deg p_0+1\).
-On any invariant subspace of the anchored polynomial
-space, \(L\) preserves degree and acts on a nonzero
-leading coefficient of degree \(n\) by multiplication
-by \(n k\), where \(k=\operatorname{lc}(Q)/
-\operatorname{lc}(p_0)\ne0\).
-In a degree-echelon basis the restriction is triangular,
-with distinct diagonal entries because the degrees of
-the basis elements are distinct. It is therefore
-diagonalizable, with eigenvalues amongst
-\(2k,3k,\ldots,6k\).
-
-Each possible eigenpolynomial \(u_n\), if nonzero,
-is unique up to scalar, since it satisfies
+Complete-left anchor tests remain as above.
+For second membership, coprimality with \(q_0\) requires
+\(p_0\mid (X-x)D_L f_0'\) independent of \(q_0\).
+At an optional second split root \(z\ne0,x\), this gives
+\(f_0'(z)=0\) (automatic for a complete-left root).
+Define \(K_0=(X-x)D_L f_0'/p_0\) if exact. Then
 \[
- \frac{u_n'}{u_n}=\frac{n k p_0}{Q}.
+ f_1=q_0K_0-q_0(0)K_0(0)\Pi/\Pi(0).
 \]
-The earlier logarithmic-derivative test constructs
-it explicitly from the positive integral residues,
-or rejects that \(n\). In addition it must obey
-\(u_n(0)=u_n'(0)=0\) and \(P_L\mid u_n'\).
-There are at most five such polynomials.
-
-The sum of their spans is the maximal invariant
-subspace of the anchored polynomial space: every
-invariant subspace has the degree-echelon
-diagonalization just proved, and each listed
-eigenpolynomial generates an invariant line.
-In this endpoint case the generic-scale alternative
-of the preceding pencil test holds precisely if
-the first two membership tests succeed and
-\(f_1=L f_0\) lies in this explicitly generated
-eigenpolynomial span. Indeed all subsequent
-corrections vanish, so invariance of the span
-is equivalent to indefinite continuation of
-the Krylov sequence after \(f_1\). This is a test
-in one variable using factorizations and a single
-coefficient-span calculation, and covers repeated
-nonzero roots of the denominator after reduction.
-The other endpoint case \(p_0(0)=0\) may have
-nonzero square corrections and is not covered
-by this eigenpolynomial argument.
-
-#### Clock-only first membership tests in the remaining endpoint case
-
-There is no continuous residual-factor parameter
-in the generic-scale case \(p_0(0)=0\), for a
-specified clock hull. Indeed the necessary first
-membership \(v\in\operatorname{im}M_0\) requires
-\(p_0\mid v\). The polynomial \(v\) is a nonzero
-multiple of the squarefree clock product
+Its degree and derivative-anchor requirements are linear in
+the coefficients of \(q_0\). In particular
 \[
-                (X-x)D_LP_LP_S.
+ K_0(0)q_0'(0)+
+ (K_0'(0)-\Pi'(0)K_0(0)/\Pi(0))q_0(0)=0 .
 \]
-Consequently \(p_0\) itself is squarefree and all
-its roots are among these real labels. Coprimality
-with \(D_L\) removes that factor from the inventory.
-The degree test requires \(\deg p_0=2-\ell\).
-If \(\ell=1\), the only choice up to scale is \(X\);
-if \(\ell=0\), it is \(X(X-z)\), where \(z\ne0\)
-belongs to the remaining allowed hull labels.
-The case \(\ell=2\) cannot have \(p_0(0)=0\).
-A repeated origin root, or any nonreal root of
-\(p_0\), automatically forces the finite-scale
-alternative instead.
+If \(K_0(0)\ne0\), normalize \(q_0(0)=1\) by independent
+opposite scaling; the slope is fixed, leaving at most one
+candidate for \(r\ge1\), and at most one affine parameter for
+\(r=0\). Otherwise \(K_0'(0)=0\) is required, equivalent to
+origin multiplicity at least four for \(f_0\), since \(p_0\)
+has a simple zero there. Together with the first membership,
+this means the normalized first three derivatives of \(H_0\)
+and \(\Pi\) agree. In reciprocal moments, additionally
+\[
+          \sum_{H_0(z)=0}1/z^2=279,\quad
+          \sum_{H_0(z)=0}1/z^3=3933.
+\]
+The shifted Jacobi normalized derivatives \(-27,450,-4950\)
+and these power sums were verified by exact differentiation.
 
-The first membership test has a useful direct
-form for these finite choices. Write \(H_0=v/p_0\).
-The only possible anchored polynomial component is
-\[
-             f_0=H_0-\frac{H_0(0)}{\Pi(0)}\Pi .
-\]
-Its degree is at most six; the remaining requirements
-are precisely
-\[
- \begin{aligned}
- \Pi(0)H_0'(0)-H_0(0)\Pi'(0)&=0,\\
- \Pi(0)H_0'(a)-H_0(0)\Pi'(a)&=0
-                 &&(P_L(a)=0).
- \end{aligned}
-\]
-The equation at the origin is redundant if zero
-belongs to \(P_L\). Since \(v\) has a simple
-origin root and \(p_0\) cancels it, \(H_0(0)\ne0\).
-The first equation therefore becomes a relation
-among the remaining distinct clock labels:
-\[
- \sum_{H_0(z)=0}\frac1z
-       =-\frac{\Pi'(0)}{\Pi(0)}=27 .
-\]
-The value 27 is the logarithmic derivative of the
-same shifted Jacobi degree-six square-pool
-polynomial used above, not an extra assumption
-on the numerical coefficients of the tableau.
-The derivative tests at the complete-left labels
-likewise depend only on the fixed hull and choice
-of cancelled factors.
-
-Relatedly, if \(p_0(0)\ne0\) and the origin occurs
-in the forcing hull, the first membership is already
-impossible: if \(p_0\mid v\), the polynomial \(H_0\)
-then has a simple origin root, so that the unique
-anchored choice is \(f_0=H_0\) with \(f_0'(0)\ne0\).
-This applies irrespective of whether \(q_0(0)\)
-vanishes. Thus any generic-scale endpoint case
-either passes these finite clock-only tests or
-must have the origin outside the forcing hull.
-
-These conditions are exact first-membership tests;
-passing them does not by itself give the later
-invariance or an actual tableau.
-
-The second Krylov membership in this same finite
-factor case is a linear test on the opposite residual
-coefficient. The preceding clock-only tests determine
-\(f_0\) up to the fixed overall normalization. Since
-\(p_0,q_0\) are coprime, polynomial divisibility of
-\(M_1(f_0,\alpha_0)\) by \(p_0\) is equivalent to
-\[
-                  p_0\mid (X-x)D_L f_0'.
-\]
-In particular if the optional second root \(z\ne0,x\)
-of \(p_0\) is a split label, then \(f_0'(z)=0\)
-is an additional clock-only test. It is automatic
-for a complete-left root and unnecessary for \(z=x\).
-
-After this division put \(K_0=(X-x)D_L f_0'/p_0\).
-The next anchored polynomial must be
-\[
-       f_1=q_0K_0-\frac{q_0(0)K_0(0)}{\Pi(0)}\Pi .
-\]
-The necessary and sufficient conditions for this
-membership are now its degree bound and
-\(f_1'(a)=0\) for \(a=0\) and every complete-left
-label. They are all linear in the coefficients
-of \(q_0\). In particular its origin equation is
-\[
- K_0(0)q_0'(0)
-       +\left(K_0'(0)-\frac{\Pi'(0)}{\Pi(0)}K_0(0)\right)
-               q_0(0)=0.
-\]
-Here \(q_0(0)\ne0\). If \(K_0(0)\ne0\), the
-equation fixes the logarithmic derivative of
-\(q_0\) at zero. After normalizing \(q_0(0)=1\)
-(using the independent opposite fifth scaling),
-there is at most one candidate when \(r\ge1\),
-and at most one affine parameter when \(r=0\).
-If \(K_0(0)=0\), it instead requires \(K_0'(0)=0\).
-
-The latter exceptional clock condition also has
-a reciprocal-moment form. Since \(p_0\) has a simple
-origin root and \((X-x)D_L\) is nonzero there,
-\(K_0(0)=K_0'(0)=0\) holds precisely when
-\(f_0\) has vanishing multiplicity at least four.
-Since the first membership already gives equality
-of the normalized values and first derivatives
-of \(H_0\) and \(\Pi\), the additional two vanishing
-derivatives are equivalent to
-\[
- \sum_{H_0(z)=0}\frac1{z^2}=279,\qquad
- \sum_{H_0(z)=0}\frac1{z^3}=3933 .
-\]
-These exact integers follow from the first three
-logarithmic derivatives of the shifted Jacobi
-polynomial, whose normalized derivatives at zero
-are \(-27,450,-4950\); the values were checked by
-exact rational differentiation. Thus this exceptional
-second membership requires three clock reciprocal
-power sums to match the Jacobi hull. Passing these
-tests still requires subsequent memberships and
-the remaining actual tableau conditions.
+These are reductions of the two-nonpure scalar search, with no
+claim of a chart closure. The square condition, the remaining
+memberships if relevant, actual primitive equations, moment
+identities and chronology must still be imposed.
 
 #### Completion of bounded-gap two
 

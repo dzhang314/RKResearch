@@ -45,9 +45,12 @@ def anchor_screen(box,j,ids,en):
  a,b,c,d=box
  if not F(float(poles[j].h))<a<=b<c<=d<F(float(poles[j+1].l)):
   return ids
- I,coeff=g['I'],g['coeff']
  lower=(c-b)/(R(a)-R(d));upper=(d-a)/(R(b)-R(c))
- K=I(coeff(-upper).l,coeff(-lower).h)
+ return literal_anchor_screen(ids,en,-upper,-lower)
+
+def literal_anchor_screen(ids,en,klo,khi):
+ I,coeff=g['I'],g['coeff']
+ K=I(coeff(klo).l,coeff(khi).h)
  tau,lo,hi=en
  T=I(coeff(tau[0]).l,coeff(tau[1]).h)
  d1=coeff(F(1)-F(15,13)+F(45,143)-F(5,429))
@@ -65,7 +68,12 @@ def anchor_screen(box,j,ids,en):
   Fa,F1=at(A,[B,C,D]),at(B,[A,C,D]);tt=-T if ref else T
   E=Fa*(a-tt)*d1-F1*K*g['D5f'](a)
   J=Fx*(x-tt)*d1-F1*K*g['D5f'](x)
-  return ids[~(E.nz()|J.nz())]
+  h=a-1;b=1-s1;c=1-s2
+  Idiv=h*h*(-20*b*c-5*h*(2*b+2*c+b*c)-3*h*h*(2+b+c)-2*h*h*h)
+  # (D6(1+h)-D6(1))/h, exact shifted coefficients.
+  Ddiv=(((((h+6)*h+coeff(F(180,13)))*h+coeff(F(200,13)))*h+coeff(F(1200,143)))*h+coeff(F(288,143)))
+  Kdiv=Idiv*d1-F1*Ddiv
+  return ids[~(E.nz()|J.nz()|Kdiv.nz())]
  return np.union1d(one(False),one(True))
 if __name__=='__main__':
  j=int(sys.argv[1]);assert j in (2,3,4)

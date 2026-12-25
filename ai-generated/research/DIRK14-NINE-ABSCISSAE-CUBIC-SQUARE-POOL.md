@@ -15163,3 +15163,67 @@ boxes, and the next 858 in 20,146 boxes. Further
 base and supplementary replays are in progress.
 The augmented literal-anchor test has passed a small
 exact replay of five previously inconclusive boxes.
+
+#### Completion of bounded-gap three
+
+The full gap-three base cover terminated at 234,617
+visited boxes, with 6,964 inconclusive boxes
+(14,265 allocation entries), 76 delegated pole-tail
+boxes and no pending boxes. The inconclusive log was
+replayed in three consecutive batches:
+\[
+ \begin{array}{c|r|r}
+ \text{batch}&\text{logged boxes}&\text{refined boxes}\\
+ 1&1231&3723\\
+ 2&858&20146\\
+ 3&4875&37055
+ \end{array}
+\]
+Each refinement terminated with zero unresolved
+allocations; the concatenation of the three input
+batches was verified byte-for-byte against all
+6,964 `LEFT` records of the full base log. The
+earlier exact small-rectangle tail proof covers
+the 76 delegated boxes. This closes bounded gap
+three for both clock reflections in the remaining
+pure-forward placement.
+
+#### Divided literal-anchor residual
+
+For the positive-coupling cover, an interval box
+may approach the collision of the proper complete
+label \(a\) with the literal complete label \(1\).
+The forward correction equality at that pair
+contains a removable factor \(a-1\). Put
+\(h=a-1\), \(b=1-s_1\), \(c=1-s_2\).
+Because \(F'=60G\), the change of variable
+\(Z=1+h v\) gives the exact polynomial
+\[
+ \frac{F(a)-F(1)}{a-1}
+ =h^2\bigl(-20bc-5h(2b+2c+bc)
+                  -3h^2(2+b+c)-2h^3\bigr).
+\]
+Thus the additional necessary residual is
+\[
+ D_6(1)\frac{F(a)-F(1)}{a-1}
+ -F(1)\frac{D_6(a)-D_6(1)}{a-1}=0 .
+\]
+Evaluate both quotients as polynomials, not
+as interval divisions. The second is obtained
+directly from the Taylor coefficients of \(D_6\)
+at one. Actual proper and literal clocks are
+distinct, so the cancellation is justified even
+if the enclosing box contains the collision.
+
+Both polynomial formulas were independently
+checked by exact symbolic arithmetic. The secondary
+positive replay
+`tools/rk_terminal_left_positive_refine.py <full-log>`
+uses the original positive corner root enclosures,
+literal-pair correction equations (with the coupling
+interval of each box) and this divided residual.
+The negative triple supplementary runner also uses
+the divided residual whenever its strict gap guard
+permits the literal-anchor test. The first five
+previously inconclusive positive boxes were
+excluded without further bisection.

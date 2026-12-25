@@ -14792,3 +14792,100 @@ independent certificates; a fresh run without the
 variable still verifies the complete cover from scratch.
 On a short test, the restarted run reproduced the
 same terminal counts exactly.
+
+### Polynomial uniqueness in the remaining mixed inventories
+
+The decoupled primitive equations also admit a common
+uniqueness test for the smaller complete-pair counts.
+It is independent of the interval-cover calculation.
+
+Let \(F=JG\), with \(F(0)=F'(0)=0\). For fixed
+hulls, cubic coefficients and scalar parameters, the
+difference \(f\) of two forward solutions with the same
+square correction satisfies
+\[
+ c(X-x)D_L q_0 f'=p_0 f.
+\]
+Both \(f\) and \(f'\) have degree at most six and five
+respectively, and \(P_L\mid f'\).
+
+Here is an exact test for a possible nonzero polynomial
+difference. More generally, given nonzero polynomials
+\(P,Q\) over a characteristic-zero field, reduce their
+quotient to coprime numerator and denominator.
+A nonzero polynomial solution of \(Q f'=P f\) exists
+precisely when, over an algebraic closure, the reduced
+quotient has the form
+\[
+                 \frac P Q=\sum_{r\in S}\frac{m_r}{X-r},
+                 \qquad m_r\in\mathbb Z_{>0}.
+\]
+Indeed factor \(f\) and take its logarithmic derivative;
+conversely the product \(\prod_{r\in S}(X-r)^{m_r}\)
+has that derivative. If the coefficients are required
+in the original field, the multiplicities must be
+constant on conjugate roots (as already follows from
+the rational function being defined over the field).
+The space of polynomial solutions is at most one-dimensional:
+two nonzero solutions have quotient with zero derivative.
+The degree is \(\sum m_r\), and any prescribed anchor
+or derivative zero imposes a further explicit condition
+on the same product. In particular no polynomial part,
+repeated pole, or non-positive-integral residue is
+permitted.
+
+Apply this with
+\[
+             P=p_0,\qquad Q=c(X-x)D_Lq_0.
+\]
+The reduced denominator has degree at most \(3-\ell\),
+so there are at most that many distinct roots of a
+homogeneous difference. At zero the residue must be an
+integer at least two. In particular, if
+\(D_L(0)q_0(0)\ne0\), the forward solution with a fixed
+square correction is unique. If also \(p_0(0)\ne0\), the
+square correction itself is fixed by evaluation of the
+inhomogeneous equation at zero. If zero is split, then
+\(p_0(0)=0\) but \(q_0(0)\ne0\) by the split-pair law;
+also \(D_L(0)\ne0\) since it is a middle-clock factor
+or one. Thus fixing the square correction again leaves
+at most one solution, and allowing it to vary leaves at
+most one affine scalar degree of freedom.
+
+For example, in the \(\ell=r=1\) case, a homogeneous
+difference requires \(q_0=\gamma X\), \(\gamma\ne0\).
+Its only possible form with the required anchor is
+\[
+ f=\xi X^m(X-x)^n,\qquad m\ge2,\quad n\ge0,\quad
+ m+n\le6,
+\]
+where
+\[
+ p_0=c\gamma\bigl(m(X-x)+nX\bigr).
+\]
+If the complete left label is neither zero nor \(x\),
+then it must equal \(mx/(m+n)\), by evaluating \(f'\)
+there. Therefore the exceptional ratios in this
+inventory are a finite integer list, not arbitrary
+homogeneous quintics. The split-origin case cannot
+have this exception.
+
+The opposite primitive is handled by the same test
+with the anchor one. Put \(K=J^*H\), so \(H=-K'\).
+For two solutions with equal square correction their
+difference \(k\) satisfies
+\[
+ \left[\frac{\mu}{\lambda}(X-y)q_0
+       -\frac{\nu}{c\lambda}D_Rp_0\right] k'
+                 =-q_0 k.
+\]
+If the bracket is zero as a polynomial then the
+homogeneous solution is zero; otherwise the same
+logarithmic-derivative classification applies, with
+the multiplicity at one at least two. Its reduced
+denominator has degree at most \(3-r\).
+These arguments remove arbitrary homogeneous
+directions from the linear reconstruction in all
+five mixed inventories without discarding the rare
+exceptional ratios. They are a reduction, not a
+closure of those inventories.

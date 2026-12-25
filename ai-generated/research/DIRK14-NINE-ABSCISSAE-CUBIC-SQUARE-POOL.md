@@ -15126,3 +15126,40 @@ new multivariate nonlinear solve. Any remaining
 parameters must still satisfy the two primitive
 equations, norm and chronological constraints;
 this reconstruction is a necessary reduction only.
+
+The literal complete-left label supplies two additional
+well-scaled correction equations in this same corner
+refinement. Since \(F(a)D_6(1)=F(1)D_6(a)\) and
+\((a-\tau)D_6(a)=\kappa D_5(a)\), we have
+\[
+ \begin{aligned}
+ F(a)(a-\tau)D_6(1)&=F(1)\kappa D_5(a),\\
+ F(x)(x-\tau)D_6(1)&=F(1)\kappa D_5(x).
+ \end{aligned}
+\]
+They do not divide by either a small
+\(D_6\)-evaluation or a possibly small coupling.
+On a strict negative triple rectangle
+\(l\in[l_0,l_1],r\in[r_0,r_1]\), with
+\(l_1<r_0\) in the same open pole gap, let
+\(R=D_5/D_6\). Then \(R\) is strictly decreasing
+and the exact coupling magnitude is
+\(\delta=-\kappa=(r-l)/(R(l)-R(r))\).
+Hence a rational enclosure is
+\[
+ \frac{r_0-l_1}{R(l_0)-R(r_1)}
+ \le \delta\le
+ \frac{r_1-l_0}{R(l_1)-R(r_0)}.
+\]
+The two literal-anchor residuals can therefore be
+tested directly during the secondary replay, including
+the reflected orientation (which changes the sign of
+\(\tau\), but not \(\kappa\)). If the strict gap guard
+does not hold, retain the original screen.
+
+The first 1,231 inconclusive gap-three boxes were
+excluded by the earlier corner refinement in 3,723
+boxes, and the next 858 in 20,146 boxes. Further
+base and supplementary replays are in progress.
+The augmented literal-anchor test has passed a small
+exact replay of five previously inconclusive boxes.

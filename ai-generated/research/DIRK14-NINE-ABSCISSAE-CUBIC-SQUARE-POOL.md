@@ -14950,3 +14950,99 @@ and keeps exactly the logged allocation indices.
 An initial batch of 183 inconclusive boxes from
 gap four is fully excluded in 701 refined boxes.
 The full covers themselves remain pending.
+
+#### Coprime cubic coefficients and a common quotient parametrization
+
+The pair law gives a further reduction in every
+two-nonpure inventory: the two residual cubic
+coefficients \(p_0,q_0\) are **coprime**. Indeed a
+common root over an algebraic closure would be a root
+of \(P_S\), by
+\[
+             gq_0+hp_0+\Sigma p_0q_0=\lambda P_S.
+\]
+All roots of this split hull are real and simple. At
+such a common root the actual zero reads would force
+\(g=h=0\), making the left side divisible by the
+square of that root's linear factor, a contradiction.
+Consequently, in the earlier factor allocation of
+the interpolant \(B_1=\eta p_0q_0\), each irreducible
+factor, including its entire multiplicity, must be
+assigned to just one of the two coefficients.
+
+Reduce the pair law modulo each coefficient. Since
+the other coefficient is invertible in that quotient,
+one obtains
+\[
+ \gcd(g,p_0)=\gcd(P_S,p_0),\qquad
+ \gcd(h,q_0)=\gcd(P_S,q_0)
+\]
+with monic greatest common divisors. This identifies
+the full common factors of each scalar/cubic pair,
+including multiplicities. In particular these common
+factors are squarefree and disjoint.
+
+Write \(L_0=\gcd(P_S,p_0)\), \(R_0=\gcd(P_S,q_0)\).
+At a root of \(p_0\) outside the split hull, the
+scalar value \(g\) is nonzero, so the forward norm
+equals \(g^2\ne0\). The norm identity
+\(\operatorname{Nm}(v)=P_SD_L U\) therefore gives
+\[
+ \gcd(p_0,D_L)=1,\qquad
+ \{z:p_0(z)=U(z)=0\}=\{z:L_0(z)=0\}.
+\]
+For the latter equality, every common root on the
+split hull makes the norm vanish to at least second
+order, so \(L_0\mid U\). Reflection gives the
+corresponding statements for \(q_0,D_R,V,R_0\).
+These identities hold even for nonreal roots
+of the cubic coefficients.
+
+The complete pair law can now be imposed by a
+Chinese remainder calculation. Define \(g_0\) as
+the remainder of \(P_S q_0^{-1}\) modulo \(p_0\),
+and \(h_0\) as the remainder of \(P_S p_0^{-1}\)
+modulo \(q_0\). For a nonzero constant modulus the
+remainder is zero. Then
+\[
+ \Sigma_0=\frac{P_S-g_0q_0-h_0p_0}{p_0q_0}
+\]
+is a polynomial by coprimality, and precisely all
+solutions of the pair law with fixed \(\lambda\) have
+the form
+\[
+ g=\lambda g_0+p_0 R_g,\quad
+ h=\lambda h_0+q_0 R_h,\quad
+ \Sigma=\lambda\Sigma_0-R_g-R_h.
+\]
+This uses only the two reduced scalar quotient
+polynomials \(R_g,R_h\); no independent cubic sum
+remains. In the full-degree case
+\(\deg p_0=2-\ell,\deg q_0=2-r\), both quotient
+polynomials and \(\Sigma_0\) have degree at most
+three. In deficient-degree cases the original
+degree-three condition on \(\Sigma\) is a simple
+linear restriction on the coefficients of these
+quotients, not another nonlinear equation.
+
+This parametrization handles pure constant
+residuals, split endpoint factors, irreducible
+quadratics and repeated roots without a separate
+case-by-case division. The actual constant product,
+primitive equations and chronology remain separate.
+
+#### Completion of bounded-gap four
+
+The full terminal-left gap-four cover
+(`check-dirk14-pure-forward-terminal-left-rank.py triple 30 4`)
+terminated after 107,891 visited boxes, with 456
+inconclusive boxes carrying 1,314 allocation entries
+and 57 boxes delegated to the previously excluded
+small pole rectangle. The final log contains exactly
+456 `LEFT` records. Replaying the full log with
+`rk_negative_triple_corner.py 4 <full-log>` visits
+2,334 refined boxes with zero unresolved allocations.
+Together with the earlier exact tail replay, this
+closes gap four in this placement, for both reflected
+clock orientations. It does not exclude the other
+bounded gaps or positive/projective regions.

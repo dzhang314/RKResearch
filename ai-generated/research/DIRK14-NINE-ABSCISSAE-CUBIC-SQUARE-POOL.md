@@ -14889,3 +14889,64 @@ directions from the linear reconstruction in all
 five mixed inventories without discarding the rare
 exceptional ratios. They are a reduction, not a
 closure of those inventories.
+
+#### Monotone corner refinement for a negative-coupling triple
+
+The negative right-pair cover has now completed with
+35,625 boxes and no unresolved allocations. The
+bounded-gap covers can be sharpened further when a
+small box approaches a pole and independent residue
+intervals become too wide.
+
+Let \(l<r\) lie in the same bounded pole gap, and
+write the equation for the five remaining roots as
+\[
+ S(z)=\sum_i\frac{\rho_i}
+             {(l-\lambda_i)(r-\lambda_i)(z-\lambda_i)}=0.
+\]
+All residues are positive. There is exactly one root
+in each of the five bounded gaps. On a parameter
+rectangle where the middle root \(w\) of this particular
+gap satisfies \(l<w<r\) throughout, we have
+\(S(l)>0>S(r)\). At any root \(z\),
+\[
+ \frac{\partial z}{\partial l}
+ =\frac{S(l)}{(z-l)S'(z)},\qquad
+ \frac{\partial z}{\partial r}
+ =\frac{S(r)}{(z-r)S'(z)}.
+\]
+These follow by differentiating the rational function;
+for example
+\(\partial_l S(z)=-(S(l)-S(z))/(z-l)\).
+Also \(S'(z)<0\) identically. Therefore the roots in
+gaps to the left of the selected gap increase with
+\(l\) and decrease with \(r\); the roots to its right
+decrease with \(l\) and increase with \(r\); the middle
+root decreases with both variables. The extrema are
+thus enclosed by only four exact corner polynomials.
+No monotonicity is asserted across a pole or when the
+middle-root ordering has not been proved throughout
+the rectangle.
+
+The existing residue enclosure certifies that strict
+ordering before the new corner test is used.
+At each corner, recover the rational Jacobi parameters
+from \(l,r\), divide the septic by \((Z-l)(Z-r)\),
+and bracket all five roots of the residual polynomial
+by exact rational signs. Intersect these bounds with
+the original intervals. The sum of the seven roots
+is \(\tau\), so summing the refined rational endpoint
+bounds also gives a tighter enclosure of that
+parameter. This avoids cancellation in the residue
+weighted mean.
+
+The supplementary runner
+`tools/rk_negative_triple_corner.py` replays any
+logged inconclusive bounded-gap boxes with this
+refinement and further bisection. It enlarges every
+printed binary64 box endpoint outward (the branching
+driver's original rational endpoints are enclosed)
+and keeps exactly the logged allocation indices.
+An initial batch of 183 inconclusive boxes from
+gap four is fully excluded in 701 refined boxes.
+The full covers themselves remain pending.

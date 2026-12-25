@@ -1,0 +1,62 @@
+"""Refine logged bounded-gap triple boxes by monotone corner brackets.
+
+Arguments: gap (2, 3 or 4), full-cover log, optional extra bisection depth.
+Use only logs from the terminal-left rank runner at a verified revision.
+The logged binary64 endpoints are enlarged outward before replay.
+"""
+import sys, pathlib, runpy, ast
+from fractions import Fraction as F
+from functools import lru_cache
+import numpy as np
+p=pathlib.Path(__file__).resolve().with_name('check-dirk14-pure-forward-terminal-left-rank.py')
+g={'__file__':str(p)};exec(p.read_text().split('mode=sys.argv[1]')[0],g)
+ng=runpy.run_path(str(p.with_name('check-dirk14-negative-triple-pair.py')))
+core=ng['core'];D6,D5,pol,poles,bracket=[core[k] for k in ('D6','D5','pol','poles','pole_brackets')]
+def R(z):return pol(D5,z)/pol(D6,z)
+def div(a,z):
+ q=[a[0]]
+ for c in a[1:]:q.append(c+z*q[-1])
+ assert q.pop()==0;return q
+@lru_cache(None)
+def corner(l,r):
+ delta=(r-l)/(R(l)-R(r));tau=l+delta*R(l)
+ T=[F(0)]*8
+ for i,c in enumerate(D6): T[i]+=c;T[i+1]-=tau*c
+ for i,c in enumerate(D5): T[i+2]+=delta*c
+ br=bracket(div(div(T,l),r));assert len(br)==5
+ return np.array([v.l for v in br]),np.array([v.h for v in br])
+def bounds(box,j):
+ en=ng['bounds'](box,j)
+ if en is None:return None
+ a,b,c,d=box;old,lo,hi=en
+ if not (F(float(poles[j].h))<a<=b<c<=d<F(float(poles[j+1].l)) and b<F(float(lo[j+1])) and F(float(hi[j+1]))<c):return en
+ ac,ad,bc,bd=[corner(l,r) for l,r in ((a,c),(a,d),(b,c),(b,d))]
+ L=np.r_[ad[0][:j],float(a),bd[0][j],float(c),bc[0][j+1:]]
+ H=np.r_[bc[1][:j],float(b),ac[1][j],float(d),ad[1][j+1:]]
+ # Outward enclose conversion of exact rational endpoints and sum for tau.
+ L[j]=core['coeff'](a).l;L[j+2]=core['coeff'](c).l
+ H[j]=core['coeff'](b).h;H[j+2]=core['coeff'](d).h
+ lo=np.maximum(L,lo);hi=np.minimum(H,hi)
+ assert np.all(lo<=hi)
+ tlo=sum(map(lambda z:F(float(z)),lo));thi=sum(map(lambda z:F(float(z)),hi))
+ return (max(old[0],tlo),min(old[1],thi),F(0),F(0)),lo,hi
+if __name__=='__main__':
+ j=int(sys.argv[1]);assert j in (2,3,4)
+ f=pathlib.Path(sys.argv[2]);depth=int(sys.argv[3]) if len(sys.argv)>3 else 10;pairs=[]
+ for line in f.read_text().splitlines():
+  if not line.startswith('LEFT '):continue
+  x,y=line[5:].split(') [',1);box=ast.literal_eval(x+')');roles=ast.literal_eval('['+y)
+  q=tuple(F(float(np.nextafter(z,-np.inf if k%2==0 else np.inf))) for k,z in enumerate(box))
+  pairs.append((q,np.array([np.flatnonzero(np.all(g['alloc']==r,axis=1))[0] for r in roles]),0))
+ total=unresolved=0;initial=len(pairs)
+ while pairs:
+  box,ids,d=pairs.pop();total+=1
+  en=bounds(box,j)
+  if en is None:continue
+  rr=g['screen'](en[0],ids,en[1],en[2])
+  if not len(rr):continue
+  if d==depth:unresolved+=1;print('LEFT',tuple(map(float,box)),g['alloc'][rr].tolist(),flush=True);continue
+  q=d%2*2;m=(box[q]+box[q+1])/2;A=list(box);B=list(box);A[q+1]=m;B[q]=m
+  pairs.extend((tuple(v),rr,d+1) for v in (A,B))
+ print('gap',j,'initial',initial,'boxes',total,'unresolved',unresolved,flush=True)
+ sys.exit(bool(unresolved))

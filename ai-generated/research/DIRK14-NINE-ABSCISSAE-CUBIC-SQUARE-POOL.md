@@ -14618,3 +14618,96 @@ implements this reduction with the same hull
 enclosures. The last placement is not yet
 excluded; some narrow opposite-pole limiting
 boxes still require stronger tests.
+
+#### Linear moment tests and the zero-coupling degeneration
+
+The two anchor conditions can also be imposed
+without selecting either complete-right clock as
+a pivot. In the preceding notation, the actual
+opposite primitive \(W\), with its correction
+scale left free, belongs to the two-dimensional
+span of
+\[
+ W_0=B(A_0+A_1(Z-1))+L^2D_6,qquad
+ W_1=B(Z-1)^2.
+\]
+Both satisfy the two anchor conditions exactly.
+The two derivative evaluations at \(t,u\) and
+the seven linear moment functionals
+\[
+ \int F\,W,\ \int ZF\,W,\quad
+ \int Z^jG\,W\ (0\le j\le2),\quad
+ \int (DG)'W,\ \int (ZDG)'W
+\]
+are required to vanish, where
+\(D=(Z-x)(Z-y)\). The last two follow from the
+shifted-fifth identities by integration by parts;
+\(G(-1)=0,W(1)=0\).
+All two-by-two minors of the two functional
+evaluation columns must therefore vanish. This
+avoids selecting a small denominator even if
+two clock labels are almost coincident.
+
+There is a substantive degeneration at zero
+coupling: if all four roots of \(B\) are roots
+of \(D_6\), the choice \(K=-D_6\) formally
+gives \(W=0\). This is prohibited for an actual
+nonzero opposite fifth, but the homogeneous moment
+matrix alone may fail to distinguish its limiting
+direction. A better test rescales before taking
+the limit.
+
+Write the full proper septic as
+\(T=B Q_R\), where
+\(Q_R=(Z-a)(Z-s_1)(Z-s_2)\).
+Since \(T=(Z-\tau)D_6-\kappa D_5\),
+the actual nonzero-coupling model satisfies
+\[
+ \widetilde W=(Z-\tau)W/\kappa=B V+D_5,
+ \qquad V=((Z-\tau)Q_2+Q_R)/\kappa .
+\]
+Here \(V\) has degree at most three, with
+\(\widetilde W(1)=\widetilde W'(1)=0\).
+It cannot acquire the same zero-polynomial
+degeneration at \(\kappa=0\) on a distinct-clock
+limit where \(B\) divides \(D_6\), since \(B\)
+does not then divide \(D_5\).
+
+Define \(A_0,A_1\) by the previous anchor formulas
+with \(D_5\) replacing \(D_6\). The rescaled
+model with its scale free is in the span of
+\[
+ B(A_0+A_1(Z-1))+L^2D_5,\quad
+ B(Z-1)^2,\quad B(Z-1)^3 .
+\]
+On these three columns require the following six
+linear functionals to vanish:
+\[
+ \begin{gathered}
+ (t-\tau)\widetilde W'(t)-\widetilde W(t),\quad
+ (u-\tau)\widetilde W'(u)-\widetilde W(u),\quad
+ \widetilde W(\tau),\\
+ \int F\widetilde W,\quad
+ \int G\widetilde W,\quad
+ \int ZG\widetilde W .
+ \end{gathered}
+\]
+The first two follow from \(W'(t)=W'(u)=0\);
+the third is immediate from the rescaling;
+the three moments follow from the paired
+unshifted moments. All three-by-three minors
+are consequently zero on an actual configuration.
+The derivation never divides by a clock difference
+whose interval may contain zero. All moment
+integrals here have polynomial degree at most
+13, so seven-point Gauss-Legendre quadrature
+evaluated on exact rationally bracketed nodes
+and outward-enclosed weights suffices.
+
+The shared prototype
+`tools/check-dirk14-pure-forward-terminal-left-rank.py`
+uses this shifted rank test for finite parameter
+boxes, and the unshifted two-column rank test
+for projective boxes. This is a new necessary
+test for the remaining placement, not yet its
+complete exclusion.

@@ -15324,3 +15324,59 @@ laws, actual rooted moment identities and chronology
 still require verification. This is a scalar
 reconstruction equivalence, not a tableau existence
 criterion.
+
+#### Square test for reconstructing the common cubic law
+
+The norm formulation also permits reconstruction in
+the opposite direction. Fix the clock hull and the
+coprime residual coefficients \(p_0,q_0\), the nonzero
+pair scale \(\lambda\), and the square-pool polynomial
+\(\Pi\). Specify just the norm quotients \(U,V\).
+Write \(a=D_LU, b=D_RV\). The split-hull identity
+forces the polynomial
+\[
+ T=\frac{\lambda^2P_S-aq_0^2-bp_0^2}{p_0q_0}.
+\]
+Reject the candidate unless division is exact and
+\(\deg T\le3\). Indeed \(T=2\omega+\lambda\Sigma\).
+The norm product now forces
+\[
+ \lambda^2\Sigma^2=T^2-4ab+4\lambda^2\Pi .
+\]
+The right side must be a polynomial square; a
+nonzero polynomial square has precisely two square
+roots over the reals, differing only in sign.
+Consequently there are at most two choices of the
+common cubic sum, rather than an independent cubic
+polynomial to search. For each choice,
+\[
+ \omega=(T-\lambda\Sigma)/2,\qquad
+ g=(\omega p_0+aq_0)/\lambda,\qquad
+ h=(\omega q_0+bp_0)/\lambda .
+\]
+
+Conversely these formulas, whenever the division
+and square tests pass, satisfy the four pair and
+norm identities exactly:
+\[
+ \begin{aligned}
+ gq_0+hp_0+\Sigma p_0q_0&=\lambda P_S,\\
+ gh-\Pi p_0q_0&=P_S\omega,\\
+ g^2+\Sigma gp_0+\Pi p_0^2&=P_Sa,\\
+ h^2+\Sigma hq_0+\Pi q_0^2&=P_Sb .
+ \end{aligned}
+\]
+This follows by expanding the displayed formulas;
+all four identities have also been checked by exact
+symbolic substitution. The two choices, if distinct,
+are related by changing the sign of the cubic sum
+and shifting both scalars by the corresponding cubic
+coefficient; they must still be tested separately
+against the primitive and actual chronology laws.
+This equivalence concerns only the scalar pair and
+norm equations, with the original degree and
+nonvanishing constraints retained. In combination
+with the endpoint rank-one projections it eliminates
+both independent scalar fifths, the common cubic
+sum, and the primitive scales from a search over
+the norm quotients and cubic coefficient factors.

@@ -1,0 +1,359 @@
+{
+  "runs": 474,
+  "runs80": 342,
+  "matched_precision_runs": 132,
+  "cases": {
+    "affine": {
+      "shared": {
+        "runs": 21,
+        "accepted": 1067,
+        "rejected": 70,
+        "false_accepts": 0,
+        "max_local_ratio": 0.005449554893142873,
+        "min_error": 1.2311954628683107e-30,
+        "target_work": {
+          "9": 48,
+          "12": 94,
+          "16": 204,
+          "20": 444,
+          "24": 892
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 313,
+        "rejected": 38,
+        "false_accepts": 0,
+        "max_local_ratio": 0.9950692168647939,
+        "min_error": 5.707220381332671e-26,
+        "target_work": {
+          "9": 141,
+          "12": 234,
+          "16": 468,
+          "20": 1078,
+          "24": 2300
+        }
+      }
+    },
+    "decay32": {
+      "shared": {
+        "runs": 21,
+        "accepted": 9348,
+        "rejected": 66,
+        "false_accepts": 0,
+        "max_local_ratio": 0.020737166279390973,
+        "min_error": 2.2659637721986962e-30,
+        "target_work": {
+          "9": 271,
+          "12": 541,
+          "16": 1325,
+          "20": 4461,
+          "24": 9484
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 3138,
+        "rejected": 54,
+        "false_accepts": 0,
+        "max_local_ratio": 0.5883057576711701,
+        "min_error": 7.839919691338417e-27,
+        "target_work": {
+          "9": 798,
+          "12": 1408,
+          "16": 2489,
+          "20": 6671,
+          "24": 18514
+        }
+      }
+    },
+    "exponential": {
+      "shared": {
+        "runs": 21,
+        "accepted": 1025,
+        "rejected": 21,
+        "false_accepts": 0,
+        "max_local_ratio": 0.0006661394739059734,
+        "min_error": 1.1162416302612348e-31,
+        "target_work": {
+          "9": 48,
+          "12": 64,
+          "16": 144,
+          "20": 383,
+          "24": 830
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 302,
+        "rejected": 10,
+        "false_accepts": 0,
+        "max_local_ratio": 0.7338839059015092,
+        "min_error": 2.0280555939534223e-25,
+        "target_work": {
+          "9": 141,
+          "12": 188,
+          "16": 423,
+          "20": 939,
+          "24": 2677
+        }
+      }
+    },
+    "forced_0.1": {
+      "shared": {
+        "runs": 6,
+        "accepted": 293,
+        "rejected": 16,
+        "false_accepts": 2,
+        "max_local_ratio": 11.58907653017445,
+        "min_error": 1.284018078932421e-25,
+        "target_work": {
+          "9": 94,
+          "12": 189,
+          "16": 429,
+          "20": 1132,
+          "24": 3036
+        }
+      },
+      "doubling": {
+        "runs": 6,
+        "accepted": 131,
+        "rejected": 4,
+        "false_accepts": 0,
+        "max_local_ratio": 0.32781640795821687,
+        "min_error": 2.1147124571517356e-25,
+        "target_work": {
+          "9": 188,
+          "12": 329,
+          "16": 704,
+          "20": 1503,
+          "24": 3476
+        }
+      }
+    },
+    "forced_1": {
+      "shared": {
+        "runs": 6,
+        "accepted": 526,
+        "rejected": 21,
+        "false_accepts": 0,
+        "max_local_ratio": 0.6291782116438439,
+        "min_error": 1.7362014881872542e-26,
+        "target_work": {
+          "9": 172,
+          "12": 172,
+          "16": 748,
+          "20": 1996,
+          "24": 5451
+        }
+      },
+      "doubling": {
+        "runs": 6,
+        "accepted": 145,
+        "rejected": 7,
+        "false_accepts": 0,
+        "max_local_ratio": 0.8674695933301982,
+        "min_error": 2.8598832272739247e-25,
+        "target_work": {
+          "9": 234,
+          "12": 329,
+          "16": 751,
+          "20": 1737,
+          "24": 3945
+        }
+      }
+    },
+    "forced_1e-3": {
+      "shared": {
+        "runs": 6,
+        "accepted": 168,
+        "rejected": 11,
+        "false_accepts": 21,
+        "max_local_ratio": 340.7071305700258,
+        "min_error": 3.95717462784004e-24,
+        "target_work": {
+          "9": 141,
+          "12": 141,
+          "16": 653,
+          "20": 1709,
+          "24": null
+        }
+      },
+      "doubling": {
+        "runs": 6,
+        "accepted": 138,
+        "rejected": 4,
+        "false_accepts": 0,
+        "max_local_ratio": 0.3139447769483241,
+        "min_error": 2.172306389115499e-25,
+        "target_work": {
+          "9": 188,
+          "12": 329,
+          "16": 751,
+          "20": 1597,
+          "24": 3664
+        }
+      }
+    },
+    "forced_1e-6": {
+      "shared": {
+        "runs": 6,
+        "accepted": 84,
+        "rejected": 11,
+        "false_accepts": 75,
+        "max_local_ratio": 320519.78733384894,
+        "min_error": 9.468351598093428e-22,
+        "target_work": {
+          "9": 94,
+          "12": 157,
+          "16": 333,
+          "20": 829,
+          "24": null
+        }
+      },
+      "doubling": {
+        "runs": 6,
+        "accepted": 138,
+        "rejected": 4,
+        "false_accepts": 0,
+        "max_local_ratio": 0.3138107302174362,
+        "min_error": 2.171473643352271e-25,
+        "target_work": {
+          "9": 188,
+          "12": 329,
+          "16": 751,
+          "20": 1597,
+          "24": 3664
+        }
+      }
+    },
+    "logistic": {
+      "shared": {
+        "runs": 21,
+        "accepted": 545,
+        "rejected": 35,
+        "false_accepts": 0,
+        "max_local_ratio": 0.0014766966861326453,
+        "min_error": 1.0188649592037948e-31,
+        "target_work": {
+          "9": 48,
+          "12": 63,
+          "16": 110,
+          "20": 175,
+          "24": 461
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 168,
+        "rejected": 28,
+        "false_accepts": 0,
+        "max_local_ratio": 0.9935966326194168,
+        "min_error": 3.69227115223164e-26,
+        "target_work": {
+          "9": 141,
+          "12": 187,
+          "16": 327,
+          "20": 422,
+          "24": 1172
+        }
+      }
+    },
+    "oscillator": {
+      "shared": {
+        "runs": 21,
+        "accepted": 1003,
+        "rejected": 21,
+        "false_accepts": 0,
+        "max_local_ratio": 0.0004661537777403223,
+        "min_error": 8.707949151576043e-32,
+        "target_work": {
+          "9": 48,
+          "12": 64,
+          "16": 144,
+          "20": 383,
+          "24": 814
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 300,
+        "rejected": 11,
+        "false_accepts": 0,
+        "max_local_ratio": 0.45271064624442603,
+        "min_error": 1.502061262779002e-25,
+        "target_work": {
+          "9": 141,
+          "12": 188,
+          "16": 423,
+          "20": 939,
+          "24": 2630
+        }
+      }
+    },
+    "quadrature_exp": {
+      "shared": {
+        "runs": 21,
+        "accepted": 63,
+        "rejected": 0,
+        "false_accepts": 23,
+        "max_local_ratio": 164395622615.75342,
+        "min_error": 1.2803973605968817e-15,
+        "target_work": {
+          "9": 48,
+          "12": 48,
+          "16": null,
+          "20": null,
+          "24": null
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 130,
+        "rejected": 4,
+        "false_accepts": 0,
+        "max_local_ratio": 0.43088880288823495,
+        "min_error": 3.8638127838997335e-26,
+        "target_work": {
+          "9": 141,
+          "12": 141,
+          "16": 188,
+          "20": 282,
+          "24": 798
+        }
+      }
+    },
+    "quadrature_t10": {
+      "shared": {
+        "runs": 21,
+        "accepted": 63,
+        "rejected": 0,
+        "false_accepts": 43,
+        "max_local_ratio": 8.092937078206963e+17,
+        "min_error": 7.447322076226185e-09,
+        "target_work": {
+          "9": null,
+          "12": null,
+          "16": null,
+          "20": null,
+          "24": null
+        }
+      },
+      "doubling": {
+        "runs": 21,
+        "accepted": 412,
+        "rejected": 14,
+        "false_accepts": 0,
+        "max_local_ratio": 0.3407456950050723,
+        "min_error": 2.1714728107332595e-25,
+        "target_work": {
+          "9": 141,
+          "12": 235,
+          "16": 610,
+          "20": 1315,
+          "24": 3664
+        }
+      }
+    }
+  }
+}

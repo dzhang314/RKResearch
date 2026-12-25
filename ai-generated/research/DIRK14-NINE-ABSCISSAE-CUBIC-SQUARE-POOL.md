@@ -15578,3 +15578,40 @@ Positive-coupling and projective covers remain
 in progress. This is still a scoped exact
 interval exclusion, not a global DIRK stage
 bound or a Lean certificate.
+
+#### Completion of the bounded positive-coupling cover
+
+In this same terminal-left placement,
+\(\texttt{check-dirk14-pure-forward-terminal-left-rank.py wide8 30}\)
+completed the full rectangle
+\(|\tau|\le8,\ 0<\kappa\le8\), including the
+zero-coupling edge for interval evaluation and both
+clock reflections. The base cover visited 734,219
+boxes, leaving 6,767 inconclusive boxes with 10,471
+allocation entries and an empty checkpoint stack.
+The 6,767 inconclusive lines are distinct; the nine
+supplementary input batches concatenate byte-for-byte
+to this log (SHA-256
+\(\texttt{40b04ccbe01a74d9acdea38c66f931ff70c20be8b712d2404f984e4d662482d9}\)).
+All were excluded by the positive corner refinement:
+\[
+ \begin{array}{c|r|r}
+ \text{batch}&\text{logged boxes}&\text{refined boxes}\\
+ 1&1068&15784\\
+ 2&1041&11967\\
+ 3&90&578\\
+ 4&422&2670\\
+ 5&1272&9710\\
+ 6&1177&6905\\
+ 7&8&54\\
+ 8&521&3381\\
+ 9&1168&4028\\ \hline
+ \text{total}&6767&55077
+ \end{array}
+\]
+Every batch of
+\(\texttt{rk_terminal_left_positive_refine.py}\) terminated
+with zero unresolved allocations. The positive-coupling
+projective exterior and the remaining negative projective
+region still require their complete covers. This result
+does not change the unrestricted stage-count interval.

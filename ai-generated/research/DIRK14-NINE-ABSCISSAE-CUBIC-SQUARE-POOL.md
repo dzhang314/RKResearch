@@ -15446,3 +15446,91 @@ cubic sum or primitive scaling parameters need
 be introduced into this affine search. The square
 test, the endpoint projections, and the remaining
 actual conditions are nonlinear restrictions of it.
+
+#### A finite-scale test for the forward primitive
+
+There is another way to use the decoupled forward
+equation before the nonlinear norm tests. For fixed
+hulls, residual cubic coefficients and \(\lambda\ne0\),
+the nonzero forward scale \(c\) is either confined to
+a finite algebraic list, or a specified finite-dimensional
+linear invariance condition must hold.
+
+Let \(\mathcal V\) consist of polynomials \(f\) of
+degree at most six with \(f(0)=f'(0)=0\) and
+\(P_L\mid f'\). Use the unknown \((f,\alpha)\) in
+\(\mathcal V\oplus\mathbb R\), writing \(f=JG\).
+The forward equation is exactly
+\[
+ (M_0-cM_1)(f,\alpha)=c v,
+\]
+where the maps into the polynomial coefficient space are
+\[
+ \begin{aligned}
+ M_0(f,\alpha)&=p_0(f-\alpha\Pi),\\
+ M_1(f,\alpha)&=(X-x)D_Lq_0 f',\\
+ v&=-\lambda(X-x)D_LP_LP_S.
+ \end{aligned}
+\]
+The map \(M_0\) is injective: evaluation of
+\(f-\alpha\Pi=0\) at zero gives \(\alpha=0\),
+and hence \(f=0\). The domain dimension is \(d=7-\deg\operatorname{lcm}(X,P_L)\le6\), by differentiation and integration with the fixed anchor. A consistent system at nonzero
+\(c\) requires all order-\((d+1)\) minors of
+\([M_0-cM_1\mid v]\) to vanish. Each such minor
+has degree at most \(d\) in \(c\).
+
+In particular if \(v\notin\operatorname{im}M_0\)
+then at least one minor is nonzero at \(c=0\).
+That polynomial leaves at most \(d\) possible
+real scales; test its roots in the original system.
+A cheap sufficient test is
+\[
+             p_0\nmid (X-x)D_LP_LP_S.
+\]
+Even if division is exact, the anchor and derivative
+conditions for the quotient give the complete linear
+test \(v\in\operatorname{im}M_0\).
+
+The following finite procedure decides whether any
+nonzero minor exists, including when the initial
+membership test passes. Starting with \(v\), attempt
+to solve successively
+\[
+ M_0 z_0=v,\qquad M_0 z_{j+1}=M_1z_j .
+\]
+Each solution, if it exists, is unique. If one fails
+before the vectors \(z_0,\ldots,z_j\) become linearly
+dependent, the augmented pencil has a nonzero
+maximal minor. To see this, choose a square minor
+of \(M_0\) with nonzero determinant. That minor
+defines a unique formal power series solution of
+the corresponding rows of
+\((M_0-cM_1)z=v\). Consistency of all rows is
+equivalent to existence of all the displayed series
+coefficients. A failed coefficient thus proves
+inconsistency over \(\mathbb R(c)\), so a nonzero
+augmented minor exists.
+
+Conversely if a linear dependence first occurs
+among the constructed \(z_j\), the span of the
+preceding independent vectors is invariant under
+\(M_0^{-1}M_1\): the preceding images and the
+last image are precisely the next vectors in the
+sequence. On that span the pencil has a rational
+solution for generic \(c\), by inverting the square
+operator \(I-cM_0^{-1}M_1\). All augmented minors
+then vanish identically. The procedure terminates
+after at most \(d+1\) membership tests, without
+computing large symbolic determinants. Exceptional
+singular scales can still be tested directly.
+
+This supplies a finite algebraic forward-scale
+enumeration whenever the invariance condition
+fails, and a rational parametrization of the
+forward primitive in the complementary case.
+The opposite fifth can subsequently be reconstructed
+by the earlier modular tests. All remaining actual
+conditions must be imposed; neither outcome alone
+excludes the tableau. Small exact rational pencil
+tests confirm the immediate-failure, delayed-failure
+and invariant cases.

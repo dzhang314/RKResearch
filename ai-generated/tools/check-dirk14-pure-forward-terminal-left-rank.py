@@ -39,7 +39,7 @@ def D6p(z):
  q=6*z
  for i,c in enumerate([F(-60,13),F(0),F(90,143),F(0)]):q=q*z+coeff(c)
  return q
-def check(a,x,y,t,u,s1,s2):
+def check(a,x,y,t,u,s1,s2,tau_pair=None):
  # forward correction at complete labels a,1 and middle x
  A,B,C,D=a+1,2,s1+1,s2+1
  E1=A+B+C+D;E2=A*B+A*C+A*D+B*C+B*D+C*D
@@ -53,7 +53,11 @@ def check(a,x,y,t,u,s1,s2):
  Fa,F1,Fx=at(A,[B,C,D]),at(B,[A,C,D]),J(x)
  d1=coeff(F(1)-F(15,13)+F(45,143)-F(5,429))
  # avoid I * H ordering by always starting dynamic term
- return [Fa*D6(x)-Fx*D6(a),F1*D6(x)-Fx*d1,Fa*d1-F1*D6(a)]
+ eq=[Fa*D6(x)-Fx*D6(a),F1*D6(x)-Fx*d1,Fa*d1-F1*D6(a)]
+ if tau_pair is not None:
+  n,d=tau_pair
+  eq.append(Fa*(a*d-n)*D5f(x)-Fx*(x*d-n)*D5f(a))
+ return eq
 def initgauss(bracket):
  c=[F(429,16),F(0),F(-693,16),F(0),F(315,16),F(0),F(-35,16),F(0)]
  nodes=bracket(c)
@@ -108,7 +112,7 @@ def primitive(a,x,y,t,u,s1,s2,tau=None,tau_pair=None):
  for i,j in it.combinations(range(len(rows)),2):
   eq.append(rows[i][0]*rows[j][1]-rows[i][1]*rows[j][0])
  return eq
-def shifted(a,x,y,t,u,s1,s2,tau):
+def shifted(a,x,y,t,u,s1,s2,tau=None,tau_pair=None):
  # (Z-tau)W/kappa = B0 V + D5, with V cubic.
  B0=polyroots(x,y,t,u);L=(1-x)*(1-y)*(1-t)*(1-u);Lp=peval(der(B0),1)
  D51=coeff(F(1)-F(10,11)+F(5,33));D5p1=coeff(F(5)-F(30,11)+F(5,33))
@@ -117,20 +121,35 @@ def shifted(a,x,y,t,u,s1,s2,tau):
  rows=[]
  for z,dt in [(t,(t-x)*(t-y)*(t-u)),(u,(u-x)*(u-y)*(u-t))]:
   R=z-1
-  rows.append([(z-tau)*(dt*(A0+A1*R)+L*L*D5p(z))-L*L*D5f(z),(z-tau)*dt*R*R,(z-tau)*dt*R*R*R])
+  n,d=(tau,1) if tau_pair is None else tau_pair
+  S=z*d-n
+  rows.append([S*(dt*(A0+A1*R)+L*L*D5p(z))-L*L*D5f(z)*d,S*dt*R*R,S*dt*R*R*R])
  def W(z):
   Bv=(z-x)*(z-y)*(z-t)*(z-u);R=z-1
   return [Bv*(A0+A1*R)+L*L*D5f(z),Bv*R*R,Bv*R*R*R]
- rows.append(W(tau))
+ if tau_pair is None:rows.append(W(tau))
+ else:
+  n,d=tau_pair;R=n-d
+  Bn=(n-x*d)*(n-y*d)*(n-t*d)*(n-u*d)
+  P5=n*(n*n*n*n-n*n*d*d*coeff(F(10,11))+d*d*d*d*coeff(F(5,33)))
+  rows.append([Bn*(A0*d+A1*R)*d*d+L*L*P5*d*d,Bn*R*R*d,Bn*R*R*R])
  A,C,D,E=a+1,2,s1+1,s2+1
  e1=A+C+D+E;e2=A*C+A*D+A*E+C*D+C*E+D*E
  e3=A*C*D+A*C*E+A*D*E+C*D*E;e4=A*C*D*E
- qs=[[0,0,0] for j in range(3)]
+ qs=[[0,0,0] for j in range(4)]
  for z,wi in gauss:
+  z=H(z) if 'H' in globals() else z
   Y=z+1;Fv=Y*Y*((((10*Y-12*e1)*Y+15*e2)*Y-20*e3)*Y+30*e4)
   Gv=(z-1)*(z-a)*(z+1)*(z-s1)*(z-s2)
   w=W(z)
-  for j,q in enumerate([Fv,Gv,z*Gv]):
+  factors=[z-1,z-a,z+1,z-s1,z-s2,z-x,z-y]
+  DGp=0
+  for i in range(7):
+   q=1
+   for j,v in enumerate(factors):
+    if i!=j:q=q*v
+   DGp=DGp+q
+  for j,q in enumerate([Fv,Gv,z*Gv,DGp]):
    for k in range(3):qs[j][k]=qs[j][k]+q*w[k]*wi
  rows+=qs
  eq=[]
@@ -139,7 +158,7 @@ def shifted(a,x,y,t,u,s1,s2,tau):
   eq.append(a*(e*l-f*h)-b*(d*l-f*g)+c*(d*h-e*g))
  return eq
 def sc_values(vals,tau):
- eq=check(*vals)
+ eq=check(*vals,tau_pair=(tau,1))
  keep=np.ones(len(eq[0].l),bool)
  for e in eq:keep &= ~e.nz()
  if not keep.any():return keep
@@ -170,21 +189,38 @@ if mode in ('right','triple','tail'):
  sys.exit(bool(r(depth) if mode=='right' else r(depth,int(sys.argv[3]))))
 if mode in ('combined','negative'):
  p=runpy.run_path(str(B/'check-dirk14-outer-projective.py'));r=p['run'];H,I,coeff,inner,poles=[p[k] for k in ('H','I','coeff','inner','poles')];gauss=initgauss(p['bracket'])
+ import sympy as s
+ u,v=s.symbols('u v');A=lambda q:1-s.Rational(15,13)*q**2+s.Rational(45,143)*q**4-s.Rational(5,429)*q**6
+ D=lambda q:1-s.Rational(10,11)*q**2+s.Rational(5,33)*q**4
+ sign=1 if mode=='negative' else -1
+ common=v-u if sign==1 else 1
+ n=sign*(v*v*D(v)*A(u)-u*u*D(u)*A(v));d=u*v*(sign*v*D(v)*A(u)-u*D(u)*A(v))
+ nd=[s.Poly(s.cancel(q/common),u,v) for q in (n,d)]
+ def evalpoly(q,U,V):
+  up=[I(1)];vp=[I(1)]
+  for _ in range(q.degree(u)):up.append(up[-1]*U)
+  for _ in range(q.degree(v)):vp.append(vp[-1]*V)
+  r=I(0)
+  for (i,j),c in q.terms():r=r+up[i]*vp[j]*coeff(F(c))
+  return r
  def sc(box,ids,same=False):
   a,b,c,d=box
   if same:ilo,ihi=inner(b,d,True)[0],inner(a,c,True)[1];lo=np.r_[ilo,1,1];hi=np.r_[ihi,1,1]
   else:ilo,ihi=inner(b,c)[0],inner(a,d)[1];lo=np.r_[-1,ilo,1];hi=np.r_[-1,ihi,1]
   H.U=I(coeff(a).l,coeff(b).h);H.V=I(coeff(c).l,coeff(d).h);H.powers={}
+  N,D=[H(evalpoly(q,H.U,H.V)) for q in nd]
   def cl(j):return H(I(lo[j],hi[j]),(j==6).astype(int),(j==(5 if same else 0)).astype(int))
   def one(ref):
    def fn(j):return -cl(6-j) if ref else cl(j)
    vals=[fn(alloc[ids][:,i]) for i in range(7)]
-   eq=check(*vals);keep=np.ones(len(ids),bool)
+   eq=check(*vals,tau_pair=(-N if ref else N,D));keep=np.ones(len(ids),bool)
    for e in eq:keep &= ~e.nz()
    if not keep.any():return ids[keep]
    vv=[H(I(v.i.l[keep],v.i.h[keep]),np.broadcast_to(v.e,keep.shape)[keep],np.broadcast_to(v.f,keep.shape)[keep]) for v in vals]
    ok=np.ones(len(vv[0].i.l),bool)
    for e in primitive(*vv):ok &= ~e.nz()
+   if ok.any():
+    for e in shifted(*vv,tau_pair=(-N if ref else N,D)):ok &= ~e.nz()
    keep[keep]=ok
    return ids[keep]
   return np.union1d(one(False),one(True))

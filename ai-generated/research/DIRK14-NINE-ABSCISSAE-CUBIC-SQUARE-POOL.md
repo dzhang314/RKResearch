@@ -14711,3 +14711,36 @@ boxes, and the unshifted two-column rank test
 for projective boxes. This is a new necessary
 test for the remaining placement, not yet its
 complete exclusion.
+
+The rescaled test also has a projective form that remains
+polynomial when either distinguished outer clock escapes
+to infinity. Write \(\tau=n/d\), with \(n,d\) the same
+outer-pair polynomials as in the terminal-right test.
+The derivative rows are multiplied by \(d\), and the
+evaluation at \(\tau\) by \(d^7\). In particular, writing
+\(B_n=\prod_{q\in\{x,y,t,u\}}(n-dq)\) and
+\(P_5=n^5-10n^3d^2/11+5nd^4/33\), the evaluation row is
+\[
+ \bigl(B_n(A_0d+A_1(n-d))d^2+L^2 P_5d^2,
+       B_n(n-d)^2d, B_n(n-d)^3\bigr).
+\]
+These polynomial identities were checked by exact symbolic
+substitution. The additional shifted moment
+\(\int (DG)'\widetilde W=0\) follows because
+\(Z(DG)'=(ZDG)'-DG\), and \(\int DGW=0\) follows from
+the three existing moments against \(G,ZG,Z^2G\).
+Its integrand again has degree at most 13.
+The original forward correction at \(a,x\) also gives
+\[
+ F(a)(ad-n)D_5(x)-F(x)(xd-n)D_5(a)=0.
+\]
+Unlike a literal quotient evaluation, these equations
+may be evaluated on reciprocal-coordinate closed boxes.
+
+The finite shifted-rank tests of the three bounded-gap
+tails finished with 11,805, 6,085 and 4,143 boxes,
+respectively, all with zero unresolved allocations
+(using the preceding six-row version, before the
+additional shifted moment and forward relation).
+The updated runner includes the projective rows;
+the remaining full covers are still in progress.

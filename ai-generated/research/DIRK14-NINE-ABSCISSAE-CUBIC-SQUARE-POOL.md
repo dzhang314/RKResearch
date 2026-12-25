@@ -15581,3 +15581,70 @@ vanishes at the origin. They cannot both vanish,
 by coprimality. The two remaining endpoint cases
 must use the original membership test; no conclusion
 is asserted merely from the presence of a zero.
+
+#### The residual zero at the origin: a finite eigenpolynomial list
+
+Consider the endpoint case \(p_0(0)\ne0,\ q_0(0)=0\).
+As in the preceding argument the initial polynomial
+\(f_0\) is nonzero whenever the first membership
+test succeeds. All subsequent square corrections
+are zero by evaluation at the anchor, and all
+successive nonzero polynomials must be obtained
+by the operator
+\[
+ L f=\frac{Q}{p_0}f',\qquad Q=(X-x)D_Lq_0.
+\]
+If \(q_0\) has a double root at zero, each application
+strictly increases the vanishing multiplicity at zero,
+and cannot give the zero polynomial. This cannot
+continue in degree at most six. If \(q_0\) is degree
+deficient, while \(p_0\) is full degree, each application
+instead strictly decreases the degree of a nonconstant
+polynomial: \(\deg Q-\deg p_0=1-d_q\).
+Again the sequence must eventually fail its anchor
+or polynomial condition. Thus the generic-scale
+case here requires \(q_0\) to be full degree with
+a simple root at zero.
+
+In that case \(\deg Q=\deg p_0+1\).
+On any invariant subspace of the anchored polynomial
+space, \(L\) preserves degree and acts on a nonzero
+leading coefficient of degree \(n\) by multiplication
+by \(n k\), where \(k=\operatorname{lc}(Q)/
+\operatorname{lc}(p_0)\ne0\).
+In a degree-echelon basis the restriction is triangular,
+with distinct diagonal entries because the degrees of
+the basis elements are distinct. It is therefore
+diagonalizable, with eigenvalues amongst
+\(2k,3k,\ldots,6k\).
+
+Each possible eigenpolynomial \(u_n\), if nonzero,
+is unique up to scalar, since it satisfies
+\[
+ \frac{u_n'}{u_n}=\frac{n k p_0}{Q}.
+\]
+The earlier logarithmic-derivative test constructs
+it explicitly from the positive integral residues,
+or rejects that \(n\). In addition it must obey
+\(u_n(0)=u_n'(0)=0\) and \(P_L\mid u_n'\).
+There are at most five such polynomials.
+
+The sum of their spans is the maximal invariant
+subspace of the anchored polynomial space: every
+invariant subspace has the degree-echelon
+diagonalization just proved, and each listed
+eigenpolynomial generates an invariant line.
+In this endpoint case the generic-scale alternative
+of the preceding pencil test holds precisely if
+the first two membership tests succeed and
+\(f_1=L f_0\) lies in this explicitly generated
+eigenpolynomial span. Indeed all subsequent
+corrections vanish, so invariance of the span
+is equivalent to indefinite continuation of
+the Krylov sequence after \(f_1\). This is a test
+in one variable using factorizations and a single
+coefficient-span calculation, and covers repeated
+nonzero roots of the denominator after reduction.
+The other endpoint case \(p_0(0)=0\) may have
+nonzero square corrections and is not covered
+by this eigenpolynomial argument.

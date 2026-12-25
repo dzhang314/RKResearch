@@ -31,7 +31,7 @@ def corner(l,r):
  assert len(br)==5
  return np.array([q.l for q in br]),np.array([q.h for q in br]),t,t
 def run(depth):
- stack=[((F(871,1000),F(1),F(871,1000),F(1)),np.arange(840),0)]
+ stack=[((F(871,1000),F(1),F(871,1000),F(1)),np.arange(len(alloc)),0)]
  total=unresolved=left=0;maxd=0
  while stack:
   box,ids,d=stack.pop();total+=1

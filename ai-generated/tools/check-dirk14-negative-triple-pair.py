@@ -93,7 +93,7 @@ def rectangle(j):
  return {2:(F(-2094,10000),F(-2088,10000),F(2088,10000),F(2094,10000)),3:(F(2092,10000),F(2097,10000),F(5914,10000),F(5918,10000)),4:(F(5916,10000),F(5928,10000),F(8713,10000),F(8718,10000))}[j]
 def run_tail(depth,j):
  rect=rectangle(j)
- stack=[(rect+(F(0),F(1)),np.arange(840),0)]
+ stack=[(rect+(F(0),F(1)),np.arange(len(alloc)),0)]
  total=unresolved=left=0;maxd=0
  while stack:
   box,ids,d=stack.pop();total+=1
@@ -113,7 +113,7 @@ def run_tail(depth,j):
 def run_full(depth,j):
  br=[(F(-872,1000),F(-871,1000)),(F(-592,1000),F(-591,1000)),(F(-210,1000),F(-209,1000)),(F(209,1000),F(210,1000)),(F(591,1000),F(592,1000)),(F(871,1000),F(872,1000))]
  a,b=br[j][0],br[j+1][1]
- stack=[((a,b,a,b),np.arange(840),0)]
+ stack=[((a,b,a,b),np.arange(len(alloc)),0)]
  total=unresolved=left=covered=0;maxd=0;T=rectangle(j)
  while stack:
   box,ids,d=stack.pop();total+=1

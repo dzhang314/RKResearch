@@ -14459,3 +14459,75 @@ placements, and other two-nonpure inventories,
 are not excluded by this result. This is a
 shared exact interval proof, not a Lean-native
 certificate or new unrestricted stage bound.
+
+### Pure-forward split-origin/terminal-right placement
+
+For the next pure-forward placement the same
+three cubic coefficient minors apply, now with
+the split cubic
+\[
+ P=(Z+1)(Z-s_1)(Z-s_2),
+\]
+two complete left proper labels \(a,b\), and
+complete right companion \(t\). There are 1,260
+assignments of the seven proper labels: choose the
+ordered \((t,x,y)\), then two of the remaining four
+as the unordered split companions, the last two
+being the unordered complete left pair.
+
+For the correction divisibility test normalize
+the scalar primitive to \(F=60JQ\), where
+\(Q=(Z-a)(Z-b)P\) is monic and \(J\) is anchored
+at the literal origin \(-1\). Set \(Y=Z+1\)
+and let \(e_i\) denote the elementary symmetric
+polynomials of \(a+1,b+1,s_1+1,s_2+1\).
+Then
+\[
+ F(Z)=Y^2(10Y^4-12e_1Y^3+15e_2Y^2-20e_3Y+30e_4).
+\]
+At a complete left root, e.g. \(A=a+1\),
+use the equivalent cancellation-free formula
+\[
+ F(a)=A^3(-2A^3+3E_1A^2-5E_2A+10E_3),
+\]
+where \(E_i\) are the elementary symmetric
+polynomials of the other three shifted factors.
+These identities were checked by exact polynomial
+integration. The correction constant is eliminated
+by
+\[
+ F(a)D_6(x)-F(x)D_6(a)=
+ F(b)D_6(x)-F(x)D_6(b)=0.
+\]
+A second form is essential near zero coupling:
+at an actual proper clock \(q\),
+\((q-\tau)D_6(q)=\kappa D_5(q)\). Thus
+\[
+ F(a)(a-\tau)D_5(x)-F(x)(x-\tau)D_5(a)=0
+\]
+and likewise for \(b\). These follow by multiplying
+the first equations by the two corresponding
+clock differences and cancelling the common
+nonzero \(\kappa\), not by dividing by
+\(q-\tau\). Eliminating \(\tau\) also gives
+the vanishing determinant with rows
+\((F(q),qF(q),D_5(q))\), for \(q=a,b,x\).
+
+The shared replay
+`tools/check-dirk14-pure-forward-split-origin.py`
+evaluates these scalar tests on both clock
+reflections. For the projective modes, \(\tau\)
+can be represented by a numerator/denominator
+from the two distinguished outer clocks, and the
+second form is multiplied by that denominator.
+No potentially zero interval denominator is
+used. In particular the same-side pair's factor
+\(v-u\) cancels algebraically before projective
+evaluation. The negative-coupling interior
+right-pair and bounded-gap triple regions have
+already passed using the first five equations
+(the three cubic minors and two original
+correction equations) alone. The full exterior
+and positive-coupling replays are still being
+completed; no full placement exclusion is
+claimed from this step.

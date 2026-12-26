@@ -138,6 +138,85 @@ gives \(R=T_6+z^7/5400\) and
 \(D=z^6(z-5/2)/5400\).
 These satisfy (1) with \(m=6,\ a=15/2,\ \delta=5/2\).
 
+
+## Exact reduction to the imaginary axis
+
+The matrix argument is not specific to (1). For any real stability
+polynomials (R,widehat R), with (D=R-widehat R
+otequiv0),
+the scalar inequality
+[
+       |R(z)-e^z|le |D(z)|,qquad operatorname{Re} zle0
+]
+is necessary and sufficient for the error dominance inequality
+on all finite-dimensional real dissipative linear systems.
+Necessity follows from the two-dimensional rotation matrices
+below, including the real axis. For sufficiency, scalar dominance
+makes every zero of (D) in the closed half-plane a removable
+singularity of the quotient, even on the boundary (a pole would
+be unbounded when approached from the interior). It also forces
+(deg Rledeg D), by letting (z) tend to negative infinity.
+The quotient therefore tends to a finite constant uniformly at
+left-half-plane infinity, since (e^z) is bounded there. The
+Cayley-transform proof above applies unchanged.
+
+In particular, if (D) has no zeros in the open left half-plane
+and (deg Rledeg D), it suffices to check the scalar inequality
+on the imaginary axis and the modulus of the limiting constant.
+Boundary zeros are again removable if the imaginary-axis
+inequality holds. Maximum modulus then proves the full
+half-plane bound. For a positive definite Hermitian matrix
+(P), the same theorem holds in the norm
+((oldsymbol v^*Poldsymbol v)^{1/2}) whenever
+(L^*P+PLpreceq 0), by applying the result to
+(P^{1/2}LP^{-1/2}). This does not extend the guarantee to an
+arbitrary fixed norm or nonlinear system.
+
+### A wider sufficient range and a necessary obstruction
+
+For the polynomial family (1), now allow any (a>0).
+If (deltage0), imaginary-axis dominance at (z=iy
+e0)
+is exactly
+[
+       -2int_0^1 f''(u)(1-cos(yu)),duledelta^2 .
+]
+This follows by (5) and the integration identity (7), without
+assuming convexity of (f). Thus a sufficient condition is
+[
+ delta^2ge4int_0^1max{0,-f''(u)},du.
+]
+Here (f'') is an explicit polynomial in (u), so this
+condition can also be certified using exact real algebraic
+arithmetic. Inequality (6) gives the simpler sufficient
+condition
+[
+    delta^2ge 4ammaxleft{0,rac{a}{2m-1}-1
+ight}.
+]
+Unlike (1), this permits (a>2m-1) if the companion difference
+has a sufficiently large positive zero parameter (delta).
+
+There is a separate necessary condition. Integration by parts
+(or the Riemann–Lebesgue lemma for the polynomial (f''))
+shows that the left side of the imaginary-axis criterion tends
+to (-2int_0^1 f''(u),du) as (|y|	oinfty).
+Since (f'(1)=0), and
+[
+   f'(0)=-am+rac{a^2}{2},
+]
+this limit is (a^2-2am). The formula for (f'(0)) follows
+from (r'(0)=int_0^1g'(t)g(t),dt=-a^2/2).
+Consequently no dominance on the entire half-plane is possible
+if
+[
+                 delta^2<a^2-2am .
+]
+For (delta=0) the sufficient and necessary upper limits on
+(a) are (2m-1) and (2m), respectively. Neither the interval
+between these limits nor the corresponding gap for positive
+(delta) is claimed to be resolved by these estimates.
+
 ## Exact negative controls
 
 Each complex point \(z=x+iy\) is realized as a real

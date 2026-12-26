@@ -733,3 +733,13 @@ in the output. These small method-family results should not
 be interpreted as independent votes or as a proof that a
 normalization is canonical. Replay with
 python published-coverage-empirical.py.
+
+### Dissipative linear systems
+
+The negative-axis result admits a stronger, fully analytic
+extension for DVERK 6(5): its embedded difference bounds its
+primary local error for every constant Euclidean-dissipative
+linear system, including nonnormal matrices. The sufficient
+polynomial family, proof and two exact damped-rotation
+counterexamples for Fehlberg 5(4) and Verner 8(7) are in
+[DISSIPATIVE-COVERAGE.md](DISSIPATIVE-COVERAGE.md).

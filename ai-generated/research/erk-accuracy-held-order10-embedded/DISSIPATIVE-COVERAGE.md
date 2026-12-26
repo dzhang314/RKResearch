@@ -1,0 +1,167 @@
+# Certified local error dominance for dissipative linear systems
+
+## The result
+
+For the DVERK 6(5) embedded pair, let \(\boldsymbol y_+\)
+and \(\widehat{\boldsymbol y}_+\) denote the primary and companion
+outputs respectively, computed in exact arithmetic for a step of
+length \(h\) from \(\boldsymbol y\) on \(\boldsymbol y'=L\boldsymbol y\).
+For every finite-dimensional matrix \(L\) with \(L+L^*\preceq0\)
+and every \(h\ge0\),
+\[
+ \|\boldsymbol y_+-e^{hL}\boldsymbol y\|_2
+ \le \|\boldsymbol y_+-\widehat{\boldsymbol y}_+\|_2.
+\]
+Normality and absolute stability of the particular step are not
+required. This is a local exact-arithmetic certificate, not
+a nonlinear, roundoff or adaptive efficiency guarantee.
+
+In contrast, the other seven published embedded pairs in the
+archived eight-pair comparison fail this guarantee already
+for scalar or two-dimensional constant linear systems. Five
+fail on the negative real axis, as certified in the preceding
+coverage study. Fehlberg 5(4) and Verner 8(7) fail on strictly
+dissipative real two-dimensional rotations **even when both
+outputs are absolutely stable**, as shown below.
+
+## A sufficient polynomial condition
+
+The DVERK identity belongs to a general sufficient family.
+Suppose the primary stability polynomial and the difference
+between primary and companion stability polynomials are
+\[
+ \begin{aligned}
+ R(z)&=\sum_{j=0}^{m}\frac{z^j}{j!}
+                 +\frac{z^{m+1}}{a\,m!},\\
+ D(z)&=\frac{z^m(z-\delta)}{a\,m!},
+ \end{aligned}
+ \qquad m\ge2,\quad 0<a\le2m-1,\quad\delta\ge0.
+ \tag{1}
+\]
+Then the same Euclidean error dominance holds for every
+dissipative matrix. This is a sufficient condition on the
+polynomials; it does not assert that every such pair is
+realizable with prescribed full RK order conditions.
+
+**First, bound the scalar error quotient on the left half-plane.**
+Define
+\[
+ \begin{aligned}
+ g(t)&\coloneqq a(1-t)^m,\\
+ F(z)&\coloneqq\int_0^1g(t)e^{tz}\,dt .
+ \end{aligned}\tag{2}
+\]
+The integral Taylor remainder gives the analytic extension,
+including at \(z=0\), of
+\[
+ H(z)\coloneqq\frac{R(z)-e^z}{D(z)}
+    =\frac{z}{z-\delta}(1-F(z)).
+ \tag{3}
+\]
+When \(\delta=0\), cancel the factor \(z\).
+On the imaginary axis let
+\[
+ r(s)\coloneqq\int_0^{1-s}g(t+s)g(t)\,dt,\qquad
+ f(s)\coloneqq g(s)-r(s) .
+ \tag{4}
+\]
+By expanding the squared modulus and using symmetry of the
+autocorrelation integral,
+\[
+ 2\operatorname{Re}F(iy)-|F(iy)|^2
+     =2\int_0^1 f(s)\cos(ys)\,ds.
+ \tag{5}
+\]
+It suffices to prove that this cosine transform is nonnegative.
+Since \(g(1)=g'(1)=0\), differentiating twice introduces no
+boundary terms. For \(0\le t\le1-s\) and \(s<1\),
+\[
+ \frac{1-s-t}{1-s}\le 1-t,
+ \qquad
+ 0\le r''(s)\le g''(s)\int_0^1 a(1-t)^{2m-2}\,dt
+      =\frac{a}{2m-1}g''(s).
+ \tag{6}
+\]
+Thus \(f''\ge0\), with \(f(1)=f'(1)=0\).
+It follows that
+\[
+ \begin{aligned}
+ \int_0^1f(s)\cos(ys)\,ds
+ &= \int_0^1 f''(u)
+      \left(\int_0^u(u-s)\cos(ys)\,ds\right)du\\
+ &=\int_0^1 f''(u)\frac{1-\cos(yu)}{y^2}\,du\ge0,
+ \end{aligned}\tag{7}
+\]
+where the quotient is \(u^2/2\) at \(y=0\).
+Equations (5)–(7) imply \(|1-F(iy)|\le1\).
+Integration by parts shows \(F(z)=O(1/|z|)\) uniformly in
+the closed left half-plane. Apply the maximum modulus principle
+to \(1-F\) on growing left half-disks to extend the bound
+to every \(z\) with \(\operatorname{Re}z\le0\).
+Finally, \(|z|\le|z-\delta|\) there, so \(|H(z)|\le1\).
+
+**Second, transfer the scalar inequality to matrices without
+assuming normality.** Set
+\[
+ Z\coloneqq hL,\qquad
+ C\coloneqq(I+Z)(I-Z)^{-1}.
+ \tag{8}
+\]
+Dissipativity ensures \(I-Z\) is invertible, and
+\(\|(I-Z)\boldsymbol v\|_2^2-\|(I+Z)\boldsymbol v\|_2^2
+=-4\operatorname{Re}(\boldsymbol v^*Z\boldsymbol v)\ge0\);
+thus \(C\) is a contraction. Define on the unit disk
+\[
+ \mathcal H(w)\coloneqq H((w-1)/(w+1)).
+ \tag{9}
+\]
+This is analytic with modulus at most one, extends continuously
+to the closed disk, including \(w=-1\) by the limit \(H(z)\to1\)
+at left-half-plane infinity, and is analytic near all other
+boundary points. Its radial dilations have uniformly convergent
+Taylor polynomial approximations on the closed disk. The usual
+von Neumann inequality for contractions therefore gives
+\(\|\mathcal H(C)\|_2\le1\), by taking the uniform limit.
+Here \(-1\) is not an eigenvalue of \(C\), since
+\(I+C=2(I-Z)^{-1}\), so the matrix functional calculus identifies
+\(\mathcal H(C)=H(Z)\). The analytic identity
+\(R(Z)-e^Z=H(Z)D(Z)\) holds even if \(D(Z)\) is singular.
+Consequently
+\[
+ \|(R(Z)-e^Z)\boldsymbol y\|_2
+ \le\|D(Z)\boldsymbol y\|_2,
+\]
+as required.
+
+For DVERK, exact computation from the archived rational tableau
+gives \(R=T_6+z^7/5400\) and
+\(D=z^6(z-5/2)/5400\).
+These satisfy (1) with \(m=6,\ a=15/2,\ \delta=5/2\).
+
+## Exact negative controls
+
+Each complex point \(z=x+iy\) is realized as a real
+dissipative matrix
+\[
+ L=\begin{pmatrix}x&-y\\y&x\end{pmatrix}
+\]
+with step size one and initial vector \((1,0)^T\). Evaluation
+of the real matrix polynomials agrees with complex scalar
+multiplication and the Euclidean norm with complex modulus.
+
+| Pair | Point | Primary modulus | Companion modulus | Embedded difference | True primary error |
+|---|---|---:|---:|---:|---:|
+| Fehlberg 5(4) | \(-0.1+3i\) | < .763 | < .992 | < .479 | > .631 |
+| Verner 8(7) | \(-1.5+2.6i\) | < .225 | < .225 | < .000651 | > .001411 |
+
+All polynomial comparisons are exact rational squared-modulus
+inequalities. To bound the true exponential error, use the
+degree-30 Taylor polynomial with remainder at most
+\(4^{31}/31!\), since \(|z|<4\) and the exponential along the
+segment from 0 to \(z\) has modulus at most one.
+Run \`python dissipative-coverage.py\` to reproduce the
+polynomial identities and both witnesses.
+
+This proves an entire-half-plane and matrix-level guarantee
+for DVERK, rather than an inference from scalar negative-axis
+sampling. The analytic proof above is not a Lean certificate.

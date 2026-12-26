@@ -1,0 +1,66 @@
+[
+  {
+    "clocks": [
+      0.01,
+      0.03444
+    ],
+    "beta": 0,
+    "gain": 13.972835699593361,
+    "max_multiplicativity_residual": 8.732532925936898e-14,
+    "linear_rank": 29,
+    "max_tap": 36.46875200272646,
+    "linear_residual": 3.1054450460796246e-14,
+    "max_grade9_branch_residual": [
+      9.832061747821617e-06,
+      "((()())(((()()))))"
+    ]
+  },
+  {
+    "clocks": [
+      0.01,
+      0.99
+    ],
+    "beta": 0,
+    "gain": 13.991230397319235,
+    "max_multiplicativity_residual": 2.338240712163042e-12,
+    "linear_rank": 29,
+    "max_tap": 163.73932393591707,
+    "linear_residual": 1.836308882730009e-13,
+    "max_grade9_branch_residual": [
+      5.261361842538357e-06,
+      "((()())(((()()))))"
+    ]
+  },
+  {
+    "clocks": [
+      0.1,
+      0.9
+    ],
+    "beta": 0,
+    "gain": 68.6956016017293,
+    "max_multiplicativity_residual": 8.548717289613705e-14,
+    "linear_rank": 29,
+    "max_tap": 8.83939061180769,
+    "linear_residual": 9.325873406851315e-15,
+    "max_grade9_branch_residual": [
+      8.018108304046548e-06,
+      "((()())(((()()))))"
+    ]
+  },
+  {
+    "clocks": [
+      0.01,
+      0.03444
+    ],
+    "beta": 0.02,
+    "gain": 14.212280659834763,
+    "max_multiplicativity_residual": 1.0834779254342841e-13,
+    "linear_rank": 29,
+    "max_tap": 36.26750648588488,
+    "linear_residual": 3.826312097027218e-14,
+    "max_grade9_branch_residual": [
+      8.715729966409427e-06,
+      "((()())(((()()))))"
+    ]
+  }
+]

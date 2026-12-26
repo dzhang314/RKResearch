@@ -337,3 +337,70 @@ embedded difference or convergence of the numerical candidate is
 needed beyond the stated homogeneous equations. The original
 replay output is unchanged; the refined output is retained in
 `two-extra-clock-refined.txt`.
+
+### Exact reduction of the two-stage lifting problem
+
+For exactly two appended stages with distinct clocks $z,w$,
+fix an output difference $d$ with both new weights nonzero.
+It must annihilate the quadrature conditions through order nine.
+For each tree $t$ of order at most eight, its two *scalar* new
+stage weights $p_t,q_t$ are already uniquely determined:
+
+$$
+ d_{17}p_t=\frac{\sum_{i\le16}(c_i-w)d_i\Phi_{t,i}}{w-z},
+ \qquad
+ d_{18}q_t=\frac{\sum_{i\le16}(z-c_i)d_i\Phi_{t,i}}{w-z}.
+$$
+
+These follow by solving the homogeneous equation for $t$ and
+for its rooted sum with the two-vertex tall tree. In particular
+both leaf values are one. If the new clocks are disjoint from
+the old clocks, they may equivalently be computed by dividing
+$\sum_i v_i\Phi_{t,i}/(c_i-z)$ by $\sum_i v_i/(c_i-z)$,
+and similarly for $w$. The first formula covers clock collisions.
+
+For each nonleaf tree through order eight with children $t_j$,
+check $p_t=\prod_j p_{[t_j]}$ and the analogous equation for $q$.
+For each tree of order nine with at least two children,
+check the homogeneous equation directly using those products:
+all its child extensions have order at most eight. These checks
+involve no unknown new matrix coefficients.
+
+The remaining conditions are linear in the two new rows,
+$a,b$ of lengths 16 and 17. For every tree $t$ through order
+seven impose
+
+$$
+ a^T\Phi_t=p_{[t]},\qquad
+ b_{1:16}^T\Phi_t+b_{17}p_t=q_{[t]}.
+$$
+
+For every tree $t$ of order eight impose
+
+$$
+ d_{17}a^T\Phi_t+d_{18}(b_{1:16}^T\Phi_t+b_{17}p_t)
+ =-\sum_{i\le16}d_i\Phi_{[t],i}.
+$$
+
+The leaf equations give the specified row sums. Conversely,
+if these linear equations and the product checks hold, induction
+on the tree order verifies each new weight through order eight;
+the last two types of order-nine checks verify every remaining
+homogeneous equation. Thus for fixed clocks and difference this
+is a necessary and sufficient lift criterion, not a generic
+nonlinear search over 33 new taps. The cases of zero new output
+weights reduce to the one-clock obstruction (for the gain bound).
+
+The numerical illustration `python two-clock-lift.py` uses the
+approximate order-seven kernel of the published decimal candidate;
+it does not assert an exact kernel for those decimal numbers.
+At $z=0.01,w=0.03444,\beta=0$ (basis normalized at old stages
+10 and 15), the target gain is about 13.97. All product checks
+through order eight have residual below $9\cdot10^{-14}$,
+and the linear equations have residual below $4\cdot10^{-14}$
+with maximum tap about 36.47. But a grade-nine branched condition
+has residual $9.83\cdot10^{-6}$; changing the taps cannot remedy
+that residual with the fixed difference. These are floating-point
+illustrations, not a two-clock infeasibility certificate. The
+next search can concentrate on the clocks and the small kernel
+rather than the new taps.

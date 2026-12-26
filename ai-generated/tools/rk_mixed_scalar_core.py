@@ -133,7 +133,7 @@ def forward_pencil(PL,PS,DL,p,q,Pi,x,lam):
     def mat(fs):return s.Matrix([[f.nth(i) for f in fs] for i in range(n)])
     return mat(a),mat(b),mat([v]),basis
 
-def pencil_test(M0,M1,v,enumerate_scales=True):
+def pencil_test(M0,M1,v,enumerate_scales=True,anchor_only=False):
     """Krylov membership; otherwise polynomial containing all finite scales.
 
     'generic' is generic consistency, not full consistency at singular scales.
@@ -166,13 +166,59 @@ def pencil_test(M0,M1,v,enumerate_scales=True):
         R=K.poly_ring(C)
         B=(A0.convert_to(R)-A1.convert_to(R).scalarmul(R.gens[0])).hstack(rhs.convert_to(R))
         g=None
-        for ix in itertools.combinations(range(m),d+1):
+        if anchor_only:
+            # Independent rows of M0 select a square block invertible at C=0.
+            # At generic C, consistency on this block and each extra row
+            # is equivalent to full consistency; at singular C the same
+            # minors remain necessary. Direct root checks remove any extras.
+            anchor=A0.transpose().rref()[1]
+            tests=(tuple(sorted((*anchor,j))) for j in rows if j not in anchor)
+        else:tests=itertools.combinations(range(m),d+1)
+        for ix in tests:
             f=s.Poly(R.to_sympy(B.extract(list(ix),list(range(d+1))).det()),C,domain=K)
             if not f.is_zero:g=f.monic() if g is None else g.gcd(f)
             if g is not None and g.degree()==0:break
         if g is None:raise AssertionError('membership and determinant disagree')
         r['candidate_polynomial']=g
     return r
+
+def finite_pencil_scales(M0,M1,v):
+    """Exact nonzero real scales and affine solutions in the nongeneric case.
+
+    Use only the anchored augmented minors, lift their gcd by the
+    field norm if needed, then test every real algebraic candidate
+    by exact row reduction in the enlarged coefficient field.
+    Generic consistency is returned separately, not enumerated.
+    """
+    from sympy.polys.matrices import DomainMatrix
+    r=pencil_test(M0,M1,v,anchor_only=True)
+    if r['generic']:return None
+    p=r['candidate_polynomial']
+    if p.degree()==0:return []
+    if not p.domain.is_QQ:p=p.lift()
+    out=[];m,d=M0.shape
+    for c in p.sqf_part().real_roots(multiple=True):
+        if c==0:continue
+        # Norm roots from other field embeddings may be spurious.
+        # The actual system at c is the decisive filter.
+        A=DomainMatrix.from_Matrix((M0-c*M1).row_join(c*v),extension=True).to_field()
+        K=A.domain
+        if not (K.is_QQ or K.is_AlgebraicField and K.ext.as_expr().is_real is True):
+            raise ValueError('exact real algebraic scale required')
+        aug,piv=A.rref()
+        if d in piv:continue
+        free=[j for j in range(d) if j not in piv]
+        R=aug.to_Matrix()
+        particular=s.zeros(d,1)
+        for i,j in enumerate(piv):particular[j]=R[i,d]
+        kernel=[]
+        for k in free:
+            u=s.zeros(d,1);u[k]=1
+            for i,j in enumerate(piv):u[j]=-R[i,k]
+            kernel.append(u)
+        out.append((c,particular,kernel))
+    return out
+
 
 if __name__=='__main__':
     M0=s.Matrix([[1,0],[0,1],[0,0]])
@@ -258,4 +304,15 @@ if __name__=='__main__':
     assert r['generic'] and r['dimension']==1
     M0,M1,v,basis=forward_pencil(X-a,X*(X-3)*(X-4),1,X,X-5,X**6+1,6,a)
     assert M0.cols==5 and not pencil_test(M0,M1,v)['generic']
+    # Anchored candidate norm has conjugate roots; only the actual one
+    # solves the pencil. Also test an exceptional scale with a free variable.
+    r=finite_pencil_scales(s.Matrix([1,0]),s.Matrix([0,1]),s.Matrix([a,-1]))
+    assert len(r)==1 and s.simplify(r[0][0]-1/a)==0 and len(r[0][2])==0
+    M0=s.Matrix([[1,0],[0,1],[0,0]]);M1=s.Matrix([[1,0],[0,0],[0,1]])
+    v=s.Matrix([0,1,-1])
+    r=finite_pencil_scales(M0,M1,v)
+    assert len(r)==1 and r[0][0]==1 and len(r[0][2])==1
+    assert (M0-M1)*r[0][1]==v and (M0-M1)*r[0][2][0]==s.zeros(3,1)
+    assert finite_pencil_scales(s.Matrix([1,0]),s.Matrix([0,0]),s.Matrix([0,1]))==[]
+    assert finite_pencil_scales(s.Matrix([a,0]),s.Matrix([1,0]),s.Matrix([s.sqrt(3),0])) is None
     print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, opposite CRT, real algebraic inputs and anchored pencil passed')

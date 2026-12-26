@@ -15664,3 +15664,27 @@ are checked alongside the existing rational cases. This
 generalizes the shared scalar search kernel without changing
 any stage-count bound or claiming that arbitrary variable
 clock hulls have been solved.
+
+For a non-generic pencil, the number of symbolic minors can be
+reduced from \(\binom{m}{d+1}\) to \(m-d\), where \(m\) is the number
+of coefficient rows. Select \(d\) independent rows of \(M_0\).
+Their square pencil block has nonzero determinant at zero, hence
+is invertible over the rational function field. Generic consistency
+is equivalent to vanishing of the augmented determinant for every
+one of the other rows together with the selected block. At any
+actual consistent scale these same determinants vanish, even when
+the square block is singular. Thus their gcd supplies a finite
+candidate polynomial; no consistency is assumed at its roots.
+
+The helper \(\texttt{finite_pencil_scales}\) now implements this
+alternative. For algebraic coefficient fields, lift the candidate
+polynomial by its field norm to a rational polynomial, isolate its
+real roots, then evaluate the actual augmented pencil over the
+enlarged exact number field. This rejects conjugate and singular
+spurious roots rather than estimating their residuals. At every
+consistent nonzero real scale the helper returns a particular
+solution and a kernel basis, so even rank loss at a singular scale
+causes no information loss. Tests include an irrational scale
+whose conjugate fails, a singular consistent scale with a free
+parameter, a constant obstruction, and the separate generic case.
+The existing all-minors gcd interface remains available.

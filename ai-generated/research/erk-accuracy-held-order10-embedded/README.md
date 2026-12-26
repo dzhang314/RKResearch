@@ -125,6 +125,54 @@ is not subject to homogeneous ninth-order tree constraints. Its
 sample gain of 5.45545 is a contrasting architecture, not a
 universal estimator with the same requirements.
 
+### Generalization by the number of distinct new abscissae
+
+The one-stage proof does not require exactly one new stage. Suppose
+$d$ annihilates all tree weights through order $p$ on an explicit
+tableau extended by any number $n$ of additional stages occupying
+$m$ distinct abscissae $z_1,\dots,z_m$, with $m<p$. Define
+
+$$
+P(X)\coloneqq\prod_{j=1}^{m}(X-z_j),\qquad v_i\coloneqq P(c_i)d_i
+$$
+
+on the old stages. The same rooted-sum multiplication shows that
+$v$ annihilates all old tree weights through order $p-m$.
+Moreover, for every polynomial $f$, divide $f=Pq+r$ with
+$\deg r<m$. The quadrature conditions for $d$ imply that its
+read of $r$ vanishes, and the new clocks are roots of $P$.
+Thus $\sum_i d_i f(c_i)=\sum_{i\text{ old}}v_i q(c_i)$.
+
+In particular, **any number of appended stages sharing one
+abscissa in $[0,1]$ obeys exactly the preceding Zhang10 gain
+obstruction**, regardless of their taps or output weights.
+For two distinct new abscissae a certified rank of at least 14
+through order seven restricts $v$ to at most two dimensions.
+The following are certified rank *lower* endpoints on the same
+coefficient box (`node clock-kernel.cjs Zhang10.txt`):
+
+| Distinct new abscissae $m$ | Old order $9-m$ | Old kernel dimension at most |
+|---:|---:|---:|
+| 0 | 9 | 0 |
+| 1 | 8 | 1 |
+| 2 | 7 | 2 |
+| 3 | 6 | 4 |
+| 4 | 5 | 7 |
+| 5 | 4 | 10 |
+| 6 | 3 | 12 |
+
+If no old abscissa coincides with a new one, the old output
+difference is uniquely recovered from $v$. The new aggregate
+weights at each distinct new abscissa are determined by the
+first $m$ quadrature equations (an invertible Vandermonde
+matrix), leaving at most $n-m$ within-clock degrees of freedom.
+If $q$ old coordinates coincide with a new abscissa, add at
+most $q$ free old coordinates to this dimension bound. These
+are necessary dimension restrictions, not claims that every
+kernel vector extends to a valid embedded difference. The
+single-clock gain obstruction does not settle the two-distinct-
+clock case.
+
 ## A negative control for a shared-stage estimator
 
 The five stages have common abscissa except for the 2e-77

@@ -5,10 +5,10 @@
 
 const {build}=require("./interval.cjs");
 
-function certify(x, delta=20, extras=0){
+function certify(x, delta=20, extras=0, orders=[9]){
 const {Q,abs,min,max,add,sub,mul,gap,div,of,one,zero,n,A,T,W,V}=build(x,delta,extras,9);
 const f=a=>Number(a)/Number(Q);
-return [9].map(k=>{
+return orders.map(k=>{
 const M=W.filter((_,i)=>T[i].k<=k).map(w=>w.slice()), rows=M.map((_,i)=>i), cols=M[0].map((_,i)=>i);
 let l=0,pg=Q;
 for(;l<Math.min(M.length,n);l++){
@@ -86,5 +86,8 @@ if(base.rank!==16 || endpoint.rank!==17 || Math.min(base.minPivot,endpoint.minPi
 return {base,endpoint,near:near(x,null,0)[0],fixture:fixture(x,null)};
 }
 
+if(require.main===module){
 const x=require("node:fs").readFileSync(process.argv[2],"utf8").trim().split(/\s+/);
 console.log(JSON.stringify(run(x),null,2));
+}
+module.exports={certify};

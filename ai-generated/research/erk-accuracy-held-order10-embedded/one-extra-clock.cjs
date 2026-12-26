@@ -64,4 +64,3 @@ if(require.main===module){
  const x=bytes.toString("utf8").trim().split(/\s+/);
  console.log(JSON.stringify(check(x,11),null,2));
 }
-

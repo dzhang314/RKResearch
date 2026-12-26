@@ -1,0 +1,44 @@
+[
+  {
+    "order": 3,
+    "rankLower": 4,
+    "kernelDimensionUpper": 12,
+    "minPivot": 0.0023722934311429466
+  },
+  {
+    "order": 4,
+    "rankLower": 6,
+    "kernelDimensionUpper": 10,
+    "minPivot": 0.0023722922295209836
+  },
+  {
+    "order": 5,
+    "rankLower": 9,
+    "kernelDimensionUpper": 7,
+    "minPivot": 0.0004300050723115437
+  },
+  {
+    "order": 6,
+    "rankLower": 12,
+    "kernelDimensionUpper": 4,
+    "minPivot": 0.00042999516735397494
+  },
+  {
+    "order": 7,
+    "rankLower": 14,
+    "kernelDimensionUpper": 2,
+    "minPivot": 0.0001886175588538791
+  },
+  {
+    "order": 8,
+    "rankLower": 15,
+    "kernelDimensionUpper": 1,
+    "minPivot": 0.0000429587003107187
+  },
+  {
+    "order": 9,
+    "rankLower": 16,
+    "kernelDimensionUpper": 0,
+    "minPivot": 0.00009214509047491312
+  }
+]

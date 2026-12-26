@@ -646,3 +646,47 @@ portion of the ray; and the original fixture 2 failures were
 on nonautonomous forcing. Coverage is an exact property of the
 given linear test and difference polynomial, not a general
 error-estimator quality score. Replay with python two-clock-coverage.py.
+
+### Independent published pairs
+
+The same exact negative-axis test applies to embedded pairs with
+arbitrary primary and companion orders. Reuse the eight rational
+published pairs from the separate embedded-adaptive study,
+normalize by the smaller of the two first nonzero linear defect
+grades, and remove any exact factors of the ray parameter from the
+two signed inequalities before Bernstein subdivision. No
+near-origin exclusion is needed for these exact coefficients.
+
+| Pair | Primary negative-real reach | Dominance reach |
+|---|---:|---:|
+| Cash–Karp 5(4) | 3.7343 | 2.6572 |
+| DVERK 6(5) | 4.0647 | infinity |
+| Dormand–Prince 5(4) | 3.3065 | 3.0865 |
+| Dormand–Prince 6(5) | 3.9541 | 2.0765 |
+| Fehlberg 5(4) | 3.6777 | infinity |
+| Fehlberg 8(7) | 5.0075 | 3.7857 |
+| Verner 6(5) | 3.9541 | 1.8322 |
+| Verner 8(7) | 5.0767 | 7.0844 |
+
+Finite lower endpoints shown are each certified to within
+0.0001, with exact upper witnesses. For DVERK and Fehlberg 5(4),
+the full interval through 10 is certified with Bernstein
+coefficients and the exponential remainder as above.
+Beyond 10 both polynomials
+\[
+  sD(-u)\pm R(-u)-1
+\]
+(with \(s\) selected as the sign of the first nonzero coefficient of
+the negative-axis difference) have nonnegative coefficients
+in powers of \(u-10\), with positive constants. Hence the signed
+difference strictly exceeds \(|R(-u)|+1\), and consequently the
+true linear local error for all \(u\ge10\). The exact rational
+shifted coefficients are recorded. This tail argument proves
+unbounded dominance reach for both pairs, not unbounded
+absolute stability. Verner 8(7) also covers its entire contiguous
+negative-real stability region. The other five pairs have
+a strict failure before the primary leaves its stable ray.
+Dominance is neither necessary for successful adaptive control
+nor sufficient for efficient error control, since it ignores
+overestimation and other ODEs. Replay with
+python published-pair-coverage.py.

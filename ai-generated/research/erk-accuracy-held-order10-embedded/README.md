@@ -438,3 +438,50 @@ the source's 77-digit coefficient precision. Both reconstructed
 rows and all output differences are preserved in
 `two-clock-high-precision.json`; replay with
 `python two-clock-high-precision.py` (mpmath, Node).
+
+### Actual adaptive solves with the numerical companions
+
+The three numerical 18-stage companions were executed on the
+same original 16-stage primary tableau, with its output always
+advanced using the primary weights. The controller uses the
+zero-sum stage difference, evaluated relative to the first
+sample, and exponent 1/10 (the leading possible difference
+order). Step doubling uses exponent 1/11 and the previous
+coarse-primary error calibration. Both reuse the first RHS on
+retries and use the same tolerance scaling, safety factor 0.9,
+and exact local flow evaluated at 90 decimal digits from the
+actual preceding numerical state. No separately exposed forcing
+is needed for these companions.
+
+The main grid covers all eleven mechanisms/parameter choices
+from the earlier study, four precisions 12, 16, 30, 55 decimal
+digits and two tolerances per precision (352 runs). Every run
+completed. The three companions respectively had 0, 0, and 2
+accepted local-tolerance violations; doubling had none. Both
+violations occurred for the third companion on $y'=y+t^{10}$
+at tolerance $10^{-10}$, at 12 and 16 digits, with local error
+approximately 1.02066 times the requested scale. Thus the
+numerical embedded difference is not a universal guarantee.
+
+| Mode | Full RHS evaluations | Violations | Median work at matched sampled endpoint errors relative to doubling |
+|---|---:|---:|---:|
+| Companion 0 | 56,205 | 0 | 0.489 |
+| Companion 1 | 58,739 | 0 | 0.504 |
+| Companion 2 | 53,419 | 2 | 0.477 |
+| Step doubling | 97,073 | 0 | 1 |
+
+The respective companions were cheaper in 83/85, 87/87, and
+83/84 jointly feasible endpoint-target comparisons. Targets
+are taken from the doubling observations and work is the minimum
+measured on the discrete tolerance grid at each target, not the
+continuous optimum. The third companion's smaller new taps do
+not guarantee stronger error detection. An additional 112 low
+precision runs (8 and 12 decimal digits, seven cases) completed
+with no violations in any arm, costing 2,959 / 3,122 / 2,888 /
+7,088 full RHS evaluations. This is a bounded finite test set;
+there is no extrapolation to every ODE or all precisions.
+
+Replays: `python two-clock-adaptive.py`, `python two-clock-adaptive.py --low`,
+`python two-clock-adaptive-summary.py`. The separate 96-run pilot
+was byte-for-byte identical to the corresponding main-grid
+observations and is not separately stored or counted.

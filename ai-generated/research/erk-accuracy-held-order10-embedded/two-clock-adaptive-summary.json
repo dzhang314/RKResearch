@@ -1,0 +1,126 @@
+{
+  "main": {
+    "companion0": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 56205,
+      "worst": 0.35550230490011014,
+      "matched_doubling": {
+        "n": 85,
+        "cheaper": 83,
+        "median": 0.48936170212765956,
+        "max": 1.0822924320352683
+      }
+    },
+    "companion1": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 58739,
+      "worst": 0.20396318060674196,
+      "matched_doubling": {
+        "n": 87,
+        "cheaper": 87,
+        "median": 0.5038363171355499,
+        "max": 0.9243203526818515
+      }
+    },
+    "companion2": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 2,
+      "full_rhs_calls": 53419,
+      "worst": 1.020657579957304,
+      "matched_doubling": {
+        "n": 84,
+        "cheaper": 83,
+        "median": 0.4766977363515313,
+        "max": 1.0293901542983102
+      }
+    },
+    "doubling": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 97073,
+      "worst": 0.9950692168648239
+    }
+  },
+  "low": {
+    "companion0": {
+      "n": 28,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 2959,
+      "worst": 0.3577906921319888,
+      "matched_doubling": {
+        "n": 28,
+        "cheaper": 28,
+        "median": 0.3829787234042553,
+        "max": 0.6119402985074627
+      }
+    },
+    "companion1": {
+      "n": 28,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 3122,
+      "worst": 0.187625104882363,
+      "matched_doubling": {
+        "n": 28,
+        "cheaper": 28,
+        "median": 0.3829787234042553,
+        "max": 0.5691489361702128
+      }
+    },
+    "companion2": {
+      "n": 28,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 2888,
+      "worst": 0.688135326676325,
+      "matched_doubling": {
+        "n": 26,
+        "cheaper": 26,
+        "median": 0.3829787234042553,
+        "max": 0.5691489361702128
+      }
+    },
+    "doubling": {
+      "n": 28,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 7088,
+      "worst": 0.5362616906097366
+    }
+  },
+  "false_accepts": [
+    {
+      "case": "forced_1",
+      "mode": "companion2",
+      "prec": 12,
+      "tol_exp": 10,
+      "calls": 89,
+      "accepted": 4,
+      "rejected": 1,
+      "false_accept": 1,
+      "worst_accepted_ratio": 1.0206570444086678,
+      "error": 1.472035572369511e-10,
+      "failed": false
+    },
+    {
+      "case": "forced_1",
+      "mode": "companion2",
+      "prec": 16,
+      "tol_exp": 10,
+      "calls": 89,
+      "accepted": 4,
+      "rejected": 1,
+      "false_accept": 1,
+      "worst_accepted_ratio": 1.020657579957304,
+      "error": 1.4721547020907082e-10,
+      "failed": false
+    }
+  ]
+}

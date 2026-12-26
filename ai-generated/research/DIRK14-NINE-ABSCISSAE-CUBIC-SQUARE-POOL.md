@@ -15616,21 +15616,27 @@ projective exterior and the remaining negative projective
 region still require their complete covers. This result
 does not change the unrestricted stage-count interval.
 
-The exact rational helper
+The exact scalar helper
 \(\texttt{tools/rk_mixed_scalar_core.py}\) implements the
 opposite scalar reconstruction by the two coprime congruences,
 exact pair quotients, affine norm reconstruction, real square-root
-branches for rational input, anchored forward pencil and
+branches for real algebraic input, anchored forward pencil and
 Krylov/minor alternative.
 Its self-test checks three pencil alternatives, rational and irrational
 square-root branches, affine norm recovery, and an anchored coefficient
 pencil. The opposite scalar tests include nonmonic factors,
 separate shared split roots, the exceptional one-parameter family,
 and rejection of an over-degree representative. All pair quotients
-are checked by exact polynomial division. For rational input the real polynomial square test is exact:
-all irreducible factors over the rationals must have even multiplicity
-(characteristic zero) and the leading scalar must be positive. The
-square root may require one real quadratic extension, which is retained
-exactly. This is a reusable scalar search kernel, not a certificate
-of the actual chart. The other entry points still take rational input;
-there is no claim of a general algebraic-clock solver.
+are checked by exact polynomial division. The scalar reconstruction
+routines now coerce all inputs into a
+common exact real number field. A polynomial over that field is
+a real polynomial square precisely when all squarefree factors
+have even multiplicity and the leading coefficient is positive.
+The square root may require one real quadratic extension of the
+input field, which is retained exactly. An unresolved symbolic sign
+raises an explicit error rather than discarding the branch. Exact
+fixtures test irrational clocks, scales, and roots outside the input
+field, as well as negative and odd-factor rejection. The coefficient
+pencil and its minor test still take rational input. This is a reusable
+scalar search kernel, not a certificate of the actual chart or a
+complete solver for variable algebraic clocks.

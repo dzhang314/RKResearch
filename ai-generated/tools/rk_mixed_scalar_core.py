@@ -1,4 +1,4 @@
-"""Exact QQ-input helper for the mixed DIRK14 scalar reconstruction.
+"""Exact scalar helper for the mixed DIRK14 scalar reconstruction.
 
 The caller supplies the clock hull and residual coefficients. These tests
 are necessary scalar conditions, not a tableau or interval certificate.
@@ -10,9 +10,21 @@ X,C=s.symbols('X C')
 def P(f):
     return s.Poly(f,X,domain=s.QQ)
 
+def _polys(*fs):
+    """Coerce simultaneously to a common exact real number field."""
+    es=[f.as_expr() if isinstance(f,s.Poly) else s.sympify(f) for f in fs]
+    ps,_=s.parallel_poly_from_expr(es,X,extension=True)
+    K=ps[0].domain.get_field()
+    if not (K.is_QQ or K.is_AlgebraicField):
+        raise ValueError('exact algebraic coefficients required')
+    if K.is_AlgebraicField and K.ext.as_expr().is_real is not True:
+        raise ValueError('certified real coefficient field required')
+    return tuple(f.set_domain(K) for f in ps)
+
+
 def _quotient_remainder(a,b,m):
-    """The residue of a/b in QQ[X]/(m), including constant m."""
-    return P(0) if m.degree()==0 else (a*b.invert(m)).rem(m)
+    """The residue of a/b in K[X]/(m), including constant m."""
+    return m*0 if m.degree()==0 else (a*b.invert(m)).rem(m)
 
 
 def opposite_scalar(PS,p,q,g,Pi,lam,ell,r):
@@ -23,7 +35,8 @@ def opposite_scalar(PS,p,q,g,Pi,lam,ell,r):
     the required degree bound is impossible. The primitive and
     norm equations are additional constraints, not checked here.
     """
-    PS,p,q,g,Pi=map(P,(PS,p,q,g,Pi))
+    PS,p,q,g,Pi,lam0=_polys(PS,p,q,g,Pi,lam)
+    lam=lam0.nth(0)
     if not (0<=ell<=2 and 0<=r<=2 and lam and PS.degree()==7-ell-r
             and PS.gcd(PS.diff()).degree()==0 and not p.is_zero and not q.is_zero
             and p.degree()<=2-ell and q.degree()<=2-r
@@ -42,12 +55,13 @@ def opposite_scalar(PS,p,q,g,Pi,lam,ell,r):
     bound=5-r-R.degree()
     if bound>mod.degree():raise AssertionError('degree count')
     if hhat.degree()>bound:return None
-    return R*hhat,R*mod if bound==mod.degree() else P(0)
+    return R*hhat,R*mod if bound==mod.degree() else R*0
 
 
 def pair_quotients(PS,p,q,g,h,Pi,lam):
     """Exact common sum and cross norm; reject nondivisibility."""
-    PS,p,q,g,h,Pi=map(P,(PS,p,q,g,h,Pi))
+    PS,p,q,g,h,Pi,lam0=_polys(PS,p,q,g,h,Pi,lam)
+    lam=lam0.nth(0)
     Sigma=(lam*PS-g*q-h*p).exquo(p*q)
     omega=(g*h-Pi*p*q).exquo(PS)
     return Sigma,omega
@@ -55,7 +69,8 @@ def pair_quotients(PS,p,q,g,h,Pi,lam):
 
 def affine_norm(PS,DL,DR,p,q,lam,E,F):
     """Return U,V,T, or reject an inexact division/degree condition."""
-    PS,DL,DR,p,q,E,F=map(P,(PS,DL,DR,p,q,E,F))
+    PS,DL,DR,p,q,E,F,lam0=_polys(PS,DL,DR,p,q,E,F,lam)
+    lam=lam0.nth(0)
     if p.is_zero or q.is_zero or p.gcd(q).degree()!=0 or not lam:
         raise ValueError('nonzero coprime cubic factors and scale required')
     if p.gcd(DL).degree()!=0 or q.gcd(DR).degree()!=0:
@@ -68,29 +83,34 @@ def affine_norm(PS,DL,DR,p,q,lam,E,F):
     return U,V,T
 
 def square_reconstruct(PS,DL,DR,p,q,lam,Pi,U,V,T):
-    """Return both real common cubic sums over a quadratic extension of QQ.
+    """Return both real common cubic sums over at most a quadratic extension of the input field.
 
-    A rational polynomial is a real polynomial square iff its leading
-    scalar is positive and every irreducible factor has even multiplicity.
+    A real algebraic polynomial is a real polynomial square iff its leading
+    scalar is positive and every squarefree factor has even multiplicity.
     The square root then needs at most one real square-root extension.
     """
-    PS,DL,DR,p,q,Pi,U,V,T=map(P,(PS,DL,DR,p,q,Pi,U,V,T))
+    PS,DL,DR,p,q,Pi,U,V,T,lam0=_polys(PS,DL,DR,p,q,Pi,U,V,T,lam)
+    lam=lam0.nth(0)
+    if not lam:raise ValueError('nonzero scale required')
     a,b=DL*U,DR*V
     D=T*T-4*a*b+4*lam**2*Pi
-    if D.is_zero: roots=[P(0)]
+    if D.is_zero: roots=[D]
     else:
-        coeff,fac=D.factor_list()
-        if coeff<0 or any(e%2 for _,e in fac):return []
-        root=P(1)
+        coeff,fac=D.sqf_list()
+        if any(e%2 for _,e in fac) or coeff.is_negative is True:return []
+        if coeff.is_positive is not True:raise ValueError('unresolved exact leading-coefficient sign')
+        root=D*0+1
         for f,e in fac:root*=f**(e//2)
-        root=s.Poly(s.sqrt(coeff)*root.as_expr(),X,extension=True)
+        root,=_polys(s.sqrt(coeff)*root.as_expr())
         roots=[root,-root]
     out=[]
     for root in roots:
-        Sigma=root.mul_ground(1/s.Rational(lam))
+        root,PS,p,q,Pi,a,b,T,lam0=_polys(root,PS,p,q,Pi,a,b,T,lam)
+        lam=lam0.nth(0)
+        Sigma=root.mul_ground(1/lam)
         omega=(T-lam*Sigma).mul_ground(s.Rational(1,2))
-        g=(omega*p+a*q).mul_ground(1/s.Rational(lam))
-        h=(omega*q+b*p).mul_ground(1/s.Rational(lam))
+        g=(omega*p+a*q).mul_ground(1/lam)
+        h=(omega*q+b*p).mul_ground(1/lam)
         if not all(z.is_zero for z in (g*q+h*p+Sigma*p*q-lam*PS, g*h-Pi*p*q-PS*omega,
                                       g*g+Sigma*g*p+Pi*p*p-PS*a, h*h+Sigma*h*q+Pi*q*q-PS*b)):
             raise AssertionError('inconsistent supplied norm data')
@@ -194,4 +214,23 @@ if __name__=='__main__':
     h+=_quotient_remainder(PS,p,q)-h.rem(q)
     Pi=_quotient_remainder(g*h,p*q,PS)
     assert opposite_scalar(PS,p,q,g,Pi,1,1,1) is None
-    print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, opposite CRT and anchored pencil passed')
+    # Genuine algebraic input field, and a square root outside it.
+    p,q,a,b,T,lam0=_polys(X+s.sqrt(2),X+2,X+3,X+4,X**2+5,s.sqrt(2))
+    lam=lam0.nth(0);PS=(a*q*q+b*p*p+T*p*q).mul_ground(1/lam**2)
+    Pi=(P(3)-T*T+4*a*b).mul_ground(1/(4*lam**2))
+    rr=square_reconstruct(PS,1,1,p,q,lam,Pi,a,b,T)
+    assert len(rr)==2 and all(s.simplify(z[0].as_expr()**2-s.Rational(3,2))==0 for z in rr)
+    for rad in (-s.sqrt(2), X+s.sqrt(2)):
+        bad=(s.Poly(rad,X,extension=True)-T*T+4*a*b).mul_ground(1/(4*lam**2))
+        assert not square_reconstruct(PS,1,1,p,q,lam,bad,a,b,T)
+    u,v,t=affine_norm(PS,1,1,p,q,lam,(a-a.rem(p)).exquo(p),(b-b.rem(q)).exquo(q))
+    assert (u,v,t)==(a,b,T)
+    # Algebraic clock hull with rational and irrational coefficients mixed.
+    PS,p,q=_polys(s.prod(X-i for i in (0,1,2,3,s.sqrt(2))),X+1,X+2)
+    g=_quotient_remainder(PS,q,p)+p*X**3
+    h=_quotient_remainder(PS,p,q)+q*X**2
+    Pi=_quotient_remainder(g*h,p*q,PS)+PS*X
+    base,dirn=opposite_scalar(PS,p,q,g,Pi,1,1,1)
+    assert (base,dirn)==(h,PS*0)
+    pair_quotients(PS,p,q,g,h,Pi,1)
+    print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, opposite CRT, real algebraic inputs and anchored pencil passed')

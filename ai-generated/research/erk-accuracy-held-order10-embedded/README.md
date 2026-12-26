@@ -34,6 +34,97 @@ The residual on all order-eight-and-below equations for the
 unchanged decimal data is less than 2e-71 in the interval replay.
 This is numerical structure, not an exact order-eight certificate.
 
+## Conditioning obstruction for one arbitrary appended stage
+
+The endpoint-specific rank test can be replaced by a weaker but
+much more general conditioning bound. Keep the original 16 explicit
+stages and append any one explicit stage with abscissa $z\in[0,1]$.
+The new row is otherwise unrestricted. Let $d\in\mathbb R^{17}$
+be any output difference annihilating the Butcher weight vectors for
+all trees of order at most nine. Throughout the same independent
+$10^{-11}$ coefficient box for the original tableau,
+
+$$
+\left|\sum_{i=1}^{17} d_i c_i^9\right|\le2.45\cdot10^{-10}|d_{15}|,
+\qquad
+\left|\sum_{i=1}^{17} d_i c_i^{10}\right|\le1.27\cdot10^{-9}|d_{15}|
+$$
+
+Here $c_{17}=z$.
+The primary quadrature error on $y'=t^{10}$ from zero to one
+is positive and exceeds $1.42\cdot10^{-6}$ throughout the box.
+Therefore any such difference calibrated to that error must have
+$\|d\|_1>2230$. This is a lower bound on the worst-case gain
+against independent bounded absolute errors in the stage samples,
+not a bound on observed roundoff or a proof of embedded-pair
+nonexistence. The result includes repeated and fresh clocks.
+
+**Proof.** Define $v_i=(c_i-z)d_i$ for the original 16 stages.
+Taking a rooted sum of a tree with the two-vertex tall tree
+multiplies its weight vector by the clock. Consequently $v$
+annihilates all original weight vectors through order eight:
+subtract $z$ times the original through-order-eight equation
+from its clock-multiplied equation through order nine. The new
+coordinate cancels identically. In particular,
+$\sum_i v_i c_i^j=0$ for $0\le j\le7$.
+
+Let $U$ be the 15 selected order-eight-and-below rows in
+`one-extra-clock.cjs`, and $J$ the 15 columns other than stage 15.
+The exact interval calculation gives a rational matrix $R$ with
+$\|I-RU_J\|_\infty<5.264\cdot10^{-5}$, so $U_J$ is invertible.
+Thus $v=v_{15}k$, where $k$ spans the kernel of $U$ and $k_{15}=1$.
+For the sparse zero-sum rational vector $k_0$ in the next section,
+
+$$
+\|k-k_0\|_\infty\le
+\frac{\|RU k_0\|_\infty}{1-\|I-RU_J\|_\infty}
+<6.625\cdot10^{-6}.
+$$
+
+The all-ones row belongs to $U$, so $\sum_i k_i=0$.
+For each integer $m>0$, the zero sum of $d$ gives
+
+$$
+\sum_{i=1}^{17}d_i c_i^m
+=\sum_{i=1}^{16}v_i \sum_{j=0}^{m-1} c_i^{m-1-j}z^j .
+$$
+
+No division by a clock difference is needed. For $m=9$, the
+polynomial on the right can be replaced by any monic polynomial
+$F$ of degree eight, since $v$ annihilates the lower powers.
+For $m=10$, it can be replaced by $F(X)(X+s+z)$, where $s$ is
+the sum of the eight roots of $F$. The leading two coefficients
+agree; all remaining differences have degree at most seven.
+Choose the eight rational roots specified in the replay, near
+actual distinct clocks. Both $k$ and $k_0$ have zero sum, so
+subtracting the value of either test polynomial at the reference
+stage-15 clock does not change the read. Bounding this centered
+read using $k_0$, the uniform error bound on $k-k_0$, and
+$|v_{15}|\le\max(|c_{15}|,|1-c_{15}|)|d_{15}|$ gives the stated
+signal bounds. The interval calculation splits the affine $z$
+dependence for $m=10$, using $0\le z\le1$ without subdivision.
+Finally $\sum_i d_i=0$ implies $\|d\|_1\ge2|d_{15}|$.
+The primary degree-ten quadrature interval is positive and the
+resulting certified gain lower endpoint is about 2254.78.
+
+In the idealized case where this kernel is exactly supported on
+one common clock and sums to zero, the same polynomial identity
+shows exact blindness to every pure time monomial, and hence to
+arbitrary pure time forcing (group the weights by distinct clock).
+This is a structural corollary, not a claim that the original
+approximate coefficients satisfy the idealized assumptions.
+
+Replay: `node one-extra-clock.cjs Zhang10.txt`, with exact rational
+outward intervals and a checked input hash. The result is in
+`one-extra-clock.json`. The arithmetic and tree enumeration are
+shared with `certify.cjs` via `interval.cjs`; its original certificate
+output was verified byte-identical. Neither result has a new Lean
+certificate. The separately exposed forcing-only probe in the
+[neighboring study](../erk-accuracy-held-order10-forcing-probe/README.md)
+is not subject to homogeneous ninth-order tree constraints. Its
+sample gain of 5.45545 is a contrasting architecture, not a
+universal estimator with the same requirements.
+
 ## A negative control for a shared-stage estimator
 
 The five stages have common abscissa except for the 2e-77

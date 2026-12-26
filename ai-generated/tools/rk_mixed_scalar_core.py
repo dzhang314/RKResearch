@@ -133,7 +133,7 @@ def forward_pencil(PL,PS,DL,p,q,Pi,x,lam):
     def mat(fs):return s.Matrix([[f.nth(i) for f in fs] for i in range(n)])
     return mat(a),mat(b),mat([v]),basis
 
-def pencil_test(M0,M1,v,enumerate_scales=True,anchor_only=False):
+def pencil_test(M0,M1,v,enumerate_scales=True,anchor_only=False,include_family=False):
     """Krylov membership; otherwise polynomial containing all finite scales.
 
     'generic' is generic consistency, not full consistency at singular scales.
@@ -158,7 +158,29 @@ def pencil_test(M0,M1,v,enumerate_scales=True,anchor_only=False):
         w=aug.extract(cols,[d])
         new=span.hstack(w)
         if len(new.rref()[1])==span.shape[1]:
-            return {'generic':True,'dimension':span.shape[1],'failure_index':None}
+            r={'generic':True,'dimension':span.shape[1],'failure_index':None}
+            if include_family:
+                k=span.shape[1]
+                R=K.poly_ring(C)
+                # A polynomial denominator with degree <= k from the
+                # invariant span; not the full d-dimensional anchor.
+                if k:
+                    last=new.rref()[0].extract(list(range(k)),[k])
+                    shift=DomainMatrix.eye(k,K).extract(list(range(k)),list(range(1,k)))
+                    T=shift.hstack(last)
+                    B=(DomainMatrix.eye(k,K).convert_to(R)-T.convert_to(R).scalarmul(R.gens[0]))
+                    e=DomainMatrix.eye(k,K).extract(list(range(k)),[0]).convert_to(R).scalarmul(R.gens[0])
+                    num,den=B.solve_den(e)
+                    num=span.convert_to(R)*num
+                else:num,den=DomainMatrix.zeros((d,1),R),R.one
+                anchor=A0.transpose().rref()[1]
+                B0=A0.extract(list(anchor),cols).convert_to(R)-A1.extract(list(anchor),cols).convert_to(R).scalarmul(R.gens[0])
+                det=B0.det()
+                assert not R.to_sympy(det).subs(C,0)==0
+                r.update(numerator=num.to_Matrix(),denominator=s.Poly(R.to_sympy(den),C,domain=K),
+                         anchor_determinant=s.Poly(R.to_sympy(det),C,domain=K))
+                assert r['denominator'].degree()<=k
+            return r
         span=new;z=A1*w
     else:raise AssertionError('dimension bound')
     r={'generic':False,'failure_index':i,'dimension':span.shape[1],
@@ -194,24 +216,31 @@ def finite_pencil_scales(M0,M1,v):
     by exact row reduction in the enlarged coefficient field.
     Generic consistency is returned separately, not enumerated.
     """
-    from sympy.polys.matrices import DomainMatrix
     r=pencil_test(M0,M1,v,anchor_only=True)
     if r['generic']:return None
     p=r['candidate_polynomial']
     p=p.exquo(s.Poly(C**r['failure_index'],C,domain=p.domain))
+    return _real_scale_solutions(M0,M1,v,p)
+
+def _real_scale_solutions(M0,M1,v,p,include_inconsistent=False,filter_polynomial=None):
+    from sympy.polys.matrices import DomainMatrix
     if p.degree()==0:return []
+    if filter_polynomial is None:filter_polynomial=p
     if not p.domain.is_QQ:p=p.lift()
     out=[];m,d=M0.shape
     for c in p.sqf_part().real_roots(multiple=True):
         if c==0:continue
         # Norm roots from other field embeddings may be spurious.
-        # The actual system at c is the decisive filter.
+        f=s.polys.numberfields.to_number_field(filter_polynomial.as_expr().subs(C,c))
+        if any(f.coeffs()):continue
         A=DomainMatrix.from_Matrix((M0-c*M1).row_join(c*v),extension=True).to_field()
         K=A.domain
         if not (K.is_QQ or K.is_AlgebraicField and K.ext.as_expr().is_real is True):
             raise ValueError('exact real algebraic scale required')
         aug,piv=A.rref()
-        if d in piv:continue
+        if d in piv:
+            if include_inconsistent:out.append((c,None,[]))
+            continue
         free=[j for j in range(d) if j not in piv]
         R=aug.to_Matrix()
         particular=s.zeros(d,1)
@@ -223,6 +252,19 @@ def finite_pencil_scales(M0,M1,v):
             kernel.append(u)
         out.append((c,particular,kernel))
     return out
+
+def generic_pencil_family(M0,M1,v):
+    """Complete nonzero real solution family in the generically consistent case.
+
+    Away from anchor determinant roots, unique solution numerator/denominator.
+    On those finitely many roots, exact affine solutions or inconsistency.
+    Returns None for a nongeneric pencil.
+    """
+    r=pencil_test(M0,M1,v,enumerate_scales=False,include_family=True)
+    if not r['generic']:return None
+    r['exceptional']=_real_scale_solutions(M0,M1,v,r['anchor_determinant'],True)
+    return r
+
 
 
 if __name__=='__main__':
@@ -321,4 +363,22 @@ if __name__=='__main__':
     assert (M0-M1)*r[0][1]==v and (M0-M1)*r[0][2][0]==s.zeros(3,1)
     assert finite_pencil_scales(s.Matrix([1,0]),s.Matrix([0,0]),s.Matrix([0,1]))==[]
     assert finite_pencil_scales(s.Matrix([a,0]),s.Matrix([1,0]),s.Matrix([s.sqrt(3),0])) is None
+    # Generic particular lives in a one-dimensional invariant orbit;
+    # anchor has two roots, one inconsistent and one with a free direction.
+    M0=s.eye(2);M1=s.diag(a,3);v=s.Matrix([1,0])
+    r=generic_pencil_family(M0,M1,v)
+    assert r['dimension']==1 and r['denominator'].degree()==1
+    assert s.simplify(r['numerator'][0]/r['denominator'].as_expr()-C/(1-a*C))==0
+    assert len(r['exceptional'])==2
+    assert r['exceptional'][0][0]==s.Rational(1,3) and len(r['exceptional'][0][2])==1
+    assert s.simplify(r['exceptional'][1][0]-1/a)==0 and r['exceptional'][1][1] is None
+    r=generic_pencil_family(s.eye(2),s.eye(2),s.zeros(2,1))
+    assert r['dimension']==0 and r['denominator'].degree()==0 and len(r['exceptional'][0][2])==2
+    M0=s.Matrix([[1,0],[0,1],[0,0]])
+    M1=s.Matrix([[0,1],[1,0],[0,0]])
+    v=s.Matrix([1,0,0])
+    r=generic_pencil_family(M0,M1,v)
+    assert r['dimension']==2
+    assert all(s.expand(x)==0 for x in (M0-C*M1)*r['numerator']-C*r['denominator'].as_expr()*v)
+    assert len(r['exceptional'])==2 and all(e[1] is None for e in r['exceptional'])
     print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, opposite CRT, real algebraic inputs and anchored pencil passed')

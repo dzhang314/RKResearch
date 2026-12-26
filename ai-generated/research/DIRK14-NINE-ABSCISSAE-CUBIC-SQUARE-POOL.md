@@ -15706,3 +15706,30 @@ scale is nonzero. The remaining polynomial has degree at most
 every nonzero scale without any root isolation. The executable
 checks the valuation in both minor modes and removes this known
 factor before enumerating scales.
+
+The generic case also has a compact exact parametrization. Let
+\(z_0,\ldots,z_{k-1}\) be the independent membership vectors just
+before the first dependence, and let \(V\) be their column
+matrix. There is a \(k\times k\) matrix \(T\) whose first \(k-1\)
+columns are the successive coordinate vectors and whose last
+column is the dependence coefficient vector, satisfying
+\(M_1V=M_0VT\). Since \(v=M_0Ve_1\), the actual primitive equation
+has solution
+\[
+             (f,\alpha)=cV(I-cT)^{-1}e_1 .
+\]
+The degree of its denominator is at most \(k\), not the full
+domain dimension \(d\). For \(k=0\) the particular solution is
+zero. The chosen \(d\)-row anchor determinant identifies every
+possible nonzero singular scale; away from its roots the
+particular solution is unique. At its real roots evaluate the
+full pencil directly, including those where the smaller
+denominator did not vanish, as new kernel directions can appear
+there. The helper \(\texttt{generic_pencil_family}\) returns
+this rational family and the exceptional affine solutions (or
+inconsistency). Exact fixtures distinguish a singular
+inconsistent scale, a new free direction at a different scale,
+a two-dimensional orbit and the zero orbit. Together with the
+finite alternative this solves the single fixed-coefficient
+primitive pencil over real algebraic fields, not the coupled
+variable-clock hull problem.

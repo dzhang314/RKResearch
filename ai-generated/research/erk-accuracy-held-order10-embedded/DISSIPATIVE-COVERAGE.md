@@ -242,14 +242,16 @@ sampling. The analytic proof above is not a Lean certificate.
 
 ## Sharp upper coefficient for every degree at least four
 
-For \(m\ge4\) and \(\delta=0\), dominance holds **if and only
-if** \(0<a\le2m\). The same upper coefficient is sufficient
-for every \(\delta\ge0\). The necessary bound for positive
-\(\delta\) remains \(a^2-2am\le\delta^2\).
-In particular this strengthens the simple convexity bound
-\(a\le2m-1\) without numerical frequency sampling.
+For \(m\ge4\), \(a>0\) and \(\delta\ge0\), dominance holds
+**if and only if**
+\[
+                 a\le m+\sqrt{m^2+\delta^2}.
+\]
+In particular, for \(\delta=0\) the sharp upper coefficient is
+\(2m\). We first prove sufficiency at \(a=2m\), then use a
+short recurrence to obtain the entire sharp parameter range.
 
-It suffices to treat \(a=2m\): at smaller \(a\), \(1-F\)
+For \(0<a\le2m\) it suffices to treat \(a=2m\): at smaller \(a\), \(1-F\)
 is a convex combination of its value at \(a=2m\) and 1.
 Write \(g,f\) as in (2) and (4) with \(a=2m\).
 To prove the cosine transform of \(f\) nonnegative, put
@@ -315,6 +317,104 @@ conditions. This completes the proof for \(a=2m\).
 The high-frequency necessary inequality above gives sharpness
 when \(\delta=0\).
 
-The argument concerns polynomial realizability of the error
-guarantee, not realizability by a full RK tableau. No Lean
-certificate is claimed.
+For the remaining case \(a>2m\), let
+\[
+ G_j(z)\coloneqq\int_0^1(1-t)^j e^{tz}\,dt .
+\]
+Integration by parts gives \(zG_m(z)=mG_{m-1}(z)-1\).
+The basic convexity bound (6), applied with degree \(m-1\)
+and coefficient \(m\le2(m-1)-1\), therefore gives
+\[
+ y^2|G_m(iy)|^2=|1-mG_{m-1}(iy)|^2\le1 .
+\]
+The result at \(a=2m\) just proved gives, for all real \(y\),
+\[
+   2y^2\operatorname{Re}G_m(iy)
+      \ge 2m y^2|G_m(iy)|^2.
+\]
+Since \(a-2m>0\), these two inequalities imply
+\[
+ \begin{aligned}
+ y^2\bigl(|1-aG_m(iy)|^2-1\bigr)
+ &\le a(a-2m)y^2|G_m(iy)|^2\\
+ &\le a(a-2m).
+ \end{aligned}
+\]
+Thus \(\delta^2\ge a(a-2m)\) suffices for imaginary-axis
+dominance, and the scalar-to-matrix argument already proved
+gives dominance on every dissipative matrix. Necessity is
+the high-frequency bound, so the stated criterion is sharp.
+At \(m=2,3\) the proof at \(a=2m\) is unavailable; the
+general earlier sufficient and necessary estimates still apply.
+
+The sharp criterion itself uses only the stability polynomials.
+The next construction shows that the whole family is realizable
+by full-order, though not stage-minimal, explicit RK tableaux.
+No Lean certificate is claimed.
+
+## Realization by actual embedded explicit RK tableaux
+
+For every \(m\ge2\), \(a>0\), \(\delta\ge0\), the polynomials
+in (1) are realizable by a common strictly lower-triangular
+tableau with at most \((m+1)(m+2)/2\) stages and two output
+vectors. The primary order is at least \(m\), the companion
+order at least \(m-1\). This construction is not intended to be
+stage-minimal or to optimize the other error measures.
+
+Use independent blocks of \(n\) forward Euler substeps of
+length \(h/n\), for \(n=1,\ldots,m+1\), each starting from
+the original input. Their stability polynomials are
+\(E_n(z)=(1+z/n)^n\). Taking a linear combination of block
+outputs with weights summing to one is an RK output from
+the common block-diagonal stage matrix.
+
+For a rooted tree \(t\) of order \(k\), the elementary weight
+of the \(n\)-substep block is \(n^{-k}\) times the number of
+assignments of labels \(1,\ldots,n\) to its vertices, strictly
+decreasing along each root-to-leaf edge. Grouping assignments
+by the number \(j\) of distinct labels expresses the count as
+\[
+        \sum_{j=1}^{k} N_{t,j}\binom nj ,
+\]
+where \(N_{t,j}\) counts surjective assignments of \(j\)
+ordered labels. In particular \(N_{t,k}=k!/t!\), by the
+rooted-tree linear-extension count. The elementary weight
+is therefore a polynomial in \(1/n\) of degree at most
+\(k-1\), with constant term \(1/t!\). Hence the linear
+weights \(w_n\) satisfying
+\[
+    \sum_n w_n=1,\qquad
+    \sum_n w_n n^{-j}=0\quad(1\le j\le m-1)
+\]
+give full order at least \(m\), not merely linear order.
+
+For the primary output fix
+\[
+           w_{m+1}=\frac{(m+1)^{m+1}}{a\,m!}.
+\]
+The \(m\) moment equations above uniquely determine the
+remaining \(m\) weights by an invertible Vandermonde matrix.
+Only \(E_{m+1}\) has a nonzero coefficient of \(z^{m+1}\),
+so the primary polynomial is exactly \(R\) in (1).
+
+For the companion output take weight zero on the last block
+and fix the weight on block \(m\) to
+\[
+        \widehat w_m=\frac{m^m}{m!}\left(1+\frac{\delta}{a}\right).
+\]
+The first \(m-1\) weights are determined uniquely by imposing
+the moment equations through \(j=m-2\). Full order at least
+\(m-1\) and the highest coefficient then give
+\[
+ \widehat R(z)=\sum_{j=0}^{m-1}\frac{z^j}{j!}
+       +\frac{1+\delta/a}{m!}z^m ,
+\]
+which has exactly the required difference \(D\).
+If \(\delta>0\), the companion order is exactly \(m-1\);
+if \(\delta=0\), its final moment also vanishes (the tall
+tree of order \(m\) has a nonzero highest reciprocal-node
+coefficient), so it has full order \(m\). The primary order
+is exactly \(m\) unless \(a=m+1\); in that exceptional case
+the same tall-tree argument gives full order \(m+1\).
+Both outputs thus come from the same stages, with the claimed
+order and polynomial guarantees.

@@ -541,3 +541,36 @@ spectrum as well as roundoff amplification. Replays:
 `python two-clock-adaptive.py --small`,
 `python two-clock-adaptive-summary.py`. Original companion replay
 remains unchanged.
+
+### Joint calibration and row conditioning
+
+For fixed abscissae and difference, grade-ten branched tree
+differences are affine functions of the new taps: at most one
+child extension can have grade nine. The unary grade-ten
+difference can additionally involve the last new row's tap on
+stage 17 multiplied by a grade-nine weight of stage 17. Holding
+this tap fixed makes the entire grade-ten spectrum affine.
+This permits convex constraints on selected elementary weights
+or on their norm, in addition to row-norm constraints.
+
+As a first experiment, fix the tap from stage 18 on stage 17
+at its particular-lift value, and constrain the grade-ten tall
+tree difference to the primary grade-eleven tall-tree defect
+$-6.18298196345\cdot10^{-8}$ (unit linear test parameter).
+Minimize the maximum new-row 1-norm under this constraint.
+The floating-point LP selects free parameters which are projected
+back onto the two equality constraints at 100 decimal digits.
+All six candidates have through-order-nine residuals below
+$7\cdot10^{-77}$. Their gain is unchanged. In another 528 runs
+on the same grid all completed, with total RHS evaluations
+51,273 / 50,285 / 51,552 / 51,326 / 51,483 / 49,848 and
+median matched-endpoint work ratios 0.477 / 0.477 / 0.477 /
+0.477 / 0.477 / 0.473 versus doubling. But there were 7 / 2 /
+0 / 8 / 7 / 1 accepted local-tolerance violations, all on the
+fast linear decay case (worst ratio 3.675). Matching just the
+leading linear coefficient is therefore inadequate. Variant 2
+is promising in this test grid; a better objective must account
+for the entire difference stability polynomial and the actual
+primary local error along the negative real axis, not a single
+Taylor coefficient. Replays: `python two-clock-high-precision.py
+--calibrate-chain`, `python two-clock-adaptive.py --calibrate-chain`.

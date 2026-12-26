@@ -8,10 +8,11 @@ B=Path(__file__).parent
 x=list(map(F,(B/'Zhang10.txt').read_text().split()));A=[x[i*(i-1)//2:i*(i+1)//2] for i in range(16)];b=x[120:]
 companions=json.loads((B/'two-clock-high-precision.json').read_text())['checks']
 small=json.loads((B/'two-clock-small-taps.json').read_text())['checks'] if (B/'two-clock-small-taps.json').exists() else []
+calibrated=json.loads((B/'two-clock-chain-calibrated.json').read_text())['checks'] if (B/'two-clock-chain-calibrated.json').exists() else []
 def trial(args):
  key,expo,mode,prec=args
  with mp.workdps(prec):
-  fixture=None if mode=='doubling' else (small if mode.startswith('small') else companions)[int(mode[-1])]
+  fixture=None if mode=='doubling' else (calibrated if mode.startswith('cal') else small if mode.startswith('small') else companions)[int(mode[-1])]
   rows=A if fixture is None else A+[list(map(F,r)) for r in fixture['new_rows']]
   a=[[old.m(v) for v in r] for r in rows];bs=list(map(old.m,b));cc=[old.m(sum(r)) for r in rows]
   d=[] if fixture is None else list(map(old.m,map(F,fixture['difference'])))
@@ -53,7 +54,8 @@ if __name__=='__main__':
  if '--pilot' in sys.argv:cases=['quadrature_t10','quadrature_exp','forced_1e-6','forced_0.1','logistic','oscillator'];grid=[(12,6),(16,10),(30,18),(55,26)]
  if '--low' in sys.argv:cases=['quadrature_t10','quadrature_exp','forced_1e-6','forced_0.1','logistic','oscillator','decay32'];grid=[(8,4),(8,6),(8,7),(12,11)]
  if '--small' in sys.argv:modes=tuple('small'+str(i) for i in range(len(small)))
+ if '--calibrate-chain' in sys.argv:modes=tuple('cal'+str(i) for i in range(len(calibrated)))
  args=[(k,e,m,p) for p,e in grid for k in cases for m in modes]
- out=B/('two-clock-adaptive-small.jsonl' if '--small' in sys.argv else 'two-clock-adaptive-low.jsonl' if '--low' in sys.argv else 'two-clock-adaptive-pilot.jsonl' if '--pilot' in sys.argv else 'two-clock-adaptive.jsonl')
+ out=B/('two-clock-adaptive-calibrated.jsonl' if '--calibrate-chain' in sys.argv else 'two-clock-adaptive-small.jsonl' if '--small' in sys.argv else 'two-clock-adaptive-low.jsonl' if '--low' in sys.argv else 'two-clock-adaptive-pilot.jsonl' if '--pilot' in sys.argv else 'two-clock-adaptive.jsonl')
  with ProcessPoolExecutor(max_workers=6) as pool,open(out,'w') as f:
   for r in pool.map(trial,args):f.write(json.dumps(r)+'\n');f.flush()

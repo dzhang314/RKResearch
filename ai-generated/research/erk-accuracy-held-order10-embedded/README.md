@@ -690,3 +690,46 @@ Dominance is neither necessary for successful adaptive control
 nor sufficient for efficient error control, since it ignores
 overestimation and other ODEs. Replay with
 python published-pair-coverage.py.
+
+### Does greater dominance coverage imply better adaptive efficiency?
+
+Not on the archived smooth-ODE sample. For each of the seven
+same-order method pairs in the published-pair panel, compare
+their centered-estimator runs at the same ODE and precision.
+Use each observed endpoint error level attained by either
+method as a target, and compare the minimum observed RHS work
+meeting that target when both can meet it. This yields 2,208
+comparisons from the existing 3,072 trajectories, not new
+independent ODEs or independent method pairs. Define coverage
+fraction as the dominance reach divided by the negative-real
+stability reach, clipped at one.
+
+Greater coverage predicted less RHS work in only 410 out of
+1,847 nontied comparisons (22.2%); the held-out ODEs give
+210 out of 946 (22.2%). Median work ratio for the higher
+coverage pair member is about 1.26. This is evidence that
+coverage is a safety diagnostic, not an efficiency score:
+an overly conservative estimator can have an excellent
+coverage fraction. The comparisons do not show that smaller
+coverage is universally preferable.
+
+As a no-fit control, compare the five intrinsic
+fixed-work proxies \(s_{\rm eff}\|\varepsilon\|^{1/p}\) for the
+primary method, using the archived conventional and unscaled
+principal defects. Their concordances among nontied matched
+comparisons are:
+
+| Proxy | All | Held-out ODEs |
+|---|---:|---:|
+| Conventional L1 | 68.9% | 68.6% |
+| Conventional L2 | 68.9% | 68.6% |
+| Conventional L-infinity | 70.0% | 69.9% |
+| Unscaled L2 | 67.2% | 67.2% |
+| Unscaled L-infinity | 79.9% | 80.1% |
+
+The order-specific and precision-specific coverage breakdowns,
+and equally weighted pair and ODE concordances, are recorded
+in the output. These small method-family results should not
+be interpreted as independent votes or as a proof that a
+normalization is canonical. Replay with
+python published-coverage-empirical.py.

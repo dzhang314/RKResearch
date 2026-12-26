@@ -1,0 +1,498 @@
+{
+  "coverage_fraction": {
+    "Cash-Karp 54": 0.7115657552955038,
+    "DVERK 65": 1,
+    "Dormand-Prince 54": 0.9334643883260244,
+    "Dormand-Prince 65": 0.5251511089754938,
+    "Fehlberg 54": 1,
+    "Fehlberg 87": 0.7560059910134798,
+    "Verner 65": 0.46336713790748846,
+    "Verner 87": 1
+  },
+  "all": {
+    "n": 2208,
+    "agree": 410,
+    "disagree": 1437,
+    "ties": 361,
+    "concordance": 0.22198159177043855,
+    "equal_pair": {
+      "groups": 7,
+      "concordance": 0.23894194288881848
+    },
+    "equal_ode": {
+      "groups": 12,
+      "concordance": 0.22245586592042899
+    },
+    "median_actual_log2_advantage": -0.32958747221538925
+  },
+  "selection": {
+    "discovery": {
+      "n": 1079,
+      "agree": 200,
+      "disagree": 701,
+      "ties": 178,
+      "concordance": 0.22197558268590456,
+      "equal_pair": {
+        "groups": 7,
+        "concordance": 0.24012124292819712
+      },
+      "equal_ode": {
+        "groups": 6,
+        "concordance": 0.22463872633218837
+      },
+      "median_actual_log2_advantage": -0.3265008246771864
+    },
+    "holdout": {
+      "n": 1129,
+      "agree": 210,
+      "disagree": 736,
+      "ties": 183,
+      "concordance": 0.2219873150105708,
+      "equal_pair": {
+        "groups": 7,
+        "concordance": 0.23809831782092378
+      },
+      "equal_ode": {
+        "groups": 6,
+        "concordance": 0.2202730055086696
+      },
+      "median_actual_log2_advantage": -0.3308770516148454
+    }
+  },
+  "order": {
+    "5": {
+      "n": 982,
+      "agree": 195,
+      "disagree": 742,
+      "ties": 45,
+      "concordance": 0.20811099252934898,
+      "equal_pair": {
+        "groups": 3,
+        "concordance": 0.20110544129083088
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.2110391819616084
+      },
+      "median_actual_log2_advantage": -0.35625670516236674
+    },
+    "6": {
+      "n": 954,
+      "agree": 149,
+      "disagree": 592,
+      "ties": 213,
+      "concordance": 0.20107962213225372,
+      "equal_pair": {
+        "groups": 3,
+        "concordance": 0.22624824399017948
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.19366889349281258
+      },
+      "median_actual_log2_advantage": -0.4751365193431721
+    },
+    "8": {
+      "n": 272,
+      "agree": 66,
+      "disagree": 103,
+      "ties": 103,
+      "concordance": 0.3905325443786982,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.3905325443786982
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.4277299820062978
+      },
+      "median_actual_log2_advantage": -0.0
+    }
+  },
+  "precision": {
+    "24": {
+      "n": 505,
+      "agree": 83,
+      "disagree": 287,
+      "ties": 135,
+      "concordance": 0.22432432432432434,
+      "equal_pair": {
+        "groups": 7,
+        "concordance": 0.26781036222441457
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.24049899904679317
+      },
+      "median_actual_log2_advantage": -0.11547721741993588
+    },
+    "53": {
+      "n": 852,
+      "agree": 163,
+      "disagree": 576,
+      "ties": 113,
+      "concordance": 0.22056833558863329,
+      "equal_pair": {
+        "groups": 7,
+        "concordance": 0.23436690400976115
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.21974633652896272
+      },
+      "median_actual_log2_advantage": -0.36923380966571906
+    },
+    "113": {
+      "n": 851,
+      "agree": 164,
+      "disagree": 574,
+      "ties": 113,
+      "concordance": 0.2222222222222222,
+      "equal_pair": {
+        "groups": 7,
+        "concordance": 0.23581939888330866
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.2215090722948714
+      },
+      "median_actual_log2_advantage": -0.36910970152844186
+    }
+  },
+  "by_pair": {
+    "('Cash-Karp 54', 'Dormand-Prince 54')": {
+      "n": 329,
+      "agree": 82,
+      "disagree": 247,
+      "ties": 0,
+      "concordance": 0.24924012158054712,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.24924012158054712
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.2505788826366038
+      },
+      "median_actual_log2_advantage": -0.29433815232316823
+    },
+    "('Cash-Karp 54', 'Fehlberg 54')": {
+      "n": 326,
+      "agree": 17,
+      "disagree": 264,
+      "ties": 45,
+      "concordance": 0.060498220640569395,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.060498220640569395
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.0615279860069965
+      },
+      "median_actual_log2_advantage": -0.4923963819850835
+    },
+    "('DVERK 65', 'Dormand-Prince 65')": {
+      "n": 323,
+      "agree": 38,
+      "disagree": 242,
+      "ties": 43,
+      "concordance": 0.1357142857142857,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.1357142857142857
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.13630450384198511
+      },
+      "median_actual_log2_advantage": -0.5849625007211563
+    },
+    "('DVERK 65', 'Verner 65')": {
+      "n": 321,
+      "agree": 35,
+      "disagree": 244,
+      "ties": 42,
+      "concordance": 0.12544802867383512,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.12544802867383512
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.12267669965383608
+      },
+      "median_actual_log2_advantage": -0.6263824281011371
+    },
+    "('Dormand-Prince 54', 'Fehlberg 54')": {
+      "n": 327,
+      "agree": 96,
+      "disagree": 231,
+      "ties": 0,
+      "concordance": 0.29357798165137616,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.29357798165137616
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.29624283096546966
+      },
+      "median_actual_log2_advantage": -0.11907998325774055
+    },
+    "('Dormand-Prince 65', 'Verner 65')": {
+      "n": 310,
+      "agree": 76,
+      "disagree": 106,
+      "ties": 128,
+      "concordance": 0.4175824175824176,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.4175824175824176
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.41169548044548043
+      },
+      "median_actual_log2_advantage": 0.0
+    },
+    "('Fehlberg 87', 'Verner 87')": {
+      "n": 272,
+      "agree": 66,
+      "disagree": 103,
+      "ties": 103,
+      "concordance": 0.3905325443786982,
+      "equal_pair": {
+        "groups": 1,
+        "concordance": 0.3905325443786982
+      },
+      "equal_ode": {
+        "groups": 12,
+        "concordance": 0.4277299820062978
+      },
+      "median_actual_log2_advantage": -0.0
+    }
+  },
+  "fixed_work_proxies": {
+    "conventionalL1": {
+      "all": {
+        "n": 2208,
+        "agree": 1272,
+        "disagree": 575,
+        "ties": 361,
+        "concordance": 0.6886843530048727,
+        "equal_pair": {
+          "groups": 7,
+          "concordance": 0.6894123775627664
+        },
+        "equal_ode": {
+          "groups": 12,
+          "concordance": 0.6870633636582677
+        },
+        "median_actual_log2_advantage": 0.1393986418431285
+      },
+      "holdout": {
+        "n": 1129,
+        "agree": 649,
+        "disagree": 297,
+        "ties": 183,
+        "concordance": 0.686046511627907,
+        "equal_pair": {
+          "groups": 7,
+          "concordance": 0.6865770068544009
+        },
+        "equal_ode": {
+          "groups": 6,
+          "concordance": 0.6876463111243138
+        },
+        "median_actual_log2_advantage": 0.13592479474954658
+      },
+      "scores": {
+        "Cash-Karp 54": 1.9351113721712538,
+        "DVERK 65": 3.2807424829225567,
+        "Dormand-Prince 54": 1.4169601606116187,
+        "Dormand-Prince 65": 2.5999301685681138,
+        "Fehlberg 54": 2.4373371917200313,
+        "Fehlberg 87": 4.273380237070708,
+        "Verner 65": 2.5308297131241457,
+        "Verner 87": 4.473749025981523
+      }
+    },
+    "conventionalL2": {
+      "all": {
+        "n": 2208,
+        "agree": 1272,
+        "disagree": 575,
+        "ties": 361,
+        "concordance": 0.6886843530048727,
+        "equal_pair": {
+          "groups": 7,
+          "concordance": 0.6894123775627664
+        },
+        "equal_ode": {
+          "groups": 12,
+          "concordance": 0.6870633636582677
+        },
+        "median_actual_log2_advantage": 0.1393986418431285
+      },
+      "holdout": {
+        "n": 1129,
+        "agree": 649,
+        "disagree": 297,
+        "ties": 183,
+        "concordance": 0.686046511627907,
+        "equal_pair": {
+          "groups": 7,
+          "concordance": 0.6865770068544009
+        },
+        "equal_ode": {
+          "groups": 6,
+          "concordance": 0.6876463111243138
+        },
+        "median_actual_log2_advantage": 0.13592479474954658
+      },
+      "scores": {
+        "Cash-Karp 54": 1.4912118903368112,
+        "DVERK 65": 2.856509171004485,
+        "Dormand-Prince 54": 1.2541898394786697,
+        "Dormand-Prince 65": 1.9839643748868974,
+        "Fehlberg 54": 1.9200345018787037,
+        "Fehlberg 87": 3.1163828437359595,
+        "Verner 65": 1.9563865167330188,
+        "Verner 87": 3.3042883126783456
+      }
+    },
+    "conventionalMax": {
+      "all": {
+        "n": 2208,
+        "agree": 1166,
+        "disagree": 499,
+        "ties": 543,
+        "concordance": 0.7003003003003003,
+        "equal_pair": {
+          "groups": 6,
+          "concordance": 0.7072448434202971
+        },
+        "equal_ode": {
+          "groups": 12,
+          "concordance": 0.6974548129859919
+        },
+        "median_actual_log2_advantage": 0.38402923655806176
+      },
+      "holdout": {
+        "n": 1129,
+        "agree": 595,
+        "disagree": 256,
+        "ties": 278,
+        "concordance": 0.699177438307873,
+        "equal_pair": {
+          "groups": 6,
+          "concordance": 0.706269665891538
+        },
+        "equal_ode": {
+          "groups": 6,
+          "concordance": 0.6998230360894708
+        },
+        "median_actual_log2_advantage": 0.36893920173005584
+      },
+      "scores": {
+        "Cash-Karp 54": 1.2650538190282499,
+        "DVERK 65": 2.8229500369826943,
+        "Dormand-Prince 54": 1.1665161349761228,
+        "Dormand-Prince 65": 1.6878006296471,
+        "Fehlberg 54": 1.6981883802112783,
+        "Fehlberg 87": 2.556444761299743,
+        "Verner 65": 1.6878006296471,
+        "Verner 87": 2.7435938304638214
+      }
+    },
+    "relativeL2": {
+      "all": {
+        "n": 2208,
+        "agree": 1242,
+        "disagree": 605,
+        "ties": 361,
+        "concordance": 0.6724417975094749,
+        "equal_pair": {
+          "groups": 7,
+          "concordance": 0.6658644968720286
+        },
+        "equal_ode": {
+          "groups": 12,
+          "concordance": 0.6703964428966722
+        },
+        "median_actual_log2_advantage": 0.13851986408142788
+      },
+      "holdout": {
+        "n": 1129,
+        "agree": 636,
+        "disagree": 310,
+        "ties": 183,
+        "concordance": 0.6723044397463002,
+        "equal_pair": {
+          "groups": 7,
+          "concordance": 0.6670281346739497
+        },
+        "equal_ode": {
+          "groups": 6,
+          "concordance": 0.6730958340084193
+        },
+        "median_actual_log2_advantage": 0.13851986408142788
+      },
+      "scores": {
+        "Cash-Karp 54": 4.4965463653425095,
+        "DVERK 65": 8.149005967074578,
+        "Dormand-Prince 54": 4.367125809592865,
+        "Dormand-Prince 65": 6.42524949429523,
+        "Fehlberg 54": 5.770123174626285,
+        "Fehlberg 87": 11.437093421205496,
+        "Verner 65": 6.472844184517813,
+        "Verner 87": 12.730367953895641
+      }
+    },
+    "relativeMax": {
+      "all": {
+        "n": 2208,
+        "agree": 1331,
+        "disagree": 334,
+        "ties": 543,
+        "concordance": 0.7993993993993994,
+        "equal_pair": {
+          "groups": 6,
+          "concordance": 0.7908314695601147
+        },
+        "equal_ode": {
+          "groups": 12,
+          "concordance": 0.7974025555466405
+        },
+        "median_actual_log2_advantage": 0.4150374992788438
+      },
+      "holdout": {
+        "n": 1129,
+        "agree": 682,
+        "disagree": 169,
+        "ties": 278,
+        "concordance": 0.8014101057579318,
+        "equal_pair": {
+          "groups": 6,
+          "concordance": 0.7941484537703258
+        },
+        "equal_ode": {
+          "groups": 6,
+          "concordance": 0.801842243447555
+        },
+        "median_actual_log2_advantage": 0.4150374992788438
+      },
+      "scores": {
+        "Cash-Karp 54": 3.7857440668811595,
+        "DVERK 65": 7.963578787514456,
+        "Dormand-Prince 54": 4.348677982066173,
+        "Dormand-Prince 65": 5.8193260585158475,
+        "Fehlberg 54": 5.511202453245934,
+        "Fehlberg 87": 10.234530099651336,
+        "Verner 65": 5.8193260585158475,
+        "Verner 87": 12.021977903338673
+      }
+    }
+  }
+}

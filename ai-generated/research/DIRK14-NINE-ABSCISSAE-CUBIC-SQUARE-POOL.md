@@ -15649,3 +15649,18 @@ empty checkpoint stack. The remaining negative projective cover
 is still in progress. This closes the positive pure-forward
 terminal-left orientation within the stated chart hypotheses,
 not unrestricted DIRK14.
+
+The forward primitive pencil implementation now also takes
+coefficients in a common exact real algebraic number field.
+It uses exact field row reduction on each augmented Krylov
+membership matrix. For a non-generic pencil it computes maximal
+minors in the polynomial ring over the same field, rather than
+performing symbolic rank calculations or coercing irrational
+coefficients to rationals. The candidate polynomial's roots
+still need direct consistency checks. A synthetic irrational
+exceptional scale \(1/\sqrt{2}\), a generic algebraic pencil,
+and the anchored primitive with an irrational clock and scale
+are checked alongside the existing rational cases. This
+generalizes the shared scalar search kernel without changing
+any stage-count bound or claiming that arbitrary variable
+clock hulls have been solved.

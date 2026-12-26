@@ -119,14 +119,16 @@ def square_reconstruct(PS,DL,DR,p,q,lam,Pi,U,V,T):
 
 def forward_pencil(PL,PS,DL,p,q,Pi,x,lam):
     """Construct coefficient matrices M0,M1,v and domain basis."""
-    PL,PS,DL,p,q,Pi=map(P,(PL,PS,DL,p,q,Pi))
+    PL,PS,DL,p,q,Pi,xc,lc=_polys(PL,PS,DL,p,q,Pi,x,lam)
+    K=PL.domain;x,lam=xc.nth(0),lc.nth(0)
+    def PK(f):return s.Poly(f,X,domain=K)
     if p.is_zero or Pi.eval(0)==0:raise ValueError('injectivity hypotheses')
-    L=P(X).lcm(PL)
-    basis=[(L*P(X**j)).integrate() for j in range(6-L.degree())]
-    Q=P(X-x)*DL*q
+    L=PK(X).lcm(PL)
+    basis=[(L*PK(X**j)).integrate() for j in range(6-L.degree())]
+    Q=PK(X-x)*DL*q
     a=[p*f for f in basis]+[-p*Pi]
-    b=[Q*f.diff() for f in basis]+[P(0)]
-    v=-lam*P(X-x)*DL*PL*PS
+    b=[Q*f.diff() for f in basis]+[PK(0)]
+    v=-lam*PK(X-x)*DL*PL*PS
     n=max(f.degree() for f in a+b+[v])+1
     def mat(fs):return s.Matrix([[f.nth(i) for f in fs] for i in range(n)])
     return mat(a),mat(b),mat([v]),basis
@@ -137,21 +139,35 @@ def pencil_test(M0,M1,v,enumerate_scales=True):
     'generic' is generic consistency, not full consistency at singular scales.
     The candidate polynomial can have extraneous roots; substitute and check.
     """
-    d=M0.cols
-    if M0.rank()!=d:raise ValueError('M0 must be injective')
-    z=v; span=s.zeros(d,0)
+    from sympy.polys.matrices import DomainMatrix
+    m,d=M0.shape
+    if M1.shape!=(m,d) or v.shape!=(m,1):raise ValueError('pencil shape')
+    # One exact field across all entries: avoid heuristic symbolic rank.
+    A=DomainMatrix.from_Matrix(M0.row_join(M1).row_join(v),extension=True).to_field()
+    K=A.domain
+    if not (K.is_QQ or K.is_AlgebraicField and K.ext.as_expr().is_real is True):
+        raise ValueError('exact real algebraic pencil required')
+    rows=list(range(m));cols=list(range(d))
+    A0=A.extract(rows,cols);A1=A.extract(rows,list(range(d,2*d)))
+    rhs=A.extract(rows,[2*d])
+    if len(A0.rref()[1])!=d:raise ValueError('M0 must be injective')
+    z=rhs;span=DomainMatrix.zeros((d,0),K)
     for i in range(d+1):
-        try:w=M0.gauss_jordan_solve(z)[0]
-        except ValueError:break
-        if span.row_join(w).rank()==span.cols:
-            return {'generic':True,'dimension':span.cols,'failure_index':None}
-        span=span.row_join(w);z=M1*w
+        aug,piv=A0.hstack(z).rref()
+        if d in piv:break
+        w=aug.extract(cols,[d])
+        new=span.hstack(w)
+        if len(new.rref()[1])==span.shape[1]:
+            return {'generic':True,'dimension':span.shape[1],'failure_index':None}
+        span=new;z=A1*w
     else:raise AssertionError('dimension bound')
-    r={'generic':False,'failure_index':i,'dimension':span.cols}
+    r={'generic':False,'failure_index':i,'dimension':span.shape[1]}
     if enumerate_scales:
-        A=(M0-C*M1).row_join(v);g=None
-        for rows in itertools.combinations(range(A.rows),d+1):
-            f=s.Poly(A[list(rows),:].det(),C,domain=s.QQ)
+        R=K.poly_ring(C)
+        B=(A0.convert_to(R)-A1.convert_to(R).scalarmul(R.gens[0])).hstack(rhs.convert_to(R))
+        g=None
+        for ix in itertools.combinations(range(m),d+1):
+            f=s.Poly(R.to_sympy(B.extract(list(ix),list(range(d+1))).det()),C,domain=K)
             if not f.is_zero:g=f.monic() if g is None else g.gcd(f)
             if g is not None and g.degree()==0:break
         if g is None:raise AssertionError('membership and determinant disagree')
@@ -233,4 +249,13 @@ if __name__=='__main__':
     base,dirn=opposite_scalar(PS,p,q,g,Pi,1,1,1)
     assert (base,dirn)==(h,PS*0)
     pair_quotients(PS,p,q,g,h,Pi,1)
+    # Exact real algebraic finite exceptional scale and generic alternative.
+    a=s.sqrt(2)
+    r=pencil_test(s.Matrix([1,0]),s.Matrix([0,1]),s.Matrix([a,-1]))
+    assert not r['generic'] and r['candidate_polynomial'].degree()==1
+    assert s.simplify(r['candidate_polynomial'].eval(1/a))==0
+    r=pencil_test(s.Matrix([a,0]),s.Matrix([1,0]),s.Matrix([s.sqrt(3),0]))
+    assert r['generic'] and r['dimension']==1
+    M0,M1,v,basis=forward_pencil(X-a,X*(X-3)*(X-4),1,X,X-5,X**6+1,6,a)
+    assert M0.cols==5 and not pencil_test(M0,M1,v)['generic']
     print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, opposite CRT, real algebraic inputs and anchored pencil passed')

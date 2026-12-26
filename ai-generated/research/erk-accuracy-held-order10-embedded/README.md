@@ -312,3 +312,28 @@ difference using at most two distinct in-step appended clocks.
 This is weaker than the one-clock bound but still exceeds the
 separate forcing-only gain of 5.45545. It is a necessary
 condition, not an actual two-stage construction or optimal gain.
+
+**Refinement.** The two-coordinate representations need not use
+stage 15 as their second coordinate. Any two rows of the kernel
+basis with a determinant bounded away from zero give a dual
+representation of the same degree-ten read. The replay finds 37
+such pairs. A convex combination of representations still
+represents precisely the same linear functional, while its
+coefficient range may be smaller. On each clock rectangle we
+select the smallest interval range and then mix it with other
+certified representations using fixed rational weights. No
+optimality of that choice is required for the upper bound.
+The refined replay also replaces the kernel-vector uniform error
+bound by a componentwise one: if $E=I-RU_J$ and $e$ is the
+error of the approximate kernel vector, use
+$|e_i|\le |(RU k_0)_i|+\epsilon\sum_j|E_{ij}|$, with the
+previous uniform bound $\|e\|_\infty\le\epsilon$.
+
+The exact `--refine` mode on the same 8,256 rectangles certifies
+read per unit 1-norm below $1.33\cdot10^{-7}$. Therefore the
+calibrated gain is **greater than 10.67** (the printed lower
+endpoint is about 10.69416). No existence assumption about the
+embedded difference or convergence of the numerical candidate is
+needed beyond the stated homogeneous equations. The original
+replay output is unchanged; the refined output is retained in
+`two-extra-clock-refined.txt`.

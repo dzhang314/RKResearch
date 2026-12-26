@@ -404,3 +404,37 @@ that residual with the fixed difference. These are floating-point
 illustrations, not a two-clock infeasibility certificate. The
 next search can concentrate on the clocks and the small kernel
 rather than the new taps.
+
+### A numerical two-stage companion at source precision
+
+The reduced scalar search reveals a common kernel direction near
+$\beta=0.17605926610338306844$, at which the order-nine branch
+residuals collapse. Solving one branch equation at 100 decimal
+digits fixes this direction at the two clocks 0.01 and 0.03444.
+Keeping that direction, the other branched conditions and the
+linear lift then work to the precision of the published source,
+even for two independent clock pairs. Reconstructing all 18-stage
+Butcher weight vectors from the resulting new rows (rather than
+substituting the target values) gives the following numerical
+results across all 486 through-order-nine tree differences:
+
+| New abscissae | Gain | Largest new tap | Maximum absolute residual |
+|---|---:|---:|---:|
+| 0.01, 0.03444 | 16.0840 | 46.8783 | 6.01e-77 |
+| 0.01, 0.99 | 15.1210 | 163.8552 | 1.36e-77 |
+| 0.000166643, 0.648172806 | 26.9458 | 1.6574 | 1.84e-77 |
+
+In every case the difference is normalized to the degree-ten
+pure-time primary quadrature error. The approximate rank of the
+joint linear system is 29, out of 33 coefficients; a particular
+solution is obtained by full-pivot elimination with the other
+coordinates set to zero. The observed trade-off between sample
+gain and largest new tap suggests testing the third pair in
+finite-precision actual ODE solves, rather than selecting the
+minimum-gain pair alone. These are **numerical near-order-nine
+companions**, not a proof that an exact order-ten primary or an
+exact order-nine companion exists. Residuals are consistent with
+the source's 77-digit coefficient precision. Both reconstructed
+rows and all output differences are preserved in
+`two-clock-high-precision.json`; replay with
+`python two-clock-high-precision.py` (mpmath, Node).

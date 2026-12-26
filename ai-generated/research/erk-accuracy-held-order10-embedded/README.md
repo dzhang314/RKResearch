@@ -610,3 +610,39 @@ particular LP outputs, not an impossibility result.
 Replay `python two-clock-envelope-check.py` from the stored sweep.
 To regenerate a candidate, use e.g.
 `RK_ENVELOPE_RADIUS=2 RK_ENVELOPE_FIXTURE=4 python two-clock-high-precision.py --envelope`.
+
+### Coverage as a diagnostic rather than another fitted score
+
+The execution code centers the difference weights at the first
+stage. Recompute that coefficient exactly, then bracket the first
+failure of dominance on the negative real axis using the same
+Taylor/Bernstein proof as above. An exact rational test point
+beyond each certified lower endpoint supplies the upper endpoint.
+The scan is only used to propose a bracket, not to certify it.
+Every interval length is 0.0001, and the lower endpoint of the
+certified ray is \(10^{-6}\) in each case.
+
+| Fixture | Original | Small taps | Chain calibrated |
+|---|---:|---:|---:|
+| 0 | 2.5227 | 2.6705 | 0.6125 |
+| 1 | 2.6395 | 2.6537 | 0.0956 |
+| 2 | 2.3012 | 2.6606 | 0.0523 |
+| 3 | | 2.6709 | 0.5852 |
+| 4 | | 1.9637 | 0.5810 |
+| 5 | | 2.6605 | 0.1552 |
+
+Entries are the exact certified lower radii; add 0.0001 for an
+exact upper witness. The change in coverage is substantial:
+all six small-tap estimators dominate throughout almost two or
+more units of the negative ray, whereas all six chain-calibrated
+estimators lose dominance below 0.613. This explains why
+matching a single leading Taylor coefficient is not a credible
+guarantee on fast decay. All 25 calibrated false accepts in the
+earlier test were on decay32, whereas none of the small-tap
+runs had a false accept. This is not a universal prediction:
+calibrated fixture 2 has the shortest ray but no false accepts,
+because actual accepted steps need not explore the failing
+portion of the ray; and the original fixture 2 failures were
+on nonautonomous forcing. Coverage is an exact property of the
+given linear test and difference polynomial, not a general
+error-estimator quality score. Replay with python two-clock-coverage.py.

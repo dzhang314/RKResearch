@@ -88,3 +88,51 @@ Replay (from this directory):
 The pinned application results are in `applications.json`;
 summarize reads the generated cases if all 21 are present,
 otherwise the pinned archive. No fit is performed on these constructors.
+
+### Structural elimination of elementary differentials
+
+For an autonomous polynomial vector field of degree \(d\), a
+rooted tree's elementary differential vanishes whenever some
+vertex has more than \(d\) children. For a nonautonomous field
+polynomial of degree \(d\) in the state, augment time as a
+state variable with derivative one. Every nonleaf child then
+has zero time component, so a vertex with more than \(d\)
+nonleaf children also forces a zero elementary differential.
+This supplies a necessary structural mask without measuring
+or weighting individual ODE derivatives. For a constant
+homogeneous linear field only the tall tree remains.
+
+Of the 1,842 grade-11 trees, there are 451 with maximum
+vertex degree at most two, 512 with at most one nonleaf
+child per vertex, and 1,656 with at most two. Reuse the
+same grade-11 coefficient evaluation and compute both
+normalized norms on these subsets. For Kepler retain all
+trees; for Euler top, Kaps, Lorenz, SIR, HIRES and Burgers
+use the autonomous quadratic mask; for A3 and
+Prothero–Robinson use the nonautonomous linear mask; for
+forced Riccati use the nonautonomous quadratic mask. The
+linear compartment cascade is excluded from this grade-11
+norm comparison because Hairer's principal chain defect
+is numerically zero (below \(2\cdot10^{-66}\) unscaled);
+higher grades govern its actual errors.
+
+The equally structure-weighted no-fit log-ratio skills,
+on the *same* remaining models in each comparison, are:
+
+| Budget | Conventional L2 all / mask | Unscaled L2 all / mask |
+|---|---:|---:|
+| Equal steps | .305 / .304 | .176 / .191 |
+| 4,080 calls | .610 / .611 | .529 / .540 |
+| 8,160 calls | .570 / .571 | .511 / .519 |
+
+Both maximum norms were unchanged on these masks for
+each of the three methods. The exact structural exclusion
+of many trees therefore improves the unscaled Euclidean
+score modestly, but does not reverse the advantage of
+the conventional normalization here. In particular the
+large reduction in the eligible tree set is not generally a proportional reduction in
+error: a few remaining coefficients can dominate, and
+linear superconvergence makes a grade-11-only score
+inadequate. The constant-linear subcase needs its
+higher-grade chain spectrum. Replay with
+node compare.cjs --structure and python structure-norm-study.py.

@@ -13,11 +13,16 @@ const x=new Map([...section.matchAll(/^L\d+:\s+real\(wp\),parameter\s*::\s*(\w+)
 const uses=[...section.split('call me%f').slice(1).join('').matchAll(/\b([abc]\d+)(?=\s*\*)/g)].map(m=>m[1]);
 return {name,A:Array.from({length:n},(_,i)=>Array.from({length:i},(_,j)=>nkey(x,i+1,j+1)??'0')),b:Array.from({length:n},(_,i)=>x.get('c'+(i+1))??'0'),c:Array.from({length:n},(_,i)=>i===0?'0':i===n-1?'1':x.get('a'+(i+1))),absent:[...new Set(uses.filter(k=>!x.has(k)))]};
 }
+const structure=process.argv.includes("--structure");
+let methods;
+if(structure)methods=JSON.parse(readFileSync(require("node:path").join(__dirname,"methods.json"),"utf8"));
+else{
 const z=lines(readFileSync(process.argv[2],"utf8"));
 const r=lines(readFileSync(process.argv[3],"utf8"));
 let x=[...z.matchAll(/^L\d+: (\S+)/gm)].map(m=>m[1]),off=0;
 if(x.length!==136)throw Error("Unexpected Zhang coefficient count");
-const methods=[{name:"Zhang",A:Array.from({length:16},(_,i)=>x.slice(off,off+=i)),b:x.slice(120)},source(r,"rks10",15),source(r,"rkh10",17)];
+methods=[{name:"Zhang",A:Array.from({length:16},(_,i)=>x.slice(off,off+=i)),b:x.slice(120)},source(r,"rks10",15),source(r,"rkh10",17)];
+}
 for(const m of methods)if(m.absent?.length||m.c?.some(v=>!v))throw Error("Missing source definitions: "+JSON.stringify(m.absent));
 function calc(D,doWork) {
 const Q=10n**BigInt(D), mul=(a,b)=>a*b/Q, div=(a,b)=>a*Q/b, abs=a=>a<0n?-a:a, to=x=>Number(x)/Number(Q);
@@ -25,20 +30,30 @@ function get(s){let [v,e='0']=s.toLowerCase().split('e'),sgn=v[0]==='-'?-1n:1n; 
 const dot=(a,b)=>a.reduce((z,x,i)=>z+x*b[i],0n)/Q, sum=a=>a.reduce((z,x)=>z+x,0n);
 let trees=[{g:1n,s:1n,k:1,kids:[]}];const fact=n=>{let a=1n;for(let j=2;j<=n;j++)a*=BigInt(j);return a;};
 for(let k=2;k<=11;k++){let cap=trees.length;function rec(m,i,kids,g,s){if(!m){const freq=new Map;for(let j of kids)freq.set(j,1+(freq.get(j)||0));for(let q of freq.values())s*=fact(q);trees.push({k,kids,g:BigInt(k)*g,s});return;}for(let j=i;j<cap&&trees[j].k<=m;j++){let t=trees[j];rec(m-t.k,j,[...kids,j],g*t.g,s*t.s);}}rec(k-1,0,[],1n,1n);}
+const masks={all:()=>true,linear:t=>t.degree<=1,autonomousQuadratic:t=>t.degree<=2,nonautonomousLinear:t=>t.stateDegree<=1,nonautonomousQuadratic:t=>t.stateDegree<=2};
+for(const t of trees){
+ t.degree=Math.max(t.kids.length,...t.kids.map(i=>trees[i].degree));
+ t.stateDegree=Math.max(t.kids.filter(i=>trees[i].k>1).length,...t.kids.map(i=>trees[i].stateDegree));
+}
 const exp=x=>{let t=Q,y=t;for(let k=1n;t;k++) {t=mul(t,x)/k;y+=t;}return y;};
 const target=[exp(Q),div(Q,Q+exp(-Q)),Q/11n,(()=>{let a=Q,b=Q;for(let k=3n;b;k+=2n){b/=k;a+=b;}return a;})()]; // y'=1+ty, y(0)=0
 return methods.map(M=>{
 const A=M.A.map(row=>row.map(get)), b=M.b.map(get), c=A.map(sum), n=b.length, one=b.map(_=>Q), W=[], V=[], defect=[];let L=0,LR=0,MR=0,low=0,chain,bush;
-let chainId=0;
+let chainId=0;const filtered=Object.fromEntries(Object.keys(masks).map(k=>[k,{count:0,L2:0,relL2:0,relMax:0,LMax:0}]));
 for(const [i,t] of trees.entries()){
  const w=one.map((z,j)=>t.kids.reduce((a,l)=>mul(a,V[l][j]),Q));
  W.push(w);V.push(A.map(row=>dot(row,w))); let z=dot(b,w),r=to(z*t.g-Q),v=to((z-Q/t.g)/t.s);defect.push([r,v]);
  if(t.k<11){low=Math.max(low,Math.abs(r));if(t.k>1&&t.kids.length===1&&t.kids[0]===chainId)chainId=i;}
- else {L+=v*v;LR+=r*r;MR=Math.max(MR,Math.abs(r));if(t.kids.length===1&&t.kids[0]===chainId)chain=r;if(t.kids.length===10)bush=r;}
+ else {L+=v*v;LR+=r*r;MR=Math.max(MR,Math.abs(r));if(t.kids.length===1&&t.kids[0]===chainId)chain=r;if(t.kids.length===10)bush=r;
+ if(structure)for(const [key,filter] of Object.entries(masks))if(filter(t)){
+  let a=filtered[key];a.count++;a.L2+=v*v;a.relL2+=r*r;a.relMax=Math.max(a.relMax,Math.abs(r));a.LMax=Math.max(a.LMax,Math.abs(v));
+ }
+ }
 }
 const sim=(N,k)=>{let y=[Q,Q/2n,0n,0n][k], z=0n; const f=(t,y)=> k===0?y:k===1?mul(y,Q-y):k===2?Array.from({length:10}).reduce(a=>mul(a,t),Q):Q+mul(t,y);
 for(let j=0;j<N;j++){let jj=BigInt(j),nn=BigInt(N), s=[];for(let i=0;i<n;i++) s.push(f((jj*Q+c[i])/nn,y+dot(A[i],s)/nn));y+=dot(b,s)/nn;}return to(y-target[k]);};
-return {name:M.name,n,absent:M.absent,clock:M.c?Math.max(...c.map((v,i)=>Math.abs(to(v-get(M.c[i]??'0'))))):null,L2:Math.sqrt(L),relL2:Math.sqrt(LR),relMax:MR,low,chain,bush,sumAbs:to(sum(b.map(abs))),steps:doWork?[32,4080/n,8160/n].map(N=>[N,...Array.from({length:4},(_,k)=>sim(N,k))]):[]};
+if(structure)for(let m of Object.values(filtered)){m.L2=Math.sqrt(m.L2);m.relL2=Math.sqrt(m.relL2);}
+return {name:M.name,n,...(structure?{filtered}:{}),absent:M.absent,clock:M.c?Math.max(...c.map((v,i)=>Math.abs(to(v-get(M.c[i]??'0'))))):null,L2:Math.sqrt(L),relL2:Math.sqrt(LR),relMax:MR,low,chain,bush,sumAbs:to(sum(b.map(abs))),steps:doWork?[32,4080/n,8160/n].map(N=>[N,...Array.from({length:4},(_,k)=>sim(N,k))]):[]};
 });}
 
 function floatStudy(){
@@ -70,4 +85,4 @@ return {name:M.name,exactLeak,tests:[4,8,16,32,4080/b.length].map(N=>[N,...[0,1,
 }));
 }
 
-console.log(JSON.stringify(process.argv.includes("--tables")?methods:{fixed64:calc(64,true),fixed73:calc(73,true),binary:floatStudy()},null,2));
+console.log(JSON.stringify(structure?calc(73,false):process.argv.includes("--tables")?methods:{fixed64:calc(64,true),fixed73:calc(73,true),binary:floatStudy()},null,2));

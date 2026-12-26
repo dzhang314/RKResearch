@@ -1,4 +1,4 @@
-"""Exact QQ helper for the mixed DIRK14 scalar reconstruction.
+"""Exact QQ-input helper for the mixed DIRK14 scalar reconstruction.
 
 The caller supplies the clock hull and residual coefficients. These tests
 are necessary scalar conditions, not a tableau or interval certificate.
@@ -27,19 +27,22 @@ def affine_norm(PS,DL,DR,p,q,lam,E,F):
     return U,V,T
 
 def square_reconstruct(PS,DL,DR,p,q,lam,Pi,U,V,T):
-    """Return rational common cubic sums and scalar pairs, if any."""
+    """Return both real common cubic sums over a quadratic extension of QQ.
+
+    A rational polynomial is a real polynomial square iff its leading
+    scalar is positive and every irreducible factor has even multiplicity.
+    The square root then needs at most one real square-root extension.
+    """
     PS,DL,DR,p,q,Pi,U,V,T=map(P,(PS,DL,DR,p,q,Pi,U,V,T))
     a,b=DL*U,DR*V
     D=T*T-4*a*b+4*lam**2*Pi
     if D.is_zero: roots=[P(0)]
     else:
         coeff,fac=D.factor_list()
-        n,d=s.fraction(coeff)
-        rt=s.sqrt(n)/s.sqrt(d) if coeff>0 else None
-        if rt is None or not rt.is_Rational or any(e%2 for _,e in fac):
-            return []
-        root=P(rt)
+        if coeff<0 or any(e%2 for _,e in fac):return []
+        root=P(1)
         for f,e in fac:root*=f**(e//2)
+        root=s.Poly(s.sqrt(coeff)*root.as_expr(),X,extension=True)
         roots=[root,-root]
     out=[]
     for root in roots:
@@ -47,8 +50,8 @@ def square_reconstruct(PS,DL,DR,p,q,lam,Pi,U,V,T):
         omega=(T-lam*Sigma).mul_ground(s.Rational(1,2))
         g=(omega*p+a*q).mul_ground(1/s.Rational(lam))
         h=(omega*q+b*p).mul_ground(1/s.Rational(lam))
-        if (g*q+h*p+Sigma*p*q !=lam*PS or g*h-Pi*p*q !=PS*omega or
-            g*g+Sigma*g*p+Pi*p*p !=PS*a or h*h+Sigma*h*q+Pi*q*q !=PS*b):
+        if not all(z.is_zero for z in (g*q+h*p+Sigma*p*q-lam*PS, g*h-Pi*p*q-PS*omega,
+                                      g*g+Sigma*g*p+Pi*p*p-PS*a, h*h+Sigma*h*q+Pi*q*q-PS*b)):
             raise AssertionError('inconsistent supplied norm data')
         out.append((Sigma,omega,g,h))
     return out
@@ -106,9 +109,14 @@ if __name__=='__main__':
     PS=a*q*q+b*p*p+T*p*q;Pi=a*b-omega*T+omega*omega
     roots=square_reconstruct(PS,1,1,p,q,1,Pi,a,b,T)
     assert len(roots)==2 and any(z[1]==omega for z in roots)
+    # Real but not rational square roots must not be rejected.
+    Pi2=(P(2)-T*T+4*a*b).mul_ground(s.Rational(1,4))
+    irr=square_reconstruct(PS,1,1,p,q,1,Pi2,a,b,T)
+    assert len(irr)==2 and {z[0].as_expr() for z in irr}=={s.sqrt(2),-s.sqrt(2)}
+    assert not square_reconstruct(PS,1,1,p,q,1,(P(X)-T*T+4*a*b).mul_ground(s.Rational(1,4)),a,b,T)
     u,v,t=affine_norm(PS,1,1,p,q,1,(a-a.rem(p)).exquo(p),(b-b.rem(q)).exquo(q))
     assert (a,b,T)==(u,v,t)
     M0,M1,v,basis=forward_pencil(X-2,X*(X-3)*(X-4),1,X,X-5,X**6+1,6,1)
     assert M0.cols==5 and M0.rank()==5
     assert not pencil_test(M0,M1,v)['generic']
-    print('mixed scalar core: three pencil alternatives, two square roots, affine recovery, anchored pencil passed')
+    print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, anchored pencil passed')

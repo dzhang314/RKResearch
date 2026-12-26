@@ -136,3 +136,51 @@ linear superconvergence makes a grade-11-only score
 inadequate. The constant-linear subcase needs its
 higher-grade chain spectrum. Replay with
 node compare.cjs --structure and python structure-norm-study.py.
+
+## Why the compartment cascade needs more than one grade
+
+For constant linear equations, only the tall-tree coefficients
+of the stability polynomial \(R\) contribute to the local error.
+The accumulated error is especially transparent after taking
+the formal logarithm:
+\[
+  R(hL)^N=\exp\bigl(TL+N(\log R(hL)-hL)\bigr),
+  \qquad T=Nh.
+\]
+All terms commute. For sufficiently small \(h\) this is an
+analytic identity, and its first variation is the signed
+sum of \(N h^k L^k e^{TL}\boldsymbol y_0\) multiplied by the
+coefficients of \(\log R(z)-z\). Those coefficients depend
+only on the tableau, whereas the vector factors depend on
+the particular equation and step count.
+
+The exact decimal-source chain coefficients (relative defects
+\(k![z^k] R-1\)) give:
+
+| Method | Grade 11 | Grade 12 | Grade 13 |
+|---|---:|---:|---:|
+| Zhang | -2.46805 | -9.81507 | 2.08401 |
+| Stepanov | -8.52227 | -3.41101 | 50.12967 |
+| Hairer | -9.52e-83 | -1598.48987 | 7458.67888 |
+
+Hairer's grade-11 chain coefficient is essentially exact at
+the precision of the stored decimal data, but its grade-12
+defect is large. This explains why selecting only the principal
+chain defect does not predict the observed finite-step
+performance. In the 12-compartment cascade at 4,080 calls, the
+observed errors are \(6.218\times10^{-28}\) for Zhang and
+\(9.903\times10^{-28}\) for Hairer; at 8,160 calls the ordering
+reverses (respectively \(6.043\times10^{-31}\) and
+\(4.785\times10^{-31}\)).
+
+The independent replay `chain-spectrum.py` computes the signed
+logarithm coefficients over the rationals and applies the
+first variation to the exact Poisson-compartment solution.
+Across all 18 cascade trajectories, grades 11–12 alone predict
+the error magnitude to within 15%; including grade 13 reduces
+the largest relative discrepancy to about 1.01%, and grades
+through 36 agree within \(10^{-8}\) relative. The signed terms
+are added before taking the RMS norm. This is a numerical
+application-specific explanation, not a new universal
+tableau-only error norm, and no exact order claim about the
+decimal coefficients is made.

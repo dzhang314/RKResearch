@@ -142,80 +142,75 @@ These satisfy (1) with \(m=6,\ a=15/2,\ \delta=5/2\).
 ## Exact reduction to the imaginary axis
 
 The matrix argument is not specific to (1). For any real stability
-polynomials (R,widehat R), with (D=R-widehat R
-otequiv0),
+polynomials \(R,\widehat R\), with \(D=R-\widehat R\not\equiv0\),
 the scalar inequality
-[
-       |R(z)-e^z|le |D(z)|,qquad operatorname{Re} zle0
-]
+\[
+       |R(z)-e^z|\le |D(z)|,\qquad \operatorname{Re} z\le0
+\]
 is necessary and sufficient for the error dominance inequality
 on all finite-dimensional real dissipative linear systems.
 Necessity follows from the two-dimensional rotation matrices
 below, including the real axis. For sufficiency, scalar dominance
-makes every zero of (D) in the closed half-plane a removable
+makes every zero of \(D\) in the closed half-plane a removable
 singularity of the quotient, even on the boundary (a pole would
 be unbounded when approached from the interior). It also forces
-(deg Rledeg D), by letting (z) tend to negative infinity.
+\(\deg R\le\deg D\), by letting \(z\) tend to negative infinity.
 The quotient therefore tends to a finite constant uniformly at
-left-half-plane infinity, since (e^z) is bounded there. The
+left-half-plane infinity, since \(e^z\) is bounded there. The
 Cayley-transform proof above applies unchanged.
 
-In particular, if (D) has no zeros in the open left half-plane
-and (deg Rledeg D), it suffices to check the scalar inequality
+In particular, if \(D\) has no zeros in the open left half-plane
+and \(\deg R\le\deg D\), it suffices to check the scalar inequality
 on the imaginary axis and the modulus of the limiting constant.
 Boundary zeros are again removable if the imaginary-axis
 inequality holds. Maximum modulus then proves the full
 half-plane bound. For a positive definite Hermitian matrix
-(P), the same theorem holds in the norm
-((oldsymbol v^*Poldsymbol v)^{1/2}) whenever
-(L^*P+PLpreceq 0), by applying the result to
-(P^{1/2}LP^{-1/2}). This does not extend the guarantee to an
+\(P\), the same theorem holds in the norm
+\((\boldsymbol v^*P\boldsymbol v)^{1/2}\) whenever
+\(L^*P+PL\preceq 0\), by applying the result to
+\(P^{1/2}LP^{-1/2}\). This does not extend the guarantee to an
 arbitrary fixed norm or nonlinear system.
 
 ### A wider sufficient range and a necessary obstruction
 
-For the polynomial family (1), now allow any (a>0).
-If (deltage0), imaginary-axis dominance at (z=iy
-e0)
+For the polynomial family (1), now allow any \(a>0\).
+If \(\delta\ge0\), imaginary-axis dominance at \(z=iy\ne0\)
 is exactly
-[
-       -2int_0^1 f''(u)(1-cos(yu)),duledelta^2 .
-]
+\[
+       -2\int_0^1 f''(u)(1-\cos(yu))\,du\le\delta^2 .
+\]
 This follows by (5) and the integration identity (7), without
-assuming convexity of (f). Thus a sufficient condition is
-[
- delta^2ge4int_0^1max{0,-f''(u)},du.
-]
-Here (f'') is an explicit polynomial in (u), so this
+assuming convexity of \(f\). Thus a sufficient condition is
+\[
+ \delta^2\ge4\int_0^1\max\{0,-f''(u)\}\,du.
+\]
+Here \(f''\) is an explicit polynomial in \(u\), so this
 condition can also be certified using exact real algebraic
 arithmetic. Inequality (6) gives the simpler sufficient
 condition
-[
-    delta^2ge 4ammaxleft{0,rac{a}{2m-1}-1
-ight}.
-]
-Unlike (1), this permits (a>2m-1) if the companion difference
-has a sufficiently large positive zero parameter (delta).
+\[
+    \delta^2\ge 4am\max\left\{0,\frac{a}{2m-1}-1\right\}.
+\]
+Unlike (1), this permits \(a>2m-1\) if the companion difference
+has a sufficiently large positive zero parameter \(\delta\).
 
 There is a separate necessary condition. Integration by parts
-(or the Riemann–Lebesgue lemma for the polynomial (f''))
+(or the Riemann–Lebesgue lemma for the polynomial \(f''\))
 shows that the left side of the imaginary-axis criterion tends
-to (-2int_0^1 f''(u),du) as (|y|	oinfty).
-Since (f'(1)=0), and
-[
-   f'(0)=-am+rac{a^2}{2},
-]
-this limit is (a^2-2am). The formula for (f'(0)) follows
-from (r'(0)=int_0^1g'(t)g(t),dt=-a^2/2).
+to \(-2\int_0^1 f''(u)\,du\) as \(|y|\to\infty\).
+Since \(f'(1)=0\), and
+\[
+   f'(0)=-am+\frac{a^2}{2},
+\]
+this limit is \(a^2-2am\). The formula for \(f'(0)\) follows
+from \(r'(0)=\int_0^1g'(t)g(t)\,dt=-a^2/2\).
 Consequently no dominance on the entire half-plane is possible
 if
-[
-                 delta^2<a^2-2am .
-]
-For (delta=0) the sufficient and necessary upper limits on
-(a) are (2m-1) and (2m), respectively. Neither the interval
-between these limits nor the corresponding gap for positive
-(delta) is claimed to be resolved by these estimates.
+\[
+                 \delta^2<a^2-2am .
+\]
+For \(\delta=0\), the preceding estimates leave a gap between
+\(2m-1\) and \(2m\). The final argument closes it for \(m\ge4\).
 
 ## Exact negative controls
 
@@ -244,3 +239,82 @@ polynomial identities and both witnesses.
 This proves an entire-half-plane and matrix-level guarantee
 for DVERK, rather than an inference from scalar negative-axis
 sampling. The analytic proof above is not a Lean certificate.
+
+## Sharp upper coefficient for every degree at least four
+
+For \(m\ge4\) and \(\delta=0\), dominance holds **if and only
+if** \(0<a\le2m\). The same upper coefficient is sufficient
+for every \(\delta\ge0\). The necessary bound for positive
+\(\delta\) remains \(a^2-2am\le\delta^2\).
+In particular this strengthens the simple convexity bound
+\(a\le2m-1\) without numerical frequency sampling.
+
+It suffices to treat \(a=2m\): at smaller \(a\), \(1-F\)
+is a convex combination of its value at \(a=2m\) and 1.
+Write \(g,f\) as in (2) and (4) with \(a=2m\).
+To prove the cosine transform of \(f\) nonnegative, put
+\[
+   h(s)\coloneqq -f'(s)/s .
+\]
+At zero use the continuous extension, since \(f'(0)=0\).
+We will show that \(h'''(s)\le0\) and
+\(h(1)=h'(1)=h''(1)=0\). This implies
+\[
+ h(s)=\frac12\int_s^1(u-s)^2[-h'''(u)]\,du.
+\]
+Integration by parts and changing the order of integration give
+\[
+ \int_0^1 f(s)\cos(ys)\,ds
+ =\frac1{2y}\int_0^1[-h'''(u)]
+          \int_0^u s(u-s)^2\sin(ys)\,ds\,du .
+\]
+For \(y>0\), the inner integral equals
+\(2[yu(2+\cos(yu))-3\sin(yu)]/y^4\).
+The bracket is nonnegative: for \(x\ge3\),
+\(x(2+\cos x)\ge3\ge3\sin x\); for \(0\le x\le3\),
+the derivative of \(x(2+\cos x)-3\sin x\) is
+\(2\sin(x/2)(2\sin(x/2)-x\cos(x/2))\ge0\),
+by \(\tan(x/2)\ge x/2\).
+The value at zero is zero. Evenness and continuity cover all
+other \(y\). This proves the desired cosine inequality.
+
+It remains to verify the derivative condition. Differentiating
+the autocorrelation and substituting \(t=(1-s)(1-v)\) gives
+\[
+ -f'(s)=2m^2(1-s)^{m-1}
+         \left[1-2m(1-s)\int_0^1 v^{m-1}
+                (v+s(1-v))^m\,dv\right].
+\]
+The coefficient of \(s^j\) in the integral is
+\[
+  q_j=\frac{m!}{(m-j)!}\frac{(2m-1-j)!}{(2m)!},
+       \qquad 0\le j\le m.
+\]
+This follows from the beta integral. Since \(2mq_0=1\)
+and \(q_j/q_{j-1}=(m-j+1)/(2m-j)\)
+(including \(q_{m+1}=0\)), subtraction gives
+\[
+ h(s)=K(1-s)^{m-1}
+     \sum_{j=0}^{m}\binom{2m-2-j}{m-2}s^j,
+ \qquad
+ K=\frac{2m^2(m-1)}{(2m-1)\binom{2m-2}{m-2}}>0.
+\]
+For a nonnegative integer \(k\), define
+\[
+ H_{m,k}(s)\coloneqq (1-s)^{k+1}
+          \sum_{j=0}^m\binom{m+k-j}{k}s^j.
+\]
+Thus \(h=K H_{m,m-2}\). Direct coefficient comparison gives
+\(H'_{m,k}=-(m+k+1)H_{m,k-1}\) for \(k\ge1\);
+also \(H_{m,0}=1-s^{m+1}\).
+Consequently the first three derivatives alternate in sign
+on \([0,1]\) when \(m\ge4\), including the boundary case
+where the third derivative differentiates \(H_{m,0}\).
+The factor \((1-s)^{m-1}\) gives the three stated endpoint
+conditions. This completes the proof for \(a=2m\).
+The high-frequency necessary inequality above gives sharpness
+when \(\delta=0\).
+
+The argument concerns polynomial realizability of the error
+guarantee, not realizability by a full RK tableau. No Lean
+certificate is claimed.

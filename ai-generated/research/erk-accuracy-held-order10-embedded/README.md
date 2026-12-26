@@ -278,3 +278,37 @@ The last command reads the two replay outputs if present, or
 the compressed pinned observations otherwise. Requires mpmath.
 No claim about the exact existence of the primary method or
 an unrestricted stage lower bound is made.
+
+### Two distinct appended clocks: a quantitative necessary bound
+
+For two in-step clocks the same polynomial argument gives
+$v_i=(c_i-z)(c_i-w)d_i$. The order-seven kernel is contained in
+the two-dimensional kernel of 14 selected rows, with basis $k,l$
+normalized on stages 10 and 15. Hence $v=\alpha k+\beta l$.
+The degree-ten read is $\alpha S_1+\beta S_2$, where
+$S_j$ is the degree-eight moment of the corresponding basis
+vector plus $(z+w)$ times its degree-seven moment.
+For any index $i$ with $k_i\ne0$, this equals
+
+$$
+a(c_i-z)(c_i-w)d_i + b(c_{15}-z)(c_{15}-w)d_{15},\qquad
+ a=S_1/k_i,\quad b=S_2-a l_i.
+$$
+
+Because the full difference sums to zero, its read per unit
+1-norm is at most half the range of these two coefficients
+and zero. Take the smallest such bound for stages 6, 10, 11,
+13, 14. The rational interval replay `node two-extra-clock.cjs Zhang10.txt`
+uses inverse-residual kernel enclosures and covers the ordered
+clock square by 8,256 rectangles (128 intervals per axis).
+Moment enclosures use monic degree-seven and degree-eight
+polynomials agreeing in their highest required coefficients,
+so only the lower moments known to vanish are removed.
+It certifies the absolute degree-ten read per unit 1-norm
+less than $2.27\cdot10^{-7}$, uniformly including clock collisions.
+With the earlier primary defect bound this gives sample-error
+gain **greater than 6.25** for a calibrated general ninth-order
+difference using at most two distinct in-step appended clocks.
+This is weaker than the one-clock bound but still exceeds the
+separate forcing-only gain of 5.45545. It is a necessary
+condition, not an actual two-stage construction or optimal gain.

@@ -15640,3 +15640,12 @@ field, as well as negative and odd-factor rejection. The coefficient
 pencil and its minor test still take rational input. This is a reusable
 scalar search kernel, not a certificate of the actual chart or a
 complete solver for variable algebraic clocks.
+
+The positive-coupling projective exterior (mode `combined`,
+depth 30 of `check-dirk14-pure-forward-terminal-left-rank.py`)
+now has a completed exact rational interval cover: 199,093
+visited boxes, zero unresolved boxes and allocations, and an
+empty checkpoint stack. The remaining negative projective cover
+is still in progress. This closes the positive pure-forward
+terminal-left orientation within the stated chart hypotheses,
+not unrestricted DIRK14.

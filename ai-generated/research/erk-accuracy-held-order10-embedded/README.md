@@ -574,3 +574,39 @@ for the entire difference stability polynomial and the actual
 primary local error along the negative real axis, not a single
 Taylor coefficient. Replays: `python two-clock-high-precision.py
 --calibrate-chain`, `python two-clock-adaptive.py --calibrate-chain`.
+
+### Negative-axis estimator coverage
+
+The complete scalar difference polynomial, rather than only its
+tall-tree coefficient of degree ten, can be optimized at fixed last
+coupling. For a stored tableau write \(D(z)=z d^T(I-zA)^{-1}1\)
+and let \(R(z)\) denote the primary stability polynomial.
+For an ideal exact pair define its negative-axis estimator coverage
+as the largest \(r\) such that
+\[
+  |D(-u)| \ge |R(-u)-e^{-u}| \qquad (0\le u\le r).
+\]
+This is an estimator-specific quantity, not a stability measure of
+the primary method. For the stored decimal approximations we certify
+the interval only above \(10^{-6}\), using an explicit bound on lower
+order residuals. The LP uses the degree-ten-normalized projected
+polynomials and a sampled 5% excess plus \(10^{-9}\) margin.
+The subsequent exact verification is independent of the LP: use
+rational Bernstein subdivision for both signed inequalities with
+a degree-40 Taylor enclosure of the exponential.
+
+For fixture 4, both radii 1 and 2 yield maximum new-row 1-norm
+6.07325 (maximum tap 2.16830); each exact inequality is positive on
+the entire interval after the lower-order error allowance. Through
+order nine the numerical homogeneous residual is below \(2.1\cdot10^{-77}\).
+For radii 3 and 4.7 the sampled solutions instead have row norm
+289,495 and fail the exact enclosure. In fact at the rational point
+\(u=2.6723\), the normalized difference minus exact local error is
+strictly negative, with an exact rational upper bound below
+\(-1.35\cdot10^{-8}\). Sampling alone cannot certify coverage,
+even on a grid with spacing 0.001. This is a failure of these
+particular LP outputs, not an impossibility result.
+
+Replay `python two-clock-envelope-check.py` from the stored sweep.
+To regenerate a candidate, use e.g.
+`RK_ENVELOPE_RADIUS=2 RK_ENVELOPE_FIXTURE=4 python two-clock-high-precision.py --envelope`.

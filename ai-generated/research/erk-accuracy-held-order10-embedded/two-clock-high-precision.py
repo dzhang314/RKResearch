@@ -1,5 +1,5 @@
 """High-precision check of a numerical lift direction, not an exact order certificate."""
-import json,subprocess,hashlib
+import json,subprocess,hashlib,os
 from pathlib import Path
 import mpmath as mp
 mp.mp.dps=100
@@ -21,7 +21,7 @@ def targets(z,w,beta):
 def raw(z,w,beta,i):
  d,p,q=targets(z,w,beta);t=T[i];return mp.fdot(W[i],d[:16])+d[16]*mp.fprod(p[ext[j]] for j in t['kids'])+d[17]*mp.fprod(q[ext[j]] for j in t['kids'])
 z=mp.mpf('.01');w=mp.mpf('.03444');beta=mp.findroot(lambda b:raw(z,w,b,idx['((()())(((()()))))']),(.17,.18));
-def lin_solve(M,y,optimize=False,difference=None):
+def lin_solve(M,y,optimize=False,difference=None,envelope=False):
  # Full-pivot elimination on augmented system. Deliberately ignore numerical pivots below 1e-65.
  R=[row[:]+[v] for row,v in zip(M,y)];cols=list(range(len(M[0])));n=len(cols);k=0
  while k<n:
@@ -58,12 +58,35 @@ def lin_solve(M,y,optimize=False,difference=None):
    target=[mp.mpf(0),target_chain-mp.fdot(d[:16],chain[9])-mp.fdot(coeff,a)]
    eq=[[u[-1] for u in null],[mp.fdot(coeff,u) for u in null]]
    # Rescale equality rows for floating-point LP, then enforce at high precision.
+   if envelope:eq=eq[:1];target=target[:1]
    E=np.array(eq,dtype=float);g=np.array(target,dtype=float);sc=np.max(abs(E),axis=1);active=sc>1e-50
    if any((~active)&(abs(g)>1e-50)):raise ValueError('incompatible calibration')
    eq=[eq[i] for i in range(len(eq)) if active[i]];target=[target[i] for i in range(len(target)) if active[i]]
    equalities=np.hstack([E[active]/sc[active,None],np.zeros((sum(active),n+1))]);rhs_eq=g[active]/sc[active]
   else:equalities=None;rhs_eq=None
-  res=linprog(np.r_[np.zeros(r+n),1],A_ub=H,b_ub=rhs,A_eq=equalities,b_eq=rhs_eq,bounds=[(None,None)]*r+[(0,None)]*(n+1),method='highs')
+  objective=np.r_[np.zeros(r+n),1];bounds=[(None,None)]*r+[(0,None)]*(n+1)
+  if envelope:
+   # At fixed coupling all scalar stability-difference coefficients are affine.
+   def stop(t):return [mp.mpf(0)]*16 if t>=len(chain) else chain[t]
+   while len(chain)<18:
+    v=[mp.fdot(row,chain[-1][:j]) for j,row in enumerate(A)];chain.append(v)
+   coeffs=[];constant=[]
+   for j in range(10,19):
+    g=[d[16]*v+d[17]*a[-1]*w for v,w in zip(stop(j-2),stop(j-3))]+[d[17]*v for v in stop(j-2)]+[mp.mpf(0)]
+    coeffs.append([mp.fdot(g,u) for u in null]);constant.append(mp.fdot(g,a)+mp.fdot(d[:16],stop(j-1)))
+   radius=float(os.environ.get("RK_ENVELOPE_RADIUS","4.7"));grid=np.linspace(0,radius,round(radius*1000)+1);power=np.array([(-1)**j*grid**(j-10) for j in range(10,19)]).T
+   L=power@np.array(coeffs,dtype=float);v0=power@np.array(constant,dtype=float)
+   Rcoef=[mp.fdot(b,chain[j-1]) for j in range(11,17)]
+   def realerr(x):
+    t=mp.mpf(str(x));return abs(mp.fsum((Rcoef[j-11]-1/mp.factorial(j))*(-1)**j*t**(j-10) for j in range(11,17))-mp.fsum((-1)**j*t**(j-10)/mp.factorial(j) for j in range(17,50)))
+   want=np.array([float(realerr(t))*1.05+1e-9 for t in grid]);candidates=[]
+   for sign in (-1,1):
+    G=np.hstack([-sign*L*1e6,np.zeros((len(grid),n+1))]);h=(sign*v0-want)*1e6
+    rr=linprog(objective,A_ub=np.vstack([H,G]),b_ub=np.r_[rhs,h],A_eq=equalities,b_eq=rhs_eq,bounds=bounds,method='highs')
+    if rr.success:candidates.append(rr)
+   if not candidates:raise RuntimeError('no sampled envelope feasible')
+   res=min(candidates,key=lambda rr:rr.fun)
+  else:res=linprog(objective,A_ub=H,b_ub=rhs,A_eq=equalities,b_eq=rhs_eq,bounds=bounds,method='highs')
   if not res.success:raise RuntimeError(res.message)
   free=[mp.mpf(str(v)) for v in res.x[:r]]
   if eq:
@@ -74,19 +97,21 @@ def lin_solve(M,y,optimize=False,difference=None):
   a=[v+mp.fdot(free,[u[i] for u in null]) for i,v in enumerate(a)]
  return a,k
 
-def check(z,w,optimize=False,calibrate=False):
+def check(z,w,optimize=False,calibrate=False,envelope=False):
  d,p,q=targets(z,w,beta);err=mp.fdot(b,[a**10 for a in c])-mp.mpf(1)/11;scale=err/mp.fdot(d,[a**10 for a in c+[z,w]]);d=[a*scale for a in d];M=[];y=[]
  for j,t in enumerate(T):
   if t['k']<=7:M.extend([W[j]+[mp.mpf(0)]*17,[mp.mpf(0)]*16+W[j]+[p[j]]]);y.extend([p[ext[j]],q[ext[j]]])
   if t['k']<=8:M.append([d[16]*a for a in W[j]]+[d[17]*a for a in W[j]]+[d[17]*p[j]]);y.append(-mp.fdot(W[ext[j]],d[:16]))
- a,rank=lin_solve(M,y,optimize,d if calibrate else None);rows=A+[a[:16],a[16:]];VV=[];WW=[]
+ a,rank=lin_solve(M,y,optimize,d if calibrate or envelope else None,envelope);rows=A+[a[:16],a[16:]];VV=[];WW=[]
  for t in T:
   ww=[mp.fprod(VV[j][i] for j in t['kids']) for i in range(18)];WW.append(ww);VV.append([mp.fdot(r,ww[:i]) for i,r in enumerate(rows)])
  return dict(clocks=[str(z),str(w)],gain=mp.nstr(mp.fsum(map(abs,d)),20),max_tap=mp.nstr(max(map(abs,a)),20),rank=rank,max_homogeneous_residual=mp.nstr(max(abs(mp.fdot(d,ww)) for ww in WW),15),max_linear_residual=mp.nstr(max(abs(mp.fdot(row,a)-rhs) for row,rhs in zip(M,y)),15),clock_error=mp.nstr(max(abs(mp.fsum(rows[16])-z),abs(mp.fsum(rows[17])-w)),15),new_rows=[[mp.nstr(v,82) for v in r] for r in rows[16:]],difference=[mp.nstr(v,82) for v in d])
 if __name__=='__main__':
  import sys
  calibrate='--calibrate-chain' in sys.argv
- optimize='--small-taps' in sys.argv or calibrate
+ envelope='--envelope' in sys.argv
+ optimize='--small-taps' in sys.argv or calibrate or envelope
  pairs=[('.01','.03444'),('.01','.99'),('.000166643','.648172806')]
  if optimize:pairs += [('.002081738','.082989471'),('.000776356','.113362182'),('.000364605','.651053605')]
- print(json.dumps(dict(beta=mp.nstr(beta,82),checks=[check(mp.mpf(z),mp.mpf(w),optimize,calibrate) for z,w in pairs]),indent=2))
+ if envelope and "RK_ENVELOPE_FIXTURE" in os.environ:pairs=[pairs[int(os.environ["RK_ENVELOPE_FIXTURE"])]]
+ print(json.dumps(dict(beta=mp.nstr(beta,82),checks=[check(mp.mpf(z),mp.mpf(w),optimize,calibrate,envelope) for z,w in pairs]),indent=2))

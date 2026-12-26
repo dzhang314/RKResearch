@@ -161,7 +161,8 @@ def pencil_test(M0,M1,v,enumerate_scales=True,anchor_only=False):
             return {'generic':True,'dimension':span.shape[1],'failure_index':None}
         span=new;z=A1*w
     else:raise AssertionError('dimension bound')
-    r={'generic':False,'failure_index':i,'dimension':span.shape[1]}
+    r={'generic':False,'failure_index':i,'dimension':span.shape[1],
+       'nonzero_scale_degree_bound':d-i}
     if enumerate_scales:
         R=K.poly_ring(C)
         B=(A0.convert_to(R)-A1.convert_to(R).scalarmul(R.gens[0])).hstack(rhs.convert_to(R))
@@ -179,6 +180,9 @@ def pencil_test(M0,M1,v,enumerate_scales=True,anchor_only=False):
             if not f.is_zero:g=f.monic() if g is None else g.gcd(f)
             if g is not None and g.degree()==0:break
         if g is None:raise AssertionError('membership and determinant disagree')
+        # The first failed Taylor membership is exactly the valuation
+        # of the anchored residual gcd at C=0.
+        assert all(g.nth(j)==0 for j in range(i)) and g.nth(i)!=0
         r['candidate_polynomial']=g
     return r
 
@@ -194,6 +198,7 @@ def finite_pencil_scales(M0,M1,v):
     r=pencil_test(M0,M1,v,anchor_only=True)
     if r['generic']:return None
     p=r['candidate_polynomial']
+    p=p.exquo(s.Poly(C**r['failure_index'],C,domain=p.domain))
     if p.degree()==0:return []
     if not p.domain.is_QQ:p=p.lift()
     out=[];m,d=M0.shape
@@ -227,6 +232,7 @@ if __name__=='__main__':
                    (s.Matrix([[0,1],[1,0],[0,0]]),s.Matrix([1,0,0]),None)]:
         r=pencil_test(M0,M1,v)
         assert r['failure_index']==k and r['generic']==(k is None)
+        if k is not None:assert r['nonzero_scale_degree_bound']==2-k
     # Construct exact synthetic pair/norm data using independent a,b,T,omega.
     p,q=P(X+1),P(X+2);a,b,T,omega=map(P,(X+3,X+4,X**2+5,2*X+1))
     PS=a*q*q+b*p*p+T*p*q;Pi=a*b-omega*T+omega*omega

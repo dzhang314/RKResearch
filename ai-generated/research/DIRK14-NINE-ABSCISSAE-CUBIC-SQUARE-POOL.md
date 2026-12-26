@@ -15688,3 +15688,21 @@ causes no information loss. Tests include an irrational scale
 whose conjugate fails, a singular consistent scale with a free
 parameter, a constant obstruction, and the separate generic case.
 The existing all-minors gcd interface remains available.
+
+In fact, if the first failed Krylov membership has index \(k\)
+(starting at zero), there are at most \(d-k\) candidate nonzero
+scales, rather than \(d\). Solve formally on the chosen independent
+rows. Their determinant is a unit in the power series ring at
+zero. Every remaining-row residual has its first \(k\) coefficients
+zero, and at least one residual has nonzero coefficient at degree
+\(k\), precisely because the next full membership fails. Clearing
+the square determinant does not change that valuation. The gcd
+of the anchored determinants therefore has valuation exactly
+\(k\); all maximal minors have valuation at least \(k\) by the
+same elimination over the power series ring, so their gcd has
+the same valuation. Remove the factor \(c^k\), since the primitive
+scale is nonzero. The remaining polynomial has degree at most
+\(d-k\). In particular a failure only at step \(d\) rules out
+every nonzero scale without any root isolation. The executable
+checks the valuation in both minor modes and removes this known
+factor before enumerating scales.

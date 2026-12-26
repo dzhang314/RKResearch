@@ -15618,11 +15618,16 @@ does not change the unrestricted stage-count interval.
 
 The exact rational helper
 \(\texttt{tools/rk_mixed_scalar_core.py}\) implements the
-affine norm reconstruction, real square-root branches for rational input,
-anchored forward pencil and Krylov/minor alternative.
+opposite scalar reconstruction by the two coprime congruences,
+exact pair quotients, affine norm reconstruction, real square-root
+branches for rational input, anchored forward pencil and
+Krylov/minor alternative.
 Its self-test checks three pencil alternatives, rational and irrational
 square-root branches, affine norm recovery, and an anchored coefficient
-pencil. For rational input the real polynomial square test is exact:
+pencil. The opposite scalar tests include nonmonic factors,
+separate shared split roots, the exceptional one-parameter family,
+and rejection of an over-degree representative. All pair quotients
+are checked by exact polynomial division. For rational input the real polynomial square test is exact:
 all irreducible factors over the rationals must have even multiplicity
 (characteristic zero) and the leading scalar must be positive. The
 square root may require one real quadratic extension, which is retained

@@ -10,6 +10,49 @@ X,C=s.symbols('X C')
 def P(f):
     return s.Poly(f,X,domain=s.QQ)
 
+def _quotient_remainder(a,b,m):
+    """The residue of a/b in QQ[X]/(m), including constant m."""
+    return P(0) if m.degree()==0 else (a*b.invert(m)).rem(m)
+
+
+def opposite_scalar(PS,p,q,g,Pi,lam,ell,r):
+    """Return an affine necessary family h = base + t*direction.
+
+    The two pair laws determine h modulo a product of coprime
+    polynomials. A zero direction means uniqueness; None means
+    the required degree bound is impossible. The primitive and
+    norm equations are additional constraints, not checked here.
+    """
+    PS,p,q,g,Pi=map(P,(PS,p,q,g,Pi))
+    if not (0<=ell<=2 and 0<=r<=2 and lam and PS.degree()==7-ell-r
+            and PS.gcd(PS.diff()).degree()==0 and not p.is_zero and not q.is_zero
+            and p.degree()<=2-ell and q.degree()<=2-r
+            and p.gcd(q).degree()==0 and g.degree()<=5-ell):
+        raise ValueError('invalid scalar inventory')
+    L,R=p.gcd(PS),q.gcd(PS)
+    if g.gcd(PS)!=L:
+        raise ValueError('left split-root gcd mismatch')
+    gh,ph,qh,S0=g.exquo(L),p.exquo(L),q.exquo(R),PS.exquo(L*R)
+    a=_quotient_remainder(Pi*ph*qh,gh,S0)
+    b=_quotient_remainder(lam*PS.exquo(R),p,qh)
+    # hhat = a + S0*k ; the second congruence determines k.
+    k=_quotient_remainder(b-a,S0,qh)
+    mod=S0*qh
+    hhat=(a+S0*k).rem(mod)
+    bound=5-r-R.degree()
+    if bound>mod.degree():raise AssertionError('degree count')
+    if hhat.degree()>bound:return None
+    return R*hhat,R*mod if bound==mod.degree() else P(0)
+
+
+def pair_quotients(PS,p,q,g,h,Pi,lam):
+    """Exact common sum and cross norm; reject nondivisibility."""
+    PS,p,q,g,h,Pi=map(P,(PS,p,q,g,h,Pi))
+    Sigma=(lam*PS-g*q-h*p).exquo(p*q)
+    omega=(g*h-Pi*p*q).exquo(PS)
+    return Sigma,omega
+
+
 def affine_norm(PS,DL,DR,p,q,lam,E,F):
     """Return U,V,T, or reject an inexact division/degree condition."""
     PS,DL,DR,p,q,E,F=map(P,(PS,DL,DR,p,q,E,F))
@@ -17,10 +60,8 @@ def affine_norm(PS,DL,DR,p,q,lam,E,F):
         raise ValueError('nonzero coprime cubic factors and scale required')
     if p.gcd(DL).degree()!=0 or q.gcd(DR).degree()!=0:
         raise ValueError('invalid norm denominator')
-    def rem(a,b,c):
-        return P(0) if c.degree()==0 else (a*b.invert(c)).rem(c)
-    U=rem(lam**2*PS,DL*q*q,p)+p*E
-    V=rem(lam**2*PS,DR*p*p,q)+q*F
+    U=_quotient_remainder(lam**2*PS,DL*q*q,p)+p*E
+    V=_quotient_remainder(lam**2*PS,DR*p*p,q)+q*F
     T,R=(lam**2*PS-DL*U*q*q-DR*V*p*p).div(p*q)
     if not R.is_zero or T.degree()>3 or U.degree()>3 or V.degree()>2:
         raise ValueError('norm quotient degree/divisibility')
@@ -119,4 +160,38 @@ if __name__=='__main__':
     M0,M1,v,basis=forward_pencil(X-2,X*(X-3)*(X-4),1,X,X-5,X**6+1,6,1)
     assert M0.cols==5 and M0.rank()==5
     assert not pencil_test(M0,M1,v)['generic']
-    print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, anchored pencil passed')
+    # Generic unique opposite quintic, including nonmonic cubic factors.
+    PS=P(s.prod(X-i for i in range(5)));p,q=P(2*(X+1)),P(3*(X+2))
+    g=_quotient_remainder(PS,q,p)+p*P(X**3)
+    h=_quotient_remainder(PS,p,q)+q*P(X**2)
+    assert g.gcd(PS).degree()==h.gcd(PS).degree()==0
+    Pi=_quotient_remainder(g*h,p*q,PS)+PS*P(X)
+    base,direction=opposite_scalar(PS,p,q,g,Pi,1,1,1)
+    assert base==h and direction.is_zero
+    Sigma,omega=pair_quotients(PS,p,q,g,base,Pi,1)
+    assert Sigma*p*q+g*q+base*p==PS and PS*omega==g*base-Pi*p*q
+    # Shared split roots are removed separately on the two sides.
+    PS=P(s.prod(X-i for i in range(7)));L,R=P(X),P(X-1)
+    S0=PS.exquo(L*R);ph,qh=P(X+1),P(X+2)
+    p,q=L*ph,R*qh
+    gh=_quotient_remainder(S0,qh,ph)+ph*P(X**2)
+    hh=_quotient_remainder(S0,ph,qh)+qh*P(X**2)
+    g,h=L*gh,R*hh
+    assert g.gcd(PS)==L and h.gcd(PS)==R
+    Pi=_quotient_remainder(gh*hh,ph*qh,S0)+S0*P(X)
+    base,direction=opposite_scalar(PS,p,q,g,Pi,1,0,0)
+    assert base==h and direction.is_zero
+    pair_quotients(PS,p,q,g,base,Pi,1)
+    # Exceptional affine family; both moduli remain valid when q is constant.
+    PS=P(X*(X-1)*(X-2));p,q,g,h=P(2),P(3),P(1),P(5)
+    Pi=(g*h).mul_ground(s.Rational(1,6))+PS*P(X**3)
+    base,direction=opposite_scalar(PS,p,q,g,Pi,1,2,2)
+    assert base==h and direction.degree()==3
+    for t in (-3,0,5):pair_quotients(PS,p,q,g,base+t*direction,Pi,1)
+    # Over-degree representative is rejected rather than truncated.
+    PS=P(s.prod(X-i for i in range(5)));p,q=P(X+1),P(X+2)
+    g=P(1);h=P(X**5)
+    h+=_quotient_remainder(PS,p,q)-h.rem(q)
+    Pi=_quotient_remainder(g*h,p*q,PS)
+    assert opposite_scalar(PS,p,q,g,Pi,1,1,1) is None
+    print('mixed scalar core: three pencil alternatives, rational and irrational square roots, affine recovery, opposite CRT and anchored pencil passed')

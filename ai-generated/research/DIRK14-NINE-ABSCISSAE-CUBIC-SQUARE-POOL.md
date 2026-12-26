@@ -15616,54 +15616,31 @@ projective exterior and the remaining negative projective
 region still require their complete covers. This result
 does not change the unrestricted stage-count interval.
 
-The exact scalar helper
-\(\texttt{tools/rk_mixed_scalar_core.py}\) implements the
-opposite scalar reconstruction by the two coprime congruences,
-exact pair quotients, affine norm reconstruction, real square-root
-branches for real algebraic input, anchored forward pencil and
-Krylov/minor alternative.
-Its self-test checks three pencil alternatives, rational and irrational
-square-root branches, affine norm recovery, and an anchored coefficient
-pencil. The opposite scalar tests include nonmonic factors,
-separate shared split roots, the exceptional one-parameter family,
-and rejection of an over-degree representative. All pair quotients
-are checked by exact polynomial division. The scalar reconstruction
-routines now coerce all inputs into a
-common exact real number field. A polynomial over that field is
-a real polynomial square precisely when all squarefree factors
-have even multiplicity and the leading coefficient is positive.
-The square root may require one real quadratic extension of the
-input field, which is retained exactly. An unresolved symbolic sign
-raises an explicit error rather than discarding the branch. Exact
-fixtures test irrational clocks, scales, and roots outside the input
-field, as well as negative and odd-factor rejection. The coefficient
-pencil and its minor test still take rational input. This is a reusable
-scalar search kernel, not a certificate of the actual chart or a
-complete solver for variable algebraic clocks.
+The positive-coupling projective exterior (mode \`combined\`,
+depth 30 of \`check-dirk14-pure-forward-terminal-left-rank.py\`)
+completed after 199,093 visited boxes, with zero unresolved
+boxes or allocations and an empty checkpoint stack. This closes
+the positive pure-forward terminal-left orientation within the
+stated chart hypotheses, not unrestricted DIRK14. The negative
+projective cover remains in progress.
 
-The positive-coupling projective exterior (mode `combined`,
-depth 30 of `check-dirk14-pure-forward-terminal-left-rank.py`)
-now has a completed exact rational interval cover: 199,093
-visited boxes, zero unresolved boxes and allocations, and an
-empty checkpoint stack. The remaining negative projective cover
-is still in progress. This closes the positive pure-forward
-terminal-left orientation within the stated chart hypotheses,
-not unrestricted DIRK14.
+#### Exact scalar implementation
 
-The forward primitive pencil implementation now also takes
-coefficients in a common exact real algebraic number field.
-It uses exact field row reduction on each augmented Krylov
-membership matrix. For a non-generic pencil it computes maximal
-minors in the polynomial ring over the same field, rather than
-performing symbolic rank calculations or coercing irrational
-coefficients to rationals. The candidate polynomial's roots
-still need direct consistency checks. A synthetic irrational
-exceptional scale \(1/\sqrt{2}\), a generic algebraic pencil,
-and the anchored primitive with an irrational clock and scale
-are checked alongside the existing rational cases. This
-generalizes the shared scalar search kernel without changing
-any stage-count bound or claiming that arbitrary variable
-clock hulls have been solved.
+The shared helper \(\texttt{tools/rk_mixed_scalar_core.py}\)
+implements the opposite scalar CRT reconstruction, exact pair
+quotients, affine norm reconstruction, real polynomial square
+roots and forward primitive pencils in a common exact real
+algebraic coefficient field. A polynomial is a real polynomial
+square precisely when its squarefree factor multiplicities are
+even and its leading scalar is positive; the square root may
+require one real quadratic extension, retained exactly. An
+unresolved sign raises an error rather than discarding a branch.
+The pencil uses exact field row reduction and polynomial-ring
+determinants. Its self-tests include nonmonic factors, shared
+split roots, exceptional affine families, over-degree rejection,
+irrational clocks and scales, negative and odd-factor square
+rejection, and the exceptional scale \(1/\sqrt{2}\).
+This kernel is not a certificate of a variable-clock chart.
 
 For a non-generic pencil, the number of symbolic minors can be
 reduced from \(\binom{m}{d+1}\) to \(m-d\), where \(m\) is the number

@@ -122,5 +122,109 @@
       "error": 1.4721547020907082e-10,
       "failed": false
     }
+  ],
+  "small": {
+    "small0": {
+      "n": 88,
+      "failed": 1,
+      "false_accepts": 0,
+      "full_rhs_calls": 69152,
+      "worst": 0.18817310939517884,
+      "matched_doubling": {
+        "n": 85,
+        "cheaper": 82,
+        "median": 0.5283975659229209,
+        "max": 1.1748714180749449
+      }
+    },
+    "small1": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 60805,
+      "worst": 0.20438797103722792,
+      "matched_doubling": {
+        "n": 84,
+        "cheaper": 83,
+        "median": 0.5041301303129948,
+        "max": 1.127659574468085
+      }
+    },
+    "small2": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 62717,
+      "worst": 0.19733749365804737,
+      "matched_doubling": {
+        "n": 85,
+        "cheaper": 85,
+        "median": 0.48936170212765956,
+        "max": 0.8434974283614989
+      }
+    },
+    "small3": {
+      "n": 88,
+      "failed": 1,
+      "false_accepts": 0,
+      "full_rhs_calls": 69116,
+      "worst": 0.18817310939517884,
+      "matched_doubling": {
+        "n": 85,
+        "cheaper": 84,
+        "median": 0.5319148936170213,
+        "max": 1.1351947097722264
+      }
+    },
+    "small4": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 55530,
+      "worst": 0.48682786179064796,
+      "matched_doubling": {
+        "n": 84,
+        "cheaper": 81,
+        "median": 0.48780011711887566,
+        "max": 1.0955180014695076
+      }
+    },
+    "small5": {
+      "n": 88,
+      "failed": 0,
+      "false_accepts": 0,
+      "full_rhs_calls": 62647,
+      "worst": 0.19799464461057967,
+      "matched_doubling": {
+        "n": 85,
+        "cheaper": 85,
+        "median": 0.48936170212765956,
+        "max": 0.8434974283614989
+      }
+    }
+  },
+  "small_failures": [
+    {
+      "case": "decay32",
+      "mode": "small0",
+      "prec": 55,
+      "tol_exp": 26,
+      "failed": true,
+      "calls": 21596,
+      "accepted": 1196,
+      "rejected": 4,
+      "false_accept": 0
+    },
+    {
+      "case": "decay32",
+      "mode": "small3",
+      "prec": 55,
+      "tol_exp": 26,
+      "failed": true,
+      "calls": 21596,
+      "accepted": 1196,
+      "rejected": 4,
+      "false_accept": 0
+    }
   ]
 }

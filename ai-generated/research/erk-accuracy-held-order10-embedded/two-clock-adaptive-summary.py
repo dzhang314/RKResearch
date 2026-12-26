@@ -4,9 +4,9 @@ from pathlib import Path
 B=Path(__file__).parent
 modes=('companion0','companion1','companion2','doubling')
 def load(p):return [json.loads(l) for l in p.read_text().splitlines()]
-def summary(x):
+def summary(x, compare_modes=modes):
  out={}
- for m in modes:
+ for m in compare_modes:
   a=[r for r in x if r['mode']==m]
   out[m]=dict(n=len(a),failed=sum(r['failed'] for r in a),false_accepts=sum(r['false_accept'] for r in a),full_rhs_calls=sum(r['calls'] for r in a),worst=max(r.get('worst_accepted_ratio',0) for r in a))
   if m=='doubling':continue
@@ -20,4 +20,10 @@ def summary(x):
  return out
 x=load(B/'two-clock-adaptive.jsonl');y=load(B/'two-clock-adaptive-low.jsonl')
 assert len(x)==352 and len(y)==112
-print(json.dumps(dict(main=summary(x),low=summary(y),false_accepts=[r for r in x+y if r['false_accept']]),indent=2))
+out=dict(main=summary(x),low=summary(y),false_accepts=[r for r in x+y if r['false_accept']])
+smallpath=B/'two-clock-adaptive-small.jsonl'
+if smallpath.exists():
+ s=load(smallpath);assert len(s)==528
+ out['small']=summary(s+[r for r in x if r['mode']=='doubling'],tuple('small'+str(i) for i in range(6)))
+ out['small_failures']=[r for r in s if r['failed']]
+print(json.dumps(out,indent=2))

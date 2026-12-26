@@ -485,3 +485,59 @@ Replays: `python two-clock-adaptive.py`, `python two-clock-adaptive.py --low`,
 `python two-clock-adaptive-summary.py`. The separate 96-run pilot
 was byte-for-byte identical to the corresponding main-grid
 observations and is not separately stored or counted.
+
+### Row-norm optimization is not sufficient for estimator efficiency
+
+With abscissae and output difference fixed, the linear lift leaves
+four numerical free coefficients. Minimize the maximum absolute
+row sum of the two appended rows over this affine space, using
+linear programming. The numerical LP chooses free parameters;
+the resulting rows are reconstructed in 100-digit arithmetic and
+all 486 tree differences are recomputed. Six clock pairs were
+checked, including three additional pairs selected by a preliminary
+row-size search. These are approximate LP minimizers, not certified
+global minima over clocks or exact order conditions.
+
+| Variant | Gain | Maximum new-row 1-norm | Maximum absolute tree residual |
+|---|---:|---:|---:|
+| Small 0 | 16.0840 | 94.7772 | 6.01e-77 |
+| Small 1 | 15.1210 | 810.2255 | 1.36e-77 |
+| Small 2 | 26.9458 | 8.1921 | 1.84e-77 |
+| Small 3 | 18.0000 | 36.7252 | 5.04e-77 |
+| Small 4 | 21.9965 | 5.9594 | 2.10e-77 |
+| Small 5 | 27.5361 | 5.4172 | 1.82e-77 |
+
+Variants 0–2 use the same clocks and difference weights as the
+previous three companions. Their original maximum row 1-norms
+were 126.2707, 810.5189, and 9.0775. This reduces stage sensitivity
+without changing the independent-sample gain. However, free taps
+also change the higher-order estimator weights. For example the
+order-ten tall-tree elementary-weight difference for variant 0
+changes from $2.72014\cdot10^{-7}$ to $-1.25383\cdot10^{-5}$.
+For variant 2 it changes from $-1.59627\cdot10^{-7}$ to
+$2.42127\cdot10^{-6}$. These changes are relevant even at high
+precision, not merely roundoff changes.
+
+An additional 528 actual adaptive runs apply the same 88 main-grid
+configurations to all six variants. No accepted local error exceeded
+tolerance, but two runs reached the 1200-attempt cap (small 0 and
+small 3, decay32, 55 digits, tolerance $10^{-26}$). On those runs
+the controller was conservative, not numerically unstable.
+
+| Variant | Full RHS calls (including capped runs) | Cheaper matched targets | Median matched-work ratio vs doubling |
+|---|---:|---:|---:|
+| Small 0 | 69,152 | 82/85 | 0.528 |
+| Small 1 | 60,805 | 83/84 | 0.504 |
+| Small 2 | 62,717 | 85/85 | 0.489 |
+| Small 3 | 69,116 | 84/85 | 0.532 |
+| Small 4 | 55,530 | 81/84 | 0.488 |
+| Small 5 | 62,647 | 85/85 | 0.489 |
+
+Hence small 4 looks like a useful compromise in this grid, but
+a smaller row norm alone does not imply better adaptive efficiency.
+Joint objectives should include the signed leading estimator-defect
+spectrum as well as roundoff amplification. Replays:
+`python two-clock-high-precision.py --small-taps`,
+`python two-clock-adaptive.py --small`,
+`python two-clock-adaptive-summary.py`. Original companion replay
+remains unchanged.

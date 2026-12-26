@@ -21,7 +21,7 @@ def targets(z,w,beta):
 def raw(z,w,beta,i):
  d,p,q=targets(z,w,beta);t=T[i];return mp.fdot(W[i],d[:16])+d[16]*mp.fprod(p[ext[j]] for j in t['kids'])+d[17]*mp.fprod(q[ext[j]] for j in t['kids'])
 z=mp.mpf('.01');w=mp.mpf('.03444');beta=mp.findroot(lambda b:raw(z,w,b,idx['((()())(((()()))))']),(.17,.18));
-def lin_solve(M,y):
+def lin_solve(M,y,optimize=False):
  # Full-pivot elimination on augmented system. Deliberately ignore numerical pivots below 1e-65.
  R=[row[:]+[v] for row,v in zip(M,y)];cols=list(range(len(M[0])));n=len(cols);k=0
  while k<n:
@@ -35,15 +35,36 @@ def lin_solve(M,y):
   k+=1
  a=[mp.mpf(0)]*n
  for i in range(k-1,-1,-1):a[cols[i]]=R[i][-1]-mp.fsum(R[i][j]*a[cols[j]] for j in range(i+1,k))
+ if optimize:
+  # Nullspace vectors of the retained numerical rank block.
+  import numpy as np
+  from scipy.optimize import linprog
+  null=[]
+  for f in range(k,n):
+   u=[mp.mpf(0)]*n;u[cols[f]]=1
+   for i in range(k-1,-1,-1):u[cols[i]]=-mp.fsum(R[i][j]*u[cols[j]] for j in range(i+1,n))
+   null.append(u)
+  N=np.array(null,dtype=float).T;a0=np.array(a,dtype=float);r=n-k;I=np.eye(n);Z=np.zeros((n,1));
+  # Minimize max(sum(abs(row17)),sum(abs(row18))) over the affine lift.
+  H=np.vstack([np.hstack([N,-I,Z]),np.hstack([-N,-I,Z]),np.r_[np.zeros(r),np.ones(16),np.zeros(17),-1],np.r_[np.zeros(r),np.zeros(16),np.ones(17),-1]])
+  rhs=np.r_[-a0,a0,0,0];res=linprog(np.r_[np.zeros(r+n),1],A_ub=H,b_ub=rhs,bounds=[(None,None)]*r+[(0,None)]*(n+1),method='highs')
+  if not res.success:raise RuntimeError(res.message)
+  free=[mp.mpf(str(v)) for v in res.x[:r]]
+  a=[v+mp.fdot(free,[u[i] for u in null]) for i,v in enumerate(a)]
  return a,k
 
-def check(z,w):
+def check(z,w,optimize=False):
  d,p,q=targets(z,w,beta);err=mp.fdot(b,[a**10 for a in c])-mp.mpf(1)/11;scale=err/mp.fdot(d,[a**10 for a in c+[z,w]]);d=[a*scale for a in d];M=[];y=[]
  for j,t in enumerate(T):
   if t['k']<=7:M.extend([W[j]+[mp.mpf(0)]*17,[mp.mpf(0)]*16+W[j]+[p[j]]]);y.extend([p[ext[j]],q[ext[j]]])
   if t['k']<=8:M.append([d[16]*a for a in W[j]]+[d[17]*a for a in W[j]]+[d[17]*p[j]]);y.append(-mp.fdot(W[ext[j]],d[:16]))
- a,rank=lin_solve(M,y);rows=A+[a[:16],a[16:]];VV=[];WW=[]
+ a,rank=lin_solve(M,y,optimize);rows=A+[a[:16],a[16:]];VV=[];WW=[]
  for t in T:
   ww=[mp.fprod(VV[j][i] for j in t['kids']) for i in range(18)];WW.append(ww);VV.append([mp.fdot(r,ww[:i]) for i,r in enumerate(rows)])
  return dict(clocks=[str(z),str(w)],gain=mp.nstr(mp.fsum(map(abs,d)),20),max_tap=mp.nstr(max(map(abs,a)),20),rank=rank,max_homogeneous_residual=mp.nstr(max(abs(mp.fdot(d,ww)) for ww in WW),15),max_linear_residual=mp.nstr(max(abs(mp.fdot(row,a)-rhs) for row,rhs in zip(M,y)),15),clock_error=mp.nstr(max(abs(mp.fsum(rows[16])-z),abs(mp.fsum(rows[17])-w)),15),new_rows=[[mp.nstr(v,82) for v in r] for r in rows[16:]],difference=[mp.nstr(v,82) for v in d])
-print(json.dumps(dict(beta=mp.nstr(beta,82),checks=[check(mp.mpf(z),mp.mpf(w)) for z,w in [('.01','.03444'),('.01','.99'),('.000166643','.648172806')]]),indent=2))
+if __name__=='__main__':
+ import sys
+ optimize='--small-taps' in sys.argv
+ pairs=[('.01','.03444'),('.01','.99'),('.000166643','.648172806')]
+ if optimize:pairs += [('.002081738','.082989471'),('.000776356','.113362182'),('.000364605','.651053605')]
+ print(json.dumps(dict(beta=mp.nstr(beta,82),checks=[check(mp.mpf(z),mp.mpf(w),optimize) for z,w in pairs]),indent=2))

@@ -210,3 +210,89 @@ exact family enumeration through grade nine reproduces the
 formula. This result is distinct from the caterpillar theorem:
 for sparse nonlinear profiles the families are sufficient
 witnesses only.
+
+## Pointwise derivative budgets versus neighborhood budgets
+
+A sharp pointwise principal-error constant need not remain sharp when
+the same derivative bounds hold throughout a neighborhood. In fact,
+any grade-\(n\) principal profile, \(n\ge3\), containing nonzero
+coefficients at both the tall tree and the unary prolongation of
+the three-vertex bush, has a uniform gap below conventional L1
+on a ball with the three derivative bounds described below.
+
+Keep the pointwise unit derivative bounds in the definition of
+\(\mathcal E_n\), and additionally require
+\(\|Df(x)\|,\|D^2f(x)\|,\|D^3f(x)\|\le1\) for \(\|x\|\le R\).
+With \(m\) the smaller absolute coefficient of these two trees,
+every qualifying vector field has principal-error norm at most
+\[
+ \|\mathbf e\|_1-
+ m\frac{h(1-3h)}{2+2h},\qquad h=\min(R,3/20).
+\]
+The radius \(R>0\) is in the same dimensionless state coordinates
+as the derivative bounds. This is not a change to the intrinsic
+pointwise norm nor a bound on finite-step error.
+
+**Proof.** Write \(\mathbf v=f(0)\), \(J=Df(0)\),
+\(B=D^2f(0)\), \(\mathbf w=J\mathbf v\), and
+\(\mathbf u=J\mathbf w\). The two elementary differentials are
+\(J^{n-3}\mathbf u\) and \(J^{n-3}B(\mathbf v,\mathbf v)\).
+For any vector \(\mathbf x\) and unit-bounded \(\mathbf z\), put
+\(\Delta(\mathbf x)=\|\mathbf x\|^2-\|J\mathbf x\|^2\ge0\).
+The function \(g(t)=\|Df(t\mathbf z)\mathbf x\|^2\) satisfies
+\(g(t)\le\|\mathbf x\|^2\) and \(|g''(t)|\le4\|\mathbf x\|^2\).
+Taylor's formula at \(h\) and \(-h\) therefore gives
+\[
+ |\langle J\mathbf x,B(\mathbf z,\mathbf x)\rangle|
+ \le\frac{\Delta(\mathbf x)}{2h}+h\|\mathbf x\|^2 .
+ \tag{1}
+\]
+Continuity permits taking \(h=R\) by a limit on an open ball.
+
+Extract coefficient mass \(m\) at each tree. Let the norm of
+the sum of just the two signed elementary differentials be
+\(2-\delta\). It suffices to establish the claimed gap for
+this equal-mass pair; the remaining coefficients use the
+triangle inequality. If \(\delta\ge1\) the bound is immediate.
+Otherwise the projection onto the direction of their sum
+gives \(\|\mathbf u\|\ge1-\delta\). Also
+\(\|\mathbf u\pm B(\mathbf v,\mathbf v)\|\ge2-\delta\)
+for an appropriate sign, by contractivity of \(J^{n-3}\).
+Expanding the square yields
+\[
+ |\langle\mathbf u,B(\mathbf v,\mathbf v)\rangle|
+ \ge1-2\delta.
+ \tag{2}
+\]
+The two successive chain deficits telescope:
+\[
+ \Delta(\mathbf v)+\Delta(\mathbf w)
+ =\|\mathbf v\|^2-\|\mathbf u\|^2\le2\delta .
+\]
+Apply (1) with \(\mathbf z=\mathbf v\) and
+\(\mathbf x=\mathbf v\pm\mathbf w\), and polarize the two
+quadratic forms. The parallelogram identity gives
+\[
+ |\langle J\mathbf w,B(\mathbf v,\mathbf v)\rangle
+   +\langle J\mathbf v,B(\mathbf v,\mathbf w)\rangle|
+ \le\delta/h+2h .
+\]
+Apply (1) once more with \(\mathbf z=\mathbf w\),
+\(\mathbf x=\mathbf v\); the second inner product is bounded
+in absolute value by \(\delta/h+h\). Thus the left side of (2)
+is at most \(2\delta/h+3h\). Rearrangement gives the asserted
+\(\delta\ge h(1-3h)/(2+2h)\). The proof is independent of
+dimension and of the signs of the two coefficients.
+
+**Classical RK4.** The [exact pointwise result](../erk-accuracy-stump-gram-relaxation/grade5-saturation.md#consequences-for-classical-methods)
+is \(101/2880\); the two relevant coefficients are
+\(-1/120\) and \(1/480\). The neighborhood bound at \(R\ge3/20\)
+is consequently
+\[
+    \frac{101}{2880}-\frac{11}{147200}
+       <\frac{101}{2880}.
+\]
+This is a strict separation of problem classes, not a revised
+ranking of tableaux. A finite-step certificate would also need
+a remainder estimate and a guarantee that the requisite
+trajectory and stage points stay in the bounded neighborhood.

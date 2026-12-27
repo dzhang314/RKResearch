@@ -11540,6 +11540,49 @@ to a fixed scalar shape, including one actual
 chronological read. It is not a closure of the remaining
 inventory.
 
+#### Six disjoint primitive moments reduce the shape to five candidates
+
+In this zero-correction case put \(F=JG=(X-x)f\). The true
+first, second and third primitives of the forward fifth are
+strictly separated from the opposite fifth. Together with
+the clock shifts they give the six paid scalar equations
+\[
+ \int H F=\int HX F=\int HX^2 F=
+ \int HJF=\int HXJF=\int HJ^2F=0 .
+\]
+All costs are at most thirteen. Since \(H=(1-X)h_4\) with
+\(\deg h_4\le4\) and \(H\ne0\), the six-by-five moment matrix
+of these tests against \((1-X)X^j\), \(0\le j\le4\), must
+have rank below five.
+
+Substitute the normalized shape \(60x^3 F/k\) from the
+preceding calculation. The common factor of the six
+maximal minors is \(x^6(\tau+3)\), known nonzero.
+Divide it out, and take the resultants of minor zero
+with minors two, four and five in \(\tau\), numbering
+by the omitted row starting at zero. The gcd of the
+three resultants, up to a nonzero rational scalar,
+is \(x^{65}(x-1)^{15}\) times two irreducible degree-ten
+factors (of multiplicities one and two).
+For each degree-ten factor, compute the gcd of the
+six divided minors in \(\tau\) over its characteristic-zero
+number field. These gcds are respectively \(\tau\) and
+\(\tau-4\) (in either order). Both values have been excluded
+by the actual primitive and local read. At \(x=1\) the
+ordinary rational gcd is
+\[
+               \prod_{j=5}^{9}(\tau-j).
+\]
+Thus the only remaining normalized shape candidates are
+\[
+                 x=1,\qquad \tau\in\{5,6,7,8,9\}.
+\]
+The intermediate diagonal is then \(a=(\tau-4)/(6\tau)\).
+This is a finite necessary list, not a proof that any
+of these candidates is an RK tableau. The other local
+and rooted constraints still have to be imposed. Exact
+polynomial replay: `tools/rk-zero-correction-middle-moments.py`.
+
 ### An exact prefix basis also with nonzero square correction
 
 The saturated basis \(U,V=W/(X-x)\) on the seven strict-left

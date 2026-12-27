@@ -1,0 +1,103 @@
+# A computable Hilbert-space lower bound for principal truncation error
+
+Let the principal coefficients at grade \(n=p+1\) be
+\(e_t=(\mathbf b^T\!\boldsymbol\Phi_t(A)-1/t!)/\sigma(t)\).
+Consider the [Euclidean minimax error norm](../erk-accuracy-euclidean-minimax/README.md)
+\(\mathcal E_n\), i.e. the supremum of the principal error norm
+over finite-dimensional Euclidean spaces and vector fields with
+all pointwise derivative operator norms up to degree \(n-1\) at most one.
+
+Write \(d_v\) for the number of children of vertex \(v\), and
+\(d(t)\) for the number of children of the root. Define
+\[
+ \theta_t\coloneqq\frac{\sigma(t)}{\prod_{v\in t} d_v!},
+ \qquad
+ H_n(\mathbf e)\coloneqq
+ \sum_{k=1}^{n-1}
+ \left(\sum_{|t|=n,\ d(t)=k}\theta_t e_t^2\right)^{1/2}.
+\]
+Then for \(n\ge2\),
+\[
+                         H_n(\mathbf e)\le\mathcal E_n(\mathbf e)
+                         \le\sum_{|t|=n}|e_t|.
+\]
+The new lower bound is a norm on the coefficient vector with a
+simple, intrinsic tree-combinatorial weighting. It need not equal
+the full signed minimax norm. It does not assume a probability
+distribution, and it is not an upper bound for actual errors.
+
+## Proof
+
+Construct a Euclidean space with an orthonormal basis
+\(\mathbf a_t\) indexed by all trees of grade below \(n\), and
+one additional unit vector \(\mathbf z\). Set
+\(f(0)=\mathbf a_\bullet\). Equip the symmetric tensor powers
+with the inner product inherited from the ordinary Hilbert tensor
+power. If a tuple of basis vectors has multiplicities \(m_i\),
+its symmetrization (the average over permutations) has squared
+norm \(\prod_i m_i!/k!\), where \(k\) is the tuple length.
+The normalized symmetrizations for distinct unordered tuples
+are mutually orthogonal.
+
+For each \(k\), define a linear map from the symmetric kth tensor
+power to the original Euclidean space. On a normalized
+symmetrization of tree basis vectors whose parent tree \(t\)
+has grade below \(n\), send it to \(\mathbf a_t\).
+On the orthogonal span of tuples whose parent has grade exactly
+\(n\), use the linear functional with coefficient on parent \(t\)
+proportional to \(e_t\sqrt{\theta_t}\), normalized to have
+Euclidean norm one, and multiply its output by \(\mathbf z\).
+If that coefficient vector is zero, use the zero functional.
+Send every other basis vector to zero.
+
+These two nonzero blocks have orthogonal input spaces and
+orthogonal output spaces. Each is a contraction, hence the entire
+linear map is a contraction. Composing it with symmetric tensor
+multiplication gives a symmetric multilinear contraction:
+orthogonal symmetrization does not increase the norm of an
+elementary product. Choose it as \(D^kf(0)\); all these jets are
+simultaneously realized by a polynomial vector field.
+
+Induction on grade now gives
+\(F_t(0)=\sqrt{\theta_t}\mathbf a_t\) for every tree below
+grade \(n\). Indeed the parent multiplies the child factors by
+\(\sqrt{\prod_i m_i!/k!}\), and the tree symmetry factor satisfies
+exactly this recursion relative to the product of arity factorials.
+For grade \(n\), the combined contribution of the trees having
+root arity \(k\) is therefore
+\[
+             \left(\sum_{d(t)=k}\theta_t e_t^2\right)^{1/2}
+             \mathbf z.
+\]
+All root arities have independent derivative tensors and their
+outputs have the same direction. This realizes the lower bound
+exactly on the constructed jet. The upper bound follows by
+the triangle inequality and contraction of every elementary
+differential. This is a written proof.
+
+## Independent constructor comparison at order ten
+
+On the existing three independent constructor panel (Zhang,
+Stepanov and Hairer), compute the grade-eleven coefficients
+at 90 decimal digits, independently reproducing previous
+conventional L2 scores. No fitting is used. Reuse the prior
+high-precision, equal-model-weight pairwise endpoint log-ratio
+comparison. As before omit the linear cascade for which higher
+chain grades dominate the nearly zero principal term.
+
+| Score | Equal steps | 4080 RHS calls | 8160 RHS calls |
+|---|---:|---:|---:|
+| Hilbert lower bound | .3853 | .6549 | .5948 |
+| Conventional L2 | .3054 | .6104 | .5704 |
+| Conventional L1 | -.0272 | .3577 | .3551 |
+| Relative L2 | .1761 | .5290 | .5109 |
+
+These are no-fit SSE skills against the zero log-ratio predictor,
+not explained PCA variance. The Hilbert lower bound modestly
+improves the magnitude predictions over conventional L2 and
+has the same pairwise sign concordance (.8103/.8667/.8111).
+There are only three independent method constructors, so this
+does not establish a universal ranking. It motivates reuse
+on broader independent families before selecting the score.
+No new ODE trajectories or Lean claims are included. Reproduce
+using check.py and the existing sibling constructor packet.

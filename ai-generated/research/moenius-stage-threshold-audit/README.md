@@ -349,3 +349,56 @@ uniformly over nonzero rings admitting order \(p\); over real
 closed fields the ERK upper proves matching sharp leading growth
 also for unrestricted DIRK. Strict common nonzero diagonals are
 not being optimized here.
+
+### Follow-up audit (27 December 2026)
+
+A second reader independently checked the two weak local lemmas,
+including the interleaved-pivot case. The following downstream
+checks were then made against the original source:
+
+* In Proposition 5.4 the quotient by the invariant space \(A\)
+  has lower-triangular \(B_1\) in first-pivot coordinates, regardless
+  of its diagonal. Its commutator residual maps \(C_1\) into
+  \(U_1=\pi XA\), and \(B_1U_1\subset U_1\) follows from
+  \(QC\subset A\). The second restriction has diagonal \(X_2\);
+  the row space of \(X_1\)-escape functionals is \(B_2\)-invariant
+  by the same commutator identity. This is precisely the hypothesis
+  of the weak mixed lemma. The dimension bound uses the zero
+  primary part and the dimension of the complementary part, not
+  the nilpotence of the whole quotient.
+* In Lemma 7.1 the compression is not a genuine invariant quotient
+  by \(D_r\). However, each compression error is in \(D_r\) and at
+  most \(m\) subsequent letters occur in lifting the annihilating
+  polynomial. Powers of arbitrary degree are then handled by
+  polynomial division and the invariance of \(V_r\), not by
+  propagating the compression errors an unbounded number of times.
+  The normal-ordering induction and reverse-transpose duality
+  consequently remain valid.
+* Section 11 changes only the two stop allowances to 13, the fees
+  to \(T-27\), and the numerator of the rank estimate. The middle
+  interval still contributes \(2(t-1)\); its proof counts marks
+  and is independent of triangular strictness. With
+  \(T=\lceil32/\eta\rceil\), the scale relationships and averaged
+  fee estimate retain their orders. The rank cost in Proposition
+  11.6 stays at most \(m_I\); its extra spectral dimension costs
+  at most another \(m_I\). The loss of one more \(m_I\) in the
+  normalized lower sum is bounded by the same
+  \(T_0/\sqrt m=O(\eta)\) factor. The two upper sums only decrease.
+  The final Cauchy–Schwarz bound thus has the same leading
+  coefficient and remainder exponent.
+
+One reason to retain the full ambient commutator in the mixed
+lemma is the following exact counterexample to spectral
+compression of the clock. Take \(X=\operatorname{diag}(0,1,0)\)
+and \(B\) with rows \((0,0,0),(1,1,0),(1,1,0)\). Then \(B^2=B\),
+and \(P_0=I-B\). On the zero primary space, \(P_0X\) sends
+\((1,-1,0)^\top\) to \((0,0,1)^\top\) and kills the latter.
+It is not diagonalizable, although \(X\) is. The proof above
+avoids this shortcut. A separate exact finite-field stress panel
+of 10,000 small prescribed-residual instances found no violation
+of the local bounds; this is supporting experimentation, not a
+coverage certificate.
+
+These checks found no gap in the written transfer. They do not
+constitute Lean kernel verification, and the preprint's quantitative
+counting argument remains a dependency.

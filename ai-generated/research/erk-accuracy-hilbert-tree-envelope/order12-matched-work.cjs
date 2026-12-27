@@ -49,7 +49,7 @@ const fs=require("node:fs");
 function fraction(s){let [a,b="1"]=s.split("/");return BigInt(a)*S/BigInt(b);}
 function dec(v){let s=(v<0n?-v:v).toString().padStart(DIGITS+1,"0");return (v<0n?"-":"")+s.slice(0,-DIGITS)+"."+s.slice(-DIGITS);}
 function parseUpper(raw){let t=JSON.parse(raw);if(t.order!==12||t.stageCount!==20)throw Error("upper metadata");let mid=([a,b])=>(fraction(a)+fraction(b))/2n;let A=t.A.map((r,i)=>{if(r.length!==i)throw Error("upper row");return r.map(mid)}),b=t.b.map(mid),c=A.map(r=>r.reduce((x,y)=>x+y,0n));return {A:A.map(r=>r.map(dec)),b:b.map(dec),c:c.map(dec)};}
-let D=[parseFeagin(fs.readFileSync(process.argv[2],"utf8")),parseOno(fs.readFileSync(process.argv[3],"utf8")),parseUpper(fs.readFileSync(process.argv[4],"utf8"))];
+function loadMethods(paths){return [parseFeagin(fs.readFileSync(paths[0],"utf8")),parseOno(fs.readFileSync(paths[1],"utf8")),parseUpper(fs.readFileSync(paths[2],"utf8"))];}
 if(book[13].length!==12486||trees.length-book[13].length!==7813)throw Error("tree census");
 function exp(x){let t=S,y=S;for(let k=1;k<=170;k++){t=mul(t,x)/BigInt(k);y+=t;if(!t)break;}return y;}
 function trig(x,cos){let t=cos?S:x,s=t,xx=mul(x,x);for(let j=1;j<110;j++){let k=2*j+(cos?0:1);t=-mul(t,xx)/BigInt(k*(k-1));s+=t;if(!t)break;}return s;}
@@ -72,7 +72,10 @@ function simulate(d,m,work,low){
  return y;
 }
 function err(x,y){return Math.sqrt(x.reduce((s,v,i)=>s+(Number(v-y[i])/Number(S))**2,0)/x.length)}
+module.exports={loadMethods,M,simulate,err,fromDouble,S,mul};
+if(require.main===module){
+const D=loadMethods(process.argv.slice(2));
 const scores=D.map(score);
 const res={digits:DIGITS,scores,models:M.map(m=>({key:m.key,horizon:m.T,rows:[1600,3200,6400].map(w=>({work:w,methods:D.map(d=>({steps:w/d.b.length,high:err(simulate(d,m,w,false),m.exact()),binary64:err(simulate(d,m,w,true),m.exact())}))}))}))};
 console.log(JSON.stringify(res,null,2));
-
+}

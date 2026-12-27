@@ -426,3 +426,73 @@ within 3e-16 relative (the final conversion to binary64).
 Binary64 endpoint-error summaries also agree to displayed digits.
 There are no new ODE catalogue entries, inferred stage bounds,
 or Lean claims here.
+
+### Effect of changing the floating-point evaluation
+
+The preceding binary64 disadvantage is **specific to the direct
+evaluation**, not an intrinsic limitation of the 20-stage tableau.
+In exact arithmetic one can use the equivalent stage and output sums
+\[
+ \begin{aligned}
+ Y_i&=y+h\left(c_i k_1+\sum_{j<i}a_{ij}(k_j-k_1)\right),\\
+ y_{\rm new}&=y+h\left(k_1+\sum_jb_j(k_j-k_1)\right),
+ \end{aligned}
+\]
+where \(k_1=f(t,y)\) is the already computed first slope.
+For \(i=1\) the stage increment is zero. This identity uses
+\(c_i=\sum_{j<i}a_{ij}\) and \(\sum_j b_j=1\).
+Store each intended \(c_i\) directly instead of summing the rounded
+signed taps. The RHS call count does not change.
+
+There are two distinct changes. First, in exact arithmetic the
+represented binary64 coefficients in this form have first-column
+taps \(\widehat c_i-\sum_{j=2}^{i-1}\widehat a_{ij}\) and first
+output weight \(1-\sum_{j=2}^s\widehat b_j\), so the row and output
+sums are preserved by construction (the first stage is unchanged).
+Second, for a smooth ODE the slope differences are \(O(h)\)
+as \(h\to0\), reducing common-mode cancellation in large
+signed dot products. Neither change guarantees small finite-step
+error in every problem.
+
+On exactly the same fifteen model/work cases, all three methods
+were evaluated with each of the following implementations. The
+ratios compare the 20-stage method to the better of the two
+published methods **using the same implementation**.
+
+| Evaluation | Wins / ties / losses | Median error ratio |
+|---|---:|---:|
+| Direct | 0 / 0 / 15 | 131.15 |
+| Intended clocks, otherwise direct | 2 / 0 / 13 | 51.20 |
+| Centered | 10 / 1 / 4 | .644 |
+| Centered, Neumaier dot sums | 7 / 2 / 6 | 1.000 |
+| Centered, Neumaier dots and compensated state update | 1 / 6 / 8 | 1.170 |
+
+Centering alone improved the internal method's own binary64
+endpoint errors in all fifteen cases, by a median factor of
+473.90. With compensated dots and state updates the median
+improvement is 2058.73, but the published methods improve too.
+If either published method is allowed to select its best
+implementation separately for each problem and work level,
+centering alone wins in only one case. That comparison is
+an oracle control, not a practical selection rule.
+All errors are near the precision floor; the rankings and
+last digits may depend on the runtime and accumulation order.
+
+A separate storage-only replay converts the actual binary64 values
+to 90-place fixed point and performs the complete integration there.
+The difference from the original high-precision trajectory falls
+in 14/15 of the internal-method cases with centering, by a median
+factor of 15.38. The remaining case (coarsest Prothero–Robinson)
+worsens. Thus preserving row sums helps storage error as well as
+changing floating-point arithmetic. The centered implementation
+may cost additional instructions or memory traffic; this comparison
+holds RHS count, not elapsed time, fixed.
+
+Reproduce with the same three input files and
+\(\texttt{order12-centered.cjs}\). It shares the earlier runner's
+parsers and frozen mechanisms by a module import.
+The direct implementation and the high-precision baselines match
+the earlier archived outputs exactly, and the refactored runner
+reproduces its original JSON byte for byte. The additional observations
+are in order12-centered.json. No adaptive solver, intrinsic
+score change, or general numerical winner is established.

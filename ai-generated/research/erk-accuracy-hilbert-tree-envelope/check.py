@@ -4,20 +4,8 @@ from collections import Counter,defaultdict
 from decimal import Decimal as D,localcontext
 from pathlib import Path
 B=Path(__file__).resolve().parent.parent/'erk-accuracy-held-order10-constructors'
-T={1:[()]}; size={():1}; fact={():1}; sig={():1}; arity={():1}
-for n in range(2,12):
- bank=[t for j in range(1,n) for t in T[j]]
- def forests(k,start=0):
-  if k==0:yield ();return
-  for i in range(start,len(bank)):
-   t=bank[i]
-   if size[t]<=k:
-    for f in forests(k-size[t],i):yield (t,)+f
- T[n]=list(forests(n-1))
- for t in T[n]:
-  size[t]=n;fact[t]=n*math.prod(fact[u] for u in t)
-  sig[t]=math.prod(sig[u] for u in t)*math.prod(math.factorial(m) for m in Counter(t).values())
-  arity[t]=math.factorial(len(t))*math.prod(arity[u] for u in t)
+from tree_norm import tree_data,defects,hilbert_groups
+T,fact,sig,arity=tree_data(11)
 assert len(T[11])==1842
 prior={x['name']:x for x in json.loads((B/'structure-norms.json').read_text())}
 scores={}
@@ -25,14 +13,9 @@ with localcontext() as ctx:
  ctx.prec=90
  for method in json.loads((B/'methods.json').read_text()):
   A=[[D(v) for v in row] for row in method['A']]; b=[D(v) for v in method['b']]
-  n=len(b); V={():[D(1)]*n}
-  for k in range(2,12):
-   for t in T[k]:
-    children=[[sum(a*v for a,v in zip(row,V[u])) for row in A] for u in t]
-    V[t]=[math.prod(v) for v in zip(*children)]
-  e={t:(sum(a*v for a,v in zip(b,V[t]))-D(1)/D(fact[t]))/D(sig[t]) for t in T[11]}
-  M=defaultdict(D)
-  for t,v in e.items(): M[len(t)]+=v*v*D(sig[t])/D(arity[t])
+  n=len(b)
+  e={t:v/D(sig[t]) for t,v in defects(A,b,T,fact,D).items()}
+  M=hilbert_groups(e,sig,arity,D)
   score=sum(v.sqrt() for v in M.values())
   l2=sum(v*v for v in e.values()).sqrt();l1=sum(abs(v) for v in e.values())
   name=method['name']

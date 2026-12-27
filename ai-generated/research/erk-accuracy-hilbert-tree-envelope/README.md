@@ -101,3 +101,35 @@ does not establish a universal ranking. It motivates reuse
 on broader independent families before selecting the score.
 No new ODE trajectories or Lean claims are included. Reproduce
 using check.py and the existing sibling constructor packet.
+
+## Broader order-five validation
+
+The same norm, without changing any weighting or adding fitted
+parameters, was tested on the existing broad panel of 74 ODE
+formulations and ten published order-five methods. Exact rational
+elementary-weight coefficients reproduce the six established
+normalizations/norms; the implementation asserts agreement with
+their previous weighted comparative skills to 10^-10.
+
+| Score | No-fit log-ratio skill | Rank concordance |
+|---|---:|---:|
+| Hilbert lower bound | .78471 | .88542 |
+| Conventional L1 | .71791 | .88542 |
+| Conventional L2 | .77716 | .88542 |
+| Conventional max | .78832 | .89810 |
+| Relative L1 | .76601 | .88542 |
+| Relative L2 | .80905 | .89810 |
+| Relative max | .80634 | .90911 |
+
+The Hilbert witness gives a small magnitude improvement over
+conventional L2 but does not outperform the best conventional
+max or factorial-relative scores on this panel. Leave-one-constructor-
+family sensitivity for the Hilbert skill ranges .62403–.83071,
+versus .67172–.84254 for relative L2. Thus the promising
+order-ten result does not establish dominance across orders.
+Its intrinsic rigorous meaning is unchanged. This is a reanalysis,
+not 74 new ODEs or new trajectories. The full per-source results
+and exact-support checks are in broad-p5-result.json. Run broad-p5.py
+with the sibling research directory (or an alternate root containing
+the original Earth, spatial, atlas, and published-tableau inputs).
+Both panels share tree_norm.py.

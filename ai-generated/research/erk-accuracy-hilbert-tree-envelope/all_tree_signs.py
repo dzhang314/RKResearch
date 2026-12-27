@@ -118,6 +118,9 @@ if __name__=='__main__':
                 if k=='dverk65.other' and arity==3:
                     assert vals==list(map(F,('1/2160','-1/32400','1/64800','-1/129600','1/12960')))
                     assert sum(x!=0 for x in s)==15 and sum(map(abs,e.values()))==F(739,486000)
+                    delta=F(1,256);eta=F(1,4)
+                    assert 2-8*delta-6*eta==F(15,32)>F(321,1024)==8*delta+4*(4*delta+eta)**2
+                    assert min(map(abs,vals))*delta==F(1,33177600)
                     assert strict
             assert W!=strict
             print(k,sum(x!=0 for x in s),"saturates" if W else "strict",flush=True)

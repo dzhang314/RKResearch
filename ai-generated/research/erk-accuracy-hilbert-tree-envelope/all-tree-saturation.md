@@ -256,62 +256,94 @@ has exactly \(k\) arguments. If \(\mathcal E_n=\|\mathbf e\|_1\),
 then the first and fourth of the four coefficients have the
 same sign.
 
-Indeed the tall coefficient ensures unit norms of the chain
-vectors, and the four supported prolongations must also be
-unit and have their prescribed signs relative to the tall
-vector. Pull back along the respective norm-preserving
-powers of \(J\), as in (2). With the symmetric bilinear slice
-\(B(\mathbf x,\mathbf y)=T(\mathbf f,\ldots,\mathbf f,
-\mathbf x,\mathbf y)\), fixing \(k-2\) copies of \(\mathbf f\),
-and \(K=B(\mathbf f,\cdot)\), write the four equalities as
+In fact there is a uniform quantitative version. If the first and
+fourth signs disagree, and \(m>0\) is the smallest absolute
+coefficient among these five trees, then
+\[
+       \mathcal E_n\le\|\mathbf e\|_1-m/256.
+\]
+Extract mass \(m\) from each of the five coefficients. It suffices
+to prove that the sum of their signed elementary differentials
+has norm at most \(5-1/256\).
 
+Write \(J=Df(0)\), \(\mathbf u_j=J^{j-1}\mathbf f\), and use the
+symmetric bilinear slice \(B(\mathbf x,\mathbf y)
+=T(\mathbf f,\ldots,\mathbf f,\mathbf x,\mathbf y)\), fixing
+\(k-2\) copies of \(\mathbf f\). Let \(K=B(\mathbf f,\cdot)\) and
+\[
+ \mathbf X\coloneqq K\mathbf f,\qquad
+ \mathbf Y\coloneqq K\mathbf u_2,\qquad
+ \mathbf Z\coloneqq B(\mathbf u_2,\mathbf u_2),\qquad
+ \mathbf W\coloneqq K\mathbf u_3.
+\]
+Suppose their five signed order-\(n\) prolongations sum to a
+vector of norm \(5-\delta\), with \(0\le\delta\le1/256\).
+Each signed prolongation has inner product at least \(1-\delta\)
+with the unit direction of the sum, and distance at most
+\(\sqrt{2\delta}\) from it. Hence all intermediate vectors
+have norm between \(1-\delta\) and one.
+
+For a linear contraction \(L\) and two such vectors
+\(\mathbf x,\mathbf y\) whose images also have norm at least
+\(1-\delta\), positivity of \(I-L^{\mathsf T}L\) gives
+\[
+ |\langle\mathbf x,\mathbf y\rangle
+          -\langle L\mathbf x,L\mathbf y\rangle|\le2\delta.
+\]
+The same positive-semidefinite form applied to \(\mathbf x-\mathbf y\)
+gives \(\|\mathbf x-\mathbf y\|^2\le\|L(\mathbf x-\mathbf y)\|^2+8\delta\).
+Pulling back each pair of signed images (one from the tall tree)
+along the appropriate power of \(J\), with signs \(a,b,d,c\)
+relative to the tall coefficient, yields
 \[
 \begin{aligned}
- \mathbf X&\coloneqq B(\mathbf f,\mathbf f)=a\mathbf u_{k+1},\\
- \mathbf Y&\coloneqq B(\mathbf f,\mathbf u_2)=b\mathbf u_{k+2},\\
- \mathbf Z&\coloneqq B(\mathbf u_2,\mathbf u_2)=d\mathbf u_{k+3},\\
- K\mathbf u_3&=c\mathbf u_{k+3},
-\end{aligned} \tag{12}
+ \|\mathbf X-a\mathbf u_{k+1}\|,&\
+ \|\mathbf Y-b\mathbf u_{k+2}\|,\\
+ \|\mathbf Z-d\mathbf u_{k+3}\|,&\
+ \|\mathbf W-c\mathbf u_{k+3}\|\le\eta\coloneqq4\sqrt\delta .
+\end{aligned}
 \]
+Indeed the signed images are at distance at most \(2\sqrt{2\delta}\).
 
-with signs \(a,b,c,d\). Put
-\(\rho=\langle\mathbf f,\mathbf u_2\rangle\).
-The two linear slices preserve the inner products of the
-indicated unit inputs, so
-\(\langle\mathbf X,\mathbf Y\rangle
-=\langle\mathbf Y,\mathbf Z\rangle=\rho\).
-Contractivity of \(B\) on
-\((\mathbf f+\mathbf u_2,\mathbf f+\mathbf u_2)\) gives
-
+Now \(K\) and \(J^k\) are contractions on the three
+chain inputs \(\mathbf f,\mathbf u_2,\mathbf u_3\).
+For any pair with opposite assigned signs in \((a,b,c)\),
+write \(\alpha\) for the original inner product and \(\beta\)
+for the inner product of the shifted chain vectors.
+The two contraction estimates give
+\(|\alpha-\beta|\le2\delta\) and
+\(|\alpha+\beta|\le2\delta+2\eta\), the latter using the
+approximation of the \(K\)-images. Thus both \(|\alpha|\)
+and \(|\beta|\) are at most \(2\delta+\eta\).
+Since \(a=-c\), at least one adjacent pair has opposite signs,
+as does the first/third pair. With
+\(\rho=\langle\mathbf f,\mathbf u_2\rangle\), this yields
 \[
- \|\mathbf X+2\mathbf Y+\mathbf Z\|^2\le (2+2\rho)^2.
+ |\rho|\le4\delta+\eta,\qquad
+ |\langle\mathbf u_{k+1},\mathbf u_{k+3}\rangle|
+       \le2\delta+\eta .
 \]
+For the first bound, if it is the second adjacent pair,
+apply the contraction estimate to \(J\) once more.
 
-Expanding yields \(\|\mathbf X+\mathbf Z\|^2\le4\rho^2\);
-its projection onto unit \(\mathbf Y\) has precisely this
-squared norm. Consequently
-\(\mathbf X+\mathbf Z=2\rho\mathbf Y\). In chain coordinates,
-
+Consequently the norms of \(\mathbf X,\mathbf Z\) and
+their approximations give
 \[
- a\mathbf u_{k+1}+d\mathbf u_{k+3}=2\rho b\mathbf u_{k+2}.
- \tag{13}
+ \|\mathbf X+\mathbf Z\|^2\ge2-8\delta-6\eta.
 \]
-
-Pull (13) back through \(J^k\) and apply \(K\), using (12).
-The result is
-\(\mathbf u_{k+1}+dc\mathbf u_{k+3}=2\rho\mathbf u_{k+2}\).
-Subtract \(a\) times (13) to obtain
-
+But the symmetric bilinear contraction on
+\((\mathbf f\pm\mathbf u_2,\mathbf f\pm\mathbf u_2)\)
+gives \(\|\mathbf X+\mathbf Z\pm2\mathbf Y\|\le2\pm2\rho\).
+Adding the squared inequalities, the parallelogram identity gives
 \[
- d(c-a)\mathbf u_{k+3}=2\rho(1-ab)\mathbf u_{k+2}.
+ \|\mathbf X+\mathbf Z\|^2
+ \le4+4\rho^2-4\|\mathbf Y\|^2
+ \le8\delta+4(4\delta+\eta)^2.
 \]
-
-When \(|\rho|<1\), the two consecutive chain vectors are
-independent, and hence \(c=a\). When \(|\rho|=1\), we have
-\(\mathbf u_2=\pm\mathbf f\) and \(\mathbf u_3=\mathbf f\),
-so \(c=a\) directly. This proves the claimed sign test.
-Failure is a strict inequality, not merely nonattainment,
-by compactness of the finite-dimensional realization.
+At \(\delta\le1/256\), the lower bound is at least \(15/32\)
+while the upper bound is at most \(321/1024\), a contradiction.
+The five-tree obstruction thus gives a uniform nonzero gap,
+without invoking compact attainment of the full minimax problem.
 
 ## Completing the exact order-five panel
 
@@ -350,10 +382,11 @@ extended to grade six, are
 \]
 
 All five are nonzero and the first and fourth tensor
-expressions have opposite signs. The five-tree obstruction
-gives \(\mathcal E_6<739/486000=\|\mathbf e\|_1\).
-No numerical margin for this second strict inequality is
-asserted.
+expressions have opposite signs. The five-tree obstruction gives the explicit estimate
+\[
+  \mathcal E_6\le\frac{739}{486000}-\frac{1}{33177600}
+       <\frac{739}{486000}=\|\mathbf e\|_1.
+\]
 
 The optional published-tableau audit in the checker computes
 every lower rooted condition and every grade-six conventional

@@ -45,3 +45,13 @@ for fac,mul in factors:
  print('field',d,'gcd degree',gg.degree(),'polynomial',gg.as_expr(),flush=True)
 assert set(field_gcds)=={t,t-4}
 print('Only x=1 and t=5,6,7,8,9 survive the scalar moment test.')
+
+# Every surviving scalar moment kernel consists of just one
+# reflected monomial, which the actual matched contact forbids.
+for tau in range(5,10):
+ mat=M.subs({x:1,t:tau})
+ ker=mat.nullspace()
+ assert len(ker)==1
+ H=S.Poly((1-X)*sum(ker[0][j]*X**j for j in range(5)),X).monic()
+ assert S.expand(H.as_expr()-(X-1)**(tau-4))==0
+ print('matched-contact exclusion',tau,H.as_expr(),flush=True)

@@ -11578,10 +11578,35 @@ Thus the only remaining normalized shape candidates are
                  x=1,\qquad \tau\in\{5,6,7,8,9\}.
 \]
 The intermediate diagonal is then \(a=(\tau-4)/(6\tau)\).
-This is a finite necessary list, not a proof that any
-of these candidates is an RK tableau. The other local
-and rooted constraints still have to be imposed. Exact
-polynomial replay: `tools/rk-zero-correction-middle-moments.py`.
+Each of the five candidates is excluded by the same matched
+contact, with no further clock or cubic allocation search.
+At \(x=1,\tau=5,6,7,8,9\), exact rational row reduction
+of the six-by-five moment matrix gives rank four and
+the one-dimensional kernel
+\[
+                 H\in\mathbb R^\times(1-X)^{\tau-4}.
+\]
+The matched contact at the last middle pivot \(y\)
+has nonzero zeroth moment \(\int PH\) and first moment
+\(y\int PH\), where \(P\) is the actual forward sixth.
+Its reflected primitive moment is \(\int P J^*H=0\).
+But for the displayed monomial,
+\(J^*H=(1-X)H/(\tau-3)\). Hence
+\[
+        0=\frac{1-y}{\tau-3}\int PH,
+\]
+so \(y=1=x\), contrary to the distinct middle labels
+of this orientation. This excludes the entire
+zero-correction chart in the nonzero-determinant
+one-row repeat, regardless of the opposite correction
+and the complete/split inventory. By the earlier
+equivalence, the numerical origin cannot be complete
+strict-left in this chart. It does not exclude
+nonzero-correction or zero-determinant cases, nor
+change the unrestricted order-fourteen lower bound.
+
+Exact polynomial and rank replay:
+`tools/rk-zero-correction-middle-moments.py`.
 
 ### An exact prefix basis also with nonzero square correction
 

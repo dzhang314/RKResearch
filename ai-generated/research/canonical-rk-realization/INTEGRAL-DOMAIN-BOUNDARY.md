@@ -79,6 +79,104 @@ over \(R\). These ranks recover the support counts of the canonical
 tableau over \(R\). These statements concern complete series and give
 no finite-order stage floor.
 
+### Exact cost of prescribing a common diagonal to an explicit series
+
+Let \(R\) be a nonzero commutative ring, and let an explicit
+tableau of width \(s>0\) over \(R\) have the following properties:
+
+- For each pair of different stages, some rooted stage values differ
+  by a unit of \(R\).
+- From each stage there is a directed path to a unit output weight
+  whose every tap is a unit (the path may have length zero).
+
+Then any triangular tableau of width \(N\) over \(R\) with the
+same complete scalar series and with common diagonal \(\gamma\)
+satisfies
+\[
+                         \gamma^{\lfloor N/s\rfloor}=0.
+\]
+In particular if \(\gamma\) has exact nilpotence index \(r\),
+the minimum width is **exactly \(rs\)**, by the
+[Lean-checked nilpotent conversion](../moenius-nonreduced-sdirk/README.md#exact-conversion-for-a-prescribed-nilpotent-diagonal).
+If \(\gamma\) is not nilpotent, no such finite triangular tableau
+exists. This also settles the question over every nonzero
+\(K\)-algebra for an explicit series defined over a field \(K\):
+use the [canonical visible explicit tableau](PROOF.md) over \(K\),
+whose nonzero differences and taps remain units over \(R\).
+
+**Proof.** Localize at an arbitrary maximal ideal \(\mathfrak m\);
+write \(S=R_{\mathfrak m}\) and reduce to its residue field.
+On the disjoint union of the two tableaux partition the stages
+by equality of their reduced complete stage profiles.
+Each source stage belongs to its own class.
+
+The class indicators can be realized by formal rooted-tree
+expressions **over \(S\)**, even if the maximal ideal of \(S\) is
+not nilpotent. To select a class \(F\), for every stage \(j\notin F\)
+choose a tree column \(u\) distinguishing its reduced profile
+from \(F\). Denote the coordinates of \(u\) on \(F\) by
+\(\alpha_i\), and its coordinate at \(j\) by \(\beta\).
+Every \(\beta-\alpha_i\) is a unit in \(S\). Thus the polynomial
+\[
+   P_j(X)\coloneqq1-
+     \frac{\prod_{i\in F}(X-\alpha_i)}
+          {\prod_{i\in F}(\beta-\alpha_i)}
+\]
+equals one at each \(\alpha_i\) and zero at \(\beta\).
+Multiply the columns \(P_j(u)\) over all \(j\notin F\), using
+the appropriate tree column for each stage. The result is
+the exact indicator of \(F\), not merely its residue.
+Rooted sums provide the coordinatewise products and the leaf provides
+the unit. The same formal expression is evaluated on both tableaux.
+
+Fix a source stage, and use the indicators to restrict every
+intermediate stage along one of its unit paths to the output,
+as in the [field canonical proof](PROOF.md#2-the-only-further-redundancy-is-lack-of-a-path-to-an-aggregate-output).
+On the source this read has value \(\alpha\in S^\times\)
+when applied to the indicator of the starting class.
+Inserting any positive number of extra within-class applications
+of the coefficient matrix before the path gives zero, since the
+source class is one stage with diagonal zero.
+
+Let \(B\) be the principal submatrix on the target stages in this
+class, and write \(k\) for their number. The selected path on
+the target induces a row \(\boldsymbol\ell^{\mathsf T}\) on
+these stages. Equality of the full scalar series gives
+\[
+ \boldsymbol\ell^{\mathsf T}\mathbf1=\alpha,\qquad
+ \boldsymbol\ell^{\mathsf T}B^j\mathbf1=0\quad(j\ge1).
+\]
+Consequently \(k>0\). Since \(B-\gamma I\) is strictly
+lower triangular, its \(k\)-th power is zero. Applying
+the row and column above to the binomial expansion gives
+\((-\gamma)^k\alpha=0\), hence \(\gamma^k=0\) in \(S\).
+
+There are \(s\) disjoint target classes selected this way.
+The smallest of their respective widths is at most
+\(\lfloor N/s\rfloor\). Thus
+\(\gamma^{\lfloor N/s\rfloor}=0\) in every maximal localization,
+which implies the same equality in \(R\).
+
+The local argument does not require the two unit hypotheses over
+the original ring: at a particular maximal ideal it suffices that
+the source profiles are pairwise distinct and all stages observable
+in the residue field. It then bounds the width using the nilpotence
+index in that localization. With arbitrary, nonconstant target
+diagonals, the same argument using the characteristic polynomial
+of \(B\) instead gives
+\(\prod_{j\in F\ {\rm(target)}} a_{jj}=0\) in \(S\), for each
+selected fiber separately.
+
+These are complete-series statements, not lower bounds for
+every tableau satisfying only a finite list of order conditions.
+In the latter problem higher rooted outputs may vary, and the
+prescribed-diagonal conversion need not be optimal. The lower
+argument here is written, not yet Lean-formalized.
+The [exact replay](check_prescribed_nilpotent_series.py) checks 200
+rooted trees through order eight, all exact class masks, and the
+failure after shortening the first block, for Euler, midpoint and
+classical RK4 over each of the three rings Z/25Z, Z/125Z and Z/625Z.
+
 ## One module for finite prefixes
 
 For a single target the matrix may depend on the target. A **library**

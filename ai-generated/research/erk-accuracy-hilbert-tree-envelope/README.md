@@ -344,3 +344,85 @@ It equals \(101/2880\) at \(R=0\) and has derivative
 this places the liminf and limsup of the loss divided by
 \(R\) between \(1/960\) and \(77/720\). The constants
 are not claimed sharp; the order in radius is sharp.
+
+## Matched-work endpoint order-twelve comparison
+
+The [existing order-twelve study](../erk12-current-upper20-accuracy-stability/README.md)
+already compares the exact 20-stage construction with external formulas
+at equal local step size. Here we instead hold total RHS calls fixed
+and reuse five analytic-reference problems from the frozen
+[high-order trajectory panel](../erk-accuracy-measures-high-order-trajectory/problems.py).
+The constructors are the published Feagin RK12(10) high output
+(25 stages), the Ono high output (25 stages), and the certified internal
+20-stage method. Feagin and Ono have the same aggregate output quadrature
+up to source precision; they are distinct stage constructions, not
+independent quadrature pedigrees. Ono's embedded pair costs 29 stages
+when the low output is required; this test uses only its 25-stage high output.
+
+| Principal measure | Feagin | Ono | Internal 20 |
+|---|---:|---:|---:|
+| Conventional L2 | 1.36711e-7 | 3.15257e-8 | 1.78873e-3 |
+| Hilbert lower bound | 9.15662e-8 | 1.89684e-8 | 1.32730e-3 |
+| Relative L2 | 11.83969 | 17.51152 | 8359.22068 |
+| Relative maximum | 6.59356 | 15.49612 | 5803.68938 |
+| Signed tall defect | +1.05886e-9 | -2.48853e-9 | +6.07709e-9 |
+
+All 7,813 lower conditions and 12,486 principal coefficients were
+recomputed using fixed-point arithmetic at 75 and 90 decimal places.
+The maximum lower-grade raw residuals at 90 places are respectively
+1.88e-59, 5.00e-83 and 7.25e-85. These are numerical audits,
+not proofs of order for the published decimal coefficients.
+The internal formula uses midpoints of the existing certified
+coefficient intervals, not a new claimed exact construction.
+
+At matched work of 1,600, 3,200 and 6,400 RHS calls, the internal formula
+wins the high-precision compartment cascade and stiff
+Prothero–Robinson controls at **all three** work levels, despite its
+much larger overall principal norm. It loses the other nine comparisons.
+This refines the earlier same-step result rather than contradicting it:
+taking 25% more steps for the same cost can matter at order twelve.
+The endpoint winner among the external pair changes at the finest
+work level on Kaps and forced Riccati. In the simple direct binary64
+implementation the internal formula loses all 15 comparisons to the
+better external output, by factors from 10.2 to 6,030 (median 131).
+These figures describe the chosen operation ordering, not a certified
+rounding analysis.
+
+High-precision endpoint RMS errors for the three formulas at 1,600 RHS calls:
+
+| Frozen mechanism, horizon | Feagin | Ono | Internal 20 |
+|---|---:|---:|---:|
+| Kaps k=4, 1 | 8.47e-23 | 1.16e-23 | 5.28e-23 |
+| Compartment cascade N=12, 1 | 1.93e-25 | 5.19e-26 | 1.59e-26 |
+| DETEST A3 phase=0, 2 | 2.44e-26 | 1.91e-27 | 1.50e-26 |
+| Forced Riccati, 1 | 8.07e-27 | 2.42e-27 | 3.69e-23 |
+| Prothero–Robinson k=32, 1 | 5.14e-15 | 2.34e-15 | 5.66e-17 |
+
+For the Feagin–Ono pair, no-fit pairwise log-ratio skill over the
+15 records is .417 conventional L1, .341 conventional L2,
+.299 Hilbert, and -.378 relative L2. Conventional and Hilbert
+norms rank 12/15 pairs correctly. Adding the internal construction,
+even after the work adjustment by step size to the twelfth power,
+all tested scalar norms have negative skill; the best conventional
+and Hilbert rank is 26/45. This small control does not select a
+universal score. It shows why signed, mechanism-sensitive and
+higher-grade analyses remain important, as does roundoff.
+
+Reproduce using Node, with these two published inputs:
+[Feagin coefficient file](https://raw.githubusercontent.com/ketch/nodepy/master/nodepy/method_coefficients/rk1210.txt)
+(SHA256 ed7bb17be7a4db77969300786c8d56484f60dd0d3111c74e25ab7d7ec86d53cf)
+and [rklib source](https://raw.githubusercontent.com/jacobwilliams/rklib/master/src/rklib_variable_steps.f90)
+(SHA256 7c000c0fc7987175a93b91ddabdc090cb342b7c3d9fdc0c06d4196dcc8b935a7).
+The third argument is the existing
+[tableau-enclosures.json](../erk12-current-upper20-accuracy-stability/tableau-enclosures.json)
+(SHA256 dac5a94ae16c9c8e6fc9ef8d46d6cccc0cb649c9d332797d2ab1bcd2c7655ac6).
+Run:
+
+    node order12-matched-work.cjs rk1210.txt rklib_variable_steps.f90 ../erk12-current-upper20-accuracy-stability/tableau-enclosures.json
+
+The 90-place results are archived in order12-matched-work.json.
+Repeat with DIGITS=75; all 45 high-precision endpoint errors agree
+within 3e-16 relative (the final conversion to binary64).
+Binary64 endpoint-error summaries also agree to displayed digits.
+There are no new ODE catalogue entries, inferred stage bounds,
+or Lean claims here.

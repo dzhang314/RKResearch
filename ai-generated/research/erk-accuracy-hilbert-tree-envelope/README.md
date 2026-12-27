@@ -178,3 +178,14 @@ Reproduce using external-high-orders.py with the two existing
 sibling research packets (or paths to their extracted data).
 No new trajectories, new ODEs, or exact-real norm certificates
 for irrational methods are claimed.
+
+## Exact signed minimax on the linear-word subspace
+
+The [caterpillar theorem](caterpillar-exact.md) identifies a
+subspace on which the stump-Gram program is exact at every
+grade. Its value on the caterpillar projection of an arbitrary
+coefficient vector also bounds the full minimax from below.
+The proof realizes any feasible Gram family by grade-shifting
+contractions, extends their slices to symmetric derivative
+tensors, and uses the grade filtration to prevent nonlinear
+trees from contaminating the witness.

@@ -327,6 +327,54 @@ reduction to a maximal residue field. It is a written
 consequence of (F), whose repeated-clock refinement is not
 yet Lean-certified.
 
+
+### A truncated multiplicity condition for near-minimal families
+
+The two scalar requirements on \(P\) and \(M\) can be strengthened
+to a joint condition on the multiplicity distribution. Define
+
+\[
+ \Gamma_p\coloneqq\frac1p\sum_t
+     \min\{\lfloor n_t/2\rfloor,\lfloor\sqrt p/4\rfloor\}.
+\]
+
+If \(\Gamma_p\to\gamma\) along a sequence of tableaux with orders
+tending to infinity, the repeated-clock estimate (F) gives
+
+\[
+ \liminf s/p^{3/2}\ \ge\ \frac13+
+ \begin{cases}
+ \frac1{12}-\gamma+\frac43\gamma^{3/2},&0\le\gamma\le1/4,\\
+ 0,&\gamma\ge1/4.
+ \end{cases}
+\]
+
+For every \(k\le\lfloor\sqrt p/2\rfloor\), the additional pair
+charge in (F) is at most \(p\Gamma_p\). Relative to the
+unconditional layer, the improvement at this index is at least
+\((2k^2-2p\Gamma_p-O(k))_+\) while \(k/\sqrt p<1/2\).
+The \(O(k)\) terms and rounding cost \(O(p)\) in the sum.
+Integrating \(2(u^2-\gamma)_+\) on \([0,1/2]\) gives the claim;
+outside this interval we only use the unconditional count.
+This proves, in particular, the necessary condition
+
+\[
+ \sum_t\min\{\lfloor n_t/2\rfloor,\lfloor\sqrt p/4\rfloor\}
+                  \ \ge\ (1/4-o(1))p
+\]
+
+for any family with \(s\le(1/3+o(1))p^{3/2}\). It implies both
+earlier necessary conditions, but also forbids a family in which
+the repeated labels and the repeated stages are concentrated
+in different multiplicity ranges. For instance, one clock
+of multiplicity \(p\) together with \(\lceil\sqrt p\rceil\)
+clocks of multiplicity two satisfies the two earlier numerical
+requirements but has \(\Gamma_p=o(1)\), and hence leading
+stage cost at least \(5/12\), not \(1/3\).
+The statement is conditional on the multiplicities in the
+field of the rank argument, not an unrestricted bound or an
+existence claim for such a distribution.
+
 ### Vanishing diagonal entries pay for the weak plateaus
 
 In the weak case, let \\(z\\) count the zero diagonal entries of

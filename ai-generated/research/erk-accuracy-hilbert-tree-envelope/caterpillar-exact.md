@@ -112,7 +112,7 @@ Each caterpillar elementary differential is then exactly
 
 The same construction proves the lower bound even in the presence
 of noncaterpillar coefficients. Use the grade filtration
-(W_j=\bigoplus_{1\le r\le j}V_r); take \(W_j=W_n\) for \(j>n\).
+\(W_j=\bigoplus_{1\le r\le j}V_r\); take \(W_j=W_n\) for \(j>n\).
 Each product (3) of vectors from \(W_i,W_j\) lies in
 \(W_{\max(i,j)}\): the product is a linear combination of the two
 vectors and \(\mathbf f\). The averaged product \(S_k\) therefore
@@ -145,3 +145,121 @@ It is not a proof that the full relaxation is exact. The
 exponential SDP size is not a claim of practical tractability at
 high orders. No empirical advantage or Lean verification is
 claimed.
+
+## 5. Reduction to the support of the principal errors
+
+One does not need the complete sets \(C_r\) in (1). Let \(S\) be
+the nonzero coefficient support, and retain just the suffixes of words
+in \(S\), including the empty word. Use Gram matrices on these
+sets. For each \(k,r\), impose the contraction inequality on the
+principal submatrix indexed by those retained suffixes \(w\) for
+which \(kw\) is also retained.
+
+The upper bound is unchanged, since these are actual contractions.
+In the converse construction, define \(K_k\) on the span of just
+those input vectors with retained \(kw\). The corresponding Gram
+constraint makes the map well-defined and contractive. Extend by
+zero on the orthogonal complement in each grade. The same symmetric
+slice extension and grade-filtration argument apply. Hence the
+restricted program is exact on \(S\), and no more than
+\(1+(n-1)|S|\) suffix vectors are required. In particular the
+size scales with the actual support, not the total tree count.
+
+## 6. Exact criterion for saturation of the conventional L1 bound
+
+There is a purely combinatorial test, applicable to any support
+\(S\), for deciding whether \(M_n(\mathbf e_C)=\|\mathbf e_C\|_1\).
+It depends only on the signs \(\epsilon_w=\operatorname{sgn}e_w\)
+of the nonzero coefficients.
+
+Construct the suffix sets of Section 5. On retained words of equal
+weight maintain signed equivalences \(u\sim_\delta v\), meaning
+that their unit vectors differ by the sign \(\delta\in\{-1,1\}\).
+Initialize them by
+
+\[
+ u\sim_{\epsilon_u\epsilon_v}v\qquad(u,v\in S).
+\]
+
+Take transitive and symmetric closure, with signs multiplied
+under composition. Whenever both \(ku,kv\) are retained, impose
+
+\[
+   u\sim_\delta v\quad\Longleftrightarrow\quad
+   ku\sim_\delta kv.
+   \tag{4}
+\]
+
+Repeat until no new equivalence is implied. Then the L1 bound is
+attained **if and only if** the closure never identifies a word
+with its own negative. This finite test is polynomial in the number
+of retained suffixes: one can scan all pairs with a common prepended
+letter, merging signed union-find classes in each grade. At most
+the number of suffixes minus one successful class merges can occur.
+
+To prove necessity, L1 equality in Euclidean space requires each
+supported elementary differential to equal
+\(\epsilon_w\mathbf z\) for a common unit vector \(\mathbf z\).
+Every retained suffix has unit norm, since it is mapped by a
+sequence of contractions to at least one supported differential
+of norm one. If a contraction \(K\) preserves the norms of
+\(\mathbf x,\mathbf y\), then it preserves their inner product:
+the positive semidefinite operator \(I-K^TK\) kills both vectors.
+In particular, collinearity with a specified sign transfers in
+both directions. This proves (4) and excludes negative cycles.
+
+Conversely, if the closure is consistent, assign an orthonormal
+basis vector to each equivalence class in each grade, and give
+each suffix its assigned vector with the sign dictated by the
+equivalence. Assign the top class signs to agree with
+\(\epsilon_w\). For a given \(k,r\), the forward implication in
+(4) ensures that the map on the retained input vectors is
+well-defined, including their signs. The reverse implication
+ensures that distinct input classes map to distinct output classes.
+Thus the partial map is an isometry on its domain; extend by zero
+orthogonally. The realization from Section 3 attains the L1
+bound, as claimed.
+
+### Full-support formula
+
+When every word of weight \(N=n-1\) is supported, each suffix
+space has just one equivalence class under successful closure:
+any two suffixes of weight \(j<N\) can be extended by the same
+single letter \(N-j\), and all top vectors are collinear.
+Consequently equality is possible precisely when the top signs
+factor as a product of independent **edge signs** on the directed
+acyclic graph with vertices \(0,1,\ldots,N\) and an edge from
+\(j\) to \(j+k\) for every \(k\ge1\). Here a composition word is
+read from right to left, so its successive partial sums are a
+path from 0 to \(N\). The edge signs are the signs of the partial
+isometries between the one-dimensional grade spaces.
+
+Conversely any assignment of edge signs gives a realization by
+the corresponding grade-shifting linear contractions. Changing
+the signs of the basis vectors at internal vertices does not
+change any full path sign. These are the only ambiguities:
+if two edge assignments give the same full path signs, their
+ratios have product +1 on every path. Comparing paths through
+a vertex using a common suffix shows that the product of ratios
+on any path from 0 to that vertex is independent of the path.
+It therefore defines a vertex sign, equal to +1 at both endpoints,
+and the ratio on an edge is the product of its two vertex signs.
+
+There are \(N(N+1)/2\) edges and \(N-1\) freely switchable
+internal vertex signs. Thus exactly
+
+\[
+       2^{\,N(N+1)/2-N+1} \tag{5}
+\]
+
+of the \(2^{\,2^{N-1}}\) full-support sign patterns attain L1
+(for \(N\ge1\)). The proportion falls doubly exponentially in
+the order. This is an exact classification of the signed
+linear-word subspace, not a classification of full nonlinear
+tree profiles. The separate full-polynomial grade-five result
+in the stump-Gram packet includes nonlinear coefficients too.
+
+The accompanying `caterpillar_signs.py` checks (5) against
+an exhaustive enumeration of all sign patterns through grade six,
+and verifies signed equivalence against independent edge-factor
+generation.

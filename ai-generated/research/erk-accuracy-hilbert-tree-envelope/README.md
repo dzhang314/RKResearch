@@ -189,3 +189,13 @@ The proof realizes any feasible Gram family by grade-shifting
 contractions, extends their slices to symmetric derivative
 tensors, and uses the grade filtration to prevent nonlinear
 trees from contaminating the witness.
+
+The same theorem also admits exact reduction to the suffixes of
+the nonzero coefficient support. A polynomial-time signed
+equivalence test decides L1 saturation without solving any SDP.
+For full support at grade \(n\), writing \(N=n-1\), exactly
+\(2^{N(N+1)/2-N+1}\) of the \(2^{2^{N-1}}\) sign patterns
+saturate L1. The proof identifies the successful signs with
+path products of signs on the complete acyclic graph of grades.
+Exhaustive sign enumeration at grades 2–6 independently
+reproduces this count; at grade six it is 2048 of 65536.

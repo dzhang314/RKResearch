@@ -11447,6 +11447,99 @@ a true extra primitive, not just a fit to the existing two
 scalar models. This is a written scope-specific deduction,
 not a Lean proof or an unrestricted order-fourteen lower bound.
 
+### The surviving zero-correction scalar model is fixed by one local ratio
+
+Keep the remaining zero-correction chart, so the unique complete
+strict-left label is zero. The previous result gives a nonzero
+scalar \(f=JG/(X-x)\) of vanishing order exactly two. In fact
+\(\deg f=\deg G=5\), since \(G=((X-x)f)'\) has the same degree
+as \(f\), and the determinant with the two cubic-coordinate
+polynomials of degrees at most two has degree seven.
+
+We can solve the genuine second primitive identity explicitly.
+The previously derived relation
+\(Jf=a_1XG+(b_0+b_1X)f\) has \(a_1\ne0\): otherwise it
+would force \(f\) to be a monomial, contrary to its degree
+and vanishing order. Comparing the coefficients of \(X^2\)
+and \(X^6\) gives \(b_0=2xa_1\) and \(b_1=1/6-6a_1\).
+Introduce the dimensionless parameter
+\[
+                      \tau\coloneqq 1/(6a_1).
+\]
+After dividing by the nonzero coefficient of \(X^2\), the
+identity determines the entire scalar polynomial:
+\[
+ \begin{aligned}
+ f(X)&=kX^2 P_\tau(X/x),\qquad k\ne0,\\
+ P_\tau(Y)&=1-3(1+\tau/3)Y
+       +3(1+\tau/3)(1+\tau/4)Y^2\\
+       &\qquad -(1+\tau/3)(1+\tau/4)(1+\tau/5)Y^3.
+ \end{aligned}
+\]
+Indeed if \(f=\sum_{j=2}^5 f_j X^j\), comparison of degree
+\(j+1\) in its primitive identity gives
+\[
+    \frac{x f_{j+1}}{f_j}
+        =-\frac{5-j}{j-1}\left(1+\frac{\tau}{j+1}\right),
+    \qquad 2\le j\le4.
+\]
+None of these coefficients vanish: a first zero propagates
+through the recurrence and contradicts degree five.
+In particular \(\tau\notin\{0,-3,-4,-5\}\).
+
+At the repeated middle clock \(x\), \(G(x)=f(x)\), and
+the saturated basis has nonzero determinant there. If
+\(f(x)=0\) both its scalar coefficients would vanish, which
+is impossible. Since
+\(P_\tau(1)=-\tau(\tau-1)(\tau-2)/60\), also
+\(\tau\notin\{1,2\}\).
+
+The actual middle diagonal determines \(\tau\), without
+any scalar root solving. Write \(a=A_{10,10}\ne0\),
+\(r=9\), \(m=10\), and let \(\boldsymbol v\) denote the
+actual fifth with reduced pair \(V\) above. Its actual
+primitive has the full vector identity
+\[
+       A\boldsymbol v
+         =a_1 C\boldsymbol u
+                 +(b_0+b_1 C)\boldsymbol v .
+\]
+To justify the lift, its reduced coefficients are those
+already proved by the grade-six module, and both sides
+have zero literal origin. A grade-six difference with
+zero reduced coefficients is a multiple of the literal
+endpoint sum, so that difference is zero.
+
+At row \(r\), the zero diagonal and strict-prefix zeros
+give \((A\boldsymbol v)_r=0\). The displayed identity
+then gives
+\[
+                u_r=(4-\tau)v_r .
+\]
+Because \(u_r\ne0\), \(\tau\ne4\) and \(v_r\ne0\).
+At row \(m\), \((A\boldsymbol u)_m=0\) yields
+\[
+          (A\boldsymbol v)_m
+                 =a\left(v_m-\frac{u_m}{u_r}v_r\right).
+\]
+The bracket is nonzero by the unequal active cubic
+values and the nonzero determinant of \(U,V\) at \(x\).
+On the other hand the full vector identity expresses
+this same read as \(xa_1(\tau-4)\) times that bracket.
+Cancelling gives the exact calibration
+\[
+       a=\frac{x(\tau-4)}{6\tau},
+       \qquad \tau=\frac{4x}{x-6a}.
+\]
+Thus, up to its irrelevant nonzero scale, the whole
+forward scalar fifth \(G=((X-x)f)'\) is determined by
+the repeated clock and its nonzero intermediate diagonal,
+and \(\tau\) avoids all seven listed forbidden values.
+This reduces the surviving zero-correction inventory
+to a fixed scalar shape, including one actual
+chronological read. It is not a closure of the remaining
+inventory.
+
 ### An exact prefix basis also with nonzero square correction
 
 The saturated basis \(U,V=W/(X-x)\) on the seven strict-left

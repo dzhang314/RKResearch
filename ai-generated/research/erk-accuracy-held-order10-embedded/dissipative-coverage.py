@@ -62,8 +62,40 @@ def check_realization(m,a,delta):
  if a==m+1:assert sum(v*F(1,n)**m for n,v in enumerate(w,1))==0
  if delta==0:assert sum(v*F(1,n)**(m-1) for n,v in enumerate(b,1))==0
 
+def affine_decay():
+ """DVERK on y'=-(2+v(t-1/2))y, v=-9/4+x/8, 0<=x<=1."""
+ t=A['DVERK 65'];rows=[list(map(F,row)) for row in t['A']]
+ n=len(rows);assert n==8
+ K=[]
+ for row in rows:
+  c=sum(row);assert 0<=c<=1
+  Y=[F(1)]+[F(0)]*n
+  for a,k in zip(row,K):
+   Y=[u+a*w for u,w in zip(Y,k)]
+  l0=-2+F(9,4)*(c-F(1,2));l1=-(c-F(1,2))/8
+  K.append([l0*Y[j]+(l1*Y[j-1] if j else 0) for j in range(n+1)])
+ outputs=[]
+ for key in ('b','low'):
+  w=list(map(F,t[key]))
+  p=[F(int(j==0))+sum(a*k[j] for a,k in zip(w,K)) for j in range(n+1)]
+  bern=[sum(p[i]*F(comb(j,i),comb(n,i)) for i in range(j+1)) for j in range(n+1)]
+  assert all(F(6,100)<b<F(8,100) for b in bern)
+  outputs.append(p)
+ p,q=outputs
+ left=p[0]-q[0];right=sum(p)-sum(q)
+ assert left==F(39333239,7864320000)
+ assert right==-F(132104110883,29353417113600)
+ assert left>0>right
+ lo=sum(F((-2)**j,factorial(j)) for j in range(14))
+ hi=sum(F((-2)**j,factorial(j)) for j in range(13))
+ assert F(1353,10000)<lo<hi<F(1354,10000)
+ return dict(left_difference=str(left),right_difference=str(right),
+             primary_and_companion_bounds=['3/50','2/25'],
+             primary_error_lower='553/10000')
+
 if __name__=='__main__':
  print('DVERK identities exact; convexity coefficient condition verified.')
+ print('Affine damping zero-signal witness:',affine_decay())
  print(check('Fehlberg 54',-F(1,10),F(3),F(763,1000),F(992,1000),F(479,1000),F(631,1000)))
  print(check('Verner 87',-F(3,2),F(13,5),F(225,1000),F(225,1000),F(651,10**6),F(1411,10**6)))
  for order in range(2,21):

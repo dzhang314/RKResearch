@@ -489,3 +489,72 @@ construction, not of every tableau realizing the sharp
 polynomial family. It illustrates why a rigorous estimator
 coverage guarantee and coefficient cancellation are
 independent considerations.
+
+## A boundary of the guarantee: smooth time-dependent damping
+
+The constant-coefficient hypothesis in the matrix theorem is
+essential, even in one dimension. On the unit time interval,
+consider the scalar equation
+\[
+     y'=-[2+v(t-\tfrac12)]y,\qquad y(0)=1,
+     \qquad -\tfrac94\le v\le-\tfrac{17}8.
+\]
+The damping is at least \(7/8\); its integral is exactly two.
+Every member of this family therefore has the same exact output
+\(e^{-2}\) as the constant-damping equation \(y'=-2y\).
+
+For DVERK 6(5), both numerical outputs lie strictly between
+\(0.06\) and \(0.08\) throughout the entire slope interval.
+The primary-minus-companion difference is
+\(39333239/7864320000>0\) at the left endpoint and
+\(-132104110883/29353417113600<0\) at the right endpoint.
+The intermediate value theorem gives an interior slope at which
+the embedded difference is exactly zero, while the actual
+primary error is greater than \(0.0553\). Both numerical
+outputs and the exact flow are strictly contractive at that step.
+The difference is a nonzero polynomial, so nearby slopes can
+also produce arbitrarily large finite error-to-estimate ratios.
+
+For the exact certificate substitute \(v=-9/4+x/8\), where
+\(0\le x\le1\), into the ordinary Butcher stage recursion.
+The two outputs are degree-at-most-eight polynomials in \(x\).
+For either output with power coefficients \(a_i\), its Bernstein
+coefficients are \(\sum_{i=0}^j a_i\binom ji/\binom8i\).
+All eighteen coefficients lie in \((0.06,0.08)\), proving
+the uniform bounds, since the Bernstein basis is nonnegative
+and sums to one. Alternating Taylor truncations of \(e^{-2}\)
+at degrees thirteen and twelve give
+\(0.1353<e^{-2}<0.1354\). The existing Python replay now
+verifies all of these rational inequalities and the two signs.
+No root approximation is needed.
+
+There is also a general impossibility statement for finite
+embedded RK pairs with both formulas consistent. Let their
+distinct stage abscissae be \(c_i\); put
+\[
+       q(t)\coloneqq\prod_i(t-c_i)^2 .
+\]
+For a fixed unit step, compare the strictly positive damping
+\(\varepsilon(1+\theta q(t))\) with constant damping
+\(\varepsilon>0\), for any fixed \(\theta>0\). All sampled
+damping values agree, hence every stage and both outputs agree
+between the two problems. Consistency gives each output as
+\(1-\varepsilon+O(\varepsilon^2)\); their difference is
+\(O(\varepsilon^2)\). The true output for the varying problem
+is
+\(\exp[-\varepsilon(1+\theta\int_0^1 q(t)\,dt)]\),
+so its actual primary error equals
+\(\varepsilon\theta\int_0^1 q(t)\,dt+O(\varepsilon^2)\)
+in magnitude. The integral is positive. Thus no finite
+multiplicative estimator coverage factor holds for all smooth
+strictly positive time-dependent damping rates, even for scalar
+commuting equations. The variation relative to the baseline
+can be made arbitrarily small by fixing \(\theta\) small,
+before sending \(\varepsilon\) to zero; any finite set of
+absolute derivative bounds can also be met by that scaling.
+
+The affine DVERK example is stronger in one respect: it needs
+only a degree-one damping function, not a polynomial chosen to
+vanish at the sample clocks. Neither result contradicts the
+constant-coefficient theorem or asserts an empirical failure
+frequency in adaptive integration.

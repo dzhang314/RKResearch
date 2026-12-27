@@ -296,3 +296,51 @@ This is a strict separation of problem classes, not a revised
 ranking of tableaux. A finite-step certificate would also need
 a remainder estimate and a guarantee that the requisite
 trajectory and stage points stay in the bounded neighborhood.
+
+### The radius dependence is sharp to first order
+
+For every fixed-grade profile the neighborhood principal minimax
+converges to its pointwise counterpart with loss at most
+\((n-1)R\|\mathbf e\|_1\), for \(0\le R\le1\).
+If the pointwise minimax equals L1 and the two coefficients
+above are nonzero, its loss is therefore \(\Theta(R)\) as
+\(R\downarrow0\).
+
+Indeed, let \(T_0,\ldots,T_{n-1}\) be a maximizing pointwise jet,
+which exists by the [finite-dimensional attainment theorem](../erk-accuracy-euclidean-minimax/README.md).
+Define the polynomial field
+\[
+ f_R(x)\coloneqq T_0+
+  \sum_{k=1}^{n-1}\frac{\lambda_k(R)}{k!}T_k(x,\ldots,x),
+ \quad
+ \lambda_k(R)\coloneqq\sum_{j=0}^{n-1-k}\frac{(-R)^j}{j!}.
+\]
+Every multiplier is between \(1-R\) and \(1\), by the alternating
+series estimate. On \(\|x\|\le R\), for \(1\le k<n\),
+\[
+ \|D^kf_R(x)\|
+ \le\sum_{j=0}^{n-1-k}\frac{R^j}{j!}\lambda_{k+j}(R)=1.
+\]
+The last equality follows by collecting powers of \(R\) and
+using the binomial theorem. Higher derivatives vanish.
+The field value at the center is unchanged. Each elementary
+differential is multiplied by the product of the corresponding
+\(\lambda_k\) over its internal vertices. This product lies
+between \(1-(n-1)R\) and \(1\), giving the claimed error bound
+by the triangle inequality applied to the change from the
+maximizing jet. This construction satisfies all derivative
+budgets on the ball, not only the first three.
+
+For classical RK4 the maximizing jet already aligns all signed
+contributions. Writing
+\(a=1-R+R^2/2-R^3/6\), \(b=1-R+R^2/2\), \(c=1-R\),
+the value of this polynomial witness is exactly
+\[
+ \frac{a^4}{120}+\frac{a^2b}{48}+
+ \frac{ac}{288}+\frac{b^2}{480}+\frac1{2880}.
+\]
+It equals \(101/2880\) at \(R=0\) and has derivative
+\(-77/720\) there. Together with the upper bound above,
+this places the liminf and limsup of the loss divided by
+\(R\) between \(1/960\) and \(77/720\). The constants
+are not claimed sharp; the order in radius is sharp.

@@ -199,3 +199,14 @@ saturate L1. The proof identifies the successful signs with
 path products of signs on the complete acyclic graph of grades.
 Exhaustive sign enumeration at grades 2–6 independently
 reproduces this count; at grade six it is 2048 of 65536.
+
+The [all-tree classification](all-tree-saturation.md) gives
+an exact nonlinear full-support analogue: at every grade
+\(n\ge5\) precisely \(2^{2n-3}\) full-support sign patterns
+attain the conventional L1 bound, regardless of magnitudes.
+Two explicit planar families realize them all. The direct
+test agrees with every older grade-five sign classification;
+exact family enumeration through grade nine reproduces the
+formula. This result is distinct from the caterpillar theorem:
+for sparse nonlinear profiles the families are sufficient
+witnesses only.

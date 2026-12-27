@@ -146,3 +146,206 @@ output weights: no distinctness or positivity of weights enters
 the actual flags. Section 11 involves substantial bookkeeping;
 the audit and the new coefficient-domain extension remain written
 arguments, not an independent formal verification.
+
+## Extending the rate argument to weak triangularity (DIRK)
+
+The strictness obstacle can be removed in the local lemmas of the
+quantitative proof. The following is a **new written extension**:
+it gives the same leading lower coefficient and remainder order for
+lower-triangular tableaux, with no diagonal hypothesis, over all
+nonzero paid rings. The real upper follows by inclusion from the
+ERK construction. A separate independent audit and Lean
+formalization of this extension are still needed.
+
+The changes are confined to Lemmas 5.2, 5.3, 7.1 and the numerator
+in Proposition 11.6. Work over a field, with \(B\) lower triangular,
+\(X\) diagonal and \(Q=[X,B]-B^2\). Let \(P_0\) denote the spectral
+projection of \(B\) onto its generalized zero-eigenspace;
+it is a polynomial in \(B\). Define the zero index to be the
+nilpotence index on that subspace (zero for the zero space).
+For a triangular block decomposition the zero index is
+subadditive, and a block on which \(B\) is invertible costs zero.
+Spectral projections commute with restriction to an invariant
+subspace and descent to a quotient.
+
+### Weak replacement for Lemma 5.2
+
+If \(\operatorname{rank}Q=q\), \(B\) has a monic annihilating
+polynomial of degree at most \(3q+2\).
+Select the \(q\) independent rows of \(Q\) in chronological
+order and isolate each as a singleton physical block.
+In each intervening consecutive block all rows of \(Q\)
+are combinations of earlier selected rows, supported strictly
+before the block. Thus its principal \(Q\)-block vanishes.
+The principal matrices there obey the same commutator relation;
+their \(B\)-diagonals vanish, so Lemma 5.1(a) gives square zero.
+The at most \(q+1\) intervening blocks cost at most two degrees
+each; the \(q\) singleton blocks cost one each. The product of
+the diagonal-block annihilators annihilates the triangular matrix.
+
+### Weak replacement for Lemma 5.3
+
+**Lemma.** Suppose \(U\) is a \(B\)-invariant column space and
+\(V\) a \(B\)-invariant row space with \(Q(V^\perp)\subset U\).
+Put \(u=\dim U,\ v=\dim V\). If the characteristic is zero
+or greater than \(u+v+1\), the zero index of \(B\) is at most
+\(u+v+2\), and its nonzero generalized eigenspace has dimension
+at most \(u+v\).
+
+The second claim follows immediately: \(\operatorname{rank}Q\le u+v\),
+and the nonzero diagonal entries of \(B\) give a nonsingular
+principal triangular minor of \(Q\), whose diagonal is
+\(-b_{ii}^2\).
+
+For the first claim use the proof of Lemma 5.3 with the following
+modifications. Let \(w_i\) (\(1\le i\le u\)) be the reduced
+first-pivot basis of \(U\), with pivots \(a_i\), and \(z_j\)
+(\(1\le j\le v\)) the reduced last-pivot basis of \(V\), with
+pivots \(b_j\), both increasingly ordered. As in (5.1),
+\[
+ Q=\sum_i w_i p_i+\sum_j t_j z_j,
+\]
+where \(p_i\) is row \(a_i\) of \(Q\), and \(t_j\) is column \(b_j\)
+after subtracting the first sum. Weak triangularity means
+\(p_i\) is supported through \(a_i\) and \(t_j\) from \(b_j\).
+At a zero diagonal of \(B\) these supports are strict: \(Q\)
+has zero diagonal there, and the first sum has zero diagonal
+there too. The hypotheses still pass to principal prefixes
+and suffixes with the same pivot counts.
+
+Induct on physical size. For \(u=v=0\), \(Q=0\) forces every
+diagonal of \(B\) to vanish and then \(B^2=0\).
+
+*Case 1: \(a_u>b_v\), or \(v=0\) and \(u>0\).* On the suffix
+starting at \(a_u\), \(Q=w_u p_u\), and \(B w_u=\beta w_u\),
+where \(\beta\) is the associated diagonal entry.
+Let \(K\) be the span of \(X^k w_u\) for \(k\ge0\).
+The identity
+\(BX=XB-B^2-Q\) shows inductively that \(B\) preserves the filtration
+of \(K\) by degree in \(X\), acting by \(\beta\) on each
+successive quotient: \(Q\) maps the suffix into the line \(w_u\).
+If \(\beta\ne0\), \(B|_K\) is invertible. If \(\beta=0\),
+\(p_u\) is supported strictly before \(a_u\), so \(QK=0\).
+Then the same induction starting from \(Bw_u=0\) gives \(BK=0\).
+In either case the zero index on \(K\) is at most one.
+The row space \(V\) annihilates \(K\). Pass to the quotient
+by the \(X,B\)-invariant \(K\), retaining diagonal \(X\) by
+first-pivot coordinates and lower triangular \(B\).
+The hypotheses descend, with \(u\) reduced by at least one.
+Induction and the additive zero-index bound finish the case.
+
+*Case 2: \(b_1<a_1\), or \(u=0\) and \(v>0\).* Reverse the
+coordinates and transpose \(X\) and \(-B\) as in the original
+proof; this interchanges \(U,V\) and preserves the zero index.
+
+*Case 3: \(u,v>0,\ a_u\le b_v,\ a_1\le b_1\).* The prefix strictly
+before \(a_i\) has at most \(i-1\) pivots of \(U\) and \(v-1\)
+of \(V\). Its zero index is at most \(i+v\) by induction.
+If the support of \(p_i\) includes \(a_i\), that last diagonal
+is nonzero, and adjoining the singleton does not increase the
+zero index. Therefore \(p_i B^hP_0=0\) for \(h\ge i+v\).
+The suffix strictly after \(b_j\) has at most \(u-1\) and
+\(v-j\) pivots, so its zero index is at most \(u+v-j+1\).
+Again the boundary singleton, if needed, has nonzero diagonal.
+Consequently \(P_0B^h t_j=0\) for \(h\ge u+v-j+1\).
+
+The span of the columns with pivots at or after \(a_i\) is
+\(B\)-invariant within \(U\) and has dimension \(u-i+1\).
+Hence \(P_0B^h w_i=0\) for \(h\ge u-i+1\).
+Dually \(z_j B^hP_0=0\) for \(h\ge j\).
+These four identities prove
+\[
+ P_0 B^h Q B^k P_0=0\quad(h+k\ge u+v),
+ \quad QB^mP_0=P_0 B^mQ=0\quad(m\ge u+v).
+\]
+The last two identities are important: compression of \(X\)
+to the zero spectral subspace need not be diagonalizable.
+They instead imply that the two off-diagonal spectral
+blocks of \([X,B^mP_0]\) vanish for \(m\ge u+v\).
+For example set \(S_m=(I-P_0)XB^mP_0\).
+From \(QB^mP_0=0\) follows \(S_{m+1}=B S_m\),
+and \(S_m=0\) for all sufficiently large \(m\).
+Invertibility on the nonzero spectral part propagates the
+zero backwards to \(m\ge u+v\).
+The other block follows by the same argument on rows.
+
+Thus for \(m\ge u+v+1\) the full-space identity is
+\[
+ [X,(BP_0)^m]=P_0[X,B^m]P_0
+              =m(BP_0)^{m+1}.
+\]
+The middle terms in the commutator expansion vanish by the
+first of the three identities. The strengthened Lemma 5.1(b)
+above, applied to the nilpotent \(BP_0\) with
+\(r=u+v+1\), gives zero index at most \(u+v+2\).
+This completes the induction. All appearances of \(r\)
+are at most \(u+v+1\).
+
+### Propagation through the path and rate estimates
+
+Proposition 5.4 works with lower-triangular compressions in place
+of strict ones. Apply the preceding weak lemma to the same \(U_1,V_2\).
+Writing \(d=\delta(A)+\delta(C)\), the dimension estimate on
+the resulting \(B\)-invariant quotient is now
+\[
+ \dim(C/A)\ \le\ (2+d)\dim\ker(B|_{C/A})+d .
+\]
+The two terms count the zero and nonzero generalized eigenspaces.
+No diagonalizability of the induced \(B\) is assumed.
+
+For Lemma 7.1(a), use \(m=3J+2\) instead of \(2J+2\).
+The V-stop compression has \(\operatorname{rank}Q_0\le J\)
+as before, because discarded residuals advance one grade.
+By the weak Lemma 5.2 it has a monic annihilator \(f\) of
+degree \(d_f\le m\). Lifting back across the compression gives
+\(f(B)V_r\subset D_{r+m}\): each removed vector in \(D_r\)
+is advanced at most \(m\) times. Given \(v\in V_r\cap D_{r+2}\)
+and any exponent \(k\), divide \(x^k\) by \(f(x)\).
+The remainder, of degree below \(d_f\), sends \(v\) into
+\(D_{r+m+1}\); the multiple of \(f\) sends \(v\) into
+\(D_{r+m}\) because \(V_r\) is \(B\)-invariant.
+This replaces (7.1) for the required inputs.
+Normal ordering and the dual D-stop argument then give the
+same path bound \(r+c+m+2\), with the new value of \(m\).
+
+Section 11 uses \(J=3\), so the path allowance increases from
+10 to 13. In Lemma 11.4 replace each \(h_i-10\) by
+\(h_i-13\) and the threshold 21 by 27: the middle interval
+count is unchanged, so \((T-27)\phi\le N\).
+Use \(T=\lceil32/\eta\rceil\) instead of \(\lceil26/\eta\rceil\)
+in the choice of scales. All the displayed asymptotic scale
+inequalities remain unchanged. Lemma 11.5 is already valid
+for weak triangular matrices (its frame crossing arguments
+do not require a zero diagonal).
+
+Finally in Proposition 11.6 write \(d=\sum_c\phi_c\).
+The window fee inequality gives \(d\le m_I\), the total
+number of marks over the run in the group.
+The rank comparison is unchanged, so the kernel dimension
+is at most \(\kappa_{j,I}\), as in the original proof.
+Apply the new dimension estimate to \(C/A\), subtracting
+at most \(d\le m_I\) for its nonzero spectral part.
+Replace the numerator of (11.8) and subsequent sums by
+\[
+ y_{j,I}\coloneqq
+ \bigl(\min(n_{j,I},n_{g_0,I})-2m_I\bigr)_+.
+\]
+One still has \(y_{j,I}/\kappa_{j,I}\le2+d\).
+The only change in the three-sum proof of Lemma 11.7 is that its
+lower estimate is now \(y_{j,I}\ge n_{g_0,I}-3m_I\)
+instead of a loss of \(2m_I\). Multiplying this extra loss by
+the group length and dividing by \(\sqrt m\) gives another
+\(O(T_0/\sqrt m)\) times its mark count, already
+\(O(\eta\Sigma)\) in (11.5). Both upper estimates only improve
+when \(y\) decreases. Hence Theorem 11.1 follows with the same
+asymptotic coefficient and relative order of the remainder.
+
+The characteristic requirement of the weak lemma is exactly
+the one already checked for Proposition 5.4 in the ring
+extension (\(d+1\le s_0+1<p\) for large \(p\)).
+All other rank comparison and formal moment statements apply
+unchanged to DIRK. Thus the argument gives the same lower bound
+uniformly over nonzero rings admitting order \(p\); over real
+closed fields the ERK upper proves matching sharp leading growth
+also for unrestricted DIRK. Strict common nonzero diagonals are
+not being optimized here.

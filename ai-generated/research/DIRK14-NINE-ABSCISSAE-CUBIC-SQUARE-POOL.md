@@ -11419,15 +11419,82 @@ from the two unequal actual reads of \(u,Au\) there. As
 \(R=(X-x)f\) and \(G=R'\), these force \(f(a)=f'(a)=0\).
 The preceding differential identity makes this impossible.
 
-This excludes precisely the indicated part of the remaining
-repeat chart: \(\alpha=0\) permits at most one complete-left
-label and that label must be zero. In particular a complete
-origin plus any other complete-left label is excluded, since
-a complete origin itself forces \(\alpha=0\). The proof is
-independent of the norm-quotient search and uses a true extra
-primitive, not just a fit to the existing two scalar models.
-This is a written scope-specific deduction, not a Lean proof
-or an unrestricted order-fourteen lower bound.
+In fact, under the zero-correction guard the numerical origin
+must be a complete strict-left label. Both scalar coefficients
+\(G,f\) vanish at zero, hence their determinant vanishes there.
+The degree-seven strict-prefix hull therefore includes the origin.
+If only one active zero occurred in the prefix, its nonzero
+cubic read would force both \(p(0)=q_v(0)=0\). The determinant
+would then have a double rather than simple root there.
+This contradicts saturation. Conversely a complete origin
+forces the zero square correction by the two actual reads of
+\(Au\) and \(\Pi(0)\ne0\).
+
+Thus zero square correction is **equivalent to a complete
+strict-left origin**, and in this case it is the *only*
+complete-left label. Also \(G'(0)q_v'(0)\ne0\): the coefficient
+of \(X^2\) in the determinant is exactly this product, since
+\(f\) has a double zero and \(p(0)=q_v(0)=0\), and saturation
+makes the zero at the origin exactly double. In particular
+\(G\) has vanishing order one and \(f\) order two.
+This excludes the zero-correction parts of all inventories
+except \(\ell=1\), including every complete-origin placement
+with another complete-left label. No independent choice of
+opposite square correction or scalar signs was needed.
+
+The proof is independent of the norm-quotient search and uses
+a true extra primitive, not just a fit to the existing two
+scalar models. This is a written scope-specific deduction,
+not a Lean proof or an unrestricted order-fourteen lower bound.
+
+### An exact prefix basis also with nonzero square correction
+
+The saturated basis \(U,V=W/(X-x)\) on the seven strict-left
+active rows does not require the zero correction: in general
+the reduced scalar of \(V\) is \(f=R/(X-x)\), where
+\(R=JG-\alpha\Pi\), and \(f(0)=\alpha\Pi(0)/x\).
+The full grade-five space is the actual scalar-plus-cubic
+space, so the strict-prefix grade-five kernel including the
+literal origin has dimension two when \(\alpha=0\), and
+dimension one when \(\alpha\ne0\).
+
+At grade six, the literal endpoint sum belongs to the common
+space, with scalar model \(\Pi/\Pi(0)\). Thus, for either
+correction guard, the following four genuine anchored vectors
+form a basis of the grade-six strict-prefix kernel:
+\[
+ \boldsymbol u,\quad C\boldsymbol u,\quad
+ \boldsymbol v_0\coloneqq\boldsymbol v-f(0)(e_1+e_{20}),
+ \quad C\boldsymbol v ,
+ \qquad
+ \boldsymbol v=f(C)\mathbf1+d\,q_v(C).
+\]
+Their reduced pairs are \(U,XU,V,XV\), a basis by saturation.
+The literal-origin condition selects a unique lift of every
+reduced pair in this grade; the only ambiguity before anchoring
+is a multiple of the endpoint sum. In particular the scalar
+model of \(\boldsymbol v_0\) is \(f-\alpha\Pi/x\).
+
+There is consequently a correction-independent additional
+necessary scalar condition in the repeated orientation.
+The second primitive \(A^2\boldsymbol u\) vanishes through
+both repeated middle sites, since \(A\boldsymbol u\) does.
+Its reduced pair is a combination of \(U,V\) with quadratic
+coefficients; their evaluations at \(x\) must vanish separately
+because the determinant of this basis at \(x\) is nonzero.
+It is therefore \((X-x)(aU+bV)\) for affine \(a,b\).
+Using \((X-x)V=W\) and absorbing the first correction into
+the affine square correction of the seventh gives
+\[
+       J^2G=(X-x)(a_0+a_1X)G
+              +(b_0+b_1X)JG+kX\Pi .
+\]
+The constant term of the final correction vanishes by evaluating
+at zero. Thus the same five-column coefficient-space membership
+test used in the distinct one-row gap also applies here, without
+the restriction \(\alpha=0\). This is a necessary condition
+on the actual scalar fifth, not an exclusion of the other
+nonzero-correction inventories.
 
 ### The remaining repeat uses a nonzero mixed primitive coefficient
 

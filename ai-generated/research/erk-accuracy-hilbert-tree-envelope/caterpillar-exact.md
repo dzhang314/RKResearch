@@ -263,3 +263,14 @@ The accompanying `caterpillar_signs.py` checks (5) against
 an exhaustive enumeration of all sign patterns through grade six,
 and verifies signed equivalence against independent edge-factor
 generation.
+
+As a small exact check on real tableaux, the ten published
+order-five outputs in the existing broad panel have eight L1
+saturating caterpillar projections. The two exceptions are
+Butcher RK65 and Higham–Hall 5 (the S variant does saturate).
+Thus the frequency of generic random signs is not a reliable
+model of the signed patterns of actual RK residuals. This is
+only a statement about the projected principal coefficients,
+not a claim about full nonlinear minimax or empirical error.
+Pass the earlier published-tableaux.json as the optional
+argument to the checker to reproduce the exact rational audit.

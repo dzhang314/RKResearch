@@ -80,3 +80,24 @@ if __name__=='__main__':
             assert actual==(signs in E),(N,signs)
             count+=actual
         print(N+1,len(W),count,2**len(W),flush=True)
+    # Optional exact audit of the previously frozen order-five panel.
+    import sys
+    if len(sys.argv)>1:
+        import json
+        from fractions import Fraction as F
+        from tree_norm import tree_data,defects
+        T,fact,_,_=tree_data(6)
+        def word(t):
+            if not t:return ()
+            nonleaf=[u for u in t if u]
+            if len(nonleaf)>1:return None
+            if not nonleaf:return (len(t),)
+            x=word(nonleaf[0])
+            return None if x is None else (len(t),)+x
+        S=json.load(open(sys.argv[1]))
+        for k in ('BuRK65','HH5','HH5S','BS5','CK5','DP5','Fehlberg45',
+                  'rkdp65.other','rkv65.other','dverk65.other'):
+            t=S[k];A=[[F(v) for v in row[:i]]for i,row in enumerate(t['A'])]
+            d=defects(A,list(map(F,t['b'])),T,fact,F)
+            signs={word(t):1 if x>0 else -1 for t,x in d.items() if word(t) is not None and x}
+            print(k,len(signs),saturates(signs))

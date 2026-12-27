@@ -4473,31 +4473,14 @@ module of pairs vanishing on the first eight active rows.
 Write \(U=(G,p)\) for the fifth and \(Z=(R_z,S_z)\)
 for the matched sixth starting at 11. Their determinant is
 \(\lambda M\) with \(\lambda\ne0\).
-For any polynomial pair \(Y=(R,S)\) vanishing on those
-eight actual rows, the same simple/double root argument gives
-\[
- M\mid\det(Y,Z),\qquad M\mid\det(U,Y).
-\]
-Cramer's rule therefore gives a polynomial, rather than just
-rational, representation
-\[
- Y=aU+bZ,\qquad
- a=\frac{\det(Y,Z)}{\lambda M},\quad
- b=\frac{\det(U,Y)}{\lambda M}.
-\]
-If \(\deg R\le j,\deg S\le j-3\), the numerator
-degrees imply
-\[
-                 \deg a\le j-5,\qquad \deg b\le j-6.
-\]
-A negative degree bound means that the corresponding
-polynomial is zero. Conversely every such polynomial
-combination satisfies the eight zero conditions and degree
-bounds. Thus the space of reduced fifths has basis \(U\),
-and that of reduced sixths has basis \(U,XU,Z\).
-This is a shifted-degree form of polynomial interpolation
-with actual, possibly repeated numerical labels. It uses
-no paired-root factorization or primitive calibration.
+The [saturated polynomial module lemma](POLYNOMIAL-READ-MODULE.md),
+with shifts \(0,3\), column grades \(5,6\) and determinant degree
+eight, gives the unique representation \(Y=aU+bZ\) for every
+reduced pair vanishing on the eight actual rows. Grade at most
+\(j\) is equivalent to \(\deg a\le j-5,\deg b\le j-6\).
+Thus the space of reduced fifths has basis \(U\), and that of
+reduced sixths has basis \(U,XU,Z\). No paired-root factorization
+or primitive calibration is needed.
 
 In the actual forward sixth space, impose also the literal
 origin read zero. The reduced-pair representation is then
@@ -6570,21 +6553,11 @@ to \(q_0\), and \(t_0\) to \(p_0\). This uses all
 eight actual zero reads without assuming either
 model pair is relatively prime.
 
-Moreover \(U,W\) generate the full polynomial
-module of reduced pairs vanishing on the strict
-left cut. For any such pair \(Y\), each of
-\(\det(Y,W)\) and \(\det(U,Y)\) is divisible
-by \(M_L\) by the same simple/double root
-argument. Cramer's rule gives
-\[
- Y=aU+bW,\qquad a,b\in\mathbb R[X].
-\]
-If the reduced pair has grade at most \(j\),
-the determinant degrees give
-\(\deg a\le j-5,\ \deg b\le j-6\).
-The literal origin read removes the initial
-axis, as in the corresponding common-center
-module argument.
+The same [saturated polynomial module lemma](POLYNOMIAL-READ-MODULE.md)
+applied to \(U,W\) and the eight strict left reads gives
+\(Y=aU+bW\), uniquely, with \(\deg a\le j-5,\deg b\le j-6\)
+at grade \(j\). The literal origin read removes the initial
+axis as in the corresponding common-center argument.
 
 Apply this to the actual second primitive
 \(A^2u\), a genuine seventh. It vanishes through

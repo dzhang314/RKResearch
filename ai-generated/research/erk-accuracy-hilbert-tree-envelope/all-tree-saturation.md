@@ -226,6 +226,138 @@ than L1. The Dormand–Prince 5 profile (11 nonzero entries
 out of 20) has a planar saturating witness, so its minimax
 equals L1. The Butcher RK65 and DVERK 65 order-five outputs
 have partial support and no witness within the two planar
-families; their full saturation status remains unresolved.
+families. Both are strictly below L1 by the sparse obstructions
+proved below. Thus nine of the ten outputs are strict and only
+Dormand–Prince 5 saturates.
 This is a support-specific mathematical audit of existing
 tableaux, not a new error-prediction experiment.
+
+## A five-tree obstruction for sparse nonlinear profiles
+
+The following is a necessary saturation condition at any
+derivative arity, with no assumptions on other coefficients.
+
+Let \(k\ge2\), \(n\ge k+3\), and \(T=D^kf(0)\).
+Suppose the coefficient of the tall tree of order \(n\) and
+the coefficients of the unary prolongations to order \(n\)
+of all four expressions
+
+\[
+\begin{array}{ll}
+ T(\mathbf f,\ldots,\mathbf f),&
+ T(\mathbf f,\ldots,\mathbf f,\mathbf u_2),\\
+ T(\mathbf f,\ldots,\mathbf f,\mathbf u_2,\mathbf u_2),&
+ T(\mathbf f,\ldots,\mathbf f,\mathbf u_3)
+\end{array} \tag{11}
+\]
+
+are nonzero, where \(\mathbf f=\mathbf u_1\) and each tensor
+has exactly \(k\) arguments. If \(\mathcal E_n=\|\mathbf e\|_1\),
+then the first and fourth of the four coefficients have the
+same sign.
+
+Indeed the tall coefficient ensures unit norms of the chain
+vectors, and the four supported prolongations must also be
+unit and have their prescribed signs relative to the tall
+vector. Pull back along the respective norm-preserving
+powers of \(J\), as in (2). With the symmetric bilinear slice
+\(B(\mathbf x,\mathbf y)=T(\mathbf f,\ldots,\mathbf f,
+\mathbf x,\mathbf y)\), fixing \(k-2\) copies of \(\mathbf f\),
+and \(K=B(\mathbf f,\cdot)\), write the four equalities as
+
+\[
+\begin{aligned}
+ \mathbf X&\coloneqq B(\mathbf f,\mathbf f)=a\mathbf u_{k+1},\\
+ \mathbf Y&\coloneqq B(\mathbf f,\mathbf u_2)=b\mathbf u_{k+2},\\
+ \mathbf Z&\coloneqq B(\mathbf u_2,\mathbf u_2)=d\mathbf u_{k+3},\\
+ K\mathbf u_3&=c\mathbf u_{k+3},
+\end{aligned} \tag{12}
+\]
+
+with signs \(a,b,c,d\). Put
+\(\rho=\langle\mathbf f,\mathbf u_2\rangle\).
+The two linear slices preserve the inner products of the
+indicated unit inputs, so
+\(\langle\mathbf X,\mathbf Y\rangle
+=\langle\mathbf Y,\mathbf Z\rangle=\rho\).
+Contractivity of \(B\) on
+\((\mathbf f+\mathbf u_2,\mathbf f+\mathbf u_2)\) gives
+
+\[
+ \|\mathbf X+2\mathbf Y+\mathbf Z\|^2\le (2+2\rho)^2.
+\]
+
+Expanding yields \(\|\mathbf X+\mathbf Z\|^2\le4\rho^2\);
+its projection onto unit \(\mathbf Y\) has precisely this
+squared norm. Consequently
+\(\mathbf X+\mathbf Z=2\rho\mathbf Y\). In chain coordinates,
+
+\[
+ a\mathbf u_{k+1}+d\mathbf u_{k+3}=2\rho b\mathbf u_{k+2}.
+ \tag{13}
+\]
+
+Pull (13) back through \(J^k\) and apply \(K\), using (12).
+The result is
+\(\mathbf u_{k+1}+dc\mathbf u_{k+3}=2\rho\mathbf u_{k+2}\).
+Subtract \(a\) times (13) to obtain
+
+\[
+ d(c-a)\mathbf u_{k+3}=2\rho(1-ab)\mathbf u_{k+2}.
+\]
+
+When \(|\rho|<1\), the two consecutive chain vectors are
+independent, and hence \(c=a\). When \(|\rho|=1\), we have
+\(\mathbf u_2=\pm\mathbf f\) and \(\mathbf u_3=\mathbf f\),
+so \(c=a\) directly. This proves the claimed sign test.
+Failure is a strict inequality, not merely nonattainment,
+by compactness of the finite-dimensional realization.
+
+## Completing the exact order-five panel
+
+For Butcher RK65, write
+\(\mathbf x=J^2\mathbf f\), \(\mathbf y=D^2f(0)(\mathbf f,\mathbf f)\).
+The four order-six elementary differentials
+\(J^3\mathbf x,\ J^3\mathbf y,\
+J D^2f(0)(\mathbf x,\mathbf f),\
+J D^2f(0)(\mathbf y,\mathbf f)\)
+have conventional coefficients respectively
+
+\[
+      -7/11520,\quad-1/2880,\quad+1/2304,\quad-1/11520 .
+\]
+
+Their two pairs have opposite relative signs. Extracting
+mass \(1/11520\) from each coefficient leaves a signed
+quartet whose norm is at most
+\(\|\mathbf x+\mathbf y\|+\|\mathbf x-\mathbf y\|\le2\sqrt2\)
+by the parallelogram identity and contraction of the stumps.
+The remaining coefficients contribute at most their L1 sum.
+The exact bound is therefore
+
+\[
+    \mathcal E_6\le\frac5{1152}
+                   -\frac{4-2\sqrt2}{11520}<\frac5{1152}.
+\]
+
+For the order-five DVERK output, the conventional coefficients
+at the tall tree and the four expressions (11) with \(k=3\),
+extended to grade six, are
+
+\[
+      +1/2160,\quad-1/32400,\quad+1/64800,\quad
+      -1/129600,\quad+1/12960 .
+\]
+
+All five are nonzero and the first and fourth tensor
+expressions have opposite signs. The five-tree obstruction
+gives \(\mathcal E_6<739/486000=\|\mathbf e\|_1\).
+No numerical margin for this second strict inequality is
+asserted.
+
+The optional published-tableau audit in the checker computes
+every lower rooted condition and every grade-six conventional
+coefficient using exact rational arithmetic, verifying these
+two support sizes (14 and 15), L1 totals and obstructions.
+This completes the ten-method panel without assuming that
+a sparse profile must extend to either planar family.

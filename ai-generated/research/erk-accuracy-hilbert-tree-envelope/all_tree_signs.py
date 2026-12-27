@@ -85,13 +85,39 @@ if __name__=='__main__':
     if len(sys.argv)>1:
         S=json.load(open(sys.argv[1]));n=6;P=make_problem(n)
         patterns=[b for _,b in families(P,n)]
-        T,fact,_,_=tree_data(n)
+        T,fact,sym,_=tree_data(n)
         for k in ('BuRK65','HH5','HH5S','BS5','CK5','DP5','Fehlberg45',
                   'rkdp65.other','rkv65.other','dverk65.other'):
             t=S[k];A=[[F(v)for v in row[:i]]for i,row in enumerate(t['A'])]
-            d=defects(A,list(map(F,t['b'])),T,fact,F)
+            b=list(map(F,t['b']))
+            for r in range(1,n):
+                assert not any(defects(A,b,{j:T[j]for j in range(1,r+1)},fact,F).values())
+            d=defects(A,b,T,fact,F)
+            e={t:v/sym[t]for t,v in d.items()}
             s=[(d[t]>0)-(d[t]<0)for t in P[0]]
             # Match only nonzero entries, including either global sign.
             W=any(all(not x or x==g*(-1)**b for x,b in zip(s,w))for w in patterns for g in (-1,1))
             if all(s):assert W==direct(P,s)
-            print(k,sum(x!=0 for x in s),"saturates" if W else ("strict" if all(s) else "unresolved"),flush=True)
+            strict=all(s) and not W
+            if k=='BuRK65':
+                x=chain(3);y=((),())
+                trees=[extend(x,3),extend(y,3),extend(canon((x,())),1),extend(canon((y,())),1)]
+                vals=[e[canon(t)]for t in trees]
+                assert vals==list(map(F,('-7/11520','-1/2880','1/2304','-1/11520')))
+                assert sum(x!=0 for x in s)==14 and sum(map(abs,e.values()))==F(5,1152)
+                assert vals[0]*vals[1]*vals[2]*vals[3]<0 and min(map(abs,vals))==F(1,11520)
+                strict=True
+            # All-arity necessary sparse rule, valid independently of the planar families.
+            for arity in range(2,n-2):
+                trees=[chain(n),extend(((),)*arity,n-arity-1),
+                       extend(((),)*(arity-1)+(chain(2),),n-arity-2),
+                       extend(((),)*(arity-2)+(chain(2),chain(2)),n-arity-3),
+                       extend(((),)*(arity-1)+(chain(3),),n-arity-3)]
+                vals=[e[canon(t)]for t in trees]
+                if all(vals) and vals[1]*vals[4]<0:strict=True
+                if k=='dverk65.other' and arity==3:
+                    assert vals==list(map(F,('1/2160','-1/32400','1/64800','-1/129600','1/12960')))
+                    assert sum(x!=0 for x in s)==15 and sum(map(abs,e.values()))==F(739,486000)
+                    assert strict
+            assert W!=strict
+            print(k,sum(x!=0 for x in s),"saturates" if W else "strict",flush=True)

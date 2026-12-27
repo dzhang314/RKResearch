@@ -133,3 +133,48 @@ and exact-support checks are in broad-p5-result.json. Run broad-p5.py
 with the sibling research directory (or an alternate root containing
 the original Earth, spatial, atlas, and published-tableau inputs).
 Both panels share tree_norm.py.
+
+## Independent order-six through order-nine families
+
+A further frozen comparison reuses the exact external tableau
+study and its geometric/continuum holdout, with no change in
+score definition. It covers 29 output tableaux (19 newly
+transcribed outputs and 10 prior comparators) and five structurally
+different model mechanisms; repeated states and steps are not
+independent model counts. Rational coefficients are evaluated
+exactly, and the quadratic radicals at orders 6–9 using 90-digit
+decimal arithmetic. Independent elementary-weight recursion
+reproduces all six archived scalar norms within relative 10^-10.
+All archived no-fit skill and concordance baselines for both
+panels are reproduced to absolute 10^-10. The scoring uses the
+archived conventional/relative values to preserve floating-point
+tie handling, after verifying them independently.
+
+Different-pedigree pairs containing at least one new output:
+
+| Order | Matched pairs | Hilbert | Conventional L2 | Relative L2 | Relative max |
+|---:|---:|---:|---:|---:|---:|
+| 6 | 5940 | .6723 / .8642 | .6548 / .7979 | .7049 / .8385 | .7544 / .8502 |
+| 7 | 1080 | .6395 / .7772 | .6132 / .8142 | .6426 / .7772 | .6404 / .8142 |
+| 8 | 2250 | .7191 / .8150 | .6422 / .8150 | .8159 / .9046 | .8354 / .8743 |
+| 9 | 90 | -1.6555 / .4111 | -2.3448 / .4111 | -2.1812 / .4111 | -3.2860 / .4111 |
+
+Cells report log-ratio skill / rank concordance, weighted
+equally by model, pedigree pair, formula pair and nested
+state/step. The Hilbert norm consistently improves magnitude
+skill over conventional L2, but relative norms generally
+remain preferable for orders 6–8. At order 9 every unsigned
+norm fails even the equal-error predictor, and the two
+method constructors are insufficient for a general ranking.
+The earlier signed two-grade contraction reaches .9961 skill
+on this order-nine pair. This remains evidence for the
+importance of contextual signed error, not a universal
+intrinsic scalar improvement. The new-only panel in the JSON
+gives the same broad conclusion, with Hilbert outperforming
+both relative L2 and relative max at order 7 only in that
+smaller panel.
+
+Reproduce using external-high-orders.py with the two existing
+sibling research packets (or paths to their extracted data).
+No new trajectories, new ODEs, or exact-real norm certificates
+for irrational methods are claimed.

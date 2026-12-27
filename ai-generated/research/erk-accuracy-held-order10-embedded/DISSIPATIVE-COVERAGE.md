@@ -418,3 +418,74 @@ is exactly \(m\) unless \(a=m+1\); in that exceptional case
 the same tall-tree argument gives full order \(m+1\).
 Both outputs thus come from the same stages, with the claimed
 order and polynomial guarantees.
+
+## An intrinsic limitation of the extrapolation realization
+
+The error dominance guarantee alone does not control
+cancellation in the tableau. In fact the above Euler-block
+construction necessarily has exponentially large output
+coefficient norm as the order increases, regardless of how
+its free primary parameter is selected.
+
+For the ordinary order-\(m\) Euler extrapolation weights,
+Lagrange interpolation at the reciprocal nodes gives
+\[
+ w_i^{(m)}=(-1)^{m-i}\frac{i^{m-1}}{(i-1)!(m-i)!},
+ \qquad 1\le i\le m .
+\]
+Thus \(w_i^{(m+1)}/w_i^{(m)}=-i/(m+1-i)\) for \(i\le m\).
+Every primary output in our construction is an affine
+combination of the order-\(m\) and order-\((m+1)\) outputs,
+with \(\theta=(m+1)/a\):
+\[
+ w_i=(1-\theta)w_i^{(m)}+\theta w_i^{(m+1)} .
+\]
+Here \(w_{m+1}^{(m)}=0\). The output entry on each of the \(i\)
+stages in block \(i\) is \(w_i/i\), so
+\(\|\boldsymbol b\|_1=\sum_i|w_i|\) on the disjoint blocks.
+
+The exponential rate of the ordinary weights follows from
+\[
+ |w_i^{(m)}|=\frac{m^m}{m!}\binom mi(i/m)^m .
+\]
+For \(i/m\to x\in(0,1)\), Stirling's formula gives
+\[
+ \frac1m\log |w_i^{(m)}|\longrightarrow
+       1-x\log x-(1-x)\log(1-x)+\log x .
+\]
+The unique maximum has derivative
+\(\log((1-x)/x)+1/x=0\). Let \(u>0\) be the unique
+solution of \(u e^u=e^{-1}\); the maximum is attained at
+\(x=1/(1+u)\), with value \(1+u\).
+Consequently the ordinary weights have exponential growth
+rate \(e^{1+u}=1/u\approx3.59112\).
+
+The affine freedom cannot remove this exponential growth.
+Indeed, for \(1\le i\le m\), put
+\(r_i=(m+1-i)/(m+1)\). Then
+\[
+     |w_i|=|w_i^{(m)}|\frac{|r_i-\theta|}{r_i}.
+\]
+Choose two adjacent indices whose ratios \(i/m\) converge
+to the maximizing \(x\). Since their \(r_i\)'s differ by
+\(1/(m+1)\), at least one has
+\(|r_i-\theta|\ge1/(2(m+1))\), independently of \(\theta\).
+It follows that for every sequence of admissible primary
+parameters,
+\[
+    \liminf_{m\to\infty}\|\boldsymbol b\|_1^{1/m}
+             \ge 1/u .
+\]
+The upper rate is the same if \(\theta\) grows at most
+subexponentially, by the triangle inequality for the two
+ordinary extrapolation vectors and Stirling's formula.
+Identifying the duplicate initial-stage evaluations does
+not remove this lower bound: the chosen blocks each retain
+\(i-1\) other stages, changing their contribution by the
+factor \(1-1/i\to1\).
+
+This is a limitation of this particular existence
+construction, not of every tableau realizing the sharp
+polynomial family. It illustrates why a rigorous estimator
+coverage guarantee and coefficient cancellation are
+independent considerations.

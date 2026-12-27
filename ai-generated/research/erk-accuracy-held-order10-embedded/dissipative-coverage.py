@@ -71,3 +71,12 @@ if __name__=='__main__':
                   (F(25*order,12),F(5*order,12)),(F(2*order+1),F(1))):
    check_realization(order,a,delta)
  print('76 rational embedded extrapolation realizations verified, orders 2..20.')
+ for order in (4,8,12,16,20):
+  a=F(2*order);delta=F(1)
+  w,b=realize(order,a,delta)
+  def ordinary(n):
+   return [F((-1)**(n-i)*i**(n-1),factorial(i-1)*factorial(n-i))
+           for i in range(1,n+1)]
+  theta=F(order+1)/a
+  assert w==[(1-theta)*v+theta*u for v,u in zip(ordinary(order)+[0],ordinary(order+1))]
+  print('output coefficient L1',order,float(sum(map(abs,w))),float(sum(map(abs,b))))

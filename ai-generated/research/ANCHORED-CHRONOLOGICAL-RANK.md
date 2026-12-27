@@ -259,6 +259,74 @@ lower bounds are 1,709 DIRK and 1,731 ERK stages from the linear tests,
 or 1,732 ERK stages with full rooted order. These figures and the leading
 coefficient above are conditional; the unconditional bounds are unchanged.
 
+### Quantitative asymptotic tradeoff for repeated abscissae
+
+The preceding estimate gives a structural necessary condition for
+a family approaching the unrestricted leading lower coefficient
+\(1/3\). It is not necessary to assume all abscissae distinct.
+
+For each tableau, let
+\[
+ P\coloneqq\sum_t\lfloor n_t/2\rfloor,\qquad
+ M\coloneqq\#\{t:n_t\ge2\}.
+\]
+Thus \(P\) counts disjoint pairs of equal abscissae and \(M\)
+counts the distinct repeated abscissae. Suppose along a sequence
+of orders tending to infinity,
+\(P/p\to\rho\) and \(M/\sqrt p\to\eta\), allowing either
+limit to be infinite. For ERK and DIRK alike,
+\[
+ \liminf\frac{s}{p^{3/2}}\ge
+ \int_0^\infty
+ \max\{0,1-4u^2,1-2u^2-2\rho,1-2u^2-\eta u\}\,du .
+\]
+An infinite parameter means its corresponding term is omitted.
+This follows directly from (F): the pair sum is at most
+\(\min(P,M\lfloor k/2\rfloor)\). In the two-sided count, replace
+the eligible grade by the minimum of the unrestricted
+\(2k^2+O(k)\) and \(k^2+\min(P,M\lfloor k/2\rfloor)+O(k)\).
+Divide the positive-part charges by \(p\) and set
+\(u=k/\sqrt p\). Only \(O(\sqrt p)\) charges are nonzero,
+and the terms of order \(k\) contribute \(O(p)\) in total.
+The Riemann sum gives precisely the displayed integral.
+The small fixed thresholds do not alter the leading term.
+
+The pair-count-only bound integrates explicitly to
+\[
+ \liminf\frac{s}{p^{3/2}}\ge
+ \begin{cases}
+ \dfrac43\bigl(\rho^{3/2}+(1/2-\rho)^{3/2}\bigr),
+       &0\le\rho\le1/4,\\
+ 1/3,&\rho\ge1/4.
+ \end{cases}
+\]
+Indeed the two positive quadratics cross at \(u=\sqrt\rho\);
+when \(\rho<1/4\), integrate the first up to this point and
+the second up to \(\sqrt{1/2-\rho}\). The first expression
+is strictly greater than \(1/3\) for \(\rho<1/4\), by strict
+convexity. Similarly the abscissa-count term strictly improves
+\(1/3\) whenever \(\eta<1\): it is positive and above
+\(1-4u^2\) on an interval immediately before \(u=1/2\).
+
+In particular, for a family satisfying
+\(s\le(1/3+o(1))p^{3/2}\), necessarily
+\[
+ P\ge(1/4-o(1))p,\qquad M\ge(1-o(1))\sqrt p .
+\]
+If either inequality fails along a subsequence, take a further
+subsequence on which the corresponding normalized count has
+a finite limit strictly below the threshold, and use the
+corresponding one-parameter bound. Thus neither a paucity of
+repeated abscissae nor concentrating all repetitions into
+a bounded number of abscissae can approach the existing
+unrestricted lower coefficient. These are necessary conditions,
+not assertions that the leading lower coefficient is attained.
+The argument is over the field used in the chronological
+rank proof; for rings the multiplicities are those after
+reduction to a maximal residue field. It is a written
+consequence of (F), whose repeated-clock refinement is not
+yet Lean-certified.
+
 ### Vanishing diagonal entries pay for the weak plateaus
 
 In the weak case, let \\(z\\) count the zero diagonal entries of

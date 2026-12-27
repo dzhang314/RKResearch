@@ -558,3 +558,49 @@ only a degree-one damping function, not a polynomial chosen to
 vanish at the sample clocks. Neither result contradicts the
 constant-coefficient theorem or asserts an empirical failure
 frequency in adaptive integration.
+
+## Finite precision can also invalidate the exact guarantee
+
+The Euler-block realization allows a controlled test on the
+constant scalar equation itself, without changing the exact
+dissipative model. Select \(a=2m,\delta=1\), orders
+\(m=4,8,12,16,20\), and \(z=-1/4,-1,-2,-4\).
+The direct serial Butcher implementation stores every tableau
+coefficient in a binary format with \(q\) significand bits,
+and rounds every multiplication and addition to nearest,
+ties to even. Exponents are unrestricted (no overflow or
+subnormals). The same stored tableau is also evaluated
+exactly over the rationals, separating its storage error
+from the arithmetic error.
+
+All 20 unrounded source pairs satisfy the exact dominance
+inequality. With rounding, the following counts hold:
+
+| Significand bits | Cases violating dominance (of 20) | Storage error exceeds exact truncation | Arithmetic error exceeds exact truncation |
+|---:|---:|---:|---:|
+| 11 | 6 | 17 | 18 |
+| 24 | 6 | 13 | 14 |
+| 53 | 3 | 8 | 8 |
+| 113 | 0 | 1 | 1 |
+
+For instance, at order 20, \(z=-1/4\), and 53 bits, the
+source primary error is about \(2.06\times10^{-33}\);
+the actual total error is \(7.74\times10^{-8}\) and the
+computed estimate is \(4.52\times10^{-8}\).
+The two types of rounding error have magnitudes
+\(5.27\times10^{-8}\) (storage) and \(2.47\times10^{-8}\)
+(arithmetic). At 113 bits the same test still has a total
+error far above the ideal truncation error, even though
+dominance is not violated.
+
+The rational replay `extrapolation-rounding.py` implements every
+rounding operation explicitly, including the storage of the
+tableau. Its classification of dominance is certified by
+degree-159/160 alternating Taylor bounds for \(e^z\);
+numbers in the output JSON are decimal summaries.
+No claim is made that these counts represent real application
+frequencies. This is a deliberately ill-conditioned family
+and one fixed implementation. It nevertheless makes a
+clean distinction: the stability-polynomial guarantee in
+exact arithmetic cannot by itself control the effects of
+large cancelling tableau coefficients.

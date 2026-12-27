@@ -621,3 +621,115 @@ Fourier–Motzkin elimination. This test is for affine slices
 and a fixed retained set, not an assertion that positivity
 of higher-degree polynomials can be tested by linear
 inequalities at fixed points.
+
+## Output sign variation without any restriction on the signs of A
+
+The output mask also gives a general stage-rank obstruction even
+when the entries of \(A\) have arbitrary signs. The following
+uses only ordinary rooted order, the chronological rank theorem
+and elementary linear algebra over an ordered field.
+
+Let \(F_j\) be the forward pure-defect space through grade \(j\),
+as in the
+[two-sided word count](../DIRK-LINEAR-WORD-BOUND.md#pairing-the-two-filtrations),
+now allowing all rooted tree weight vectors with cost equal to
+tree order minus one. Let \(Z\) be the set of stages with \(b_i=0\)
+or with an abscissa carrying both signs of nonzero output weight.
+Use the optimal mask of degree \(\delta=h+v_G\) above, chosen
+nonzero at every pure active label. If \(\delta\le p-1\), put
+
+\[
+             j\coloneqq\lfloor(p-1-\delta)/2\rfloor .
+\]
+
+Then **every vector of \(F_j\) is supported on \(Z\)**.
+Indeed for \(\mathbf v\in F_j\) the rooted sum of two trees
+multiplies their Butcher weight vectors entrywise, and
+multiplication by \(C\) adds one leaf at the root. Since the
+scalar model of \(\mathbf v\) is zero and
+\(2j+\delta\le p-1\), the order conditions give
+
+\[
+                 \mathbf b^{\mathsf T} W(C)
+                             (\mathbf v\odot\mathbf v)=0 .
+\]
+
+All diagonal weights \(b_iW(c_i)\) are nonnegative, and strictly
+positive outside \(Z\). Thus the asserted support restriction
+follows. This argument does not need a positive clock, nor
+a nonnegative row of \(A\).
+
+Use the first eligible grades \(d_k\) of the
+[chronological rank theorem](../DIRK-LINEAR-WORD-BOUND.md#count-the-same-residual-layers-from-both-ends):
+\(d_1=2,d_2=6,d_k=2k^2-k+1\) for ERK, and
+\(d_1=3,d_2=10,d_k=2k^2+k\) for DIRK (\(k\ge3\)).
+Its forward steps through \(j\) apply to the rooted space, since
+these are the same residual and closure identities; the
+opposite clock polynomials still separate scalar models.
+Summing the steps gives the conditional bound
+
+\[
+              |Z|\ge\dim F_j
+                    \ge\sum_{k\ge1}(j+1-d_k)_+ .
+\]
+
+In particular, if \(\delta/p\to\lambda<1\) as \(p\to\infty\),
+then
+
+\[
+              \liminf |Z|/p^{3/2}\ge(1-\lambda)^{3/2}/6.
+\]
+
+The constant follows from summing \(j-2k^2\) through
+\(k\le\sqrt{j/2}\), with \(j/p\to(1-\lambda)/2\).
+Thus a nearly sign-uniform output cannot avoid paying for
+linearly many in \(p^{3/2}\) exceptional stages, even if
+all entries of the stage matrix may be signed.
+
+**Sign changes when every output weight is nonzero.**
+Suppose no abscissa carries both signs and no weight is zero.
+In that case \(Z\) is empty and \(\delta\) is the number of
+sign changes of the weights when distinct abscissae are sorted.
+The preceding theorem with just its first nontrivial rank
+implies
+
+\[
+ \delta\ge p-4\quad(\mathrm{ERK}),\qquad
+ \delta\ge p-6\quad(\mathrm{DIRK}).
+\]
+
+For strict SDIRK the ERK conclusion \(\delta\ge p-4\) also
+holds: the first row has nonzero diagonal \(\gamma\), and its
+component of \(2A\mathbf c-\mathbf c^{\odot2}\in F_2\) is
+\(\gamma^2\ne0\). These inequalities are trivial when their
+right sides are negative. For example a real order-20 ERK
+tableau with all nonzero output weights and pure-sign
+abscissae must have at least sixteen changes of output sign.
+This is an obstruction on the output structure, not a new
+unconditional stage-count floor.
+
+A second simple count does not need a sign mask. For
+\(2j\le p-1\) let \(E_j\) be the full forward stage space;
+it has dimension \(\dim F_j+j+1\) by paid scalar separation.
+The bilinear form with matrix \(\operatorname{diag}(\mathbf b)\)
+restricted to \(E_j\) equals the integral pairing of scalar
+models, hence is positive semidefinite. Restricting to the
+coordinates with nonnegative weights is injective on \(E_j\):
+a vector in its kernel has strictly negative self-pairing
+unless zero. Similarly projection to the nonpositive-weight
+coordinates is injective on \(F_j\), since a nonzero vector
+supported on strictly positive weights cannot have zero
+self-pairing. Therefore, writing \(s_+,s_-,s_0\) for the
+counts of positive, negative and zero output weights,
+
+\[
+          s_-+s_0\ge\dim F_j,\qquad
+          s_++s_0\ge\dim F_j+j+1 .
+\]
+
+When all output weights are nonzero these yield approximately
+\(p^{3/2}/6\) weights of each sign. For a family approaching
+the \(p^{3/2}/3\) stage lower coefficient with \(s_0=o(p^{3/2})\),
+the two signs must each occur on asymptotically half the stages.
+These are written consequences of the paid rooted-product and
+chronological rank lemmas, not new Lean certificates.

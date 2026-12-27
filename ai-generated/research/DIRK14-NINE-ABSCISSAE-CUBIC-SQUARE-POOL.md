@@ -15892,8 +15892,54 @@ depth 30 of \`check-dirk14-pure-forward-terminal-left-rank.py\`)
 completed after 199,093 visited boxes, with zero unresolved
 boxes or allocations and an empty checkpoint stack. This closes
 the positive pure-forward terminal-left orientation within the
-stated chart hypotheses, not unrestricted DIRK14. The negative
-projective cover remains in progress.
+stated chart hypotheses, not unrestricted DIRK14.
+
+#### Completion of the negative projective cover
+
+The remaining negative projective domain is closed as well.
+The replay `tools/rk_negative_projective_parallel.py` uses
+the actual terminal-left screen with 1,260 allocations.
+It partitions the rectangle \([0,1]\times[0,7/6]\)
+into 512 exact dyadic cells at depth nine, retains every
+allocation in each initial cell, and uses the same interval
+screen and depth-30 limit as the unpartitioned cover.
+Both clock reflections are included.
+
+The final incomplete parent cell (index 511) was repartitioned
+by `tools/rk_negative_projective_finish.py` into 29 shards at
+depth 14, retaining all surviving allocations from each
+frozen stack entry. Its shard 17 in turn required 21 shards
+at depth 18. The frozen stack seed partitions were
+recomputed exactly and matched both stored manifests.
+All 21 nested shards completed after 16,453 additional visits,
+giving 26,693 visits in shard 17 including its frozen prefix.
+All 29 outer shards then completed with 53,357 visits including
+the nested shard; the merged cell 511 had 145,005 visits.
+The full 512-cell cover therefore records **373,640 visited
+boxes, zero unresolved boxes and zero unresolved allocations**.
+These totals count merged descendants only once. All final
+stack files are empty and there are no inconclusive log files.
+
+The 6.7 kB [compressed checkpoint](dirk14-terminal-left-negative-checkpoint.json.gz)
+preserves every final state, frozen stack, and merge manifest
+for reproducibility. It is a record of the completed exact
+interval computation, not an independent proof certificate.
+A fresh replay can use the parallel runner with a new
+checkpoint directory; subdivision of any remaining stack
+can use the finish runner without altering the screen.
+The recorded input fingerprint is
+`ba199d82039deab22831fc2e4a73a808837f1b93fdefbff6ad1f05476cb49d10`.
+
+Together with the previously completed bounded covers and
+positive exterior, this excludes the split-origin terminal-left
+placement. The other two pure-forward placements were
+excluded above. Hence the **pure-forward branch of this
+one-row repeated-middle chart is entirely excluded** under
+the stated nine-clock, exact-eight-zero-diagonal and
+rank-zero hypotheses. The mixed branch and other rank
+configurations remain separate; the unrestricted real
+DIRK14 interval remains 20–21 stages. No new Lean
+certification is claimed.
 
 #### Exact scalar implementation
 

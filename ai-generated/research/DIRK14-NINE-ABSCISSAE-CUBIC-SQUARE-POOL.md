@@ -11356,6 +11356,79 @@ independent coefficient polynomials to the two
 actual first primitives. Its exclusion, and the
 all-distinct and genuine two-row-gap cases, remain open.
 
+### A second genuine primitive excludes complete-left pairs away from zero
+
+In the same one-row repeat orientation \((9,11)\), \(z=x\ne0\),
+with nonzero \(\Delta\), suppose that the forward square correction
+is zero, i.e. \(R=JG\). Then **every complete strict-left label
+must be zero**. In particular any inventory with two
+complete left pairs is impossible under this correction guard,
+including the complete-origin placement. No restriction on the
+opposite square correction or the scalar signs is needed.
+
+Indeed write \(U=(G,p)\), \(W=(R,S)\). The two actual zero reads of
+\(Au\) at the unequal central cubic values imply that \(X-x\)
+divides both coefficients of \(W\). The pair
+\[
+       V\coloneqq W/(X-x)=(f,q_v)
+\]
+has grade at most five. On the seven strict-left active rows,
+none of which has clock \(x\), it still vanishes. Its determinant
+with \(U\) is the nonzero constant times the degree-seven actual
+prefix hull obtained by dividing \(\Delta\) by \(X-x\).
+The [polynomial module lemma](POLYNOMIAL-READ-MODULE.md) with
+shifts \(0,3\) and column grades \(5,5\) shows that \(U,V\)
+are a saturated basis of all reduced pairs vanishing on this
+strict prefix.
+
+The scalar \(f=JG/(X-x)\) satisfies \(f(0)=f'(0)=0\), since
+\(G(0)=0\) and \(x\ne0\). Consequently
+\(\boldsymbol v=f(C)\mathbf1+d\,q_v(C)\) is an actual anchored
+grade-five vector, including the literal origin. Its actual
+primitive \(A\boldsymbol v\) vanishes on the strict prefix by
+lower triangularity. Its reduced scalar coefficient has the
+form \(Jf-\beta\Pi\). Applying the saturated basis at grade
+six gives
+\[
+ Jf-\beta\Pi=(a_0+a_1X)G+(b_0+b_1X)f .
+\]
+The value at zero forces \(\beta=0\), since \(\Pi(0)\ne0\)
+and both \(G,f\) vanish there. This is why the additional
+primitive is available without a new square-correction variable.
+
+Now \(G=((X-x)f)'=(X-x)f'+f\). At zero, \(G\) has exactly
+one lower vanishing order than the nonzero \(f\); comparing
+the lowest possible degree in the displayed identity forces
+\(a_0=0\). If \(a_1=0\), the same comparison gives \(b_0=0\)
+and \(Jf=b_1Xf\), so \(f\) is a monomial.
+Otherwise differentiate the identity to obtain
+\[
+ a_1X(X-x)f''
+ +[(3a_1+b_1)X-a_1x+b_0]f'
+ +(a_1+b_1-1)f=0 .
+\]
+A nonzero polynomial satisfying this equation cannot have a
+multiple root away from \(0,x\): at such a root of multiplicity
+\(k\ge2\) the first term has multiplicity exactly \(k-2\),
+whereas the other terms have multiplicity at least \(k-1\).
+Neither can a nonzero monomial have such a root.
+
+Finally any nonzero complete strict-left label \(a\) is
+distinct from \(x\); both \(G(a)=0\) and \(R(a)=0\) follow
+from the two unequal actual reads of \(u,Au\) there. As
+\(R=(X-x)f\) and \(G=R'\), these force \(f(a)=f'(a)=0\).
+The preceding differential identity makes this impossible.
+
+This excludes precisely the indicated part of the remaining
+repeat chart: \(\alpha=0\) permits at most one complete-left
+label and that label must be zero. In particular a complete
+origin plus any other complete-left label is excluded, since
+a complete origin itself forces \(\alpha=0\). The proof is
+independent of the norm-quotient search and uses a true extra
+primitive, not just a fit to the existing two scalar models.
+This is a written scope-specific deduction, not a Lean proof
+or an unrestricted order-fourteen lower bound.
+
 ### The remaining repeat uses a nonzero mixed primitive coefficient
 
 In the remaining orientation \((9,11)\) with \(z=x\ne0\),
@@ -11655,14 +11728,11 @@ If the determinant is nonzero it is a scalar multiple
 of the hull.
 
 In particular suppose the reduced pairs of \(u,Au\)
-have nonzero determinant. Cramer's rule applied to
-any prefix-zero seventh shows that its active reduced
-pair is a polynomial combination of those two pairs,
-with degrees at most two and one on the coefficients,
-respectively. Indeed the coefficient numerator
-determinants are divisible by the same hull, with
-degrees at most ten and nine. The same argument in
-grade six gives degrees at most one and zero.
+have nonzero determinant. The [saturated polynomial module lemma](POLYNOMIAL-READ-MODULE.md)
+with shifts \(0,3\), column grades \(5,6\) and eight actual
+prefix reads gives degrees at most two and one on their
+coefficient polynomials for any prefix-zero seventh; at
+grade six the bounds are one and zero.
 For the full forward-anchored sixth, a difference
 supported only on the literal endpoints is zero:
 its reduced pair zero forces scalar model proportional

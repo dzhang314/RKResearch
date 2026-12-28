@@ -975,3 +975,12 @@ constructs the actual pair of subspaces in the window with fee
 conservative 13-grade reserve. All 300 combined audit entries
 pass the three Lean pins. Staggered gluing and the ultimate
 global counting proof remain.
+
+[CellDirectSum.lean](../../lean/RKCert/ReviewedNative/Chronological/CellDirectSum.lean)
+adds the actual finite direct-product chart for a contiguous partition,
+with inverse read/assembly and exact sum of local dimensions. An
+operator whose off-diagonal blocks land in the existing target
+spaces has an escape dimension exactly equal to the sum of its
+diagonal block escape dimensions. This gives the common gluing
+algebra needed for the staggered windows. All 313 audit entries
+pass the three Lean pins.

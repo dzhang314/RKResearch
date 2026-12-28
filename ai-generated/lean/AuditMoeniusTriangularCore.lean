@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.PathClosureBudget
+import RKCert.ReviewedNative.Chronological.CellDirectSum
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -322,3 +322,17 @@ import RKCert.ReviewedNative.Chronological.PathClosureBudget
 #print axioms RKResearch.Certified.Graded.Chronological.pathClosure_pair
 #print axioms RKResearch.Certified.Graded.Chronological.closureFee_sum
 #print axioms RKResearch.Certified.Graded.Chronological.window_fee_bound
+
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.read_assemble
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.assemble_read
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.mem_directSpace
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_finrank
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_mono
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_sup
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.read_insert_same
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.read_insert_other
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.insert_mem_directSpace
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.sum_insert_read
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_maps
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_escape
+#print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_escape_finrank

@@ -40,7 +40,8 @@ path and simultaneous chronological flag charts are now also checked
 (254 entry points on each pin). The complete multicell joining theorem (weak Lemma 7.2) is now
 Lean-checked as well. The weak window-fee theorem (J=3, threshold
 T−27) is now also formalized, including the no-stop middle count.
-All 300 audit entries check on each pin. Staggered frames, rank
+The literal cell direct-sum rank and escape identities now check too
+(313 audit entries on each pin). Staggered frames, rank
 comparison and global asymptotic counting remain.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.

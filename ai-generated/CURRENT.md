@@ -22,12 +22,16 @@ now checks the commutator and primary decomposition, residual dimension
 estimate, reduced pivot frames, quotient maps, the algebra and dimension
 budget of the two eliminations, and the canonical two-sided residual
 decomposition with literal triangular support, primary transport, and
-both separated-pivot reductions, order-preserving reindexing and
-principal-prefix mixed descent with literal pivot budgets, and the
-first interleaved factor threshold on invariant suffixes. All 138 audit
-entry points check on Lean 4.34.1, 4.36.0, and 4.37.1. The remaining
-interleaved factor thresholds, full induction and asymptotic counting
-proof remain to be certified.
+both separated-pivot reductions, order-preserving reindexing,
+principal-prefix mixed descent, and all four interleaved factor
+thresholds. The **complete weak mixed-window theorem** now checks:
+for lower-triangular B and a mixed invariant-space dimension budget
+r, its zero-primary index is at most r+2 whenever the natural
+integers 1 through r+1 are nonzero in the field. The sharp local
+dimension inequality is n ≤ (r+2)(n−rank B)+rank Q, with rank Q ≤ r.
+All 163 audit entry points check on Lean 4.34.1, 4.36.0, and 4.37.1.
+The remaining global flag/path and asymptotic counting proofs are
+not yet certified.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.
 

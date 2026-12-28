@@ -804,9 +804,29 @@ theorem on that invariant subspace. Polynomial primary projection
 preserves the subspace. This proves the first of the four
 interleaved factor thresholds, for each canonical reduced column
 basis vector, with index at most the number of first pivots at or
-after its own pivot. Its row dual and the two complementary
-factor thresholds, the full mixed-budget induction, and the
-asymptotic flag-counting proof remain to be assembled. The combined
-audit now checks 138 proof entry points on Lean 4.34.1, 4.36.0 and
-4.37.1, with standard axioms only.
-No new unconditional finite stage bound follows yet.
+after its own pivot. [InterleavedPivotThreshold.lean](../../lean/RKCert/ReviewedNative/Chronological/InterleavedPivotThreshold.lean)
+uses reflection of polynomial evaluation to establish the row dual,
+and the strict prefix (respectively reflected prefix) descent to
+establish the two complementary factor thresholds. The pivot
+partition identity and a missing opposite pivot give their exact
+sum bounds, so the literal rank-one decomposition yields the three
+primary residual vanishings. The theorem
+`mixed_nilpotent_threshold` closes the entire strong induction on
+the mixed dimension budget, including both separated cases and
+zero budget. Its only scalar condition is that the positive
+natural integers through the budget plus one remain nonzero.
+
+The theorem `mixed_window_rank_bound_sharp` consequently certifies
+the local lower triangular estimate
+\[
+n\le(r+2)(n-\operatorname{rank} B)+\operatorname{rank} Q,
+\]
+and `mixed_window_rank_bound` replaces the final rank by the
+invariant-space budget \(r\). Thus the weak version of Lemma 5.3
+is fully proved without an assumed nilpotent index or residual
+vanishings. The combined audit checks 163 proof entry points
+on Lean 4.34.1, 4.36.0 and 4.37.1, with standard axioms only.
+The separate rank-only polynomial-annihilator result, path and
+flag counting and the ultimate asymptotic theorem still require
+formal assembly. No new unconditional finite stage bound follows
+from this local theorem alone.

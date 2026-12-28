@@ -78,18 +78,17 @@ theorem invariant_nilpotent_threshold {E : Type*} [AddCommGroup E] [Module K E]
   rw [← Nat.sub_add_cancel hk,pow_add,Module.End.mul_apply,h,map_zero]
 
 
-/-- The suffix of the invariant column space pays the nilpotent
-part of each first-pivot basis vector. -/
-theorem suffix_pivot_primary_threshold (B : Matrix (Fin n) (Fin n) K)
+/-- The nilpotent projection of any vector in the invariant suffix
+is killed by at most the surviving-column-pivot dimension. -/
+theorem suffix_primary_threshold (B : Matrix (Fin n) (Fin n) K)
     (hB : B.IsLowerTriangular) (U : Submodule K (Fin n → K))
-    (hBU : ∀ z∈U,B.mulVecLin z∈U) (a : coordinatePivots U)
+    (hBU : ∀ z∈U,B.mulVecLin z∈U) (a : Fin n)
     (p : K[X]) (N k : ℕ) (hn : B^N*aeval B p=0)
-    (hk : Fintype.card {i : coordinatePivots U // a.val ≤ i.val}≤k) :
-    (aeval B p*B^k)*ᵥ(reducedPivotBasis U a).val=0 := by
-  let W := U ⊓ chronologicalSuffix (K:=K) a.val
-  let w := (reducedPivotBasis U a).val
-  have hw : w∈W := ⟨(reducedPivotBasis U a).property,
-    fun i hi => reducedPivotBasis_prefix_zero U a i hi⟩
+    (hk : Fintype.card {i : coordinatePivots U // a ≤ i.val}≤k)
+    (w : Fin n → K) (hwU : w∈U) (hwS : w∈chronologicalSuffix a) :
+    (aeval B p*B^k)*ᵥw=0 := by
+  let W := U ⊓ chronologicalSuffix (K:=K) a
+  have hw : w∈W := ⟨hwU,hwS⟩
   have hW : ∀ z∈W,B.mulVecLin z∈W := fun z hz =>
     ⟨hBU z hz.1,chronologicalSuffix_lower B hB _ z hz.2⟩
   let z := (aeval B p).mulVecLin w
@@ -103,7 +102,7 @@ theorem suffix_pivot_primary_threshold (B : Matrix (Fin n) (Fin n) K)
     change (B^N)*ᵥ(aeval B p*ᵥw)=0
     rw [Matrix.mulVec_mulVec,hn,Matrix.zero_mulVec]
   have hh := invariant_nilpotent_threshold B.mulVecLin W hW z hz ⟨N,hnz⟩ k
-    ((suffix_column_dimension a.val U).trans hk)
+    ((suffix_column_dimension a U).trans hk)
   rw [hpow] at hh
   change (B^k)*ᵥ(aeval B p*ᵥw)=0 at hh
   rw [Matrix.mulVec_mulVec] at hh
@@ -111,6 +110,18 @@ theorem suffix_pivot_primary_threshold (B : Matrix (Fin n) (Fin n) K)
     simpa only [Polynomial.aeval_X] using (Commute.all (X : K[X]) p).map (aeval B)
   rw [(hc.pow_left k).eq] at hh
   exact hh
+
+
+/-- The suffix of the invariant column space pays the nilpotent
+part of each first-pivot basis vector. -/
+theorem suffix_pivot_primary_threshold (B : Matrix (Fin n) (Fin n) K)
+    (hB : B.IsLowerTriangular) (U : Submodule K (Fin n → K))
+    (hBU : ∀ z∈U,B.mulVecLin z∈U) (a : coordinatePivots U)
+    (p : K[X]) (N k : ℕ) (hn : B^N*aeval B p=0)
+    (hk : Fintype.card {i : coordinatePivots U // a.val ≤ i.val}≤k) :
+    (aeval B p*B^k)*ᵥ(reducedPivotBasis U a).val=0 :=
+  suffix_primary_threshold B hB U hBU a.val p N k hn hk _
+    (reducedPivotBasis U a).property (reducedPivotBasis_prefix_zero U a)
 
 end
 end RKResearch.Certified.Graded.Chronological

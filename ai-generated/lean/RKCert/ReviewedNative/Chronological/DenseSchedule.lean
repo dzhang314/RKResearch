@@ -54,8 +54,8 @@ theorem DenseExistsOver.cast {F : Type*} [Field F] {n s m t : ℕ} (h : DenseExi
     DenseExistsOver F m t := by subst m; subst t; exact h
 
 set_option maxHeartbeats 1000000 in
-theorem exists_validDense_cost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
-    (ivt : PolynomialIVT F) (n : ℕ) : DenseExistsOver F n (denseCost n) := by
+theorem exists_validDense_cost_of_provider {F : Type*} [Field F] [CharZero F]
+    (provider : FinCircuitProvider F) (n : ℕ) : DenseExistsOver F n (denseCost n) := by
   induction n using Nat.strong_induction_on
   rename_i n ih
   by_cases hn : n=0
@@ -83,10 +83,14 @@ theorem exists_validDense_cost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStri
       have hbudget : n+1+(n-(k+1))+d≤d*d+2 := by rw [he]; exact hd.2.2
       have hkn2 : k+2≤n := by omega
       have h' : DenseExistsOver F n (denseCost k+n+(n-(k+1)+2*d-1)*d) :=
-        validDense_square_lift_ivt ivt A b h hkn2 hcut hd.1 hd.2.1 hbudget
+        validDense_square_lift_of_provider provider A b h hkn2 hcut hd.1 hd.2.1 hbudget
       apply DenseExistsOver.cast h' rfl
       rw [hcost,denseLiftCost,if_neg h1,he]
       simp only [d,add_assoc]
+
+theorem exists_validDense_cost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : PolynomialIVT F) (n : ℕ) : DenseExistsOver F n (denseCost n) :=
+  exists_validDense_cost_of_provider (exists_fin_circuit_ivt ivt) n
 
 def DenseExists (n s : ℕ) : Prop :=
   DenseExistsOver ℝ n s

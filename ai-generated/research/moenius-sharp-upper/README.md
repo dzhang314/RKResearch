@@ -399,3 +399,15 @@ prime-power rings. This is a fixed-\(P\) statement, not a
 uniform bound over all large primes, and does not assert a
 sharp upper coefficient over the rationals or any fixed number
 field.
+
+### Field-independent construction interface
+
+The local chronological circuit is the only field-dependent part of the
+dense/reflected construction. `FinCircuitProvider` packages its exact
+word identities, with the same stage count as before. The dense induction,
+reflected endpoint construction, and asymptotic inequality now take this
+provider over any characteristic-zero field, without an order hypothesis
+on the field. All previous IVT and real theorem names are retained as
+wrappers of the shared proofs. The six added definitions/theorems and
+all 293 previous entries passed the three pinned Lean versions
+(4.34.1, 4.36.0, 4.37.1).

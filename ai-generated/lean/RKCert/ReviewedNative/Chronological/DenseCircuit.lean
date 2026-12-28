@@ -65,6 +65,15 @@ theorem coordFin_strictMono (W d : ℕ) : StrictMono (coordFin W d) := by
     rw [hv]
     omega
 
+/-- The sole field-specific input to the dense and reflected constructions. -/
+def FinCircuitProvider (F : Type*) [Field F] : Prop :=
+  ∀ (N w d : ℕ), 0<w → 2≤d → 2∣d → N+w+d≤d*d+2 →
+    let q := (w+2*d-1)*d
+    ∃ clock : Fin q→F, ∃ B : Matrix (Fin q) (Fin q) F, ERK B ∧
+      ∃ E : F[X] →ₗ[F] (Fin q→F), ∃ D : (Fin q→F) →ₗ[F] F[X],
+        ∀ G : F[X], G.natDegree<N → ∀ bs : List Bool, bs.length<w →
+          D (matrixWord (diagonal clock) B bs (E G))=modelWord primitive (fun P=>X*P) bs G
+
 theorem exists_fin_circuit_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
     (ivt : PolynomialIVT F) (N w d : ℕ) (hw : 0<w) (hd : 2≤d) (heven : 2∣d)
     (budget : N+w+d≤d*d+2) :
@@ -197,16 +206,24 @@ theorem validDense_step [CharZero K] {s k : ℕ} (A : Matrix (Fin s) (Fin s) K)
     0 0 hB 0 0 (by intro G hG bs hb; omega)
   exact ⟨A',b',hh⟩
 
-/-- Explicit real dense lift with a certified finite stage budget; no
+/-- Dense lift over any supplied local circuit provider, with a certified finite stage budget; no
 asymptotic estimate is assumed. -/
+theorem validDense_square_lift_of_provider {F : Type*} [Field F] [CharZero F]
+    (provider : FinCircuitProvider F) {s k m d : ℕ} (A : Matrix (Fin s) (Fin s) F)
+    (b : Fin s→F[X]) (h : ValidDense k A b) (hk : k+2≤m) (hcut : m≤2*k+2)
+    (hd : 2≤d) (heven : 2∣d) (budget : m+1+(m-(k+1))+d≤d*d+2) :
+    let q := (m-(k+1)+2*d-1)*d
+    ∃ A' : Matrix (Fin (s+m+q)) (Fin (s+m+q)) F, ∃ b', ValidDense m A' b' := by
+  obtain ⟨clock,B,hB,E,D,hc⟩ := provider (m+1) (m-(k+1)) d (by omega) hd heven budget
+  exact validDense_append A b h (by omega) hcut clock B hB E D hc
+
 theorem validDense_square_lift_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
     (ivt : PolynomialIVT F) {s k m d : ℕ} (A : Matrix (Fin s) (Fin s) F)
     (b : Fin s→F[X]) (h : ValidDense k A b) (hk : k+2≤m) (hcut : m≤2*k+2)
     (hd : 2≤d) (heven : 2∣d) (budget : m+1+(m-(k+1))+d≤d*d+2) :
     let q := (m-(k+1)+2*d-1)*d
-    ∃ A' : Matrix (Fin (s+m+q)) (Fin (s+m+q)) F, ∃ b', ValidDense m A' b' := by
-  obtain ⟨clock,B,hB,E,D,hc⟩ := exists_fin_circuit_ivt ivt (m+1) (m-(k+1)) d (by omega) hd heven budget
-  exact validDense_append A b h (by omega) hcut clock B hB E D hc
+    ∃ A' : Matrix (Fin (s+m+q)) (Fin (s+m+q)) F, ∃ b', ValidDense m A' b' :=
+  validDense_square_lift_of_provider (exists_fin_circuit_ivt ivt) A b h hk hcut hd heven budget
 
 theorem validDense_square_lift {s k m d : ℕ} (A : Matrix (Fin s) (Fin s) ℝ)
     (b : Fin s→ℝ[X]) (h : ValidDense k A b) (hk : k+2≤m) (hcut : m≤2*k+2)

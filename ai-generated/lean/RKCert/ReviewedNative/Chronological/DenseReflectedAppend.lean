@@ -251,8 +251,8 @@ Two dense half-order programs suffice, plus p interpolation stages. -/
 def sharpCost (p : ℕ) : ℕ :=
   denseCost (p/2)+p+denseCost (p-p/2-1)
 
-theorem exists_erk_sharpCost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
-    (ivt : PolynomialIVT F) (p : ℕ) :
+theorem exists_erk_sharpCost_of_provider {F : Type*} [Field F] [CharZero F]
+    (provider : FinCircuitProvider F) (p : ℕ) :
     ∃ A : Matrix (Fin (sharpCost p)) (Fin (sharpCost p)) F,
       ∃ b, ERK A ∧ HasOrder p A b := by
   by_cases hp : p=0
@@ -264,10 +264,16 @@ theorem exists_erk_sharpCost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrict
     · intro t ht
       have := t.order.pos
       omega
-  · obtain ⟨A,b,hb⟩ := exists_validDense_cost_ivt ivt (p/2)
-    obtain ⟨L,w,hw⟩ := exists_validDense_cost_ivt ivt (p-p/2-1)
+  · obtain ⟨A,b,hb⟩ := exists_validDense_cost_of_provider provider (p/2)
+    obtain ⟨L,w,hw⟩ := exists_validDense_cost_of_provider provider (p-p/2-1)
     exact reflectedAppend_order (p:=p) (k:=p/2) (l:=p-p/2-1)
       (by omega) (by omega) (by omega) (by omega) A b hb L w hw
+
+theorem exists_erk_sharpCost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : PolynomialIVT F) (p : ℕ) :
+    ∃ A : Matrix (Fin (sharpCost p)) (Fin (sharpCost p)) F,
+      ∃ b, ERK A ∧ HasOrder p A b :=
+  exists_erk_sharpCost_of_provider (exists_fin_circuit_ivt ivt) p
 
 theorem exists_erk_sharpCost (p : ℕ) :
     ∃ A : Matrix (Fin (sharpCost p)) (Fin (sharpCost p)) ℝ,

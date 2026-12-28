@@ -321,3 +321,15 @@ import RKCert.ReviewedNative.Chronological.DenseAsymptotic
 #print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost_ivt
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_upper_ivt
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket_ivt
+
+#print axioms RKResearch.Certified.Graded.DenseLift.FinCircuitProvider
+
+#print axioms RKResearch.Certified.Graded.DenseLift.validDense_square_lift_of_provider
+
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_validDense_cost_of_provider
+
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost_of_provider
+
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_upper_of_provider
+
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket_of_provider

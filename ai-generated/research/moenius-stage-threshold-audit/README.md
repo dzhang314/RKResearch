@@ -904,3 +904,28 @@ space after its last grade. The D-stop duality and multicell path
 counts are still to be formalized. The full combined audit now
 checks 203 entries on Lean 4.34.1, 4.36.0 and 4.37.1, with
 standard axioms only.
+
+### Complete dual and single-cell estimates; simultaneous flag charts
+
+[DualWindowPath.lean](../../lean/RKCert/ReviewedNative/Chronological/DualWindowPath.lean)
+proves weak Lemma 7.1(b) by reversing the path and reflecting the
+pairing. Reflect the primitive and negate the reflected clock.
+The dual of each arrow is a nonzero scalar multiple of the reflected
+arrow, so all paths preserve their costs and their reflected
+annihilator implications. With the terminal grade chosen to be
+\(r+1\), a D stop becomes a V stop at zero. This proves the complete
+D-stop bound with the same strengthened single-grade allowance.
+
+[CellPathBound.lean](../../lean/RKCert/ReviewedNative/Chronological/CellPathBound.lean)
+assembles both stop types and the aligned-bin arithmetic to give
+the full single-cell bound \(i+c+2H+(3J+2)+4\), whenever this grade
+is at most \(T\). The conservative downstream allowance is retained.
+
+[FlagCoordinates.lean](../../lean/RKCert/ReviewedNative/Chronological/FlagCoordinates.lean)
+constructs the single unit lower triangular basis adapted to every
+grade of a monotone flag, choosing each column at its first pivot
+appearance. Its inverse reads exactly the supported labels, and
+the diagonal cell blocks of both the basis and inverse give the
+corresponding physical-section chart. These are actual coordinate
+maps, not assumed label-basis properties. All 254 combined
+audit entries pass Lean 4.34.1, 4.36.0 and 4.37.1.

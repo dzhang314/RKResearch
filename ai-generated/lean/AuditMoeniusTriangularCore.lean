@@ -4,7 +4,8 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.VStopCompression
+import RKCert.ReviewedNative.Chronological.CellPathBound
+import RKCert.ReviewedNative.Chronological.FlagCoordinates
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -221,3 +222,56 @@ import RKCert.ReviewedNative.Chronological.VStopCompression
 #print axioms RKResearch.Certified.Graded.Chronological.split_compression_rank_budget
 #print axioms RKResearch.Certified.Graded.Chronological.vstop_primitive_power_bound
 #print axioms RKResearch.Certified.Graded.Chronological.vstop_path_bound
+
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.dual_cost
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.append_cost
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.dual_cost
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.append_action
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_pair
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_matrix
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_comp
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_sub
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_neg
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_id
+#print axioms RKResearch.Certified.Graded.Chronological.reflectEnd_residual
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.dual_action
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.dual_action
+#print axioms RKResearch.Certified.Graded.Chronological.mem_reflectedAnnihilator
+#print axioms RKResearch.Certified.Graded.Chronological.reflectedAnnihilator_antitone
+#print axioms RKResearch.Certified.Graded.Chronological.reflectedAnnihilator_dim
+#print axioms RKResearch.Certified.Graded.Chronological.reflectedAnnihilator_pullback
+#print axioms RKResearch.Certified.Graded.Chronological.reflectedAnnihilator_pushforward
+#print axioms RKResearch.Certified.Graded.Chronological.dualFlag_mono
+#print axioms RKResearch.Certified.Graded.Chronological.dualFlag_le
+#print axioms RKResearch.Certified.Graded.Chronological.dualFlag_advance
+#print axioms RKResearch.Certified.Graded.Chronological.reflect_clock_linear
+#print axioms RKResearch.Certified.Graded.Chronological.dstop_path_bound
+
+#print axioms RKResearch.Certified.Graded.Chronological.WindowState.spaceAt_mono
+#print axioms RKResearch.Certified.Graded.Chronological.whole_bin_in_two_bins
+#print axioms RKResearch.Certified.Graded.Chronological.single_cell_path_bound
+#print axioms RKResearch.Certified.Graded.Chronological.coordinatePivots_mono
+#print axioms RKResearch.Certified.Graded.Chronological.coordinatePivots_top
+#print axioms RKResearch.Certified.Graded.Chronological.completedFlag_mono
+#print axioms RKResearch.Certified.Graded.Chronological.completedFlag_pivot_exists
+#print axioms RKResearch.Certified.Graded.Chronological.flagLabel_mem
+#print axioms RKResearch.Certified.Graded.Chronological.flagLabel_le_cap
+#print axioms RKResearch.Certified.Graded.Chronological.flagLabel_le_iff
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_lower
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_diag
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_det
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_col_mem
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_span
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_unit
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_inv_lower
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_inv_col
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_coord_zero
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_synthesize
+#print axioms RKResearch.Certified.Graded.Chronological.flagBasisMatrix_chart_iff
+#print axioms RKResearch.Certified.Graded.Chronological.naturalSuffix_lower
+#print axioms RKResearch.Certified.Graded.Chronological.intervalRead_mulVec
+#print axioms RKResearch.Certified.Graded.Chronological.intervalRead_insert
+#print axioms RKResearch.Certified.Graded.Chronological.intervalInsert_suffix
+#print axioms RKResearch.Certified.Graded.Chronological.intervalMatrix_one
+#print axioms RKResearch.Certified.Graded.Chronological.intervalFlagBasis_mul_inverse
+#print axioms RKResearch.Certified.Graded.Chronological.sectionFlagBasis_chart_iff

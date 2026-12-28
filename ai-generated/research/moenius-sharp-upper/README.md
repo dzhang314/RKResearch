@@ -535,3 +535,23 @@ classes, including reciprocal enforcement of a nonzero common diagonal.
 an arbitrary finite menu. All twenty audit entries passed Lean 4.34.1,
 4.36.0, and 4.37.1 with ordinary axioms only. The stronger uniform finite
 extension degree argument above remains written, not Lean-certified.
+
+The same character theory also establishes an exact reduction of
+coefficient domains. Over any fixed characteristic (zero or prime),
+all algebraically closed fields have the same triangular stage
+feasibility, and a tableau over any field transfers to an algebraically
+closed field of that characteristic. For a nonzero commutative ring,
+pass to any maximal-ideal residue field; the order conditions force
+every natural integer from 1 through the requested order to be a
+unit, so that residue characteristic is zero or a prime greater than
+the order. The triangular zeros and a unit common diagonal survive
+this map. Consequently an arbitrary-ring lower bound is equivalent
+to the family of lower bounds over algebraically closed fields of
+characteristic zero and of prime characteristic greater than the
+order, for ERK, DIRK, and SDIRK with a unit common diagonal. This
+equivalence need not hold for a merely nonzero common diagonal.
+
+The seven additional audited entries include
+`polynomial_same_characteristic`, `shape_same_characteristic`,
+`field_shape_transfer` and `ring_shape_transfer`. All 27 entries
+passed the same three Lean pins.

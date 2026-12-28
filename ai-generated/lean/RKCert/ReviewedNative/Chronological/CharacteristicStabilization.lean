@@ -82,6 +82,20 @@ theorem polynomial_stabilization {ι : Type*} {L : Type u} [Finite ι] [Field L]
       (FirstOrder.Field.ACF_isComplete (Or.inr rfl)).realize_sentence_iff]
   exact hE q hq
 
+/-- Polynomial feasibility is independent of the algebraically closed
+coefficient field at any fixed characteristic. -/
+theorem polynomial_same_characteristic {ι : Type*} {K L : Type u}
+    [Finite ι] [Field K] [Field L] {q : ℕ} [CharP K q] [CharP L q]
+    [IsAlgClosed K] [IsAlgClosed L] (hq : q.Prime ∨ q=0) (S : Set (FreeCommRing ι)) :
+    (∃ x : ι→K, ∀ P∈S, FreeCommRing.lift x P=0) ↔
+    (∃ x : ι→L, ∀ P∈S, FreeCommRing.lift x P=0) := by
+  obtain ⟨T,hT⟩ := exists_finite_zeroSystem S
+  let _ := compatibleRingOfRing K
+  let _ := compatibleRingOfRing L
+  rw [← exists_congr (hT K), ← exists_congr (hT L), ← realize_zeroSentence, ← realize_zeroSentence]
+  rw [(FirstOrder.Field.ACF_isComplete hq).realize_sentence_iff,
+      (FirstOrder.Field.ACF_isComplete hq).realize_sentence_iff]
+
 /-- Cleared tree equations for an arbitrary polynomial parametrization of
 a tableau. Extra shape and reciprocal equations can be adjoined separately. -/
 def orderEquations {ι : Type*} {s : ℕ} (p : ℕ)
@@ -269,6 +283,109 @@ theorem shape_stabilization {L : Type u} [Field L] [CharZero L] [IsAlgClosed L]
     (symbolicMatrix s) (symbolicWeights s) (shapeEquations s shape)
   refine ⟨E,fun q hq K _ _ _=>?_⟩
   simpa only [shapeFeasible_iff] using hE q hq K
+
+/-- The exact same-characteristic statement for the three triangular classes. -/
+theorem shape_same_characteristic {K L : Type u} [Field K] [Field L] {q : ℕ}
+    [CharP K q] [CharP L q] [IsAlgClosed K] [IsAlgClosed L]
+    (hq : q.Prime ∨ q=0) (s p : ℕ) (shape : TableauShape) :
+    (∃ A : Matrix (Fin s) (Fin s) K, ∃ b, shape.holds A ∧ HasOrder p A b) ↔
+    (∃ A : Matrix (Fin s) (Fin s) L, ∃ b, shape.holds A ∧ HasOrder p A b) := by
+  have h := polynomial_same_characteristic (K:=K) (L:=L) hq
+    (shapeEquations s shape ∪ orderEquations p (symbolicMatrix s) (symbolicWeights s))
+  simpa only [Set.mem_union,or_imp,forall_and,orderEquations_iff,shapeFeasible_iff] using h
+
+theorem TableauShape.map {K L : Type*} [Field K] [Field L] {s : ℕ}
+    {shape : TableauShape} {A : Matrix (Fin s) (Fin s) K}
+    (h : shape.holds A) (f : K→+*L) :
+    shape.holds (A.map f) := by
+  refine ⟨?_,?_⟩
+  · intro i j hij
+    change f (A i j)=0
+    rw [h.1 i j hij,map_zero]
+  · cases shape with
+    | explicit =>
+        intro i
+        change f (A i i)=0
+        rw [h.2 i,map_zero]
+    | diagonallyImplicit => trivial
+    | singlyDiagonallyImplicit =>
+        obtain ⟨γ,hγ,hd⟩ := h.2
+        refine ⟨f γ,fun hf=>hγ (f.injective (by simpa using hf)),?_⟩
+        intro i
+        change f (A i i)=f γ
+        rw [hd i]
+
+/-- Any field tableau of the same characteristic transfers with unchanged
+stage count to every algebraically closed target field. -/
+theorem field_shape_transfer {K L : Type u} [Field K] [Field L] {q : ℕ}
+    [CharP K q] [CharP L q] [IsAlgClosed L]
+    (hq : q.Prime ∨ q=0) {s p : ℕ} {shape : TableauShape}
+    (A : Matrix (Fin s) (Fin s) K) (b : Fin s→K)
+    (hA : shape.holds A) (hb : HasOrder p A b) :
+    ∃ A' : Matrix (Fin s) (Fin s) L, ∃ b', shape.holds A' ∧ HasOrder p A' b' := by
+  let f : K→+*AlgebraicClosure K := algebraMap K _
+  have : CharP (AlgebraicClosure K) q := by
+    exact (f.charP_iff_charP q).mp inferInstance
+  exact (shape_same_characteristic (K:=AlgebraicClosure K) (L:=L) hq s p shape).mp
+    ⟨A.map f,f∘b,TableauShape.map hA f,hb.map f⟩
+
+/-- For the ring version, strict SDIRK means that the common diagonal
+is a unit. Mere nonvanishing is insufficient to survive specialization. -/
+def TableauShape.holdsUnit {R : Type*} [CommRing R] {s : ℕ} (shape : TableauShape)
+    (A : Matrix (Fin s) (Fin s) R) : Prop :=
+  (∀ i j, i<j → A i j=0) ∧ match shape with
+    | .explicit => ∀ i, A i i=0
+    | .diagonallyImplicit => True
+    | .singlyDiagonallyImplicit => ∃ γ : R, IsUnit γ ∧ ∀ i, A i i=γ
+
+theorem TableauShape.mapUnit {R K : Type*} [CommRing R] [Field K] {s : ℕ}
+    {shape : TableauShape} {A : Matrix (Fin s) (Fin s) R}
+    (h : shape.holdsUnit A) (f : R→+*K) :
+    shape.holds (A.map f) := by
+  refine ⟨?_,?_⟩
+  · intro i j hij
+    change f (A i j)=0
+    rw [h.1 i j hij,map_zero]
+  · cases shape with
+    | explicit =>
+        intro i
+        change f (A i i)=0
+        rw [h.2 i,map_zero]
+    | diagonallyImplicit => trivial
+    | singlyDiagonallyImplicit =>
+        obtain ⟨γ,hγ,hd⟩ := h.2
+        refine ⟨f γ,(hγ.map f).ne_zero,?_⟩
+        intro i
+        change f (A i i)=f γ
+        rw [hd i]
+
+/-- To prove a stage lower bound over arbitrary nonzero commutative rings
+it suffices to prove it over algebraically closed fields of characteristic
+zero and of prime characteristic greater than the requested order. The
+unit-diagonal version of SDIRK is included. -/
+theorem ring_shape_transfer {R : Type u} [CommRing R] [Nontrivial R]
+    {s p : ℕ} {shape : TableauShape} (A : Matrix (Fin s) (Fin s) R) (b : Fin s→R)
+    (hA : shape.holdsUnit A) (hb : HasOrder p A b) :
+    ∃ q : ℕ, (q.Prime ∨ q=0) ∧ (q=0 ∨ p<q) ∧
+      ∀ (L : Type u) [Field L] [CharP L q] [IsAlgClosed L],
+        ∃ A' : Matrix (Fin s) (Fin s) L, ∃ b', shape.holds A' ∧ HasOrder p A' b' := by
+  obtain ⟨M,hM⟩ := Ideal.exists_maximal R
+  let : M.IsMaximal := hM
+  let K := R ⧸ M
+  let : Field K := Ideal.Quotient.field M
+  let f : R→+*K := Ideal.Quotient.mk M
+  let q := ringChar K
+  have hq := CharP.char_is_prime_or_zero K q
+  have hp := hb.map f
+  refine ⟨q,hq,?_,fun L _ _ _=>?_⟩
+  · by_cases hz : q=0
+    · exact Or.inl hz
+    · right
+      by_contra hn
+      have hu := hp.hasQuadratureOrder.isUnit (Nat.pos_of_ne_zero hz) (Nat.le_of_not_gt hn)
+      rw [CharP.cast_eq_zero K q] at hu
+      exact hu.ne_zero rfl
+  · exact field_shape_transfer hq (A.map f) (f∘b) (TableauShape.mapUnit hA f) hp
 
 /-- All cases of a finite menu share a single prime threshold. Taking
 all widths up to any known characteristic-zero upper bound gives

@@ -220,8 +220,9 @@ entire D(1) chart, not nonlinear lifting by other means.
 For a prescribed common nilpotent $\gamma$ over a nonzero
 commutative unital ring with $6!$ invertible, a method of exact order
 six exists with $r+6$ stages whenever $\gamma^r=0$ and $3\le r\le17$.
-In particular, for a cube-zero diagonal the unrestricted minimum
-is between seven and nine (seven is already attained if $\gamma^2=0$).
+In particular, the construction gives nine stages for a cube-zero
+diagonal; the sharper eight-stage construction is given below (seven
+is already attained if $\gamma^2=0$).
 The lower bound remains the residue-field ERK lower bound. This is an
 exact-arithmetic construction, not a Lean certificate; the exponent
 cutoff here records how far the construction has been verified.
@@ -298,3 +299,44 @@ generated literal coefficients need not be stored twice. The two
 calculations share the same derivative engine. The expanded
 $r=2$ witness is not needed for the already sharp seven-stage
 square-zero result.
+
+### Cube-zero improvement: eight stages
+
+The order-six upper bound for a prescribed cube-zero common diagonal
+can be reduced from nine to eight over every nonzero commutative
+unital ring with $6!$ invertible. The unrestricted interval for
+$\gamma^3=0$, $\gamma^2\ne0$ is now **7–8**. The square-zero
+minimum seven is unaffected.
+
+Duplicate only the first explicit stage of the paid seven-stage
+order-six seed. At degree zero redistribute every original tap
+into that stage, and its output weight, between the duplicate stages
+in proportions $(2,-1)$. The two base stage weight vectors agree.
+Prescribe the first-order tap from the second copy into the first
+to be $+1$. The first-order linear system is consistent with this
+constraint and paid denominators after the 19-local correction.
+
+Redistributing the first-order taps of physical stage four between
+the two copies does not change the first-order equations. Under that
+one-dimensional redistribution, the full second-order compatibility
+vector starts in a single direction. In the fixed elimination order
+of the replay, the component tagged `(((()))()())` starts at
+$192083/4500$ and has slope $9/50$. Moving by $-192083/810$ annihilates
+all the compatibility residuals. The second-order equations then
+have a paid solution. A second witness uses the base proportions
+$(2/3,1/3)$, the first-order tap $-1$, and the analogous
+redistribution $569689/7290$.
+
+Run `node generate-eight-stage-cube-zero.cjs` to construct both
+three-coefficient tableaux and `node verify-eight-stage-cube-zero.cjs`
+to verify the two literal witnesses independently. The generated
+and stored coefficient lists agree exactly. All 37 order equations
+hold over $\mathbb Z[1/30][z]/(z^3)$, all eight diagonals are $z$,
+and the next cleared tall defect has constant term $-10/3$.
+Substituting $z=\gamma$ proves the assertion, including over allowed
+positive characteristics. These are exact-arithmetic certificates,
+not Lean certificates. The chosen second corrections do not lift
+through the next jet degree; this is not an obstruction to other
+eight-stage tableaux over fourth-power-zero rings. The seven-stage
+problem remains open, and the $r+6$ construction for $4\le r\le17$
+is unchanged.

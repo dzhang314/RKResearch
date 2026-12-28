@@ -1,5 +1,10 @@
 # Sharp upper bound: algebraic circuit core
 
+**Current status:** the sharp real and algebraically closed characteristic-zero
+upper and lower coefficient is Lean-certified. The initial milestone descriptions
+below are historical; later sections record the full construction, domain
+transfer, and the new written rational-clock improvement.
+
 This formalizes the local square-circuit construction in
 Marlon Moenius, *The stage threshold for real explicit Runge–Kutta methods of high order, with rates*,
 [Zenodo 25683014](https://doi.org/10.5281/zenodo.25683014), Section 4.
@@ -555,3 +560,113 @@ The seven additional audited entries include
 `polynomial_same_characteristic`, `shape_same_characteristic`,
 `field_shape_transfer` and `ring_shape_transfer`. All 27 entries
 passed the same three Lean pins.
+
+### Rational-clock circuit: half-density spectral recovery (written proof)
+
+The sharp real construction uses a sparse trace in a Chebyshev basis
+to obtain about d² input degrees from d sampling sites. For rational
+coefficients there is a simpler alternative which obtains
+\(L=d(d+1)/2\) input degrees and allows **every** monic split feedback
+polynomial of degree d. Its resulting ordinary ERK and DIRK stage
+budget has leading coefficient \(2/3\), compared with the previous
+rational upper coefficient \(4/3\). The sharp real lower coefficient
+\(\sqrt{2}/3\) is unchanged. This argument is written and exactly
+replayed locally; its weighted circuit and rank proof are not yet
+Lean-certified.
+
+Choose rational sites \(x_1<\cdots<x_d\) and nonzero rational weights
+\(w_i\). For ordinary polynomials define
+\[
+  \varphi(P)\coloneqq\sum_{i=1}^d w_i P^{(d)}(x_i).
+\]
+Consider the square matrix with rows \(m=0,\ldots,L-1\) and columns
+\((j,k)\) for \(0\le j<d\), \(0\le k\le j\),
+\[
+  M_{m,(j,k)}=\sum_{i=1}^d w_i x_i^k(m)_j x_i^{m-j}.
+\]
+Terms with \(m<j\) are zero. We will show that the determinant, as a
+polynomial in the weights, is not identically zero. This is the
+step which allows all of the feedback clocks to be rational.
+
+Factor M as V C, with \(V_{m,(i,j)}=(m)_j x_i^{m-j}\), and
+\(C_{(i,j),(r,k)}=\delta_{jr}w_i x_i^k\).
+In the Cauchy–Binet expansion, a nonzero term must select exactly
+j+1 sites in each derivative block j. Examine the coefficient of
+\(w_1^d w_2^{d-1}\cdots w_d\). Site 1 must be selected in every
+block; site 2 must then be selected in every block except j=0;
+continuing inductively, block j selects exactly sites 1 through j+1.
+Thus there is a unique contributing selection. Its C minor, after
+removing the weights, is a product of nonsingular ordinary
+Vandermonde matrices.
+
+Its V minor is also nonsingular. A null vector of the transposed
+minor would be a polynomial G of degree below L with
+\(G^{(j)}(x_i)=0\) for \(i\le j+1\). At the first site G has at least
+d zeros counted with multiplicity. At each successive differentiation,
+Rolle's theorem retains all but at most one of the accumulated zeros
+in the previous interval, and the next site contributes d-r new
+zeros counted with multiplicity to \(G^{(r)}\), for r=1,…,d−1.
+The new site is strictly outside that interval. Consequently
+\(G^{(d-1)}\) has at least \(L-(d-1)\) zeros, but degree at most
+\(L-d\). If that derivative vanishes identically, the original
+multiplicity d at the first site already implies G=0. This proves
+nonsingularity. The coefficient of the indicated weight monomial
+is therefore nonzero. Each weight occurs with degree at most d in
+det M; by interpolation there is a nonzero evaluation on the Cartesian
+grid \(\{1,\ldots,d+1\}^d\). In particular the sites and weights may
+all be chosen rational, with positive integer weights.
+
+Now prescribe an arbitrary monic polynomial \(U_t\) of degree d
+having d distinct nonzero rational roots for each batch t, with
+the root sets pairwise disjoint. Solve with this same matrix M
+for polynomials \(F_{t,0},\ldots,F_{t,d-1}\), of respective degrees
+at most \(0,\ldots,d-1\), such that
+\[
+  \sum_{i=1}^d w_i\left[
+     U_t(x_i)G^{(d)}(x_i)
+       +\sum_{j=0}^{d-1}F_{t,j}(x_i)G^{(j)}(x_i)
+   \right]=0
+\]
+for every G of degree below L. This is an ordinary nonsingular
+rational linear system. Set \(F_{t,d}=U_t\).
+The existing differential-table normal-order conversion works
+termwise with weights: it gives a monic Recovery relation with
+clock coefficients equal to the negatives of the lower coefficients
+of \(U_t\). It does not require the differential operators for
+different batches to lie in a common pencil.
+
+The terminal readout also works with weights: the shifted-clock
+moments separate the values \(w_i G^{(j)}(x_i)\), so nonzero weights
+allow exactly the same interpolation and multiplicity argument.
+The coefficientwise state circuit and its conversion to physical
+scalar sites then proceed unchanged. Choose the roots of \(U_t\)
+to be, for example, consecutive positive integers, disjoint across
+the batches. All circuit coefficients are rational. The budget
+condition is \(N+w+d\le d(d+1)/2+2\), and the circuit has
+\((w+2d-1)d\) sites.
+
+For a dense lift to order n with jump r, choose the least positive
+integer d with \(n+r-2\le d(d-1)/2\); the existing lift requires
+\(N=n+1, w=r-1\). For r>1 its cost is
+\(n+(r+2d-2)d\); for r=1 the direct lift costs n.
+Use the existing backwards schedule \(r=\Theta(n^{3/4})\).
+Then \(d=\sqrt{2n}+O(n^{1/4})\) and the lift cost is
+\(r\sqrt{2n}+O(rn^{1/4})\). Summing along the decreasing schedule,
+comparison with the integral of \(\sqrt{2n}\) gives dense cost
+at most \((2\sqrt{2}/3)n^{3/2}+O(n^{5/4})\).
+The reflected endpoint construction uses two dense half-order
+programs and p interpolation stages, so the ordinary order-p cost
+over the rationals is at most
+\[
+  \frac{2}{3}p^{3/2}+O(p^{5/4}).
+\]
+This applies to every characteristic-zero field, by coefficient
+mapping, and every rational algebra. It does not yet yield a
+uniform upper over rings for which only p! is invertible.
+
+The independent checker `rational-weighted-circuit-check.py`
+replays the Birkhoff determinants for d=2,…,10 and solves and
+checks eighteen full rational differential annihilator systems with
+two different split feedback polynomials per d. It verifies
+\(M N=\mathrm{den}\,R\) with integer arithmetic, not floating-point
+residuals. The argument above is independent of these finite checks.

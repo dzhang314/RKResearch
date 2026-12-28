@@ -509,3 +509,44 @@ The 4.34.1 and 4.37.1 exported-module audits report only the standard
 all six theorems. This is a native local lemma, not a
 formalization of the mixed-pivot lemma, quantitative counting
 argument, or sharp asymptotic theorem.
+
+### Ambient primary-block layer
+
+[PrimaryCommutator.lean](../../lean/RKCert/ReviewedNative/Chronological/PrimaryCommutator.lean)
+formalizes the remaining algebra at the end of weak Lemma 5.3,
+conditional only on a primary splitting and the three residual
+vanishings. In an arbitrary ring let \(P^2=P\), \(P+R=1\),
+\(BP=PB\), \(B^NP=0\), and \(DBR=RBD=R\). For
+\(Q=[X,B]-B^2\), suppose
+\[
+ QB^mP=PB^mQ=0\quad(m\ge r),\qquad
+ PB^hQB^kP=0\quad(h+k\ge r).
+\]
+The right mixed block \(S_m=RXB^mP\) then satisfies
+\(S_{m+1}=BS_m\); \(D\) reverses this recurrence and
+eventual nilpotence gives \(S_m=0\). The left mixed block
+follows from the same theorem in the opposite ring, with
+the sign of \(X\) reversed. The sandwich Leibniz identity
+gives the remaining diagonal block. Thus in the **ambient**
+ring,
+\[
+ [X,(BP)^m]=m(BP)^{m+1}\qquad(m\ge r+1).
+\]
+For diagonal \(X\) over an integral domain with \(r+1\ne0\),
+the preceding native coordinate lemma now yields
+\((BP)^{r+2}=0\).
+The backwards zero-propagation lemma is shared with the
+scalar proof in DiagonalCommutatorTail. No Jordan-form
+or spectral theorem is used for these identities.
+
+This establishes the algebraic exit of weak Lemma 5.3; the
+construction and functoriality of the primary projection,
+the induction on mixed pivots that establishes the
+residual vanishings, and the rank/counting argument still
+require separate formalization.
+
+Both modules, including the shared back-propagation lemma, were
+built and imported on Lean 4.34.1, 4.36.0, and 4.37.1 with
+matching mathlib revisions listed above. The imported-module
+audit of all thirteen public theorems reported only subsets of
+the three standard axioms.

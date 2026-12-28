@@ -7,6 +7,20 @@ import Mathlib.Algebra.Ring.Basic
 
 namespace RKResearch.Certified
 
+/-- A backwards zero-propagation rule for an eventually zero sequence. -/
+theorem eventual_zero_of_backward_step {A : Type*} [Zero A] (f : ℕ → A) (r N : ℕ)
+    (h : ∀ n ≥ r, f (n+1)=0 → f n=0) (hz : ∀ n ≥ N, f n=0) :
+    ∀ n ≥ r, f n=0 := by
+  have back (k : ℕ) : ∀ n ≥ r, f (n+k)=0 → f n=0 := by
+    induction k with
+    | zero => simp
+    | succ k ih =>
+      intro n hn he
+      apply h n hn
+      exact ih (n+1) (by omega) (by simpa [Nat.add_assoc, Nat.add_comm 1 k] using he)
+  intro n hn
+  exact back N n hn (hz (n+N) (by omega))
+
 /-- An eventually zero scalar sequence with a first-order commutator
 recurrence vanishes at every index where the recurrence starts, unless
 the scalar difference itself is zero. -/
@@ -17,17 +31,12 @@ theorem scalar_commutator_tail {K : Type*} [CommRing K] [IsDomain K]
     d * a r = 0 := by
   by_cases hd : d = 0
   · simp [hd]
-  have back (k : ℕ) : ∀ m ≥ r, a (m+k) = 0 → a m = 0 := by
-    induction k with
-    | zero => simp
-    | succ k ih =>
-      intro m hm hz
-      have hn : a (m+1) = 0 :=
-        ih (m+1) (by omega) (by simpa [Nat.add_assoc, Nat.add_comm 1 k] using hz)
+  have hz := eventual_zero_of_backward_step a r N
+    (fun m hm hn => by
       have he := h m hm
       rw [hn, mul_zero] at he
-      exact (mul_eq_zero.mp he).resolve_left hd
-  rw [back N r le_rfl (hzero (r+N) (by omega)), mul_zero]
+      exact (mul_eq_zero.mp he).resolve_left hd) hzero
+  rw [hz r le_rfl, mul_zero]
 
 /-- A diagonal commutator acts by scalar multiplication on each matrix
 entry. Eventual nilpotence of the power sequence therefore allows the

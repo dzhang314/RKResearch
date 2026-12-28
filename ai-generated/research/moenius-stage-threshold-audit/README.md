@@ -956,3 +956,22 @@ i+c+c_0(2H+3J+8)
 \]
 when that grade lies within the window. All 285 combined audit
 entry points pass the three Lean pins, with standard axioms only.
+
+### Complete weak one-window fee estimate
+
+[PathClosureBudget.lean](../../lean/RKCert/ReviewedNative/Chronological/PathClosureBudget.lean)
+constructs the two path-closure spaces with a bounded clock cost.
+Their zero-cost arrows give all the required invariant-space
+conditions, their clock loops give nested boundary growth, and
+the sum of clock escape dimensions telescopes to the dimension
+increment. It also proves the pure integer count of the middle
+segment without either stop type (at least two marks per interior
+step, with the two boundary losses). The complete theorem
+`window_fee_bound` selects the first V stop, last earlier D stop,
+and minimum candidate fee, capped at two. For J=3, it returns
+\(\phi\le2\) and \((T-27)\phi\le\mathcal N\); when \(\phi<2\) it
+constructs the actual pair of subspaces in the window with fee
+\(\phi\). This is the weak version of Lemma 11.4, using the
+conservative 13-grade reserve. All 300 combined audit entries
+pass the three Lean pins. Staggered gluing and the ultimate
+global counting proof remain.

@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.MulticellPathBound
+import RKCert.ReviewedNative.Chronological.PathClosureBudget
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -306,3 +306,19 @@ import RKCert.ReviewedNative.Chronological.MulticellPathBound
 #print axioms RKResearch.Certified.Graded.Chronological.multicell_prefix_join
 #print axioms RKResearch.Certified.Graded.Chronological.multicell_join
 #print axioms RKResearch.Certified.Graded.Chronological.multicell_path_bound
+
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_base
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_mono
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_arrow
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_invariants
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_clock
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_contained
+#print axioms RKResearch.Certified.Graded.Chronological.clockEscape_sum_bound
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_escape_budget
+#print axioms RKResearch.Certified.Graded.Chronological.no_stop_middle_marks
+#print axioms RKResearch.Certified.Graded.Chronological.exists_small_fee
+#print axioms RKResearch.Certified.Graded.Chronological.windowMarks_add
+#print axioms RKResearch.Certified.Graded.Chronological.windowMarks_sum
+#print axioms RKResearch.Certified.Graded.Chronological.pathClosure_pair
+#print axioms RKResearch.Certified.Graded.Chronological.closureFee_sum
+#print axioms RKResearch.Certified.Graded.Chronological.window_fee_bound

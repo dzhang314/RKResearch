@@ -4,8 +4,8 @@
 lower bound is now kernel-checked in Lean 4.34.1, 4.36.0 and 4.37.1.
 This is a formalization and extension of the lower argument in
 [Marlon Moenius's stage-threshold preprint](https://doi.org/10.5281/zenodo.25683014),
-especially its Section 11. The quantitative remainder exponent in the
-written audit is **not** asserted by this certificate.
+especially its Section 11. The explicit polynomial threshold below also
+certifies the lower remainder exponent 1/15, with a conservative constant.
 
 For every rational ε > 0 there is an integer p₀, depending only on ε,
 such that for every p ≥ p₀ and every n-stage lower-triangular RK tableau
@@ -29,7 +29,7 @@ The public entry points are in
 - `RKResearch.Certified.Graded.Chronological.paidWord_sharp_asymptotic_ring`
 - `RKResearch.Certified.Graded.Chronological.paidWord_sharp_asymptotic_field`
 
-The remaining finite-accuracy theorem in
+The finite-accuracy theorem in
 [SharpFinite.lean](../../lean/RKCert/ReviewedNative/Chronological/SharpFinite.lean)
 is stronger than just the limiting statement in that it exposes the
 order threshold through elementary inequalities. For h ≥ 120, once
@@ -37,10 +37,27 @@ these inequalities hold,
 
     n ≥ (1 - 120/h) Σ(p),
 
-where Σ(p) = Σ_{j=0}^{p-1} floor(sqrt(min(j+1,p-j))). The threshold in
-SharpLimit is intentionally conservative: it proves the leading
-coefficient first rather than reproducing the preprint's optimized
-remainder rate.
+where Σ(p) = Σ_{j=0}^{p-1} floor(sqrt(min(j+1,p-j))). The original threshold in SharpLimit is intentionally conservative.
+The improved accounting in
+[SmallArea.lean](../../lean/RKCert/ReviewedNative/Chronological/SmallArea.lean)
+counts the grades themselves and thereby bounds the small-group loss by
+8hB³, eliminating the extra group-width factor.
+
+The quantitative theorem in
+[SharpRate.lean](../../lean/RKCert/ReviewedNative/Chronological/SharpRate.lean)
+is an explicit two-parameter bound over every nonzero commutative
+unital ring: for integers h ≥ 260 and p ≥ 2⁵⁰ h¹⁵,
+
+    2(1 - 130/h)² p³ ≤ 9 n².
+
+The entry point is
+`RKResearch.Certified.Graded.Chronological.rk_sharp_rate_ring`.
+Taking h = floor((p/2⁵⁰)^(1/15)) for sufficiently large p gives
+n ≥ (√2/3) p^(3/2) - O(p^(3/2-1/15)), uniformly in the coefficient ring.
+The threshold is intentionally very large, and is not intended as a
+practical finite-order bound. The certificate is the explicit rational
+inequality, which implies the stated asymptotic rate without needing
+an analytic asymptotic library.
 
 The formal proof uses actual coordinate pivots of the two paid word
 flags, weak lower-triangular path/escape bounds, disjoint grade groups,
@@ -52,7 +69,7 @@ triangularity. This is why no ordered-field assumption is needed.
 
 The combined audit
 [AuditMoeniusTriangularCore.lean](../../lean/AuditMoeniusTriangularCore.lean)
-checks 607 imported declarations. All three tested Lean versions report
+checks 616 imported declarations. All three tested Lean versions report
 only the standard axioms `propext`, `Classical.choice`, and
 `Quot.sound` (or subsets thereof), without `sorryAx`.
 

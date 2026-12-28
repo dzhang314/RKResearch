@@ -1,5 +1,6 @@
 module
 public import RKCert.ReviewedNative.Chronological.GlobalFinish
+public import RKCert.ReviewedNative.Chronological.SmallArea
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
 
@@ -13,13 +14,13 @@ variable {K : Type*} [Field K] {n : ℕ}
 /-- Fixed-accuracy global lower bound. The only size assumptions are
 explicit elementary inequalities in the order. No sign requirement
 on tableau coefficients, and no strict-triangularity requirement. -/
-theorem paidWord_sharp_stage_finite {p : ℕ} {A : Matrix (Fin n) (Fin n) K} {b : Fin n→K}
+theorem paidWord_sharp_stage_finite_cubic {p : ℕ} {A : Matrix (Fin n) (Fin n) K} {b : Fin n→K}
     (hord : RKResearch.Certified.Graded.HasACWordOrder p A b)
     (hA : A.IsLowerTriangular) (h B : ℕ) (hh : 120≤h)
     (hB : h≤B) (hBig : scaleGroup h≤B) (hscale : 32*scaleGroup h*h*h*h≤B)
     (hp : 0<p) (hc : scaleCells h+1≤p)
     (hAreaPos : 0<visibleRootSum p) (harea : h*h*p≤visibleRootSum p)
-    (hdiscard : h*(2*B*B)*(scaleGroup h*(B+scaleGroup h))+h*scaleGroup h*Nat.sqrt p≤visibleRootSum p) :
+    (hdiscard : 8*h*B^3+h*scaleGroup h*Nat.sqrt p≤visibleRootSum p) :
     (1-120/(h:ℚ))*(visibleRootSum p:ℚ)≤(n:ℚ) := by
   let D := paidWordDefect A b p
   let V := acWordSpace A
@@ -105,11 +106,11 @@ theorem paidWord_sharp_stage_finite {p : ℕ} {A : Matrix (Fin n) (Fin n) K} {b 
       rw [Finset.sum_coe_sort Jg (groupBase p G)]
       exact keptGroupBase_le_twice_area p h B G qg marks hBig (by omega) (hqg.trans (Nat.sub_le _ _))
     have hbase_ge : h*areaN≤(h+1)*base+3*areaN := by
-      have he := actual_kept_group_area D V hD hV p h B G (by omega) hG hp hB hBig hscale
-      change h*areaN≤(h+1)*(∑ u∈Jg,groupBase p G u)+2*n+h*(2*B*B)*(G*(B+G))+h*G*Nat.sqrt p at he
+      have he := actual_kept_group_area_cubic D V hD hV p h B G (by omega) hG hp hB hBig hscale
+      change h*areaN≤(h+1)*(∑ u∈Jg,groupBase p G u)+2*n+8*h*B^3+h*G*Nat.sqrt p at he
       rw [←Finset.sum_coe_sort Jg (groupBase p G)] at he
-      change h*areaN≤(h+1)*base+2*n+h*(2*B*B)*(G*(B+G))+h*G*Nat.sqrt p at he
-      change h*(2*B*B)*(G*(B+G))+h*G*Nat.sqrt p≤areaN at hdiscard
+      change h*areaN≤(h+1)*base+2*n+8*h*B^3+h*G*Nat.sqrt p at he
+      change 8*h*B^3+h*G*Nat.sqrt p≤areaN at hdiscard
       omega
     have hbaseF : (1-4/(h:ℚ))*S≤(base:ℚ) := by
       have he : (h:ℚ)*S≤((h:ℚ)+1)*(base:ℚ)+3*S := by
@@ -304,6 +305,34 @@ theorem paidWord_sharp_stage_finite {p : ℕ} {A : Matrix (Fin n) (Fin n) K} {b 
     have h0 : 0≤120/(h:ℚ) := div_nonneg (by norm_num) hhp.le
     change (1-120/(h:ℚ))*S≤_
     nlinarith only [h',mul_nonneg h0 hS.le]
+
+/-- The original conservative fixed-accuracy statement is retained as
+a corollary of the improved cubic discarded-area estimate. -/
+theorem paidWord_sharp_stage_finite {p : ℕ} {A : Matrix (Fin n) (Fin n) K} {b : Fin n→K}
+    (hord : RKResearch.Certified.Graded.HasACWordOrder p A b)
+    (hA : A.IsLowerTriangular) (h B : ℕ) (hh : 120≤h)
+    (hB : h≤B) (hBig : scaleGroup h≤B) (hscale : 32*scaleGroup h*h*h*h≤B)
+    (hp : 0<p) (hc : scaleCells h+1≤p)
+    (hAreaPos : 0<visibleRootSum p) (harea : h*h*p≤visibleRootSum p)
+    (hdiscard : h*(2*B*B)*(scaleGroup h*(B+scaleGroup h))+h*scaleGroup h*Nat.sqrt p≤visibleRootSum p) :
+    (1-120/(h:ℚ))*(visibleRootSum p:ℚ)≤(n:ℚ) := by
+  let G := scaleGroup h
+  have hG : 4≤G := by
+    unfold G scaleGroup
+    have hT : 27<scaleT h := scaleT_pos h (by omega)
+    have hW := scaleWindows_pos h
+    have he := Nat.le_mul_of_pos_left (scaleT h) hW
+    omega
+  have hGB : 4*B≤G*(B+G) := by
+    calc
+      4*B≤G*B := Nat.mul_le_mul_right _ hG
+      _≤G*(B+G) := Nat.mul_le_mul_left _ (by omega)
+  have h' : 8*h*B^3≤h*(2*B*B)*(G*(B+G)) := by
+    calc
+      _=h*(2*B*B)*(4*B) := by ring
+      _≤_ := Nat.mul_le_mul_left _ hGB
+  exact paidWord_sharp_stage_finite_cubic hord hA h B hh hB hBig hscale hp hc hAreaPos harea
+    ((Nat.add_le_add_right h' _).trans hdiscard)
 
 end
 end RKResearch.Certified.Graded.Chronological

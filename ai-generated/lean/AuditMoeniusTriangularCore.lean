@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.SharpLimit
+import RKCert.ReviewedNative.Chronological.SharpRate
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -631,3 +631,12 @@ import RKCert.ReviewedNative.Chronological.SharpLimit
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_asymptotic_field
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_asymptotic_ring
 #print axioms RKResearch.Certified.Graded.Chronological.rk_sharp_asymptotic_ring
+#print axioms RKResearch.Certified.Graded.Chronological.smallGroups_weight_sum
+#print axioms RKResearch.Certified.Graded.Chronological.kept_groups_weight_lower_cubic
+#print axioms RKResearch.Certified.Graded.Chronological.actual_kept_group_area_cubic
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_stage_finite_cubic
+#print axioms RKResearch.Certified.Graded.Chronological.scaleGroup_pow_bound
+#print axioms RKResearch.Certified.Graded.Chronological.sharp_stage_rate_sizes
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_rate_field
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_rate_ring
+#print axioms RKResearch.Certified.Graded.Chronological.rk_sharp_rate_ring

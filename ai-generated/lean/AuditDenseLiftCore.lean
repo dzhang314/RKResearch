@@ -7,6 +7,7 @@ import RKCert.ReviewedNative.Chronological.GradedBridge
 import RKCert.ReviewedNative.Chronological.DenseProbe
 import RKCert.ReviewedNative.Chronological.DenseStageProgram
 import RKCert.ReviewedNative.Chronological.DenseCircuit
+import RKCert.ReviewedNative.Chronological.DenseSchedule
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -194,3 +195,13 @@ import RKCert.ReviewedNative.Chronological.DenseCircuit
 #print axioms RKResearch.Certified.Graded.DenseLift.validDense_append
 #print axioms RKResearch.Certified.Graded.DenseLift.validDense_step
 #print axioms RKResearch.Certified.Graded.DenseLift.validDense_square_lift
+#print axioms RKResearch.Certified.Graded.DenseLift.denseJump
+#print axioms RKResearch.Certified.Graded.DenseLift.denseJump_bounds
+#print axioms RKResearch.Certified.Graded.DenseLift.denseDimension
+#print axioms RKResearch.Certified.Graded.DenseLift.denseDimension_budget
+#print axioms RKResearch.Certified.Graded.DenseLift.denseLiftCost
+#print axioms RKResearch.Certified.Graded.DenseLift.denseCost
+#print axioms RKResearch.Certified.Graded.DenseLift.DenseExists
+#print axioms RKResearch.Certified.Graded.DenseLift.DenseExists.cast
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_validDense_cost
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_denseCost

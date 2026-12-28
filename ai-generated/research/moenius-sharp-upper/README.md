@@ -166,9 +166,62 @@ modules.
   exact certified stage counts for every admissible lift, while
   preserving the polynomial degree and zero-origin properties.
 
-It remains to formally handle the iterated dense and reflected
-linear endpoint schedules.
+- `DenseSchedule`: a backward integer schedule with jumps on the
+  scale n^(3/4), exact even circuit dimensions, and recursive
+  stage budget `denseCost n`. The all-order theorem
+  `exists_erk_denseCost` gives an actual strictly lower triangular
+  real tableau satisfying the ordinary rooted-tree order
+  conditions at every n. No asymptotic inequality is a dependency
+  of that theorem.
+
+The reflected linear program, its endpoint realization, and the
+matching sharp asymptotic upper bound remain to be formalized.
 No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 186 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 196 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+
+
+## Quantitative estimate for the new certified dense schedule
+
+This estimate is written mathematics, not yet a Lean theorem. The
+underlying integer recurrence and its actual real-tableau existence
+theorem are Lean-certified.
+
+For a target degree n > 0 set
+\[
+r=\min(\lfloor n/2floor+1,\max(1,\lfloor\sqrt{n\lfloor\sqrt nfloor}floor)),
+\qquad w=r-1,\qquad d=2\left\lfloor\frac{\lfloor\sqrt{n+w}floor+3}{2}ightfloor .
+\]
+The recursion reduces n to n-r, charging n stages when r=1 and
+otherwise n+(r-1+2d-1)d stages. The sharpened local input degree is
+N=n+1, rather than the more generous original k+2R.
+
+For n at least 16 the cap does not reduce the square-root jump,
+and n^(3/4)/2 <= r <= n^(3/4): indeed
+floor(sqrt(n)) >= (3/4)sqrt(n) and the remaining floor loses at
+most one. Also d <= sqrt(n+r)+3 <= sqrt(n)+r/(2sqrt(n))+3
+<= 2sqrt(n). Hence the cost of this lift is at most
+r sqrt(n)+13n, using r^2/(2sqrt(n)) <= n/2 and r <= n.
+Replacing the right rectangle r sqrt(n) by the integral of sqrt(t)
+from n-r to n increases the upper estimate by at most
+r^2/sqrt(n) <= n. Thus each lift costs at most its integral plus
+14n.
+
+For every dyadic range [2^e,2^(e+1)), e >= 4, there are at most
+1+2*2^(e/4) <= 3*2^(e/4) starting degrees, since all but the last
+jump in the range remain separated by at least 2^(3e/4)/2.
+Summing these degrees over the ranges gives less than 12 n^(5/4)
+(the geometric ratio for summing backwards is 2^(-5/4) < 1/2).
+The remaining tail with degree less than 16 costs at most 249
+by the finite recurrence. In particular for all n >= 16,
+\[
+\texttt{denseCost}(n)\le \frac23 n^{3/2}+176n^{5/4}.
+\]
+The leading term is the desired dense-predictor coefficient 2/3.
+The constants here are deliberately elementary, not optimized;
+this estimate alone does not prove the sharper ordinary endpoint
+coefficient sqrt(2)/3. Numerical examples of the integer schedule
+are 352 stages at n=20, 44,118 at n=1,000, and 22813923448 at
+n=10,000,000. These bounds are asymptotic constructions, not
+competitive finite-order minima.

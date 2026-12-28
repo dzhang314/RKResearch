@@ -36,9 +36,11 @@ Lean-certified.
 The [large-field Ketcheson extension](research/ketcheson-large-field-upper/README.md)
 also gives the rational construction's upper \(N=\lfloor(2/3)p^{3/2}+3p\rfloor\)
 over fields of characteristic greater than \(p\) with cardinality
-greater than \(\max\{n(n+1)/2+1,2N+n+1\}\), where
-\(n=\lfloor(p-1)/2\rfloor\). This is a written adaptation with 44 exact
-small-prime tableau replays, not a Lean certificate. A separate
+greater than \(2N+n+1\), where
+\(n=\lfloor(p-1)/2\rfloor\). The same upper holds over semilocal
+rings with \(p!\) invertible and all residue fields exceeding that
+threshold. This is a written adaptation with 44 exact prime-field
+and 44 prime-square tableau replays, not a Lean certificate. A separate
 [specialization argument](research/moenius-stage-threshold-audit/README.md#specialization-of-the-sharp-upper-to-residue-rings)
 transfers the sharp real algebraic upper to infinitely many prime
 fields at each fixed order and all their prime-power residue rings,

@@ -1,7 +1,8 @@
 # Large finite-field extension of the Ketcheson upper bound
 
 **Status:** written proof adaptation with independent exact rooted-tree
-verification of 44 generated tableaux at small prime fields. Not a
+verification of 44 generated tableaux over prime fields and 44 over
+prime-square residue rings. Not a
 Lean certificate. The original construction and stage count are
 [Ketcheson's nonlinear proof](https://github.com/ketch/high-order-RK-AI/blob/f399ff8e83a7cedc0bdcd4ced1b50e5b10e698c3/realization/nonlinear/PROOF.md)
 at revision f399ff8e83a7cedc0bdcd4ced1b50e5b10e698c3, steps 1–7,
@@ -14,10 +15,10 @@ Let \(p\ge3\), \(n=\lfloor(p-1)/2\rfloor\) and
 \(N=\lfloor(2/3)p^{3/2}+3p\rfloor\). Every field \(K\) of
 characteristic zero or greater than \(p\), with cardinality
 \[
- |K|>\max\{n(n+1)/2+1,\;2N+n+1\},
+ |K|>2N+n+1,
 \]
 admits an explicit tableau of ordinary order at least \(p\) with
-at most \(N\) stages. In particular, \(|K|>4p^2\) suffices.
+at most \(N\) stages. The sufficient field size is \(O(p^{3/2})\).
 The same upper bound applies to DIRK, with zero diagonal.
 For admissible finite fields in this range this improves the
 previous universal leading upper coefficient from \(4/3\) to
@@ -51,10 +52,22 @@ nonzero polynomial over \(K\), of total degree \(f\).
 Choose a single \(\nu\) for the entire generation by multiplying
 one such determinant at each needed front, together with the
 nonzero linear form \(\psi_1(t)\) for the \(q=0\) initial layer.
-The product has total degree at most \(n(n+1)/2+1\).
-The elementary polynomial nonvanishing lemma (proved by
-induction on the number of variables using the univariate root
-bound) assures a choice over \(K\).
+At the first occurrence of front \(f\), the layer index is
+\(f+r_f-1\), so the rows of the determinant can be grouped by
+\(s=0,\ldots,r_f-1\). For a common integral shift \(L\), the entry
+in column \(d\) of such a row is a scalar multiple of
+\(\nu_{d+s+L}\). A fixed variable \(\nu_x\) occurs in at most
+\(r_f\) columns (namely \(d=x-s-L\) in range). Each monomial of
+the determinant therefore has degree at most \(r_f\) in that
+variable, regardless of cancellations. The product of the front
+determinants and the possible initial factor has separate degree
+at most \(1+\sum_{f=1}^{n}r_f\). By step 4 of the source,
+this is at most \(1+(2\sqrt2/3)(n+1/6)^{3/2}\), hence at most
+\(1+p^{3/2}/3<2N+n+1\).
+The elementary polynomial nonvanishing lemma in separate
+degrees (proved by induction on the number of variables using
+the univariate root bound) assures a choice over \(K\).
+This improves the earlier quadratic total-degree estimate.
 No separate generic moment restriction is required for changing
 the polynomials in a layer to their monic bases.
 
@@ -127,6 +140,68 @@ integers through \(p\) inverted. There is no appeal to analytic
 smooth functions or to polynomial identities deduced from a
 possibly small field's set of points. The stage count is unchanged.
 
+## Extension to semilocal rings
+
+The same stage bound holds for a nonzero commutative unital ring
+\(R\) with finitely many maximal ideals, provided \(p!\) is
+invertible and each maximal residue field has cardinality
+greater than \(2N+n+1\). In particular this includes the
+localization \(\mathbf Z_{(\ell)}\), the \(\ell\)-adic integers,
+and every \(\mathbf Z/\ell^k\) for every eligible prime \(\ell\).
+It also covers composite moduli all of whose prime factors are
+eligible. The argument does not require completeness or
+Hensel lifting of a finished tableau.
+
+At each construction step, make the needed parameter choices
+in each maximal residue field. The Chinese remainder theorem
+lifts these choices simultaneously to \(R\). An element nonzero
+in every maximal residue field is a unit. Therefore all the
+interpolating clock differences, selected normalizations,
+and paid integers are invertible. The generic moment determinant
+can be selected by the same symbolic minor in every residue
+field, hence its lifted value is a unit in \(R\).
+
+More generally, every matrix \(F\) that maps available row
+parameters to the required moments and is surjective in each
+residue field admits a right inverse. Lift the residue right
+inverses simultaneously to a matrix \(S_0\) over \(R\).
+The determinant of \(FS_0\) is a unit because its image is one
+in every residue field. Thus \(S=S_0(FS_0)^{-1}\) gives \(FS=I\).
+In particular, the row equations are solved exactly over \(R\).
+
+The surplus-kernel argument at a nontriangular front must not
+use dimension over \(R\). Instead, work in the free parameter
+module on the selected rows and the origin row. The operator
+\(I-SF\) is a projector onto the exact kernel. In each residue
+field choose a nonzero kernel vector, lift these parameters by
+the Chinese remainder theorem, and project with \(I-SF\).
+The exact null row then has nonzero image in every residue
+field, since the triangular stage rows have unit pivots and
+remain independent there. Its partial-fraction numerator is
+nonzero in every residue field, allowing the next layer's
+clock selection. At free stages, the row coefficients
+satisfying the support constraints and the allowable
+normalization parameter are likewise chosen and lifted from
+the residues, using only the already permitted row parameters.
+
+For the endpoint, lift the interpolation clocks chosen in
+the residues first. The basis row with the required moment
+functional is then obtained over \(R\) by the right inverse.
+The difference between its residue and the desired full-support
+row is a residue kernel vector; lift these differences and
+apply the same kernel projector. Thus the row has the exact
+prescribed moment functional and every required coordinate is
+a unit. The remaining interpolation and probe operations are
+identical ring identities. The Taylor calculation on the
+universal tree-coordinate field uses only the paid integer
+units and the specified interpolation and normalization units,
+so the resulting cleared tree equations hold in \(R\).
+
+This extension is a written proof. The prime-square replay
+below independently tests unit-pivot construction and full
+rooted order on local residue rings, not the general semilocal
+lifting theorem.
+
 ## Exact replay
 
 The included replay imports only the original constructor, not its
@@ -146,5 +221,15 @@ To reproduce, obtain the pinned revision of the original repository,
 then run:
 
     python replay.py /path/to/high-order-RK-AI/realization/checks/cgpt_count_bound_a/code
+
+For the local-ring check, use the same command with the extra
+argument `--prime-power`. It replaces the field inverse-array
+and elimination routines by unit inverses and unit-pivot
+elimination, verifies the actual left inverses and kernel rows,
+and constructs all coefficients afresh modulo the prime squared.
+The 44 successful local-ring tableaux passed the independent
+full-tree test; see [replay-prime-power.txt](replay-prime-power.txt)
+for the seed-group retry counts. The cap is 1,000 attempts per
+seed group for this check.
 
 Requires NumPy and SymPy. No external implementation is vendored.

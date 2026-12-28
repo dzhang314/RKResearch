@@ -113,3 +113,51 @@ for nu in [F(0),F(1,8),F(1),F(2),F(5,2)]:
                 assert results[0]==results[1]
                 spatial_checks+=1
 print(spatial_checks,"exact spatial checks passed")
+
+# Variable damping: direct stages versus independent chronological path
+# formula. The path sum applies also when clocks coincide.
+from itertools import combinations
+from math import prod
+
+def tracking(A,b,h,samples,m):
+    c=mv(A,[1]*len(b))
+    slopes=[]
+    for i, a in enumerate(A):
+        Y=h*dot(a,slopes)
+        t=h*c[i]
+        slopes.append(samples[i]*(Y-t**m)+m*t**(m-1))
+    return h*dot(b,slopes)-h**m
+
+def tracking_paths(A,b,h,samples,m):
+    c=mv(A,[1]*len(b))
+    d=[m*x-y**m for x,y in zip(mv(A,[z**(m-1) for z in c]),c)]
+    return h**m*sum(b[path[-1]]*d[path[0]]*
+        prod(h*samples[i] for i in path)*
+        prod(A[j][i] for i,j in zip(path,path[1:]))
+        for k in range(1,len(b)+1) for path in combinations(range(len(b)),k))
+
+wsA=[[0,0,0],[F(1,2),0,0],[1,0,0]]
+wsb=[F(-1,2),2,F(-1,2)]
+tracking_checks=0
+for _,A,b in rks+[("weak stage order control",wsA,wsb)]:
+    c=mv(A,[1]*len(b))
+    for h in [F(1),F(1,2),F(2,7)]:
+        for m in range(2,5 if len(b)==4 else 3):
+            for lam in [lambda t:F(-2),lambda t:-1-t,
+                        lambda t:-1-t*t,lambda t:-2/(1+t*t)]:
+                samples=[lam(h*x) for x in c]
+                assert tracking(A,b,h,samples,m)==tracking_paths(A,b,h,samples,m)
+                tracking_checks+=1
+for h in [F(1),F(1,2),F(2,7)]:
+    c=mv(wsA,[1]*3)
+    assert tracking(wsA,wsb,h,[-2]*3,2)==0
+    assert tracking(wsA,wsb,h,[-1-h*x for x in c],2)==-h**4/4
+    assert tracking(wsA,wsb,h,[(-1-x)/h for x in c],2)==-h**2/4
+    tracking_checks+=3
+# Independent homogeneous response at h=1 and lambda=-1-t.
+ks=[]
+for a,x in zip(wsA,c):
+    ks.append((-1-x)*(1+dot(a,ks)))
+assert 1+dot(wsb,ks)==0
+tracking_checks+=1
+print(tracking_checks,"exact variable damping checks passed")

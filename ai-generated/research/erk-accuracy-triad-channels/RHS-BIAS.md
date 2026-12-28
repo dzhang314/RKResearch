@@ -76,3 +76,69 @@ five Courant numbers, four grid lengths and four polynomial forcing
 degrees, including the constant/affine tie. This is one structural
 calibration, not a universal statement about grid stability or a new
 intrinsic accuracy score.
+
+## Time-dependent damping: a distinct-clock obstruction
+
+For an explicit method of order at least \(m\ge2\), consider the scalar
+tracking equation
+\[
+y'=\lambda(t)(y-t^m)+mt^{m-1},\qquad y(0)=0.
+\]
+The exact solution is \(t^m\), for every smooth strictly negative
+\(\lambda\). Set \(\Lambda\coloneqq\operatorname{diag}(h\lambda(hc_i))\)
+and \(\mathbf d\coloneqq m A\mathbf c^{\odot(m-1)}-\mathbf c^{\odot m}\).
+Substitution into the stage equations, using the order-\(m\)
+quadrature condition, gives the exact endpoint error
+\[
+y_1-h^m=h^m\mathbf b^\top\!\Lambda(I-A\Lambda)^{-1}\mathbf d.
+\]
+
+**Proposition.** If the abscissae are pairwise distinct, there is
+no such explicit tableau that tracks this solution exactly for every
+smooth strictly negative damping function.
+
+To prove this, fix \(h>0\). Every tuple of strictly negative samples
+at the distinct clocks can be realized by a smooth strictly negative
+function: use \(\lambda(t)=-\sum_i a_i\ell_i(t)^2\), where the
+\(a_i>0\) are the desired magnitudes and the \(\ell_i\) are cardinal
+polynomials at the sample times. They sum to one, so the sum of their
+squares is never zero. The endpoint error, as a polynomial of the
+independent samples, would therefore have to vanish identically.
+
+Expand the inverse as a finite geometric series. For each increasing
+sequence \(i_0<\cdots<i_r\), the coefficient of the corresponding
+square-free monomial in the diagonal entries of \(\Lambda\) is
+\[
+b_{i_r}a_{i_r i_{r-1}}\cdots a_{i_1 i_0}d_{i_0}.
+\]
+The set of indices determines the increasing sequence uniquely.
+Consequently \(d_i=0\) at every stage having a nonzero-weight
+descendant along a path of nonzero tableau entries (including a
+path of length zero). The quadrature condition
+\(\mathbf b^\top\!\mathbf c^{\odot(m-1)}=1/m\) guarantees that
+some such stage has nonzero abscissa. Choose the earliest one. Every
+earlier stage contributing to its row also has a nonzero-weight
+descendant, and therefore has abscissa zero. At the chosen stage the
+defect is then \(-c_i^m\ne0\), a contradiction.
+
+The distinct-clock hypothesis is essential to this argument: with
+repeated abscissae different paths can contribute to the same monomial.
+This theorem concerns universal exact tracking, not a bound on
+convergence order for a fixed ODE.
+
+For a small comparison with constant-operator weak stage order,
+take \(a_{21}=1/2\), \(a_{31}=1\), all other entries zero, and
+\(\mathbf b^\top=(-1/2,2,-1/2)\). This is an order-two tableau;
+\(\mathbf d=(0,-1/4,-1)^\top\) for \(m=2\).
+Here \(A\mathbf d=0\) and \(\mathbf b^\top\!\mathbf d=0\), so
+quadratic tracking is exact for all constant damping. For
+\(\lambda(t)=-1-t\) and \(h=1\), the same method gives \(3/4\)
+instead of 1, while its homogeneous step amplification is exactly
+zero. The local tracking error for this fixed smooth ODE is
+\(-h^4/4\); for scaled stiff samples \(h\lambda(hc_i)=-1-c_i\)
+it is \(-h^2/4\). Neither calculation contradicts the fixed-system
+convergence orders in the literature on [weak stage order](https://doi.org/10.1137/22M1483943).
+
+The [exact replay](rhs-bias-check.py) checks the general path formula
+against direct stage substitution, including repeated-clock cases
+where the formula still holds but the impossibility argument does not.

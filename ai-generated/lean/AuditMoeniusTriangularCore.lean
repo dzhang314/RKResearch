@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.SharpFinite
+import RKCert.ReviewedNative.Chronological.SharpLimit
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -625,3 +625,9 @@ import RKCert.ReviewedNative.Chronological.SharpFinite
 #print axioms RKResearch.Certified.Graded.Chronological.three_sums_finish
 #print axioms RKResearch.Certified.Graded.Chronological.visibleArea_absorbs_order
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_stage_finite
+#print axioms RKResearch.Certified.Graded.Chronological.sharp_stage_threshold
+#print axioms RKResearch.Certified.Graded.Chronological.sharp_stage_fixed_accuracy
+#print axioms RKResearch.Certified.Graded.Chronological.sharp_stage_squared_of_fixed_accuracy
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_asymptotic_field
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_asymptotic_ring
+#print axioms RKResearch.Certified.Graded.Chronological.rk_sharp_asymptotic_ring

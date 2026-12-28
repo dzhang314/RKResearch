@@ -1,6 +1,6 @@
 # Sharp upper bound: algebraic circuit core
 
-This is the first formalization stage of the sharp upper construction in
+This formalizes the local square-circuit construction in
 Marlon Moenius, *The stage threshold for real explicit Runge–Kutta methods of high order, with rates*,
 [Zenodo 25683014](https://doi.org/10.5281/zenodo.25683014), Section 4.
 The checked results below are **not yet a certified ordinary-order upper
@@ -10,10 +10,15 @@ The circuit width in the paper is $w$. Write $n=w-1$, $W=n+2d$.
 The state consists of $dW$ scalar coordinates. The terminal decoder is
 linear and recovers every model word of length at most $n$ from inputs of
 degree below $N$, provided the stated two spectral identities hold.
-The theorem `exists_spectral_square_state_circuit` formalizes this
+The theorem `exists_spectral_square_state_circuit` supplies the
 pre-diagonalization construction over any characteristic-zero field.
+The theorem `exists_square_circuit_complete` now supplies the **full physical
+local circuit** over conditionally complete ordered fields (in particular
+the reals), with the clock diagonal at distinct nonzero sites and the
+primitive strictly lower triangular. The sharp local dimension condition can
+be relaxed from $d^2\geq N+w+d$ to $d^2+2\geq N+w+d$.
 
-The implementation separates five logically distinct components:
+The original algebraic core separates five logically distinct components:
 
 - `SquareCircuitState`: the finite rectangle of scalar coordinates,
   the grade-dependent validity condition $k+s\le t$, linear letters,
@@ -37,14 +42,35 @@ The implementation separates five logically distinct components:
   most $j$, the highest coefficient after $m$ factors is
   $(1-X^2)^m$, and all coefficients above order $2m$ vanish.
 
-The remaining inputs to the local solver are the Chebyshev-node sum
-annihilation and the existence of a pencil with distinct nonzero split
-roots across batches, followed by the causal diagonal change of basis.
-The nonlinear dense lifts, adjoint endpoint, and asymptotic schedule also
-remain to be formalized. No new unconditional stage-count bound is
-asserted here. The polynomial identities themselves are formal algebra;
-the ordered-field requirements enter in selecting split roots.
+The ordered-site construction adds six modules:
+
+- `SquareCircuitChebyshev`: an algebraic proof of the Chebyshev trace
+  cancellation, using the backward second-kind recurrence and polynomial
+  interpolation instead of trigonometric sums. This discharges the
+  differential annihilator for the selected roots.
+- `SquareCircuitDiagonal`: general causal diagonalization via spectral
+  polynomials; a lower triangular matrix with distinct diagonal entries
+  has an invertible lower triangular eigenframe.
+- `SquareCircuitPhysical`: evaluation-coordinate change within each
+  companion block, then causal diagonalization of the full clock and
+  primitive. The exact word realization is preserved by conjugation.
+- `SquareCircuitLocal`: the full physical local circuit for globally
+  distinct split roots of the companion pencils.
+- `SquareCircuitRoots`: algebraic interlacing gives the Chebyshev sites,
+  and finite sign inequalities give the separated split root pencils.
+  The only additional hypothesis is polynomial intermediate value.
+- `SquareCircuitCompleteIVT`: a polynomial intermediate-value theorem
+  from order completeness, using a finite coefficient bound and a
+  supremum argument, with no trigonometric or topological assumptions.
+
+The entire local circuit is therefore verified under polynomial IVT,
+and that hypothesis is also discharged under conditional order
+completeness. For general real closed (not necessarily complete) fields,
+polynomial IVT is a standard consequence of real closedness; that
+implication is not separately formalized here. The nonlinear dense lifts,
+adjoint endpoint, and asymptotic schedule still remain to be formalized.
+No new unconditional ordinary-order stage-count bound is asserted here.
 
 `ai-generated/lean/AuditSquareCircuitCore.lean` imports the actual
-formal modules and checks 88 declarations. The audit passed Lean
-4.34.1, 4.36.0, and 4.37.1, with only standard Lean axioms.
+formal modules and checks 173 declarations.
+The audit passed Lean 4.34.1, 4.36.0, and 4.37.1 with only standard Lean axioms.

@@ -1,0 +1,56 @@
+module
+
+import RKCert.ReviewedNative.Chronological.QuotientCommutator
+
+#print axioms RKResearch.Certified.eventual_zero_of_backward_step
+#print axioms RKResearch.Certified.scalar_commutator_tail
+#print axioms RKResearch.Certified.nilpotent_commutator_tail
+#print axioms RKResearch.Certified.commutator_power_of_square
+#print axioms RKResearch.Certified.nilpotent_square_of_diagonal_commutator
+#print axioms RKResearch.Certified.strictLower_pow_zero
+#print axioms RKResearch.Certified.lower_square_of_diagonal_commutator
+#print axioms RKResearch.Certified.primary_cross_right
+#print axioms RKResearch.Certified.primary_cross_left
+#print axioms RKResearch.Certified.primary_commutator_of_cross
+#print axioms RKResearch.Certified.primary_sandwich_commutator
+#print axioms RKResearch.Certified.primary_commutator_tail
+#print axioms RKResearch.Certified.primary_index_bound
+#print axioms RKResearch.Certified.primary_split_of_bezout
+#print axioms RKResearch.Certified.matrix_primary_projection
+#print axioms RKResearch.Certified.residual_vanishings_of_decomposition
+#print axioms RKResearch.Certified.blockTriangular_aeval
+#print axioms RKResearch.Certified.lower_diag_mul
+#print axioms RKResearch.Certified.lower_diag_pow
+#print axioms RKResearch.Certified.lower_nilpotent_index
+#print axioms RKResearch.Certified.lower_primary_index_card
+#print axioms RKResearch.Certified.lower_primary_diag_mask
+#print axioms RKResearch.Certified.lower_residual_diag
+#print axioms RKResearch.Certified.lower_principal_minor_nonzero
+#print axioms RKResearch.Certified.lower_diag_card_le_rank
+#print axioms RKResearch.Certified.lower_residual_rank_floor
+#print axioms RKResearch.Certified.lower_primary_rank_split
+#print axioms RKResearch.Certified.rank_le_power_rank_loss
+#print axioms RKResearch.Certified.lower_primary_dimension_bound
+#print axioms RKResearch.Certified.lower_dimension_of_primary_residual
+#print axioms RKResearch.Certified.Graded.Chronological.coordinate_prefix_zero_of_pivot_zero
+#print axioms RKResearch.Certified.Graded.Chronological.reducedPivotBasis_prefix_zero
+#print axioms RKResearch.Certified.Graded.Chronological.pivotCompression_lower
+#print axioms RKResearch.Certified.Graded.Chronological.pivotCompression_diag
+#print axioms RKResearch.Certified.Graded.Chronological.pivotCompression_clock
+#print axioms RKResearch.Certified.Graded.Chronological.pivotCompression_eq_toMatrix
+#print axioms RKResearch.Certified.Graded.Chronological.pivotLift_prefix_zero
+#print axioms RKResearch.Certified.Graded.Chronological.keptRead_ker
+#print axioms RKResearch.Certified.Graded.Chronological.keptQuotientEquiv_read
+#print axioms RKResearch.Certified.Graded.Chronological.quotientCompression_lower
+#print axioms RKResearch.Certified.Graded.Chronological.quotientCompression_clock
+#print axioms RKResearch.Certified.Graded.Chronological.quotientCompression_eq_toMatrix
+
+#print axioms RKResearch.Certified.Graded.Chronological.quotient_commutator_defect
+#print axioms RKResearch.Certified.Graded.Chronological.quotient_commutator_invariant_spaces
+#print axioms RKResearch.Certified.Graded.Chronological.restriction_commutator_of_clock_image
+#print axioms RKResearch.Certified.Graded.Chronological.restriction_commutator_invariant_spaces
+#print axioms RKResearch.Certified.Graded.Chronological.quotient_escape_dimension
+#print axioms RKResearch.Certified.Graded.Chronological.restriction_escape_dimension
+#print axioms RKResearch.Certified.Graded.Chronological.quotient_image_dimension
+#print axioms RKResearch.Certified.Graded.Chronological.quotient_boundary_dimension
+#print axioms RKResearch.Certified.Graded.Chronological.two_elimination_dimension_budget

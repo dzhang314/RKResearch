@@ -9,6 +9,8 @@ public section
 
 namespace RKResearch.Certified
 
+open scoped BigOperators
+
 /-- The mixed block from a nilpotent primary component to an
 invertible complementary component vanishes in the commutator tail.
 This is an identity in an arbitrary ring; the primary split is
@@ -173,5 +175,43 @@ theorem primary_index_bound {K ι : Type*} [CommRing K] [IsDomain K]
   rw [Nat.cast_smul_eq_nsmul K]
   exact primary_commutator_tail (Matrix.diagonal x) B P R D r N
     hPP hPR hBP hDL hDR hnil hQr hQl hQ m hm
+
+/-- A factored residual whose summands have compatible left/right
+annihilation thresholds satisfies all three primary-tail conditions.
+This isolates the dimension arithmetic from the choice of pivot bases. -/
+theorem residual_vanishings_of_decomposition {A ι : Type*} [Ring A] [Fintype ι]
+    (B P Q : A) (w l : ι → A) (a b : ι → ℕ) (r : ℕ)
+    (hQ : Q=∑ i, w i*l i)
+    (ha : ∀ i, a i≤r) (hb : ∀ i, b i≤r)
+    (hab : ∀ i, a i+b i≤r+1)
+    (hL : ∀ i n, a i≤n → P*B^n*w i=0)
+    (hR : ∀ i n, b i≤n → l i*B^n*P=0) :
+    (∀ m ≥ r, Q*B^m*P=0) ∧
+    (∀ m ≥ r, P*B^m*Q=0) ∧
+    (∀ h k : ℕ, r≤h+k → P*B^h*Q*B^k*P=0) := by
+  constructor
+  · intro m hm
+    rw [hQ,Finset.sum_mul,Finset.sum_mul]
+    apply Finset.sum_eq_zero
+    intro i _
+    calc
+      w i*l i*B^m*P = w i*(l i*B^m*P) := by noncomm_ring
+      _ = 0 := by rw [hR i m ((hb i).trans hm),mul_zero]
+  constructor
+  · intro m hm
+    rw [hQ,Finset.mul_sum]
+    apply Finset.sum_eq_zero
+    intro i _
+    rw [←mul_assoc,hL i m ((ha i).trans hm),zero_mul]
+  · intro h k hk
+    rw [hQ,Finset.mul_sum,Finset.sum_mul,Finset.sum_mul]
+    apply Finset.sum_eq_zero
+    intro i _
+    by_cases hi : a i≤h
+    · rw [←mul_assoc (P*B^h),hL i h hi,zero_mul,zero_mul,zero_mul]
+    · have hj : b i≤k := by have := hab i; omega
+      calc
+        P*B^h*(w i*l i)*B^k*P = P*B^h*w i*(l i*B^k*P) := by noncomm_ring
+        _ = 0 := by rw [hR i k hj,mul_zero]
 
 end RKResearch.Certified

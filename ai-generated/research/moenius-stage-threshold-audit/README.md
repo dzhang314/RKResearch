@@ -578,3 +578,98 @@ The two new public theorems were built and imported on Lean
 revisions and only standard axioms. The primary projection
 is no longer an assumed existence result. The remaining
 formal work begins with the mixed pivot and transport lemmas.
+
+### Triangular rank and pivot-coordinate infrastructure
+
+[TriangularPrimary.lean](../../lean/RKCert/ReviewedNative/Chronological/TriangularPrimary.lean)
+formalizes the dimension estimate used in the weak replacement
+of Proposition 5.4. For any polynomial in a lower triangular
+matrix, lower triangularity is preserved. A nilpotent lower
+triangular matrix has zero diagonal, so Cayley–Hamilton bounds
+its nilpotence index by its physical dimension.
+
+For a triangular primary split \(P+R=I\) of \(B\),
+\(P\) and \(R\) have diagonal entries 1 on the zero and nonzero
+diagonal positions of \(B\), respectively. Principal minors give
+the corresponding lower bounds on their ranks; \(PR=0\)
+and the rank inequality for products give the reverse bounds.
+Thus \(\operatorname{rank}R\) is the number of nonzero
+diagonal entries of \(B\). The residual
+\(Q=[X,B]-B^2\) for diagonal \(X\) has diagonal \(-b_{ii}^2\),
+so \(\operatorname{rank}R\le\operatorname{rank}Q\).
+Every application of \(B\) loses at most its nullity in
+rank. Consequently, for a matrix of size \(n\), if \(B^kP=0\),
+\[
+ n\le k(n-\operatorname{rank}B)+\operatorname{rank}Q.
+\] Combining with the
+ambient primary commutator lemma gives this estimate for \(k=r+2\)
+under the three residual vanishings at threshold \(r\), provided
+\(r+1\) is nonzero in the coefficient field.
+
+[ReducedPivotFrame.lean](../../lean/RKCert/ReviewedNative/Chronological/ReducedPivotFrame.lean)
+uses the existing [greedy coordinate pivots](../../lean/RKCert/ReviewedNative/Chronological/Pivots.lean)
+to construct the reduced first-pivot basis and the projection
+onto it. Earlier pivot values determine every earlier coordinate.
+The restricted and quotient matrix representations are identified
+with the literal pivot and retained-coordinate compressions.
+Both preserve lower triangularity and compress an arbitrary
+diagonal clock to its diagonal on the retained physical labels.
+For restrictions the diagonal of the triangular operator is
+also preserved.
+
+Finally, a shared lemma in PrimaryCommutator handles a finite
+residual decomposition \(\sum_i W_iL_i\): if
+\(PB^hW_i=0\) at \(h\ge a_i\) and \(L_iB^kP=0\) at
+\(k\ge b_i\), with \(a_i,b_i\le r\) and \(a_i+b_i\le r+1\),
+then the three residual vanishings follow. This isolates the
+integer pivot-count argument from construction of the basis.
+The remaining gap in weak Lemma 5.3 is to construct the actual
+two-sided rank-one residual decomposition, establish its four
+threshold families by induction and transport, and handle the
+separated pivot cases. The tableau flag and quantitative counting
+arguments are still external to these formal lemmas.
+
+### The two eliminations as intrinsic linear algebra
+
+[QuotientCommutator.lean](../../lean/RKCert/ReviewedNative/Chronological/QuotientCommutator.lean)
+formalizes both algebraic eliminations of Proposition 5.4. For a
+quotient map \(\pi\) with section \(\iota\) and induced primitive
+\(B_1\), write \(X_1=\pi X\iota\). The residual on the quotient
+is exactly
+\[
+ Q_1=\pi Q\iota-\pi X(B\iota-\iota B_1).
+\]
+If \(A\subset C\) are the two invariant spaces and
+\(XA\subset C\), \(QC\subset A\), the correction lies in
+the image of \(XA\). The new column space is invariant and
+the quotient residual maps the image of \(C\) into it.
+
+In the second elimination, restrict to the image of \(C\).
+The rows obtained by composing annihilators of this space
+with the clock, and then restricting, form an invariant row
+space. On their common kernel the clock image is already in
+the restricted space, so the compressed commutator equals
+the actual residual restricted and projected. The resulting
+two escape dimensions add to the original two boundary
+dimensions, as proved by rank-nullity and duality (without
+natural-subtraction bookkeeping). Together with the reduced
+pivot coordinate representations, this is the algebraic
+reduction required before applying the mixed lemma.
+The mixed-pivot induction itself is not yet formalized.
+
+The combined audit entry point is
+[AuditMoeniusTriangularCore.lean](../../lean/AuditMoeniusTriangularCore.lean).
+From the `ai-generated/lean` package, after selecting a matching
+Lean/mathlib toolchain, run:
+```sh
+lake build RKCert.ReviewedNative.Chronological.QuotientCommutator
+lake env lean AuditMoeniusTriangularCore.lean
+```
+The audit prints the axioms of 51 proof entry points, and is
+not a certificate of the full asymptotic theorem.
+
+All 51 audit entry points were imported and checked on Lean
+4.34.1, 4.36.0, and 4.37.1 with matching mathlib; every proof
+uses only subsets of the standard axioms. The shared diagonal
+product and rank inequality include compatibility proofs for
+APIs missing on the oldest tested pin.

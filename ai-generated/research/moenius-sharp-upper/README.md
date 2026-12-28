@@ -148,10 +148,20 @@ modules.
   agreement lemmas are generalized to arbitrary commutative rings,
   so model and physical proofs share their algebra.
 
-It remains to realize the corrected predictor as fixed linear
-combinations of appended RK stages, including the polynomial time
-cutoff. The endpoint construction and asymptotic schedule also remain.
+- `DenseStageProgram`: a stage bank is uniquely identified with the
+  human-authored Butcher weights; arbitrary block appends preserve
+  its stage equations. The concrete two-block matrix and polynomial
+  output weights implement the nonlinear correction with exactly
+  m interpolation stages and q circuit sites. The deterministic
+  time cutoff is a linear projection, and preserves the dense
+  conditions. The complete dense-order lift theorem gives the
+  new matrix and weights, with degree at most m and zero constant
+  term in each weight. Evaluation at one implies ordinary order.
+
+It remains to flatten the local circuit and appended matrices to
+chronologically ordered Fin stages, and formally handle the
+iterated dense and reflected linear endpoint schedules.
 No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 134 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 171 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

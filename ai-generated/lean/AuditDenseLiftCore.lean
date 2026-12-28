@@ -5,6 +5,7 @@ import RKCert.ReviewedNative.Chronological.DenseInterpolation
 import RKCert.ReviewedNative.Chronological.GradedRecurrence
 import RKCert.ReviewedNative.Chronological.GradedBridge
 import RKCert.ReviewedNative.Chronological.DenseProbe
+import RKCert.ReviewedNative.Chronological.DenseStageProgram
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -140,3 +141,40 @@ import RKCert.ReviewedNative.Chronological.DenseProbe
 #print axioms RKResearch.Certified.Graded.DenseLift.siteDecode_coeff
 #print axioms RKResearch.Certified.Graded.DenseLift.integrated_residual_degree
 #print axioms RKResearch.Certified.Graded.DenseLift.dense_probe_correction
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_timeLift
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_siteLift
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_timeEval
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_weight_sub
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_value_sub
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_sum_type
+#print axioms RKResearch.Certified.Graded.DenseLift.StageBank
+#print axioms RKResearch.Certified.Graded.DenseLift.stageBank_weight
+#print axioms RKResearch.Certified.Graded.DenseLift.stageBank_append
+#print axioms RKResearch.Certified.Graded.DenseLift.canonicalBank
+#print axioms RKResearch.Certified.Graded.DenseLift.canonicalBank_eq
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_bank_homogeneous
+#print axioms RKResearch.Certified.Graded.DenseLift.timeCut
+#print axioms RKResearch.Certified.Graded.DenseLift.timeCut_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.timeCut_degree
+#print axioms RKResearch.Certified.Graded.DenseLift.timeCut_exact
+#print axioms RKResearch.Certified.Graded.DenseLift.timeCut_zero
+#print axioms RKResearch.Certified.Graded.DenseLift.timeCut_trajectory
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolationWeights
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolate_weighted
+#print axioms RKResearch.Certified.Graded.DenseLift.siteMix_weighted
+#print axioms RKResearch.Certified.Graded.DenseLift.siteLift_sub
+#print axioms RKResearch.Certified.Graded.DenseLift.siteMix_sub
+#print axioms RKResearch.Certified.Graded.DenseLift.siteDecode_sub
+#print axioms RKResearch.Certified.Graded.DenseLift.siteDecode_weighted
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppendMatrix
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppendWeights
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppendWeights_degree
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppendWeights_zero
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppend_realization
+#print axioms RKResearch.Certified.Graded.DenseLift.DenseOrder
+#print axioms RKResearch.Certified.Graded.DenseLift.denseOrder_agree
+#print axioms RKResearch.Certified.Graded.DenseLift.weighted_degree
+#print axioms RKResearch.Certified.Graded.DenseLift.denseOrder_hasOrder
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppend_order

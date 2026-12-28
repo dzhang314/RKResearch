@@ -640,3 +640,8 @@ import RKCert.ReviewedNative.Chronological.SharpRate
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_rate_field
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_rate_ring
 #print axioms RKResearch.Certified.Graded.Chronological.rk_sharp_rate_ring
+#print axioms RKResearch.Certified.Graded.Chronological.sharp_stage_rate_sizes_cubed
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_rate_field_cubed
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_sharp_rate_ring_cubed
+#print axioms RKResearch.Certified.Graded.Chronological.rk_sharp_rate_ring_cubed
+#print axioms RKResearch.Certified.Graded.Chronological.sharp_rate_threshold_imp

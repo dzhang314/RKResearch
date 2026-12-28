@@ -5,7 +5,7 @@ lower bound is now kernel-checked in Lean 4.34.1, 4.36.0 and 4.37.1.
 This is a formalization and extension of the lower argument in
 [Marlon Moenius's stage-threshold preprint](https://doi.org/10.5281/zenodo.25683014),
 especially its Section 11. The explicit polynomial threshold below also
-certifies the lower remainder exponent 1/15, with a conservative constant.
+certifies the slightly stronger lower remainder exponent 3/44, with a conservative constant.
 
 For every rational ε > 0 there is an integer p₀, depending only on ε,
 such that for every p ≥ p₀ and every n-stage lower-triangular RK tableau
@@ -52,8 +52,15 @@ unital ring: for integers h ≥ 260 and p ≥ 2⁵⁰ h¹⁵,
 
 The entry point is
 `RKResearch.Certified.Graded.Chronological.rk_sharp_rate_ring`.
-Taking h = floor((p/2⁵⁰)^(1/15)) for sufficiently large p gives
-n ≥ (√2/3) p^(3/2) - O(p^(3/2-1/15)), uniformly in the coefficient ring.
+The sharper theorem `rk_sharp_rate_ring_cubed` has the same conclusion
+under the weaker threshold
+
+    p³ ≥ 2⁹⁶ h⁴⁴.
+
+Taking h = floor((p³/2⁹⁶)^(1/44)) for sufficiently large p gives
+n ≥ (√2/3) p^(3/2) - O(p^(3/2-3/44)), uniformly in the coefficient ring.
+Here 3/44 = 0.06818... exceeds the 1/15 = 0.06666... exponent of the
+cited preprint's lower remainder. It does not improve the leading constant.
 The threshold is intentionally very large, and is not intended as a
 practical finite-order bound. The certificate is the explicit rational
 inequality, which implies the stated asymptotic rate without needing
@@ -69,7 +76,7 @@ triangularity. This is why no ordered-field assumption is needed.
 
 The combined audit
 [AuditMoeniusTriangularCore.lean](../../lean/AuditMoeniusTriangularCore.lean)
-checks 616 imported declarations. All three tested Lean versions report
+checks 621 imported declarations. All three tested Lean versions report
 only the standard axioms `propext`, `Classical.choice`, and
 `Quot.sound` (or subsets thereof), without `sorryAx`.
 

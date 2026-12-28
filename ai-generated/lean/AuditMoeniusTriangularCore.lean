@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.ThreeSums
+import RKCert.ReviewedNative.Chronological.GroupWeights
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -581,3 +581,13 @@ import RKCert.ReviewedNative.Chronological.ThreeSums
 #print axioms RKResearch.Certified.Graded.Chronological.block_U_numerator_le
 #print axioms RKResearch.Certified.Graded.Chronological.ScheduledBlock.Uraw_le
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_group_U_average
+#print axioms RKResearch.Certified.Graded.Chronological.mesh_exists_radius
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_group_rank_distance
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_group_mesh_close
+#print axioms RKResearch.Certified.Graded.Chronological.meshWeight_lower
+#print axioms RKResearch.Certified.Graded.Chronological.meshWeight_upper
+#print axioms RKResearch.Certified.Graded.Chronological.meshWeight_tent
+#print axioms RKResearch.Certified.Graded.Chronological.meshWeight_wider_le
+#print axioms RKResearch.Certified.Graded.Chronological.kept_group_rank_budgets
+#print axioms RKResearch.Certified.Graded.Chronological.weighted_partition_birth
+#print axioms RKResearch.Certified.Graded.Chronological.ScheduledGroup.weightedMarks_atoms

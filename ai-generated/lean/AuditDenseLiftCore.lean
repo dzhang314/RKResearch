@@ -7,7 +7,7 @@ import RKCert.ReviewedNative.Chronological.GradedBridge
 import RKCert.ReviewedNative.Chronological.DenseProbe
 import RKCert.ReviewedNative.Chronological.DenseStageProgram
 import RKCert.ReviewedNative.Chronological.DenseCircuit
-import RKCert.ReviewedNative.Chronological.DenseSchedule
+import RKCert.ReviewedNative.Chronological.DenseAdjoint
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -205,3 +205,25 @@ import RKCert.ReviewedNative.Chronological.DenseSchedule
 #print axioms RKResearch.Certified.Graded.DenseLift.DenseExists.cast
 #print axioms RKResearch.Certified.Graded.DenseLift.exists_validDense_cost
 #print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_denseCost
+
+-- Polynomial adjoint endpoint reduction.
+#print axioms RKResearch.Certified.Graded.DenseLift.reflectOp
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_grade
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_eval
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_mul
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_derivative
+#print axioms RKResearch.Certified.Graded.DenseLift.timeDerivative_mul
+#print axioms RKResearch.Certified.Graded.DenseLift.agree_zero_mul
+#print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral_derivative
+#print axioms RKResearch.Certified.Graded.DenseLift.timeLift_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.timeDerivative_pair
+#print axioms RKResearch.Certified.Graded.DenseLift.adjoint_cancel
+#print axioms RKResearch.Certified.Graded.DenseLift.adjoint_derivative
+#print axioms RKResearch.Certified.Graded.DenseLift.adjoint_endpoint
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_involutive
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_agree
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.reflected_adjoint_residual
+#print axioms RKResearch.Certified.Graded.DenseLift.reflected_endpoint

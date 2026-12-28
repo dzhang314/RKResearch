@@ -771,12 +771,42 @@ to the ambient threshold (k+1). A separate general lemma
 gives cost zero for an injective invariant kernel, which is
 also useful for the nonzero boundary singleton in Case 3.
 
-This gives the entire forward separated-case reduction,
-including the precise dimension budget, independently of an
-induction hypothesis. It suggests inducting on (u+v)
-rather than the physical stage count: the separated quotient
-strictly lowers this sum and the interleaved prefixes and
-suffixes each lose at least one pivot. The reflected case,
-principal-prefix/suffix transport and their exact pivot
-counts, and the final induction still need to be joined
-to the formal proof.
+[ReflectedPivotReduction.lean](../../lean/RKCert/ReviewedNative/Chronological/ReflectedPivotReduction.lean)
+supplies both separated cases on a new literal Fin index. Reflection
+reverses and transposes the primitive and **negates the clock**:
+if Q = XB-BX-B², the new residual is exactly the reverse-transpose
+of Q. The reversed dot-product pairing swaps the two invariant
+spaces, preserves their dimensions and identifies their pivot sets.
+Equality of ranks of corresponding powers transports the nilpotent
+threshold. Order-preserving reindexing returns the compressed pair
+to Fin, so both separated reductions strictly lower the mixed
+dimension budget u+v, independently of the physical size.
+
+[MixedSplitQuotient.lean](../../lean/RKCert/ReviewedNative/Chronological/MixedSplitQuotient.lean)
+handles projection when the original row space does not annihilate
+the lost coordinates. Intersect the row space with the range of the
+dual projection and use the double annihilator to find an actual
+lift of each projected vector killed by the full original row space.
+This is not an assumption that the unprojected residual still lands
+in the original column space on a larger kernel.
+
+[MixedPrincipalPrefix.lean](../../lean/RKCert/ReviewedNative/Chronological/MixedPrincipalPrefix.lean)
+instantiates that descent on each strict chronological prefix,
+bounds both compressed dimensions by the literal first/last pivot
+counts in that prefix, and proves that a nonzero boundary diagonal
+costs no additional coordinate of a nilpotent vector whose earlier
+coordinates vanish.
+
+[InvariantPivotThreshold.lean](../../lean/RKCert/ReviewedNative/Chronological/InvariantPivotThreshold.lean)
+bounds the invariant suffix dimension by its actual surviving first
+pivots and uses the finite-dimensional kernel-power stabilization
+theorem on that invariant subspace. Polynomial primary projection
+preserves the subspace. This proves the first of the four
+interleaved factor thresholds, for each canonical reduced column
+basis vector, with index at most the number of first pivots at or
+after its own pivot. Its row dual and the two complementary
+factor thresholds, the full mixed-budget induction, and the
+asymptotic flag-counting proof remain to be assembled. The combined
+audit now checks 138 proof entry points on Lean 4.34.1, 4.36.0 and
+4.37.1, with standard axioms only.
+No new unconditional finite stage bound follows yet.

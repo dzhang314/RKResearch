@@ -22,9 +22,12 @@ now checks the commutator and primary decomposition, residual dimension
 estimate, reduced pivot frames, quotient maps, the algebra and dimension
 budget of the two eliminations, and the canonical two-sided residual
 decomposition with literal triangular support, primary transport, and
-the complete forward separated-pivot quotient reduction on Lean 4.34.1,
-4.36.0, and 4.37.1. The reflected and interleaved cases of the induction
-and asymptotic counting proof remain to be certified.
+both separated-pivot reductions, order-preserving reindexing and
+principal-prefix mixed descent with literal pivot budgets, and the
+first interleaved factor threshold on invariant suffixes. All 138 audit
+entry points check on Lean 4.34.1, 4.36.0, and 4.37.1. The remaining
+interleaved factor thresholds, full induction and asymptotic counting
+proof remain to be certified.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.
 

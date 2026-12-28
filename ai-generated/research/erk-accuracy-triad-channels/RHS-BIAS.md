@@ -77,9 +77,9 @@ degrees, including the constant/affine tie. This is one structural
 calibration, not a universal statement about grid stability or a new
 intrinsic accuracy score.
 
-## Time-dependent damping: a distinct-clock obstruction
+## Time-dependent damping: an exact tracking obstruction
 
-For an explicit method of order at least \(m\ge2\), consider the scalar
+For an integer \(m\ge2\), consider the scalar
 tracking equation
 \[
 y'=\lambda(t)(y-t^m)+mt^{m-1},\qquad y(0)=0.
@@ -87,44 +87,67 @@ y'=\lambda(t)(y-t^m)+mt^{m-1},\qquad y(0)=0.
 The exact solution is \(t^m\), for every smooth strictly negative
 \(\lambda\). Set \(\Lambda\coloneqq\operatorname{diag}(h\lambda(hc_i))\)
 and \(\mathbf d\coloneqq m A\mathbf c^{\odot(m-1)}-\mathbf c^{\odot m}\).
-Substitution into the stage equations, using the order-\(m\)
-quadrature condition, gives the exact endpoint error
+For a method of order at least \(m\), substitution into the stage equations,
+using the order-\(m\) quadrature condition, gives the exact endpoint error
 \[
 y_1-h^m=h^m\mathbf b^\top\!\Lambda(I-A\Lambda)^{-1}\mathbf d.
 \]
 
-**Proposition.** If the abscissae are pairwise distinct, there is
-no such explicit tableau that tracks this solution exactly for every
-smooth strictly negative damping function.
+**Proposition.** No finite-stage explicit RK tableau, of any order,
+tracks this solution exactly for every smooth strictly negative
+damping function. Repeated abscissae are allowed.
 
-To prove this, fix \(h>0\). Every tuple of strictly negative samples
-at the distinct clocks can be realized by a smooth strictly negative
-function: use \(\lambda(t)=-\sum_i a_i\ell_i(t)^2\), where the
-\(a_i>0\) are the desired magnitudes and the \(\ell_i\) are cardinal
-polynomials at the sample times. They sum to one, so the sum of their
-squares is never zero. The endpoint error, as a polynomial of the
-independent samples, would therefore have to vanish identically.
+Fix the unit step. Treat the samples of \(\lambda\) at the distinct
+abscissae as independent variables. By explicitness, the endpoint
+error is a polynomial in those variables of degree at most the
+number of stages. At the auxiliary assignment
+\(\lambda(c_i)=m/c_i\) when \(c_i\ne0\), and zero when \(c_i=0\),
+the RHS at numerical state zero vanishes at every sampled clock.
+All stages and the endpoint then stay zero, so the error is \(-1\).
+The polynomial is therefore not identically zero.
 
-Expand the inverse as a finite geometric series. For each increasing
-sequence \(i_0<\cdots<i_r\), the coefficient of the corresponding
-square-free monomial in the diagonal entries of \(\Lambda\) is
+Every tuple of strictly negative samples can be realized by a
+smooth strictly negative polynomial
+\(\lambda(t)=-\sum_i a_i\ell_i(t)^2\), where \(a_i>0\) and the
+\(\ell_i\) are cardinal polynomials at the distinct abscissae.
+They sum to one. A nonzero polynomial in the samples cannot vanish
+on any open box of strictly negative samples. For a consistent
+tableau the box can be taken around a sufficiently small negative
+constant damping, where the homogeneous amplification is strictly
+less than one in absolute value; continuity preserves that inequality
+in a sufficiently small box. Thus tracking can fail even with a
+contractive homogeneous step. The auxiliary assignment above is
+used only to prove nonidentity, not as the actual damping counterexample.
+
+For diagnostics, expanding the earlier inverse makes each increasing
+path \(i_0<\cdots<i_r\) contribute the monomial in the sampled
+diagonal entries with coefficient
 \[
 b_{i_r}a_{i_r i_{r-1}}\cdots a_{i_1 i_0}d_{i_0}.
 \]
-The set of indices determines the increasing sequence uniquely.
-Consequently \(d_i=0\) at every stage having a nonzero-weight
-descendant along a path of nonzero tableau entries (including a
-path of length zero). The quadrature condition
-\(\mathbf b^\top\!\mathbf c^{\odot(m-1)}=1/m\) guarantees that
-some such stage has nonzero abscissa. Choose the earliest one. Every
-earlier stage contributing to its row also has a nonzero-weight
-descendant, and therefore has abscissa zero. At the chosen stage the
-defect is then \(-c_i^m\ne0\), a contradiction.
-
-The distinct-clock hypothesis is essential to this argument: with
-repeated abscissae different paths can contribute to the same monomial.
-This theorem concerns universal exact tracking, not a bound on
+Coefficients of paths involving the same abscissae are added.
+This remains useful even though it is not needed for the obstruction.
+The theorem concerns universal exact tracking, not a bound on
 convergence order for a fixed ODE.
+
+**Implicit extension.** For a DIRK tableau, put
+\(D=\operatorname{diag}(\lambda(c_i))\) at unit step. The stage
+slopes satisfy
+\[
+(I-DA)\mathbf K=m\mathbf c^{\odot(m-1)}-D\mathbf c^{\odot m}.
+\]
+If tracking is exact for all negative samples where the matrix is
+invertible, the numerator of the rational endpoint error vanishes
+identically: the matrix is invertible in a neighborhood of zero.
+At the auxiliary assignment its RHS is zero. Consequently the
+numerator is \(-\det(I-DA)\) there, so the determinant must vanish.
+Lower triangularity therefore requires at least one nonzero
+abscissa satisfying \(c_i=m a_{ii}\). Universal tracking of each
+degree \(m=2,\ldots,q\) requires at least \(q-1\) distinct nonzero-diagonal
+stages, since each qualifying stage can serve only one degree.
+In strict SDIRK with all abscissae in \([0,1]\), the common diagonal
+must be positive and at most \(1/q\) for such universal tracking.
+These are necessary, not sufficient, conditions.
 
 For a small comparison with constant-operator weak stage order,
 take \(a_{21}=1/2\), \(a_{31}=1\), all other entries zero, and
@@ -140,5 +163,14 @@ it is \(-h^2/4\). Neither calculation contradicts the fixed-system
 convergence orders in the literature on [weak stage order](https://doi.org/10.1137/22M1483943).
 
 The [exact replay](rhs-bias-check.py) checks the general path formula
-against direct stage substitution, including repeated-clock cases
-where the formula still holds but the impossibility argument does not.
+against direct stage substitution, including repeated-clock cases.
+
+For \(\lambda(t)=-1-t^2\), \(m=2\), and a unit step, classical RK4
+(repeated midpoint clock) has tracking error \(5/48\) and homogeneous
+gain \(7/24\). In contrast, trapezoidal RK tracks \(t^2\) exactly
+for every negative damping: its last stage satisfies
+\((1-\lambda(1)/2)(Y-1)=0\) and equals the output. The two-stage SDIRK
+with common diagonal \(1/3\), \(a_{21}=1/3\) and
+\(\mathbf b^\top=(1/2,1/2)\) satisfies \(c_2=2a_{22}\) and has order
+two, but on the same variable-damping example its tracking error
+is \(-77/555\) and its homogeneous gain \(707/2960\).

@@ -161,3 +161,66 @@ for a,x in zip(wsA,c):
 assert 1+dot(wsb,ks)==0
 tracking_checks+=1
 print(tracking_checks,"exact variable damping checks passed")
+
+# Universal obstruction: evaluate the endpoint-error polynomial at
+# an auxiliary sample vector that kills every stage at state zero.
+# The actual strictly negative examples are taken separately.
+def dirk_track(A,b,samples,m,homogeneous=False):
+    A=[[F(x) for x in row] for row in A]
+    b=list(map(F,b)); samples=list(map(F,samples))
+    c=mv(A,[1]*len(b))
+    stages=[]
+    for i in range(len(b)):
+        x=samples[i]
+        z=(1 if homogeneous else 0)+dot(A[i],stages)
+        rhs=x*z if homogeneous else x*(z-c[i]**m)+m*c[i]**(m-1)
+        stages.append(rhs/(1-x*A[i][i]))
+    return (1 if homogeneous else -1)+dot(b,stages)
+
+marker_checks=0
+for _,A,b in rks+[("weak stage order control",wsA,wsb)]:
+    A=[[F(x) for x in row] for row in A]
+    c=mv(A,[1]*len(b))
+    for m in range(2,7):
+        marker=[m/x if x else F(0) for x in c]
+        assert dirk_track(A,b,marker,m)==-1
+        marker_checks+=1
+        witnesses=0
+        for k in range(len(b)+1):
+            # The restriction of the endpoint polynomial to this
+            # line has degree at most s, and is nonzero at theta=1.
+            samples=[-F(1,16)+F(k,100000)*(x+F(1,16)) for x in marker]
+            assert all(x<0 for x in samples)
+            assert abs(dirk_track(A,b,samples,m,True))<1
+            witnesses+=dirk_track(A,b,samples,m)!=0
+            marker_checks+=2
+        assert witnesses>0
+        marker_checks+=1
+
+trapA=[[0,0],[F(1,2),F(1,2)]]
+trapb=[F(1,2)]*2
+sdA=[[F(1,3),0],[F(1,3),F(1,3)]]
+sdb=[F(1,2)]*2
+for A,b in (trapA,trapb),(sdA,sdb):
+    c=mv(A,[1]*2)
+    assert sum(b)==1 and dot(b,c)==F(1,2)
+    assert any(x==2*A[i][i] and x!=0 for i,x in enumerate(c))
+    marker_checks+=2
+    samples=[-1-x*x for x in c]
+    expected=(0,F(-77,555))[A is sdA]
+    assert dirk_track(A,b,samples,2)==expected
+    marker_checks+=1
+    if A is sdA:
+        assert dirk_track(A,b,samples,2,True)==F(707,2960)
+        marker_checks+=1
+    else:
+        for x in [F(-1,16),F(-1),F(-4),F(-100)]:
+            assert dirk_track(A,b,[F(-3),x],2)==0
+            marker_checks+=1
+A,b=rks[0][1:]
+c=mv(A,[1]*4)
+samples=[-1-x*x for x in c]
+assert dirk_track(A,b,samples,2)==F(5,48)
+assert dirk_track(A,b,samples,2,True)==F(7,24)
+marker_checks+=2
+print(marker_checks,"exact universal tracking and implicit checks passed")

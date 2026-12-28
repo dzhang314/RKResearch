@@ -333,3 +333,4 @@ import RKCert.ReviewedNative.Chronological.DenseAsymptotic
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_upper_of_provider
 
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket_of_provider
+#print axioms RKResearch.Certified.Graded.DenseLift.liftCost_potential_scaled

@@ -3,7 +3,7 @@
 **Current status:** the sharp real and algebraically closed characteristic-zero
 upper and lower coefficient is Lean-certified. The initial milestone descriptions
 below are historical; later sections record the full construction, domain
-transfer, and the new written rational-clock improvement.
+transfer, and the rational-clock improvement.
 
 This formalizes the local square-circuit construction in
 Marlon Moenius, *The stage threshold for real explicit Runge–Kutta methods of high order, with rates*,
@@ -561,7 +561,7 @@ The seven additional audited entries include
 `field_shape_transfer` and `ring_shape_transfer`. All 27 entries
 passed the same three Lean pins.
 
-### Rational-clock circuit: half-density spectral recovery (written proof)
+### Rational-clock circuit: half-density spectral recovery
 
 The sharp real construction uses a sparse trace in a Chebyshev basis
 to obtain about d² input degrees from d sampling sites. For rational
@@ -570,9 +570,8 @@ coefficients there is a simpler alternative which obtains
 polynomial of degree d. Its resulting ordinary ERK and DIRK stage
 budget has leading coefficient \(2/3\), compared with the previous
 rational upper coefficient \(4/3\). The sharp real lower coefficient
-\(\sqrt{2}/3\) is unchanged. This argument is written and exactly
-replayed locally; its weighted circuit and rank proof are not yet
-Lean-certified.
+\(\sqrt{2}/3\) is unchanged. The proof below gives the mathematical construction; the final subsection
+records its Lean certification.
 
 Choose rational sites \(x_1<\cdots<x_d\) and nonzero rational weights
 \(w_i\). For ordinary polynomials define
@@ -652,12 +651,12 @@ the batches. All circuit coefficients are rational. The budget
 condition is \(N+w+d\le d(d+1)/2+2\), and the circuit has
 \((w+2d-1)d\) sites.
 
-For a dense lift to order n with jump r, choose the least positive
-integer d with \(n+r-2\le d(d-1)/2\); the existing lift requires
+For a dense lift to order n with jump r, any positive
+integer d with \(n+r-2\le d(d-1)/2\) is sufficient; the existing lift requires
 \(N=n+1, w=r-1\). For r>1 its cost is
 \(n+(r+2d-2)d\); for r=1 the direct lift costs n.
 Use the existing backwards schedule \(r=\Theta(n^{3/4})\).
-Then \(d=\sqrt{2n}+O(n^{1/4})\) and the lift cost is
+For the certified dimension choice below, \(d=\sqrt{2n}+O(n^{1/4})\) and the lift cost is
 \(r\sqrt{2n}+O(rn^{1/4})\). Summing along the decreasing schedule,
 comparison with the integral of \(\sqrt{2n}\) gives dense cost
 at most \((2\sqrt{2}/3)n^{3/2}+O(n^{5/4})\).
@@ -686,10 +685,47 @@ physical realization are shared with the earlier sharp real circuit via
 `exists_physical_square_circuit_of_ker`. The new
 `exists_weighted_physical_circuit` allows a different differential
 annihilator for each batch. All 189 local circuit audit entries and
-all 299 dense-lift entries pass the three Lean versions. The general
-weighted annihilator rank and arithmetic scheduling proof are the
-remaining pieces of the rational upper certification. The exact
+all 299 dense-lift entries pass the three Lean versions. At this stage of the development, the weighted annihilator rank and
+arithmetic scheduling proof were still outstanding. The exact
 checker additionally verifies nonsingularity for geometric weights
 \(w_i=2^{i-1}\) in the tested nine dimensions; the general existence
 proof uses an unspecified rational epsilon outside finitely many roots,
 not a claim that this specific choice works at every dimension.
+
+
+#### Full rational upper certification
+
+The Birkhoff interpolation proof is now formalized in
+`BirkhoffRolle.lean`, including the localized Rolle count with
+multiplicities, and the specialization to rational integer sites.
+`RationalWeightedRank.lean` proves the nonzero determinant of the
+Birkhoff matrix, the polynomial perturbation, the rational
+annihilator for arbitrary degree-d leading polynomial, and the
+fully split rational local circuit. In particular the weights need
+not be found by a search over approximate tableaux.
+
+The exact integer budget in `RationalDenseSchedule.lean` uses
+`rationalDimension n w = denseDimension (2*n) (2*w)` rather than
+the least possible d. It uses the same backward jump schedule,
+interpolation and reflected endpoint construction as the real proof.
+The theorem `exists_erk_rationalSharpCost` establishes actual
+ordinary-order tableaux with rational coefficients, not merely
+linear word order. The theorem
+`exists_erk_rationalSharpCost_charZero` transfers the same budget
+to every characteristic-zero field.
+
+The asymptotic arithmetic is shared with the real construction by
+the refactored `liftCost_potential_scaled`; the real argument remains
+its scale-one specialization. Applying the same potential to the
+rational dimension with scale sqrt(2), and the same half-potential
+reflection argument, gives `rationalSharpCost_asymptotic` and
+`rational_upper_two_thirds`. The latter certifies for each positive
+real epsilon a threshold above which an ordinary ERK tableau exists
+over every characteristic-zero field with stage count s satisfying
+\(3s\le(2+\varepsilon)p^{3/2}\). The universal lower coefficient
+sqrt(2)/3 remains the lower bound over those fields. No claim is
+made that the rational upper coefficient is sharp.
+
+All 8 Birkhoff, 22 rational-rank, 17 rational-dense, and 300
+existing dense-lift audit entries (347 total) pass Lean 4.34.1,
+4.36.0, and 4.37.1, with ordinary axioms only.

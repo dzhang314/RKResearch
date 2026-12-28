@@ -108,20 +108,22 @@ theorem densePotential_mono : Monotone densePotential := by
     (Real.sqrt_nonneg _) (by positivity)
 
 set_option maxHeartbeats 400000 in
-theorem denseLiftCost_potential (h n : ℕ) (hh : 2≤h) (hn : 16*h^4≤n) :
-    3*((h:ℝ)-1)*(denseLiftCost n (denseJump n):ℝ)≤
-      2*((h:ℝ)+11)*(densePotential n-densePotential (n-denseJump n)) := by
+theorem liftCost_potential_scaled (h n d : ℕ) (c : ℝ) (hc1 : 1≤c)
+    (hbound : (d:ℝ)≤c*Real.sqrt ((n+(denseJump n-1):ℕ):ℝ)+3)
+    (hh : 2≤h) (hn : 16*h^4≤n) :
+    3*((h:ℝ)-1)*((if denseJump n≤1 then n else n+(denseJump n-1+2*d-1)*d:ℕ):ℝ)≤
+      2*(c*(h:ℝ)+2*c+1+8*c^2)*(densePotential n-densePotential (n-denseJump n)) := by
   let H : ℝ := h
   let N : ℝ := n
   let S := Real.sqrt N
   let r := denseJump n
   let R : ℝ := r
-  let d := denseDimension n (r-1)
   let D : ℝ := d
   let k := n-r
   let J : ℝ := k
   let T := Real.sqrt J
-  let cost : ℝ := denseLiftCost n r
+  let cost : ℝ := ((if r≤1 then n else n+(r-1+2*d-1)*d:ℕ):ℝ)
+  have hc0 : 0≤c := by linarith
   have H2 : 2≤H := by change (2:ℝ)≤(h:ℝ); exact_mod_cast hh
   have N4 : 16*H^4≤N := by change 16*(h:ℝ)^4≤(n:ℝ); exact_mod_cast hn
   have hH : 0≤H := by positivity
@@ -155,14 +157,14 @@ theorem denseLiftCost_potential (h n : ℕ) (hh : 2≤h) (hn : 16*h^4≤n) :
     intro he
     have he' : R≤1 := by change (r:ℝ)≤1; exact_mod_cast he
     linarith only [he',hr4]
-  have hd' : D≤Real.sqrt (N+R)+3 := calc
-    _ ≤ Real.sqrt ((n+(r-1):ℕ):ℝ)+3 := denseDimension_le n (r-1)
+  have hd' : D≤c*Real.sqrt (N+R)+3 := calc
+    _ ≤ c*Real.sqrt ((n+(r-1):ℕ):ℝ)+3 := hbound
     _ ≤ _ := by
       have he : ((r-1:ℕ):ℝ)≤R := by change ((r-1:ℕ):ℝ)≤(r:ℝ); exact_mod_cast Nat.sub_le r 1
       have he' : ((n+(r-1):ℕ):ℝ)≤N+R := by
         push_cast
         linarith only [he]
-      linarith only [Real.sqrt_le_sqrt he']
+      linarith only [mul_le_mul_of_nonneg_left (Real.sqrt_le_sqrt he') hc0]
   have hS' : H*Real.sqrt (N+R)≤(H+1)*S := by
     have he : (H*Real.sqrt (N+R))^2≤((H+1)*S)^2 := calc
       _ = H^2*(N+R) := by rw [mul_pow,Real.sq_sqrt (add_nonneg hN hR)]
@@ -172,16 +174,19 @@ theorem denseLiftCost_potential (h n : ℕ) (hh : 2≤h) (hn : 16*h^4≤n) :
         nlinarith only [h1,h2,hN]
       _ = ((H+1)*S)^2 := by rw [mul_pow,S2]
     exact (sq_le_sq₀ (by positivity) (by positivity)).mp he
-  have hdH : H*D≤(H+2)*S := by
+  have hdH : H*D≤c*(H+2)*S := by
     have he := mul_le_mul_of_nonneg_left hd' hH
-    nlinarith only [he,hS',hs3]
-  have hd2 : D≤2*S := by
-    have he : (H+2)*S≤H*(2*S) := by
-      nlinarith only [mul_nonneg (show 0≤H-2 by linarith only [H2]) hS]
+    have he2 := mul_le_mul_of_nonneg_left hS' hc0
+    have he3 := mul_le_mul_of_nonneg_right (show 0≤c-1 by linarith) hS
+    nlinarith only [he,he2,he3,hs3]
+  have hd2 : D≤2*c*S := by
+    have he : c*(H+2)*S≤H*(2*c*S) := by
+      have hh' := mul_nonneg (show 0≤H-2 by linarith only [H2]) (mul_nonneg hc0 hS)
+      nlinarith only [hh']
     exact le_of_mul_le_mul_left (hdH.trans he) Hpos
   have hc : cost≤N+R*D+2*D^2 := by
-    change (denseLiftCost n r:ℝ)≤N+R*D+2*D^2
-    rw [denseLiftCost,if_neg hr]
+    change ((if r≤1 then n else n+(r-1+2*d-1)*d:ℕ):ℝ)≤N+R*D+2*D^2
+    rw [if_neg hr]
     have e : r-1+2*d-1≤r+2*d := by omega
     have e' := Nat.mul_le_mul_right d e
     have E : n+(r-1+2*d-1)*d≤n+(r+2*d)*d := Nat.add_le_add_left e' _
@@ -189,16 +194,18 @@ theorem denseLiftCost_potential (h n : ℕ) (hh : 2≤h) (hn : 16*h^4≤n) :
       change ((n+(r-1+2*d-1)*d:ℕ):ℝ)≤(n:ℝ)+((r:ℝ)+2*(d:ℝ))*(d:ℝ)
       exact_mod_cast E
     nlinarith only [H']
-  have hc' : H*cost≤(H+11)*R*S := by
+  have hc' : H*cost≤(c*H+2*c+1+8*c^2)*R*S := by
     have h1 := mul_le_mul_of_nonneg_left hc hH
     have h2 := mul_le_mul_of_nonneg_left hdH hR
-    have h3 : D^2≤4*N := by
+    have h3 : D^2≤4*c^2*N := by
       have he := (sq_le_sq₀ hD (by positivity)).mpr hd2
-      nlinarith only [he,S2]
+      have he' := congrArg (fun z : ℝ=>4*c^2*z) S2
+      nlinarith only [he,he']
     have h4 := mul_le_mul_of_nonneg_left h3 hH
     have h5 := mul_le_mul_of_nonneg_right hJump.1 hS
     have h5' : H*N≤R*S := by nlinarith only [h5,congrArg (H*·) S2]
-    nlinarith only [h1,h2,h4,h5']
+    have h6 := mul_le_mul_of_nonneg_left h5' (show 0≤8*c^2 by positivity)
+    nlinarith only [h1,h2,h4,h5',h6]
   have htH : (H-1)*S≤H*T := by
     have he : ((H-1)*S)^2≤(H*T)^2 := calc
       _ = (H-1)^2*N := by rw [mul_pow,S2]
@@ -221,10 +228,19 @@ theorem denseLiftCost_potential (h n : ℕ) (hh : 2≤h) (hn : 16*h^4≤n) :
     have h2 := mul_le_mul_of_nonneg_left hpot hH
     nlinarith only [h1,h2]
   have h1 := mul_le_mul_of_nonneg_left hc' (show 0≤3*(H-1) by linarith only [H2])
-  have h2 := mul_le_mul_of_nonneg_left hpay (show 0≤H+11 by positivity)
-  have he : H*(3*(H-1)*cost)≤H*(2*(H+11)*(N*S-J*T)) := by
+  have h2 := mul_le_mul_of_nonneg_left hpay (show 0≤c*H+2*c+1+8*c^2 by positivity)
+  have he : H*(3*(H-1)*cost)≤H*(2*(c*H+2*c+1+8*c^2)*(N*S-J*T)) := by
     nlinarith only [h1,h2]
   exact le_of_mul_le_mul_left he Hpos
+
+set_option maxHeartbeats 400000 in
+theorem denseLiftCost_potential (h n : ℕ) (hh : 2≤h) (hn : 16*h^4≤n) :
+    3*((h:ℝ)-1)*(denseLiftCost n (denseJump n):ℝ)≤
+      2*((h:ℝ)+11)*(densePotential n-densePotential (n-denseJump n)) := by
+  have h' := liftCost_potential_scaled h n (denseDimension n (denseJump n-1)) 1 (by norm_num)
+    (by simpa using denseDimension_le n (denseJump n-1)) hh hn
+  rw [show (1:ℝ)*(h:ℝ)+2*1+1+8*1^2=(h:ℝ)+11 by ring] at h'
+  exact h'
 
 
 /-- The finitely many short initial orders are charged once, not at

@@ -8,43 +8,44 @@
 
 Moenius's [December 27 preprint](https://doi.org/10.5281/zenodo.25683014)
 establishes the sharp real ERK leading coefficient \(\sqrt2/3\) in the
-\(p^{3/2}\) scale. The [written coefficient-domain and weak-triangular
-extension](research/moenius-stage-threshold-audit/README.md) gives
+\(p^{3/2}\) scale. The [completed Lean lower certificate](research/moenius-stage-threshold-audit/LEAN-SHARP-COEFFICIENT.md)
+now gives
 \[
- s\ge(\sqrt2/3)p^{3/2}-O(p^{3/2-1/15})
+ s\ge(\sqrt2/3)p^{3/2}-O(p^{3/2-3/44})
 \]
-for ERK and DIRK over every nonzero commutative unital ring admitting
-order \(p\). The real ERK upper gives the matching leading coefficient for
-both classes over the reals (and real closed fields). This is an audited
-written argument, not a complete Lean proof; the previous Lean-certified
-lower coefficients remain valid. The [shared formal proof core](lean/AuditMoeniusTriangularCore.lean)
-now checks the commutator and primary decomposition, residual dimension
-estimate, reduced pivot frames, quotient maps, the algebra and dimension
-budget of the two eliminations, and the canonical two-sided residual
-decomposition with literal triangular support, primary transport, and
-both separated-pivot reductions, order-preserving reindexing,
-principal-prefix mixed descent, and all four interleaved factor
-thresholds. The **complete weak mixed-window theorem** now checks:
-for lower-triangular B and a mixed invariant-space dimension budget
-r, its zero-primary index is at most r+2 whenever the natural
-integers 1 through r+1 are nonzero in the field. The sharp local
-dimension inequality is n ≤ (r+2)(n−rank B)+rank Q, with rank Q ≤ r.
-The full two-elimination window inequality (weak Proposition 5.4)
-and the rank-only monic annihilator of degree at most 3 rank Q+2
-(weak Lemma 5.2, in every characteristic) are also now proved.
-The weak V-stop path estimate (Lemma 7.1(a)) is now fully checked
-as well, with the 3J+2 polynomial allowance and one additional
-grade rather than two. All 203 audit entry points check on Lean
-4.34.1, 4.36.0, and 4.37.1. The reflected D-stop, full single-cell
-path and simultaneous chronological flag charts are now also checked
-(254 entry points on each pin). The complete multicell joining theorem (weak Lemma 7.2) is now
-Lean-checked as well. The weak window-fee theorem (J=3, threshold
-T−27) is now also formalized, including the no-stop middle count.
-The literal cell direct-sum rank and escape identities now check too
-(313 audit entries on each pin). Staggered frames, rank
-comparison and global asymptotic counting remain.
-This supersedes weaker written asymptotic coefficients below, not the
-unrestricted finite stage intervals.
+uniformly for lower-triangular RK tableaux over every nonzero
+commutative unital ring admitting order \(p\). This strengthens the
+preprint's lower remainder exponent \(1/15\) to \(3/44\) and applies to
+ERK, DIRK and SDIRK, using only the caterpillar word conditions.
+The quantitative Lean theorem uses the explicit threshold
+\(h\ge260,\ p^3\ge2^{96}h^{44}\) to conclude
+\(2(1-130/h)^2p^3\le9s^2\); this threshold is far too conservative to
+improve the finite table. The [combined audit](lean/AuditMoeniusTriangularCore.lean)
+checks 621 declarations on Lean 4.34.1, 4.36.0 and 4.37.1.
+
+The matching real ERK upper \((\sqrt2/3)p^{3/2}+O(p^{5/4})\) is
+Moenius's written result and also bounds DIRK, since DIRK allows a
+zero diagonal. Its construction extends to every real closed field.
+The [formal upper core](research/moenius-sharp-upper/README.md) now
+certifies the full local real circuit (175 audited declarations) and
+the graded-path and tree-coordinate Taylor machinery (22 audited
+declarations) on all three Lean versions. The nonlinear dense
+predictor, endpoint construction and schedule are not yet fully
+Lean-certified.
+
+The [large-field Ketcheson extension](research/ketcheson-large-field-upper/README.md)
+also gives the rational construction's upper \(N=\lfloor(2/3)p^{3/2}+3p\rfloor\)
+over fields of characteristic greater than \(p\) with cardinality
+greater than \(\max\{n(n+1)/2+1,2N+n+1\}\), where
+\(n=\lfloor(p-1)/2\rfloor\). This is a written adaptation with 44 exact
+small-prime tableau replays, not a Lean certificate. A separate
+[specialization argument](research/moenius-stage-threshold-audit/README.md#specialization-of-the-sharp-upper-to-residue-rings)
+transfers the sharp real algebraic upper to infinitely many prime
+fields at each fixed order and all their prime-power residue rings,
+but not uniformly to every admissible prime.
+
+This supersedes earlier weaker asymptotic lower coefficients below,
+not the unrestricted finite stage intervals.
 
 For a prescribed nonzero square-zero common diagonal over **any nonzero
 commutative unital ring with \(p!\) invertible**, the [exact minima through

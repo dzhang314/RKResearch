@@ -402,3 +402,38 @@ coverage certificate.
 These checks found no gap in the written transfer. They do not
 constitute Lean kernel verification, and the preprint's quantitative
 counting argument remains a dependency.
+
+### First native Lean layer
+
+The elementary core of Lemma 5.1 is now isolated in
+[DiagonalCommutatorTail.lean](../../lean/RKCert/ReviewedNative/Chronological/DiagonalCommutatorTail.lean).
+It replaces diagonalizability of the commutator operator by its
+literal coordinate formula: for \(X=\operatorname{diag}(x_i)\),
+\[
+ [X,M]_{ij}=(x_i-x_j)M_{ij}.
+\]
+If \([X,B^m]=mB^{m+1}\) for \(m\ge r\) and \(B\) is nilpotent,
+backwards induction from an eventual zero power gives
+\((x_i-x_j)(B^r)_{ij}=0\) for every \(i,j\). Hence
+\(r B^{r+1}=0\). Over an integral domain the sole scalar
+condition is \(r\ne0\) in the domain. This is also the direct
+coordinate proof needed for the ambient zero-primary argument.
+
+The module proves the scalar recurrence, its matrix-power
+consequence, the commutator Leibniz formula, the resulting
+square-zero criterion, the strict triangular power-vanishing
+lemma over any commutative ring, and the square-zero criterion
+for **weakly** lower triangular matrices over integral domains.
+In the latter criterion the diagonal equation implies that the
+diagonal of \(B\) is zero before invoking nilpotence.
+
+The source was checked with Lean 4.34.1 and matching mathlib
+(`d13f23b723b8a846827a245b89c10fc7d3f11612`), and Lean 4.36.0
+and matching mathlib (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`),
+and Lean 4.37.1 with matching mathlib
+(`58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf`).
+The 4.34.1 and 4.37.1 exported-module audits report only the standard
+`propext`, `Classical.choice`, and `Quot.sound` axioms for
+all six theorems. This is a native local lemma, not a
+formalization of the mixed-pivot lemma, quantitative counting
+argument, or sharp asymptotic theorem.

@@ -331,3 +331,71 @@ coefficient arithmetic are shared, not duplicated. All 293 audit
 entries passed on Lean 4.34.1, 4.36.0 and 4.37.1. This does not
 establish the sharp upper coefficient over all ordered fields
 (such as the rationals), arbitrary fields, or arbitrary rings.
+
+## Rational pencils and totally real coefficient fields (written)
+
+The ordered-field intermediate value hypothesis is stronger than
+necessary. Let \(\mathbb Q^{\mathrm{tr}}\) be the field of totally
+real algebraic numbers in \(\mathbb R\), namely the union of all
+finite totally real Galois extensions of the rationals. It does not
+satisfy polynomial IVT, since \(X^3-2\) changes sign between 1 and 2
+but has no totally real algebraic root.
+
+For positive even \(d\), the monic Chebyshev site polynomial and the
+principal factor are
+\[
+H=2^{1-d}T_d,\qquad F=(1-X^2)^{d/2}.
+\]
+For a batch of \(W\) pencils choose the rational parameters
+\(\epsilon_j=2^{-d}j/(W+1)\), \(1\le j\le W\). At the \(d+1\)
+Chebyshev extrema \(\cos(k\pi/d)\), \(H\) alternates between
+\(\pm2^{1-d}\) and \(0\le F\le1\). Thus \(H+\epsilon_jF\)
+has opposite signs at adjacent extrema. Its degree is \(d\),
+since its leading coefficient \(1+(-1)^{d/2}\epsilon_j\) is
+nonzero. It follows that it has exactly \(d\) simple real roots,
+all strictly between \(-1\) and \(1\). Zero is not a root:
+\(|H(0)|=2^{1-d}>\epsilon_j\). Two pencils with different
+parameters cannot share a root, because a common root would
+give \(H=F=0\), impossible at either root of \(F\).
+The same argument separates the pencils from \(H\) itself.
+
+Each of these polynomials has rational coefficients and all
+its roots are real. Their finite splitting fields are therefore
+totally real Galois extensions, and the compositum contains all
+site and clock coefficients. Normalize each pencil to monic form
+by dividing by its leading coefficient. The existing
+order-independent physical circuit construction applies over this
+compositum: its hypotheses are exactly the Chebyshev sites and
+distinct nonzero split pencil roots. The subsequent dense-stage
+and reflected-endpoint constructions use only field operations
+and the selected circuit maps. For each finite order, only finitely
+many splitting fields are required. Thus the same exact stage
+budget, and hence the coefficient \(\sqrt2/3\), holds over
+\(\mathbb Q^{\mathrm{tr}}\) and any field containing a copy of it,
+including any algebraically closed field of characteristic zero.
+This extension of the domain is written mathematics; the Lean
+entry point still formally assumes polynomial IVT at this revision.
+
+The [local replay](rational-pencil-check.py) checks rational
+Chebyshev pencils by Sturm root counts and polynomial gcds;
+it is not a verification of a full tableau.
+
+### Fixed-order reduction to finite fields and rings
+
+For any fixed maximum order \(P\), take a finite totally real
+Galois extension \(L\) containing the coefficients of the
+constructed tableaux for all orders up to \(P\). There is an
+integer \(M\), divisible by \(P!\), such that all these coefficients
+are in \(\mathcal O_L[1/M]\). For a rational prime \(\ell\nmid M\)
+splitting completely in \(L\), reduction at a prime ideal
+\(\mathfrak p\mid\ell\) preserves all cleared rooted-tree order
+conditions and triangular zeros. In fact
+\(\mathcal O_L/\mathfrak p^k\cong\mathbb Z/\ell^k\mathbb Z\)
+for every \(k\ge1\), since the local extension has residue degree
+and ramification index one. Chebotarev gives a set of such primes
+of density \(1/[L:\mathbb Q]\). The same budgets therefore hold
+simultaneously through order \(P\) over these prime fields and
+prime-power rings. This is a fixed-\(P\) statement, not a
+uniform bound over all large primes, and does not assert a
+sharp upper coefficient over the rationals or any fixed number
+field.

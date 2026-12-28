@@ -11,6 +11,7 @@ import RKCert.ReviewedNative.Chronological.DenseAdjoint
 import RKCert.ReviewedNative.Chronological.DenseLinear
 import RKCert.ReviewedNative.Chronological.DenseTranspose
 import RKCert.ReviewedNative.Chronological.DenseEndpointWeights
+import RKCert.ReviewedNative.Chronological.DenseReflectedAppend
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -275,3 +276,21 @@ import RKCert.ReviewedNative.Chronological.DenseEndpointWeights
 #print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_const
 #print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral_reflected_weighted
 #print axioms RKResearch.Certified.Graded.DenseLift.endpoint_probe_pairing
+
+-- Complete reflected endpoint stage construction.
+#print axioms RKResearch.Certified.Graded.DenseLift.reverseMatrix
+#print axioms RKResearch.Certified.Graded.DenseLift.reverseMatrix_erk
+#print axioms RKResearch.Certified.Graded.DenseLift.reverseClock
+#print axioms RKResearch.Certified.Graded.DenseLift.reverseEncode
+#print axioms RKResearch.Certified.Graded.DenseLift.reverseEncode_siteLift
+#print axioms RKResearch.Certified.Graded.DenseLift.reverseMatrix_siteMix
+#print axioms RKResearch.Certified.Graded.DenseLift.reverse_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.sumDecode
+#print axioms RKResearch.Certified.Graded.DenseLift.sumDecode_primitive
+#print axioms RKResearch.Certified.Graded.DenseLift.sumDecode_endpoint
+#print axioms RKResearch.Certified.Graded.DenseLift.timeDerivative_primitive
+#print axioms RKResearch.Certified.Graded.DenseLift.exactTrajectory_zero
+#print axioms RKResearch.Certified.Graded.DenseLift.reflected_probe_correction
+#print axioms RKResearch.Certified.Graded.DenseLift.reflectedAppend_order
+#print axioms RKResearch.Certified.Graded.DenseLift.sharpCost
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost

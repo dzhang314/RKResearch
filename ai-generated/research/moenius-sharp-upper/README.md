@@ -174,13 +174,33 @@ modules.
   conditions at every n. No asymptotic inequality is a dependency
   of that theorem.
 
-The reflected linear program, its endpoint realization, and the
-matching sharp asymptotic upper bound remain to be formalized.
-The dense schedule supplies a certified ordinary stage-count upper bound,
-but does not yet certify the sharper reflected-endpoint coefficient.
+The reflected construction is now verified as well:
+
+- `DenseAdjoint`: polynomial integration by parts, reflection and
+  the exact adjoint endpoint identity modulo the target step order.
+- `DenseLinear`: the dense RK tableau itself gives the homogeneous
+  linear program. Clock and integration words acting on one
+  correspond to caterpillar trees; differentiating the dense output
+  weights gives the word decoder. This avoids a duplicate dense
+  linear construction.
+- `DenseTranspose`: exact discrete transpose cancellation modulo
+  the retained step order, over any commutative ring.
+- `DenseEndpointWeights`: integrating reflected output weights
+  against the forward residual supplies the scalar probe encoder;
+  the discrete adjoint cancellation eliminates all auxiliary adjoint
+  variables.
+- `DenseReflectedAppend`: the reversed strictly causal tableau is
+  executed via the existing nonlinear probe and stage-bank machinery,
+  appending p interpolation stages and exactly the number of sites
+  of the second dense tableau. The actual real tableau existence
+  theorem `exists_erk_sharpCost` proves the full ordinary rooted-tree
+  order conditions with the explicit budget
+  `sharpCost p = denseCost (p/2) + p + denseCost (p-p/2-1)`
+  for every natural p, including zero. The asymptotic estimate of
+  this integer budget is written below; it is not yet Lean-certified.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 196 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+includes all the reflected endpoint dependencies.
 
 
 ## Quantitative estimate for the new certified dense schedule
@@ -226,3 +246,21 @@ coefficient sqrt(2)/3. Numerical examples of the integer schedule
 are 352 stages at n=20, 44,118 at n=1,000, and 22,813,923,448 at
 n=10,000,000. These bounds are asymptotic constructions, not
 competitive finite-order minima.
+
+## Sharp ordinary endpoint estimate
+
+For \(p\ge34\), both half-order arguments of `denseCost` are at
+least 16 and at most \(p/2\). Applying the preceding written bound
+to each of them yields
+\[
+\texttt{sharpCost}(p)
+\le \frac{\sqrt2}{3}p^{3/2}
+   +176\,2^{-1/4}p^{5/4}+p.
+\]
+Thus the certified explicit stage budget has the sharp leading
+coefficient \(\sqrt2/3\) (the estimate on the integer recursion is
+written mathematics, not yet a Lean theorem). Real DIRK includes ERK,
+so the same construction applies to that class. This matches the
+sharp lower coefficient, which is separately Lean-certified over
+arbitrary nonzero commutative unital rings. No assertion is made
+that the large remainder or these finite-order widths are optimal.

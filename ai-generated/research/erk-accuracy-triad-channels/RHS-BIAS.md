@@ -38,3 +38,47 @@ The last row is \(\|g(I-\mathbf1\mathbf1^\top/s)\|_2^2\). Its square roots are a
 The accompanying [exact replay](rhs-bias-check.py) computes the transfer by nilpotent matrix powers, independently computes the actual biased stage equations both with and without centering, and checks the order-four moments. It uses five rational values of \(z\), two step sizes, and four bias profiles per method; all 210 rational identities pass. The result is a regression against conflating RHS approximation errors with arithmetic errors in a method scorecard. For context on implementation-dependent residuals see [Ketcheson, Lóczi and Parsani](https://doi.org/10.1137/130936245).
 
 No additional scalar score is recommended without evidence about residual profiles in actual computations.
+
+## Spatial negative control
+
+Let (S) shift a vector one cell downstream on a finite nonperiodic
+upwind grid. At Courant number (
+u), its homogeneous step matrix
+argument is (Z=
+u(S-I)). Consider the same quadratic-in-clock
+RHS sample bias, (delta_i=c_i^2mathbf e_1), in the inflow cell.
+
+The normalized endpoint perturbation is (H_2(Z)mathbf e_1), where
+(H_2(z)=g(z)mathbf c^{odot2}). Since (S) is nilpotent,
+the perturbation at cell (k+1) is exactly
+(
+u^k H_2^{(k)}(-
+u)/k!).
+All eigenvalues of (Z) are (-
+u); the downstream components
+therefore contain information inaccessible to the scalar eigenvalue
+response alone.
+
+At (
+u=2), the first three cells give:
+
+| Cell | Classical RK4 | 3/8 rule |
+|---|---:|---:|
+| 1 | 1/4 | 2/9 |
+| 2 | 0 | 1/18 |
+| 3 | 1/12 | 1/18 |
+
+Their homogeneous operators (R(Z)) coincide. Classical RK4 cancels
+the bias exactly at the second cell, but transmits a larger bias
+to the third. The ranking depends on the observation location, even
+with the same prescribed physical perturbation. The exact semidiscrete
+response to the corresponding *true forcing*, not an error, at cell two
+is ((1-5e^{-2})/4approx0.080831); the 3/8 rule is closer to that
+response. Perturbation suppression and forcing fidelity are distinct.
+
+The replay additionally checks 202 exact rational spatial identities:
+independent stage substitution versus the polynomial derivative formula,
+five Courant numbers, four grid lengths and four polynomial forcing
+degrees, including the constant/affine tie. This is one structural
+calibration, not a universal statement about grid stability or a new
+intrinsic accuracy score.

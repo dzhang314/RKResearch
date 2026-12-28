@@ -65,3 +65,51 @@ for label,A,b in rks:
     print(label, "constant",sum(g),"affine",dot(g,c),"quadratic",g2,
           "zero-mean squared gain",energy,"gain",f"{sqrt(energy):.9f}")
 print(checks,"exact checks passed")
+
+# Spatial negative control: first-order upwind discretization, with
+# a prescribed stage-clock forcing bias at the inflow cell. Verify
+# exact forward stage substitution against the polynomial derivatives.
+from math import comb
+
+def upwind(v, nu):
+    return [nu*((v[i-1] if i else 0)-v[i]) for i in range(len(v))]
+
+def spatial_replay(A, b, c, nu, degree, cells):
+    stages=[]
+    for i, a in enumerate(A):
+        previous=[sum(a[j]*stages[j][k] for j in range(i)) for k in range(cells)]
+        v=upwind(previous, nu)
+        v[0]+=c[i]**degree
+        stages.append(v)
+    return [dot(b,[v[k] for v in stages]) for k in range(cells)]
+
+def spatial_derivatives(A,b,c,nu,degree,cells):
+    v=[x**degree for x in c]
+    coefs=[]
+    for _ in b:
+        coefs.append(dot(b,v))
+        v=mv(A,v)
+    return [sum(coefs[j]*comb(j,k)*(-nu)**(j-k)*nu**k
+                for j in range(k,len(b))) for k in range(cells)]
+
+spatial_checks=0
+for nu in [F(0),F(1,8),F(1),F(2),F(5,2)]:
+    for cells in [1,2,3,5]:
+        for degree in range(4):
+            results=[]
+            for label,A,b in rks:
+                c=mv(A,[1]*4)
+                out=spatial_replay(A,b,c,nu,degree,cells)
+                assert out==spatial_derivatives(A,b,c,nu,degree,cells)
+                spatial_checks+=1
+                results.append(out)
+                if nu==2 and cells==5 and degree==2:
+                    expected={"classical RK4":[F(1,4),0,F(1,12),0,0],
+                              "3/8":[F(2,9),F(1,18),F(1,18),0,0]}[label]
+                    assert out==expected
+                    spatial_checks+=1
+                    print(label,"spatial inflow quadratic",out)
+            if degree<=1:
+                assert results[0]==results[1]
+                spatial_checks+=1
+print(spatial_checks,"exact spatial checks passed")

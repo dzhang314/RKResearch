@@ -28,8 +28,8 @@ Moenius's written result and also bounds DIRK, since DIRK allows a
 zero diagonal. Its construction extends to every real closed field.
 The [formal upper core](research/moenius-sharp-upper/README.md) now
 certifies the full local real circuit (175 audited declarations) and
-the full graded linear recurrence solver and tree-coordinate Taylor
-machinery (49 audited declarations) on all three Lean versions. The nonlinear dense
+the full graded linear recurrence solver and nonlinear interpolated
+correction equation (100 audited declarations) on all three Lean versions. The nonlinear dense
 predictor, endpoint construction and schedule are not yet fully
 Lean-certified.
 

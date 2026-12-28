@@ -109,9 +109,30 @@ The next layer is now formalized in two small independent modules.
   acts by the correct clock powers and the symbolic clock by time
   monomials. This is the finite graded linear solver lemma.
 
-Interpolation and truncation of the nonlinear residuals, and the
-dense-lift and endpoint constructions, remain separate obligations.
+The nonlinear correction equation is now verified by three further
+modules.
+
+- `DenseGrade`: bivariate polynomial grading, step-order congruence,
+  coefficientwise time operators, exact step/time tree trajectory,
+  strict RHS and derivative grading, and the quadratic Taylor
+  remainder in the step-variable ideal.
+- `DenseJacobian`: the finite tree-coordinate derivative is an
+  actual linear map represented by a Jacobian matrix; its entries
+  have the required time-grade bounds, and its finite Taylor
+  remainder obeys the same ideal bound.
+- `DenseInterpolation`: Lagrange interpolation at fixed distinct
+  clocks preserves all the required coefficients of the graded
+  RHS. The integrated residual has valuation at least k+1.
+  For any predictor of dense order k and zero initial value, the
+  exact error through the target order n (n ≤ 2k+2) equals the
+  integrated interpolated residual plus the integral of the
+  linearized correction. This is proved from the universal tree
+  trajectory, without smooth ODE or B-series hypotheses.
+
+It remains to identify the correction with the coefficient-level
+linear solver and realize its probes as appended RK stages. The
+endpoint construction and asymptotic schedule also remain.
 No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 49 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 100 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

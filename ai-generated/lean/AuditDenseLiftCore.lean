@@ -1,6 +1,7 @@
 module
 
-import RKCert.ReviewedNative.Chronological.TreeCoordinate
+import RKCert.ReviewedNative.Chronological.DenseJacobian
+import RKCert.ReviewedNative.Chronological.DenseInterpolation
 import RKCert.ReviewedNative.Chronological.GradedRecurrence
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
@@ -52,3 +53,54 @@ import RKCert.ReviewedNative.Chronological.GradedRecurrence
 #print axioms RKResearch.Certified.Graded.SquareCircuit.coeffStep_site
 #print axioms RKResearch.Certified.Graded.SquareCircuit.coeffStep_time
 #print axioms RKResearch.Certified.Graded.SquareCircuit.graded_linear_solve
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_zero
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_one
+#print axioms RKResearch.Certified.Graded.DenseLift.TimeGraded.add
+#print axioms RKResearch.Certified.Graded.DenseLift.TimeGraded.mul
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_field
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_differential
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_rhs
+#print axioms RKResearch.Certified.Graded.DenseLift.timeLift_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.timeLift_monomial
+#print axioms RKResearch.Certified.Graded.DenseLift.timeLift_add
+#print axioms RKResearch.Certified.Graded.DenseLift.timeLift_sub
+#print axioms RKResearch.Certified.Graded.DenseLift.agree_iff_dvd
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.timeLift
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.add
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.mul
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_primitive
+#print axioms RKResearch.Certified.Graded.DenseLift.trajectory_graded
+#print axioms RKResearch.Certified.Graded.DenseLift.field_trajectory
+#print axioms RKResearch.Certified.Graded.DenseLift.trajectory_integral
+#print axioms RKResearch.Certified.Graded.DenseLift.rhs_taylor
+#print axioms RKResearch.Certified.Graded.DenseLift.timeEval_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.timeEval_field
+#print axioms RKResearch.Certified.Graded.DenseLift.timeEval_step
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.trans
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.symm
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.mono
+#print axioms RKResearch.Certified.Graded.DenseLift.Agree.sub
+#print axioms RKResearch.Certified.Graded.DenseLift.agree_refl
+#print axioms RKResearch.Certified.Graded.DenseLift.agree_step
+#print axioms RKResearch.Certified.Graded.DenseLift.agree_field
+#print axioms RKResearch.Certified.Graded.DenseLift.predictor_graded
+#print axioms RKResearch.Certified.Graded.DenseLift.graded_time_derivative
+#print axioms RKResearch.Certified.Graded.DenseLift.trajectory_derivative
+#print axioms RKResearch.Certified.Graded.DenseLift.predictor_residual
+#print axioms RKResearch.Certified.Graded.DenseLift.extend_add
+#print axioms RKResearch.Certified.Graded.DenseLift.extend_smul
+#print axioms RKResearch.Certified.Graded.DenseLift.differential_congr_below
+#print axioms RKResearch.Certified.Graded.DenseLift.restrictedDifferential_extend
+#print axioms RKResearch.Certified.Graded.DenseLift.jacobian_action
+#print axioms RKResearch.Certified.Graded.DenseLift.jacobian_entry
+#print axioms RKResearch.Certified.Graded.DenseLift.restrictedTaylor
+#print axioms RKResearch.Certified.Graded.DenseLift.extend_graded
+#print axioms RKResearch.Certified.Graded.DenseLift.jacobian_graded
+#print axioms RKResearch.Certified.Graded.DenseLift.jacobian_rhs_graded
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolationOp_degree
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolationOp_exact
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolation_degree
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolation_rhs_agree
+#print axioms RKResearch.Certified.Graded.DenseLift.interpolated_residual_valuation
+#print axioms RKResearch.Certified.Graded.DenseLift.timePrimitive_derivative
+#print axioms RKResearch.Certified.Graded.DenseLift.dense_correction_equation

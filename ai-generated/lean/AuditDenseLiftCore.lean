@@ -3,6 +3,7 @@ module
 import RKCert.ReviewedNative.Chronological.DenseJacobian
 import RKCert.ReviewedNative.Chronological.DenseInterpolation
 import RKCert.ReviewedNative.Chronological.GradedRecurrence
+import RKCert.ReviewedNative.Chronological.GradedBridge
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -104,3 +105,21 @@ import RKCert.ReviewedNative.Chronological.GradedRecurrence
 #print axioms RKResearch.Certified.Graded.DenseLift.interpolated_residual_valuation
 #print axioms RKResearch.Certified.Graded.DenseLift.timePrimitive_derivative
 #print axioms RKResearch.Certified.Graded.DenseLift.dense_correction_equation
+#print axioms RKResearch.Certified.Graded.DenseLift.shifted_coeff_mul
+#print axioms RKResearch.Certified.Graded.DenseLift.list_finRange_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.coefficient_time_expansion
+#print axioms RKResearch.Certified.Graded.DenseLift.coefficient_site_expansion
+#print axioms RKResearch.Certified.Graded.DenseLift.gradedMatrix
+#print axioms RKResearch.Certified.Graded.DenseLift.StrictGrade
+#print axioms RKResearch.Certified.Graded.DenseLift.model_shifted_rec
+#print axioms RKResearch.Certified.Graded.DenseLift.siteLift
+#print axioms RKResearch.Certified.Graded.DenseLift.siteLift_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.siteMix
+#print axioms RKResearch.Certified.Graded.DenseLift.siteMix_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.site_shifted_rec
+#print axioms RKResearch.Certified.Graded.DenseLift.shifted_polynomial_solve
+#print axioms RKResearch.Certified.Graded.DenseLift.strict_step_jacobian
+#print axioms RKResearch.Certified.Graded.DenseLift.agree_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.correction_to_matrix
+#print axioms RKResearch.Certified.Graded.DenseLift.step_jacobian_action
+#print axioms RKResearch.Certified.Graded.DenseLift.dense_model_matrix_equation

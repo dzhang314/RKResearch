@@ -129,10 +129,20 @@ modules.
   linearized correction. This is proved from the universal tree
   trajectory, without smooth ODE or B-series hypotheses.
 
-It remains to identify the correction with the coefficient-level
-linear solver and realize its probes as appended RK stages. The
-endpoint construction and asymptotic schedule also remain.
+- `GradedBridge`: shifted polynomial convolution, strict-grade
+  matrix coefficients, model and site coefficient recurrences,
+  and the resulting coefficientwise circuit decoding theorem. The
+  decoder transfers every coefficient through the cutoff, including
+  all degrees below the common input valuation. The final two
+  theorems identify the actual universal finite Jacobian action
+  and derive its matrix recurrence from the dense correction
+  equation directly.
+
+It remains to verify that the nonlinear physical probes have the
+required valuation and coefficient equation, and realize them as
+appended RK stages. The endpoint construction and asymptotic schedule
+also remain.
 No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 100 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 118 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

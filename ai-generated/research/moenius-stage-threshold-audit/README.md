@@ -183,6 +183,78 @@ The at most \(q+1\) intervening blocks cost at most two degrees
 each; the \(q\) singleton blocks cost one each. The product of
 the diagonal-block annihilators annihilates the triangular matrix.
 
+### Sharpness of the weak rank-only bound
+
+The degree \(3q+2\) cannot be reduced solely under the hypotheses
+of weak Lemma 5.2, even over \(\mathbb Q\) with nondecreasing
+clocks. For each \(q\ge0\), interleave \(q+1\) two-row
+zero-diagonal blocks with \(q\) singleton blocks of diagonal
+\(\beta_k=k\), \(1\le k\le q\). All rows within a block have one
+clock, with successive block clocks increasing by \(D=2q+1\).
+For each singleton at position \(k'\), let \(j=k'-1\) and
+\(i=k'+1\), and set
+\[
+ Q=\sum_{k=1}^q
+ (\mathbf e_{k'}+\mathbf e_i)
+ (\mathbf e_j^{\mathsf T}-\beta_k^2\mathbf e_{k'}^{\mathsf T}).
+\]
+Its rank is \(q\): it is a sum of \(q\) rank-one terms, and
+the singleton principal minor is diagonal and nonsingular.
+
+Prescribe the internal strict entry of each two-row block
+to be 1. For every other strict entry, in increasing order of
+distance from the diagonal, solve
+\[
+ (x_i-x_j-b_{ii}-b_{jj})b_{ij}
+ = Q_{ij}+\sum_{j<a<i}b_{ia}b_{aj}.
+\]
+The coefficient is positive by the choice of \(D\), so these
+equations determine a rational lower-triangular matrix \(B\)
+with residual \([X,B]-B^2=Q\). The internal block equation is
+identically zero.
+
+Eliminate the invertible principal singleton block in \(B\)
+at eigenvalue zero. The Schur complement on the \(m=2q+2\)
+zero-diagonal positions is strictly lower triangular.
+Its first subdiagonal entries within the two-row blocks
+are 1. Across a singleton \(k'\), put
+\(P=b_{ik'}b_{k'j}<0\), since the two entries have
+numerators \(-\beta_k^2\) and 1 and positive denominators.
+The effective entry is
+\[
+ b_{ij}-P/\beta_k
+ =\frac{\beta_k+(\beta_k-(x_i-x_j))P}
+        {\beta_k(x_i-x_j)}>0.
+\]
+Only the intervening singleton contributes to this entry.
+Hence the Schur complement has rank \(m-1\), and
+\(\dim\ker B=1\). Zero has algebraic multiplicity \(m\),
+so its nilpotent primary block has size \(m\); the \(q\)
+distinct nonzero eigenvalues each contribute one degree.
+The minimal polynomial is exactly
+\(t^{2q+2}\prod_{k=1}^q(t-k)\).
+
+A five-row rational fixture is
+\[
+ X=\operatorname{diag}(0,0,2,4,4),\qquad
+ B=\begin{pmatrix}
+ 0&0&0&0&0\\
+ 1&0&0&0&0\\
+ 1&1&1&0&0\\
+ -1/4&0&-1&0&0\\
+ -3/8&-1/4&-1&1&0
+ \end{pmatrix}.
+\]
+Here the residual has rank 1, \(B^3(B-I)\ne0\), and
+\(B^4(B-I)=0\). Exact independent rational checks of the
+general family for \(q=0,\ldots,6\) verified the residual,
+rank, and minimal polynomial degree, in addition to the
+finite-field checks for \(q=0,\ldots,12\) over \(\mathbb F_{1009}\).
+These examples are abstract matrix pairs, not claimed to be RK
+tableaux. Reducing the V-stop allowance therefore requires
+additional structure of that particular compression, not
+a stronger rank-only estimate.
+
 ### Weak replacement for Lemma 5.3
 
 **Lemma.** Suppose \(U\) is a \(B\)-invariant column space and

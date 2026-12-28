@@ -8,6 +8,8 @@ import RKCert.ReviewedNative.Chronological.DenseProbe
 import RKCert.ReviewedNative.Chronological.DenseStageProgram
 import RKCert.ReviewedNative.Chronological.DenseCircuit
 import RKCert.ReviewedNative.Chronological.DenseAdjoint
+import RKCert.ReviewedNative.Chronological.DenseLinear
+import RKCert.ReviewedNative.Chronological.DenseTranspose
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -227,3 +229,35 @@ import RKCert.ReviewedNative.Chronological.DenseAdjoint
 #print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_sum
 #print axioms RKResearch.Certified.Graded.DenseLift.reflected_adjoint_residual
 #print axioms RKResearch.Certified.Graded.DenseLift.reflected_endpoint
+
+-- DenseLinear
+#print axioms RKResearch.Certified.Graded.DenseLift.wordTree
+#print axioms RKResearch.Certified.Graded.DenseLift.wordTree_order
+#print axioms RKResearch.Certified.Graded.DenseLift.wordTree_matrix
+#print axioms RKResearch.Certified.Graded.DenseLift.wordTree_model
+#print axioms RKResearch.Certified.Graded.DenseLift.denseSlopeDecode
+#print axioms RKResearch.Certified.Graded.DenseLift.constantEncode
+#print axioms RKResearch.Certified.Graded.DenseLift.denseSlope_tree
+#print axioms RKResearch.Certified.Graded.DenseLift.matrixWord_smul
+#print axioms RKResearch.Certified.Graded.DenseLift.modelWord_smul
+#print axioms RKResearch.Certified.Graded.DenseLift.denseSlope_circuit
+#print axioms RKResearch.Certified.Graded.DenseLift.strict_mul_agree
+#print axioms RKResearch.Certified.Graded.DenseLift.picard_agree
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSlopeOp
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSlope_contract
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSlope
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSlope_equation
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSiteOp
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSite_contract
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSite
+#print axioms RKResearch.Certified.Graded.DenseLift.linearSite_equation
+#print axioms RKResearch.Certified.Graded.DenseLift.constantEncode_lift
+#print axioms RKResearch.Certified.Graded.DenseLift.denseSlope_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.denseLinear_origin
+#print axioms RKResearch.Certified.Graded.DenseLift.denseLinear_order
+#print axioms RKResearch.Certified.Graded.DenseLift.reflected_strictGrade
+#print axioms RKResearch.Certified.Graded.DenseLift.reflected_dense_endpoint
+
+-- DenseTranspose
+#print axioms RKResearch.Certified.Graded.DenseLift.stepAgree_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.discrete_adjoint

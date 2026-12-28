@@ -100,10 +100,10 @@ theorem timeLift_sub (L : K[X] →ₗ[K] K[X]) (P Q : Bivar K) :
 
 /-- Step-order agreement, expressed as equality of the retained
 coefficients. -/
-def Agree (k : ℕ) (P Q : Bivar K) : Prop := ∀ m < k, P.coeff m=Q.coeff m
+def Agree {R : Type*} [Semiring R] (k : ℕ) (P Q : R[X]) : Prop := ∀ m < k, P.coeff m=Q.coeff m
 
-theorem agree_iff_dvd (k : ℕ) (P Q : Bivar K) :
-    Agree k P Q ↔ (Polynomial.X : Bivar K)^k ∣ P-Q := by
+theorem agree_iff_dvd {R : Type*} [CommRing R] (k : ℕ) (P Q : R[X]) :
+    Agree k P Q ↔ (Polynomial.X : R[X])^k ∣ P-Q := by
   rw [Polynomial.X_pow_dvd_iff]
   simp [Agree,sub_eq_zero]
 
@@ -112,11 +112,11 @@ theorem Agree.timeLift {k : ℕ} {P Q : Bivar K} (h : Agree k P Q) (L : K[X] →
   intro m hm
   simp [h m hm]
 
-theorem Agree.add {k : ℕ} {P Q U V : Bivar K} (h : Agree k P Q) (g : Agree k U V) :
+theorem Agree.add {R : Type*} [Semiring R] {k : ℕ} {P Q U V : R[X]} (h : Agree k P Q) (g : Agree k U V) :
     Agree k (P+U) (Q+V) := by
   intro m hm; simp [h m hm,g m hm]
 
-theorem Agree.mul {k : ℕ} {P Q U V : Bivar K} (h : Agree k P Q) (g : Agree k U V) :
+theorem Agree.mul {R : Type*} [Semiring R] {k : ℕ} {P Q U V : R[X]} (h : Agree k P Q) (g : Agree k U V) :
     Agree k (P*U) (Q*V) := by
   intro m hm
   rw [coeff_mul,coeff_mul]
@@ -172,17 +172,17 @@ theorem trajectory_integral (t : FiniteRootedTree) :
 /-- A grade-k perturbation alters the RHS only by its linearization
 through step degree 2k; the remainder carries at least 2k+1 factors
 of the step variable. -/
-theorem rhs_taylor (y z : FiniteRootedTree→Bivar K) (k : ℕ)
+theorem rhs_taylor {R : Type*} [CommRing R] (y z : FiniteRootedTree→R[X]) (k : ℕ)
     (hz : ∀ t, Agree k (z t) 0) (t : FiniteRootedTree) :
     Agree (2*k+1)
       (Polynomial.X * TreeCoordinate.field (y+z) t)
       (Polynomial.X * (TreeCoordinate.field y t+TreeCoordinate.differential y z t)) := by
-  let I : Ideal (Bivar K) := Ideal.span {(Polynomial.X : Bivar K)^k}
+  let I : Ideal (R[X]) := Ideal.span {(Polynomial.X : R[X])^k}
   have hmem (t : FiniteRootedTree) : z t ∈ I := by
     have h := (agree_iff_dvd k (z t) 0).mp (hz t)
     simpa [I,Ideal.mem_span_singleton] using h
   have hr := TreeCoordinate.field_taylor I y z hmem t
-  have hr' : (Polynomial.X : Bivar K)^(2*k) ∣
+  have hr' : (Polynomial.X : R[X])^(2*k) ∣
       TreeCoordinate.field (y+z) t-TreeCoordinate.field y t-TreeCoordinate.differential y z t := by
     simpa [I,Ideal.span_singleton_mul_span_singleton,Ideal.mem_span_singleton,← pow_add,two_mul] using hr
   rw [agree_iff_dvd]
@@ -215,32 +215,32 @@ theorem timeEval_step (x : K) (P : Bivar K) :
   simp [timeEval]
 
 
-theorem Agree.trans {k : ℕ} {P Q R : Bivar K} (h : Agree k P Q) (g : Agree k Q R) :
+theorem Agree.trans {S : Type*} [Semiring S] {k : ℕ} {P Q R : S[X]} (h : Agree k P Q) (g : Agree k Q R) :
     Agree k P R := fun m hm => (h m hm).trans (g m hm)
 
-theorem Agree.symm {k : ℕ} {P Q : Bivar K} (h : Agree k P Q) : Agree k Q P :=
+theorem Agree.symm {S : Type*} [Semiring S] {k : ℕ} {P Q : S[X]} (h : Agree k P Q) : Agree k Q P :=
   fun m hm => (h m hm).symm
 
-theorem Agree.mono {j k : ℕ} {P Q : Bivar K} (h : Agree k P Q) (hj : j≤k) :
+theorem Agree.mono {S : Type*} [Semiring S] {j k : ℕ} {P Q : S[X]} (h : Agree k P Q) (hj : j≤k) :
     Agree j P Q := fun m hm => h m (hm.trans_le hj)
 
-theorem Agree.sub {k : ℕ} {P Q U V : Bivar K} (h : Agree k P Q) (g : Agree k U V) :
+theorem Agree.sub {R : Type*} [Ring R] {k : ℕ} {P Q U V : R[X]} (h : Agree k P Q) (g : Agree k U V) :
     Agree k (P-U) (Q-V) := by
   intro m hm
   simp [h m hm,g m hm]
 
-theorem agree_refl (k : ℕ) (P : Bivar K) : Agree k P P := fun _ _ => rfl
+theorem agree_refl {R : Type*} [Semiring R] (k : ℕ) (P : R[X]) : Agree k P P := fun _ _ => rfl
 
-theorem agree_step {k : ℕ} {P Q : Bivar K} (h : Agree k P Q) :
+theorem agree_step {R : Type*} [CommSemiring R] {k : ℕ} {P Q : R[X]} (h : Agree k P Q) :
     Agree (k+1) (Polynomial.X*P) (Polynomial.X*Q) := by
   intro m hm
   cases m with
   | zero => simp
   | succ m =>
-    rw [mul_comm (Polynomial.X : Bivar K),mul_comm (Polynomial.X : Bivar K),coeff_mul_X,coeff_mul_X]
+    rw [mul_comm (Polynomial.X : R[X]),mul_comm (Polynomial.X : R[X]),coeff_mul_X,coeff_mul_X]
     exact h m (by omega)
 
-theorem agree_field {k : ℕ} {y z : FiniteRootedTree→Bivar K}
+theorem agree_field {R : Type*} [CommSemiring R] {k : ℕ} {y z : FiniteRootedTree→R[X]}
     (h : ∀ t, Agree k (y t) (z t)) (t : FiniteRootedTree) :
     Agree k (TreeCoordinate.field y t) (TreeCoordinate.field z t) := by
   induction t with

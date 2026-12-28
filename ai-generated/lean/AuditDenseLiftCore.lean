@@ -4,6 +4,7 @@ import RKCert.ReviewedNative.Chronological.DenseJacobian
 import RKCert.ReviewedNative.Chronological.DenseInterpolation
 import RKCert.ReviewedNative.Chronological.GradedRecurrence
 import RKCert.ReviewedNative.Chronological.GradedBridge
+import RKCert.ReviewedNative.Chronological.DenseProbe
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -123,3 +124,19 @@ import RKCert.ReviewedNative.Chronological.GradedBridge
 #print axioms RKResearch.Certified.Graded.DenseLift.correction_to_matrix
 #print axioms RKResearch.Certified.Graded.DenseLift.step_jacobian_action
 #print axioms RKResearch.Certified.Graded.DenseLift.dense_model_matrix_equation
+#print axioms RKResearch.Certified.Graded.DenseLift.timeEval_agree
+#print axioms RKResearch.Certified.Graded.DenseLift.timeEval_differential
+#print axioms RKResearch.Certified.Graded.DenseLift.constTime
+#print axioms RKResearch.Certified.Graded.DenseLift.timeEval_constTime
+#print axioms RKResearch.Certified.Graded.DenseLift.site_jacobian_action
+#print axioms RKResearch.Certified.Graded.DenseLift.probePerturbation
+#print axioms RKResearch.Certified.Graded.DenseLift.ProbeEquation
+#print axioms RKResearch.Certified.Graded.DenseLift.probe_perturbation_valuation
+#print axioms RKResearch.Certified.Graded.DenseLift.probe_valuation
+#print axioms RKResearch.Certified.Graded.DenseLift.actualProbes
+#print axioms RKResearch.Certified.Graded.DenseLift.actualProbes_equation
+#print axioms RKResearch.Certified.Graded.DenseLift.probe_matrix_equation
+#print axioms RKResearch.Certified.Graded.DenseLift.siteDecode
+#print axioms RKResearch.Certified.Graded.DenseLift.siteDecode_coeff
+#print axioms RKResearch.Certified.Graded.DenseLift.integrated_residual_degree
+#print axioms RKResearch.Certified.Graded.DenseLift.dense_probe_correction

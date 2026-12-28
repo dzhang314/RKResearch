@@ -138,11 +138,20 @@ modules.
   and derive its matrix recurrence from the dense correction
   equation directly.
 
-It remains to verify that the nonlinear physical probes have the
-required valuation and coefficient equation, and realize them as
-appended RK stages. The endpoint construction and asymptotic schedule
-also remain.
+- `DenseProbe`: the actual nonlinear physical probe array is defined
+  by a well-founded recursion in site order. Strict causality proves
+  its valuation; specialization of the exact algebraic Taylor
+  remainder gives its linearized matrix recurrence through the
+  target grade. The resulting dense predictor correction theorem
+  proves equality with the universal tree trajectory through the
+  target order at all retained tree coordinates. The step-polynomial
+  agreement lemmas are generalized to arbitrary commutative rings,
+  so model and physical proofs share their algebra.
+
+It remains to realize the corrected predictor as fixed linear
+combinations of appended RK stages, including the polynomial time
+cutoff. The endpoint construction and asymptotic schedule also remain.
 No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 118 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 134 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

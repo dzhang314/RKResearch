@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.SectionRunRate
+import RKCert.ReviewedNative.Chronological.PhysicalMarkCount
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -373,3 +373,21 @@ import RKCert.ReviewedNative.Chronological.SectionRunRate
 #print axioms RKResearch.Certified.Graded.Chronological.section_rank_transfer
 #print axioms RKResearch.Certified.Graded.Chronological.section_rank_mark_bound
 #print axioms RKResearch.Certified.Graded.Chronological.suffix_inclusion_excess
+#print axioms RKResearch.Certified.Graded.Chronological.coordinatePivots_card
+#print axioms RKResearch.Certified.Graded.Chronological.coordinatePivots_of_leading
+#print axioms RKResearch.Certified.Graded.Chronological.coordinatePivots_suffix
+#print axioms RKResearch.Certified.Graded.Chronological.suffix_rank_card
+#print axioms RKResearch.Certified.Graded.Chronological.activePositions_card
+#print axioms RKResearch.Certified.Graded.Chronological.activePositions_suffix_card
+#print axioms RKResearch.Certified.Graded.Chronological.birthPositions_card
+#print axioms RKResearch.Certified.Graded.Chronological.birthPositions_suffix_card
+#print axioms RKResearch.Certified.Graded.Chronological.activePositions_interval_card
+#print axioms RKResearch.Certified.Graded.Chronological.birthPositions_interval_card
+#print axioms RKResearch.Certified.Graded.Chronological.windowMarks_card_sum
+#print axioms RKResearch.Certified.Graded.Chronological.windowMarks_le_twice_stages
+#print axioms RKResearch.Certified.Graded.Chronological.section_windowMarks_card_sum
+#print axioms RKResearch.Certified.Graded.Chronological.filter_prefix_suffix_card
+#print axioms RKResearch.Certified.Graded.Chronological.markImbalance_formulas
+#print axioms RKResearch.Certified.Graded.Chronological.filter_prefix_increment_card
+#print axioms RKResearch.Certified.Graded.Chronological.markImbalance_bounds
+#print axioms RKResearch.Certified.Graded.Chronological.markImbalance_interval_lipschitz

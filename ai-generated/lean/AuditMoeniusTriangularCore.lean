@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.PaidMarkRank
+import RKCert.ReviewedNative.Chronological.ScaleArithmetic
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -533,3 +533,9 @@ import RKCert.ReviewedNative.Chronological.PaidMarkRank
 #print axioms RKResearch.Certified.Graded.Chronological.block_prefix_rank_variation
 #print axioms RKResearch.Certified.Graded.Chronological.mesh_rank_tent_local
 #print axioms RKResearch.Certified.Graded.Chronological.normalized_rank_distance
+#print axioms RKResearch.Certified.Graded.Chronological.rootSum_mono
+#print axioms RKResearch.Certified.Graded.Chronological.rootSum_square_succ
+#print axioms RKResearch.Certified.Graded.Chronological.rootSum_square_lower
+#print axioms RKResearch.Certified.Graded.Chronological.visibleRootSum_lower
+#print axioms RKResearch.Certified.Graded.Chronological.visibleRootSum_sharp_lower
+#print axioms RKResearch.Certified.Graded.Chronological.three_sum_cauchy

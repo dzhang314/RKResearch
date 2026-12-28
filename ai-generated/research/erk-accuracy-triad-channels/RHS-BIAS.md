@@ -41,26 +41,20 @@ No additional scalar score is recommended without evidence about residual profil
 
 ## Spatial negative control
 
-Let (S) shift a vector one cell downstream on a finite nonperiodic
-upwind grid. At Courant number (
-u), its homogeneous step matrix
-argument is (Z=
-u(S-I)). Consider the same quadratic-in-clock
-RHS sample bias, (delta_i=c_i^2mathbf e_1), in the inflow cell.
+Let \(S\) shift a vector one cell downstream on a finite nonperiodic
+upwind grid. At Courant number \(\nu\), its homogeneous step matrix
+argument is \(Z=\nu(S-I)\). Consider the same quadratic-in-clock
+RHS sample bias, \(\delta_i=c_i^2\mathbf e_1\), in the inflow cell.
 
-The normalized endpoint perturbation is (H_2(Z)mathbf e_1), where
-(H_2(z)=g(z)mathbf c^{odot2}). Since (S) is nilpotent,
-the perturbation at cell (k+1) is exactly
-(
-u^k H_2^{(k)}(-
-u)/k!).
-All eigenvalues of (Z) are (-
-u); the downstream components
+The normalized endpoint perturbation is \(H_2(Z)\mathbf e_1\), where
+\(H_2(z)=g(z)\mathbf c^{\odot2}\). Since \(S\) is nilpotent,
+the perturbation at cell \(k+1\) is exactly
+\(\nu^k H_2^{(k)}(-\nu)/k!\).
+All eigenvalues of \(Z\) are \(-\nu\); the downstream components
 therefore contain information inaccessible to the scalar eigenvalue
 response alone.
 
-At (
-u=2), the first three cells give:
+At \(\nu=2\), the first three cells give:
 
 | Cell | Classical RK4 | 3/8 rule |
 |---|---:|---:|
@@ -68,12 +62,12 @@ u=2), the first three cells give:
 | 2 | 0 | 1/18 |
 | 3 | 1/12 | 1/18 |
 
-Their homogeneous operators (R(Z)) coincide. Classical RK4 cancels
+Their homogeneous operators \(R(Z)\) coincide. Classical RK4 cancels
 the bias exactly at the second cell, but transmits a larger bias
 to the third. The ranking depends on the observation location, even
 with the same prescribed physical perturbation. The exact semidiscrete
 response to the corresponding *true forcing*, not an error, at cell two
-is ((1-5e^{-2})/4approx0.080831); the 3/8 rule is closer to that
+is \((1-5e^{-2})/4\approx0.080831\); the 3/8 rule is closer to that
 response. Perturbation suppression and forcing fidelity are distinct.
 
 The replay additionally checks 202 exact rational spatial identities:

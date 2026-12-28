@@ -176,7 +176,8 @@ modules.
 
 The reflected linear program, its endpoint realization, and the
 matching sharp asymptotic upper bound remain to be formalized.
-No ordinary stage-count bound is claimed from these modules in isolation.
+The dense schedule supplies a certified ordinary stage-count upper bound,
+but does not yet certify the sharper reflected-endpoint coefficient.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
 passed all 196 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
@@ -190,8 +191,8 @@ theorem are Lean-certified.
 
 For a target degree n > 0 set
 \[
-r=\min(\lfloor n/2floor+1,\max(1,\lfloor\sqrt{n\lfloor\sqrt nfloor}floor)),
-\qquad w=r-1,\qquad d=2\left\lfloor\frac{\lfloor\sqrt{n+w}floor+3}{2}ightfloor .
+r=\min(\lfloor n/2\rfloor+1,\max(1,\lfloor\sqrt{n\lfloor\sqrt n\rfloor}\rfloor)),
+\qquad w=r-1,\qquad d=2\left\lfloor\frac{\lfloor\sqrt{n+w}\rfloor+3}{2}\right\rfloor .
 \]
 The recursion reduces n to n-r, charging n stages when r=1 and
 otherwise n+(r-1+2d-1)d stages. The sharpened local input degree is
@@ -222,6 +223,6 @@ The leading term is the desired dense-predictor coefficient 2/3.
 The constants here are deliberately elementary, not optimized;
 this estimate alone does not prove the sharper ordinary endpoint
 coefficient sqrt(2)/3. Numerical examples of the integer schedule
-are 352 stages at n=20, 44,118 at n=1,000, and 22813923448 at
+are 352 stages at n=20, 44,118 at n=1,000, and 22,813,923,448 at
 n=10,000,000. These bounds are asymptotic constructions, not
 competitive finite-order minima.

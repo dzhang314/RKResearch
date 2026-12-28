@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.PhysicalMarkCount
+import RKCert.ReviewedNative.Chronological.MarkTentBound
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -391,3 +391,11 @@ import RKCert.ReviewedNative.Chronological.PhysicalMarkCount
 #print axioms RKResearch.Certified.Graded.Chronological.filter_prefix_increment_card
 #print axioms RKResearch.Certified.Graded.Chronological.markImbalance_bounds
 #print axioms RKResearch.Certified.Graded.Chronological.markImbalance_interval_lipschitz
+#print axioms RKResearch.Certified.Graded.Chronological.tentCount_two_step
+#print axioms RKResearch.Certified.Graded.Chronological.tentCount_bound
+#print axioms RKResearch.Certified.Graded.Chronological.ordered_mark_tent_bound
+#print axioms RKResearch.Certified.Graded.Chronological.exists_monotone_mark_order
+#print axioms RKResearch.Certified.Graded.Chronological.strictRankBelow_reindex
+#print axioms RKResearch.Certified.Graded.Chronological.strictRankAbove_reindex
+#print axioms RKResearch.Certified.Graded.Chronological.mark_tent_bound
+#print axioms RKResearch.Certified.Graded.Chronological.weighted_mark_tent_bound

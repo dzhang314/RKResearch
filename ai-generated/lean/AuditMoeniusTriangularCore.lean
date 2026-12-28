@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.BlockAssembly
+import RKCert.ReviewedNative.Chronological.PaidMarkRank
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -517,3 +517,19 @@ import RKCert.ReviewedNative.Chronological.BlockAssembly
 #print axioms RKResearch.Certified.Graded.Chronological.block_numerator_lower
 #print axioms RKResearch.Certified.Graded.Chronological.block_numerator_upper
 #print axioms RKResearch.Certified.Graded.Chronological.run_endpoint_weighted_bound
+#print axioms RKResearch.Certified.Graded.Chronological.markAtom_card
+#print axioms RKResearch.Certified.Graded.Chronological.prefixActive_at_site
+#print axioms RKResearch.Certified.Graded.Chronological.active_rank_sorted
+#print axioms RKResearch.Certified.Graded.Chronological.sum_active_rank
+#print axioms RKResearch.Certified.Graded.Chronological.mark_prefix_mesh_le
+#print axioms RKResearch.Certified.Graded.Chronological.mark_suffix_mesh_le
+#print axioms RKResearch.Certified.Graded.Chronological.markPrefix_histogram_bound
+#print axioms RKResearch.Certified.Graded.Chronological.markSuffix_histogram_bound
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_active_histogram_bound
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_mark_smoothing
+#print axioms RKResearch.Certified.Graded.Chronological.section_increment_le
+#print axioms RKResearch.Certified.Graded.Chronological.sectionMarkCount_le_windowMarks
+#print axioms RKResearch.Certified.Graded.Chronological.prefixActive_variation
+#print axioms RKResearch.Certified.Graded.Chronological.block_prefix_rank_variation
+#print axioms RKResearch.Certified.Graded.Chronological.mesh_rank_tent_local
+#print axioms RKResearch.Certified.Graded.Chronological.normalized_rank_distance

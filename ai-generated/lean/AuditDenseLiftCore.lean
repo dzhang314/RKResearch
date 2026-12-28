@@ -6,6 +6,7 @@ import RKCert.ReviewedNative.Chronological.GradedRecurrence
 import RKCert.ReviewedNative.Chronological.GradedBridge
 import RKCert.ReviewedNative.Chronological.DenseProbe
 import RKCert.ReviewedNative.Chronological.DenseStageProgram
+import RKCert.ReviewedNative.Chronological.DenseCircuit
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -178,3 +179,18 @@ import RKCert.ReviewedNative.Chronological.DenseStageProgram
 #print axioms RKResearch.Certified.Graded.DenseLift.weighted_degree
 #print axioms RKResearch.Certified.Graded.DenseLift.denseOrder_hasOrder
 #print axioms RKResearch.Certified.Graded.DenseLift.denseAppend_order
+#print axioms RKResearch.Certified.Graded.DenseLift.pull_mulVec
+#print axioms RKResearch.Certified.Graded.DenseLift.pull_matrixWord
+#print axioms RKResearch.Certified.Graded.DenseLift.pull_diagonal
+#print axioms RKResearch.Certified.Graded.DenseLift.pull_weight
+#print axioms RKResearch.Certified.Graded.DenseLift.pull_denseOrder
+#print axioms RKResearch.Certified.Graded.DenseLift.coordFin
+#print axioms RKResearch.Certified.Graded.DenseLift.coordFin_strictMono
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_fin_real_circuit
+#print axioms RKResearch.Certified.Graded.DenseLift.denseFinEquiv
+#print axioms RKResearch.Certified.Graded.DenseLift.denseAppend_erk
+#print axioms RKResearch.Certified.Graded.DenseLift.ValidDense
+#print axioms RKResearch.Certified.Graded.DenseLift.validDense_zero
+#print axioms RKResearch.Certified.Graded.DenseLift.validDense_append
+#print axioms RKResearch.Certified.Graded.DenseLift.validDense_step
+#print axioms RKResearch.Certified.Graded.DenseLift.validDense_square_lift

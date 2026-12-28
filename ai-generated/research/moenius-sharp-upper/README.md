@@ -158,10 +158,17 @@ modules.
   new matrix and weights, with degree at most m and zero constant
   term in each weight. Evaluation at one implies ordinary order.
 
-It remains to flatten the local circuit and appended matrices to
-chronologically ordered Fin stages, and formally handle the
-iterated dense and reflected linear endpoint schedules.
+- `DenseCircuit`: reindexing transports the word and tree equations
+  and the scalar circuit maps. The lexicographic local circuit is
+  flattened in row-major order to Fin stages, and the two appended
+  blocks are reindexed to one strictly lower-triangular Fin tableau.
+  The concrete `validDense_square_lift` and `validDense_step` give
+  exact certified stage counts for every admissible lift, while
+  preserving the polynomial degree and zero-origin properties.
+
+It remains to formally handle the iterated dense and reflected
+linear endpoint schedules.
 No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 171 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 186 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

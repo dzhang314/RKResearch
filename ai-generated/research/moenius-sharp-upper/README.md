@@ -99,11 +99,19 @@ The next layer is now formalized in two small independent modules.
   retained vector-valued coefficient paths are therefore reproduced by
   a local circuit, with no commutation assumption on the matrices.
 
-The finite-sum result encodes the retained path part of the graded
-word expansion. Identification with the triangular recurrence and
-truncation, interpolation of nonlinear residuals, and the dense-lift
-and endpoint constructions remain separate obligations. No ordinary
-stage-count bound is claimed from these modules in isolation.
+- `GradedRecurrence`: the full coefficient-level linear solve.
+  For each shifted coefficient index m it enumerates precisely the
+  finite paths of positive grade whose grade plus input index is m.
+  It proves the coefficient recurrence for the finite path sum and
+  uniqueness through every finite cutoff. A concrete scalar circuit
+  thus reproduces the actual vector-valued recurrence solutions,
+  not merely a chosen family of path terms; the site matrix diagonal
+  acts by the correct clock powers and the symbolic clock by time
+  monomials. This is the finite graded linear solver lemma.
+
+Interpolation and truncation of the nonlinear residuals, and the
+dense-lift and endpoint constructions, remain separate obligations.
+No ordinary stage-count bound is claimed from these modules in isolation.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-passed all 22 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.
+passed all 49 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

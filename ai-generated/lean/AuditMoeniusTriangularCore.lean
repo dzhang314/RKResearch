@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.GoodRuns
+import RKCert.ReviewedNative.Chronological.BlockAssembly
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -505,3 +505,15 @@ import RKCert.ReviewedNative.Chronological.GoodRuns
 #print axioms RKResearch.Certified.Graded.Chronological.runStarts_card_le
 #print axioms RKResearch.Certified.Graded.Chronological.sum_runCells
 #print axioms RKResearch.Certified.Graded.Chronological.block_run_fee_budget
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.shiftedRun_cut
+#print axioms RKResearch.Certified.Graded.Chronological.runDenominator_pos
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_consecutive_good_run
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_block_fee
+#print axioms RKResearch.Certified.Graded.Chronological.cut_active_count_sum
+#print axioms RKResearch.Certified.Graded.Chronological.cut_sectionRank_sum
+#print axioms RKResearch.Certified.Graded.Chronological.cut_sectionMarks_sum
+#print axioms RKResearch.Certified.Graded.Chronological.block_schedule_fee_sum
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_block_schedule
+#print axioms RKResearch.Certified.Graded.Chronological.block_numerator_lower
+#print axioms RKResearch.Certified.Graded.Chronological.block_numerator_upper
+#print axioms RKResearch.Certified.Graded.Chronological.run_endpoint_weighted_bound

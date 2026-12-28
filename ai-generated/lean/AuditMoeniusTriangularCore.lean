@@ -1,6 +1,6 @@
 module
 
-import RKCert.ReviewedNative.Chronological.QuotientCommutator
+import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -54,3 +54,18 @@ import RKCert.ReviewedNative.Chronological.QuotientCommutator
 #print axioms RKResearch.Certified.Graded.Chronological.quotient_image_dimension
 #print axioms RKResearch.Certified.Graded.Chronological.quotient_boundary_dimension
 #print axioms RKResearch.Certified.Graded.Chronological.two_elimination_dimension_budget
+
+#print axioms RKResearch.Certified.Graded.Chronological.residual_rank_le_two_spaces
+#print axioms RKResearch.Certified.Graded.Chronological.pivotColumnPart_apply
+#print axioms RKResearch.Certified.Graded.Chronological.pivotColumnPart_lower
+#print axioms RKResearch.Certified.Graded.Chronological.pivotColumnPart_diag
+#print axioms RKResearch.Certified.Graded.Chronological.pivotColumnPart_mulVec
+#print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_rows_mem
+#print axioms RKResearch.Certified.Graded.Chronological.reverseRowReads_separate
+#print axioms RKResearch.Certified.Graded.Chronological.reverseRowBasis_read
+#print axioms RKResearch.Certified.Graded.Chronological.reverseRowBasis_suffix_zero
+#print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_decomposition
+#print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_diag_zero
+#print axioms RKResearch.Certified.Graded.Chronological.pivotColumnPart_row_support
+#print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_column_support
+#print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_term_count

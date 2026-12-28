@@ -623,10 +623,10 @@ residual decomposition \(\sum_i W_iL_i\): if
 \(k\ge b_i\), with \(a_i,b_i\le r\) and \(a_i+b_i\le r+1\),
 then the three residual vanishings follow. This isolates the
 integer pivot-count argument from construction of the basis.
-The remaining gap in weak Lemma 5.3 is to construct the actual
-two-sided rank-one residual decomposition, establish its four
-threshold families by induction and transport, and handle the
-separated pivot cases. The tableau flag and quantitative counting
+The next steps in weak Lemma 5.3 are the two-sided rank-one
+residual decomposition (now supplied below), its four threshold
+families by induction and transport, and the separated pivot cases. The tableau flag and quantitative
+counting
 arguments are still external to these formal lemmas.
 
 ### The two eliminations as intrinsic linear algebra
@@ -662,14 +662,51 @@ The combined audit entry point is
 From the `ai-generated/lean` package, after selecting a matching
 Lean/mathlib toolchain, run:
 ```sh
-lake build RKCert.ReviewedNative.Chronological.QuotientCommutator
+lake build RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 lake env lean AuditMoeniusTriangularCore.lean
 ```
-The audit prints the axioms of 51 proof entry points, and is
+The expanded audit prints the axioms of 65 proof entry points, and is
 not a certificate of the full asymptotic theorem.
 
-All 51 audit entry points were imported and checked on Lean
+All 65 audit entry points were imported and checked on Lean
 4.34.1, 4.36.0, and 4.37.1 with matching mathlib; every proof
 uses only subsets of the standard axioms. The shared diagonal
 product and rank inequality include compatibility proofs for
 APIs missing on the oldest tested pin.
+
+### Canonical two-sided residual decomposition
+
+[ResidualPivotDecomposition.lean](../../lean/RKCert/ReviewedNative/Chronological/ResidualPivotDecomposition.lean)
+constructs the actual rank-one terms for the mixed lemma. Let \(U\)
+be the column subspace and \(V\) the row subspace, and suppose
+\(Q(V^\perp)\subset U\). The canonical reduced first-pivot basis
+of \(U\) gives a column projection \(S\colon K^n\to U\).
+For every column of \(Q\), its projection is determined by the
+physical pivot rows of \(Q\). Thus
+\[
+ SQ=\sum_{i\in I}w_iQ_{i,:},\qquad T=Q-SQ,
+\]
+where \(I\) is the first-pivot set and \(w_i\) is the reduced
+basis vector with pivot \(i\). Because \(S\) acts identically
+on \(U\), \(T\) vanishes on \(V^\perp\). Every row of \(T\)
+therefore belongs to \(V\) by double annihilator duality.
+
+Apply the same greedy coordinate construction to \(V\), reading
+coordinates in reverse order. For its reduced last-pivot row
+basis \(z_j\), indexed by the physical last pivots \(j\in J\),
+the exact decomposition is
+\[
+ Q=\sum_{i\in I}w_iQ_{i,:}+\sum_{j\in J}T_{:,j}z_j.
+\]
+There are exactly \(\dim U+\dim V\) terms. If \(Q\) is lower
+triangular, then each term is lower triangular: \(w_i\) and
+\(T_{:,j}\) have zero entries before their pivots; \(Q_{i,:}\)
+and \(z_j\) vanish after their pivots. At a zero diagonal
+entry of \(Q\), the row or column factor taken from the
+residual also vanishes at the boundary itself. The proof also
+gives the intrinsic estimate \(\operatorname{rank}Q\le\dim U+\dim V\).
+
+This removes the decomposition and support hypotheses from
+the next stage of the mixed-pivot proof. The threshold
+bounds for primary-projected powers, separated-pivot cases,
+and the quantitative flag argument still require formalization.

@@ -19,8 +19,9 @@ both classes over the reals (and real closed fields). This is an audited
 written argument, not a complete Lean proof; the previous Lean-certified
 lower coefficients remain valid. The [shared formal proof core](lean/AuditMoeniusTriangularCore.lean)
 now checks the commutator and primary decomposition, residual dimension
-estimate, reduced pivot frames, quotient maps, and the algebra and dimension
-budget of the two eliminations on Lean 4.34.1, 4.36.0, and 4.37.1. The
+estimate, reduced pivot frames, quotient maps, the algebra and dimension
+budget of the two eliminations, and the canonical two-sided residual
+decomposition with literal triangular support on Lean 4.34.1, 4.36.0, and 4.37.1. The
 mixed-pivot induction and asymptotic counting proof remain to be certified.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.

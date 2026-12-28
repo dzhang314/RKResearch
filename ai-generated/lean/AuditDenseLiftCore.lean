@@ -12,6 +12,7 @@ import RKCert.ReviewedNative.Chronological.DenseLinear
 import RKCert.ReviewedNative.Chronological.DenseTranspose
 import RKCert.ReviewedNative.Chronological.DenseEndpointWeights
 import RKCert.ReviewedNative.Chronological.DenseReflectedAppend
+import RKCert.ReviewedNative.Chronological.DenseAsymptotic
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -294,3 +295,19 @@ import RKCert.ReviewedNative.Chronological.DenseReflectedAppend
 #print axioms RKResearch.Certified.Graded.DenseLift.reflectedAppend_order
 #print axioms RKResearch.Certified.Graded.DenseLift.sharpCost
 #print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost
+
+-- Sharp asymptotic arithmetic and matching bracket.
+#print axioms RKResearch.Certified.Graded.DenseLift.sqrt_nat_floor
+#print axioms RKResearch.Certified.Graded.DenseLift.denseJump_large
+#print axioms RKResearch.Certified.Graded.DenseLift.denseDimension_le
+#print axioms RKResearch.Certified.Graded.DenseLift.densePotential
+#print axioms RKResearch.Certified.Graded.DenseLift.densePotential_nonneg
+#print axioms RKResearch.Certified.Graded.DenseLift.densePotential_mono
+#print axioms RKResearch.Certified.Graded.DenseLift.denseLiftCost_potential
+#print axioms RKResearch.Certified.Graded.DenseLift.denseTail
+#print axioms RKResearch.Certified.Graded.DenseLift.denseCost_potential
+#print axioms RKResearch.Certified.Graded.DenseLift.halfPotential
+#print axioms RKResearch.Certified.Graded.DenseLift.sharpCost_potential
+#print axioms RKResearch.Certified.Graded.DenseLift.sharpCost_asymptotic
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_upper_real
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket

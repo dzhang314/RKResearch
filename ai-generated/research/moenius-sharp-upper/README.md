@@ -196,14 +196,19 @@ The reflected construction is now verified as well:
   theorem `exists_erk_sharpCost` proves the full ordinary rooted-tree
   order conditions with the explicit budget
   `sharpCost p = denseCost (p/2) + p + denseCost (p-p/2-1)`
-  for every natural p, including zero. The asymptotic estimate of
-  this integer budget is written below; it is not yet Lean-certified.
+  for every natural p, including zero.
+- `DenseAsymptotic`: a telescoping algebraic potential bounds the
+  dense stage budget and gives a fully formal epsilon comparison for
+  the reflected budget. The final theorem combines this upper bound
+  with the universal sharp lower theorem.
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
-includes all the reflected endpoint dependencies.
+includes all the reflected endpoint dependencies and the matching bracket.
+All 285 entries passed on Lean 4.34.1, 4.36.0 and 4.37.1,
+with only the standard axioms.
 
 
-## Quantitative estimate for the new certified dense schedule
+## Quantitative estimate for the certified dense schedule
 
 This estimate is written mathematics, not yet a Lean theorem. The
 underlying integer recurrence and its actual real-tableau existence
@@ -257,10 +262,52 @@ to each of them yields
 \le \frac{\sqrt2}{3}p^{3/2}
    +176\,2^{-1/4}p^{5/4}+p.
 \]
-Thus the certified explicit stage budget has the sharp leading
-coefficient \(\sqrt2/3\) (the estimate on the integer recursion is
-written mathematics, not yet a Lean theorem). Real DIRK includes ERK,
-so the same construction applies to that class. This matches the
-sharp lower coefficient, which is separately Lean-certified over
-arbitrary nonzero commutative unital rings. No assertion is made
+Thus the explicit stage budget has the sharp leading coefficient
+\(\sqrt2/3\). The displayed quantitative remainder remains written
+mathematics, not a Lean theorem; the sharp coefficient is independently
+certified by the following simpler argument. No assertion is made
 that the large remainder or these finite-order widths are optimal.
+
+
+## Fully formal sharp asymptotic coefficient
+
+The arithmetic certificate uses the potential
+\[
+P(n)\coloneqq n\sqrt n.
+\]
+For an integer \(h\ge2\) and \(n\ge16h^4\), the integer jump \(r\)
+satisfies \(h\sqrt n\le r\le n/h\), and the circuit dimension \(d\)
+satisfies \(hd\le(h+2)\sqrt n\). Consequently the lift cost \(L\)
+obeys \(hL\le(h+11)r\sqrt n\). The elementary inequality
+\[
+2(P(n)-P(n-r))\ge3r\sqrt{n-r}
+\]
+follows by writing \(S=\sqrt n\), \(T=\sqrt{n-r}\) and observing
+that the difference between its two sides is
+\((S-T)^2(2S+T)\). Also \(hT\ge(h-1)S\). Combining these and
+telescoping the recurrence gives, for all \(n\),
+\[
+3(h-1)\,\texttt{denseCost}(n)
+\le 2(h+11)P(n)+3(h-1)\sum_{i<16h^4}\texttt{denseCost}(i).
+\]
+The finite tail is paid once. The two half-order potentials
+sum to at most \(\sqrt2\,P(p)/2\). Taking \(h\) large and then
+\(p\) large proves the upper coefficient by an explicit epsilon
+argument, with no integration or real-power asymptotic machinery.
+
+The theorem `RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket`
+combines the upper and lower bounds in exactly the same squared
+rational comparison: for every \(\varepsilon>0\) rational there is
+a threshold \(N\) such that for every \(p\ge N\),
+
+- every ordinary order-\(p\) lower triangular tableau over any
+  nonzero commutative unital ring has
+  \(9s^2\ge(2-\varepsilon)p^3\);
+- there exists an ordinary order-\(p\) real explicit tableau with
+  \(9s^2\le(2+\varepsilon)p^3\).
+
+Thus both ERK and DIRK over the reals have minimum stage count
+asymptotic to \((\sqrt2/3)p^{3/2}\). The lower bound is uniform in
+the coefficient ring; the upper construction certified here is
+over the reals. The proof of the coefficient does not depend on
+the separate written \(176n^{5/4}\) remainder estimate.

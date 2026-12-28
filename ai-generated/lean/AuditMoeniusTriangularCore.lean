@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.MarkSmoothing
+import RKCert.ReviewedNative.Chronological.StaggerSchedule
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -439,3 +439,12 @@ import RKCert.ReviewedNative.Chronological.MarkSmoothing
 #print axioms RKResearch.Certified.Graded.Chronological.smoothing_common_mesh_sum
 #print axioms RKResearch.Certified.Graded.Chronological.mesh_exists
 #print axioms RKResearch.Certified.Graded.Chronological.smoothing_common_mesh_average
+#print axioms RKResearch.Certified.Graded.Chronological.ordered_window_fee_bound
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_section_window_fee
+#print axioms RKResearch.Certified.Graded.Chronological.rank_window_telescope
+#print axioms RKResearch.Certified.Graded.Chronological.sectionMarkCount_birth
+#print axioms RKResearch.Certified.Graded.Chronological.sectionMarkCount_telescope
+#print axioms RKResearch.Certified.Graded.Chronological.section_window_fee_sum
+#print axioms RKResearch.Certified.Graded.Chronological.staggerStart_separation
+#print axioms RKResearch.Certified.Graded.Chronological.staggerStart_next
+#print axioms RKResearch.Certified.Graded.Chronological.staggerStart_fits

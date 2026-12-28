@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.PaidTableauFlags
+import RKCert.ReviewedNative.Chronological.MarkSmoothing
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -423,3 +423,19 @@ import RKCert.ReviewedNative.Chronological.PaidTableauFlags
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_section_rank_bound
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_markImbalance_bounds
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_markImbalance_lipschitz
+#print axioms RKResearch.Certified.Graded.Chronological.broadLeft_card_le
+#print axioms RKResearch.Certified.Graded.Chronological.broadRight_card_le
+#print axioms RKResearch.Certified.Graded.Chronological.broadRank_min_le
+#print axioms RKResearch.Certified.Graded.Chronological.nearGrid_card_le
+#print axioms RKResearch.Certified.Graded.Chronological.nearMarks_sum_le
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_ratio
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_grid_sum
+#print axioms RKResearch.Certified.Graded.Chronological.sum_filtered_mark_fibers_le
+#print axioms RKResearch.Certified.Graded.Chronological.stepBroad_min_sum_le
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_step_grid_sum
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_sample_to_grid
+#print axioms RKResearch.Certified.Graded.Chronological.mesh_point_range
+#print axioms RKResearch.Certified.Graded.Chronological.mesh_replicate_sum
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_common_mesh_sum
+#print axioms RKResearch.Certified.Graded.Chronological.mesh_exists
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_common_mesh_average

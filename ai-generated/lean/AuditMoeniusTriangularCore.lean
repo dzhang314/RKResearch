@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.RunAssembly
+import RKCert.ReviewedNative.Chronological.GoodRuns
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -475,3 +475,33 @@ import RKCert.ReviewedNative.Chronological.RunAssembly
 #print axioms RKResearch.Certified.Graded.Chronological.sectionMarkCount_mono_grades
 #print axioms RKResearch.Certified.Graded.Chronological.physicalRun_cellMarkCount_sum
 #print axioms RKResearch.Certified.Graded.Chronological.paidWord_good_run_rate
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.exists_cell
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.cell_upper
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.cell_lower
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.cell_interval_iff
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.partition_lo_le_hi
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.partition_hi_le
+#print axioms RKResearch.Certified.Graded.Chronological.prefixActive_mono
+#print axioms RKResearch.Certified.Graded.Chronological.prefixActive_zero
+#print axioms RKResearch.Certified.Graded.Chronological.prefixActive_end
+#print axioms RKResearch.Certified.Graded.Chronological.prefixActive_sorted
+#print axioms RKResearch.Certified.Graded.Chronological.activePrefixCut_zero
+#print axioms RKResearch.Certified.Graded.Chronological.activePrefixCut_le
+#print axioms RKResearch.Certified.Graded.Chronological.activePrefixCut_count
+#print axioms RKResearch.Certified.Graded.Chronological.activePrefixCut_mono
+#print axioms RKResearch.Certified.Graded.Chronological.activeCuts_cell_count
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.restrict_cut
+#print axioms RKResearch.Certified.Graded.Chronological.PhysicalCuts.sum_active_cells
+#print axioms RKResearch.Certified.Graded.Chronological.active_interval_variation
+#print axioms RKResearch.Certified.Graded.Chronological.mem_runStarts
+#print axioms RKResearch.Certified.Graded.Chronological.runEnd_exists
+#print axioms RKResearch.Certified.Graded.Chronological.runEnd_spec
+#print axioms RKResearch.Certified.Graded.Chronological.runEnd_le
+#print axioms RKResearch.Certified.Graded.Chronological.runEnd_good
+#print axioms RKResearch.Certified.Graded.Chronological.runEnd_strict
+#print axioms RKResearch.Certified.Graded.Chronological.runCells_good
+#print axioms RKResearch.Certified.Graded.Chronological.exists_run_of_good
+#print axioms RKResearch.Certified.Graded.Chronological.run_unique
+#print axioms RKResearch.Certified.Graded.Chronological.runStarts_card_le
+#print axioms RKResearch.Certified.Graded.Chronological.sum_runCells
+#print axioms RKResearch.Certified.Graded.Chronological.block_run_fee_budget

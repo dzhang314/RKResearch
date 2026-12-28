@@ -4,8 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.CellPathBound
-import RKCert.ReviewedNative.Chronological.FlagCoordinates
+import RKCert.ReviewedNative.Chronological.MulticellPathBound
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -275,3 +274,35 @@ import RKCert.ReviewedNative.Chronological.FlagCoordinates
 #print axioms RKResearch.Certified.Graded.Chronological.intervalMatrix_one
 #print axioms RKResearch.Certified.Graded.Chronological.intervalFlagBasis_mul_inverse
 #print axioms RKResearch.Certified.Graded.Chronological.sectionFlagBasis_chart_iff
+
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.matrix_action
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.matrix_action
+#print axioms RKResearch.Certified.Graded.Chronological.diagonal_lower
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.matrix_lower
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.matrix_lower
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.matrix_interval
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.matrix_interval
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.matrix_reindex
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.matrix_reindex
+#print axioms RKResearch.Certified.Graded.Chronological.sectionSpace_matrix_maps
+#print axioms RKResearch.Certified.Graded.Chronological.sectionSpace_mono
+#print axioms RKResearch.Certified.Graded.Chronological.ordered_single_cell_path_bound
+#print axioms RKResearch.Certified.Graded.Chronological.WindowPath.matrix_append
+#print axioms RKResearch.Certified.Graded.Chronological.stateFlag_mono
+#print axioms RKResearch.Certified.Graded.Chronological.chartPath_nil
+#print axioms RKResearch.Certified.Graded.Chronological.chartPath_cons
+#print axioms RKResearch.Certified.Graded.Chronological.chartPath_append
+#print axioms RKResearch.Certified.Graded.Chronological.chartPath_lower
+#print axioms RKResearch.Certified.Graded.Chronological.chartArrow_lower
+#print axioms RKResearch.Certified.Graded.Chronological.WindowArrow.grade_two
+#print axioms RKResearch.Certified.Graded.Chronological.chartArrow_label_bound
+#print axioms RKResearch.Certified.Graded.Chronological.chartPath_cell_bound
+#print axioms RKResearch.Certified.Graded.Chronological.cellLower_of_lower
+#print axioms RKResearch.Certified.Graded.Chronological.cellDiagonal_nonzero
+#print axioms RKResearch.Certified.Graded.Chronological.cellOff_nonzero
+#print axioms RKResearch.Certified.Graded.Chronological.cellDiagonal_mul
+#print axioms RKResearch.Certified.Graded.Chronological.cellDiagonal_one
+#print axioms RKResearch.Certified.Graded.Chronological.matrix_mul_nonzero_factor
+#print axioms RKResearch.Certified.Graded.Chronological.multicell_prefix_join
+#print axioms RKResearch.Certified.Graded.Chronological.multicell_join
+#print axioms RKResearch.Certified.Graded.Chronological.multicell_path_bound

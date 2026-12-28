@@ -1,7 +1,7 @@
 module
 public import RKCert.ReviewedNative.Chronological.DualWindowPath
 
-public section
+@[expose] public section
 namespace RKResearch.Certified.Graded.Chronological
 open Module Matrix
 open scoped Classical

@@ -929,3 +929,30 @@ the diagonal cell blocks of both the basis and inverse give the
 corresponding physical-section chart. These are actual coordinate
 maps, not assumed label-basis properties. All 254 combined
 audit entries pass Lean 4.34.1, 4.36.0 and 4.37.1.
+
+### Complete multicell join
+
+[MatrixWindowPaths.lean](../../lean/RKCert/ReviewedNative/Chronological/MatrixWindowPaths.lean)
+realizes typed paths as literal lower triangular matrices. Interval
+restriction commutes with their products and with the primitive
+and clock residual. It checks the grade-two crossing bound and the
+whole-path, same-cell cost bound in the simultaneous flag charts.
+
+[MultiCellJoin.lean](../../lean/RKCert/ReviewedNative/Chronological/MultiCellJoin.lean)
+replaces expansion over all crossing positions by induction with
+a retained block-diagonal prefix. At each step, either append the
+diagonal block to the prefix, or pay for a strict crossing and
+restart from the identity prefix in the later cell. This keeps
+entire within-cell products together. The resulting bound on
+a nonzero entry from cell \(j\) to cell \(i\) is the clock cost plus
+\(\text{fee}(i-j+1)+2(i-j)\).
+
+[MulticellPathBound.lean](../../lean/RKCert/ReviewedNative/Chronological/MulticellPathBound.lean)
+assembles these facts into the complete weak version of the
+multicell lemma. A path of cost \(c\), starting in grade \(i\),
+lands in its target flag at
+\[
+i+c+c_0(2H+3J+8)
+\]
+when that grade lies within the window. All 285 combined audit
+entry points pass the three Lean pins, with standard axioms only.

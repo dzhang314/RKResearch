@@ -37,8 +37,9 @@ as well, with the 3J+2 polynomial allowance and one additional
 grade rather than two. All 203 audit entry points check on Lean
 4.34.1, 4.36.0, and 4.37.1. The reflected D-stop, full single-cell
 path and simultaneous chronological flag charts are now also checked
-(254 entry points on each pin). Multicell joining and global counting
-are not yet certified.
+(254 entry points on each pin). The complete multicell joining theorem (weak Lemma 7.2) is now
+Lean-checked as well (285 audit entries on each pin); the global
+window fee, staggered frame, flag and asymptotic counting remain.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.
 

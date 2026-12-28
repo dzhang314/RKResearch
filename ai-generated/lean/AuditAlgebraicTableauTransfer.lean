@@ -1,0 +1,9 @@
+module
+import RKCert.ReviewedNative.Chronological.AlgebraicTableauTransfer
+
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_specialization
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_specialization_with_guards
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_tableau_over_algClosed
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_over_algClosed
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost_algClosed
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket_algClosed

@@ -411,3 +411,35 @@ on the field. All previous IVT and real theorem names are retained as
 wrappers of the shared proofs. The six added definitions/theorems and
 all 293 previous entries passed the three pinned Lean versions
 (4.34.1, 4.36.0, 4.37.1).
+
+### Algebraically closed fields: a separate general transfer theorem
+
+Every finite-stage RK tableau over a characteristic-zero field has a
+specialization over any algebraically closed characteristic-zero field
+preserving all order conditions, all zero/nonzero entries of the matrix
+and weight vector, and equalities between matrix entries. This applies
+to ERK, DIRK, and strict SDIRK with the same stage count. It does not
+preserve positivity, real ordering, or arbitrary inequalities.
+
+The argument is independent of the sharp construction. Regard the finite
+list of entries as variables of a polynomial ring over the rationals.
+The kernel of evaluation at the original entries is a proper ideal.
+Extend it to a maximal ideal; the weak Nullstellensatz gives a point
+over the target field. Every polynomial identity transfers. To preserve
+a finite list of nonvanishing expressions, add one reciprocal variable
+per expression and impose that their product is one.
+
+Consequently the exact minima over all algebraically closed
+characteristic-zero fields agree with one another, and any real upper
+bound transfers. In particular the matching asymptotic coefficient
+sqrt(2)/3 holds for ERK and DIRK over every algebraically closed
+characteristic-zero field, with the same recursive stage budget.
+This corollary makes no assertion that real and algebraically closed
+minima always coincide.
+
+Formal source: `RKCert/ReviewedNative/Chronological/AlgebraicTableauTransfer.lean`;
+entry points `exists_tableau_over_algClosed`,
+`exists_erk_sharpCost_algClosed`, and `rk_sharp_bracket_algClosed`.
+All six entries pass `AuditAlgebraicTableauTransfer.lean` on Lean
+4.34.1, 4.36.0, and 4.37.1 with ordinary axioms only. The official
+mathlib cache supplies the Nullstellensatz dependency on each pin.

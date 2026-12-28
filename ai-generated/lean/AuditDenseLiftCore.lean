@@ -10,6 +10,7 @@ import RKCert.ReviewedNative.Chronological.DenseCircuit
 import RKCert.ReviewedNative.Chronological.DenseAdjoint
 import RKCert.ReviewedNative.Chronological.DenseLinear
 import RKCert.ReviewedNative.Chronological.DenseTranspose
+import RKCert.ReviewedNative.Chronological.DenseEndpointWeights
 
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.mem_treesUpTo
 #print axioms RKResearch.Certified.Graded.TreeCoordinate.field_congr_below
@@ -261,3 +262,16 @@ import RKCert.ReviewedNative.Chronological.DenseTranspose
 -- DenseTranspose
 #print axioms RKResearch.Certified.Graded.DenseLift.stepAgree_sum
 #print axioms RKResearch.Certified.Graded.DenseLift.discrete_adjoint
+
+-- Endpoint scalar weight pairing.
+#print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral
+#print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral_sum
+#print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral_add
+#print axioms RKResearch.Certified.Graded.DenseLift.timeLift_constTime_mul
+#print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral_constTime_mul
+#print axioms RKResearch.Certified.Graded.DenseLift.integralWeight
+#print axioms RKResearch.Certified.Graded.DenseLift.adjointEncode
+#print axioms RKResearch.Certified.Graded.DenseLift.encode_residual
+#print axioms RKResearch.Certified.Graded.DenseLift.timeReflect_const
+#print axioms RKResearch.Certified.Graded.DenseLift.timeIntegral_reflected_weighted
+#print axioms RKResearch.Certified.Graded.DenseLift.endpoint_probe_pairing

@@ -36,7 +36,7 @@ commutative unital ring with \(p!\) invertible**, the [exact minima through
 order eight](research/square-zero-finite-lift/README.md) are
 \(1,2,3,4,6,7,9,11\), matching the explicit minima. The independently
 replayed corrections and next-order unimodular defects use only paid
-denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
+denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), hence a 7–9 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
 
 ## December 16: sharp leading stage count for strict SDIRK
 

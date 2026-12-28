@@ -214,3 +214,87 @@ $\max(0,\#\{t:|t|\le p-1\}-s)$ ranks. In particular, at order
 five with six stages it has rank at most $17-(8-6)=15$.
 This rules out the surjective-derivative lifting strategy for the
 entire D(1) chart, not nonlinear lifting by other means.
+
+## Order six: repair just the first diagonal
+
+For a prescribed common nilpotent $\gamma$ over a nonzero
+commutative unital ring with $6!$ invertible, a method of exact order
+six exists with $r+6$ stages whenever $\gamma^r=0$ and $3\le r\le17$.
+In particular, for a cube-zero diagonal the unrestricted minimum
+is between seven and nine (seven is already attained if $\gamma^2=0$).
+The lower bound remains the residue-field ERK lower bound. This is an
+exact-arithmetic construction, not a Lean certificate; the exponent
+cutoff here records how far the construction has been verified.
+The earlier square-zero results are unchanged.
+
+**The local obstruction.** Consider order-six seven-stage tableaux over
+$\mathbb Q[z]/(z^3)$ whose reduction modulo $z$ is either the
+[factorial-admissible explicit seed](../../lean/RKCert/ReviewedNative/ERK6FactorialSeven.lean)
+or the classical seven-stage order-six tableau in
+[Butcher (1964)](https://doi.org/10.1017/S1446788700023387).
+Prescribe the seven diagonal entries to be $d_1z,\ldots,d_7z$.
+For either fixed seed, the necessary and sufficient condition for
+lifting through the ordinary order-six equations is $d_1=0$.
+
+Indeed, the Jacobian in the 28 strict entries and weights has rank 24
+and all seven diagonal directions admit a first correction. Express
+the general first correction as a linear combination of seven
+particular solutions and four kernel directions. The compatibility
+conditions for the second correction are homogeneous quadratic forms
+in these eleven parameters. Row reduction of the second-order
+right-hand side yields just two nonzero forms:
+\[
+\begin{array}{c|cc}
+ & \text{first residual} & \text{second residual}\\
+\text{factorial seed} & -49d_1^2/36 & -49d_1^2/72\\
+\text{Butcher seed} & d_1^2/36 & d_1^2/72
+\end{array}
+\]
+Evaluating the forms on all eleven coordinate vectors and all 55
+pairwise sums determines their coefficients exactly. The other
+diagonal directions, and the four free tangent directions, have zero
+coefficients. The residuals here are those of the reduced linear
+system, not individual rooted-tree order defects. This characterization
+does not exclude different seven-stage base tableaux.
+
+**Construction.** Leave the first diagonal zero and set the remaining
+six equal to $z$. Solve the order equations of the factorial-admissible
+seed as simultaneous jets in $\mathbb Z[1/30][z]/(z^{17})$.
+At each degree the new strict entries and weights solve the same
+first-derivative system. When elimination introduces the unpaid
+prime 19, 19-local elimination and the Bézout combination described
+above remove it. All 37 equations are verified through degree 16,
+so substitution $z=\gamma$ is valid whenever $\gamma^{17}=0$.
+
+To obtain a literal common diagonal, replace only the first physical
+stage by $r$ copies (with $\gamma^r=0$). Within those copies use the
+common diagonal $\gamma$ and one predecessor coefficient $-\gamma$.
+Route every later coefficient and weight of the original first stage
+to its last copy. This implements the original zero first row on all
+rooted trees: the leaf weight is 1 on every copy, and the weight of
+every nonleaf tree on copy $j$ is divisible by $\gamma^j$.
+For the latter assertion, the first copy introduces a factor $\gamma$;
+each subsequent copy acts on child weights by the difference of
+consecutive copies multiplied by $\gamma$. For a leaf child the
+difference is zero; for a nonleaf child the two weights are divisible
+by $\gamma^{j-1}$ by induction. Thus all nonleaf weights on the last
+copy vanish. All other stages already have diagonal $\gamma$ and
+are unchanged apart from the redirected first-stage reads. This is
+the [stage-copy identity](../moenius-nonreduced-sdirk/README.md)
+applied to a single stage rather than to the whole tableau.
+
+The independent replay also checks that the constant term of the
+cleared order-seven tall defect is $-10/3$, a unit in the stated
+coefficient domain. Reduction modulo any maximal ideal therefore
+establishes exact order six.
+
+**Reproduction.** Run `node six-first-diagonal.cjs --obstruction`
+for the two seed-specific compatibility calculations. Run
+`node six-first-diagonal.cjs | node verify-six-first-diagonal.cjs`
+to generate the paid jets and independently check the precursor and
+each expanded tableau for $r=2,\ldots,17$. The latter uses a separate
+scaled-integer evaluator with its own rooted-tree enumeration; the
+generated literal coefficients need not be stored twice. The two
+calculations share the same derivative engine. The expanded
+$r=2$ witness is not needed for the already sharp seven-stage
+square-zero result.

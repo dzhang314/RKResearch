@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.ScaleArithmetic
+import RKCert.ReviewedNative.Chronological.GroupScale
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -539,3 +539,25 @@ import RKCert.ReviewedNative.Chronological.ScaleArithmetic
 #print axioms RKResearch.Certified.Graded.Chronological.visibleRootSum_lower
 #print axioms RKResearch.Certified.Graded.Chronological.visibleRootSum_sharp_lower
 #print axioms RKResearch.Certified.Graded.Chronological.three_sum_cauchy
+#print axioms RKResearch.Certified.Graded.Chronological.smoothing_kept_mesh_average
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_kept_mark_smoothing
+#print axioms RKResearch.Certified.Graded.Chronological.visiblePop_lipschitz
+#print axioms RKResearch.Certified.Graded.Chronological.sqrt_step_le_add
+#print axioms RKResearch.Certified.Graded.Chronological.group_root_close
+#print axioms RKResearch.Certified.Graded.Chronological.sum_grade_groups
+#print axioms RKResearch.Certified.Graded.Chronological.scaleT_pos
+#print axioms RKResearch.Certified.Graded.Chronological.scaleWindows_pos
+#print axioms RKResearch.Certified.Graded.Chronological.scaleGroup_pos
+#print axioms RKResearch.Certified.Graded.Chronological.scale_fee_ratio
+#print axioms RKResearch.Certified.Graded.Chronological.scale_block_count
+#print axioms RKResearch.Certified.Graded.Chronological.scale_cell_count
+#print axioms RKResearch.Certified.Graded.Chronological.groupWeight_close
+#print axioms RKResearch.Certified.Graded.Chronological.groupWeight_small
+#print axioms RKResearch.Certified.Graded.Chronological.groupWeight_heavy
+#print axioms RKResearch.Certified.Graded.Chronological.smallGroups_card
+#print axioms RKResearch.Certified.Graded.Chronological.kept_groups_weight_lower
+#print axioms RKResearch.Certified.Graded.Chronological.gradeGroups_marks_sum
+#print axioms RKResearch.Certified.Graded.Chronological.groupWeight_tail
+#print axioms RKResearch.Certified.Graded.Chronological.actual_kept_group_area
+#print axioms RKResearch.Certified.Graded.Chronological.keptGroupBase_le_twice_area
+#print axioms RKResearch.Certified.Graded.Chronological.visibleArea_absorbs

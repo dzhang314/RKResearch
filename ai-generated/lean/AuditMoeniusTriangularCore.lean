@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.MarkTentBound
+import RKCert.ReviewedNative.Chronological.PaidTableauFlags
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -399,3 +399,27 @@ import RKCert.ReviewedNative.Chronological.MarkTentBound
 #print axioms RKResearch.Certified.Graded.Chronological.strictRankAbove_reindex
 #print axioms RKResearch.Certified.Graded.Chronological.mark_tent_bound
 #print axioms RKResearch.Certified.Graded.Chronological.weighted_mark_tent_bound
+#print axioms RKResearch.Certified.Graded.Chronological.mem_paidWordDefect
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordDefect_mono
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordDefect_le
+#print axioms RKResearch.Certified.Graded.Chronological.probe_clock_advance
+#print axioms RKResearch.Certified.Graded.Chronological.clock_matrix_diag
+#print axioms RKResearch.Certified.Graded.Chronological.probe_primitive_word
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordDefect_clock
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordDefect_primitive
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordDefect_residual
+#print axioms RKResearch.Certified.Graded.Chronological.homogeneous_le_paidWordDefect
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordCoeff_le
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordSpace_coeff_sup
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordDefect_eq_inf_ker
+#print axioms RKResearch.Certified.Graded.Chronological.paidWordCoeff_separated
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_visible_dimension
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_clockTree
+#print axioms RKResearch.Certified.Graded.Chronological.probe_primitive_coeffEval
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_primitive_separated
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_inclusion_excess
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_primitive_excess
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_active_card
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_section_rank_bound
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_markImbalance_bounds
+#print axioms RKResearch.Certified.Graded.Chronological.paidWord_markImbalance_lipschitz

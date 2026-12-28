@@ -7,3 +7,5 @@ import RKCert.ReviewedNative.Chronological.AlgebraicTableauTransfer
 #print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_over_algClosed
 #print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost_algClosed
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket_algClosed
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_charZero_prime
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_ring_tableau_over_algClosed

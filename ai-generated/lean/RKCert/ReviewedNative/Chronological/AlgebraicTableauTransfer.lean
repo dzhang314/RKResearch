@@ -119,6 +119,70 @@ theorem exists_erk_over_algClosed {L K : Type*} [Field L] [CharZero L]
   obtain ⟨A',b',h,z,_,_⟩ := exists_tableau_over_algClosed (K:=K) A b hb
   exact ⟨A',b',fun _ _ hij=>(z _ _).2 (hA hij),h⟩
 
+/-- Every characteristic-zero commutative ring has a characteristic-zero
+prime quotient: choose a prime disjoint from the nonzero natural multiples
+of the identity. -/
+theorem exists_charZero_prime (R : Type*) [CommRing R] [CharZero R] :
+    ∃ P : Ideal R, P.IsPrime ∧ CharZero (R ⧸ P) := by
+  let S : Submonoid R := {
+    carrier := {x | ∃ n : ℕ, n≠0 ∧ (n:R)=x}
+    one_mem' := ⟨1,by decide,by simp⟩
+    mul_mem' := by
+      rintro _ _ ⟨m,hm,rfl⟩ ⟨n,hn,rfl⟩
+      exact ⟨m*n,Nat.mul_ne_zero hm hn,by simp⟩ }
+  have hS : Disjoint ((⊥ : Ideal R) : Set R) S := by
+    rw [Set.disjoint_left]
+    intro x hx hs
+    obtain ⟨n,hn,he⟩ := hs
+    have hz : x=0 := by simpa using hx
+    exact hn (Nat.cast_eq_zero.mp (he.trans hz))
+  obtain ⟨P,hP,_,hdisj⟩ := Ideal.exists_le_prime_disjoint (I:=⊥) S hS
+  refine ⟨P,hP,charZero_of_inj_zero ?_⟩
+  intro n hn
+  by_contra h
+  have hm : (n:R)∈P := Ideal.Quotient.eq_zero_iff_mem.mp (by simpa using hn)
+  exact Set.disjoint_left.mp hdisj hm (show (n:R)∈S from ⟨n,h,rfl⟩)
+
+/-- A tableau over a characteristic-zero ring specializes to an algebraically
+closed characteristic-zero field. Zero entries and equalities survive, as
+do nonvanishing unit entries (arbitrary nonunits can vanish). -/
+theorem exists_ring_tableau_over_algClosed {R K : Type*} [CommRing R] [CharZero R]
+    [Field K] [CharZero K] [IsAlgClosed K] {p s : ℕ}
+    (A : Matrix (Fin s) (Fin s) R) (b : Fin s→R) (hb : RKResearch.HasOrder p A b) :
+    ∃ A' : Matrix (Fin s) (Fin s) K, ∃ b', RKResearch.HasOrder p A' b' ∧
+      (∀ i j, A i j=0 → A' i j=0) ∧ (∀ i, b i=0 → b' i=0) ∧
+      (∀ i j k l, A i j=A k l → A' i j=A' k l) ∧
+      (∀ i j, IsUnit (A i j) → A' i j≠0) := by
+  obtain ⟨P,hP,hchar⟩ := exists_charZero_prime R
+  let : P.IsPrime := hP
+  let : CharZero (R ⧸ P) := hchar
+  let L := FractionRing (R ⧸ P)
+  let : CharZero L := charZero_of_inj_zero (fun n hn=>by
+    have hq : (n : R ⧸ P)=0 := by
+      apply IsFractionRing.injective (R ⧸ P) L
+      simpa using hn
+    exact Nat.cast_eq_zero.mp hq)
+  let f : R →+* L := (algebraMap (R ⧸ P) L).comp (Ideal.Quotient.mk P)
+  obtain ⟨A',b',h,z,w,e⟩ := exists_tableau_over_algClosed (K:=K)
+    (A.map f) (f∘b) (hb.map f)
+  refine ⟨A',b',h,?_,?_,?_,?_⟩
+  · intro i j hz
+    apply (z i j).2
+    change f (A i j)=0
+    rw [hz,map_zero]
+  · intro i hz
+    apply (w i).2
+    change f (b i)=0
+    rw [hz,map_zero]
+  · intro i j k l he
+    apply e
+    change f (A i j)=f (A k l)
+    rw [he]
+  · intro i j hu hz
+    have hn : f (A i j)≠0 := (hu.map f).ne_zero
+    exact hn ((z i j).1 hz)
+
+
 theorem exists_erk_sharpCost_algClosed {K : Type*} [Field K] [CharZero K] [IsAlgClosed K]
     (p : ℕ) : ∃ A : Matrix (Fin (sharpCost p)) (Fin (sharpCost p)) K,
       ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b := by

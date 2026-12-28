@@ -443,3 +443,19 @@ entry points `exists_tableau_over_algClosed`,
 All six entries pass `AuditAlgebraicTableauTransfer.lean` on Lean
 4.34.1, 4.36.0, and 4.37.1 with ordinary axioms only. The official
 mathlib cache supplies the Nullstellensatz dependency on each pin.
+
+The transfer also extends to every characteristic-zero commutative ring.
+Choose a prime ideal disjoint from the nonzero natural multiples of
+the identity, then pass to the fraction field of the resulting domain.
+Specialize that field tableau as above. This preserves order, zero
+entries, equalities, and nonvanishing of unit entries; nonunit entries
+may disappear. Thus the least stage count attained over any
+characteristic-zero commutative ring for ERK, DIRK, or SDIRK with unit
+common diagonal agrees with the minimum over an algebraically closed
+characteristic-zero field. This does not assert that every individual
+ring attains the minimum. Nor does it apply to a merely nonzero
+nilpotent common diagonal.
+
+The additional two entries `exists_charZero_prime` and
+`exists_ring_tableau_over_algClosed` pass all three pins, bringing the
+transfer audit to eight entries.

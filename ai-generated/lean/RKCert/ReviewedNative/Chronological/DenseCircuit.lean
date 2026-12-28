@@ -65,16 +65,21 @@ theorem coordFin_strictMono (W d : ℕ) : StrictMono (coordFin W d) := by
     rw [hv]
     omega
 
-theorem exists_fin_real_circuit (N w d : ℕ) (hw : 0<w) (hd : 2≤d) (heven : 2∣d)
+theorem exists_fin_circuit_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : PolynomialIVT F) (N w d : ℕ) (hw : 0<w) (hd : 2≤d) (heven : 2∣d)
     (budget : N+w+d≤d*d+2) :
     let q := (w+2*d-1)*d
-    ∃ clock : Fin q→ℝ, ∃ B : Matrix (Fin q) (Fin q) ℝ, ERK B ∧
-      ∃ E : ℝ[X] →ₗ[ℝ] (Fin q→ℝ), ∃ D : (Fin q→ℝ) →ₗ[ℝ] ℝ[X],
-        ∀ G : ℝ[X], G.natDegree<N → ∀ bs : List Bool, bs.length<w →
+    ∃ clock : Fin q→F, ∃ B : Matrix (Fin q) (Fin q) F, ERK B ∧
+      ∃ E : F[X] →ₗ[F] (Fin q→F), ∃ D : (Fin q→F) →ₗ[F] F[X],
+        ∀ G : F[X], G.natDegree<N → ∀ bs : List Bool, bs.length<w →
           D (matrixWord (diagonal clock) B bs (E G))=modelWord primitive (fun P=>X*P) bs G := by
-  obtain ⟨x,hx,hx0,B,hB,E,D,h⟩ := exists_real_square_circuit N w d hw hd heven budget
+  have hb : N+(w+2*d-1)≤d*d+d+1 := by omega
+  have hwindow : w+2*d-1=w-1+2*d := by omega
+  have hdegree : N+(w-1)≤d*(d+1) := by rw [Nat.mul_add,Nat.mul_one]; omega
+  obtain ⟨x,hx,hx0,B,hB,E,D,h⟩ := exists_square_circuit_ivt (K:=F) ivt (d:=d) (W:=w+2*d-1)
+    (N:=N) (n:=w-1) (by omega) heven hb hwindow hdegree
   let e := (coordFin (w+2*d-1) d).symm
-  let L := LinearEquiv.funCongrLeft ℝ ℝ e
+  let L := LinearEquiv.funCongrLeft F F e
   refine ⟨x∘e,B.submatrix e e,?_,L.toLinearMap.comp E,D.comp L.symm.toLinearMap,?_⟩
   · intro i j hij
     apply hB
@@ -85,11 +90,19 @@ theorem exists_fin_real_circuit (N w d : ℕ) (hw : 0<w) (hd : 2≤d) (heven : 2
   · intro G hG bs hbs
     change D (L.symm (matrixWord (diagonal (x∘e)) (B.submatrix e e) bs (E G∘e)))=_
     rw [← pull_diagonal,pull_matrixWord]
-    have he (v : Coord (w+2*d-1) d→ℝ) : L.symm (v∘e)=v := by
+    have he (v : Coord (w+2*d-1) d→F) : L.symm (v∘e)=v := by
       funext i
       simp [L,LinearEquiv.funCongrLeft]
     rw [he]
-    exact h G hG bs hbs
+    exact h G hG bs (by omega)
+
+theorem exists_fin_real_circuit (N w d : ℕ) (hw : 0<w) (hd : 2≤d) (heven : 2∣d)
+    (budget : N+w+d≤d*d+2) :
+    let q := (w+2*d-1)*d
+    ∃ clock : Fin q→ℝ, ∃ B : Matrix (Fin q) (Fin q) ℝ, ERK B ∧
+      ∃ E : ℝ[X] →ₗ[ℝ] (Fin q→ℝ), ∃ D : (Fin q→ℝ) →ₗ[ℝ] ℝ[X],
+        ∀ G : ℝ[X], G.natDegree<N → ∀ bs : List Bool, bs.length<w →
+          D (matrixWord (diagonal clock) B bs (E G))=modelWord primitive (fun P=>X*P) bs G := exists_fin_circuit_ivt real_polynomialIVT N w d hw hd heven budget
 
 /-- Flatten the two chronological append operations to ordinary Fin stages. -/
 def denseFinEquiv (s m q : ℕ) : ((Fin s⊕Fin m)⊕Fin q) ≃ Fin (s+m+q) :=
@@ -186,14 +199,21 @@ theorem validDense_step [CharZero K] {s k : ℕ} (A : Matrix (Fin s) (Fin s) K)
 
 /-- Explicit real dense lift with a certified finite stage budget; no
 asymptotic estimate is assumed. -/
+theorem validDense_square_lift_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : PolynomialIVT F) {s k m d : ℕ} (A : Matrix (Fin s) (Fin s) F)
+    (b : Fin s→F[X]) (h : ValidDense k A b) (hk : k+2≤m) (hcut : m≤2*k+2)
+    (hd : 2≤d) (heven : 2∣d) (budget : m+1+(m-(k+1))+d≤d*d+2) :
+    let q := (m-(k+1)+2*d-1)*d
+    ∃ A' : Matrix (Fin (s+m+q)) (Fin (s+m+q)) F, ∃ b', ValidDense m A' b' := by
+  obtain ⟨clock,B,hB,E,D,hc⟩ := exists_fin_circuit_ivt ivt (m+1) (m-(k+1)) d (by omega) hd heven budget
+  exact validDense_append A b h (by omega) hcut clock B hB E D hc
+
 theorem validDense_square_lift {s k m d : ℕ} (A : Matrix (Fin s) (Fin s) ℝ)
     (b : Fin s→ℝ[X]) (h : ValidDense k A b) (hk : k+2≤m) (hcut : m≤2*k+2)
     (hd : 2≤d) (heven : 2∣d) (budget : m+1+(m-(k+1))+d≤d*d+2) :
     let q := (m-(k+1)+2*d-1)*d
-    ∃ A' : Matrix (Fin (s+m+q)) (Fin (s+m+q)) ℝ, ∃ b', ValidDense m A' b' := by
-  obtain ⟨clock,B,hB,E,D,hc⟩ := exists_fin_real_circuit (m+1) (m-(k+1)) d (by omega) hd heven budget
-  exact validDense_append A b h (by omega) hcut clock B hB E D hc
-
+    ∃ A' : Matrix (Fin (s+m+q)) (Fin (s+m+q)) ℝ, ∃ b', ValidDense m A' b' :=
+  validDense_square_lift_ivt real_polynomialIVT A b h hk hcut hd heven budget
 
 
 end

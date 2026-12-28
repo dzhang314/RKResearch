@@ -47,20 +47,21 @@ decreasing_by have := denseJump_bounds n (by omega); omega
 
 /-- Abbreviate the existence proposition so induction on integer
 budgets does not unfold the coefficient equations. -/
-def DenseExists (n s : ℕ) : Prop :=
-  ∃ A : Matrix (Fin s) (Fin s) ℝ, ∃ b, ValidDense n A b
+def DenseExistsOver (F : Type*) [Field F] (n s : ℕ) : Prop :=
+  ∃ A : Matrix (Fin s) (Fin s) F, ∃ b, ValidDense n A b
 
-theorem DenseExists.cast {n s m t : ℕ} (h : DenseExists n s) (hn : n=m) (hs : s=t) :
-    DenseExists m t := by subst m; subst t; exact h
+theorem DenseExistsOver.cast {F : Type*} [Field F] {n s m t : ℕ} (h : DenseExistsOver F n s) (hn : n=m) (hs : s=t) :
+    DenseExistsOver F m t := by subst m; subst t; exact h
 
 set_option maxHeartbeats 1000000 in
-theorem exists_validDense_cost (n : ℕ) : DenseExists n (denseCost n) := by
+theorem exists_validDense_cost_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : PolynomialIVT F) (n : ℕ) : DenseExistsOver F n (denseCost n) := by
   induction n using Nat.strong_induction_on
   rename_i n ih
   by_cases hn : n=0
   · subst n
     have he : denseCost 0=0 := by rw [denseCost]; simp
-    exact DenseExists.cast (show DenseExists 0 0 from ⟨0,0,validDense_zero⟩) rfl he.symm
+    exact DenseExistsOver.cast (show DenseExistsOver F 0 0 from ⟨0,0,validDense_zero⟩) rfl he.symm
   · let r := denseJump n
     let k := n-r
     have hb := denseJump_bounds n (by omega)
@@ -74,18 +75,27 @@ theorem exists_validDense_cost (n : ℕ) : DenseExists n (denseCost n) := by
       simp only [hn,dite_false,ite_false] <;> rfl
     by_cases h1 : r≤1
     · have he : k+1=n := by dsimp [k]; omega
-      apply DenseExists.cast (validDense_step A b h) he
+      apply DenseExistsOver.cast (validDense_step A b h) he
       rw [hcost,denseLiftCost,if_pos h1,he]
     · let d := denseDimension n (r-1)
       have hd := denseDimension_budget n (r-1)
       have he : n-(k+1)=r-1 := by dsimp [k]; omega
       have hbudget : n+1+(n-(k+1))+d≤d*d+2 := by rw [he]; exact hd.2.2
       have hkn2 : k+2≤n := by omega
-      have h' : DenseExists n (denseCost k+n+(n-(k+1)+2*d-1)*d) :=
-        validDense_square_lift A b h hkn2 hcut hd.1 hd.2.1 hbudget
-      apply DenseExists.cast h' rfl
+      have h' : DenseExistsOver F n (denseCost k+n+(n-(k+1)+2*d-1)*d) :=
+        validDense_square_lift_ivt ivt A b h hkn2 hcut hd.1 hd.2.1 hbudget
+      apply DenseExistsOver.cast h' rfl
       rw [hcost,denseLiftCost,if_neg h1,he]
       simp only [d,add_assoc]
+
+def DenseExists (n s : ℕ) : Prop :=
+  DenseExistsOver ℝ n s
+
+theorem DenseExists.cast {n s m t : ℕ} (h : DenseExists n s) (hn : n=m) (hs : s=t) :
+    DenseExists m t := by subst m; subst t; exact h
+
+theorem exists_validDense_cost (n : ℕ) : DenseExists n (denseCost n) :=
+  exists_validDense_cost_ivt real_polynomialIVT n
 
 /-- An ordinary explicit method of every order with the certified
 recursive dense-stage budget. -/

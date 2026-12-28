@@ -204,7 +204,7 @@ The reflected construction is now verified as well:
 
 The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
 includes all the reflected endpoint dependencies and the matching bracket.
-All 285 entries passed on Lean 4.34.1, 4.36.0 and 4.37.1,
+All 285 entries of the real proof passed on Lean 4.34.1, 4.36.0 and 4.37.1,
 with only the standard axioms.
 
 
@@ -311,3 +311,23 @@ asymptotic to \((\sqrt2/3)p^{3/2}\). The lower bound is uniform in
 the coefficient ring; the upper construction certified here is
 over the reals. The proof of the coefficient does not depend on
 the separate written \(176n^{5/4}\) remainder estimate.
+
+## Extension of the coefficient domain
+
+The same construction and exact stage budget are now proved over
+any ordered field satisfying `SquareCircuit.PolynomialIVT`: a
+polynomial with opposite signs at two points has a root strictly
+between them. This property holds in every real closed ordered
+field. In the formal statement it is the explicit hypothesis,
+rather than a dependency on a separate characterization of real
+closed fields. All stage-order and reflection arguments are
+unchanged; only the local square-circuit root selection uses this
+property.
+
+The entry point is `rk_sharp_bracket_ivt`, and the real entry point
+`rk_sharp_bracket` is its specialization. The original real
+theorem names and types are retained. The dense schedule and
+coefficient arithmetic are shared, not duplicated. All 293 audit
+entries passed on Lean 4.34.1, 4.36.0 and 4.37.1. This does not
+establish the sharp upper coefficient over all ordered fields
+(such as the rationals), arbitrary fields, or arbitrary rings.

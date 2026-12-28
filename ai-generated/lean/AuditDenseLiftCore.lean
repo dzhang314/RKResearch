@@ -311,3 +311,13 @@ import RKCert.ReviewedNative.Chronological.DenseAsymptotic
 #print axioms RKResearch.Certified.Graded.DenseLift.sharpCost_asymptotic
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_upper_real
 #print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket
+
+-- Generalization to ordered fields satisfying polynomial IVT.
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_fin_circuit_ivt
+#print axioms RKResearch.Certified.Graded.DenseLift.validDense_square_lift_ivt
+#print axioms RKResearch.Certified.Graded.DenseLift.DenseExistsOver
+#print axioms RKResearch.Certified.Graded.DenseLift.DenseExistsOver.cast
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_validDense_cost_ivt
+#print axioms RKResearch.Certified.Graded.DenseLift.exists_erk_sharpCost_ivt
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_upper_ivt
+#print axioms RKResearch.Certified.Graded.DenseLift.rk_sharp_bracket_ivt

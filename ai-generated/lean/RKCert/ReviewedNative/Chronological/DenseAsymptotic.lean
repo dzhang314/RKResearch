@@ -359,10 +359,11 @@ theorem sharpCost_asymptotic (ε : ℝ) (hε : 0<ε) :
 
 /-- Sharp upper coefficient with the same squared rational comparison
 as the universal lower theorem. -/
-theorem rk_sharp_upper_real (ε : ℝ) (hε : 0<ε) :
+theorem rk_sharp_upper_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : RKResearch.Certified.Graded.SquareCircuit.PolynomialIVT F) (ε : ℝ) (hε : 0<ε) :
     ∃ N : ℕ, ∀ p≥N, ∃ s : ℕ,
       (9:ℝ)*(s:ℝ)^2≤(2+ε)*(p:ℝ)^3 ∧
-      ∃ A : Matrix (Fin s) (Fin s) ℝ, ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b := by
+      ∃ A : Matrix (Fin s) (Fin s) F, ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b := by
   let δ := min 1 (ε/5)
   have hδ : 0<δ := by dsimp [δ]; exact lt_min (by norm_num) (by positivity)
   have hδ1 : δ≤1 := min_le_left _ _
@@ -371,7 +372,7 @@ theorem rk_sharp_upper_real (ε : ℝ) (hε : 0<ε) :
     change δ≤ε/5 at h
     linarith only [h]
   obtain ⟨N,hN⟩ := sharpCost_asymptotic δ hδ
-  refine ⟨N,fun p hp=>⟨sharpCost p,?_,exists_erk_sharpCost p⟩⟩
+  refine ⟨N,fun p hp=>⟨sharpCost p,?_,exists_erk_sharpCost_ivt ivt p⟩⟩
   have h := hN p hp
   have hP : 0≤(p:ℝ) := by positivity
   have hD : Real.sqrt 2≤2 := (Real.sqrt_le_left (by norm_num)).mpr (by norm_num)
@@ -393,10 +394,36 @@ theorem rk_sharp_upper_real (ε : ℝ) (hε : 0<ε) :
     _ ≤ _ := mul_le_mul_of_nonneg_right hs (by positivity)
 
 
+theorem rk_sharp_upper_real (ε : ℝ) (hε : 0<ε) :
+    ∃ N : ℕ, ∀ p≥N, ∃ s : ℕ,
+      (9:ℝ)*(s:ℝ)^2≤(2+ε)*(p:ℝ)^3 ∧
+      ∃ A : Matrix (Fin s) (Fin s) ℝ, ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b :=
+  rk_sharp_upper_ivt RKResearch.Certified.Graded.SquareCircuit.real_polynomialIVT ε hε
+
 /-- Matching upper and lower squared asymptotic coefficients in one
 theorem. The lower bound holds for every admissible nonzero
 commutative ring and all lower-triangular tableaux. The upper
 bound is realized by an actual real explicit tableau. -/
+theorem rk_sharp_bracket_ivt {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (ivt : RKResearch.Certified.Graded.SquareCircuit.PolynomialIVT F) (ε : ℚ) (hε : 0<ε) :
+    ∃ N : ℕ, ∀ p≥N,
+      (∀ (n : ℕ) (R : Type*) [CommRing R] [Nontrivial R]
+        (A : Matrix (Fin n) (Fin n) R) (b : Fin n→R),
+        RKResearch.HasOrder p A b → A.IsLowerTriangular →
+        (2-ε)*(p:ℚ)^3≤9*(n:ℚ)^2) ∧
+      (∃ s : ℕ, 9*(s:ℚ)^2≤(2+ε)*(p:ℚ)^3 ∧
+        ∃ A : Matrix (Fin s) (Fin s) F, ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b) := by
+  obtain ⟨N₁,h₁⟩ := RKResearch.Certified.Graded.Chronological.rk_sharp_asymptotic_ring ε hε
+  have hε' : 0<(ε:ℝ) := by exact_mod_cast hε
+  obtain ⟨N₂,h₂⟩ := rk_sharp_upper_ivt ivt (ε:ℝ) hε'
+  refine ⟨max N₁ N₂,fun p hp=>⟨?_,?_⟩⟩
+  · intro n R _ _ A b hord hA
+    exact h₁ p n R A b ((le_max_left _ _).trans hp) hord hA
+  · obtain ⟨s,hs,A,b,hA,hb⟩ := h₂ p ((le_max_right _ _).trans hp)
+    exact ⟨s,by exact_mod_cast hs,A,b,hA,hb⟩
+
+
+
 theorem rk_sharp_bracket (ε : ℚ) (hε : 0<ε) :
     ∃ N : ℕ, ∀ p≥N,
       (∀ (n : ℕ) (R : Type*) [CommRing R] [Nontrivial R]
@@ -404,16 +431,8 @@ theorem rk_sharp_bracket (ε : ℚ) (hε : 0<ε) :
         RKResearch.HasOrder p A b → A.IsLowerTriangular →
         (2-ε)*(p:ℚ)^3≤9*(n:ℚ)^2) ∧
       (∃ s : ℕ, 9*(s:ℚ)^2≤(2+ε)*(p:ℚ)^3 ∧
-        ∃ A : Matrix (Fin s) (Fin s) ℝ, ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b) := by
-  obtain ⟨N₁,h₁⟩ := RKResearch.Certified.Graded.Chronological.rk_sharp_asymptotic_ring ε hε
-  have hε' : 0<(ε:ℝ) := by exact_mod_cast hε
-  obtain ⟨N₂,h₂⟩ := rk_sharp_upper_real (ε:ℝ) hε'
-  refine ⟨max N₁ N₂,fun p hp=>⟨?_,?_⟩⟩
-  · intro n R _ _ A b hord hA
-    exact h₁ p n R A b ((le_max_left _ _).trans hp) hord hA
-  · obtain ⟨s,hs,A,b,hA,hb⟩ := h₂ p ((le_max_right _ _).trans hp)
-    exact ⟨s,by exact_mod_cast hs,A,b,hA,hb⟩
-
+        ∃ A : Matrix (Fin s) (Fin s) ℝ, ∃ b, RKResearch.ERK A ∧ RKResearch.HasOrder p A b) :=
+  rk_sharp_bracket_ivt RKResearch.Certified.Graded.SquareCircuit.real_polynomialIVT ε hε
 
 end
 end RKResearch.Certified.Graded.DenseLift

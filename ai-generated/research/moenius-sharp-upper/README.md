@@ -74,3 +74,36 @@ No new unconditional ordinary-order stage-count bound is asserted here.
 `ai-generated/lean/AuditSquareCircuitCore.lean` imports the actual
 formal modules and checks 175 declarations.
 The audit passed Lean 4.34.1, 4.36.0, and 4.37.1 with only standard Lean axioms.
+
+### Dense-lift algebraic core
+
+The next layer is now formalized in two small independent modules.
+
+- `TreeCoordinate`: the universal polynomial vector field indexed by
+  rooted-tree representatives, with each component the product of the
+  coordinates of its root branches. The grade-bounded restriction has
+  a finite index type; every component depends only on lower grades.
+  Its exact solution at the origin is the tree-factorial monomial.
+  Evaluation at the canonical stages gives the actual human-authored
+  Butcher weight vector, and the exact endpoint equation is equivalent
+  to the human-authored `HasOrder` predicate in characteristic zero.
+  The directional derivative is linear, and the Taylor remainder is
+  in the square of any ideal containing the perturbation. This avoids
+  analytic Taylor theory in the dense-lift construction.
+- `GradedPathWord`: each coefficient with positive grade m has clock
+  exponent less than m. In chronological order, a nonempty coefficient
+  path consumes strictly fewer scalar letters than its total grade.
+  Its alternating clock/primitive expression is proved equal to its
+  scalar word. Constant matrix actions commute with the scalar linear
+  actions, and matrix products compose correctly. All finite sums of
+  retained vector-valued coefficient paths are therefore reproduced by
+  a local circuit, with no commutation assumption on the matrices.
+
+The finite-sum result encodes the retained path part of the graded
+word expansion. Identification with the triangular recurrence and
+truncation, interpolation of nonlinear residuals, and the dense-lift
+and endpoint constructions remain separate obligations. No ordinary
+stage-count bound is claimed from these modules in isolation.
+
+The actual imported-declaration audit, `ai-generated/lean/AuditDenseLiftCore.lean`,
+passed all 22 entries on Lean 4.34.1, 4.36.0 and 4.37.1 with only standard axioms.

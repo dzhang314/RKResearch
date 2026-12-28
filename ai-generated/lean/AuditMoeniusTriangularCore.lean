@@ -4,7 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.CellDirectSum
+import RKCert.ReviewedNative.Chronological.StaggeredFrames
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -336,3 +336,20 @@ import RKCert.ReviewedNative.Chronological.CellDirectSum
 #print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_maps
 #print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_escape
 #print axioms RKResearch.Certified.Graded.Chronological.CellPartition.directSpace_escape_finrank
+#print axioms RKResearch.Certified.Graded.Chronological.intervalFlagBasis_inverse_mul
+#print axioms RKResearch.Certified.Graded.Chronological.mem_localChartSpace
+#print axioms RKResearch.Certified.Graded.Chronological.localChart_section_iff
+#print axioms RKResearch.Certified.Graded.Chronological.globalChart_section_product
+#print axioms RKResearch.Certified.Graded.Chronological.chartOperator_lower
+#print axioms RKResearch.Certified.Graded.Chronological.chartOperator_apply
+#print axioms RKResearch.Certified.Graded.Chronological.blockMap_chartOperator_diagonal
+#print axioms RKResearch.Certified.Graded.Chronological.blockMap_lower_zero
+#print axioms RKResearch.Certified.Graded.Chronological.chartOperator_label_bound
+#print axioms RKResearch.Certified.Graded.Chronological.blockMap_chartOperator_cross
+#print axioms RKResearch.Certified.Graded.Chronological.gluedSpace_mono
+#print axioms RKResearch.Certified.Graded.Chronological.gluedSpace_flag_bounds
+#print axioms RKResearch.Certified.Graded.Chronological.staggered_blocks
+#print axioms RKResearch.Certified.Graded.Chronological.staggered_glued_maps
+#print axioms RKResearch.Certified.Graded.Chronological.clockEscapeDimension_equiv
+#print axioms RKResearch.Certified.Graded.Chronological.staggered_glued_escape
+#print axioms RKResearch.Certified.Graded.Chronological.staggered_frames

@@ -1,6 +1,7 @@
 module
 
 import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
+import RKCert.ReviewedNative.Chronological.SeparatedPivotReduction
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -69,3 +70,42 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 #print axioms RKResearch.Certified.Graded.Chronological.pivotColumnPart_row_support
 #print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_column_support
 #print axioms RKResearch.Certified.Graded.Chronological.pivotResidual_term_count
+
+#print axioms RKResearch.Certified.matrix_pow_intertwine
+#print axioms RKResearch.Certified.matrix_aeval_intertwine
+#print axioms RKResearch.Certified.primary_right_inverse_pow
+#print axioms RKResearch.Certified.primary_left_inverse_pow
+#print axioms RKResearch.Certified.matrix_primary_intertwine
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbitPrefix_mono
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbitPrefix_zero
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbitPrefix_power_mem
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbitPrefix_clock
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_shift_drop
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_shift_prefix
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_shift_pow_zero
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_mem
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_clock_invariant
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_primitive_invariant
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_primitive_kernel_zero
+#print axioms RKResearch.Certified.Graded.Chronological.clockOrbit_zero_primitive
+#print axioms RKResearch.Certified.Graded.Chronological.chronologicalSuffix_lower
+#print axioms RKResearch.Certified.Graded.Chronological.chronologicalSuffix_boundary
+#print axioms RKResearch.Certified.Graded.Chronological.last_pivot_suffix_scalar
+#print axioms RKResearch.Certified.Graded.Chronological.chronologicalSuffix_annihilates
+#print axioms RKResearch.Certified.Graded.Chronological.separated_last_pivot_data
+#print axioms RKResearch.Certified.Graded.Chronological.separated_last_pivot_hull
+
+#print axioms RKResearch.Certified.Graded.Chronological.invariant_clock_quotient
+#print axioms RKResearch.Certified.Graded.Chronological.invariant_clock_quotient_row_dimension
+#print axioms RKResearch.Certified.Graded.Chronological.invariant_clock_quotient_column_drop
+
+#print axioms RKResearch.Certified.Graded.Chronological.end_pow_intertwine
+#print axioms RKResearch.Certified.Graded.Chronological.primary_index_quotient_add
+#print axioms RKResearch.Certified.Graded.Chronological.primary_index_quotient_injective
+#print axioms RKResearch.Certified.Graded.Chronological.quotientCompression_mulVecLin
+#print axioms RKResearch.Certified.Graded.Chronological.quotientCompression_intertwine
+#print axioms RKResearch.Certified.Graded.Chronological.nilpotent_vector_quotient_one
+#print axioms RKResearch.Certified.Graded.Chronological.matrix_residual_linear
+#print axioms RKResearch.Certified.Graded.Chronological.separated_last_pivot_reduce
+#print axioms RKResearch.Certified.primary_nilpotent_vector_equiv
+#print axioms RKResearch.Certified.Graded.Chronological.nilpotent_vector_quotient_of_injective

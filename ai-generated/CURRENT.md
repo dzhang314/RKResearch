@@ -21,8 +21,10 @@ lower coefficients remain valid. The [shared formal proof core](lean/AuditMoeniu
 now checks the commutator and primary decomposition, residual dimension
 estimate, reduced pivot frames, quotient maps, the algebra and dimension
 budget of the two eliminations, and the canonical two-sided residual
-decomposition with literal triangular support on Lean 4.34.1, 4.36.0, and 4.37.1. The
-mixed-pivot induction and asymptotic counting proof remain to be certified.
+decomposition with literal triangular support, primary transport, and
+the complete forward separated-pivot quotient reduction on Lean 4.34.1,
+4.36.0, and 4.37.1. The reflected and interleaved cases of the induction
+and asymptotic counting proof remain to be certified.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.
 

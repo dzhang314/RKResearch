@@ -662,13 +662,13 @@ The combined audit entry point is
 From the `ai-generated/lean` package, after selecting a matching
 Lean/mathlib toolchain, run:
 ```sh
-lake build RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
+lake build RKCert.ReviewedNative.Chronological.SeparatedPivotReduction
 lake env lean AuditMoeniusTriangularCore.lean
 ```
-The expanded audit prints the axioms of 65 proof entry points, and is
+The expanded audit prints the axioms of 101 proof entry points, and is
 not a certificate of the full asymptotic theorem.
 
-All 65 audit entry points were imported and checked on Lean
+All 101 audit entry points were imported and checked on Lean
 4.34.1, 4.36.0, and 4.37.1 with matching mathlib; every proof
 uses only subsets of the standard axioms. The shared diagonal
 product and rank inequality include compatibility proofs for
@@ -710,3 +710,73 @@ This removes the decomposition and support hypotheses from
 the next stage of the mixed-pivot proof. The threshold
 bounds for primary-projected powers, separated-pivot cases,
 and the quantitative flag argument still require formalization.
+
+
+### Primary transport and separated-pivot reduction
+
+[PrimaryTransport.lean](../../lean/RKCert/ReviewedNative/Chronological/PrimaryTransport.lean)
+proves polynomial intertwining for rectangular matrices and
+intertwining of independently chosen zero-primary projections.
+The latter follows by vanishing of the two mixed blocks, using
+a power of the complementary inverse to turn nilpotence into
+zero. It does not assume that the two decompositions use the
+same Bézout polynomials.
+
+A useful equivalent recursive predicate is that every vector
+annihilated by some power of (B) is annihilated by (B^k).
+This is equivalent to (B^kP_0=0); the recursive argument now
+need not transport primary projections at each quotient.
+
+[SeparatedClockOrbit.lean](../../lean/RKCert/ReviewedNative/Chronological/SeparatedClockOrbit.lean)
+formalizes the clock orbit in Case 1 of the weak mixed lemma.
+There is a shorter way to obtain its local residual property
+than expanding the rank-one decomposition. On the suffix
+starting at the last column pivot (a), the entire suffix
+annihilates (V), since every last row pivot is earlier than
+(a). The residual maps the suffix into (U) and preserves
+suffix support by lower triangularity. The suffix of (U)
+is exactly the line of the last reduced pivot vector
+(mathbf w). Thus for (eta=b_{aa}),
+[
+ Bmathbf w=etamathbf w,qquad
+ Q(	ext{suffix})subseteq Kmathbf w.
+]
+If (eta=0), the residual diagonal at (a) is zero, so
+the residual vanishes on the whole suffix.
+
+Write (W_m=operatorname{span}{X^jmathbf w:0le j<m}).
+The commutator relation gives
+((B-eta I)W_{m+1}subseteq W_m).
+Consequently ((B-eta I)^mW_m=0). On the clock orbit this
+proves that (B) has zero kernel if (eta
+e0); when
+(eta=0), the vanishing residual instead gives (BW=0)
+by direct induction. The orbit is invariant under both
+operators and is annihilated by (V).
+
+[InvariantClockQuotient.lean](../../lean/RKCert/ReviewedNative/Chronological/InvariantClockQuotient.lean)
+proves the descent of the residual and of the invariant
+row/column spaces under any quotient by such an invariant
+kernel. The row-space dimension is unchanged, and the
+column-space dimension drops strictly if a nonzero column
+vector lies in that kernel.
+
+[SeparatedPivotReduction.lean](../../lean/RKCert/ReviewedNative/Chronological/SeparatedPivotReduction.lean)
+combines this with the literal chronological quotient
+compression. Its main theorem supplies a lower triangular
+compressed primitive, diagonal clock, preserved mixed residual
+hypothesis, strictly smaller column dimension and unchanged row
+dimension. It lifts a quotient nilpotent-vector threshold (k)
+to the ambient threshold (k+1). A separate general lemma
+gives cost zero for an injective invariant kernel, which is
+also useful for the nonzero boundary singleton in Case 3.
+
+This gives the entire forward separated-case reduction,
+including the precise dimension budget, independently of an
+induction hypothesis. It suggests inducting on (u+v)
+rather than the physical stage count: the separated quotient
+strictly lowers this sum and the interleaved prefixes and
+suffixes each lose at least one pivot. The reflected case,
+principal-prefix/suffix transport and their exact pivot
+counts, and the final induction still need to be joined
+to the formal proof.

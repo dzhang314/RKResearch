@@ -29,7 +29,10 @@ for lower-triangular B and a mixed invariant-space dimension budget
 r, its zero-primary index is at most r+2 whenever the natural
 integers 1 through r+1 are nonzero in the field. The sharp local
 dimension inequality is n ≤ (r+2)(n−rank B)+rank Q, with rank Q ≤ r.
-All 163 audit entry points check on Lean 4.34.1, 4.36.0, and 4.37.1.
+The full two-elimination window inequality (weak Proposition 5.4)
+and the rank-only monic annihilator of degree at most 3 rank Q+2
+(weak Lemma 5.2, in every characteristic) are also now proved.
+All 180 audit entry points check on Lean 4.34.1, 4.36.0, and 4.37.1.
 The remaining global flag/path and asymptotic counting proofs are
 not yet certified.
 This supersedes weaker written asymptotic coefficients below, not the

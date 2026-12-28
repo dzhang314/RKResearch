@@ -830,3 +830,39 @@ The separate rank-only polynomial-annihilator result, path and
 flag counting and the ultimate asymptotic theorem still require
 formal assembly. No new unconditional finite stage bound follows
 from this local theorem alone.
+
+### Completed chronological window estimate and rank-only annihilator
+
+[MixedWindowElimination.lean](../../lean/RKCert/ReviewedNative/Chronological/MixedWindowElimination.lean)
+now assembles weak Proposition 5.4. It identifies the actual induced
+primitive with the two successive reduced-pivot representations,
+uses the previously proved escape dimension identities, and applies
+the complete mixed theorem to the resulting lower-triangular pair.
+The intrinsic statement, `chronological_window_intrinsic_bound`,
+is
+\[
+\dim C-\dim A\le(d+2)\bigl(\dim C-\dim(A+BC)\bigr)+d,
+\]
+where the two boundary dimensions sum to \(d\), and the natural
+integers through \(d+1\) are nonzero in the field. The compressed
+kernel dimension is identified with the displayed difference; no
+arbitrary chosen basis or kernel hypothesis remains in the statement.
+
+[RankOnlyAnnihilator.lean](../../lean/RKCert/ReviewedNative/Chronological/RankOnlyAnnihilator.lean)
+proves weak Lemma 5.2 in every characteristic. Select the actual
+chronological independent residual rows. Any interval between
+consecutive pivots has zero principal residual, because every row
+within it is a linear combination of strictly earlier pivot rows,
+which vanish on those columns. Its principal primitive is therefore
+square-zero. Two primitive applications traverse such a gap, and
+the monic factor \(X-B_{ii}\) traverses each isolated pivot. Strong
+induction on the number of remaining pivots constructs a monic
+annihilator of degree at most \(3\operatorname{rank}Q+2\). It also
+provides the stronger suffix-specific annihilation statement.
+The degree bound matches the exact abstract sharpness family given
+above; no characteristic assumption is needed for this lemma.
+
+All 180 combined audit proof entry points are checked on Lean
+4.34.1, 4.36.0, and 4.37.1, with standard axioms only. The filtered
+polynomial lifting, flag/path estimates, and final asymptotic
+counting remain to be joined to these local results.

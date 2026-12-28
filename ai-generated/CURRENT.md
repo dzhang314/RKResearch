@@ -32,9 +32,11 @@ dimension inequality is n ≤ (r+2)(n−rank B)+rank Q, with rank Q ≤ r.
 The full two-elimination window inequality (weak Proposition 5.4)
 and the rank-only monic annihilator of degree at most 3 rank Q+2
 (weak Lemma 5.2, in every characteristic) are also now proved.
-All 180 audit entry points check on Lean 4.34.1, 4.36.0, and 4.37.1.
-The remaining global flag/path and asymptotic counting proofs are
-not yet certified.
+The weak V-stop path estimate (Lemma 7.1(a)) is now fully checked
+as well, with the 3J+2 polynomial allowance and one additional
+grade rather than two. All 203 audit entry points check on Lean
+4.34.1, 4.36.0, and 4.37.1. The reflected D-stop, multicell path,
+global flag and asymptotic counting proofs are not yet certified.
 This supersedes weaker written asymptotic coefficients below, not the
 unrestricted finite stage intervals.
 

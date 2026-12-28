@@ -866,3 +866,41 @@ All 180 combined audit proof entry points are checked on Lean
 4.34.1, 4.36.0, and 4.37.1, with standard axioms only. The filtered
 polynomial lifting, flag/path estimates, and final asymptotic
 counting remain to be joined to these local results.
+
+### Filtered polynomial lifting and the complete V-stop theorem
+
+[FilteredAnnihilatorLift.lean](../../lean/RKCert/ReviewedNative/Chronological/FilteredAnnihilatorLift.lean)
+shows that an error of a noninvariant compression introduced at
+grade \(r\) propagates through \(k\) primitive letters by at most
+\(k\) grades. A polynomial of degree at most \(m\) inherits the
+same estimate by summing over its support. Lift the monic compressed
+annihilator, then divide arbitrary powers by it. The multiple of the
+annihilator maps the invariant visible space into \(D_{r+m}\); the
+remainder, on \(D_{r+2}\), maps into \(D_{r+m+1}\).
+
+[FilteredNormalWords.lean](../../lean/RKCert/ReviewedNative/Chronological/FilteredNormalWords.lean)
+replaces the normal-order inversion-count induction by an invariant
+space: span all \(X^uB^q w\) with \(u\le c\), no restriction on
+\(q\), and \(w\in V_r\cap D_{r+2}\). The clock maps this
+space into the next cost level; the primitive preserves it, by
+induction on the clock cost using the commutator identity. The
+residual maps the invariant visible space into the initial defect
+space. All typed arrows and their costs are represented directly,
+including the free defect-to-visible clock arrow.
+
+[VStopCompression.lean](../../lean/RKCert/ReviewedNative/Chronological/VStopCompression.lean)
+assembles the literal V-stop compression (restriction followed by a
+noninvariant quotient), checks the rank budget from the two-grade
+error-space increment, and applies the lifted annihilator and path
+lemmas. For a V stop at grade \(r\), budget \(J\), and path cost
+\(c\), the result lies in the target at grade
+\[
+ r+c+(3J+2)+1.
+\]
+This is one grade stronger than the conservative weak bound used in
+the written downstream audit. The theorem is stated with monotone
+Nat-indexed flags; a finite interval can be extended by the full
+space after its last grade. The D-stop duality and multicell path
+counts are still to be formalized. The full combined audit now
+checks 203 entries on Lean 4.34.1, 4.36.0 and 4.37.1, with
+standard axioms only.

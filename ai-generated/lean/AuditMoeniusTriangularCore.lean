@@ -4,8 +4,7 @@ import RKCert.ReviewedNative.Chronological.ResidualPivotDecomposition
 import RKCert.ReviewedNative.Chronological.ReflectedPivotReduction
 import RKCert.ReviewedNative.Chronological.MixedSplitQuotient
 import RKCert.ReviewedNative.Chronological.MixedPrincipalPrefix
-import RKCert.ReviewedNative.Chronological.MixedWindowElimination
-import RKCert.ReviewedNative.Chronological.RankOnlyAnnihilator
+import RKCert.ReviewedNative.Chronological.VStopCompression
 
 #print axioms RKResearch.Certified.eventual_zero_of_backward_step
 #print axioms RKResearch.Certified.scalar_commutator_tail
@@ -198,3 +197,27 @@ import RKCert.ReviewedNative.Chronological.RankOnlyAnnihilator
 #print axioms RKResearch.Certified.Graded.Chronological.rankOnly_suffix_annihilator
 #print axioms RKResearch.Certified.Graded.Chronological.residual_row_pivots_card
 #print axioms RKResearch.Certified.Graded.Chronological.rankOnly_annihilator
+
+#print axioms RKResearch.Certified.Graded.Chronological.filtered_pow_mem
+#print axioms RKResearch.Certified.Graded.Chronological.filtered_aeval_mem
+#print axioms RKResearch.Certified.Graded.Chronological.invariant_aeval_mem
+#print axioms RKResearch.Certified.Graded.Chronological.compressed_power_defect
+#print axioms RKResearch.Certified.Graded.Chronological.compressed_aeval_defect
+#print axioms RKResearch.Certified.Graded.Chronological.compressed_annihilator_lift
+#print axioms RKResearch.Certified.Graded.Chronological.annihilator_power_reduction
+#print axioms RKResearch.Certified.Graded.Chronological.ordered_rankOnly_annihilator
+#print axioms RKResearch.Certified.Graded.Chronological.rankOnly_compressed_power_reduction
+#print axioms RKResearch.Certified.Graded.Chronological.normalWordSpan_mono
+#print axioms RKResearch.Certified.Graded.Chronological.normalWordSpan_of_mem
+#print axioms RKResearch.Certified.Graded.Chronological.normalWordSpan_invariant_source
+#print axioms RKResearch.Certified.Graded.Chronological.normalWordSpan_clock
+#print axioms RKResearch.Certified.Graded.Chronological.normalWordSpan_primitive
+#print axioms RKResearch.Certified.Graded.Chronological.primitiveClockWord_normalSpan
+#print axioms RKResearch.Certified.Graded.Chronological.normalWordSpan_grade
+#print axioms RKResearch.Certified.Graded.Chronological.windowArrow_maps_normal
+#print axioms RKResearch.Certified.Graded.Chronological.windowPath_maps_normal
+#print axioms RKResearch.Certified.Graded.Chronological.windowPath_defect_target
+#print axioms RKResearch.Certified.Graded.Chronological.split_compression_residual
+#print axioms RKResearch.Certified.Graded.Chronological.split_compression_rank_budget
+#print axioms RKResearch.Certified.Graded.Chronological.vstop_primitive_power_bound
+#print axioms RKResearch.Certified.Graded.Chronological.vstop_path_bound

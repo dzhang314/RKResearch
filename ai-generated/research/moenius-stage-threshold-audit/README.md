@@ -550,3 +550,31 @@ built and imported on Lean 4.34.1, 4.36.0, and 4.37.1 with
 matching mathlib revisions listed above. The imported-module
 audit of all thirteen public theorems reported only subsets of
 the three standard axioms.
+
+### Polynomial primary decomposition
+
+[PrimaryProjection.lean](../../lean/RKCert/ReviewedNative/Chronological/PrimaryProjection.lean)
+constructs the splitting required by the preceding theorem for
+every square matrix \(B\) over a field, without assuming that all
+eigenvalues lie in the field. Factor the characteristic polynomial
+as \(t^a g(t)\) with \(g(0)\ne0\), taking \(a\) equal to its
+least nonzero coefficient index. Bézout gives
+\(u(t)t^{a+1}+v(t)g(t)=1\). Define
+\[
+ P\coloneqq g(B)v(B),\qquad R\coloneqq B^{a+1}u(B),
+ \qquad D\coloneqq B^a u(B).
+\]
+Cayley–Hamilton gives \(B^{a+1}g(B)=0\). Consequently
+\(P+R=I\), \(P^2=P\), \(R^2=R\), \(BD=DB=R\) and
+\(B^{a+1}P=0\); the three operators are polynomials in \(B\).
+The general ring lemma formalizes these identities separately.
+Since these expressions are polynomial, they transport under
+restriction to invariant spaces and passage to invariant
+quotients; the corresponding matrix-coordinate transport
+remains to be formalized in the mixed-pivot proof.
+
+The two new public theorems were built and imported on Lean
+4.34.1, 4.36.0, and 4.37.1, with the same matching mathlib
+revisions and only standard axioms. The primary projection
+is no longer an assumed existence result. The remaining
+formal work begins with the mixed pivot and transport lemmas.

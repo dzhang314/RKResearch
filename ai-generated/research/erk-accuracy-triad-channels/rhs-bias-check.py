@@ -1,0 +1,67 @@
+"""Exact scalar transfer controls; no simulation or floating-point claim."""
+from fractions import Fraction as F
+from math import factorial, sqrt
+
+def dot(a,b):
+    return sum(x*y for x,y in zip(a,b))
+def mv(A,v):
+    return [dot(r,v) for r in A]
+def row(r,A):
+    return [dot(r,col) for col in zip(*A)]
+def gain(A,b,z):
+    term=b
+    g=list(b)
+    for _ in range(len(b)-1):
+        term=[z*x for x in row(term,A)]
+        g=[x+y for x,y in zip(g,term)]
+    return g
+def solve(A,b,y,h,lam,err,centered):
+    k=[]
+    f0=lam*y
+    for a,d in zip(A,err):
+        if centered:
+            stage=y+h*(sum(a)*f0+dot(a,[x-f0 for x in k]))
+        else:
+            stage=y+h*dot(a,k)
+        k.append(lam*stage+d)
+    if centered:
+        return y+h*(sum(b)*f0+dot(b,[x-f0 for x in k]))
+    return y+h*dot(b,k)
+
+rks=[
+ ("classical RK4", [[0,0,0,0],[F(1,2),0,0,0],[0,F(1,2),0,0],[0,0,1,0]],
+  [F(1,6),F(1,3),F(1,3),F(1,6)]),
+ ("3/8",[[0,0,0,0],[F(1,3),0,0,0],[F(-1,3),1,0,0],[1,-1,1,0]],
+  [F(1,8),F(3,8),F(3,8),F(1,8)])]
+checks=0
+for label,A,b in rks:
+    A=[[F(x) for x in a] for a in A]
+    c=mv(A,[1]*4)
+    for m in range(4):
+        v=[x**m for x in c]
+        for k in range(4-m):
+            assert dot(b,v)==F(factorial(m),factorial(k+m+1))
+            v=mv(A,v); checks+=1
+    for z in [F(0),F(-5,2),F(3,7),F(-1,3),F(2)]:
+        g=gain(A,b,z)
+        R=sum(z**k/F(factorial(k)) for k in range(5))
+        assert 1+z*sum(g)==R
+        assert sum(g)==sum(z**k/F(factorial(k+1)) for k in range(4))
+        assert dot(g,c)==sum(z**k/F(factorial(k+2)) for k in range(3))
+        checks+=3
+        for h in [F(1,2),F(5,7)]:
+            lam=z/h
+            y=F(7,5)
+            plain=solve(A,b,y,h,lam,[0]*4,False)
+            for bias in [[1]*4,c,[x*x for x in c],[F(2),F(-1),F(-2),F(1)]]:
+                expected=h*dot(g,bias)
+                assert solve(A,b,y,h,lam,bias,False)-plain==expected
+                assert solve(A,b,y,h,lam,bias,True)-plain==expected
+                checks+=2
+    z=F(-5,2); g=gain(A,b,z)
+    g2=dot(g,[x*x for x in c])
+    energy=sum((v-sum(g)/4)**2 for v in g)
+    assert g2==({"classical RK4":F(49,192),"3/8":F(61,288)}[label])
+    print(label, "constant",sum(g),"affine",dot(g,c),"quadratic",g2,
+          "zero-mean squared gain",energy,"gain",f"{sqrt(energy):.9f}")
+print(checks,"exact checks passed")

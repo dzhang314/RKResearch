@@ -1,4 +1,4 @@
-import RKCert.ReviewedNative.Chronological.SquareCircuitCompleteIVT
+import RKCert.ReviewedNative.Chronological.SquareCircuitReal
 
 open RKResearch.Certified.Graded.SquareCircuit
 
@@ -175,3 +175,5 @@ open RKResearch.Certified.Graded.SquareCircuit
 #print axioms complete_ivt_negpos
 #print axioms polynomialIVT_of_complete
 #print axioms exists_square_circuit_complete
+#print axioms real_polynomialIVT
+#print axioms exists_real_square_circuit

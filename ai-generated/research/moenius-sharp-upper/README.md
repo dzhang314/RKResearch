@@ -14,7 +14,7 @@ The theorem `exists_spectral_square_state_circuit` supplies the
 pre-diagonalization construction over any characteristic-zero field.
 The theorem `exists_square_circuit_complete` now supplies the **full physical
 local circuit** over conditionally complete ordered fields (in particular
-the reals), with the clock diagonal at distinct nonzero sites and the
+the reals, specialized explicitly in `SquareCircuitReal`), with the clock diagonal at distinct nonzero sites and the
 primitive strictly lower triangular. The sharp local dimension condition can
 be relaxed from $d^2\geq N+w+d$ to $d^2+2\geq N+w+d$.
 
@@ -72,5 +72,5 @@ adjoint endpoint, and asymptotic schedule still remain to be formalized.
 No new unconditional ordinary-order stage-count bound is asserted here.
 
 `ai-generated/lean/AuditSquareCircuitCore.lean` imports the actual
-formal modules and checks 173 declarations.
+formal modules and checks 175 declarations.
 The audit passed Lean 4.34.1, 4.36.0, and 4.37.1 with only standard Lean axioms.

@@ -4,6 +4,35 @@
 
 **Shared proof tools.** The [Lean signed-cofactor lemmas](lean/RKCert/ReviewedNative/SignedCofactorMoments.lean) detect vanishing moments without dividing by clock differences. The [affine ERK test](research/erk-classical-four-to-five/SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces three-row completion of a full-rank aliased head to signed three-node quadrature. The [last-zero kernel equivalence](lean/RKCert/ReviewedNative/Chronological/TriangularKernelSupport.lean) compiles on Lean 4.34.1 and 4.36.0; standalone kernel replay reached the memory limit. Separate exclusions cover [one real width-20 terminal-one \(C(2)\) DIRK14 rank tuple](research/DIRK-LINEAR-WORD-BOUND.md#excluding-the-second-18-stage-prefix-rank-tuple) and [the five-clock adjacent terminal double](research/erk6-homogeneous-adjacent-terminal-double/README.md) for six-stage scalar homogeneous ERK6 over characteristic-zero fields.
 
+## December 27–28: sharp ERK/DIRK asymptotics and general proof core
+
+Moenius's [December 27 preprint](https://doi.org/10.5281/zenodo.25683014)
+establishes the sharp real ERK leading coefficient \(\sqrt2/3\) in the
+\(p^{3/2}\) scale. The [written coefficient-domain and weak-triangular
+extension](research/moenius-stage-threshold-audit/README.md) gives
+\[
+ s\ge(\sqrt2/3)p^{3/2}-O(p^{3/2-1/15})
+\]
+for ERK and DIRK over every nonzero commutative unital ring admitting
+order \(p\). The real ERK upper gives the matching leading coefficient for
+both classes over the reals (and real closed fields). This is an audited
+written argument, not a complete Lean proof; the previous Lean-certified
+lower coefficients remain valid. The [shared formal proof core](lean/AuditMoeniusTriangularCore.lean)
+now checks the commutator and primary decomposition, residual dimension
+estimate, reduced pivot frames, quotient maps, and the algebra and dimension
+budget of the two eliminations on Lean 4.34.1, 4.36.0, and 4.37.1. The
+mixed-pivot induction and asymptotic counting proof remain to be certified.
+This supersedes weaker written asymptotic coefficients below, not the
+unrestricted finite stage intervals.
+
+For a prescribed nonzero square-zero common diagonal over **any nonzero
+commutative unital ring with \(p!\) invertible**, the [exact minima through
+order eight](research/square-zero-finite-lift/README.md) are
+\(1,2,3,4,6,7,9,11\), matching the explicit minima. The independently
+replayed corrections and next-order unimodular defects use only paid
+denominators. This finite-domain result is not yet Lean formalized and
+does not change the unit-diagonal or real strict-SDIRK bounds.
+
 ## December 16: sharp leading stage count for strict SDIRK
 
 The [Lean one-spare construction](lean/RKCert/ReviewedNative/SDIRKPaidRingOneSpareLeading.lean) gives exact ordinary order \(p\) with literal diagonal \(1\) over every nonzero commutative unital ring in which \(p!\) is a unit. It uses at most \(p^2/8+(\sqrt2/3)p^{3/2}+O(p)\) stages, improving the earlier [written separated-head construction](research/rational-sdirk-two-order/universal-separated-head/README.md). Together with the [Lean nonsingular lower bound](lean/RKCert/ReviewedNative/NonsingularACWordStageFloor.lean), this certifies the sharp leading constant **1/8 for unit-diagonal strict SDIRK**, not just over fields. The [centered version](lean/AuditSDIRKCenteredHead.lean) gives the same width guarantee for \(p\ge10\) while prescribing the actual final head clocks. Both were checked on Lean 4.34.1 and 4.36.0.

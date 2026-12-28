@@ -27,6 +27,9 @@ def birkhoff_matrix(d):
 def check(d):
     L=d*(d+1)//2
     assert birkhoff_matrix(d).det(method='domain-ge')!=0
+    # Geometric weights are the polynomial perturbation of Birkhoff interpolation.
+    geometric=[2**i for i in range(d)]
+    assert lower_matrix(d,geometric).det(method="domain-ge")!=0
     rng=Random(d)
     for _ in range(100):
         weights=[rng.randrange(1,d+2) for i in range(d)]

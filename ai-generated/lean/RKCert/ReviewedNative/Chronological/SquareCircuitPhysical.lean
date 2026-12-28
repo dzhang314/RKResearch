@@ -380,6 +380,32 @@ theorem matrixWord_conj {ι : Type*} [Fintype ι] [DecidableEq ι]
 /-- A physical circuit with a diagonal clock and strictly lower
 triangular primitive matrix, assuming fully split distinct companion
 roots. The input/output are fixed scalar linear maps. -/
+theorem exists_physical_square_circuit_of_ker [CharZero K] {d W N L n : ℕ}
+    (phi : K[X] →ₗ[K] K)
+    (a : ℕ→ℕ→K) (q : ℕ→ℕ→ℕ→K)
+    (rec : Recovery d L phi a q) (budget : N+W≤L+d+1)
+    (hker : (terminalRead d W n (N+n) phi).ker=⊥)
+    (x : Fin W→Fin d→K) (distinct : Function.Injective (clocks x))
+    (root : ∀ t j, (x t j)^d=∑ s∈Finset.range d, a t.val s*(x t j)^s) :
+    ∃ B : Matrix (Coord W d) (Coord W d) K, (∀ i j, i≤j→B i j=0) ∧
+      ∃ E : K[X] →ₗ[K] (Coord W d→K), ∃ D : (Coord W d→K) →ₗ[K] K[X],
+        ∀ G : K[X], G.natDegree<N → ∀ bs : List Bool, bs.length≤n →
+          D (matrixWord (diagonal (clocks x)) B bs (E G)) =
+            modelWord primitive (fun P=>Polynomial.X*P) bs G := by
+  obtain ⟨D,hD⟩:=exists_square_state_circuit_of_ker phi a q rec budget hker
+  obtain ⟨P,hu,hX,hB⟩:=physical_letters a q x distinct root
+  let X := letterMatrix d W a q true
+  let B := letterMatrix d W a q false
+  refine ⟨P⁻¹*B*P,hB, (P⁻¹).mulVecLin.comp
+    ((flatEquiv W d).toLinearMap.comp (inputMap d W phi)),
+    D.comp ((flatEquiv W d).symm.toLinearMap.comp P.mulVecLin),?_⟩
+  intro G hg bs hn
+  simp only [LinearMap.comp_apply,LinearEquiv.coe_coe,Matrix.mulVecLin_apply]
+  rw [←hX, matrixWord_conj P X B hu, Matrix.mulVec_mulVec,Matrix.mul_nonsing_inv _ hu]
+  simp only [Matrix.one_mulVec]
+  rw [matrixWord_flat,LinearEquiv.symm_apply_apply]
+  exact hD G hg bs hn
+
 theorem exists_physical_square_circuit [CharZero K] {d W N L n : ℕ}
     (S : Finset K) (hcard : S.card=d)
     (a : ℕ→ℕ→K) (q : ℕ→ℕ→ℕ→K)
@@ -391,20 +417,9 @@ theorem exists_physical_square_circuit [CharZero K] {d W N L n : ℕ}
       ∃ E : K[X] →ₗ[K] (Coord W d→K), ∃ D : (Coord W d→K) →ₗ[K] K[X],
         ∀ G : K[X], G.natDegree<N → ∀ bs : List Bool, bs.length≤n →
           D (matrixWord (diagonal (clocks x)) B bs (E G)) =
-            modelWord primitive (fun P=>Polynomial.X*P) bs G := by
-  obtain ⟨D,hD⟩:=exists_square_state_circuit S hcard a q rec budget window degree
-  obtain ⟨P,hu,hX,hB⟩:=physical_letters a q x distinct root
-  let X := letterMatrix d W a q true
-  let B := letterMatrix d W a q false
-  refine ⟨P⁻¹*B*P,hB, (P⁻¹).mulVecLin.comp
-    ((flatEquiv W d).toLinearMap.comp (inputMap d W (sumJet d S))),
-    D.comp ((flatEquiv W d).symm.toLinearMap.comp P.mulVecLin),?_⟩
-  intro G hg bs hn
-  simp only [LinearMap.comp_apply,LinearEquiv.coe_coe,Matrix.mulVecLin_apply]
-  rw [←hX, matrixWord_conj P X B hu, Matrix.mulVec_mulVec,Matrix.mul_nonsing_inv _ hu]
-  simp only [Matrix.one_mulVec]
-  rw [matrixWord_flat,LinearEquiv.symm_apply_apply]
-  exact hD G hg bs hn
+            modelWord primitive (fun P=>Polynomial.X*P) bs G :=
+  exists_physical_square_circuit_of_ker (sumJet d S) a q rec budget
+    (terminalRead_ker S hcard window degree) x distinct root
 
 end
 end RKResearch.Certified.Graded.SquareCircuit

@@ -588,33 +588,40 @@ Terms with \(m<j\) are zero. We will show that the determinant, as a
 polynomial in the weights, is not identically zero. This is the
 step which allows all of the feedback clocks to be rational.
 
-Factor M as V C, with \(V_{m,(i,j)}=(m)_j x_i^{m-j}\), and
-\(C_{(i,j),(r,k)}=\delta_{jr}w_i x_i^k\).
-In the Cauchy–Binet expansion, a nonzero term must select exactly
-j+1 sites in each derivative block j. Examine the coefficient of
-\(w_1^d w_2^{d-1}\cdots w_d\). Site 1 must be selected in every
-block; site 2 must then be selected in every block except j=0;
-continuing inductively, block j selects exactly sites 1 through j+1.
-Thus there is a unique contributing selection. Its C minor, after
-removing the weights, is a product of nonsingular ordinary
-Vandermonde matrices.
+The following triangular interpolation argument avoids a determinant
+expansion. For each j, replace the monomial basis
+\(1,X,\ldots,X^j\) in its column block by the Lagrange basis at the
+first j+1 sites, denoted \(\lambda_{j,i}\) for \(1\le i\le j+1\).
+Set \(w_i=\varepsilon^{i-1}\) and divide the new column (j,i) by
+\(w_i\). For nonzero epsilon these are invertible column operations.
+The resulting matrix is polynomial in epsilon, since that column
+has the term \(G^{(j)}(x_i)\) with coefficient one and additional
+terms only at sites \(x_l\) with \(l>j+1\ge i\), weighted by
+\(\lambda_{j,i}(x_l)\varepsilon^{l-i}\). At epsilon zero it is
+exactly the Birkhoff interpolation matrix for the constraints
+\(G^{(j)}(x_i)=0\) whenever \(i\le j+1\).
 
-Its V minor is also nonsingular. A null vector of the transposed
-minor would be a polynomial G of degree below L with
-\(G^{(j)}(x_i)=0\) for \(i\le j+1\). At the first site G has at least
-d zeros counted with multiplicity. At each successive differentiation,
-Rolle's theorem retains all but at most one of the accumulated zeros
-in the previous interval, and the next site contributes d-r new
-zeros counted with multiplicity to \(G^{(r)}\), for r=1,…,d−1.
-The new site is strictly outside that interval. Consequently
-\(G^{(d-1)}\) has at least \(L-(d-1)\) zeros, but degree at most
-\(L-d\). If that derivative vanishes identically, the original
-multiplicity d at the first site already implies G=0. This proves
-nonsingularity. The coefficient of the indicated weight monomial
-is therefore nonzero. Each weight occurs with degree at most d in
-det M; by interpolation there is a nonzero evaluation on the Cartesian
-grid \(\{1,\ldots,d+1\}^d\). In particular the sites and weights may
-all be chosen rational, with positive integer weights.
+This constant matrix is nonsingular. A null vector of its transpose
+would give a polynomial G of degree below L with the stated vanishing
+derivatives. At the first site G has at least d zeros counted with
+multiplicity. At each successive differentiation, Rolle's theorem
+retains all but at most one of the accumulated zeros in the previous
+interval, and the next site contributes d-r new zeros counted with
+multiplicity to \(G^{(r)}\), for r=1,…,d−1. The new site is strictly
+outside that interval. Consequently \(G^{(d-1)}\) has at least
+\(L-(d-1)\) zeros, but degree at most \(L-d\). If that derivative
+vanishes identically, the original multiplicity d at the first site
+already implies G=0.
+
+The determinant of the transformed matrix is therefore a polynomial
+in epsilon with a nonzero constant coefficient; choose any positive
+rational epsilon outside its finite root set. This proves that det M
+as a polynomial in its d weights is nonzero. Its degree in each weight
+is at most d, as follows from factoring M through the d derivative
+coordinates at that site and determinant multilinearity. By
+interpolation it has a nonzero evaluation on the Cartesian grid
+\(\{1,\ldots,d+1\}^d\). In particular the sites and weights may all be
+chosen rational, with positive integer weights.
 
 Now prescribe an arbitrary monic polynomial \(U_t\) of degree d
 having d distinct nonzero rational roots for each batch t, with
@@ -670,3 +677,19 @@ checks eighteen full rational differential annihilator systems with
 two different split feedback polynomials per d. It verifies
 \(M N=\mathrm{den}\,R\) with integer arithmetic, not floating-point
 residuals. The argument above is independent of these finite checks.
+
+The weighted circuit core is now Lean-certified. The readout and
+physical realization are shared with the earlier sharp real circuit via
+`terminalRead_ker_of_separation`,
+`exists_terminal_decoder_of_ker`,
+`exists_square_state_circuit_of_ker`, and
+`exists_physical_square_circuit_of_ker`. The new
+`exists_weighted_physical_circuit` allows a different differential
+annihilator for each batch. All 189 local circuit audit entries and
+all 299 dense-lift entries pass the three Lean versions. The general
+weighted annihilator rank and arithmetic scheduling proof are the
+remaining pieces of the rational upper certification. The exact
+checker additionally verifies nonsingularity for geometric weights
+\(w_i=2^{i-1}\) in the tested nine dimensions; the general existence
+proof uses an unspecified rational epsilon outside finitely many roots,
+not a claim that this specific choice works at every dimension.

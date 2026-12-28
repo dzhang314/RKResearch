@@ -1,4 +1,5 @@
 import RKCert.ReviewedNative.Chronological.SquareCircuitReal
+import RKCert.ReviewedNative.Chronological.SquareCircuitWeighted
 
 open RKResearch.Certified.Graded.SquareCircuit
 
@@ -177,3 +178,17 @@ open RKResearch.Certified.Graded.SquareCircuit
 #print axioms exists_square_circuit_complete
 #print axioms real_polynomialIVT
 #print axioms exists_real_square_circuit
+#print axioms weightedJet
+#print axioms weightedJet_apply
+#print axioms weightedJet_one
+#print axioms weightedJet_shifted
+#print axioms weightedJet_shifted_zero
+#print axioms weighted_normal_moments_separate
+#print axioms terminalRead_ker_of_separation
+#print axioms exists_terminal_decoder_of_ker
+#print axioms exists_square_state_circuit_of_ker
+#print axioms exists_physical_square_circuit_of_ker
+#print axioms weightedJet_shiftedApply
+#print axioms weighted_differential_annihilator
+#print axioms weighted_differentialTable_eval
+#print axioms exists_weighted_physical_circuit

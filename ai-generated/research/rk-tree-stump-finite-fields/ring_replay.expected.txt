@@ -1,0 +1,3 @@
+Z/4: (order, stages, extension vectors, module size) [(2, 2, 4, 16), (3, 4, 16, 128), (4, 9, 128, 8192)]; 256 arbitrary tableaux and all 4 shifts.
+Z/6: (order, stages, extension vectors, module size) [(2, 2, 6, 36), (3, 4, 36, 648), (4, 8, 648, 69984)]; 1296 arbitrary tableaux and all 6 shifts.
+Z/8: (order, stages, extension vectors, module size) [(2, 2, 8, 64), (3, 4, 64, 2048), (4, 9, 2048, 2097152)]; 4096 arbitrary tableaux and all 8 shifts.

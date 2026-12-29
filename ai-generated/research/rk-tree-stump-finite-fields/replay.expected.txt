@@ -1,0 +1,5 @@
+F2, order 8: 51/200 normal trees; all 2 diagonals, 310794 exact stage/tree checks.
+F3, order 8: 142/200 normal trees; all 3 diagonals, 513330 exact stage/tree checks.
+F4, order 8: 179/200 normal trees; all 4 diagonals, 347976 exact stage/tree checks.
+F5, order 8: 192/200 normal trees; all 5 diagonals, 466560 exact stage/tree checks.
+F8, order 9: 485/486 normal trees; all 8 diagonals, 1885680 exact stage/tree checks.

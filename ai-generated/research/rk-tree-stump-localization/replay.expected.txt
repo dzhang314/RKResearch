@@ -1,0 +1,8 @@
+Denominator-cleared geometric identities: 117920
+Localized actual tableaux and rational coefficients: 50084
+Z/8 residue-field negative control: all eight scalar identities verified.
+Z/25, p=5: 17 stages; distinct residue choices [0, 0, 0, 0]; all 25 diagonal shifts invertible.
+Z/35, p=5: 17 stages; distinct residue choices [0, 2, 4, 9]; all 35 diagonal shifts invertible.
+Z/49, p=6: 37 stages; distinct residue choices [0, 0, 0, 0, 0]; all 49 diagonal shifts invertible.
+Z/55, p=5: 17 stages; distinct residue choices [0, 2, 4, 9]; all 55 diagonal shifts invertible.
+Z/125, p=5: 17 stages; distinct residue choices [0, 0, 0, 0]; all 125 diagonal shifts invertible.

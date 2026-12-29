@@ -1,0 +1,32 @@
+module
+import RKCert.ReviewedNative.PrefixLocalization
+#print axioms RKResearch.Certified.PrefixLocalization.mapPrefix
+#print axioms RKResearch.Certified.PrefixLocalization.mapPrefix_output
+#print axioms RKResearch.Certified.PrefixLocalization.mapPrefix_mem
+#print axioms RKResearch.Certified.PrefixLocalization.mapPrefix_surjective
+#print axioms RKResearch.Certified.PrefixLocalization.extended
+#print axioms RKResearch.Certified.PrefixLocalization.extended_le
+#print axioms RKResearch.Certified.PrefixLocalization.gradeScale
+#print axioms RKResearch.Certified.PrefixLocalization.gradeScale_output
+#print axioms RKResearch.Certified.PrefixLocalization.gradeScale_map
+#print axioms RKResearch.Certified.PrefixLocalization.gradeScale_extended
+#print axioms RKResearch.Certified.PrefixLocalization.gradeDiff
+#print axioms RKResearch.Certified.PrefixLocalization.gradeDiff_zero_at
+#print axioms RKResearch.Certified.PrefixLocalization.gradeDiff_zero
+#print axioms RKResearch.Certified.PrefixLocalization.gradeScale_gradeDiff
+#print axioms RKResearch.Certified.PrefixLocalization.gradeDiff_mem
+#print axioms RKResearch.Certified.PrefixLocalization.mem_of_gradeScale_mem
+#print axioms RKResearch.Certified.PrefixLocalization.finite_prefix_index
+#print axioms RKResearch.Certified.PrefixLocalization.localization_extended
+#print axioms RKResearch.Certified.PrefixLocalization.extended_clear
+#print axioms RKResearch.Certified.PrefixLocalization.clear_prefix_equality
+#print axioms RKResearch.Certified.PrefixLocalization.localization_clear_mem
+#print axioms RKResearch.Certified.PrefixLocalization.feasible_iff_maximal_localizations
+#print axioms RKResearch.Certified.PrefixLocalization.zmod8_falling_factorial
+#print axioms RKResearch.Certified.PrefixLocalization.bushIndex
+#print axioms RKResearch.Certified.PrefixLocalization.bushIndex_injective
+#print axioms RKResearch.Certified.PrefixLocalization.zmod8_bush_relation
+#print axioms RKResearch.Certified.PrefixLocalization.residueBad
+#print axioms RKResearch.Certified.PrefixLocalization.residueBad_not_feasible
+#print axioms RKResearch.Certified.PrefixLocalization.residueBad_reduced_zero
+#print axioms RKResearch.Certified.PrefixLocalization.residueBad_reduced_feasible

@@ -1,6 +1,7 @@
 module
 public import RKCert.ReviewedNative.FilteredShift
 public import RKCert.ReviewedNative.TreeStumpMinimal
+public import RKCert.ReviewedNative.TreeOrderEquiv
 public import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 
 @[expose] public section
@@ -274,8 +275,29 @@ theorem exists_orderedLayerEquiv :
 
 end Layers
 section Ordered
-variable {K C : Type*} [Field K] [CommSemiring C] [Algebra K C]
+variable {K C : Type*} [CommSemiring K] [CommSemiring C] [Algebra K C]
 variable {p : ℕ} {J : Fin p→Type*} [∀ i,Fintype (J i)]
+
+/-- Finite-order sampled reconstruction gives a chronological ERK
+matrix with exactly the sum of the layer cardinalities, simultaneously
+for every linear output functional. -/
+theorem exists_erk_from_samples_uniform (D : C→ₗ[K] C)
+    (X : ∀ i,C→ₗ[K] (J i→K)) (E : ∀ i,(J i→K)→ₗ[K] C) (hp : 0<p)
+    (h : ∀ i t,t.order.val≤ i.val+1→E i (sampleWeight D (X i) t)=algebraWeight D t) :
+    ∃ A : Matrix (Fin (∑ i,Fintype.card (J i))) (Fin (∑ i,Fintype.card (J i))) K,
+      (∀ i j,i≤ j→A i j=0) ∧
+      (∀ out : C→ₗ[K] K, ∃ b,∀ t : FiniteRootedTree,t.order.val≤p→b ⬝ᵥΦ t A=out (algebraWeight D t)) := by
+  rw [←Fintype.card_sigma]
+  obtain ⟨e,he⟩:=exists_orderedLayerEquiv (J:=J)
+  refine ⟨(sampledLayers X E).submatrix e e,?_,?_⟩
+  · intro i j hij
+    exact sampledLayers_block_strict X E _ _ (he i j hij)
+  · intro out
+    refine ⟨sampledLayerOutput out E ∘ e,?_⟩
+    intro t ht
+    rw [←TreeOrderEquiv.stage e (sampledLayers X E) t]
+    exact (Equiv.sum_comp e (fun j=>sampledLayerOutput out E j * Φ t (sampledLayers X E) j)).trans
+      (sampledLayers_elementary D out X E hp h t ht)
 
 /-- Finite-order sampled reconstruction gives a chronological ERK
 matrix with exactly the sum of the layer cardinalities. -/
@@ -286,19 +308,33 @@ theorem exists_erk_from_samples (D : C→ₗ[K] C) (out : C→ₗ[K] K)
       ∃ b,
       (∀ i j,i≤ j→A i j=0) ∧
       (∀ t : FiniteRootedTree,t.order.val≤p→b ⬝ᵥΦ t A=out (algebraWeight D t)) := by
-  rw [←Fintype.card_sigma]
-  obtain ⟨e,he⟩:=exists_orderedLayerEquiv (J:=J)
-  refine ⟨(sampledLayers X E).submatrix e e,sampledLayerOutput out E ∘ e,?_,?_⟩
-  · intro i j hij
-    exact sampledLayers_block_strict X E _ _ (he i j hij)
-  · intro t ht
-    rw [TreeStumpMinimal.elementary_reindex]
-    exact sampledLayers_elementary D out X E hp h t ht
+  obtain ⟨A,hA,hout⟩:=exists_erk_from_samples_uniform D X E hp h
+  obtain ⟨b,hb⟩:=hout out
+  exact ⟨A,b,hA,hb⟩
 
 end Ordered
 section Shifted
-variable {K C : Type*} [Field K] [CommRing C] [Algebra K C]
+variable {K C : Type*} [CommRing K] [CommRing C] [Algebra K C]
 variable {p : ℕ} {J : Fin p→Type*} [∀ i,Fintype (J i)]
+
+theorem exists_sdirk_from_samples_uniform (D : C→ₗ[K] C) (a : K)
+    (X : ∀ i,C→ₗ[K] (J i→K)) (E : ∀ i,(J i→K)→ₗ[K] C) (hp : 0<p)
+    (h : ∀ i t,t.order.val≤ i.val+1→
+      E i (sampleWeight (D-a • LinearMap.id) (X i) t)=algebraWeight (D-a • LinearMap.id) t) :
+    ∃ A : Matrix (Fin (∑ i,Fintype.card (J i))) (Fin (∑ i,Fintype.card (J i))) K,
+      (∀ i j,i<j→A i j=0) ∧ (∀ i,A i i=a) ∧
+      (∀ out : C→ₗ[K] K, ∃ b,∀ t : FiniteRootedTree,t.order.val≤p→b ⬝ᵥΦ t A=out (algebraWeight D t)) := by
+  obtain ⟨A,hA,hout⟩:=exists_erk_from_samples_uniform (D-a • LinearMap.id) X E hp h
+  refine ⟨A+a • 1,?_,?_,?_⟩
+  · intro i j hij
+    simp [hA i j hij.le,Matrix.one_apply_ne hij.ne]
+  · intro i
+    simp [hA i i le_rfl]
+  · intro out
+    obtain ⟨b,hb⟩:=hout out
+    refine ⟨b,fun t ht=>?_⟩
+    have hs:=algebra_tableau_prefix_shift (D-a • LinearMap.id) out A b p a hb t ht
+    simpa [sub_add_cancel] using hs
 
 theorem exists_sdirk_from_samples (D : C→ₗ[K] C) (out : C→ₗ[K] K) (a : K)
     (X : ∀ i,C→ₗ[K] (J i→K)) (E : ∀ i,(J i→K)→ₗ[K] C) (hp : 0<p)
@@ -308,15 +344,9 @@ theorem exists_sdirk_from_samples (D : C→ₗ[K] C) (out : C→ₗ[K] K) (a : K
       ∃ b,
       (∀ i j,i<j→A i j=0) ∧ (∀ i,A i i=a) ∧
       (∀ t : FiniteRootedTree,t.order.val≤p→b ⬝ᵥΦ t A=out (algebraWeight D t)) := by
-  obtain ⟨A,b,hA,hb⟩:=exists_erk_from_samples (D-a • LinearMap.id) out X E hp h
-  refine ⟨A+a • 1,b,?_,?_,?_⟩
-  · intro i j hij
-    simp [hA i j hij.le,Matrix.one_apply_ne hij.ne]
-  · intro i
-    simp [hA i i le_rfl]
-  · intro t ht
-    have hs:=algebra_tableau_prefix_shift (D-a • LinearMap.id) out A b p a hb t ht
-    simpa [sub_add_cancel] using hs
+  obtain ⟨A,hA,hd,hout⟩:=exists_sdirk_from_samples_uniform D a X E hp h
+  obtain ⟨b,hb⟩:=hout out
+  exact ⟨A,b,hA,hd,hb⟩
 
 end Shifted
 

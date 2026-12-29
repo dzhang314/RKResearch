@@ -568,8 +568,11 @@ to obtain about d² input degrees from d sampling sites. For rational
 coefficients there is a simpler alternative which obtains
 \(L=d(d+1)/2\) input degrees and allows **every** monic split feedback
 polynomial of degree d. Its resulting ordinary ERK and DIRK stage
-budget has leading coefficient \(2/3\), compared with the previous
-rational upper coefficient \(4/3\). The sharp real lower coefficient
+budget has leading coefficient \(2/3\). This independently attains
+[Ketcheson’s earlier written bound](../ketcheson-large-field-upper/README.md)
+over rational coefficients, with a complete Lean certificate. The coefficient
+\(4/3\) was the previous uniform factorial-admissible-ring upper, not
+the best written rational upper. The sharp real lower coefficient
 \(\sqrt{2}/3\) is unchanged. The proof below gives the mathematical construction; the final subsection
 records its Lean certification.
 

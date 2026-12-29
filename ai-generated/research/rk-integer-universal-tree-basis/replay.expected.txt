@@ -1,0 +1,19 @@
+p=1: 1 stages, 1 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {}
+  residue widths: {2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 8: 1, 9: 1, 12: 1, 16: 1, 25: 1, 30: 1, 36: 1, 60: 1, 105: 1}
+p=2: 2 stages, 4 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {}
+  residue widths: {2: 2, 3: 2, 4: 2, 5: 2, 6: 2, 8: 2, 9: 2, 12: 2, 16: 2, 25: 2, 30: 2, 36: 2, 60: 2, 105: 2}
+p=3: 4 stages, 16 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {2: 1}
+  residue widths: {2: 3, 3: 4, 4: 4, 5: 4, 6: 4, 8: 4, 9: 4, 12: 4, 16: 4, 25: 4, 30: 4, 36: 4, 60: 4, 105: 4}
+p=4: 8 stages, 64 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {2: 3, 3: 1}
+  residue widths: {2: 5, 3: 7, 4: 8, 5: 8, 6: 7, 8: 8, 9: 8, 12: 8, 16: 8, 25: 8, 30: 8, 36: 8, 60: 8, 105: 8}
+p=5: 17 stages, 289 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {2: 11, 3: 3}
+  residue widths: {2: 8, 3: 14, 4: 16, 5: 17, 6: 14, 8: 16, 9: 17, 12: 16, 16: 17, 25: 17, 30: 17, 36: 17, 60: 17, 105: 17}
+p=6: 37 stages, 1369 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {2: 30, 3: 8, 5: 1}
+  residue widths: {2: 14, 3: 29, 4: 33, 5: 36, 6: 29, 8: 34, 9: 37, 12: 33, 16: 37, 25: 37, 30: 36, 36: 37, 60: 36, 105: 37}
+p=7: 85 stages, 7225 exact transformed entries; 12 signed Newton inputs; lattice index prime exponents {2: 84, 3: 23, 5: 3}
+  residue widths: {2: 26, 3: 63, 4: 70, 5: 82, 6: 63, 8: 76, 9: 84, 12: 70, 16: 84, 25: 85, 30: 82, 36: 84, 60: 82, 105: 85}
+p=8: 200 stages, 40000 exact transformed entries; 5 signed Newton inputs; lattice index prime exponents {2: 226, 3: 62, 5: 8, 7: 1}
+  residue widths: {2: 51, 3: 142, 4: 152, 5: 192, 6: 142, 8: 176, 9: 196, 12: 152, 16: 195, 25: 200, 30: 192, 36: 196, 60: 192, 105: 199}
+p=9: 486 stages, 236196 exact transformed entries; 5 signed Newton inputs; lattice index prime exponents {2: 624, 3: 168, 5: 21, 7: 3}
+  residue widths: {2: 103, 3: 332, 4: 337, 5: 465, 6: 332, 8: 418, 9: 472, 12: 337, 16: 465, 25: 486, 30: 465, 36: 472, 60: 465, 105: 483}
+All exact symmetry, triangularity, divisibility, Newton, finite-field normalization and lattice-index identities verified.

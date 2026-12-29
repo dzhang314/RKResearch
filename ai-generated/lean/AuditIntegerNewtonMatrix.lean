@@ -1,0 +1,12 @@
+module
+import RKCert.ReviewedNative.IntegerNewtonMatrix
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.stageMatrix
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix_self
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix_zero
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix_rank
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix_det
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.stageMatrix_rank
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix_monomial
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.differenceMatrix_polynomial
+#print axioms RKResearch.Certified.IntegerNewtonMatrix.symmetry_factorization

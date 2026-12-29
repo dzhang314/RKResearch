@@ -1,0 +1,16 @@
+module
+import RKCert.ReviewedNative.IntegerNewtonDifference
+#print axioms RKResearch.Certified.IntegerNewtonDifference.power_difference
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_eq
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_zero
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_self
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_signed
+#print axioms RKResearch.Certified.IntegerNewtonDifference.weightedOrder
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_weight_zero
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_equal_weight
+#print axioms RKResearch.Certified.IntegerNewtonDifference.monomialDifference_factorial_dvd
+#print axioms RKResearch.Certified.IntegerNewtonDifference.polynomialDifference
+#print axioms RKResearch.Certified.IntegerNewtonDifference.polynomialDifference_above
+#print axioms RKResearch.Certified.IntegerNewtonDifference.polynomialDifference_top
+#print axioms RKResearch.Certified.IntegerNewtonDifference.polynomialDifference_divisible

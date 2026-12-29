@@ -138,6 +138,24 @@ minimum stage counts below.
   is not finitely generated. Those order-three results are native;
   the order-four decomposition is mathematical.
 
+- [Integer tree-symmetry lattice](research/rk-integer-universal-tree-basis/README.md):
+  a new canonical **integer** explicit stage matrix, given only by
+  rooted-branch multiplicities and signed binomial coefficients,
+  has one stage per ordinary unordered tree and generates the exact
+  feasible lattice over Z at every cutoff. The quotient by the lattice
+  is a direct sum of cyclic groups of orders equal to the tree
+  symmetry factors. The same tableau is optimal over nonzero binomial
+  rings and over rings with invertible (p−1)!. Over Z/n the exact
+  universal width is the maximum, over primes ell dividing n,
+  of the number of trees whose symmetry-factor ell-adic valuation
+  is smaller than the valuation of n. This theorem is mathematical;
+  the multivariate difference, weighted coefficient extraction,
+  divisibility, triangular stage formula and abstract factorization
+  are [Lean-certified](research/rk-integer-universal-tree-basis/LEAN.md).
+  Independent integer replay through cutoff nine checks 285,164
+  transformed entries and the signed Newton identity, along with
+  finite-field normalization and independent lattice-index checks.
+
 The general recurrent nonsplit triangular case remains open. The
 finite-stage classical real intervals ERK12 19–20, DIRK14 20–21
 and strict SDIRK10 15–17 are unchanged.

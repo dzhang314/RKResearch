@@ -1,0 +1,14 @@
+Q: 18 ERK/DIRK tableaux, 4088 tree assertions through order 10.
+F2: 2 tableaux, 4 tree assertions.
+F3: 3 tableaux, 8 tree assertions.
+F5: 7 tableaux, 45 tree assertions.
+F7: 11 tableaux, 221 tree assertions.
+F11: 16 tableaux, 1678 tree assertions.
+F13: 16 tableaux, 1678 tree assertions.
+F17: 16 tableaux, 1678 tree assertions.
+F19: 16 tableaux, 1678 tree assertions.
+F23: 16 tableaux, 1678 tree assertions.
+F29: 16 tableaux, 1678 tree assertions.
+F31: 16 tableaux, 1678 tree assertions.
+F37: 16 tableaux, 1678 tree assertions.
+Finite fields: 151 tableaux, 13702 tree assertions; 1094 reciprocal-condition subsets.

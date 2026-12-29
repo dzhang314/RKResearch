@@ -1,0 +1,4 @@
+Squarefree annihilator: 20824 exact node-subset cases over six prime fields.
+Triangular commutator and diagonal products: 417 exact checks.
+Split ERK and strict SDIRK layers: 4590 rooted-tree equalities over Q and four prime fields.
+Nonsplit strict SDIRK lifts: 124 rooted-tree equalities at prescribed nonzero diagonals.

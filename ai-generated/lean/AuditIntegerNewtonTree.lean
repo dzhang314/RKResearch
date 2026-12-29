@@ -1,0 +1,41 @@
+module
+import RKCert.ReviewedNative.IntegerNewtonQuotient
+open RKResearch.Certified
+#print axioms IntegerNewtonRecursion.occurrences
+#print axioms IntegerNewtonRecursion.prod_occurrences
+#print axioms IntegerNewtonRecursion.weight_occurrences
+#print axioms IntegerNewtonRecursion.slots_occurrences
+#print axioms IntegerNewtonRecursion.branch_lt
+#print axioms IntegerNewtonRecursion.transformed_recursion
+#print axioms IntegerNewtonRecursion.transformed_symmetry
+#print axioms IntegerNewtonTree.m_injective
+#print axioms IntegerNewtonTree.m_closed
+#print axioms IntegerNewtonTree.m_child_zero
+#print axioms IntegerNewtonTree.grade_eq
+#print axioms IntegerNewtonTree.grade_pos
+#print axioms IntegerNewtonTree.symmetry_eq
+#print axioms IntegerNewtonTree.symmetry_ne_zero
+#print axioms IntegerNewtonTree.weight_eq
+#print axioms IntegerNewtonTree.m_class_leaf
+#print axioms IntegerNewtonTree.m_class_product
+#print axioms IntegerNewtonTree.grade_class
+#print axioms IntegerNewtonTree.phi_weight
+#print axioms IntegerNewtonTree.transformed_tree_symmetry
+#print axioms IntegerNewtonTree.tree_symmetry_factorization
+#print axioms IntegerNewtonTree.stage_grade_zero
+#print axioms IntegerNewtonTree.m_weighted_complete
+#print axioms IntegerNewtonGeneration.stirling_poly
+#print axioms IntegerNewtonGeneration.integer_power_newton
+#print axioms IntegerNewtonGeneration.monomial_newton
+#print axioms IntegerNewtonGeneration.root_newton
+#print axioms IntegerNewtonUniversal.m_paid
+#print axioms IntegerNewtonUniversal.root_polynomial
+#print axioms IntegerNewtonUniversal.rootMonomial_classes
+#print axioms IntegerNewtonUniversal.feasible_le_transformed
+#print axioms IntegerNewtonUniversal.transformedOutput_eq_outputPrefix
+#print axioms IntegerNewtonUniversal.transformedOutput_mem
+#print axioms IntegerNewtonUniversal.feasible_eq_transformed
+#print axioms IntegerNewtonUniversal.feasible_eq_canonical
+#print axioms IntegerNewtonUniversal.exists_integral_universal_erk
+#print axioms IntegerNewtonQuotient.feasible_eq_quotient_canonical
+#print axioms IntegerNewtonQuotient.quotient_transformed_iff

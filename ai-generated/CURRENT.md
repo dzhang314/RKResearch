@@ -148,10 +148,12 @@ minimum stage counts below.
   rings and over rings with invertible (p−1)!. Over Z/n the exact
   universal width is the maximum, over primes ell dividing n,
   of the number of trees whose symmetry-factor ell-adic valuation
-  is smaller than the valuation of n. This theorem is mathematical;
-  the multivariate difference, weighted coefficient extraction,
-  divisibility, triangular stage formula and abstract factorization
-  are [Lean-certified](research/rk-integer-universal-tree-basis/LEAN.md).
+  is smaller than the valuation of n. The full canonical integral
+  tableau, tree symmetry factorization, exact universal generation
+  over Z and transfer to every integer quotient are now
+  [Lean-certified](research/rk-integer-universal-tree-basis/LEAN.md).
+  The binomial-ring generalization and sharp residue valuation count
+  remain mathematical.
   Independent integer replay through cutoff nine checks 285,164
   transformed entries and the signed Newton identity, along with
   finite-field normalization and independent lattice-index checks.

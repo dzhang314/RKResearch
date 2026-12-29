@@ -27,11 +27,41 @@ kernel-checked on Lean 4.34.1, 4.36.0, and 4.37.1.
   and row divisibility give an integral diagonal-times-unimodular
   factorization.
 
-Audit entry points: `AuditIntegerNewtonDifference.lean` and
-`AuditIntegerNewtonMatrix.lean`.
+- `IntegerNewtonRecursion.transformed_recursion` and
+  `transformed_symmetry`: the full simultaneous induction on branch
+  slots, proving the grade zeros, diagonal symmetry factors, and
+  row divisibility for every column of a recursively defined weight
+  matrix.
+- `IntegerNewtonTree.grade_class`, `phi_weight`,
+  `m_weighted_complete`, `tree_symmetry_factorization` and
+  `stage_grade_zero`: specialization to realized ordinary tree
+  signatures. The grade is the actual tree order, the recursive
+  weight is exactly the Butcher weight vector, every paid exponent
+  profile occurs, and the actual integer matrix has the asserted
+  factorization and strict chronological support.
+- `IntegerNewtonGeneration.stirling_poly`,
+  `integer_power_newton`, `monomial_newton`, `root_newton`:
+  the full Newton reconstruction for positive and negative integer
+  inputs. The coefficient identity is a polynomial identity
+  established on the infinite natural-number subset of the integers.
+- `IntegerNewtonUniversal.feasible_eq_transformed`,
+  `feasible_eq_canonical`, and `exists_integral_universal_erk`:
+  the actual tableau realizes the entire intrinsic feasible prefix
+  module over the integers, not merely a full-rank sublattice.
+  The result holds at every smaller cutoff too, and reindexing by
+  tree order gives a finite strictly lower-triangular Butcher matrix.
+- `IntegerNewtonQuotient.feasible_eq_quotient_canonical` and
+  `quotient_transformed_iff`: the same integral tableau, mapped
+  along a surjective ring homomorphism, generates the feasible
+  module over every quotient of the integers, with no unit or
+  characteristic assumption.
 
-The remaining formal work is the specialization to the finite
-unordered tree signature model, the weight recursion induction paying
-the symmetry hypotheses of the factorization, integer/binomial Newton
-generation, and the residue width formula. There is no claim that the
-complete integer theorem is native yet.
+Audit entry points: `AuditIntegerNewtonDifference.lean`,
+`AuditIntegerNewtonMatrix.lean`, and `AuditIntegerNewtonTree.lean`.
+
+The integral factorization and universal-generation theorems and
+their transfer to integer quotients are now native. The remaining
+formal work is the general binomial-ring reconstruction and the
+identification of each residue dimension with the valuation count
+in the sharp semilocal width formula. The latter numerical count
+remains written and independently replayed, not yet native.

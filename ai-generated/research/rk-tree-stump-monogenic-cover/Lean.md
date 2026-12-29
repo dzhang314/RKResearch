@@ -28,3 +28,21 @@ The exact rational and imperfect-field replay verifies all 212 normal-form
 basis columns on all twelve fixtures. The proof audit is
 ai-generated/lean/AuditAlgebraCover.lean (9 declarations) on Lean
 4.34.1, 4.36.0 and 4.37.1; only standard axioms, no sorryAx.
+
+## Finite products of sampling curves
+
+[ProductDyadic.lean](../../lean/RKCert/ReviewedNative/ProductDyadic.lean)
+removes the need to identify the product of the monogenic local covers
+with a single monogenic algebra. Sample each polynomial component on
+the same sequence of distinct field elements, with one complete group
+of component samples at each node. The grids are nested and the
+coordinatewise degree filtration is multiplicative. A fixed linear
+lift from a finite-dimensional quotient has a uniform degree bound.
+Consequently the product itself has a uniform linear unrestricted
+width and quasi-linear prescribed-diagonal triangular width, and both
+bounds transfer to every quotient of its subalgebras.
+
+The 13 new entry points in AuditProductDyadic.lean pass on Lean
+4.34.1, 4.36.0 and 4.37.1 without sorryAx. This certifies the product
+transfer directly; constructing the local cover maps and assembling
+all Artinian factors remains to be formalized.

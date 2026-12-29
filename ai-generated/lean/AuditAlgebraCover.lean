@@ -1,0 +1,12 @@
+module
+import RKCert.ReviewedNative.AlgebraCover
+import RKCert.ReviewedNative.CoverGrid
+#print axioms RKResearch.Certified.AlgebraCover.map_algebraWeight
+#print axioms RKResearch.Certified.AlgebraCover.exists_cover_model
+#print axioms RKResearch.Certified.AlgebraCover.exists_sdirk_of_monogenic_cover
+#print axioms RKResearch.Certified.AlgebraCover.exists_rk_monogenic_uniform
+#print axioms RKResearch.Certified.AlgebraCover.exists_rk_of_monogenic_cover
+#print axioms RKResearch.Certified.CoverGrid.grid_injective
+#print axioms RKResearch.Certified.CoverGrid.graded_grid_injective
+#print axioms RKResearch.Certified.CoverGrid.exists_madic_expansion
+#print axioms RKResearch.Certified.CoverGrid.remainder_ne_zero_of_dvd

@@ -71,3 +71,11 @@ as well as the stage-count schedule for P=2 through 2048.
 
 All on Lean 4.34.1, 4.36.0 and 4.37.1 with matching mathlib pins;
 only standard axioms, no sorryAx.
+
+## Subsequent algebraic reduction
+
+The [monogenic cover theorem](../rk-tree-stump-monogenic-cover/README.md)
+gives a shorter alternative to directional-jet sampling. It extends the
+upper bound to every finite algebra over an infinite field whose residue
+fields are simple extensions, without perfectness. The cover classification
+is written; transfer and the coefficient-detection core are certified.

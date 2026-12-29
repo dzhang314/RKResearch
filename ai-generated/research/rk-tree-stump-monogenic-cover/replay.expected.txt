@@ -1,0 +1,13 @@
+Q, M=X^2-2: d=2, extra directions=1, grid=2, basis dimension=6, rank=6
+F2(t), M=X^2-t: d=2, extra directions=1, grid=2, basis dimension=6, rank=6
+Q, M=X^2-2: d=2, extra directions=2, grid=4, basis dimension=8, rank=8
+F2(t), M=X^2-t: d=2, extra directions=2, grid=4, basis dimension=8, rank=8
+Q, M=X^2-2: d=3, extra directions=1, grid=3, basis dimension=12, rank=12
+F2(t), M=X^2-t: d=3, extra directions=1, grid=3, basis dimension=12, rank=12
+Q, M=X^2-2: d=3, extra directions=2, grid=9, basis dimension=20, rank=20
+F2(t), M=X^2-t: d=3, extra directions=2, grid=9, basis dimension=20, rank=20
+Q, M=X^2-2: d=4, extra directions=1, grid=4, basis dimension=20, rank=20
+F2(t), M=X^2-t: d=4, extra directions=1, grid=4, basis dimension=20, rank=20
+Q, M=X^2-2: d=4, extra directions=2, grid=16, basis dimension=40, rank=40
+F2(t), M=X^2-t: d=4, extra directions=2, grid=16, basis dimension=40, rank=40
+Total independent normal-form basis columns: 212

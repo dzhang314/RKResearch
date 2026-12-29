@@ -1,0 +1,6 @@
+module
+import RKCert.ReviewedNative.NonSplitClassification
+#print axioms RKResearch.Certified.FilteredStump.split_or_squareFree
+#print axioms RKResearch.Certified.FilteredStump.split_iff_squareFree_annihilation
+#print axioms RKResearch.Certified.FilteredStump.nonsplit_uniform_stage_bound
+#print axioms RKResearch.Certified.FilteredStump.nonsplit_uniform_finite_field_bound

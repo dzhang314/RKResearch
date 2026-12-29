@@ -33,8 +33,19 @@ tree calculus.
 The uniform results are stated for a reachable observable algebra element
 satisfying the square-free polynomial nonvanishing criterion. Both the
 square-zero and field-factor criteria imply this hypothesis. The
-finite-dimensional nonsplit algebra classification that supplies such
-elements is still written mathematics.
+finite-dimensional classification is now also formalized in
+[NonSplitClassification.lean](../../lean/RKCert/ReviewedNative/NonSplitClassification.lean).
+A reduced finite-dimensional commutative algebra is a product of its
+residue fields; if each is the ground field, the algebra is split.
+Otherwise, lift an element outside the ground field in a residue field.
+In the nonreduced case, a nonzero square-zero element supplies the
+obstruction instead. Conversely, for a split algebra, the distinct
+coordinate values of an element give a square-free annihilator.
+This establishes the equivalence between splitting and individual
+split square-free annihilation, and yields the uniform linear width
+bound and finite-field cutoff for every reachable observable nonsplit
+finite-dimensional commutative algebra, with no separate obstruction
+hypothesis.
 
 ## Chronological obstructions
 
@@ -87,7 +98,8 @@ and quantitative nonsplit upper interpolation bounds remain written.
 
 - ai-generated/lean/AuditFilteredStump.lean: 26 declarations.
 - ai-generated/lean/AuditFilteredChronological.lean: 26 declarations.
+- ai-generated/lean/AuditNonSplitClassification.lean: 4 declarations.
 
-Both compiled on Lean 4.34.1, 4.36.0 and 4.37.1 with matching mathlib
+All compiled on Lean 4.34.1, 4.36.0 and 4.37.1 with matching mathlib
 pins; only standard Lean axioms, no sorryAx.
 The original checksummed replay packet remains unchanged.

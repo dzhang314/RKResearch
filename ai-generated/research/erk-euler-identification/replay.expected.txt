@@ -1,0 +1,5 @@
+Closed form and dynamic recurrence agree through budget 100.
+F101: 1023 compositions replayed by grade-prioritized elimination; 1013 entire Euler stability polynomials.
+F4: 599 compositions replayed by grade-prioritized elimination; 589 entire Euler stability polynomials.
+F5: 599 compositions replayed by grade-prioritized elimination; 589 entire Euler stability polynomials.
+Sharp distinguishing orders, stages 2–11: 2, 3, 5, 7, 11, 16, 23, 34, 49, 70

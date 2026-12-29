@@ -52,27 +52,27 @@ theorem branch_lt (m : ι → ι → ℕ) (r : ι → ℕ)
 
 /-- Expanding the root recursion over all assignments of variables to
 branch slots, followed by the integer difference transform. -/
-theorem transformed_recursion (m : ι → ι → ℕ)
+theorem transformed_recursion_ring {R : Type*} [CommRing R] (m : ι → ι → ℕ)
     (hm : Function.Injective m) (hclosed : ∀ t (x : ι→ℕ), (∀ i,x i≤m t i)→∃ u,m u=x)
-    (W B : Matrix ι ι ℤ)
+    (W B : Matrix ι ι R)
     (hB : B = differenceMatrix m * W)
     (hW : ∀ t w,W t w = ∏ v,(∑ u,stageMatrix m t u * W u v)^m w v)
     (t w : ι) :
     B t w = ∑ f : Slots m w → ι,
       (∏ k,B (f k) k.1) * monomialDifference (m t) (occurrences f) := by
   classical
-  have ha (a v : ι) : ∑ u,stageMatrix m a u * W u v = ∑ j,(m a j:ℤ)*B j v := by
-    change ((stageMatrix (R:=ℤ) m)*W) a v = _
-    have he : stageMatrix m = Matrix.of (fun i j => (m i j:ℤ))*differenceMatrix m := rfl
+  have ha (a v : ι) : ∑ u,stageMatrix m a u * W u v = ∑ j,(m a j:R)*B j v := by
+    change ((stageMatrix (R:=R) m)*W) a v = _
+    have he : stageMatrix m = Matrix.of (fun i j => (m i j:R))*differenceMatrix m := rfl
     rw [he,Matrix.mul_assoc,←hB]
     rfl
   have hb (a : ι) : W a w = ∑ f : Slots m w → ι,
-      (∏ k,B (f k) k.1) * ∏ i,(m a i:ℤ)^occurrences f i := by
+      (∏ k,B (f k) k.1) * ∏ i,(m a i:R)^occurrences f i := by
     rw [hW]
     simp_rw [ha]
     conv_lhs => rw [← slots_occurrences m w,prod_occurrences]
     rw [
-      Fintype.prod_sum (fun (k : Slots m w) (j : ι) => (m a j:ℤ)*B j k.1)]
+      Fintype.prod_sum (fun (k : Slots m w) (j : ι) => (m a j:R)*B j k.1)]
     apply Finset.sum_congr rfl
     intro f _
     rw [prod_occurrences,←Finset.prod_mul_distrib]
@@ -90,6 +90,16 @@ theorem transformed_recursion (m : ι → ι → ℕ)
       apply Finset.sum_congr rfl
       intro a _
       ring
+
+theorem transformed_recursion (m : ι → ι → ℕ)
+    (hm : Function.Injective m) (hclosed : ∀ t (x : ι→ℕ), (∀ i,x i≤m t i)→∃ u,m u=x)
+    (W B : Matrix ι ι ℤ)
+    (hB : B = differenceMatrix m * W)
+    (hW : ∀ t w,W t w = ∏ v,(∑ u,stageMatrix m t u * W u v)^m w v)
+    (t w : ι) :
+    B t w = ∑ f : Slots m w → ι,
+      (∏ k,B (f k) k.1) * monomialDifference (m t) (occurrences f) :=
+  transformed_recursion_ring m hm hclosed W B hB hW t w
 
 /-- Recursive symmetry factors are precisely the diagonal of the
 transformed weight matrix, and divide every entry of their row. -/

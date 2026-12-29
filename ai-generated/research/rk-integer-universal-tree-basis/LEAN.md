@@ -74,11 +74,24 @@ kernel-checked on Lean 4.34.1, 4.36.0, and 4.37.1.
   counts, for explicit tableaux and tableaux with any prescribed
   common diagonal; the lower bound holds for all stage matrices.
 
+- `IntegerNewtonGeneration.binomial_power_newton`,
+  `monomial_newton_ring`, and `root_newton_ring`: the same
+  reconstruction identities over every binomial ring. The previous
+  integer entry points are specializations of this shared proof.
+- `IntegerNewtonBinomial.feasible_eq_binomial_canonical`,
+  `binomialEquiv`, `binomial_lower`, and `binomial_exact_erk`:
+  the literal integer stage matrix generates the feasible space over
+  every binomial ring, the resulting module is free on the ordinary
+  tree classes, and the one-stage-per-class width is optimal over
+  every nonzero binomial ring.
+
 Audit entry points: `AuditIntegerNewtonDifference.lean`,
 `AuditIntegerNewtonMatrix.lean`, `AuditIntegerNewtonTree.lean`,
-and `AuditIntegerNewtonZModWidth.lean`.
+`AuditIntegerNewtonZModWidth.lean`, and
+`AuditIntegerNewtonBinomial.lean`.
 
 The integral factorization and universal-generation theorems,
-transfer to integer quotients, and exact minimum-width valuation
-formula are now native. The general binomial-ring reconstruction
-remains written and replayed.
+transfer to integer quotients, exact minimum-width valuation
+formula, and binomial-ring version are now native. The separate
+factorial-unit width theorem is also native via the height-grid
+construction.

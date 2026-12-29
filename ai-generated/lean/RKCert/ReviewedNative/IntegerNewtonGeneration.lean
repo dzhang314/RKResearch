@@ -23,41 +23,47 @@ theorem stirling_poly (k : ℕ) :
   simp_rw [Polynomial.eval_eq_smeval,Polynomial.descPochhammer_smeval_eq_descFactorial]
   exact_mod_cast Nat.pow_eq_sum_stirlingSecond_mul_descFactorial n k
 
-theorem integer_power_newton (x : ℤ) (b : ℕ) :
+theorem binomial_power_newton {R : Type*} [CommRing R] [BinomialRing R] (x : R) (b : ℕ) :
     x^b = ∑ a ∈ Finset.range (b+1),
-      Ring.choose x a * ((Nat.stirlingSecond b a * a.factorial : ℕ):ℤ) := by
-  have he := congrArg (Polynomial.eval x) (stirling_poly b)
-  simp only [Polynomial.eval_pow,Polynomial.eval_X,Polynomial.eval_finsetSum,Polynomial.eval_mul,Polynomial.eval_C] at he
-  simp_rw [Polynomial.eval_eq_smeval, Ring.descPochhammer_eq_factorial_smul_choose, nsmul_eq_mul] at he
+      Ring.choose x a * ((Nat.stirlingSecond b a * a.factorial : ℕ):R) := by
+  have he := congrArg ((Polynomial.aeval x : ℤ[X] →ₐ[ℤ] R)) (stirling_poly b)
+  simp only [map_pow,Polynomial.aeval_X,map_sum,map_mul,Polynomial.aeval_C] at he
+  simp_rw [Polynomial.aeval_eq_smeval, Ring.descPochhammer_eq_factorial_smul_choose, nsmul_eq_mul] at he
   rw [he]
   apply Finset.sum_congr rfl
   intro a _
   push_cast
   ring
 
+theorem integer_power_newton (x : ℤ) (b : ℕ) :
+    x^b = ∑ a ∈ Finset.range (b+1),
+      Ring.choose x a * ((Nat.stirlingSecond b a * a.factorial : ℕ):ℤ) := binomial_power_newton x b
+
 variable {ι : Type*} [Fintype ι]
 
-def binomialCoefficient (x : ι→ℤ) (a : ι→ℕ) : ℤ :=
+def binomialCoefficientRing {R : Type*} [CommRing R] [BinomialRing R] (x : ι→R) (a : ι→ℕ) : R :=
   ∏ i,Ring.choose (x i) (a i)
 
-theorem monomial_newton (m : ι→ι→ℕ) (hm : Function.Injective m)
+def binomialCoefficient (x : ι→ℤ) (a : ι→ℕ) : ℤ := binomialCoefficientRing x a
+
+theorem monomial_newton_ring {R : Type*} [CommRing R] [BinomialRing R] (m : ι→ι→ℕ) (hm : Function.Injective m)
     (b : ι→ℕ) (hb : ∀ a : ι→ℕ,(∀ i,a i≤b i)→∃ t,m t=a)
-    (x : ι→ℤ) :
-    (∏ i,x i^b i) = ∑ t,binomialCoefficient x (m t) * monomialDifference (m t) b := by
+    (x : ι→R) :
+    (∏ i,x i^b i) = ∑ t,binomialCoefficientRing x (m t) * monomialDifference (m t) b := by
   classical
   let S : Finset ι := Finset.univ.filter (fun t=>∀ i,m t i≤b i)
-  have he : ∑ t∈S,binomialCoefficient x (m t)*monomialDifference (m t) b =
-      ∑ t,binomialCoefficient x (m t)*monomialDifference (m t) b := by
+  have he : ∑ t∈S,binomialCoefficientRing x (m t)*monomialDifference (m t) b =
+      ∑ t,binomialCoefficientRing x (m t)*monomialDifference (m t) b := by
     apply Finset.sum_subset (Finset.subset_univ S)
     intro t _ ht
     have hn : ¬∀ i,m t i≤b i := by simpa [S] using ht
     push_neg at hn
     rw [monomialDifference_zero _ _ hn,mul_zero]
   rw [←he]
-  simp_rw [integer_power_newton]
+  simp_rw [binomial_power_newton]
   simp_rw [←Fin.sum_univ_eq_sum_range]
   rw [Fintype.prod_sum (fun i (j : Fin (b i+1)) => Ring.choose (x i) j.val *
-    ((Nat.stirlingSecond (b i) j.val * j.val.factorial : ℕ):ℤ))]
+    ((Nat.stirlingSecond (b i) j.val * j.val.factorial : ℕ):R))]
   symm
   apply Finset.sum_bij (fun t ht (i:ι) => (⟨m t i,Nat.lt_succ_of_le
     ((Finset.mem_filter.mp (show t∈Finset.univ.filter (fun u=>∀ i,m u i≤b i) from ht)).2 i)⟩ : Fin (b i+1)))
@@ -80,22 +86,27 @@ theorem monomial_newton (m : ι→ι→ℕ) (hm : Function.Injective m)
     apply Fin.ext
     exact congrFun ht i
   · intro t _
-    rw [binomialCoefficient,monomialDifference_eq,←Finset.prod_mul_distrib]
+    rw [binomialCoefficientRing,monomialDifference_eq,←Finset.prod_mul_distrib]
+
+theorem monomial_newton (m : ι→ι→ℕ) (hm : Function.Injective m)
+    (b : ι→ℕ) (hb : ∀ a : ι→ℕ,(∀ i,a i≤b i)→∃ t,m t=a)
+    (x : ι→ℤ) :
+    (∏ i,x i^b i) = ∑ t,binomialCoefficient x (m t) * monomialDifference (m t) b := monomial_newton_ring m hm b hb x
 
 /-- The extension of any integer linear combination of transformed
 stage rows, followed by the root-product operation, is an integer
 linear combination of those same transformed rows. -/
-theorem root_newton (m : ι→ι→ℕ) (r : ι→ℕ) (p : ℕ)
+theorem root_newton_ring {R : Type*} [CommRing R] [BinomialRing R] (m : ι→ι→ℕ) (r : ι→ℕ) (p : ℕ)
     (hm : Function.Injective m) (hclosed : ∀ t (x : ι→ℕ), (∀ i,x i≤m t i)→∃ u,m u=x)
     (hcomplete : ∀ a : ι→ℕ,weightedOrder r a≤p →∃ t,m t=a)
     (hpaid : ∀ t,weightedOrder r (m t)≤p)
-    (W B : Matrix ι ι ℤ)
+    (W B : Matrix ι ι R)
     (hB : B = differenceMatrix m * W)
     (hW : ∀ t w,W t w = ∏ v,(∑ u,stageMatrix m t u * W u v)^m w v)
     (hzero : ∀ i j,i≠j → r j≤r i → B i j=0)
-    (x : ι→ℤ) (w : ι) :
+    (x : ι→R) (w : ι) :
     (∏ i,(∑ j,x j*B j i)^m w i) =
-      ∑ t,binomialCoefficient x (m t)*B t w := by
+      ∑ t,binomialCoefficientRing x (m t)*B t w := by
   classical
   have he : (∏ i,(∑ j,x j*B j i)^m w i) =
       ∑ f : Slots m w → ι,(∏ k,B (f k) k.1) * ∏ i,x i^occurrences f i := by
@@ -108,12 +119,12 @@ theorem root_newton (m : ι→ι→ℕ) (r : ι→ℕ) (p : ℕ)
     intro k _
     ring
   rw [he]
-  have hsum : (∑ t,binomialCoefficient x (m t)*B t w) =
-      ∑ t,binomialCoefficient x (m t) * ∑ f : Slots m w → ι,
+  have hsum : (∑ t,binomialCoefficientRing x (m t)*B t w) =
+      ∑ t,binomialCoefficientRing x (m t) * ∑ f : Slots m w → ι,
         (∏ k,B (f k) k.1)*monomialDifference (m t) (occurrences f) := by
     apply Finset.sum_congr rfl
     intro t _
-    rw [←transformed_recursion m hm hclosed W B hB hW t w]
+    rw [←transformed_recursion_ring m hm hclosed W B hB hW t w]
   rw [hsum]
   simp_rw [Finset.mul_sum]
   rw [Finset.sum_comm]
@@ -133,13 +144,26 @@ theorem root_newton (m : ι→ι→ℕ) (r : ι→ℕ) (p : ℕ)
       by_contra! hn
       exact hf (Finset.prod_eq_zero (Finset.mem_univ k)
         (hzero (f k) k.1 (by intro heq; rw [heq] at hn; omega) hn.le))
-    rw [monomial_newton m hm (occurrences f) (fun a ha=>hcomplete a
+    rw [monomial_newton_ring m hm (occurrences f) (fun a ha=>hcomplete a
       ((Finset.sum_le_sum (fun i _=>Nat.mul_le_mul_left (r i) (ha i)) :
         weightedOrder r a≤weightedOrder r (occurrences f)).trans (hw.trans (hpaid w)))) x,
       Finset.mul_sum]
     apply Finset.sum_congr rfl
     intro t _
     ring
+
+theorem root_newton (m : ι→ι→ℕ) (r : ι→ℕ) (p : ℕ)
+    (hm : Function.Injective m) (hclosed : ∀ t (x : ι→ℕ), (∀ i,x i≤m t i)→∃ u,m u=x)
+    (hcomplete : ∀ a : ι→ℕ,weightedOrder r a≤p →∃ t,m t=a)
+    (hpaid : ∀ t,weightedOrder r (m t)≤p)
+    (W B : Matrix ι ι ℤ)
+    (hB : B = differenceMatrix m * W)
+    (hW : ∀ t w,W t w = ∏ v,(∑ u,stageMatrix m t u * W u v)^m w v)
+    (hzero : ∀ i j,i≠j → r j≤r i → B i j=0)
+    (x : ι→ℤ) (w : ι) :
+    (∏ i,(∑ j,x j*B j i)^m w i) =
+      ∑ t,binomialCoefficient x (m t)*B t w :=
+  root_newton_ring m r p hm hclosed hcomplete hpaid W B hB hW hzero x w
 
 
 end

@@ -1,0 +1,17 @@
+module
+import RKCert.ReviewedNative.IntegerNewtonBinomial
+open RKResearch.Certified
+#print axioms IntegerNewtonRecursion.transformed_recursion_ring
+#print axioms IntegerNewtonGeneration.binomial_power_newton
+#print axioms IntegerNewtonGeneration.monomial_newton_ring
+#print axioms IntegerNewtonGeneration.root_newton_ring
+#print axioms IntegerNewtonBinomial.differenceMatrix_map
+#print axioms IntegerNewtonBinomial.stageMatrix_map
+#print axioms IntegerNewtonBinomial.mapped_root_polynomial
+#print axioms IntegerNewtonBinomial.rootMonomial_classes_ring
+#print axioms IntegerNewtonBinomial.feasible_le_mapped
+#print axioms IntegerNewtonBinomial.mappedOutput_eq_outputPrefix
+#print axioms IntegerNewtonBinomial.feasible_eq_binomial_canonical
+#print axioms IntegerNewtonBinomial.binomialEquiv
+#print axioms IntegerNewtonBinomial.binomial_lower
+#print axioms IntegerNewtonBinomial.binomial_exact_erk

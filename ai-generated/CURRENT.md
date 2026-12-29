@@ -155,8 +155,9 @@ minimum stage counts below.
   [Lean-certified](research/rk-integer-universal-tree-basis/LEAN.md).
   The lower bound applies to arbitrary stage matrices, and the
   matching upper bound is attained by ERK and by a common diagonal
-  prescribed in advance. The binomial-ring generalization remains
-  mathematical.
+  prescribed in advance. Over every nonzero binomial ring, the
+  feasible module is free on ordinary tree classes and the same
+  integer tableau is now Lean-certified optimal.
   Independent integer replay through cutoff nine checks 285,164
   transformed entries and the signed Newton identity, along with
   finite-field normalization and independent lattice-index checks.

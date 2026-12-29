@@ -147,6 +147,14 @@ minimum stage counts below.
   its image in every maximal localization has width three.
   Both finite-width results are Lean-certified; no ordinary
   order minimum changes.
+  Through cutoff four over every characteristic-zero field, the
+  [exact worst individual ERK width is five](research/rk-individual-cutoff-four/README.md),
+  whereas the universal fixed-matrix width is eight. A division-free
+  four-stage mixed-moment identity supplies a sharp obstruction;
+  a five-stage construction reduces realization to a Vandermonde
+  system and a two-by-two linear solve. All eight ordinary elementary
+  weights may be prescribed independently. This does not change
+  ordinary order-four stage minima.
 
 - [Integer tree-symmetry lattice](research/rk-integer-universal-tree-basis/README.md):
   a new canonical **integer** explicit stage matrix, given only by

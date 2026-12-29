@@ -1,0 +1,21 @@
+module
+import RKCert.ReviewedNative.SignatureHeightModel
+#print axioms RKResearch.Certified.SignatureHeightModel.rep_code
+#print axioms RKResearch.Certified.SignatureHeightModel.classOf_val
+#print axioms RKResearch.Certified.SignatureHeightModel.classOf_rep
+#print axioms RKResearch.Certified.SignatureHeightModel.height_classOf
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_of_tree
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_rep
+#print axioms RKResearch.Certified.SignatureHeightModel.embedded_zero_outside
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_injective
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_child_zero
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_height_witness
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_lower_closed
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_leaf
+#print axioms RKResearch.Certified.SignatureHeightModel.mult_product
+#print axioms RKResearch.Certified.SignatureHeightModel.optimal_height_grid
+#print axioms RKResearch.Certified.SignatureHeightModel.universal_shift
+#print axioms RKResearch.Certified.SignatureHeightModel.optimal_height_grid_sdirk
+#print axioms RKResearch.Certified.SignatureHeightModel.ordinary_width_upper_ring
+#print axioms RKResearch.Certified.SignatureHeightModel.ordinary_width_upper_ring_of_factorial_unit
+#print axioms RKResearch.Certified.SignatureHeightModel.ordinary_width_lower_ring_of_factorial_unit

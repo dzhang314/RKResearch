@@ -94,9 +94,9 @@ minimum stage counts below.
   certifies the full ordinary-tree prefix module and its universal
   width lower bound. A new [height-ordered Newton-grid construction](research/rk-universal-height-grid/README.md)
   attains the exact ordinary-tree count **over any such nonzero ring**,
-  not only fields or semilocal rings. Its lower-set determinant and
-  abstract chronological assembly are Lean-certified; the tree
-  combinatorial specialization is written and exactly replayed.
+  not only fields or semilocal rings. The full [tree-signature specialization](research/rk-universal-height-grid/LEAN.md)
+  is now Lean-certified, including the actual optimal-size universal
+  tableau with any prescribed common diagonal.
 - For a fixed minimal **nonsplit** finite-dimensional algebra over an
   infinite perfect field, prefix width is linear for unrestricted
   RK, and lies between \(\Omega(p)\) and \(O(p\log p)\) for triangular

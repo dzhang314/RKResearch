@@ -1,0 +1,13 @@
+module
+import RKCert.ReviewedNative.RootDegreeSampling
+#print axioms RKResearch.Certified.RootDegreeSampling.rootDegree
+#print axioms RKResearch.Certified.RootDegreeSampling.rootDegree_lt_order
+#print axioms RKResearch.Certified.RootDegreeSampling.rootPolynomial
+#print axioms RKResearch.Certified.RootDegreeSampling.rootPolynomial_filtered
+#print axioms RKResearch.Certified.RootDegreeSampling.rootPolynomial_eq_of_order
+#print axioms RKResearch.Certified.RootDegreeSampling.band_reconstruction
+#print axioms RKResearch.Certified.RootDegreeSampling.base_reconstruction
+#print axioms RKResearch.Certified.RootDegreeSampling.assemble_bands
+#print axioms RKResearch.Certified.RootDegreeSampling.rootPolynomial_algebraWeight
+#print axioms RKResearch.Certified.RootDegreeSampling.batch_period
+#print axioms RKResearch.Certified.RootDegreeSampling.batch_weight

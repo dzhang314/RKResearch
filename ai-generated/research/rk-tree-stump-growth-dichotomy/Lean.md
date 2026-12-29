@@ -103,3 +103,13 @@ and quantitative nonsplit upper interpolation bounds remain written.
 All compiled on Lean 4.34.1, 4.36.0 and 4.37.1 with matching mathlib
 pins; only standard Lean axioms, no sorryAx.
 The original checksummed replay packet remains unchanged.
+
+## Subsequent upper-bound improvement
+
+The [dyadic sampling construction](../rk-tree-stump-dyadic-sampling/README.md)
+improves the nonsplit triangular upper bound from quadratic to
+O(p log p) over infinite perfect fields. Its root-degree reuse
+mechanism is formalized in RootDegreeSampling.lean and the complete
+schedule is independently replayed in exact rational arithmetic.
+The lower bound remains linear; the full scheduled construction
+is still a written proof.

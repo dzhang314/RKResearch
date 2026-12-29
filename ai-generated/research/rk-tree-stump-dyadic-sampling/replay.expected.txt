@@ -1,0 +1,23 @@
+dual-number algebra, p=3: 7 stages, old 6; 7 algebra-valued prefix checks
+dual-number algebra, p=5: 15 stages, old 15; 32 algebra-valued prefix checks
+dual-number algebra, p=8: 26 stages, old 36; 354 algebra-valued prefix checks
+dual-number algebra, p=10: 38 stages, old 55; 2045 algebra-valued prefix checks
+quadratic field, p=3: 7 stages, old 6; 7 algebra-valued prefix checks
+quadratic field, p=5: 15 stages, old 15; 32 algebra-valued prefix checks
+quadratic field, p=8: 26 stages, old 36; 354 algebra-valued prefix checks
+quadratic field, p=10: 38 stages, old 55; 2045 algebra-valued prefix checks
+two nilpotent generators, p=4: 25 stages, old 40; 15 algebra-valued prefix checks
+two nilpotent generators, p=6: 50 stages, old 84; 69 algebra-valued prefix checks
+two nilpotent generators, p=8: 75 stages, old 144; 354 algebra-valued prefix checks
+nonsplit nonmonogenic, p=3: 30 stages, old 24; 7 algebra-valued prefix checks
+nonsplit nonmonogenic, p=5: 70 stages, old 70; 32 algebra-valued prefix checks
+nonsplit nonmonogenic, p=7: 110 stages, old 140; 154 algebra-valued prefix checks
+Total checks: 5507
+Schedule bounds and batch validity checked for P=2..2048.
+P=16: 66 nested rows versus 136 original layered rows (C=1)
+P=32: 162 nested rows versus 528 original layered rows (C=1)
+P=64: 386 nested rows versus 2080 original layered rows (C=1)
+P=128: 898 nested rows versus 8256 original layered rows (C=1)
+P=256: 2050 nested rows versus 32896 original layered rows (C=1)
+P=512: 4610 nested rows versus 131328 original layered rows (C=1)
+P=1024: 10242 nested rows versus 524800 original layered rows (C=1)

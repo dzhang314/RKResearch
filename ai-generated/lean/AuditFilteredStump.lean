@@ -1,0 +1,28 @@
+module
+import RKCert.ReviewedNative.FilteredStump
+#print axioms RKResearch.Certified.FilteredStump.substitute
+#print axioms RKResearch.Certified.FilteredStump.substitute_atom
+#print axioms RKResearch.Certified.FilteredStump.substitute_mem
+#print axioms RKResearch.Certified.FilteredStump.algebraRead
+#print axioms RKResearch.Certified.FilteredStump.algebraRead_weight
+#print axioms RKResearch.Certified.FilteredStump.algebraRead_lift
+#print axioms RKResearch.Certified.FilteredStump.pairing_eq_of_prefix
+#print axioms RKResearch.Certified.FilteredStump.annihilator_of_prefix
+#print axioms RKResearch.Certified.FilteredStump.rootProduct
+#print axioms RKResearch.Certified.FilteredStump.rootProduct_mem
+#print axioms RKResearch.Certified.FilteredStump.algebraLift_rootProduct
+#print axioms RKResearch.Certified.FilteredStump.coordinate_rootProduct_zero
+#print axioms RKResearch.Certified.FilteredStump.rootProduct_obstruction
+#print axioms RKResearch.Certified.FilteredStump.squareZero_sub_isUnit
+#print axioms RKResearch.Certified.FilteredStump.product_isUnit_of_nonzero_scalars
+#print axioms RKResearch.Certified.FilteredStump.squareZero_rootProduct_ne
+#print axioms RKResearch.Certified.FilteredStump.squareFree_stage_bound
+#print axioms RKResearch.Certified.FilteredStump.squareFree_finite_field_bound
+#print axioms RKResearch.Certified.FilteredStump.squareZero_stage_bound
+#print axioms RKResearch.Certified.FilteredStump.fieldFactor_rootProduct_ne
+#print axioms RKResearch.Certified.FilteredStump.algebraWeight_matrix
+#print axioms RKResearch.Certified.FilteredStump.squareFree_tableau_stage_bound
+#print axioms RKResearch.Certified.FilteredStump.exists_observation_bound
+#print axioms RKResearch.Certified.FilteredStump.exists_filtered_representation
+#print axioms RKResearch.Certified.FilteredStump.exists_uniform_stage_bound
+#print axioms RKResearch.Certified.FilteredStump.exists_uniform_finite_field_bound

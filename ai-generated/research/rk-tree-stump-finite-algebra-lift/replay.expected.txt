@@ -1,0 +1,18 @@
+split grid, p=2: 4 RK / 5 ERK stages; 5 interpolation checks; 4 tree checks.
+split grid, p=3: 10 RK / 15 ERK stages; 15 interpolation checks; 8 tree checks.
+split grid, p=4: 20 RK / 35 ERK stages; 35 interpolation checks; 16 tree checks.
+split grid, p=5: 35 RK / 70 ERK stages; 70 interpolation checks; 34 tree checks.
+split curves, p=2: 8 RK / 12 ERK stages; 5 interpolation checks; 4 tree checks.
+split curves, p=3: 12 RK / 24 ERK stages; 15 interpolation checks; 8 tree checks.
+split curves, p=4: 16 RK / 40 ERK stages; 35 interpolation checks; 16 tree checks.
+split curves, p=5: 20 RK / 60 ERK stages; 70 interpolation checks; 34 tree checks.
+split curves, p=6: 24 RK / 84 ERK stages; 126 interpolation checks; 74 tree checks.
+split curves, p=7: 28 RK / 112 ERK stages; 210 interpolation checks; 170 tree checks.
+nonsplit curves, p=2: 8 RK / 10 ERK stages; 7 interpolation checks; 4 tree checks.
+nonsplit curves, p=3: 14 RK / 24 ERK stages; 28 interpolation checks; 8 tree checks.
+nonsplit curves, p=4: 20 RK / 44 ERK stages; 84 interpolation checks; 16 tree checks.
+nonsplit curves, p=5: 26 RK / 70 ERK stages; 210 interpolation checks; 34 tree checks.
+nonsplit grid, p=2: 6 RK / 7 ERK stages; 7 interpolation checks; 4 tree checks.
+nonsplit grid, p=3: 21 RK / 28 ERK stages; 28 interpolation checks; 8 tree checks.
+nonsplit grid, p=4: 56 RK / 84 ERK stages; 84 interpolation checks; 16 tree checks.
+Total: 458 tree checks.

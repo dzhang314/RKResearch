@@ -4,7 +4,7 @@
 
 **Shared proof tools.** The [Lean signed-cofactor lemmas](lean/RKCert/ReviewedNative/SignedCofactorMoments.lean) detect vanishing moments without dividing by clock differences. The [affine ERK test](research/erk-classical-four-to-five/SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces three-row completion of a full-rank aliased head to signed three-node quadrature. The [last-zero kernel equivalence](lean/RKCert/ReviewedNative/Chronological/TriangularKernelSupport.lean) compiles on Lean 4.34.1 and 4.36.0; standalone kernel replay reached the memory limit. Separate exclusions cover [one real width-20 terminal-one \(C(2)\) DIRK14 rank tuple](research/DIRK-LINEAR-WORD-BOUND.md#excluding-the-second-18-stage-prefix-rank-tuple) and [the five-clock adjacent terminal double](research/erk6-homogeneous-adjacent-terminal-double/README.md) for six-stage scalar homogeneous ERK6 over characteristic-zero fields.
 
-## December 27–28: sharp ERK/DIRK asymptotics and general proof core
+## December 27–29: sharp ERK/DIRK asymptotics and general proof core
 
 Moenius's [December 27 preprint](https://doi.org/10.5281/zenodo.25683014)
 establishes the sharp real ERK leading coefficient \(\sqrt2/3\) in the
@@ -25,13 +25,20 @@ checks 621 declarations on Lean 4.34.1, 4.36.0 and 4.37.1.
 
 The matching real ERK upper \((\sqrt2/3)p^{3/2}+O(p^{5/4})\) is
 Moenius's written result and also bounds DIRK, since DIRK allows a
-zero diagonal. Its construction extends to every real closed field.
-The [formal upper core](research/moenius-sharp-upper/README.md) now
-certifies the full local real circuit (175 audited declarations) and
-the full graded linear recurrence solver and nonlinear interpolated
-correction equation (100 audited declarations) on all three Lean versions. The nonlinear dense
-predictor, endpoint construction and schedule are not yet fully
-Lean-certified.
+zero diagonal. The full [dense and reflected construction](research/moenius-sharp-upper/README.md)
+and its leading coefficient are now Lean-certified:
+[AuditDenseLiftCore](lean/AuditDenseLiftCore.lean) checks the actual
+ordinary-order tableau, schedule, and asymptotic bracket on Lean 4.34.1,
+4.36.0 and 4.37.1. The result also holds under polynomial IVT (in
+particular over real closed fields) and over every algebraically closed
+characteristic-zero field, by
+[algebraic specialization](lean/AuditAlgebraicTableauTransfer.lean).
+The explicit \(O(p^{5/4})\) remainder is written, not a statement of
+the formal upper theorem. Over every characteristic-zero field,
+the [rational construction](lean/AuditRationalDense.lean) certifies
+a leading upper coefficient \(2/3\), matching the earlier written
+rational upper, while \(\sqrt2/3\) is the universal lower coefficient.
+No sharp rational coefficient is established.
 
 The [large-field Ketcheson extension](research/ketcheson-large-field-upper/README.md)
 also gives the rational construction's upper \(N=\lfloor(2/3)p^{3/2}+3p\rfloor\)
@@ -55,6 +62,51 @@ order eight](research/square-zero-finite-lift/README.md) are
 \(1,2,3,4,6,7,9,11\), matching the explicit minima. The independently
 replayed corrections and next-order unimodular defects use only paid
 denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), and a signed two-copy repair gives an improved 7–8 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
+
+## December 29: finite-algebra tree–stump realization
+
+This is a generalization of the existence theory to **prescribed**
+elementary weights, not a new claim about any of the classical
+minimum stage counts below.
+
+- [Complete-series recognition](research/rk-tree-stump-existence/README.md):
+  over a field, a minimal finite-dimensional tree–stump algebra
+  has a finite tableau realization exactly when it is a split
+  coordinate algebra; its dimension is the minimum width. The
+  canonical quotient retains compatible triangular and diagonal
+  conditions.
+- [Finite-prefix recognition](research/rk-tree-stump-finite-fields/README.md):
+  a recursively generated row module characterizes realizability
+  over arbitrary rings, without a prescribed width. The
+  [localization theorem](lean/AuditPrefixLocalization.lean) gives
+  descent from all maximal localizations; reduction to residue
+  fields alone is insufficient.
+- For a fixed minimal **nonsplit** finite-dimensional algebra over an
+  infinite perfect field, prefix width is linear for unrestricted
+  RK, and lies between \(\Omega(p)\) and \(O(p\log p)\) for triangular
+  classes. The [linear lower mechanism](lean/AuditNonSplitClassification.lean)
+  is a square-free annihilating polynomial on candidate stage
+  coordinates, detected by a bounded-grade stump. The
+  [monogenic-cover](lean/AuditProductCoverAssembly.lean) and
+  [dyadic sampling](research/rk-tree-stump-dyadic-sampling/README.md)
+  proofs certify the upper bound, uniformly over prescribed common
+  diagonal and linear output. For split algebras, prefix width is
+  eventually the algebra dimension if the canonical full tableau
+  belongs to the class, and otherwise is linear.
+- The logarithmic gap closes under the
+  [height filtration](research/rk-tree-stump-height-linear/README.md),
+  [nilpotent feedback](research/rk-tree-stump-nilpotent-feedback/README.md)
+  and [compatible quotient](research/rk-tree-stump-quotient-feedback/README.md)
+  criteria. For DIRK, the
+  [scalar-kernel quotient tower](research/rk-tree-stump-scalar-kernel-dirks/README.md)
+  criterion permits distinct shifts at successive levels, using the
+  same chronological extension proof as ERK. The one-step transfer
+  is Lean-certified; the sharper truncated-polynomial formula and
+  special cases in those packets are written and exactly replayed.
+
+The general recurrent nonsplit triangular case remains open. The
+finite-stage classical real intervals ERK12 19–20, DIRK14 20–21
+and strict SDIRK10 15–17 are unchanged.
 
 ## December 16: sharp leading stage count for strict SDIRK
 

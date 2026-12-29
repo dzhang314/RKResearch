@@ -1,0 +1,6 @@
+p=2, stages=3, trees=2, five residue-preserving extensions
+p=3, stages=5, trees=4, five residue-preserving extensions
+p=5, stages=9, trees=17, five residue-preserving extensions
+p=7, stages=13, trees=85, five residue-preserving extensions
+p=9, stages=17, trees=486, five residue-preserving extensions
+Exact dual-number algebra-coordinate checks: 5940

@@ -1,0 +1,8 @@
+module
+import RKCert.ReviewedNative.QuotientFeedback
+#print axioms RKResearch.Certified.QuotientFeedback.graph_weight
+#print axioms RKResearch.Certified.QuotientFeedback.exists_erk_quotient_feedback
+#print axioms RKResearch.Certified.QuotientFeedback.section_decomposition
+#print axioms RKResearch.Certified.QuotientFeedback.exists_erk_split_quotient
+#print axioms RKResearch.Certified.QuotientFeedback.exists_erk_split_quotient_linear
+#print axioms RKResearch.Certified.QuotientFeedback.exists_sdirk_split_quotient_linear

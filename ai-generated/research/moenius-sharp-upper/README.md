@@ -729,3 +729,66 @@ made that the rational upper coefficient is sharp.
 All 8 Birkhoff, 22 rational-rank, 17 rational-dense, and 300
 existing dense-lift audit entries (347 total) pass Lean 4.34.1,
 4.36.0, and 4.37.1, with ordinary axioms only.
+
+### Calculus-free generic Birkhoff certificate (written)
+
+When the sites can be chosen freely, even the Rolle argument can
+be replaced by a polynomial determinant argument. Write d sites
+as variables \(X_1,\ldots,X_d\). The Birkhoff matrix has rows
+\(m=0,\ldots,L-1\), columns \((i,j)\) with \(i=1,\ldots,d\) and
+\(i-1\le j<d\), and entries \((m)_j X_i^{m-j}\), zero for m<j.
+Let \(r_i=d-i+1\). In a site-block expansion of the determinant,
+the power of \(X_i\) equals the sum of degrees allocated to its
+block minus the fixed sum of its derivative indices. Thus the
+unique lexicographically leading allocation (ordering
+\(X_d>\cdots>X_1\)) assigns the largest remaining r_i monomial
+degrees to each successive block, starting with site d. In each
+block factor \((m)_{i-1}\) from row m. The remaining columns are
+monic polynomials in m of consecutive degrees 0 through r_i−1,
+so their determinant is a Vandermonde. All factorial factors
+and differences are nonzero when the characteristic is zero or
+a prime at least L. The generic determinant is consequently
+nonzero in those characteristics.
+
+The maximal degree in variable \(X_i\) is at most
+\(r_i(L-d)\): take its r_i largest possible monomial degrees and
+subtract the sum of derivative indices. Multiplying the
+determinant by the Vandermonde of the site variables and by their
+product raises each individual degree by d, to at most
+\(d(L-d+1)\). Cartesian-grid interpolation therefore supplies
+distinct, nonzero sites over any field of size greater than
+\(d(L-d+1)\) in the indicated characteristics. The weighted
+determinant then has degree at most d in each weight (its
+individual site's contribution has rank at most d), so
+nonvanishing weights may be chosen from any d+1 nonzero field
+elements. This is a local rank statement. Split feedback also
+requires at least dW distinct nonzero elements for W batches.
+
+For formalization, an equivalent one-parameter certificate avoids
+multivariate leading monomials. In zero-based indices, divide
+monomial degrees into consecutive blocks of lengths d,d−1,…,1,
+with b(m) denoting the site block of m. Set slopes
+\(a_i=2(d-1-i)\), offsets \(c_0=0\), and
+\(c_{i+1}=c_i+2M_i-1\), where M_i is the total length of blocks
+0 through i. The affine functions \(g_i(m)=a_i m+c_i\) have
+their unique minimum at i=b(m). Substituting \(X_i=t^{a_i}\)
+and scaling row m by \(t^{-g_{b(m)}(m)}\) and column (i,j) by
+\(t^{a_i j+c_i}\) yields entries
+\[
+ (m)_j t^{g_i(m)-g_{b(m)}(m)}.
+\]
+Every exponent is nonnegative; the constant matrix is precisely
+the nonsingular block allocation above. Hence the determinant
+polynomial is nonzero. For nonzero t the scalings are invertible.
+This supplies a simple univariate alternative over infinite
+fields; the multivariate degree bound above is preferable for
+a guaranteed finite field size. The checker
+`generic-birkhoff-check.py` independently verifies 220 constant
+block certificates, all with explicit nonsingular modular site
+tuples found from the univariate scaling, in dimensions 2–12.
+
+This algebraic step does **not** yet give a new positive-characteristic
+ordinary-order upper theorem. The finite degree cutoffs of the
+polynomial primitive, readout, and reflection stages must also
+be checked. The existing characteristic-zero rational result
+remains fully certified separately.

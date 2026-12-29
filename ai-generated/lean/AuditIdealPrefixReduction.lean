@@ -1,0 +1,14 @@
+module
+import RKCert.ReviewedNative.IdealPrefixReduction
+#print axioms RKResearch.Certified.IdealPrefixReduction.Q
+#print axioms RKResearch.Certified.IdealPrefixReduction.reduce
+#print axioms RKResearch.Certified.IdealPrefixReduction.reduce_surjective
+#print axioms RKResearch.Certified.IdealPrefixReduction.span_reduce_iff
+#print axioms RKResearch.Certified.IdealPrefixReduction.descended
+#print axioms RKResearch.Certified.IdealPrefixReduction.descended_reduce
+#print axioms RKResearch.Certified.IdealPrefixReduction.common_multiplier
+#print axioms RKResearch.Certified.IdealPrefixReduction.span_all_maximal
+#print axioms RKResearch.Certified.IdealPrefixReduction.restrictFeasible
+#print axioms RKResearch.Certified.IdealPrefixReduction.restrictFeasible_surjective
+#print axioms RKResearch.Certified.IdealPrefixReduction.reduce_eq_of_prefix_diff
+#print axioms RKResearch.Certified.IdealPrefixReduction.scaled_root_congruence

@@ -1,0 +1,15 @@
+module
+import RKCert.ReviewedNative.SemilocalUniversalWidth
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.outModule_top_iff
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.pad_erk
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.span_of_pad
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.maximal_selectors
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.width
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.exists_residue_family_erk
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.exists_optimal_erk
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.universal_lower
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.exists_optimal_sdirk
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.semilocalWidth
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.semilocal_exact_erk
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.semilocal_exact_sdirk
+#print axioms RKResearch.Certified.SemilocalUniversalWidth.semilocal_lower

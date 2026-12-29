@@ -75,21 +75,19 @@ theorem appendBatch_new_prefix (A : Matrix ι ι R) (B : Matrix κ ι R)
   rw [appendBatch_extension]
   simp [extend,hu,outputPrefix]
 
-/-- Append any finite selected family of root rows to a universal
-lower-prefix explicit matrix. Old rows through the higher cutoff
+/-- Append any finite selected family of available root rows to an
+explicit matrix. Old rows through the higher cutoff
 are retained, and every new row uses only the old stages. -/
-theorem append_chosen_erk_rows {s k p : ℕ}
+theorem append_available_erk_rows {s k p : ℕ}
     (A : Matrix (Fin s) (Fin s) R) (hA : ∀ i j,i≤j → A i j=0)
-    (hUniversal : (outputMap A p).range=feasible R p)
-    (z : Fin k → Prefix R p) (hz : ∀ j,z j∈feasible R p) :
+    (z : Fin k → Prefix R p) (hz : ∀ j,z j∈(outputMap A p).range) :
     ∃ M : Matrix (Fin (s+k)) (Fin (s+k)) R,
       (∀ i j,i≤j → M i j=0) ∧
       (∀ i,stagePrefix M (finSumFinEquiv (Sum.inl i)) (p+1)=stagePrefix A i (p+1)) ∧
       (∀ j,stagePrefix M (finSumFinEquiv (Sum.inr j)) (p+1)=rootRow R (z j)) := by
   classical
   have hex (j : Fin k) : ∃ b,outputPrefix A b p=z j := by
-    have h : z j ∈ (outputMap A p).range := hUniversal ▸ hz j
-    exact h
+    exact hz j
   choose B hB using hex
   let M := appendBatch A (Matrix.of B)
   let e := (finSumFinEquiv : Fin s ⊕ Fin k ≃ Fin (s+k)).symm
@@ -130,6 +128,23 @@ theorem append_chosen_erk_rows {s k p : ℕ}
     rw [←TreeOrderEquiv.stage e M]
     change Φ t.val M (e (finSumFinEquiv (Sum.inr j)))=_
     rw [show e (finSumFinEquiv (Sum.inr j))=Sum.inr j from Equiv.symm_apply_apply _ _]
+
+
+/-- Append any finite selected family of root rows to a universal
+lower-prefix explicit matrix. Old rows through the higher cutoff
+are retained, and every new row uses only the old stages. -/
+theorem append_chosen_erk_rows {s k p : ℕ}
+    (A : Matrix (Fin s) (Fin s) R) (hA : ∀ i j,i≤j → A i j=0)
+    (hUniversal : (outputMap A p).range=feasible R p)
+    (z : Fin k → Prefix R p) (hz : ∀ j,z j∈feasible R p) :
+    ∃ M : Matrix (Fin (s+k)) (Fin (s+k)) R,
+      (∀ i j,i≤j → M i j=0) ∧
+      (∀ i,stagePrefix M (finSumFinEquiv (Sum.inl i)) (p+1)=stagePrefix A i (p+1)) ∧
+      (∀ j,stagePrefix M (finSumFinEquiv (Sum.inr j)) (p+1)=rootRow R (z j)) := by
+  apply append_available_erk_rows A hA z
+  intro j
+  rw [hUniversal]
+  exact hz j
 
 end
 end RKResearch.Certified.PrefixBatch

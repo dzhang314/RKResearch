@@ -1,5 +1,5 @@
 module
-public import RKCert.ReviewedNative.LocalPrefixBasis
+public import RKCert.ReviewedNative.ResidueOptimalWidth
 public import RKCert.ReviewedNative.SignatureHeightModel
 
 @[expose] public section
@@ -12,13 +12,13 @@ variable {R : Type*} [CommRing R] [IsLocalRing R]
 noncomputable local instance : Field (K R) := Ideal.Quotient.field _
 
 def stageInModule {s : ℕ} (A : Matrix (Fin s) (Fin s) R) (p : ℕ) (i : Fin s) :
-    feasible R p := ⟨stagePrefix A i p,stagePrefix_mem A i p⟩
+    feasible R p := ResidueOptimalWidth.stageInModule A p i
 
 def stageResidue {s : ℕ} (A : Matrix (Fin s) (Fin s) R) (p : ℕ) (i : Fin s) :
     PrefixReduction (R:=R) p := reduce (stageInModule A p i)
 
 def rootInModule (p : ℕ) (z : feasible R p) : feasible R (p+1) :=
-  ⟨rootRow R z.val,Submodule.subset_span ⟨z,rfl⟩⟩
+  ResidueOptimalWidth.rootInModule p z
 
 def rootResidue (p : ℕ) (z : feasible R p) : PrefixReduction (R:=R) (p+1) :=
   reduce (rootInModule p z)
@@ -69,37 +69,11 @@ theorem optimal_step {s p : ℕ} [Module.Finite R (feasible R (p+1))]
     ∃ (n : ℕ) (B : Matrix (Fin n) (Fin n) R), n=finrank (K R) (PrefixReduction (R:=R) (p+1)) ∧
       (∀ i j,i≤j → B i j=0) ∧ (outputMap B (p+1)).range=feasible R (p+1) ∧
       LinearIndependent (K R) (stageResidue B (p+1)) := by
-  have hold : LinearIndependent (K R) (stageResidue A (p+1)) := by
-    apply LinearIndependent.of_comp (descended (restrictFeasible (R:=R) p))
-    convert hLI using 1
-    funext i
-    exact restrict_stage A p i
-  obtain ⟨k,w,hk,hw,hli,hspan⟩ := extend_with_generators
-    (stageResidue A (p+1)) hold (Set.range (rootResidue (R:=R) p)) (root_span p)
-  choose z hz using hw
-  obtain ⟨B,hB,hOld,hNew⟩ := append_chosen_erk_rows A hA hU
-    (fun j => (z j).val) (fun j => (z j).property)
-  have he : stageResidue B (p+1) ∘ finSumFinEquiv = Sum.elim (stageResidue A (p+1)) w := by
-    funext i
-    cases i with
-    | inl i =>
-      change reduce (stageInModule B (p+1) (finSumFinEquiv (Sum.inl i))) =
-        reduce (stageInModule A (p+1) i)
-      congr 1
-      exact Subtype.ext (hOld i)
-    | inr j =>
-      change reduce (stageInModule B (p+1) (finSumFinEquiv (Sum.inr j))) = w j
-      rw [←hz j]
-      congr 1
-      exact Subtype.ext (hNew j)
-  refine ⟨s+k,B,hk,hB,?_,?_⟩
-  · apply (stage_span_iff B).mp
-    rw [←he,Set.range_comp,Equiv.range_eq_univ,Set.image_univ] at hspan
-    exact hspan
-  · rw [←he] at hli
-    have h := hli.comp (finSumFinEquiv : Fin s ⊕ Fin k ≃ Fin (s+k)).symm
-      (Equiv.injective _)
-    simpa [Function.comp_def] using h
+  letI : Module.Finite R (feasible R p) :=
+    Module.Finite.of_surjective (restrictFeasible (R:=R) p) (restrictFeasible_surjective p)
+  obtain ⟨n,B,hn,hB,hspan,hli⟩ := ResidueOptimalWidth.optimal_step
+    (IsLocalRing.maximalIdeal R) A hA ((stage_span_iff A).mpr hU) hLI
+  exact ⟨n,B,hn,hB,(stage_span_iff B).mp hspan,hli⟩
 
 /-- Every finitely generated feasible prefix module over a local ring
 has a universal explicit tableau with exactly its minimal generator count. -/
@@ -107,34 +81,17 @@ theorem exists_optimal_erk (p : ℕ) (hf : Module.Finite R (feasible R p)) :
     ∃ (n : ℕ) (A : Matrix (Fin n) (Fin n) R), n=finrank (K R) (PrefixReduction (R:=R) p) ∧
       (∀ i j,i≤j → A i j=0) ∧ (outputMap A p).range=feasible R p ∧
       LinearIndependent (K R) (stageResidue A p) := by
-  induction p with
-  | zero =>
-    letI : Subsingleton (Prefix R 0) := ⟨fun f g => by
-      funext t
-      exfalso
-      have ht := t.val.order.pos
-      have hh := t.property
-      omega⟩
-    haveI : Subsingleton (feasible R 0) := inferInstance
-    haveI : Subsingleton (PrefixReduction (R:=R) 0) :=
-      Function.Surjective.subsingleton (reduce_surjective (R:=R) (M:=feasible R 0))
-    refine ⟨0,0,?_,fun i => Fin.elim0 i,Subsingleton.elim _ _,linearIndependent_empty_type⟩
-    exact (Module.finrank_zero_of_subsingleton).symm
-  | succ p ih =>
-    letI : Module.Finite R (feasible R p) :=
-      Module.Finite.of_surjective (restrictFeasible (R:=R) p) (restrictFeasible_surjective p)
-    obtain ⟨s,A,_,hA,hU,hLI⟩ := ih inferInstance
-    exact optimal_step A hA hU hLI
+  obtain ⟨n,A,hn,hA,hspan,hli⟩ := ResidueOptimalWidth.exists_optimal_erk
+    (IsLocalRing.maximalIdeal R) p hf
+  exact ⟨n,A,hn,hA,(stage_span_iff A).mp hspan,hli⟩
 
 /-- No unrestricted tableau can have fewer stages than the dimension
 of the intrinsic feasible residue module. -/
 theorem universal_lower {s p : ℕ} [Module.Finite R (feasible R p)]
     (A : Matrix (Fin s) (Fin s) R) (hU : (outputMap A p).range=feasible R p) :
     finrank (K R) (PrefixReduction (R:=R) p) ≤ s := by
-  have hs := (stage_span_iff A).mpr hU
-  have h := finrank_range_le_card (R:=K R) (stageResidue A p)
-  rw [Set.finrank,hs,finrank_top,Fintype.card_fin] at h
-  exact h
+  exact ResidueOptimalWidth.residue_lower (IsLocalRing.maximalIdeal R) A
+    ((stage_span_iff A).mpr hU)
 
 /-- The same optimal width applies with any prescribed common diagonal. -/
 theorem exists_optimal_sdirk (p : ℕ) (hf : Module.Finite R (feasible R p)) (a : R) :

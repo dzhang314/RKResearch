@@ -1,0 +1,17 @@
+module
+import RKCert.ReviewedNative.OrderThreeIndividualNonlocal
+open RKResearch.Certified
+#print axioms OrderThreeIndividualWidth.field_avoids
+#print axioms OrderThreeIndividualWidth.defect_quotient_mem
+#print axioms OrderThreeIndividualWidth.unit_of_avoids_maximals
+#print axioms OrderThreeIndividualWidth.semilocal_avoids
+#print axioms OrderThreeIndividualWidth.three_stage_read
+#print axioms OrderThreeIndividualWidth.semilocal_individual_three
+#print axioms OrderThreeIndividualWidth.two_stage_tall_zero
+#print axioms OrderThreeIndividualWidth.worst_case_three
+#print axioms OrderThreeIndividualNonlocal.unit_eq_one
+#print axioms OrderThreeIndividualNonlocal.three_stage_formula
+#print axioms OrderThreeIndividualNonlocal.cubic_not_boolean_defect
+#print axioms OrderThreeIndividualNonlocal.no_three
+#print axioms OrderThreeIndividualNonlocal.four_stage_witness
+#print axioms OrderThreeIndividualNonlocal.exact_nonlocal_gap

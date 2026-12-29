@@ -138,6 +138,16 @@ minimum stage counts below.
   is not finitely generated. Those order-three results are native;
   the order-four decomposition is mathematical.
 
+- [Individual versus universal prefix width](research/rk-universal-local-ring-width/INDIVIDUAL-WIDTH.md):
+  every feasible individual cutoff-three prescription over any
+  nonzero semilocal ring admits three explicit stages, a sharp
+  worst-case bound even when a fixed universal tableau requires
+  arbitrarily many stages or does not exist. Over F2[t] an explicit
+  polynomial prescription has exact individual width four, but
+  its image in every maximal localization has width three.
+  Both finite-width results are Lean-certified; no ordinary
+  order minimum changes.
+
 - [Integer tree-symmetry lattice](research/rk-integer-universal-tree-basis/README.md):
   a new canonical **integer** explicit stage matrix, given only by
   rooted-branch multiplicities and signed binomial coefficients,

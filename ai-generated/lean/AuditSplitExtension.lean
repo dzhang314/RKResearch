@@ -8,6 +8,7 @@ import RKCert.ReviewedNative.SplitExtension
 #print axioms RKResearch.Certified.SplitExtension.split_elementary
 #print axioms RKResearch.Certified.SplitExtension.layout_old
 #print axioms RKResearch.Certified.SplitExtension.layout_new
+#print axioms RKResearch.Certified.SplitExtension.split_lower_rel
 #print axioms RKResearch.Certified.SplitExtension.split_lower
 #print axioms RKResearch.Certified.SplitExtension.exists_erk_split_extension
 #print axioms RKResearch.Certified.SplitExtension.exists_erk_height_split_linear

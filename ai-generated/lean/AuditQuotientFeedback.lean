@@ -1,8 +1,16 @@
 module
 import RKCert.ReviewedNative.QuotientFeedback
 #print axioms RKResearch.Certified.QuotientFeedback.graph_weight
+#print axioms RKResearch.Certified.QuotientFeedback.exists_quotient_feedback
 #print axioms RKResearch.Certified.QuotientFeedback.exists_erk_quotient_feedback
 #print axioms RKResearch.Certified.QuotientFeedback.section_decomposition
 #print axioms RKResearch.Certified.QuotientFeedback.exists_erk_split_quotient
 #print axioms RKResearch.Certified.QuotientFeedback.exists_erk_split_quotient_linear
 #print axioms RKResearch.Certified.QuotientFeedback.exists_sdirk_split_quotient_linear
+#print axioms RKResearch.Certified.QuotientFeedback.exists_dirk_quotient_feedback
+#print axioms RKResearch.Certified.QuotientFeedback.shifted_kernel_factor
+#print axioms RKResearch.Certified.QuotientFeedback.exists_dirk_scalar_kernel_overhead
+#print axioms RKResearch.Certified.QuotientFeedback.split_linear_dirk_width
+#print axioms RKResearch.Certified.QuotientFeedback.linear_dirk_width_of_equiv
+#print axioms RKResearch.Certified.QuotientFeedback.split_linear_dirk_width_of_equiv
+#print axioms RKResearch.Certified.QuotientFeedback.linear_dirk_width_of_scalar_kernel

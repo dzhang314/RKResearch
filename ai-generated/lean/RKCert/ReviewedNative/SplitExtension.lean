@@ -126,9 +126,10 @@ theorem layout_old (i : Fin s) : (layout s p d (.inl i)).val=i.val := rfl
 theorem layout_new (i : Fin p) (k : Fin d) :
     (layout s p d (.inr (i,k))).val=s+(k.val+d*i.val) := rfl
 
-theorem split_lower (A : Matrix (Fin s) (Fin s) K) (U : Matrix (Fin d) (Fin s) K)
-    (C : Matrix (Fin d) (Fin d) K) (hA : ∀ i j,i≤ j→ A i j=0)
-    (i j : Fin s ⊕ (Fin p×Fin d)) (h : (layout s p d i).val≤ (layout s p d j).val) :
+theorem split_lower_rel (r : ℕ → ℕ → Prop)
+    (hr : ∀ a b, r a b → a ≤ b) (A : Matrix (Fin s) (Fin s) K) (U : Matrix (Fin d) (Fin s) K)
+    (C : Matrix (Fin d) (Fin d) K) (hA : ∀ i j,r i.val j.val → A i j=0)
+    (i j : Fin s ⊕ (Fin p×Fin d)) (h : r (layout s p d i).val (layout s p d j).val) :
     splitMatrix A U C p i j=0 := by
   cases i with
   | inl i =>
@@ -139,7 +140,8 @@ theorem split_lower (A : Matrix (Fin s) (Fin s) K) (U : Matrix (Fin d) (Fin s) K
     cases j with
     | inl j =>
       rcases i with ⟨i,k⟩
-      rw [layout_new,layout_old] at h
+      have hh := hr _ _ h
+      rw [layout_new,layout_old] at hh
       have := j.isLt
       omega
     | inr j =>
@@ -147,10 +149,17 @@ theorem split_lower (A : Matrix (Fin s) (Fin s) K) (U : Matrix (Fin d) (Fin s) K
       rcases j with ⟨j,l⟩
       have hn : i.val≠j.val+1 := by
         intro he
-        rw [layout_new,layout_new,he,Nat.mul_succ] at h
+        have hh := hr _ _ h
+        rw [layout_new,layout_new,he,Nat.mul_succ] at hh
         have := l.isLt
         omega
       simp [splitMatrix,hn]
+
+theorem split_lower (A : Matrix (Fin s) (Fin s) K) (U : Matrix (Fin d) (Fin s) K)
+    (C : Matrix (Fin d) (Fin d) K) (hA : ∀ i j,i≤ j→ A i j=0)
+    (i j : Fin s ⊕ (Fin p×Fin d)) (h : (layout s p d i).val≤ (layout s p d j).val) :
+    splitMatrix A U C p i j=0 :=
+  split_lower_rel (· ≤ ·) (fun _ _ h => h) A U C hA i j h
 
 /-- A split downstream component costs only d*p additional stages.
 The upstream matrix is shared, not copied between downstream layers. -/

@@ -1,0 +1,7 @@
+m=2, p=1: 2 stages, 1 trees, three operators
+m=2, p=9: 10 stages, 486 trees, three operators
+m=3, p=7: 21 stages, 85 trees, three operators
+m=4, p=6: 34 stages, 37 trees, three operators
+m=5, p=5: 45 stages, 17 trees, three operators
+m=6, p=4: 51 stages, 8 trees, three operators
+Exact quotient-tower algebra-coordinate checks: 4530

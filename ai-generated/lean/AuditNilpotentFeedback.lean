@@ -7,7 +7,9 @@ import RKCert.ReviewedNative.NilpotentFeedback
 #print axioms RKResearch.Certified.NilpotentFeedback.layer_product
 #print axioms RKResearch.Certified.NilpotentFeedback.prod_sub_mem
 #print axioms RKResearch.Certified.NilpotentFeedback.layer_error
+#print axioms RKResearch.Certified.NilpotentFeedback.exists_feedback_extension
 #print axioms RKResearch.Certified.NilpotentFeedback.exists_erk_feedback_extension
+#print axioms RKResearch.Certified.NilpotentFeedback.exists_feedback_linear_overhead
 #print axioms RKResearch.Certified.NilpotentFeedback.exists_erk_feedback_linear_overhead
 #print axioms RKResearch.Certified.NilpotentFeedback.feedbackOp_sub_scalar
 #print axioms RKResearch.Certified.NilpotentFeedback.exists_sdirk_feedback_linear_overhead

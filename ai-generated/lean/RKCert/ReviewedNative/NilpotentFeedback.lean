@@ -154,15 +154,16 @@ theorem layer_error (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T : S→ₗ[K] S)
 
 /-- Nilpotent downstream feedback costs only (H+1) times the width
 of one multiproduct sampler, not p copies of the upstream prefix. -/
-theorem exists_erk_feedback_extension (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T : S→ₗ[K] S)
+theorem exists_feedback_extension (r : ℕ → ℕ → Prop)
+    (hr : ∀ a b, r a b → a ≤ b) (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T : S→ₗ[K] S)
     (X : S→ₗ[K] (Fin q→K)) (E : (Fin q→K)→ₗ[K] S) (hS : IsSampler (p-1) X E)
-    (A : Matrix (Fin s) (Fin s) K) (hA : ∀ i j,i≤ j→ A i j=0)
+    (A : Matrix (Fin s) (Fin s) K) (hA : ∀ i j,r i.val j.val → A i j=0)
     (hOut : ∀ out : B→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
       b ⬝ᵥΦ t A=out (algebraWeight D t))
     (J : ℕ→Ideal S) (hJ0 : J 0=⊤) (hJH : J H=⊥)
     (hT : ∀ n v,v∈J n→ T v∈J (n+1)) :
     ∃ A' : Matrix (Fin (s+(H+1)*q)) (Fin (s+(H+1)*q)) K,
-      (∀ i j,i≤ j→ A' i j=0) ∧
+      (∀ i j,r i.val j.val → A' i j=0) ∧
       ∀ out : (B×S)→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
         b ⬝ᵥΦ t A'=out (algebraWeight (feedbackOp D G T) t) := by
   choose U hU using fun k : Fin q=>hOut ((LinearMap.proj k).comp (X.comp G))
@@ -181,7 +182,7 @@ theorem exists_erk_feedback_extension (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T :
   let e := (layout s (H+1) q).symm
   refine ⟨(splitMatrix A V C (H+1)).submatrix e e,?_,fun out=>?_⟩
   · intro i j hij
-    apply split_lower A V C hA
+    apply split_lower_rel r hr A V C hA
     simpa [e] using hij
   · let o₀ := out.comp (LinearMap.inl K B S)
     let o₁ := out.comp (LinearMap.inr K B S)
@@ -217,11 +218,46 @@ theorem exists_erk_feedback_extension (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T :
     congr 1
     exact Prod.ext (by simp) (by simp)
 
+theorem exists_erk_feedback_extension (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T : S→ₗ[K] S)
+    (X : S→ₗ[K] (Fin q→K)) (E : (Fin q→K)→ₗ[K] S) (hS : IsSampler (p-1) X E)
+    (A : Matrix (Fin s) (Fin s) K) (hA : ∀ i j,i≤ j→ A i j=0)
+    (hOut : ∀ out : B→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
+      b ⬝ᵥΦ t A=out (algebraWeight D t))
+    (J : ℕ→Ideal S) (hJ0 : J 0=⊤) (hJH : J H=⊥)
+    (hT : ∀ n v,v∈J n→ T v∈J (n+1)) :
+    ∃ A' : Matrix (Fin (s+(H+1)*q)) (Fin (s+(H+1)*q)) K,
+      (∀ i j,i≤ j→ A' i j=0) ∧
+      ∀ out : (B×S)→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
+        b ⬝ᵥΦ t A'=out (algebraWeight (feedbackOp D G T) t) :=
+  exists_feedback_extension (· ≤ ·) (fun _ _ h => h) D G T X E hS A hA hOut J hJ0 hJH hT
+
 section Perfect
 variable [Infinite K] [PerfectField K] [FiniteDimensional K S] [Nontrivial S]
 
 /-- Uniform linear overhead for every bounded-nilpotence downstream
 operator, even when driven by an upstream algebra of unbounded height. -/
+theorem exists_feedback_linear_overhead (r : ℕ → ℕ → Prop)
+    (hr : ∀ a b, r a b → a ≤ b) (H : ℕ) :
+    ∃ c : ℕ,0<c ∧ ∀ (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T : S→ₗ[K] S)
+      (p : ℕ) (hp : 0 < p) (s : ℕ) (A : Matrix (Fin s) (Fin s) K),
+      (∀ i j,r i.val j.val → A i j=0) →
+      (∀ out : B→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
+        b ⬝ᵥΦ t A=out (algebraWeight D t)) →
+      (∃ J : ℕ→Ideal S,J 0=⊤ ∧ J H=⊥ ∧ ∀ n v,v∈J n→ T v∈J (n+1)) →
+      ∃ A' : Matrix (Fin (s+c*p)) (Fin (s+c*p)) K,
+        (∀ i j,r i.val j.val → A' i j=0) ∧
+        ∀ out : (B×S)→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
+          b ⬝ᵥΦ t A'=out (algebraWeight (feedbackOp D G T) t) := by
+  obtain ⟨c,hc,hs⟩:=exists_linear_sampler (K:=K) (B:=S)
+  refine ⟨(H+1)*c,Nat.mul_pos (Nat.succ_pos _) hc,fun D G T p hp s A hA hout hJ=>?_⟩
+  obtain ⟨J,hJ0,hJH,hT⟩:=hJ
+  obtain ⟨X,E,hS⟩:=hs (p-1)
+  have hsize : p-1+1=p := by omega
+  have hcard : s+((H+1)*c)*p=s+(H+1)*(c*(p-1+1)) := by rw [hsize,Nat.mul_assoc]
+  rw [hcard]
+  exact exists_feedback_extension r hr D G T X E hS A hA hout J hJ0 hJH hT
+
+
 theorem exists_erk_feedback_linear_overhead (H : ℕ) :
     ∃ c : ℕ,0<c ∧ ∀ (D : B→ₗ[K] B) (G : B→ₗ[K] S) (T : S→ₗ[K] S)
       (p : ℕ) (hp : 0 < p) (s : ℕ) (A : Matrix (Fin s) (Fin s) K),
@@ -232,16 +268,8 @@ theorem exists_erk_feedback_linear_overhead (H : ℕ) :
       ∃ A' : Matrix (Fin (s+c*p)) (Fin (s+c*p)) K,
         (∀ i j,i≤ j→ A' i j=0) ∧
         ∀ out : (B×S)→ₗ[K] K,∃ b,∀ t : FiniteRootedTree,t.order.val≤p→
-          b ⬝ᵥΦ t A'=out (algebraWeight (feedbackOp D G T) t) := by
-  obtain ⟨c,hc,hs⟩:=exists_linear_sampler (K:=K) (B:=S)
-  refine ⟨(H+1)*c,Nat.mul_pos (Nat.succ_pos _) hc,fun D G T p hp s A hA hout hJ=>?_⟩
-  obtain ⟨J,hJ0,hJH,hT⟩:=hJ
-  obtain ⟨X,E,hS⟩:=hs (p-1)
-  have hsize : p-1+1=p := by omega
-  have hcard : s+((H+1)*c)*p=s+(H+1)*(c*(p-1+1)) := by rw [hsize,Nat.mul_assoc]
-  rw [hcard]
-  exact exists_erk_feedback_extension D G T X E hS A hA hout J hJ0 hJH hT
-
+          b ⬝ᵥΦ t A'=out (algebraWeight (feedbackOp D G T) t) :=
+  exists_feedback_linear_overhead (· ≤ ·) (fun _ _ h => h) H
 
 theorem feedbackOp_sub_scalar (D : B→ₗ[K] B) (G : B→ₗ[K] S)
     (T : S→ₗ[K] S) (a : K) :

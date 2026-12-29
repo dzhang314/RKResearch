@@ -1,0 +1,18 @@
+p=1, ring=Qloc, q=None, stages=1, grid coordinates=1
+p=4, ring=Qloc, q=None, stages=8, grid coordinates=64
+p=5, ring=Qloc, q=None, stages=17, grid coordinates=289
+p=6, ring=Qloc, q=None, stages=37, grid coordinates=1369
+p=7, ring=Qloc, q=None, stages=85, grid coordinates=7225
+p=2, ring=Z/4, q=None, stages=2, grid coordinates=4
+p=3, ring=Z/9, q=None, stages=4, grid coordinates=16
+p=5, ring=Z/25, q=None, stages=17, grid coordinates=289
+p=6, ring=Z/49, q=None, stages=37, grid coordinates=1369
+p=5, ring=Z/35, q=None, stages=17, grid coordinates=289
+p=5, ring=Z/385, q=None, stages=17, grid coordinates=289
+p=7, ring=Z/121, q=None, stages=85, grid coordinates=7225
+p=6, ring=Z/2, q=2, stages=14, grid coordinates=196
+p=7, ring=Z/2, q=2, stages=26, grid coordinates=676
+p=6, ring=Z/3, q=3, stages=29, grid coordinates=841
+p=7, ring=Z/3, q=3, stages=63, grid coordinates=3969
+p=6, ring=Z/5, q=5, stages=36, grid coordinates=1296
+p=4, ring=(Z/4)[z]/(z^2+z+1), noninteger grid, 3! nonunit, stages=8, three diagonals

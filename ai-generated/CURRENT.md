@@ -89,6 +89,14 @@ minimum stage counts below.
   fields, reduced positive-multiplicity tree signatures characterize
   that module exactly, and the count of actual signatures is its
   dimension; both assertions are Lean-certified.
+  The same tensor proof now works over rings with a unit-separated
+  interpolation grid (in particular when \((p-1)!\) is a unit) and
+  certifies the full ordinary-tree prefix module and its universal
+  width lower bound. A new [height-ordered Newton-grid construction](research/rk-universal-height-grid/README.md)
+  attains the exact ordinary-tree count **over any such nonzero ring**,
+  not only fields or semilocal rings. Its lower-set determinant and
+  abstract chronological assembly are Lean-certified; the tree
+  combinatorial specialization is written and exactly replayed.
 - For a fixed minimal **nonsplit** finite-dimensional algebra over an
   infinite perfect field, prefix width is linear for unrestricted
   RK, and lies between \(\Omega(p)\) and \(O(p\log p)\) for triangular

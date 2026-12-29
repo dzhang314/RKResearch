@@ -8,17 +8,19 @@ open scoped BigOperators Matrix Classical Polynomial
 noncomputable section
 variable {K : Type*} [Field K] {d : ℕ}
 
-/-- Tensor-product interpolation separates all coordinatewise bounded
-coefficient families. No derivative, factorial or separability is used. -/
-theorem grid_injective {ι : Type*} [Fintype ι]
-    (x : Fin d→K) (hx : Function.Injective x)
-    (c : (ι→Fin d)→K)
-    (hz : ∀ z : ι→Fin d, (∑ a,c a*∏ i,x (z i)^(a i).val)=0) :
-    c=0 := by
+section Ring
+variable {R : Type*} [CommRing R]
+
+/-- Tensor Vandermonde inverse over a commutative ring, requiring only
+that the univariate determinant be a unit. -/
+theorem grid_tensor_delta {ι : Type*} [Fintype ι]
+    (x : Fin d → R) (hx : IsUnit (Matrix.vandermonde x).det) :
+    ∃ W : (ι → Fin d) → (ι → Fin d) → R, ∀ a b,
+      (∑ z, W a z * (∏ i, x (z i)^(b i).val)) = if a=b then 1 else 0 := by
   classical
   let W := (Matrix.vandermonde x)⁻¹
   have hV : W * Matrix.vandermonde x=1 := Matrix.nonsing_inv_mul (Matrix.vandermonde x)
-    (isUnit_iff_ne_zero.mpr (Matrix.det_vandermonde_ne_zero_iff.mpr hx))
+    hx
   have hδ (a b : Fin d) : (∑ j,W a j*x j^b.val)=if a=b then 1 else 0 := by
     have h := congrFun (congrFun hV a) b
     simpa [Matrix.mul_apply,Matrix.vandermonde,Matrix.one_apply] using h
@@ -36,13 +38,36 @@ theorem grid_injective {ι : Type*} [Fintype ι]
         exact h (funext hn)
       obtain ⟨i,hi⟩:=hh
       exact Finset.prod_eq_zero (Finset.mem_univ i) (by simp [hi])
+  exact ⟨fun a z => ∏ i, W (a i) (z i),hprod⟩
+
+/-- Tensor rows span all bounded exponent profiles even over rings
+with zero divisors, provided the Vandermonde determinant is a unit. -/
+theorem grid_rows_surjective_unit {ι : Type*} [Fintype ι]
+    (x : Fin d → R) (hx : IsUnit (Matrix.vandermonde x).det) (f : (ι → Fin d) → R) :
+    ∃ w : (ι → Fin d) → R, ∀ a : ι → Fin d,
+      (∑ z, w z * ∏ i, x (z i)^(a i).val) = f a := by
+  classical
+  obtain ⟨W,hW⟩ := grid_tensor_delta (ι:=ι) x hx
+  refine ⟨fun z => ∑ b, f b * W b z,fun a => ?_⟩
+  simp_rw [Finset.sum_mul,mul_assoc]
+  rw [Finset.sum_comm]
+  simp_rw [←Finset.mul_sum,hW]
+  simp
+
+theorem grid_injective_unit {ι : Type*} [Fintype ι]
+    (x : Fin d → R) (hx : IsUnit (Matrix.vandermonde x).det)
+    (c : (ι → Fin d) → R)
+    (hz : ∀ z : ι → Fin d, (∑ a,c a*∏ i,x (z i)^(a i).val)=0) :
+    c=0 := by
+  classical
+  obtain ⟨W,hprod⟩ := grid_tensor_delta (ι:=ι) x hx
   funext a
   change c a=0
   calc
     c a = ∑ b,c b*(if a=b then 1 else 0) := by simp
-    _ = ∑ b,c b*(∑ z : ι→Fin d,(∏ i,W (a i) (z i))*(∏ i,x (z i)^(b i).val)) := by
+    _ = ∑ b,c b*(∑ z : ι→Fin d,W a z*(∏ i,x (z i)^(b i).val)) := by
       simp_rw [hprod]
-    _ = ∑ z : ι→Fin d,(∏ i,W (a i) (z i))*(∑ b,c b*∏ i,x (z i)^(b i).val) := by
+    _ = ∑ z : ι→Fin d,W a z*(∑ b,c b*∏ i,x (z i)^(b i).val) := by
       simp_rw [Finset.mul_sum]
       rw [Finset.sum_comm]
       apply Finset.sum_congr rfl
@@ -51,26 +76,35 @@ theorem grid_injective {ι : Type*} [Fintype ι]
       intro b _
       ring
     _ = 0 := by simp [hz]
-/-- The rows of the tensor grid realize every prescribed coefficient
-profile on the bounded exponent vectors by a linear combination.
-This is the transpose of the same interpolation test, not a second
-Vandermonde argument. -/
+
+/-- Pairwise unit differences suffice for a Vandermonde unit determinant. -/
+theorem vandermonde_det_unit_of_differences (x : Fin d → R)
+    (hx : ∀ i j, i ≠ j → IsUnit (x j-x i)) : IsUnit (Matrix.vandermonde x).det := by
+  rw [Matrix.det_vandermonde,IsUnit.prod_univ_iff]
+  intro i
+  rw [IsUnit.prod_iff]
+  intro j hj
+  exact hx i j (ne_of_lt (Finset.mem_Ioi.mp hj))
+
+end Ring
+
+/-- Tensor-product interpolation separates all coordinatewise bounded
+coefficient families. No derivative, factorial or separability is used. -/
+theorem grid_injective {ι : Type*} [Fintype ι]
+    (x : Fin d→K) (hx : Function.Injective x)
+    (c : (ι→Fin d)→K)
+    (hz : ∀ z : ι→Fin d, (∑ a,c a*∏ i,x (z i)^(a i).val)=0) :
+    c=0 :=
+  grid_injective_unit x (isUnit_iff_ne_zero.mpr
+    (Matrix.det_vandermonde_ne_zero_iff.mpr hx)) c hz
+
+/-- The transpose of the same tensor interpolation over a field. -/
 theorem grid_rows_surjective {ι : Type*} [Fintype ι]
     (x : Fin d → K) (hx : Function.Injective x) (f : (ι → Fin d) → K) :
     ∃ w : (ι → Fin d) → K, ∀ a : ι → Fin d,
-      (∑ z, w z * ∏ i, x (z i)^(a i).val) = f a := by
-  classical
-  let M : Matrix (ι → Fin d) (ι → Fin d) K :=
-    fun z a => ∏ i, x (z i)^(a i).val
-  have hinj : Function.Injective M.mulVec := by
-    intro u v h
-    have hzero : M *ᵥ (u-v) = 0 := by rw [Matrix.mulVec_sub,h,sub_self]
-    have hz (z : ι → Fin d) : (∑ a, (u-v) a * ∏ i, x (z i)^(a i).val) = 0 := by
-      simpa [M,Matrix.mulVec,dotProduct,mul_comm] using congrFun hzero z
-    exact sub_eq_zero.mp (grid_injective x hx (u-v) hz)
-  obtain ⟨w,hw⟩ := Matrix.vecMul_surjective_iff_isUnit.mpr
-    (Matrix.mulVec_injective_iff_isUnit.mp hinj) f
-  exact ⟨w,fun a => by simpa [M,Matrix.vecMul,dotProduct] using congrFun hw a⟩
+      (∑ z, w z * ∏ i, x (z i)^(a i).val) = f a :=
+  grid_rows_surjective_unit x (isUnit_iff_ne_zero.mpr
+    (Matrix.det_vandermonde_ne_zero_iff.mpr hx)) f
 
 /-- Grid evaluation detects every coefficient of an M-adic normal form,
 provided the chosen coefficient representatives have nonzero residue

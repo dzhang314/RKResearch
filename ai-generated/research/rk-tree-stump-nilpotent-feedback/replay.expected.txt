@@ -1,0 +1,6 @@
+Exact dual-number multiproduct coordinate checks: 630
+Persistent nonsplit p=3: 12 stages, 4 trees, three common diagonals
+Persistent nonsplit p=5: 20 stages, 17 trees, three common diagonals
+Persistent nonsplit p=7: 28 stages, 85 trees, three common diagonals
+Persistent nonsplit p=9: 36 stages, 486 trees, three common diagonals
+Nilpotent-feedback algebra-coordinate checks: 5328

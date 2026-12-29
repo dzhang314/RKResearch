@@ -1,0 +1,6 @@
+module
+import RKCert.ReviewedNative.MultiproductSampler
+#print axioms RKResearch.Certified.MultiproductSampler.product_filtered
+#print axioms RKResearch.Certified.MultiproductSampler.exists_cover_sections
+#print axioms RKResearch.Certified.MultiproductSampler.exists_linear_sampler_of_simple_residues
+#print axioms RKResearch.Certified.MultiproductSampler.exists_linear_sampler

@@ -1,0 +1,34 @@
+module
+import RKCert.ReviewedNative.DyadicSampling
+#print axioms RKResearch.Certified.ChronologicalSampling.reconstruct
+#print axioms RKResearch.Certified.ChronologicalSampling.stageMatrix
+#print axioms RKResearch.Certified.ChronologicalSampling.stageMatrix_action
+#print axioms RKResearch.Certified.ChronologicalSampling.stageMatrix_strict
+#print axioms RKResearch.Certified.ChronologicalSampling.batch_stageWeight
+#print axioms RKResearch.Certified.ChronologicalSampling.reconstruct_stageWeight
+#print axioms RKResearch.Certified.ChronologicalSampling.exists_erk_from_schedule
+#print axioms RKResearch.Certified.ChronologicalSampling.bandBatch
+#print axioms RKResearch.Certified.ChronologicalSampling.bandBatch_spec
+#print axioms RKResearch.Certified.ChronologicalSampling.scheduled
+#print axioms RKResearch.Certified.ChronologicalSampling.scheduled_zero
+#print axioms RKResearch.Certified.ChronologicalSampling.scheduled_band
+#print axioms RKResearch.Certified.ChronologicalSampling.scheduled_sum
+#print axioms RKResearch.Certified.ChronologicalSampling.exists_erk_from_periodic_bands
+#print axioms RKResearch.Certified.DyadicBudget.budget
+#print axioms RKResearch.Certified.DyadicBudget.two_le_budget
+#print axioms RKResearch.Certified.DyadicBudget.budget_even
+#print axioms RKResearch.Certified.DyadicBudget.budget_odd
+#print axioms RKResearch.Certified.DyadicBudget.budget_zero
+#print axioms RKResearch.Certified.DyadicBudget.pow_le_budget
+#print axioms RKResearch.Certified.DyadicBudget.sum_range_even_odd
+#print axioms RKResearch.Certified.DyadicBudget.budget_sum
+#print axioms RKResearch.Certified.DyadicSampling.restrictSample
+#print axioms RKResearch.Certified.DyadicSampling.degree
+#print axioms RKResearch.Certified.DyadicSampling.one_le_degree
+#print axioms RKResearch.Certified.DyadicSampling.degree_succ
+#print axioms RKResearch.Certified.DyadicSampling.upper_degree_le
+#print axioms RKResearch.Certified.DyadicSampling.lower_degree_le
+#print axioms RKResearch.Certified.DyadicSampling.telescope
+#print axioms RKResearch.Certified.DyadicSampling.batch_card_sum
+#print axioms RKResearch.Certified.DyadicSampling.exists_erk_dyadic
+#print axioms RKResearch.Certified.DyadicSampling.exists_sdirk_dyadic

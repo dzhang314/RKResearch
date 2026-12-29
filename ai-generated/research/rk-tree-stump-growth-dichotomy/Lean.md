@@ -113,3 +113,11 @@ mechanism is formalized in RootDegreeSampling.lean and the complete
 schedule is independently replayed in exact rational arithmetic.
 The lower bound remains linear; the full scheduled construction
 is still a written proof.
+
+The full scheduled construction and power-of-two width count
+are now also certified, conditional on nested linear-sized samplers
+(ChronologicalSampling.lean, DyadicBudget.lean, DyadicSampling.lean).
+For monogenic finite algebras UnivariateDyadic.lean constructs these
+samplers over any infinite field, including imperfect fields.
+For general finite algebras the directional-jet sampling argument
+remains written mathematics.

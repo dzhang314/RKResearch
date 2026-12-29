@@ -121,18 +121,19 @@ minimum stage counts below.
   special cases in those packets are written and exactly replayed.
 
 - [Local and semilocal width](research/rk-universal-local-ring-width/README.md):
-  a written argument gives sharp universal width equal to the maximum
-  residue-module dimension of the finitely generated feasible module.
-  The key polynomial congruence that allows semilocal patching without
-  a Noetherian assumption is Lean-certified. Exact low-order
+  the [local-ring theorem](research/rk-universal-local-ring-width/LEAN.md)
+  is Lean-certified: the sharp universal width is the intrinsic residue-module
+  dimension of the finitely generated feasible module, for ERK, DIRK and
+  every prescribed common diagonal. The semilocal extension is written;
+  the finite simultaneous polynomial patching lemma is Lean-certified. Exact low-order
   decompositions give the order-three Boolean-defect ideal as the
   only extra constraint, and the square-zero rings of residue
   field F2 and radical dimension r have exact universal width r+3.
   A polynomial ring in infinitely many indeterminates over F2 has
   no finite universal matrix even at order three: its defect ideal
   is not finitely generated. Those order-three results are native;
-  the order-four decomposition and general local/semilocal
-  construction are written.
+  the order-four decomposition and the remaining semilocal localization
+  assembly are written.
 
 The general recurrent nonsplit triangular case remains open. The
 finite-stage classical real intervals ERK12 19–20, DIRK14 20–21

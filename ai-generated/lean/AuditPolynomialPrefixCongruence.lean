@@ -10,3 +10,6 @@ import RKCert.ReviewedNative.PolynomialPrefixCongruence
 #print axioms RKResearch.Certified.PolynomialPrefixCongruence.stagePencil_constant
 #print axioms RKResearch.Certified.PolynomialPrefixCongruence.stagePencil_expand
 #print axioms RKResearch.Certified.PolynomialPrefixCongruence.stage_prefix_congruence
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.stage_prefix_congruence_sum
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.powered_selector
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.patch_stage_prefixes

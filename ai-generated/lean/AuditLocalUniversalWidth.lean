@@ -1,0 +1,15 @@
+module
+import RKCert.ReviewedNative.LocalUniversalWidth
+#print axioms RKResearch.Certified.LocalPrefixBasis.extend_with_generators
+#print axioms RKResearch.Certified.LocalUniversalWidth.stageInModule
+#print axioms RKResearch.Certified.LocalUniversalWidth.stageResidue
+#print axioms RKResearch.Certified.LocalUniversalWidth.rootInModule
+#print axioms RKResearch.Certified.LocalUniversalWidth.rootResidue
+#print axioms RKResearch.Certified.LocalUniversalWidth.span_in_module_iff
+#print axioms RKResearch.Certified.LocalUniversalWidth.stage_span_iff
+#print axioms RKResearch.Certified.LocalUniversalWidth.root_span
+#print axioms RKResearch.Certified.LocalUniversalWidth.restrict_stage
+#print axioms RKResearch.Certified.LocalUniversalWidth.optimal_step
+#print axioms RKResearch.Certified.LocalUniversalWidth.exists_optimal_erk
+#print axioms RKResearch.Certified.LocalUniversalWidth.universal_lower
+#print axioms RKResearch.Certified.LocalUniversalWidth.exists_optimal_sdirk

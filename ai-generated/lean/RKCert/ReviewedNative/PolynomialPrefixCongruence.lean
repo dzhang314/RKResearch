@@ -154,6 +154,82 @@ theorem stage_prefix_congruence (A B : Matrix ι ι R) (i : ι) (d : ℕ)
   exact polynomial_value_congruence b I hb _ d _ c (stagePrefix_mem A i _)
     (fun j hj => (h j) ▸ stagePrefix_mem (A+b^j • B) i _)
 
+
+/-- Any finite sum of independently powered ideal perturbations gives
+the same module-valued congruence. -/
+theorem stage_prefix_congruence_sum {J : Type*} (S : Finset J)
+    (A : Matrix ι ι R) (B : J → Matrix ι ι R) (a : J → R)
+    (i : ι) (d : ℕ) (I : Ideal R) (ha : ∀ j∈S,a j∈I) :
+    stagePrefix (A+∑ j∈S,(a j)^d • B j) i (d+1)-stagePrefix A i (d+1) ∈
+      I • feasible R (d+1) := by
+  classical
+  induction S using Finset.induction_on with
+  | empty => simp
+  | @insert j S hj ih =>
+    let C := A+∑ k∈S,(a k)^d • B k
+    have hC := ih (fun k hk => ha k (Finset.mem_insert_of_mem hk))
+    have hstep := stage_prefix_congruence C (B j) i d I (a j) (ha j (Finset.mem_insert_self _ _))
+    have hsum := (I • feasible R (d+1)).add_mem hstep hC
+    change (stagePrefix (C+(a j)^d • B j) i (d+1)-stagePrefix C i (d+1))+
+      (stagePrefix C i (d+1)-stagePrefix A i (d+1)) ∈ _ at hsum
+    rw [sub_add_sub_cancel] at hsum
+    rw [Finset.sum_insert hj]
+    have he : A+((a j)^d • B j+∑ k∈S,(a k)^d • B k)=C+(a j)^d • B j := by
+      dsimp [C]; abel
+    rw [he]
+    exact hsum
+
+/-- A polynomial-like selector divisible by x^d whose complement
+is divisible by (1-x)^d. This is simply coprimality of the two powers. -/
+theorem powered_selector (x : R) (d : ℕ) :
+    ∃ a b : R, x^d*a+(1-x)^d*b=1 := by
+  have h : IsCoprime x (1-x) := ⟨1,1,by ring⟩
+  obtain ⟨a,b,hab⟩ := h.pow (m:=d) (n:=d)
+  exact ⟨a,b,by simpa [mul_comm] using hab⟩
+
+/-- Simultaneously patch a finite family of matrices of the same
+width. Idempotent residues of the selectors can be supplied by CRT.
+The conclusion is agreement in the intrinsic feasible module, not
+only agreement of the ambient coordinates. -/
+theorem patch_stage_prefixes {J : Type*} [Fintype J]
+    (A : J → Matrix ι ι R) (I : J → Ideal R) (e : J → R) (d : ℕ)
+    (he0 : ∀ i j,i≠j → e j∈I i) (he1 : ∀ i,1-e i∈I i) :
+    ∃ B : Matrix ι ι R,
+      (∀ i j,(∀ k,A k i j=0) → B i j=0) ∧
+      ∀ k i,stagePrefix B i (d+1)-stagePrefix (A k) i (d+1) ∈
+        I k • feasible R (d+1) := by
+  classical
+  choose u v h using fun k => powered_selector (e k) d
+  -- Scalar multiplication binds more tightly than multiplication;
+  -- explicitly use the product coefficient in the matrix sum.
+  let B' : Matrix ι ι R := ∑ k,((e k)^d*u k) • A k
+  refine ⟨B',?_,fun k i => ?_⟩
+  · intro i j hz
+    simp [B',Matrix.sum_apply,Matrix.smul_apply,hz]
+  · let b (j : J) := if j=k then 1-e k else e j
+    let C (j : J) : Matrix ι ι R := if j=k then (-v k) • A k else u j • A j
+    have hb (j : J) : b j∈I k := by
+      by_cases hj : j=k
+      · simp [b,hj,he1]
+      · simp [b,hj,he0 k j (Ne.symm hj)]
+    have hp (j : J) : ((e j)^d*u j) • A j =
+        (if j=k then A k else 0)+(b j)^d • C j := by
+      by_cases h' : j=k
+      · subst j
+        simp only [if_pos rfl,b,C,←mul_smul]
+        have hh : (e k)^d*u k=1+(1-e k)^d*(-v k) := by
+          have h' := eq_sub_of_add_eq (h k)
+          rw [h']
+          ring
+        rw [hh,add_smul,one_smul]; simp
+      · simp [h',b,C,mul_smul]
+    have he : B'=A k+∑ j,(b j)^d • C j := by
+      dsimp only [B']
+      simp_rw [hp,Finset.sum_add_distrib]
+      simp
+    rw [he]
+    exact stage_prefix_congruence_sum Finset.univ (A k) C b i d (I k) (fun j _ => hb j)
+
 end Tableau
 
 end

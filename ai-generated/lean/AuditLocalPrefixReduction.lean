@@ -1,0 +1,14 @@
+module
+import RKCert.ReviewedNative.LocalPrefixReduction
+#print axioms RKResearch.Certified.LocalPrefixReduction.K
+#print axioms RKResearch.Certified.LocalPrefixReduction.Q
+#print axioms RKResearch.Certified.LocalPrefixReduction.reduce
+#print axioms RKResearch.Certified.LocalPrefixReduction.reduce_surjective
+#print axioms RKResearch.Certified.LocalPrefixReduction.span_reduce_iff
+#print axioms RKResearch.Certified.LocalPrefixReduction.descended
+#print axioms RKResearch.Certified.LocalPrefixReduction.descended_reduce
+#print axioms RKResearch.Certified.LocalPrefixReduction.descended_surjective
+#print axioms RKResearch.Certified.LocalPrefixReduction.restrictFeasible
+#print axioms RKResearch.Certified.LocalPrefixReduction.restrictFeasible_surjective
+#print axioms RKResearch.Certified.LocalPrefixReduction.PrefixReduction
+#print axioms RKResearch.Certified.LocalPrefixReduction.prefix_reduction_surjective

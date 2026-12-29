@@ -1,5 +1,5 @@
 module
-import RKCert.ReviewedNative.PrescribedTreeStump
+import RKCert.ReviewedNative.FinitePrefix
 
 #print axioms RKResearch.Certified.SplitCoordinateAlgebra.exists_indicator
 #print axioms RKResearch.Certified.SplitCoordinateAlgebra.eq_top_of_separates
@@ -115,3 +115,10 @@ import RKCert.ReviewedNative.PrescribedTreeStump
 #print axioms RKResearch.Certified.PrescribedTreeStump.shortSeries_column_zero
 #print axioms RKResearch.Certified.PrescribedTreeStump.shortSeries_rank_two
 #print axioms RKResearch.Certified.PrescribedTreeStump.shortSeries_not_realizable
+#print axioms RKResearch.Certified.FinitePrefix.moment
+#print axioms RKResearch.Certified.FinitePrefix.moment_reweight
+#print axioms RKResearch.Certified.FinitePrefix.moment_zero_of_successors
+#print axioms RKResearch.Certified.FinitePrefix.cardinal_nonzero_nodes_ge
+#print axioms RKResearch.Certified.FinitePrefix.shortSeries_nonzero_nodes_ge
+#print axioms RKResearch.Certified.FinitePrefix.shortSeries_stages_ge
+#print axioms RKResearch.Certified.FinitePrefix.shortSeries_erk_stages_ge

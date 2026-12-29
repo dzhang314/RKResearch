@@ -56,12 +56,29 @@ kernel-checked on Lean 4.34.1, 4.36.0, and 4.37.1.
   module over every quotient of the integers, with no unit or
   characteristic assumption.
 
-Audit entry points: `AuditIntegerNewtonDifference.lean`,
-`AuditIntegerNewtonMatrix.lean`, and `AuditIntegerNewtonTree.lean`.
+- `DiagonalResidueRank.finrank_live`: for a surjective diagonal
+  presentation of a module, the intrinsic residue basis consists
+  exactly of the coordinates whose annihilator is contained in the
+  maximal ideal. This accounts for nonzero nonfree cyclic summands.
+- `IntegerNewtonResidue.quotient_residue_rank`: the mapped unimodular
+  symmetry factorization gives precisely that diagonal presentation
+  for the feasible prefix module over any quotient of the integers.
+- `IntegerNewtonZModWidth.ann_at_prime_iff`,
+  `primeCount_eq_rank`, `width_eq_valuationWidth`,
+  `valuation_exact_erk`, `valuation_lower`,
+  `valuation_exact_sdirk`: the maximal ideals of the integer
+  residue ring are indexed by the prime divisors of its modulus.
+  At each prime the surviving coordinates are exactly those whose
+  symmetry factor is not divisible by its full prime-power part.
+  Hence the sharp universal width is the maximum of the valuation
+  counts, for explicit tableaux and tableaux with any prescribed
+  common diagonal; the lower bound holds for all stage matrices.
 
-The integral factorization and universal-generation theorems and
-their transfer to integer quotients are now native. The remaining
-formal work is the general binomial-ring reconstruction and the
-identification of each residue dimension with the valuation count
-in the sharp semilocal width formula. The latter numerical count
-remains written and independently replayed, not yet native.
+Audit entry points: `AuditIntegerNewtonDifference.lean`,
+`AuditIntegerNewtonMatrix.lean`, `AuditIntegerNewtonTree.lean`,
+and `AuditIntegerNewtonZModWidth.lean`.
+
+The integral factorization and universal-generation theorems,
+transfer to integer quotients, and exact minimum-width valuation
+formula are now native. The general binomial-ring reconstruction
+remains written and replayed.

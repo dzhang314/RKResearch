@@ -150,10 +150,13 @@ minimum stage counts below.
   of the number of trees whose symmetry-factor ell-adic valuation
   is smaller than the valuation of n. The full canonical integral
   tableau, tree symmetry factorization, exact universal generation
-  over Z and transfer to every integer quotient are now
+  over Z, transfer to every integer quotient, and the exact sharp
+  valuation width formula are now
   [Lean-certified](research/rk-integer-universal-tree-basis/LEAN.md).
-  The binomial-ring generalization and sharp residue valuation count
-  remain mathematical.
+  The lower bound applies to arbitrary stage matrices, and the
+  matching upper bound is attained by ERK and by a common diagonal
+  prescribed in advance. The binomial-ring generalization remains
+  mathematical.
   Independent integer replay through cutoff nine checks 285,164
   transformed entries and the signed Newton identity, along with
   finite-field normalization and independent lattice-index checks.

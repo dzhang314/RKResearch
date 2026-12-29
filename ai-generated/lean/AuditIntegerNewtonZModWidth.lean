@@ -1,0 +1,26 @@
+module
+import RKCert.ReviewedNative.IntegerNewtonZModWidth
+open RKResearch.Certified
+#print axioms DiagonalResidueRank.coeff_mem_ideal
+#print axioms DiagonalResidueRank.lift_ideal_multiple
+#print axioms DiagonalResidueRank.dead_row
+#print axioms DiagonalResidueRank.live_span
+#print axioms DiagonalResidueRank.live_independent
+#print axioms DiagonalResidueRank.finrank_live
+#print axioms IntegerNewtonResidue.mapped_matrix_kernel
+#print axioms IntegerNewtonResidue.quotientRows_surjective
+#print axioms IntegerNewtonResidue.quotientRows_kernel
+#print axioms IntegerNewtonResidue.quotient_residue_rank
+#print axioms IntegerNewtonZModWidth.prime_of_pd
+#print axioms IntegerNewtonZModWidth.dvd_of_pd
+#print axioms IntegerNewtonZModWidth.primeIdeal_maximal
+#print axioms IntegerNewtonZModWidth.int_surj
+#print axioms IntegerNewtonZModWidth.comap_primeIdeal
+#print axioms IntegerNewtonZModWidth.primeIdeal_injective
+#print axioms IntegerNewtonZModWidth.primeIdeal_all
+#print axioms IntegerNewtonZModWidth.ann_at_prime_iff
+#print axioms IntegerNewtonZModWidth.primeCount_eq_rank
+#print axioms IntegerNewtonZModWidth.width_eq_valuationWidth
+#print axioms IntegerNewtonZModWidth.valuation_exact_erk
+#print axioms IntegerNewtonZModWidth.valuation_lower
+#print axioms IntegerNewtonZModWidth.valuation_exact_sdirk

@@ -1,0 +1,12 @@
+module
+import RKCert.ReviewedNative.PolynomialPrefixCongruence
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.geom_step
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.geom_mem_ideal_smul
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.polynomial_value_congruence
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.pencil_eval
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.pencil_degree
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.tree_pencil_degree
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.tree_pencil_eval
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.stagePencil_constant
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.stagePencil_expand
+#print axioms RKResearch.Certified.PolynomialPrefixCongruence.stage_prefix_congruence

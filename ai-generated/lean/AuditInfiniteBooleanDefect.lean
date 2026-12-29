@@ -1,0 +1,5 @@
+module
+import RKCert.ReviewedNative.InfiniteBooleanDefect
+#print axioms RKResearch.Certified.InfiniteBooleanDefect.const_defect_zero
+#print axioms RKResearch.Certified.InfiniteBooleanDefect.defect_not_fg
+#print axioms RKResearch.Certified.InfiniteBooleanDefect.no_universal_matrix

@@ -1,0 +1,9 @@
+module
+import RKCert.ReviewedNative.SquareZeroUniversalWidth
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.defect_fst_zero
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.inr_mem_defect
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.targetRead_smul
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.targetRead_feasible_surjective
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.universal_width_lower
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.radical_generates_defect
+#print axioms RKResearch.Certified.SquareZeroUniversalWidth.universal_width_upper

@@ -1,0 +1,19 @@
+Z/2: I index=2, J index=2, exact U3/U4 indices=2/8
+Z/3: I index=1, J index=3, exact U3/U4 indices=1/3
+Z/4: I index=2, J index=2, exact U3/U4 indices=2/8
+Z/5: I index=1, J index=1, exact U3/U4 indices=1/1
+Z/6: I index=2, J index=6, exact U3/U4 indices=2/24
+Z/7: I index=1, J index=1, exact U3/U4 indices=1/1
+Z/8: I index=2, J index=2, exact U3/U4 indices=2/8
+Z/9: I index=1, J index=3, exact U3/U4 indices=1/3
+Z/10: I index=2, J index=2, exact U3/U4 indices=2/8
+Z/11: I index=1, J index=1, exact U3/U4 indices=1/1
+Z/12: I index=2, J index=6, exact U3/U4 indices=2/24
+F2 square-zero radical dimension 0: U3/U4 k-dim 3/5; exact universal widths 3/5
+F2 square-zero radical dimension 1: U3/U4 k-dim 7/13; exact universal widths 4/8
+F2 square-zero radical dimension 2: U3/U4 k-dim 11/21; exact universal widths 5/11
+F2 square-zero radical dimension 3: U3/U4 k-dim 15/29; exact universal widths 6/14
+F2 square-zero radical dimension 4: U3/U4 k-dim 19/37; exact universal widths 7/17
+Four-stage determinant chart checks: 8771
+Exact module-valued polynomial congruence coordinates: 27648
+Z/16, p=3: first-power perturbation by 2 fails the stronger module congruence

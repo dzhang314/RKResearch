@@ -1,0 +1,18 @@
+module
+import RKCert.ReviewedNative.HeightFiltration
+#print axioms RKResearch.Certified.HeightFiltration.weight_mem
+#print axioms RKResearch.Certified.HeightFiltration.heightSpan_zero
+#print axioms RKResearch.Certified.HeightFiltration.heightSpan_anti
+#print axioms RKResearch.Certified.HeightFiltration.mul_mem_high
+#print axioms RKResearch.Certified.HeightFiltration.step_mem
+#print axioms RKResearch.Certified.HeightFiltration.mem_heightIdeal
+#print axioms RKResearch.Certified.HeightFiltration.heightIdeal_succ
+#print axioms RKResearch.Certified.HeightFiltration.heightSpan_stable
+#print axioms RKResearch.Certified.HeightFiltration.heightSpan_stable_at_dim
+#print axioms RKResearch.Certified.HeightFiltration.heightSpan_eventual
+#print axioms RKResearch.Certified.HeightFiltration.heightSpan_zero_iff_bounded
+#print axioms RKResearch.Certified.HeightFiltration.output_height_iff
+#print axioms RKResearch.Certified.HeightFiltration.exists_erk_linear_on_annihilator
+#print axioms RKResearch.Certified.HeightFiltration.exists_sdirk_linear_on_shifted_annihilator
+#print axioms RKResearch.Certified.HeightFiltration.exists_erk_linear_of_zero_persistent
+#print axioms RKResearch.Certified.HeightFiltration.exists_erk_linear_of_exposed_split

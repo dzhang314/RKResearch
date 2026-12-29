@@ -1,0 +1,6 @@
+Height truncation stage-coordinate checks: 84000
+Split extension p=3: 26 stages, 4 trees, three diagonal shifts
+Split extension p=5: 46 stages, 17 trees, three diagonal shifts
+Split extension p=7: 66 stages, 85 trees, three diagonal shifts
+Split extension algebra-coordinate checks: 1590
+Persistent-height ideal dimensions: [5, 4, 2, 2, 2, 2]

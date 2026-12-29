@@ -51,6 +51,27 @@ theorem grid_injective {ι : Type*} [Fintype ι]
       intro b _
       ring
     _ = 0 := by simp [hz]
+/-- The rows of the tensor grid realize every prescribed coefficient
+profile on the bounded exponent vectors by a linear combination.
+This is the transpose of the same interpolation test, not a second
+Vandermonde argument. -/
+theorem grid_rows_surjective {ι : Type*} [Fintype ι]
+    (x : Fin d → K) (hx : Function.Injective x) (f : (ι → Fin d) → K) :
+    ∃ w : (ι → Fin d) → K, ∀ a : ι → Fin d,
+      (∑ z, w z * ∏ i, x (z i)^(a i).val) = f a := by
+  classical
+  let M : Matrix (ι → Fin d) (ι → Fin d) K :=
+    fun z a => ∏ i, x (z i)^(a i).val
+  have hinj : Function.Injective M.mulVec := by
+    intro u v h
+    have hzero : M *ᵥ (u-v) = 0 := by rw [Matrix.mulVec_sub,h,sub_self]
+    have hz (z : ι → Fin d) : (∑ a, (u-v) a * ∏ i, x (z i)^(a i).val) = 0 := by
+      simpa [M,Matrix.mulVec,dotProduct,mul_comm] using congrFun hzero z
+    exact sub_eq_zero.mp (grid_injective x hx (u-v) hz)
+  obtain ⟨w,hw⟩ := Matrix.vecMul_surjective_iff_isUnit.mpr
+    (Matrix.mulVec_injective_iff_isUnit.mp hinj) f
+  exact ⟨w,fun a => by simpa [M,Matrix.vecMul,dotProduct] using congrFun hw a⟩
+
 /-- Grid evaluation detects every coefficient of an M-adic normal form,
 provided the chosen coefficient representatives have nonzero residue
 unless they are zero. This is the algebraic heart of the local cover. -/

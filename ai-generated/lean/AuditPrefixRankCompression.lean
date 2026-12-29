@@ -1,0 +1,9 @@
+module
+import RKCert.ReviewedNative.PrefixRankCompression
+#print axioms RKResearch.Certified.Graded.prefix_relation_delete_uniform
+#print axioms RKResearch.Certified.PrefixRankCompression.delete_dependent
+#print axioms RKResearch.Certified.PrefixRankCompression.compress_to_prefix_rank
+#print axioms RKResearch.Certified.PrefixRankCompression.universal_width_lower
+#print axioms RKResearch.Certified.PrefixRankCompression.feasible_fg
+#print axioms RKResearch.Certified.PrefixRankCompression.universal_sdirk_optimal
+#print axioms RKResearch.Certified.PrefixRankCompression.universal_erk_optimal

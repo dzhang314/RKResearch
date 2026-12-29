@@ -45,9 +45,57 @@ private theorem compressed_row_sum (r w v : Fin (n+1) → K) (i : Fin (n+1))
     _ = _ := by
       rw [fill,Fin.sum_univ_succAbove _ i,add_comm]
 
-/-- Redirect a physical stage to earlier coordinates using the same relation
-on every paid true tree column. No restriction is placed on the old weight
-or on the column of the stage being removed. -/
+/-- Redirect a physical stage to earlier coordinates, simultaneously
+for every output and every tree in the prefix. The diagonal entries
+of retained stages are unchanged. -/
+theorem prefix_relation_delete_uniform
+    {A : Matrix (Fin (n+1)) (Fin (n+1)) K}
+    (lower : ∀ i j, i < j → A i j = 0)
+    (r : Fin (n+1) → K) (i : Fin (n+1))
+    (active : r i ≠ 0) (latest : ∀ j, i < j → r j = 0)
+    (rel : ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ p → (∑ j, r j * Φ t A j) = 0) :
+    ∃ B : Matrix (Fin n) (Fin n) K,
+      (∀ j k, j < k → B j k = 0) ∧
+      (∀ j, B j j = A (i.succAbove j) (i.succAbove j)) ∧
+      (∀ t : FiniteRootedTree, (t.order : ℕ) ≤ p → ∀ j, Φ t B j = Φ t A (i.succAbove j)) ∧
+      (∀ b : Fin (n+1) → K, ∃ w : Fin n → K,
+        ∀ t : FiniteRootedTree, (t.order : ℕ) ≤ p → w ⬝ᵥ Φ t B = b ⬝ᵥ Φ t A) := by
+  classical
+  let B : Matrix (Fin n) (Fin n) K :=
+    fun j k => A (i.succAbove j) (i.succAbove k)+A (i.succAbove j) i*replacement r i k
+  have correction (j k : Fin n) (h : j ≤ k) :
+      A (i.succAbove j) i*replacement r i k=0 := by
+    have ord : i.succAbove j ≤ i.succAbove k := (Fin.succAboveOrderEmb i).monotone h
+    by_cases before : i.succAbove j < i
+    · rw [lower _ _ before,zero_mul]
+    · have after : i < i.succAbove j := lt_of_le_of_ne (le_of_not_gt before) (Fin.ne_succAbove i j)
+      rw [replacement,latest _ (after.trans_le ord),mul_zero,mul_zero]
+  have same (t : FiniteRootedTree) (ht : (t.order:ℕ)≤p) (j : Fin n) :
+      Φ t B j=Φ t A (i.succAbove j) := by
+    induction t generalizing j with
+    | leaf => rfl
+    | butcherProduct u v hu hv =>
+      have size : (u.order:ℕ)+(v.order:ℕ)≤p := by
+        simpa only [FiniteRootedTree.order,PNat.add_coe] using ht
+      have up : (u.order:ℕ)≤p := by omega
+      have vp : (v.order:ℕ)≤p := by omega
+      simp only [Φ,Pi.mul_apply,hu up,Matrix.mulVec,dotProduct,hv vp]
+      congr 1
+      exact compressed_row_sum r (A (i.succAbove j)) (Φ v A) i active (rel v vp)
+  refine ⟨B,?_,?_,same,fun b => ?_⟩
+  · intro j k h
+    change A (i.succAbove j) (i.succAbove k)+A (i.succAbove j) i*replacement r i k=0
+    rw [lower _ _ (Fin.strictMono_succAbove i h),correction j k h.le,add_zero]
+  · intro j
+    change A (i.succAbove j) (i.succAbove j)+A (i.succAbove j) i*replacement r i j=_
+    rw [correction j j le_rfl,add_zero]
+  · let w : Fin n → K := fun k => b (i.succAbove k)+b i*replacement r i k
+    refine ⟨w,fun t ht => ?_⟩
+    simp only [dotProduct,same t ht]
+    exact compressed_row_sum r b (Φ t A) i active (rel t ht)
+
+/-- The ordinary explicit-order deletion is a special case of the
+uniform finite-prefix theorem. -/
 theorem finite_tree_relation_delete
     {A : Matrix (Fin (n+1)) (Fin (n+1)) K} {b : Fin (n+1) → K}
     (strict : ∀ i j,i≤j→A i j=0) (ho : HasOrder p A b)
@@ -56,36 +104,16 @@ theorem finite_tree_relation_delete
     (rel : ∀ t : FiniteRootedTree,(t.order:ℕ)≤p → (∑ j,r j * Φ t A j)=0) :
     ∃ B : Matrix (Fin n) (Fin n) K, ∃ w : Fin n → K,
       (∀ i j,i≤j→B i j=0) ∧ HasOrder p B w := by
-  classical
-  let B : Matrix (Fin n) (Fin n) K :=
-    fun j k => A (i.succAbove j) (i.succAbove k)+A (i.succAbove j) i*replacement r i k
-  let w : Fin n → K := fun k => b (i.succAbove k)+b i*replacement r i k
-  refine ⟨B,w,?_,?_⟩
-  · intro j k jk
-    have order : i.succAbove j ≤ i.succAbove k := (Fin.succAboveOrderEmb i).monotone jk
-    change A (i.succAbove j) (i.succAbove k)+A (i.succAbove j) i*replacement r i k=0
-    rw [strict _ _ order,zero_add]
-    by_cases before : i.succAbove j ≤ i
-    · rw [strict _ _ before,zero_mul]
-    · rw [replacement,latest _ ((lt_of_not_ge before).trans_le order),mul_zero,mul_zero]
-  · have same (t : FiniteRootedTree) (ht : (t.order:ℕ)≤p) (j : Fin n) :
-        Φ t B j=Φ t A (i.succAbove j) := by
-      induction t generalizing j with
-      | leaf => rfl
-      | butcherProduct u v hu hv =>
-        have size : (u.order:ℕ)+(v.order:ℕ)≤p := by
-          simpa only [FiniteRootedTree.order,PNat.add_coe] using ht
-        have up : (u.order:ℕ)≤p := by omega
-        have vp : (v.order:ℕ)≤p := by omega
-        simp only [Φ,Pi.mul_apply,hu up,Matrix.mulVec,dotProduct,hv vp]
-        congr 1
-        exact compressed_row_sum r (A (i.succAbove j)) (Φ v A) i active (rel v vp)
-    intro t ht
-    have mass : w ⬝ᵥ Φ t B=b ⬝ᵥ Φ t A := by
-      simp only [dotProduct,same t ht]
-      exact compressed_row_sum r b (Φ t A) i active (rel t ht)
-    change (t.factorial:K)*(w ⬝ᵥ Φ t B)=1
-    rw [mass]
+  obtain ⟨B,hB,hdiag,_,hout⟩ := prefix_relation_delete_uniform
+    (fun i j h => strict i j h.le) r i active latest rel
+  obtain ⟨w,hw⟩ := hout b
+  refine ⟨B,w,?_,fun t ht => ?_⟩
+  · intro j k h
+    rcases lt_or_eq_of_le h with h'|rfl
+    · exact hB _ _ h'
+    · rw [hdiag,strict _ _ le_rfl]
+  · change (t.factorial:K)*(w ⬝ᵥ Φ t B)=1
+    rw [hw t ht]
     exact ho t ht
 
 /-- A proper true tree space on grades through p−1 gives one strict

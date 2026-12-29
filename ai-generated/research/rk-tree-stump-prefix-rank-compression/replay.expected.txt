@@ -1,0 +1,4 @@
+field=Q, tableaux=216, deleted stages=572, coordinate checks=33022
+field=F2, tableaux=216, deleted stages=869, coordinate checks=27769
+field=F3, tableaux=216, deleted stages=663, coordinate checks=31493
+field=F5, tableaux=216, deleted stages=602, coordinate checks=32401

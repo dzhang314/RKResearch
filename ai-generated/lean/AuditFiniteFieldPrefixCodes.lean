@@ -1,0 +1,14 @@
+module
+import RKCert.ReviewedNative.FiniteFieldPrefixCodes
+#print axioms RKResearch.Certified.CoverGrid.grid_rows_surjective
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.pow_reducedExponent
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.rootMonomial_branches
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.rootMonomial_signature
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.feasible_eq_code_range
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.classPull_injective
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.classPull_range
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.feasible_iff_equal_codes
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.finrank_feasible_eq_code_count
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.realizable_iff_equal_codes
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.code_count_upper
+#print axioms RKResearch.Certified.FiniteFieldPrefixCodes.code_count_lower

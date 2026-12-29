@@ -81,6 +81,14 @@ minimum stage counts below.
   [localization theorem](lean/AuditPrefixLocalization.lean) gives
   descent from all maximal localizations; reduction to residue
   fields alone is insufficient.
+  The [chronological rank compression](research/rk-tree-stump-prefix-rank-compression/README.md)
+  now certifies that any lower-triangular tableau can be compressed to
+  its actual finite-prefix output rank while preserving every output
+  and any common diagonal. The sharp universal fixed-matrix width is
+  the dimension of the feasible module over every field. Over finite
+  fields, reduced positive-multiplicity tree signatures characterize
+  that module exactly, and the count of actual signatures is its
+  dimension; both assertions are Lean-certified.
 - For a fixed minimal **nonsplit** finite-dimensional algebra over an
   infinite perfect field, prefix width is linear for unrestricted
   RK, and lies between \(\Omega(p)\) and \(O(p\log p)\) for triangular

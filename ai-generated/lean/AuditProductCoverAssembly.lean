@@ -1,0 +1,9 @@
+module
+import RKCert.ReviewedNative.ProductCoverAssembly
+#print axioms RKResearch.Certified.ProductCoverAssembly.exists_product_cover
+#print axioms RKResearch.Certified.ProductCoverAssembly.finite_product_cover_to_fin
+#print axioms RKResearch.Certified.ProductCoverAssembly.exists_cover_of_local_factors
+#print axioms RKResearch.Certified.ProductCoverAssembly.exists_cover_of_simple_residues
+#print axioms RKResearch.Certified.ProductCoverAssembly.exists_bounds_of_simple_residues
+#print axioms RKResearch.Certified.ProductCoverAssembly.simple_residues_of_perfect
+#print axioms RKResearch.Certified.ProductCoverAssembly.exists_bounds_over_perfect

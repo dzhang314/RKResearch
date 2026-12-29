@@ -41,6 +41,14 @@ G&=b_4a_{43}a_{32}x,\\
 D-(x+z)B+xzM&=b_3y(y-x)(y-z).
 \end{aligned}
 \]
+Conceptually, this is the determinant of the pairing of the rows
+\(\mathbf b^{\mathsf T}A\), \(\mathbf b^{\mathsf T}(C-zI)\)
+with columns \(A\mathbf c\), \((C-xI)\mathbf c\).
+The columns vanish on stages one and two, and the rows vanish on
+stage four. Thus the entire pairing factors through stage three,
+so it has rank at most one. This [window-pairing mechanism](../erk-constant-five-window/README.md)
+also yields the order-p obstruction with a fixed five-coordinate window.
+
 No distinctness, nonzero-weight assumption, or field division is
 needed. In particular the prescription with \(E=F=1\) and all other
 weights zero has no four-stage explicit realization. Padding with zero

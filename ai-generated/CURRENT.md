@@ -63,6 +63,19 @@ order eight](research/square-zero-finite-lift/README.md) are
 replayed corrections and next-order unimodular defects use only paid
 denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), and a signed two-copy repair gives an improved 7–8 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
 
+## December 29: constant-size classical order obstruction
+
+The [five-coordinate pairing proof](research/erk-constant-five-window/README.md)
+establishes the classical ERK floor s ≥ p+1 for p ≥ 5 over arbitrary
+nonzero commutative rings, using a normalized prefix of the top-spine
+conditions whose size is independent of p. The written proof uses
+13 distinct tree conditions; the native sparse predicate includes
+at most 19 effective moments. The first chronological cut is a
+rank-one pairing; the second uses a unit three-by-three determinant
+and two annihilating rows. The actual tableau bridge, generic
+window-rank bound and local proof pass all three Lean versions.
+No numerical ordinary-order minimum changes.
+
 ## December 29: finite-algebra tree–stump realization
 
 This is a generalization of the existence theory to **prescribed**

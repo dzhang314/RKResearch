@@ -1,0 +1,116 @@
+# A constant-size chronological proof of the order barrier
+
+The existing [top-spine theorem](../DIRK-LINEAR-WORD-BOUND.md) and
+[exact spine proof](../../lean/RKCert/NearOrder/ExactSpineObstruction.lean)
+exclude an explicit order-p tableau with p stages for p at least five.
+The following alternate proof uses a *fixed* five-coordinate window,
+rather than propagating an abscissa constraint along the entire
+tableau. The number of conditions used is independent of p.
+
+## Chronological pairings
+
+If a matrix of pairings is formed from rows of L and columns of V,
+and every summand outside a coordinate set S vanishes, then LV factors
+through the module of coordinates in S. Consequently its rank is at
+most the cardinality of S over a field. In the one-coordinate case
+every two-by-two minor vanishes, even over a commutative ring with
+zero divisors. This is an elementary observation, but it is the
+essential organizing principle of the argument below. It also explains
+the [four-stage prescribed-weight obstruction](../rk-individual-cutoff-four/README.md):
+the two rows are the ordinary backward row after applying A and the
+output row multiplied by the clock minus the final abscissa; the two
+columns are Ac and the clock times c minus the second abscissa.
+Only stage three can contribute.
+
+## Fixed five-site reduction
+
+Suppose an explicit order-p method has p stages, p ≥ 5.
+Use upright vector notation, c = A1, C = diag(c), v = Ac,
+and the normalized row vectors
+```text
+B = p! bᵀ A^(p−5),    D = p! bᵀ A^(p−4),    N = p! bᵀ A^(p−3).
+```
+Strict triangularity makes them vanish after stages five, four and
+three, respectively. The column v vanishes on stages one and two.
+The tall-tree condition makes p!, the first clock x = c₂ other than
+the origin, and D₄ units: each is a factor in the sole surviving
+tall-tree path (or the corresponding supported pairing).
+Write P for the image of p in the coefficient ring. The only readings
+we use are in this table; a blank entry is not needed.
+
+| row | c | c² | c³ | c⁴ | v | Cv | C²v |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| B | P(P−1)(P−2) | 2P(P−1) | 6P | 24 | P(P−1) | 3P | 12 |
+| D | P(P−1) | 2P | 6 | | P | 3 | |
+| N | P | 2 | | | 1 | | |
+
+Here powers of c are entrywise. All readings are normalized,
+denominator-free top-spine order conditions: the moment
+p! bᵀ A^r C^j A^k 1 has target (k+1)…(k+j) multiplied by the
+falling factorial of p of length p−(r+j+k+1).
+For the three rows r is p−5, p−4, p−3 respectively.
+This table has 15 entries, two of which repeat tall-tree conditions.
+The unit D₄ follows by testing D on A³1, another representation
+of the same tall-tree condition. Thus 13 distinct elementary-weight
+conditions suffice.
+
+### First cut: c₄ = 1
+
+Let z = c₄. Pair N and D(C−zI) with v and (C−xI)c.
+Both columns vanish through stage two; both rows vanish after stage
+three. Their two-by-two pairing must have determinant zero. By the
+table this pairing is
+
+```text
+[  1           2−Px                         ]
+[  3−Pz        6−2P(x+z)+P(P−1)xz           ].
+```
+
+Its determinant is −Px(z−1). Since P and x are units, z=1.
+
+### Second cut: contradiction
+
+The three columns c, c², q = 2v−c² vanish at stage one.
+Their restrictions to stages two through four form a basis of the
+three-coordinate module. To prove this without a field assumption,
+pair them with D, DC and second-coordinate extraction. The resulting
+matrix is
+
+```text
+[ P(P−1)    2P      0  ]
+[ 2P        6       0  ]
+[ x         x²     −x² ].
+```
+
+Its determinant is −2P(P−3)x², a unit, since p! is a unit.
+This implies that the restricted column matrix has unit determinant.
+
+Define the row R = (P−4)D − B(I−C). The table says R and RC both
+annihilate the three columns. Hence R(C−c₅I) also annihilates them
+and vanishes at stage five. By the basis property its fourth entry
+is zero. But R₄=(P−4)D₄ is a unit, since c₄=1. This forces c₅=1.
+Consequently R₅=0 because D₅=0. Applying the same basis property to R
+itself gives R₄=0, a contradiction. No ordering or field property is
+used.
+
+The proof gives a genuinely constant-size certificate of the classical
+p+1 lower bound, not a new numerical bound. It isolates two different
+uses of linear algebra: factorization through a physical window and
+invertibility of a small pairing. The latter uses a unit determinant
+rather than a dimension argument over a field.
+
+## Formalization
+
+[Generic window pairing](../../lean/RKCert/ReviewedNative/WindowPairing.lean)
+and [local five-coordinate proof](../../lean/RKCert/ReviewedNative/WeightedFiveWindow.lean).
+The [actual tableau bridge](../../lean/RKCert/NearOrder/ExactSpineConstantWindow.lean)
+uses the existing normalized top-spine infrastructure.
+
+The native predicate HasFiveWindowOrder has at most 19 effective
+moments (3, 6 and 10 for the rows N, D and B); it is implied by
+the existing top-spine order conditions. The actual five-site
+impossibility theorem only invokes the 15 table entries and the
+additional already-duplicated tall-tree reading for the unit D₄.
+[AuditWeightedFiveWindow](../../lean/AuditWeightedFiveWindow.lean)
+checks ten public entries on Lean 4.34.1, 4.36.0 and 4.37.1, with
+only the usual foundational axioms.

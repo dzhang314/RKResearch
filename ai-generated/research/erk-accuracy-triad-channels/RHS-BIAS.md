@@ -557,11 +557,31 @@ The [self-contained replay](polynomial-damping-picard.py)
 checks 612 rooted-tree order conditions and 168 exact
 variable-damping/trajectory pairs for \(2\le p\le7\),
 \(0\le r\le3\), along with the finite-precision and
-multiprecision comparisons above. This is a written
-construction and exact rational verification, not yet a
-Lean formalization or a claim of optimal stage count.
+multiprecision comparisons above. This is a written construction and exact rational verification, with
+the exact-tracking and nodal reconstruction argument independently
+formalized below; no claim of optimal stage count is made.
 It offers a controllable accuracy mechanism with moderate
 coefficient magnitudes, unlike the signed mixture, at the
 price of extra stages. The polynomial-damping extension of
 the published Picard construction is not asserted as a
 literature novelty.
+
+
+**Lean certificate for the tracking mechanism.** The shared
+[PolynomialTracking module](../../lean/RKCert/ReviewedNative/PolynomialTracking.lean)
+formalizes the truncated primitive, its linearity and coefficient
+formula, the increase in vanishing order under polynomial damping,
+and exact termination of the Picard iteration. It uses Mathlib's
+Lagrange interpolation to prove that the sampled layers reproduce the
+polynomial iterates when the number of distinct nodes exceeds
+\(p+r\). The theorem `sampled_endpoint_exact` gives the exact endpoint
+for arbitrary trajectory and damping polynomials with the stated
+degree bounds over every characteristic-zero field. The theorem
+`sampledPrimitive_eval` identifies the actual block and output
+coefficients as evaluations of the integrated cardinal polynomials;
+`primitiveRow_zero` and `primitiveRow_sum` prove zero origin rows
+and the clock row sums. The ordinary rooted-tree order and merged
+stage count arguments above remain written proofs with exact
+arithmetic replay, rather than part of this Lean certificate.
+The [audit](../../lean/AuditPolynomialTracking.lean) checks the
+19 principal statements on Lean 4.34.1, 4.36.0 and 4.37.1.

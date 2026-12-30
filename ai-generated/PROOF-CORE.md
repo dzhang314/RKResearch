@@ -869,3 +869,90 @@ finite stage interval.
 The [audit](lean/AuditFilteredStumpRank.lean) verifies the abstract
 pairing, rank budget, cyclic growth, all monomial stage defects, and
 the explicit full-chain application on Lean 4.34.1, 4.36.0 and 4.37.1.
+
+### Operator hulls: the noncyclic version
+
+The [common linear-filtration theorem](lean/RKCert/OperatorFiltration.lean)
+now supplies both growth arguments, and also applies when neither the
+constant vector nor the output is cyclic for the stage matrix.
+
+Let \(V_0\subseteq V_1\subseteq\cdots\) be subspaces of a finite-dimensional
+space, and suppose every member of a family of linear operators carries
+\(V_j\) into \(V_{j+d}\), where \(d\ge1\) is a common cost bound. Denote
+by \(H_j\) the smallest subspace containing \(V_j\) and invariant
+under those operators (the span of all finite operator words on \(V_j\)).
+Then
+\[
+ \dim V_{j+nd}\ \ge\ \min\{\dim H_j,\ \dim V_j+n\}.
+\]
+Indeed, a plateau at adjacent steps of length \(d\) contains the
+entire hull of the initial space. Otherwise each step adds at least one
+dimension. Taking \(d=1\) and the operators \(A,C\) on columns or their
+transposes on rows is the simultaneous two-operator version of the
+previous cyclic growth theorem. It is sufficient that the hull is full;
+neither operator needs to be individually cyclic. The automatic
+\(D(q)\) and homogeneous-defect rank triggers both use this same result.
+
+For stumps, extension costs one vertex, and multiplication by the
+weight vector of a fixed tree \(t\) costs \(|t|-1\). Using all such
+multiplications with \(|t|\le d+1\), let \(H_k^{(d)}\) denote the
+invariant hull of \(W_k\). Together with the paid orthogonality in
+Section 3 this gives
+\[
+ \dim F_j+\min\{\dim H_k^{(d)},\,\dim W_k+n\}\le s,
+ \qquad j+k+nd+1\le p.
+\]
+This inequality remains valid when the hull is proper; it is not
+necessary to establish complete observability to use it.
+
+**A sufficient criterion for the full dual hull.** Suppose the weight
+vectors of trees with at most \(d+1\) vertices distinguish every pair
+of stages, and for every stage at least one functional in \(W_k\) is
+nonzero on its coordinate vector. The invariant hull is then the
+entire dual space. The proof observes that multipliers preserving the
+hull form a unital subalgebra of the coordinate algebra. Because the
+specified weights distinguish all stages, the subalgebra separates
+coordinates and is the full coordinate algebra by the existing
+[split-coordinate theorem](lean/RKCert/ReviewedNative/SplitCoordinateAlgebra.lean).
+Consequently the hull is invariant under all coordinate projections.
+The support assumption gives one nonzero coordinate functional at each
+stage, so the projections span the dual. Nonzero individual output
+weights suffice for the support assumption, but are not necessary.
+
+For every explicit tableau of order at least two, the \(C(2)\) residual
+\(2A\mathbf c-\mathbf c^{\odot2}\) is nonzero. In fact, if it vanished,
+induction on the stage index would force each \(c_i=0\), since each
+earlier \(c_j=0\) implies \((A\mathbf c)_i=0\); this contradicts the
+order-two condition. Combining with the hull criterion gives
+\[
+    \dim W_k+n<s \qquad (k+nd+3\le p).
+\]
+In particular, if the abscissae are distinct and the seed rows cover
+every stage, \(d=1\) gives
+\(\dim W_k\le s-p+k+2\) without the nonzero full-chain hypothesis
+of the earlier explicit application. All statements hold over fields
+of any characteristic admitting the indicated order. No unrestricted
+finite stage interval changes.
+
+The [coordinate hull proof](lean/RKCert/ReviewedNative/CoordinateStumpHull.lean)
+uses only coordinate separation, linear algebra, and the existing
+graded stump theorem. The [combined audit](lean/AuditOperatorFiltration.lean)
+checks the new generic and RK-specific theorems; the previous
+AutomaticD and FilteredStumpRank audit statements are retained.
+
+For a concrete illustration that two-operator cyclicity is genuinely
+weaker than single-operator cyclicity, consider the exact rational
+order-three four-stage tableau
+\[
+ A=\begin{pmatrix}0&0&0&0\\1&0&0&0\\0&1&0&0\\2&0&0&0\end{pmatrix},
+ \qquad \mathbf b^\mathsf T=(5/12,1/2,1/6,-1/12).
+\]
+Here \(A^3=0\), and the clocks are \(0,1,1,2\), so neither \(A\)
+nor \(C\) individually can generate a four-dimensional cyclic
+space. Nevertheless
+\(\det(\mathbf1,\mathbf c,C\mathbf c,A\mathbf c)=-2\) and the determinant
+of rows \(\mathbf b^\mathsf T,\mathbf b^\mathsf T A,
+\mathbf b^\mathsf T C,\mathbf b^\mathsf T C^2\) is \(-5/2592\).
+Thus the joint hull is full in both directions. These illustrative
+determinants and the four order-three conditions were checked by
+exact rational arithmetic, separately from the general Lean theorems.

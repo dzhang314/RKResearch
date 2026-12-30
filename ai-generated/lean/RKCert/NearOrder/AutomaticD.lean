@@ -1,5 +1,6 @@
 module
 public import RKCert.NearOrder.ExactSpineWindow
+public import RKCert.OperatorFiltration
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.Data.Fin.VecNotation
@@ -65,58 +66,52 @@ theorem fullChain_independent {A : Fin s→Fin s→K} {b : Vec K s}
     exact Finset.prod_ne_zero_iff.mpr (fun i _=>hdiag i)
   exact Matrix.linearIndependent_cols_of_det_ne_zero hd
 
+/-- Both extension and rooted sum with a two-vertex tree cost one vertex. -/
+def paidTreeOperators (A : Fin s→Fin s→K) : Set (Module.End K (Vec K s)) :=
+  {mat A,diag (nodes A)}
+
+theorem paidTreeOperators_step (A : Fin s→Fin s→K) (j : ℕ)
+    (E : Module.End K (Vec K s)) (he : E∈paidTreeOperators A) :
+    treeSpace A j≤(treeSpace A (j+1)).comap E := by
+  simp only [paidTreeOperators,Set.mem_insert_iff,Set.mem_singleton_iff] at he
+  rcases he with rfl|rfl
+  · exact mat_treeSpace A j
+  · exact diag_treeSpace A j
+
+theorem treeSpace_operatorHull_top_of_cyclic {A : Fin s→Fin s→K}
+    (hcyclic : LinearIndependent K (fun i : Fin s => ((mat A : Module.End K (Vec K s))^i.val) 1))
+    (j : ℕ) :
+    LinearFiltration.operatorHull (paidTreeOperators A) (treeSpace A j)=⊤ := by
+  have hleaf : stageWeight A Tree.leaf=(1:Vec K s) := by ext i; simp [stageWeight]
+  apply LinearFiltration.operatorHull_eq_top_of_independent_powers
+    (paidTreeOperators A) (treeSpace A j) (D:=mat A) (v:=1)
+    (by simp [paidTreeOperators]) (by rw [←hleaf]; exact stageWeight_mem_space A Tree.leaf (by change 1≤j+1;omega)) s
+    (by simp) hcyclic
+
 /-- An increasing family of tree spaces cannot plateau below full stage
-dimension when the constant vector is cyclic for the stage matrix.
-No triangularity is assumed. -/
+dimension when the constant vector is cyclic for the stage matrix. -/
 theorem treeSpace_strict_of_cyclic {A : Fin s→Fin s→K}
     (hcyclic : LinearIndependent K (fun i : Fin s => ((mat A : Module.End K (Vec K s))^i.val) 1))
-    (j : ℕ) (hproper : treeSpace A j≠⊤) : treeSpace A j<treeSpace A (j+1) := by
-  refine lt_of_le_of_ne (treeSpace_mono A (by omega)) ?_
-  intro he
-  let U := treeSpace A j
-  let N : Module.End K (Vec K s) := mat A
-  have hmem (k : ℕ) : (N^k) 1∈U := by
-    induction k with
-    | zero =>
-      rw [pow_zero,Module.End.one_eq_id,LinearMap.id_apply]
-      have hleaf : stageWeight A Tree.leaf=(1:Vec K s) := by ext i; simp [stageWeight]
-      rw [←hleaf]
-      exact stageWeight_mem_space A Tree.leaf (by change 1≤j+1;omega)
-    | succ k ih =>
-      rw [pow_succ',Module.End.mul_eq_comp,LinearMap.comp_apply]
-      change mat A ((N^k) 1) ∈ treeSpace A j
-      rw [he]
-      exact mat_treeSpace A j ih
-  let v : Fin s→U := fun i=>⟨(N^i.val) 1,hmem _⟩
-  have hi : LinearIndependent K (U.subtype ∘ v) := hcyclic
-  have hd := (LinearIndependent.of_comp U.subtype hi).fintype_card_le_finrank
-  simp only [Fintype.card_fin] at hd
-  apply hproper
-  apply Submodule.eq_top_of_finrank_eq
-  apply le_antisymm (Submodule.finrank_le _)
-  simpa only [Module.finrank_fintype_fun_eq_card,Fintype.card_fin] using hd
+    (j : ℕ) (hproper : treeSpace A j≠⊤) : treeSpace A j<treeSpace A (j+1) :=
+  LinearFiltration.strict_of_hull_top _ _ (fun _ _ h=>treeSpace_mono A h)
+    (paidTreeOperators_step A) j (treeSpace_operatorHull_top_of_cyclic hcyclic j) hproper
+
+/-- Tree-space rank growth up to its initial two-operator hull; no cyclicity
+assumption is needed. -/
+theorem treeSpace_rank_growth_hull (A : Fin s→Fin s→K) (j k : ℕ) :
+    min (finrank K (LinearFiltration.operatorHull (paidTreeOperators A) (treeSpace A j)))
+      (finrank K (treeSpace A j)+k)≤finrank K (treeSpace A (j+k)) :=
+  LinearFiltration.rank_growth _ _ (fun _ _ h=>treeSpace_mono A h) (paidTreeOperators_step A) j k
 
 /-- Each new grade buys a further dimension until the width is reached. -/
 theorem treeSpace_rank_growth_cyclic {A : Fin s→Fin s→K}
     (hcyclic : LinearIndependent K (fun i : Fin s => ((mat A : Module.End K (Vec K s))^i.val) 1))
     (j k : ℕ) :
     min s (finrank K (treeSpace A j)+k)≤finrank K (treeSpace A (j+k)) := by
-  induction k with
-  | zero => simp
-  | succ k ih =>
-    by_cases ht : treeSpace A (j+k)=⊤
-    · rw [show treeSpace A (j+(k+1))=⊤ by
-        apply top_unique
-        rw [←ht]
-        exact treeSpace_mono A (by omega)]
-      simp only [finrank_top,Module.finrank_fintype_fun_eq_card,Fintype.card_fin]
-      exact min_le_left _ _
-    · have hstep := Submodule.finrank_lt_finrank_of_lt (treeSpace_strict_of_cyclic hcyclic (j+k) ht)
-      have hs : finrank K (treeSpace A (j+k+1))≤s := by
-        simpa only [Module.finrank_fintype_fun_eq_card,Fintype.card_fin] using
-          (Submodule.finrank_le (treeSpace A (j+k+1)))
-      rw [show j+(k+1)=j+k+1 by omega]
-      omega
+  have h := LinearFiltration.rank_growth_of_hull_top (paidTreeOperators A) (treeSpace A)
+    (fun _ _ h=>treeSpace_mono A h) (paidTreeOperators_step A) j k
+    (treeSpace_operatorHull_top_of_cyclic hcyclic j)
+  simpa only [Module.finrank_fintype_fun_eq_card,Fintype.card_fin] using h
 
 /-- Strict triangularity and a nonzero full chain are sufficient for the
 cyclic rank-growth theorem, but are not required by that theorem. -/
@@ -195,16 +190,17 @@ theorem scaledDDefect_annih {A : Fin s→Fin s→K} {b : Vec K s} {p j q : ℕ}
   rw [hd] at h0 h1 ⊢
   linear_combination (q:K)*h1-((q:K)+(t.order:K))*h0+(t.order:K)*h2
 
-/-- General full-chain rank trigger for the simplifying assumption D(q):
+/-- General two-operator rank trigger for the simplifying assumption D(q):
 after paying for q more vertices, every remaining stage direction must
 already be spanned. No sign, clock-separation or positivity assumption. -/
-theorem automaticD_of_cyclic_rank {A : Fin s→Fin s→K} {b : Vec K s} {p j q : ℕ}
+theorem automaticD_of_operatorHull_rank {A : Fin s→Fin s→K} {b : Vec K s} {p j q : ℕ}
     (ho : HasTreeOrderAtLeast A b p)
-    (hcyclic : LinearIndependent K (fun i : Fin s => ((mat A : Module.End K (Vec K s))^i.val) 1))
+    (hhull : LinearFiltration.operatorHull (paidTreeOperators A) (treeSpace A j)=⊤)
     (hq : 0<q) (hj : j+q+1≤p)
     (hrank : s≤finrank K (treeSpace A j)+(p-q-1-j)) :
     scaledDDefect A b q=0 := by
-  have h := treeSpace_rank_growth_cyclic hcyclic j (p-q-1-j)
+  have h := treeSpace_rank_growth_hull A j (p-q-1-j)
+  rw [hhull,finrank_top,Module.finrank_fintype_fun_eq_card,Fintype.card_fin] at h
   rw [show j+(p-q-1-j)=p-q-1 by omega,min_eq_left hrank] at h
   have ht : treeSpace A (p-q-1)=⊤ := by
     apply Submodule.eq_top_of_finrank_eq
@@ -215,6 +211,17 @@ theorem automaticD_of_cyclic_rank {A : Fin s→Fin s→K} {b : Vec K s} {p j q :
   apply LinearMap.ext
   intro v
   exact LinearMap.mem_ker.mp (hb (Submodule.mem_top : v∈⊤))
+
+/-- General full-chain rank trigger for the simplifying assumption D(q):
+after paying for q more vertices, every remaining stage direction must
+already be spanned. No sign, clock-separation or positivity assumption. -/
+theorem automaticD_of_cyclic_rank {A : Fin s→Fin s→K} {b : Vec K s} {p j q : ℕ}
+    (ho : HasTreeOrderAtLeast A b p)
+    (hcyclic : LinearIndependent K (fun i : Fin s => ((mat A : Module.End K (Vec K s))^i.val) 1))
+    (hq : 0<q) (hj : j+q+1≤p)
+    (hrank : s≤finrank K (treeSpace A j)+(p-q-1-j)) :
+    scaledDDefect A b q=0 :=
+  automaticD_of_operatorHull_rank ho (treeSpace_operatorHull_top_of_cyclic hcyclic j) hq hj hrank
 
 theorem automaticD_of_rank {A : Fin s→Fin s→K} {b : Vec K s} {p j q : ℕ}
     (ha : StrictLower A) (ho : HasTreeOrderAtLeast A b p)

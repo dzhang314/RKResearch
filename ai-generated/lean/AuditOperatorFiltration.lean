@@ -1,0 +1,36 @@
+module
+public import RKCert.NearOrder.AutomaticD
+public import RKCert.ReviewedNative.FilteredStumpRank
+public import RKCert.ReviewedNative.CoordinateStumpHull
+
+#print axioms RKCert.LinearFiltration.mem_operatorHull
+#print axioms RKCert.LinearFiltration.le_operatorHull
+#print axioms RKCert.LinearFiltration.operatorHull_invariant
+#print axioms RKCert.LinearFiltration.operatorHull_le_of_invariant
+#print axioms RKCert.LinearFiltration.operatorHull_le_of_plateau
+#print axioms RKCert.LinearFiltration.rank_growth
+#print axioms RKCert.LinearFiltration.rank_growth_stride
+#print axioms RKCert.LinearFiltration.operatorHull_eq_top_of_independent_powers
+#print axioms RKCert.LinearFiltration.operatorHull_eq_top_of_cyclic
+#print axioms RKCert.LinearFiltration.strict_of_hull_top
+#print axioms RKCert.LinearFiltration.rank_growth_of_hull_top
+#print axioms RKCert.NearOrder.paidTreeOperators_step
+#print axioms RKCert.NearOrder.treeSpace_operatorHull_top_of_cyclic
+#print axioms RKCert.NearOrder.treeSpace_rank_growth_hull
+#print axioms RKCert.NearOrder.automaticD_of_operatorHull_rank
+#print axioms RKResearch.Certified.FilteredStump.clock_dual_stumpSpace
+#print axioms RKResearch.Certified.FilteredStump.paidStumpOperators_step
+#print axioms RKResearch.Certified.FilteredStump.boundedStumpOperators_step
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_rank_growth_stride
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_operatorHull_top_of_cyclic
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_rank_growth_hull
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_operatorHull_rank_budget
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_stride_rank_budget
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_zero_of_operatorHull_rank
+#print axioms RKResearch.Certified.FilteredStump.multiplierStabilizer
+#print axioms RKResearch.Certified.FilteredStump.stumpHull_top_of_separating_weights_and_support
+#print axioms RKResearch.Certified.FilteredStump.stumpHull_top_of_separating_weights
+#print axioms RKResearch.Certified.FilteredStump.tableau_defects_zero_of_separating_weights_and_support
+#print axioms RKResearch.Certified.FilteredStump.c2_nonzero_of_explicit_order_two
+#print axioms RKResearch.Certified.FilteredStump.explicit_stride_rank_obstruction
+#print axioms RKResearch.Certified.FilteredStump.explicit_stump_rank_obstruction_distinct_clocks

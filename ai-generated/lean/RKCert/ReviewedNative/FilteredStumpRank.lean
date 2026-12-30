@@ -1,5 +1,6 @@
 module
 public import RKCert.ReviewedNative.FilteredStump
+public import RKCert.OperatorFiltration
 public import RKCert.NearOrder.Support
 public import RKCert.ReviewedNative.GradedDefects
 public import Mathlib.LinearAlgebra.Dual.Lemmas
@@ -37,35 +38,79 @@ theorem dual_stumpSpace (D : B→ₗ[K] B) (out : B→ₗ[K] K) (j : ℕ) :
   rintro _ ⟨C,hC,rfl⟩
   exact read_mem_stumpSpace D out (.extension C) (by change stumpCost C+1≤j+1; omega)
 
+/-- The two primitive one-vertex operations on stump functionals. -/
+def paidStumpOperators (D : B→ₗ[K] B) : Set (Module.End K (B→ₗ[K] K)) :=
+  {D.dualMap,(LinearMap.mulLeft K (D 1)).dualMap}
+
+theorem clock_dual_stumpSpace (D : B→ₗ[K] B) (out : B→ₗ[K] K) (j : ℕ) :
+    stumpSpace D out j≤(stumpSpace D out (j+1)).comap (LinearMap.mulLeft K (D 1)).dualMap := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨C,hC,rfl⟩
+  have h := read_mem_stumpSpace D out (.rootedSum C (.leaf ◂ .leaf)) (j:=j+1)
+    (by change stumpCost C+(2-1)≤j+1; omega)
+  change (algebraRead D out C).comp (LinearMap.mulLeft K (D 1)) ∈ stumpSpace D out (j+1)
+  simpa only [algebraRead,algebraWeight,one_mul] using h
+
+theorem paidStumpOperators_step (D : B→ₗ[K] B) (out : B→ₗ[K] K) (j : ℕ)
+    (E : Module.End K (B→ₗ[K] K)) (he : E∈paidStumpOperators D) :
+    stumpSpace D out j≤(stumpSpace D out (j+1)).comap E := by
+  simp only [paidStumpOperators,Set.mem_insert_iff,Set.mem_singleton_iff] at he
+  rcases he with rfl|rfl
+  · exact dual_stumpSpace D out j
+  · exact clock_dual_stumpSpace D out j
+
+/-- Allow all single-hole multiplications whose tree costs at most d
+vertices, rather than only multiplication by the abscissae. -/
+def boundedStumpOperators (D : B→ₗ[K] B) (d : ℕ) : Set (Module.End K (B→ₗ[K] K)) :=
+  {E | E=D.dualMap ∨ ∃ t : FiniteRootedTree, t.order.val≤d+1 ∧
+    E=(LinearMap.mulLeft K (algebraWeight D t)).dualMap}
+
+theorem boundedStumpOperators_step (D : B→ₗ[K] B) (out : B→ₗ[K] K)
+    (d : ℕ) (hd : 0<d) (j : ℕ)
+    (E : Module.End K (B→ₗ[K] K)) (he : E∈boundedStumpOperators D d) :
+    stumpSpace D out j≤(stumpSpace D out (j+d)).comap E := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨C,hC,rfl⟩
+  rcases he with rfl|⟨t,ht,rfl⟩
+  · change (algebraRead D out C).comp D ∈ stumpSpace D out (j+d)
+    exact read_mem_stumpSpace D out (.extension C) (by change stumpCost C+1≤j+d; omega)
+  · change (algebraRead D out C).comp (LinearMap.mulLeft K (algebraWeight D t)) ∈ stumpSpace D out (j+d)
+    exact read_mem_stumpSpace D out (.rootedSum C t)
+      (by change stumpCost C+(t.order.val-1)≤j+d; omega)
+
+theorem stumpSpace_rank_growth_stride (D : B→ₗ[K] B) (out : B→ₗ[K] K)
+    (d : ℕ) (hd : 0<d) (j k : ℕ) :
+    min (finrank K (RKCert.LinearFiltration.operatorHull (boundedStumpOperators D d) (stumpSpace D out j)))
+      (finrank K (stumpSpace D out j)+k)≤finrank K (stumpSpace D out (j+k*d)) :=
+  RKCert.LinearFiltration.rank_growth_stride _ _ (fun _ _ h=>stumpSpace_mono D out h)
+    d (boundedStumpOperators_step D out d hd) j k
+
+theorem stumpSpace_operatorHull_top_of_cyclic (D : B→ₗ[K] B) (out : B→ₗ[K] K)
+    (hcyc : LinearIndependent K (fun i : Fin (finrank K B) =>
+      ((D.dualMap : Module.End K (B→ₗ[K] K))^i.val) out))
+    (j : ℕ) :
+    RKCert.LinearFiltration.operatorHull (paidStumpOperators D) (stumpSpace D out j)=⊤ := by
+  apply RKCert.LinearFiltration.operatorHull_eq_top_of_independent_powers
+    (paidStumpOperators D) (stumpSpace D out j) (D:=D.dualMap) (v:=out)
+    (by simp [paidStumpOperators]) (read_mem_stumpSpace D out .hole (Nat.zero_le j))
+    (finrank K B) (by simp) hcyc
+
 /-- If the linear output is cyclic for the transpose operator, the stump
 filtration cannot plateau before it fills the dual. -/
 theorem stumpSpace_strict_of_cyclic (D : B→ₗ[K] B) (out : B→ₗ[K] K)
     (hcyc : LinearIndependent K (fun i : Fin (finrank K B) =>
       ((D.dualMap : Module.End K (B→ₗ[K] K))^i.val) out))
     (j : ℕ) (hproper : stumpSpace D out j≠⊤) :
-    stumpSpace D out j < stumpSpace D out (j+1) := by
-  refine lt_of_le_of_ne (stumpSpace_mono D out (by omega)) ?_
-  intro he
-  let U := stumpSpace D out j
-  let E : Module.End K (B→ₗ[K] K) := D.dualMap
-  have hm (k : ℕ) : (E^k) out∈U := by
-    induction k with
-    | zero =>
-      rw [pow_zero,Module.End.one_eq_id,LinearMap.id_apply]
-      exact read_mem_stumpSpace D out .hole (Nat.zero_le j)
-    | succ k ih =>
-      rw [pow_succ',Module.End.mul_eq_comp,LinearMap.comp_apply]
-      change D.dualMap ((E^k) out) ∈ stumpSpace D out j
-      rw [he]
-      exact dual_stumpSpace D out j ih
-  let x : Fin (finrank K B)→U := fun i=>⟨(E^i.val) out,hm _⟩
-  have hi : LinearIndependent K (U.subtype ∘ x) := hcyc
-  have hd := (LinearIndependent.of_comp U.subtype hi).fintype_card_le_finrank
-  simp only [Fintype.card_fin] at hd
-  apply hproper
-  apply Submodule.eq_top_of_finrank_eq
-  apply le_antisymm (Submodule.finrank_le _)
-  simpa using hd
+    stumpSpace D out j < stumpSpace D out (j+1) :=
+  RKCert.LinearFiltration.strict_of_hull_top _ _ (fun _ _ h=>stumpSpace_mono D out h)
+    (paidStumpOperators_step D out) j (stumpSpace_operatorHull_top_of_cyclic D out hcyc j) hproper
+
+/-- Growth up to the initial two-operator hull, even when the output is
+not cyclic for D alone. -/
+theorem stumpSpace_rank_growth_hull (D : B→ₗ[K] B) (out : B→ₗ[K] K) (j k : ℕ) :
+    min (finrank K (RKCert.LinearFiltration.operatorHull (paidStumpOperators D) (stumpSpace D out j)))
+      (finrank K (stumpSpace D out j)+k)≤finrank K (stumpSpace D out (j+k)) :=
+  RKCert.LinearFiltration.rank_growth _ _ (fun _ _ h=>stumpSpace_mono D out h) (paidStumpOperators_step D out) j k
 
 /-- Every vertex of additional stump cost contributes at least one more
 observable dimension until the entire dual has been reached. -/
@@ -75,21 +120,10 @@ theorem stumpSpace_rank_growth_cyclic (D : B→ₗ[K] B) (out : B→ₗ[K] K)
     (j k : ℕ) :
     min (finrank K B) (finrank K (stumpSpace D out j)+k) ≤
       finrank K (stumpSpace D out (j+k)) := by
-  induction k with
-  | zero => simp
-  | succ k ih =>
-    by_cases ht : stumpSpace D out (j+k)=⊤
-    · rw [show stumpSpace D out (j+(k+1))=⊤ by
-        apply top_unique
-        rw [←ht]
-        exact stumpSpace_mono D out (by omega)]
-      simp only [finrank_top]
-      simpa using min_le_left (finrank K B) (finrank K (stumpSpace D out j)+(k+1))
-    · have hstep := Submodule.finrank_lt_finrank_of_lt (stumpSpace_strict_of_cyclic D out hcyc (j+k) ht)
-      have hs : finrank K (stumpSpace D out (j+k+1))≤finrank K B := by
-        simpa using (Submodule.finrank_le (stumpSpace D out (j+k+1)))
-      rw [show j+(k+1)=j+k+1 by omega]
-      omega
+  have h := RKCert.LinearFiltration.rank_growth_of_hull_top (paidStumpOperators D) (stumpSpace D out)
+    (fun _ _ h=>stumpSpace_mono D out h) (paidStumpOperators_step D out) j k
+    (stumpSpace_operatorHull_top_of_cyclic D out hcyc j)
+  simpa using h
 
 /-- All normalized equal-order trees have the same scalar profile, even
 after inserting them into a fixed stump. This is a natural-number identity. -/
@@ -191,6 +225,50 @@ theorem homogeneousDefects_rank_bound
     _ ≤ finrank K (stumpSpace D out k).dualCoannihilator + finrank K (stumpSpace D out k) := Nat.add_le_add_right h _
     _ = finrank K B := by rw [Nat.add_comm,Subspace.finrank_add_finrank_dualCoannihilator_eq]
 
+/-- Joint rank budget with the rank of the initial operator hull, even
+for noncyclic output and a proper invariant hull. -/
+theorem homogeneousDefects_operatorHull_rank_budget
+    (D : B→ₗ[K] B) (out : B→ₗ[K] K) {p j k : ℕ}
+    (ho : ∀ t : FiniteRootedTree, t.order.val≤p →
+      (t.factorial:K)*out (algebraWeight D t)=1)
+    (hpay : j+k+1≤p) :
+    finrank K (homogeneousDefects D j) +
+      min (finrank K (RKCert.LinearFiltration.operatorHull (paidStumpOperators D) (stumpSpace D out k)))
+        (finrank K (stumpSpace D out k)+(p-j-1-k)) ≤ finrank K B := by
+  have h := stumpSpace_rank_growth_hull D out k (p-j-1-k)
+  rw [show k+(p-j-1-k)=p-j-1 by omega] at h
+  have hb := homogeneousDefects_rank_bound D out ho (j:=j) (k:=p-j-1) (by omega)
+  exact (Nat.add_le_add_left h _).trans hb
+
+/-- A larger primitive family can buy rank at a slower rate. Even if
+the one-vertex operators have a proper invariant hull, these long
+stumps can force additional independent dimensions. -/
+theorem homogeneousDefects_stride_rank_budget
+    (D : B→ₗ[K] B) (out : B→ₗ[K] K) {p j k d n : ℕ}
+    (ho : ∀ t : FiniteRootedTree, t.order.val≤p →
+      (t.factorial:K)*out (algebraWeight D t)=1)
+    (hd : 0<d) (hpay : j+k+n*d+1≤p) :
+    finrank K (homogeneousDefects D j) +
+      min (finrank K (RKCert.LinearFiltration.operatorHull (boundedStumpOperators D d) (stumpSpace D out k)))
+        (finrank K (stumpSpace D out k)+n) ≤ finrank K B := by
+  have h := stumpSpace_rank_growth_stride D out d hd k n
+  have hb := homogeneousDefects_rank_bound D out ho (j:=j) (k:=k+n*d) (by omega)
+  exact (Nat.add_le_add_left h _).trans hb
+
+/-- When the two-operator hull is full, sufficiently many stump rows force
+all same-order stage relations, not merely C(q). -/
+theorem homogeneousDefects_zero_of_operatorHull_rank
+    (D : B→ₗ[K] B) (out : B→ₗ[K] K) {p j k : ℕ}
+    (ho : ∀ t : FiniteRootedTree, t.order.val≤p →
+      (t.factorial:K)*out (algebraWeight D t)=1)
+    (hhull : RKCert.LinearFiltration.operatorHull (paidStumpOperators D) (stumpSpace D out k)=⊤)
+    (hpay : j+k+1≤p)
+    (hr : finrank K B≤finrank K (stumpSpace D out k)+(p-j-1-k)) :
+    homogeneousDefects D j=⊥ := by
+  have hb := homogeneousDefects_operatorHull_rank_budget D out ho (j:=j) (k:=k) hpay
+  rw [hhull,finrank_top,Subspace.dual_finrank_eq,min_eq_left hr] at hb
+  exact Submodule.finrank_eq_zero.mp (by omega)
+
 /-- Cyclic observation and sufficient row rank force all same-order stage
 relations through the selected grade, not just one simplifying assumption. -/
 theorem homogeneousDefects_zero_of_cyclic_rank
@@ -201,12 +279,9 @@ theorem homogeneousDefects_zero_of_cyclic_rank
       ((D.dualMap : Module.End K (B→ₗ[K] K))^i.val) out))
     (hpay : j+k+1≤p)
     (hr : finrank K B≤finrank K (stumpSpace D out k)+(p-j-1-k)) :
-    homogeneousDefects D j=⊥ := by
-  have h := stumpSpace_rank_growth_cyclic D out hcyc k (p-j-1-k)
-  rw [min_eq_left hr,show k+(p-j-1-k)=p-j-1 by omega] at h
-  have hb := homogeneousDefects_rank_bound D out ho (j:=j) (k:=p-j-1) (by omega)
-  apply Submodule.finrank_eq_zero.mp
-  omega
+    homogeneousDefects D j=⊥ :=
+  homogeneousDefects_zero_of_operatorHull_rank D out ho
+    (stumpSpace_operatorHull_top_of_cyclic D out hcyc k) hpay hr
 
 /-- If even one normalized defect is nonzero, all the remaining cyclic
 growth consumes dimensions that are unavailable to the defect space. -/

@@ -88,6 +88,17 @@ unconditional-in-that-class bound dim W_k ≤ s−p+k+2 for k+3 ≤ p.
 This uses the existing native graded-defect spaces and chronological
 support lemmas. No unrestricted finite bounds change.
 
+The [noncyclic operator-hull extension](PROOF-CORE.md#operator-hulls-the-noncyclic-version)
+unifies the forward and dual growth proofs. Invariant hulls under
+multiple operators allow the D(q) and homogeneous-defect rank tests
+without cyclicity of the stage matrix. Higher-cost multipliers buy
+rank at a slower rate. Low-order weight signatures separating the
+stages, together with joint coordinate support of the seed stump rows,
+force the full dual hull. In particular the explicit rank obstruction
+for distinct clocks and coordinate-covering stump rows no longer
+requires a nonzero full chain. All are field-level results; no
+unrestricted finite minima change.
+
 ## December 30: sparse Lean-certified realization of an unattained infimum
 
 The [five-stage rational limit family](research/erk-five-stage-nonattainment/README.md)

@@ -1,0 +1,16 @@
+module
+public import RKCert.ReviewedNative.CoordinateGraphHull
+
+#print axioms RKResearch.Certified.FilteredStump.mem_supportedOn
+#print axioms RKResearch.Certified.FilteredStump.finrank_supportedOn
+#print axioms RKResearch.Certified.FilteredStump.forwardMultiplierStabilizer
+#print axioms RKResearch.Certified.FilteredStump.defectOperatorHull_mul_mem
+#print axioms RKResearch.Certified.FilteredStump.defectOperatorHull_eq_supportedOn
+#print axioms RKResearch.Certified.FilteredStump.defectOperatorHull_finrank_eq_card
+#print axioms RKResearch.Certified.FilteredStump.visible_defect_seed_rank_obstruction
+#print axioms RKResearch.Certified.FilteredStump.forwardReach_span_singleton_iff
+#print axioms RKResearch.Certified.FilteredStump.explicit_c2_visible
+#print axioms RKResearch.Certified.FilteredStump.explicit_c2_descendants_bound
+#print axioms RKResearch.Certified.FilteredStump.pruned_nodes
+#print axioms RKResearch.Certified.FilteredStump.pruned_c2
+#print axioms RKResearch.Certified.FilteredStump.explicit_c2_live_descendants_bound

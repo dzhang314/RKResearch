@@ -1020,3 +1020,73 @@ and [paired operator-hull theorem](lean/RKCert/ReviewedNative/PairedOperatorHull
 reuse the existing native graded product and matrix-action lemmas.
 [AuditPairedOperatorHull](lean/AuditPairedOperatorHull.lean) checks
 the 18 new proof entry points on Lean 4.34.1, 4.36.0 and 4.37.1.
+
+### Graph interpretation of the defect hull
+
+The invariant hull admits an exact combinatorial interpretation when the
+weights of trees of order at most \(d+1\) separate every pair of stages.
+Draw a directed edge \(i\to l\) whenever \(a_{li}\ne0\).
+For any seed subspace \(U\subseteq F_j\), let \(S(U)\) consist
+of the stages reachable by paths from the support of any vector in \(U\),
+including paths of length zero.
+
+The invariant hull under \(G_d\) is exactly the coordinate subspace
+supported on \(S(U)\). One inclusion follows because matrix multiplication
+and coordinate multiplication cannot create support outside this
+forward-closed set. Conversely the separating weight functions generate
+the entire coordinate algebra, so all individual coordinate projections
+preserve the hull. They isolate a nonzero seed coordinate, and applying
+\(A\) followed by another coordinate projection propagates it along
+any nonzero edge. The hull therefore has dimension \(|S(U)|\), with
+no numerical rank calculation.
+
+Call a stage visible if it has a path to a stage with nonzero output
+weight. Suppose some vector in \(U\) is nonzero at a visible stage,
+\(d>0\), \(d+1\le p\), and \(j+nd+1\le p\). Then
+\[
+                       |S(U)|>\dim U+n.
+\]
+Otherwise the paid word space already equals its invariant hull. This
+hull is an ideal of the coordinate algebra, stable under \(A\) and
+annihilated by \(\mathbf b^\mathsf T\). The existing visibility theorem
+forces every vector in such an ideal to vanish on all visible stages,
+contrary to the seed hypothesis. No assumption that the *whole* dual
+hull is observable is needed.
+
+For an explicit order-\(p\) tableau let
+\begin{equation}
+                 \mathbf q\coloneqq 2A\mathbf c-C\mathbf c.
+\end{equation}
+This defect is nonzero at a visible stage whenever \(p\ge2\):
+otherwise induct chronologically through the visible stages. Every
+nonzero input to a visible stage comes from a visible stage, so if the
+preceding visible abscissae are zero, \(q_i=0\) forces \(c_i=0\).
+The order-two condition precludes zero clocks at all visible stages.
+
+Consequently for distinct abscissae and \(p\ge3\), applying the graph
+bound with \(U=\operatorname{span}\{\mathbf q\}\), \(d=1\),
+\(j=2\), \(n=p-3\) gives at least \(p-1\) stages downstream
+of the nonzero defect. Removing the nonvisible stages first preserves
+all tree weights on the retained stages, the abscissae, the defect
+vector, and the order. Thus the stronger conclusion is that **at
+least \(p-1\) stages must lie on paths from a nonzero component of
+the \(C(2)\) residual to a nonzero output weight**. This is a
+structural restriction on sparse explicit methods even when many
+stages have zero output weights, and does not improve the unrestricted
+finite stage endpoints.
+
+The [graph hull proof](lean/RKCert/ReviewedNative/CoordinateGraphHull.lean)
+reuses the existing [visibility and principal pruning theorem](lean/RKCert/ReviewedNative/CanonicalVisiblePrune.lean),
+rather than introducing a competing graph-reachability notion.
+[AuditCoordinateGraphHull](lean/AuditCoordinateGraphHull.lean) checks
+13 new entry points.
+
+The graph count is sharp at order four. Extend the three-eighths rule
+with two zero-output stages, taking only \(a_{51}=2\) and \(a_{65}=3\)
+as their nonzero coefficients. The new clocks are
+\((0,1/3,2/3,1,2,3)\) and the defect components are
+\((0,-1/9,2/9,-1/3,-4,3)\).
+The descendants are stages 2–6, but only stages 2–4 are also visible.
+The eight order-four conditions and both graph closures were separately
+replayed in exact rational arithmetic. The example attains exactly
+\(p-1=3\) visible descendants, despite having six physical stages.

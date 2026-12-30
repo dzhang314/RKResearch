@@ -68,9 +68,10 @@ denominators. Through order five the same minima hold for **arbitrary independen
 The [five-coordinate pairing proof](research/erk-constant-five-window/README.md)
 establishes the classical ERK floor s ≥ p+1 for p ≥ 5 over arbitrary
 nonzero commutative rings, using a normalized prefix of the top-spine
-conditions whose size is independent of p. The written proof uses
-13 distinct tree conditions; the native sparse predicate includes
-at most 19 effective moments. The first chronological cut is a
+conditions whose size is independent of p. Exactly thirteen specified rooted-tree conditions suffice; the
+public Lean theorem now uses their literal list. The former top-spine
+obstruction is proved using this fixed-window infrastructure while
+retaining the global clock lemmas and earlier public statements. The first chronological cut is a
 rank-one pairing; the second uses a unit three-by-three determinant
 and two annihilating rows. The actual tableau bridge, generic
 window-rank bound and local proof pass all three Lean versions.

@@ -262,15 +262,23 @@ theorem cast_rise_deficit (p q : ℕ) (hq : q ≤ p) :
       ih (by omega), Nat.cast_sub (by omega : q ≤ p), fallScalar]
     ring
 
+theorem spineMoment_targetDeficit_of_condition {A : Fin s → Fin s → R} {b : Vec R s} {p : ℕ}
+    (r j k q : ℕ) (hgrade : k+j+r+1+q=p)
+    (hcond : ((spineTree r j k).density : R) * weight A b (spineTree r j k) = 1) :
+    spineMoment A b p r j k =
+      riseScalar (k : R) j * fallScalar (p : R) q := by
+  rw [spineMoment_target_of_condition r j k (by omega) hcond]
+  unfold spineIdeal
+  rw [show k+j+r+1=p-q by omega, show p-(p-q)=q by omega,
+    Nat.cast_mul, cast_rise, cast_rise_deficit p q (by omega)]
+
+
 theorem spineMoment_targetDeficit {A : Fin s → Fin s → R} {b : Vec R s} {p : ℕ}
     (h : HasTopSpineOrder A b p) (r j k q : ℕ)
     (hj : j ≤ 3) (hq : q ≤ 3) (hgrade : k+j+r+1+q=p) :
     spineMoment A b p r j k =
-      riseScalar (k : R) j * fallScalar (p : R) q := by
-  rw [spineMoment_target h r j k hj (by omega) (by omega)]
-  unfold spineIdeal
-  rw [show k+j+r+1=p-q by omega, show p-(p-q)=q by omega,
-    Nat.cast_mul, cast_rise, cast_rise_deficit p q (by omega)]
+      riseScalar (k : R) j * fallScalar (p : R) q :=
+  spineMoment_targetDeficit_of_condition r j k q hgrade (h r j k hj (by omega) (by omega))
 
 /-- Effective moments depend only on the original chain length, the number
 of root leaves, and the remaining deficit from top grade. -/

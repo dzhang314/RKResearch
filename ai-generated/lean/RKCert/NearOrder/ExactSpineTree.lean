@@ -141,11 +141,10 @@ def spineMoment (A : Fin s → Fin s → R) (b : Vec R s) (p r j k : ℕ) : R :=
     (((mat A : Module.End R (Vec R s))^r)
       (diag (fun i => nodes A i ^ j) (((mat A : Module.End R (Vec R s))^k) 1)))
 
-theorem spineMoment_target {A : Fin s → Fin s → R} {b : Vec R s} {p : ℕ}
-    (h : HasTopSpineOrder A b p) (r j k : ℕ) (hj : j ≤ 3)
-    (hl : p-3 ≤ k+j+r+1) (hr : k+j+r+1 ≤ p) :
+theorem spineMoment_target_of_condition {A : Fin s → Fin s → R} {b : Vec R s} {p : ℕ}
+    (r j k : ℕ) (hr : k+j+r+1 ≤ p)
+    (hcond : ((spineTree r j k).density : R) * weight A b (spineTree r j k) = 1) :
     spineMoment A b p r j k = (spineIdeal p r j k : R) := by
-  have hcond := h r j k hj hl hr
   have hd : (((spineTree r j k).density : ℕ) : R) * (spineIdeal p r j k : R) =
       (p.factorial : R) := by
     simpa only [Nat.cast_mul] using congrArg (fun n : ℕ => (n : R))
@@ -157,6 +156,14 @@ theorem spineMoment_target {A : Fin s → Fin s → R} {b : Vec R s} {p : ℕ}
     _ = (spineIdeal p r j k : R) *
           (((spineTree r j k).density : R) * weight A b (spineTree r j k)) := by ac_rfl
     _ = _ := by rw [hcond, mul_one]
+
+/-- The previous top-spine interface is the single-condition normalization
+applied to one member of the paid family. -/
+theorem spineMoment_target {A : Fin s → Fin s → R} {b : Vec R s} {p : ℕ}
+    (h : HasTopSpineOrder A b p) (r j k : ℕ) (hj : j ≤ 3)
+    (hl : p-3 ≤ k+j+r+1) (hr : k+j+r+1 ≤ p) :
+    spineMoment A b p r j k = (spineIdeal p r j k : R) :=
+  spineMoment_target_of_condition r j k hr (h r j k hj hl hr)
 
 end Algebra
 end RKCert.NearOrder

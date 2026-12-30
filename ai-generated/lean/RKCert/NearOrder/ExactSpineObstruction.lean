@@ -1,6 +1,6 @@
 module
 
-public import RKCert.NearOrder.ExactSpineWindow
+public import RKCert.NearOrder.ExactSpineConstantWindow
 
 @[expose] public section
 
@@ -250,48 +250,12 @@ theorem secondClock_unit {A : Fin p → Fin p → R} {b : Vec R p}
         ring
     _ = 1 := hchain
 
+/-- The classical obstruction now uses the fixed five-coordinate
+certificate. The separate global clock lemmas above remain available. -/
 theorem exactTopSpine_impossible [Nontrivial R] {A : Fin p → Fin p → R}
     {b : Vec R p} (ha : StrictLower A) (h : HasTopSpineOrder A b p) (hp : 5 ≤ p) :
-    False := by
-  have hfac : IsUnit (p.factorial:R) := IsUnit.of_mul_eq_one _ (topSpine_chain h (by omega))
-  have hpunit : IsUnit (p:R) := natUnitOfFactorial hfac (by omega) le_rfl
-  have hc : IsUnit (clockAt A 1) := secondClock_unit ha h (by omega)
-  have h2 (k : ℕ) (hk : k+2 < p) : clockAt A k*(clockAt A (k+2)-1)=0 :=
-    gapTwo_exact ha h hpunit k hk
-  have h3 : clockAt A 1*(clockAt A 4-1)=0 := by
-    exact gapThree_exact ha h hfac 1 (by omega) (h2 2 (by omega))
-  have hterm := terminalClocks p hp (clockAt A) hc h2 h3
-  let e : Vec R p := ((mat A : Module.End R (Vec R p))^(p-2)) 1
-  have he : ColumnFrom e (p-2) := by
-    simpa only [e,Nat.zero_add] using mat_pow_from (v:=(1 : Vec R p)) (k:=0)
-      ha (by intro z hz; omega) (p-2)
-  have hdiag : diag (nodes A) e=e := by
-    ext i
-    by_cases hi : i.val < p-2
-    · simp only [diag_apply,he i hi,mul_zero]
-    · have hc' : nodes A i=1 := by
-        rw [← clockAt_eq]
-        exact hterm i.val (by omega) i.isLt
-      rw [diag_apply,hc',one_mul]
-  have hTop' := spineMoment_targetDeficit h 0 1 (p-2) 0 (by decide) (by decide) (by omega)
-  have hTop : (p.factorial:R)*row b (diag (nodes A) e)=(p:R)-1 := by
-    have ht : (p.factorial:R)*row b (diag (nodes A) e)=((p-2:ℕ):R)+1 := by
-      simpa only [spineMoment,e,pow_zero,Module.End.one_eq_id,LinearMap.id_apply,
-        diag_power_one,riseScalar_one,fallScalar_zero,mul_one] using hTop'
-    rw [ht,Nat.cast_sub (by omega : 2 ≤ p)]
-    ring
-  have hLower : (p.factorial:R)*row b e=(p:R) := by
-    simpa only [spineMoment,e,pow_zero,Module.End.one_eq_id,LinearMap.id_apply,
-      diag_power_zero,diag_const_one,riseScalar_zero,fallScalar_one,one_mul] using
-      spineMoment_targetDeficit h 0 0 (p-2) 1 (by decide) (by decide) (by omega)
-  rw [hdiag] at hTop
-  have heq : (p:R)-1=(p:R) := hTop.symm.trans hLower
-  have hone : (1:R)=0 := by
-    calc
-      _ = (p:R)-((p:R)-1) := by ring
-      _ = (p:R)-(p:R) := by rw [heq]
-      _ = 0 := sub_self _
-  exact one_ne_zero hone
+    False :=
+  exactTopSpine_impossible_five_window ha h hp
 
 /-- The sparse conditions imply the same p+1 stage floor as full order p. -/
 theorem explicit_topSpine_stage_bound [Nontrivial R]

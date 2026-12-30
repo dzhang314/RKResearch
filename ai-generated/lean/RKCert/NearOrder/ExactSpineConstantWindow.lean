@@ -1,5 +1,5 @@
 module
-public import RKCert.NearOrder.ExactSpineObstruction
+public import RKCert.NearOrder.ExactSpineWindow
 public import RKCert.ReviewedNative.WeightedFiveWindow
 
 @[expose] public section
@@ -34,9 +34,24 @@ theorem topSpine_fiveWindow {A : Fin p→Fin p→R} {b : Vec R p}
   simpa only [pow_zero,Module.End.one_eq_id,LinearMap.id_apply] using
     tallMoment_target h m 0 j k q hm hj hq (by omega)
 
-theorem fiveWindow_impossible [Nontrivial R]
+/-- Only the sixteen effective readings actually used by the proof.
+Three of the readings are repeated chain conditions in different windows. -/
+def HasSparseFiveWindowOrder (A : Fin p→Fin p→R) (b : Vec R p) : Prop :=
+  ∀ m j k q : ℕ, 3≤m → m≤5 → m≤p →
+    (k=1 ∨ k=2 ∨ (m=4 ∧ k=3)) → j≤3 → q≤3 →
+    k+j+1+q=m →
+    row (tallRow A b p m)
+      (diag (fun i=>nodes A i^j) (((mat A : Module.End R (Vec R p))^k) 1)) =
+      riseScalar (k:R) j * fallScalar (p:R) q
+
+theorem fiveWindow_sparse {A : Fin p→Fin p→R} {b : Vec R p}
+    (h : HasFiveWindowOrder A b) : HasSparseFiveWindowOrder A b := by
+  intro m j k q h3 h5 hm hk hj hq hg
+  exact h m j k q h3 h5 hm (by omega) hj hq hg
+
+theorem sparseFiveWindow_impossible [Nontrivial R]
     {A : Fin p→Fin p→R} {b : Vec R p} (ha : StrictLower A)
-    (h : HasFiveWindowOrder A b) (hp : 5≤p) : False := by
+    (h : HasSparseFiveWindowOrder A b) (hp : 5≤p) : False := by
   let M : Module.End R (Vec R p) := mat A
   let B := tallRow A b p 5
   let D := tallRow A b p 4
@@ -51,7 +66,7 @@ theorem fiveWindow_impossible [Nontrivial R]
   have hM1 : M 1=c := by
     ext i
     simp [M,mat_apply,c,nodes]
-  have hpow (m j k q : ℕ) (hm : m≤p) (h3 : 3≤m) (h5 : m≤5) (hk : 1≤k) (hj : j≤3) (hq : q≤3)
+  have hpow (m j k q : ℕ) (hm : m≤p) (h3 : 3≤m) (h5 : m≤5) (hk : k=1 ∨ k=2 ∨ (m=4 ∧ k=3)) (hj : j≤3) (hq : q≤3)
       (hgrade : k+j+0+1+q=m) :
       row (tallRow A b p m) (diag (fun i=>c i^j) ((M^k) 1)) =
       riseScalar (k:R) j * fallScalar (p:R) q := by
@@ -59,13 +74,13 @@ theorem fiveWindow_impossible [Nontrivial R]
   have hC (m j q : ℕ) (hm : m≤p) (h3:3≤m) (h5:m≤5) (hj:j≤3) (hq:q≤3) (hg:1+j+0+1+q=m) :
       row (tallRow A b p m) (fun i=>c i^j*c i)=
       riseScalar (1:R) j * fallScalar (p:R) q := by
-    have he := hpow m j 1 q hm h3 h5 (by decide) hj hq hg
+    have he := hpow m j 1 q hm h3 h5 (Or.inl rfl) hj hq hg
     rw [pow_one,hM1,show diag (fun i=>c i^j) c=(fun i=>c i^j*c i) by ext i; rfl] at he
     simpa only [Nat.cast_one] using he
   have hV (m j q : ℕ) (hm : m≤p) (h3:3≤m) (h5:m≤5) (hj:j≤3) (hq:q≤3) (hg:2+j+0+1+q=m) :
       row (tallRow A b p m) (fun i=>c i^j*v i)=
       riseScalar (2:R) j * fallScalar (p:R) q := by
-    have he := hpow m j 2 q hm h3 h5 (by decide) hj hq hg
+    have he := hpow m j 2 q hm h3 h5 (Or.inr (Or.inl rfl)) hj hq hg
     change row (tallRow A b p m) (diag (fun i=>c i^j) v)=_ at he
     rw [show diag (fun i=>c i^j) v=(fun i=>c i^j*v i) by ext i; rfl] at he
     exact he
@@ -153,6 +168,11 @@ theorem fiveWindow_impossible [Nontrivial R]
   exact impossible hMom hc0 (hv _ (by change 0<2; decide)) (hv _ (by change 1<2; decide))
     (hD _ (by change 3<4; decide)) (hN _ (by change 2<3; decide)) (hN _ (by change 2<4; decide))
     hP hP3 hP4 h2 hx hD3
+
+theorem fiveWindow_impossible [Nontrivial R]
+    {A : Fin p→Fin p→R} {b : Vec R p} (ha : StrictLower A)
+    (h : HasFiveWindowOrder A b) (hp : 5≤p) : False :=
+  sparseFiveWindow_impossible ha (fiveWindow_sparse h) hp
 
 theorem exactTopSpine_impossible_five_window [Nontrivial R]
     {A : Fin p→Fin p→R} {b : Vec R p} (ha : StrictLower A)

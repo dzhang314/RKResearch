@@ -107,10 +107,34 @@ The [actual tableau bridge](../../lean/RKCert/NearOrder/ExactSpineConstantWindow
 uses the existing normalized top-spine infrastructure.
 
 The native predicate HasFiveWindowOrder has at most 19 effective
-moments (3, 6 and 10 for the rows N, D and B); it is implied by
-the existing top-spine order conditions. The actual five-site
-impossibility theorem only invokes the 15 table entries and the
-additional already-duplicated tall-tree reading for the unit D₄.
+moments (3, 6 and 10 for the rows N, D and B); its new sparse
+subpredicate has sixteen readings, three of which are identical
+chain-tree conditions. The actual thirteen-tree list is now
+specified and proved sufficient in the public rooted-tree API,
+without the intermediate normalized-moment hypothesis.
+[ExactSpineThirteenReviewed](../../lean/RKCert/NearOrder/ExactSpineThirteenReviewed.lean)
+exposes `RKResearch.ERK.thirteenSpine_stage_bound` for arbitrary
+stage count. The proof of the previous top-spine order obstruction
+now uses the fixed five-site certificate rather than its former
+global clock-propagation proof; the separate gap-two, gap-three,
+terminal-clock and top-spine statements are preserved.
 [AuditWeightedFiveWindow](../../lean/AuditWeightedFiveWindow.lean)
 checks ten public entries on Lean 4.34.1, 4.36.0 and 4.37.1, with
 only the usual foundational axioms.
+
+
+The explicit list consists of the four chains of orders p−3, p−2,
+p−1, p, plus the nine trees indexed by (m,j,k) in the following table.
+Here the weight vector of a tree is A^(p−m) C^j A^k 1.
+
+| m | (j,k) |
+|---:|---|
+| 5 | (1,1), (2,1), (3,1), (1,2), (2,2) |
+| 4 | (1,1), (2,1), (1,2) |
+| 3 | (1,1) |
+
+The [thirteen-condition audit](../../lean/AuditThirteenSpineOrder.lean)
+checks 19 public entry points, including both the shared
+single-condition normalization and the literal public list theorem,
+on all three Lean versions. Historical proofs remain at their
+original Git revisions.

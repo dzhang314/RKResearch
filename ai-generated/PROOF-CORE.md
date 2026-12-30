@@ -1381,3 +1381,66 @@ The seed ranks in the graph specialization are the ranks of literal
 coordinate restrictions, or of the duals of extension by zero. The
 [audit](lean/AuditPairingFiltration.lean) checks 16 new entry points.
 The direct finite-stage bounds table is unchanged.
+
+### All explicit monomial defects generate the abscissa hull
+
+There is no need to assume distinct abscissae, a full chain, or
+nonzero individual output weights to apply the nondegenerate pairing
+bound to an explicit tableau.
+
+Let \(H\) be any subspace invariant under \(A\) and the clock
+multiplier \(C\), and let \(\mathbf v\) vanish at all zero-clock
+coordinates. If \(aA\mathbf v-C\mathbf v\in H\) for some scalar
+\(a\), then \(\mathbf v\in H\). Indeed, the split-coordinate
+stabilizer containing the clock also contains multiplication by every
+scalar function of it. In particular it contains the diagonal
+multiplier \(D\) which is reciprocal to the clock at nonzero
+abscissae and zero at zero abscissae. Thus
+\[
+    (aDA-I)\mathbf v=D(aA\mathbf v-C\mathbf v)\in H.
+\]
+Because \(A\) is strictly lower triangular, \(aDA\) is nilpotent.
+Its powers preserve \(H\); the finite geometric sum in \(aDA\)
+then shows \(\mathbf v\in H\).
+
+Taking \(\mathbf v=\mathbf c^{\odot n}\), \(a=n+1\), proves that
+the invariant hull of the scaled monomial stage defect
+\[
+ \mathbf q_n\coloneqq (n+1)A\mathbf c^{\odot n}
+             -\mathbf c^{\odot(n+1)},\qquad n\ge1,
+\]
+contains \(\mathbf c^{\odot n}\), and multiplication by the
+appropriate function of the clock recovers \(\mathbf c\). Conversely
+the hull of \(\mathbf c\) contains all these powers and all the
+defects. Hence **every positive-degree monomial stage defect
+generates exactly the same invariant hull as the abscissa vector**,
+under any set of bounded tree operators of stride at least one.
+
+For an order-two or higher ERK tableau, the output row evaluates
+\(\mathbf c\) nontrivially. Since the grade-two defect space contains
+\(\mathbf q_1\), its invariant hull is not orthogonal to any stump
+hull. The preceding effective-pairing bound can therefore be applied
+unconditionally for all explicit methods with defect grade
+\(j\ge2\). The origin coordinate vanishes on every vector in the
+forward defect hull, which bounds the interaction rank by \(s-1\).
+In the earlier rank inequality, both seed ranks remain their ranks
+visible to the opposing hull, rather than their potentially larger
+ambient ranks.
+
+The [ExplicitDefectHull](lean/RKCert/ReviewedNative/ExplicitDefectHull.lean)
+proof and [audit](lean/AuditExplicitDefectHull.lean) use finite
+nilpotence, not a choice of triangular basis in a quotient. An
+independent rational replay checked equal invariant hulls for the
+first five monomial defects on 30 integer explicit tableaux of
+width five (150 comparisons); 21 of these tableaux had repeated
+clocks. This is a structural identity, so the replay does not
+require the sampled tableaux to have positive classical order.
+
+For lower-triangular nonexplicit methods the same argument suggests
+a diagonal-resonance criterion: \(I-aDA\) is invertible when no
+nonzero clock equals \(aA_{ii}\). Its restriction to a common invariant
+subspace is also invertible in finite dimension. Thus a hidden
+monomial defect would require a nonzero clock of the form
+\((n+1)A_{ii}\). This extension is written only; the current
+Lean certificate is for strict triangularity.
+No unrestricted finite stage minima change.

@@ -1,0 +1,11 @@
+module
+public import RKCert.ReviewedNative.ExplicitDefectHull
+
+#print axioms RKResearch.Certified.FilteredStump.scalar_function_preserves
+#print axioms RKResearch.Certified.FilteredStump.explicit_mem_of_transport_residual
+#print axioms RKResearch.Certified.FilteredStump.explicit_clock_mem_of_monomial_defect_mem
+#print axioms RKResearch.Certified.FilteredStump.explicit_monomial_defect_hull_eq_clock_hull
+#print axioms RKResearch.Certified.FilteredStump.explicit_c2_hull_eq_clock_hull
+#print axioms RKResearch.Certified.FilteredStump.explicit_defect_hull_not_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.explicit_effective_paired_rank_budget
+#print axioms RKResearch.Certified.FilteredStump.explicit_effective_seed_rank_stage_floor

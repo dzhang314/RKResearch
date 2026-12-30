@@ -138,3 +138,52 @@ checks 19 public entry points, including both the shared
 single-condition normalization and the literal public list theorem,
 on all three Lean versions. Historical proofs remain at their
 original Git revisions.
+
+## Inclusion-minimality at order five
+
+The thirteen-condition list is **inclusion-minimal over the reals
+at p = 5**: deleting any one of its thirteen conditions admits a
+genuine real five-stage explicit tableau satisfying the other twelve.
+The output-weight sum can additionally be set to one.
+
+This is an exact real-existence certificate, not just a numerical
+least-squares observation. For each deletion, fix two of the fourteen
+free tableau coefficients (ten entries of A and four output weights)
+to the rational values in [minimality-centers.json](minimality-centers.json).
+The first output weight is set to one minus the other four.
+For the remaining twelve variables let F be the vector of the twelve
+order-condition residuals, computed by the literal rooted-tree
+recursion. Let x₀ be the rational center, J₀ = F′(x₀), and Q = J₀⁻¹.
+Use the closed maximum-norm box of radius 10⁻¹² centered at x₀.
+
+The [exact verifier](verify_minimality.py) uses only rational
+arithmetic, including exact inversion of J₀ and interval automatic
+differentiation of the tree recursion. In each of the thirteen
+boxes it verifies
+
+* QJ₀ = I;
+* the sup norm of QF(x₀) is below 10⁻¹⁸;
+* the interval bound for the induced maximum norm of I − QF′(x)
+  throughout the box is below 1/2;
+* the deleted condition's residual interval excludes zero.
+
+Consequently the map x ↦ x − QF(x) maps the box into itself and
+is a contraction. The complete-metric-space fixed-point theorem
+gives a solution of F(x) = 0 in the box, and the deleted condition
+fails at it. The fixed points are exact real tableaus, not a claim
+that the displayed rational centers are exact solutions. The
+rational interval certificates are independently replayable using
+stock Python: no numerical optimizer, floating-point evaluation,
+or nonstandard package is required.
+
+Reproduce with:
+
+```sh
+python3 -B verify_minimality.py | diff -u minimality.expected.txt -
+```
+
+The inclusion-minimality result is presently a written proof with
+exact arithmetic replay, not a Lean-certified existence theorem.
+It does not assert that every proof of the order-five barrier needs
+thirteen tree conditions, or that each deletion is realizable for
+every higher order.

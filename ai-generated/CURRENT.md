@@ -75,6 +75,12 @@ retaining the global clock lemmas and earlier public statements. The first chron
 rank-one pairing; the second uses a unit three-by-three determinant
 and two annihilating rows. The actual tableau bridge, generic
 window-rank bound and local proof pass all three Lean versions.
+At p=5 the thirteen-condition list is **inclusion-minimal over
+the reals**: deleting any individual condition permits a genuine
+five-stage explicit tableau satisfying the other twelve (and output
+normalization). Thirteen exact rational interval-contraction
+certificates establish existence; this sharpness assertion is
+written and exactly replayed, not yet Lean-certified.
 No numerical ordinary-order minimum changes.
 
 ## December 29: finite-algebra tree–stump realization

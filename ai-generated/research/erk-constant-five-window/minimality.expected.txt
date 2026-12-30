@@ -1,0 +1,14 @@
+Bc     contraction < 1/2, correction < 10^-18, omitted sign +
+Bc2    contraction < 1/2, correction < 10^-18, omitted sign +
+Bc3    contraction < 1/2, correction < 10^-18, omitted sign -
+Bc4    contraction < 1/2, correction < 10^-18, omitted sign +
+Bv     contraction < 1/2, correction < 10^-18, omitted sign -
+Bcv    contraction < 1/2, correction < 10^-18, omitted sign -
+Bc2v   contraction < 1/2, correction < 10^-18, omitted sign +
+Dc2    contraction < 1/2, correction < 10^-18, omitted sign +
+Dc3    contraction < 1/2, correction < 10^-18, omitted sign -
+Dv     contraction < 1/2, correction < 10^-18, omitted sign -
+Dcv    contraction < 1/2, correction < 10^-18, omitted sign -
+Nc2    contraction < 1/2, correction < 10^-18, omitted sign -
+Nv     contraction < 1/2, correction < 10^-18, omitted sign +
+13 exact contraction certificates: all single-deletion subsystems have real five-stage solutions.

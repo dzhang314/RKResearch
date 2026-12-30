@@ -63,6 +63,23 @@ order eight](research/square-zero-finite-lift/README.md) are
 replayed corrections and next-order unimodular defects use only paid
 denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), and a signed two-copy repair gives an improved 7–8 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
 
+## December 30: exact graded Hilbert principal-error norm
+
+The [graded Hilbert-tensor norm](research/erk-accuracy-graded-hilbert/README.md)
+optimizes correlations between proper-tree vectors under orthogonal
+order grading and symmetric Hilbert-tensor contractions. Its tree-Gram
+optimization is exact for this restricted derivative class, sharpens
+the earlier Hilbert lower bound, and lies below the unrestricted
+Euclidean minimax. At principal grade six it reduces to one four-by-four
+positive semidefinite matrix with fixed diagonal and six free entries.
+All ten published fifth-order method scores are bracketed with exact
+rational primal and dual certificates to relative gap below 2e-8.
+Four reusable dual-bound lemmas pass all three Lean pins; the general
+tensor realization remains written. On the same 74-ODE panel, the
+sharper norm has no-fit pairwise log-ratio skill 0.7416 versus 0.7847
+for the simpler Hilbert score and 0.8090 for unscaled L2. This does
+not support replacing the simpler empirical scorecard.
+
 ## December 29: constant-size classical order obstruction
 
 The [five-coordinate pairing proof](research/erk-constant-five-window/README.md)

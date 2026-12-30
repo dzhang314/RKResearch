@@ -1,0 +1,11 @@
+module
+public import RKCert.ReviewedNative.BlockDefectHull
+#print axioms RKResearch.Certified.FilteredStump.clock_mem_of_surviving_card
+#print axioms RKResearch.Certified.FilteredStump.zero_not_mem_survivingClocks
+#print axioms RKResearch.Certified.FilteredStump.eval_mem_of_surviving_roots
+#print axioms RKResearch.Certified.FilteredStump.surviving_eval_roots
+#print axioms RKResearch.Certified.FilteredStump.blockTail_mat_invariant
+#print axioms RKResearch.Certified.FilteredStump.blockTail_diag_invariant
+#print axioms RKResearch.Certified.FilteredStump.block_clock_mem_of_monomial_defects
+#print axioms RKResearch.Certified.FilteredStump.block_defect_hull_not_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.block_effective_paired_rank_budget

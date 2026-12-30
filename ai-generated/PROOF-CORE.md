@@ -1479,3 +1479,92 @@ lemmas for both results. Independent exact rational checks reproduce
 comparisons over the fields of cardinalities 2, 3, 5 and 7 pass,
 excluding pairs with equal degrees modulo the characteristic. No
 unrestricted finite stage minima change.
+
+### Block-lower triangular tableaux: the exact clock threshold
+
+The preceding triangular visibility result extends to coupled-stage
+blocks, with a sharp threshold in terms of distinct nonzero clocks
+rather than the sizes of the blocks. Suppose that the stages are
+partitioned into chronologically ordered blocks, with zero entries
+above the block diagonal. Let \(r\) bound the number of distinct
+nonzero abscissae in each diagonal block. Over a field in which
+\(1,\ldots,r+2\) are invertible, any \(A,C\)-invariant subspace
+containing \(\mathbf q_1,\ldots,\mathbf q_{r+1}\) contains
+\(\mathbf c\). The converse follows from the earlier monomial
+defect lemma. No restriction on the signs of coefficients is needed.
+
+Here is the underlying argument for an arbitrary tableau and an
+\(A,C\)-invariant subspace \(H\). For each clock \(x\), the clock
+slice of \(\mathbf c\) has entry \(c_i\) when \(c_i=x\), and zero
+otherwise. Let \(S\) consist of those clocks whose slice is not in
+\(H\); in particular \(0\notin S\). The split-coordinate multiplier
+lemma implies two statements:
+
+- If a polynomial vanishes at zero and on \(S\), its evaluation at
+  \(\mathbf c\) belongs to \(H\).
+- Conversely, if the evaluation of a polynomial at \(\mathbf c\)
+  belongs to \(H\), the polynomial vanishes on \(S\).
+
+For the first, decompose the evaluation into clock slices. For the
+second, isolate a slice by multiplying by a function of the clock.
+
+Suppose \(S\ne\varnothing\), \(|S|\le r\), and the stated monomial
+defects belong to \(H\). Set
+\[
+ P(X)\coloneqq X\prod_{x\in S}(X-x),
+ \qquad Q(X)\coloneqq\int_0^X P(t)\,\mathrm dt.
+\]
+The integral denotes the formal primitive with zero constant term.
+Since \(P(\mathbf c)\in H\), invariance gives \(A P(\mathbf c)\in H\).
+The monomial defects, extended linearly and with the indicated
+integer divisors, give
+\[
+ A P(\mathbf c)-Q(\mathbf c)\in H.
+\]
+Thus \(Q(\mathbf c)\in H\). The second statement above now shows
+that \(Q\) vanishes on \(S\); it also vanishes at zero. All these
+roots are double because \(Q'=P\). But the nonzero polynomial
+\(Q\) has degree at most \(|S|+2\) and at least
+\(2(|S|+1)\) by the double-root bound. This is impossible for
+\(|S|>0\).
+
+To apply this to the block-lower triangular tableau, work by
+induction over the chronological blocks. Let \(T_k\) be the
+subspace supported in block \(k\) and later. Both \(A\) and \(C\)
+preserve it. Initially \(\mathbf c\in H+T_0\). If
+\(\mathbf c\in H+T_k\), the surviving clocks of \(H+T_{k+1}\)
+must occur in block \(k\): take a representative supported in
+\(T_k\) and isolate any clock absent from this block. Its slice
+lies in \(H+T_{k+1}\). There are at most \(r\) surviving nonzero
+clocks. The preceding polynomial argument therefore gives
+\(\mathbf c\in H+T_{k+1}\). After the last block this is exactly
+\(\mathbf c\in H\).
+
+Consequently the nondegenerate defect–stump pairing rank budget is
+unconditional at defect grade \(r+2\) for these block-lower
+triangular tableaux, whenever the available classical order pays
+the primitive divisors. The earlier two-defect DIRK result is
+the \(r=1\) case; its direct nilpotence proof is stronger in that
+it needs no integer divisors.
+
+The threshold of \(r+1\) positive-degree defects is sharp even with
+rational coefficients and positive classical order. Use one
+explicit zero-clock donor followed by a block with \(r\) distinct
+nonzero rational clocks. Each row integrates the Lagrange
+polynomials at these \(r+1\) nodes (including zero) from zero to
+its own clock. Thus \(\mathbf q_1,\ldots,\mathbf q_r\) vanish.
+Choose output weights by interpolatory quadrature on the same
+nodes; the resulting method has classical order at least
+\(r+1\) by exact integration of monomials and induction on the
+rooted trees. But \(\mathbf c\ne0\), so the first \(r\) defects
+cannot generate its hull. The theorem proves the next defect
+cannot also vanish.
+
+The [Lean proof](lean/RKCert/ReviewedNative/BlockDefectHull.lean)
+reuses the existing graded polynomial primitive and double-root
+degree lemma. The [exact replay](research/rk-block-defect-observability/replay.py)
+checks 100 rational block-lower tableaux and 839 rooted-tree order
+conditions for the sharp construction
+for \(r=1,\ldots,8\). This extends the structural theory to
+block-implicit RK methods; it does not tighten the unrestricted
+stage minima for ERK, DIRK or SDIRK.

@@ -1,0 +1,14 @@
+module
+public import RKCert.ReviewedNative.DualGraphHull
+
+#print axioms RKResearch.Certified.FilteredStump.boundedStumpHull_mul_mem
+#print axioms RKResearch.Certified.FilteredStump.row_dotDual_symm
+#print axioms RKResearch.Certified.FilteredStump.stumpOperatorHull_coannihilator_eq_supportedOn
+#print axioms RKResearch.Certified.FilteredStump.stumpOperatorHull_finrank_eq_card
+#print axioms RKResearch.Certified.FilteredStump.stumpOperatorHull_top_iff_reverseReach
+#print axioms RKResearch.Certified.FilteredStump.paired_hull_orthogonal_iff_disjoint_reach
+#print axioms RKResearch.Certified.FilteredStump.paired_reach_rank_obstructions
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_le_invisible_annihilator
+#print axioms RKResearch.Certified.FilteredStump.reverseReach_stumpSpace_iff_visible
+#print axioms RKResearch.Certified.FilteredStump.stumpHull_finrank_eq_visible_count
+#print axioms RKResearch.Certified.FilteredStump.stumpHull_top_iff_visible

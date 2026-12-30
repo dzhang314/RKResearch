@@ -1169,3 +1169,51 @@ coordinate restriction/extension. Its [audit](lean/AuditPaidCoordinatePairing.le
 checks 12 proof entry points. The results are valid over any
 field admitting the indicated order; they do not assert new
 unrestricted finite stage minima.
+
+### Exact dual graph interpretation
+
+The previous forward graph theorem has an exact dual counterpart.
+For any seed subspace of row functionals, take the union of the
+supports of their coordinate coefficients. Its reverse reach
+consists of all stages with a directed path to that union.
+When the low-order tree weights separate coordinates, the
+coannihilator of the dual invariant hull is precisely the
+coordinate subspace vanishing on the reverse reach. This uses
+the existing invisible-ideal characterization: the coannihilator
+is invariant under \(A\) and every coordinate multiplier, so it
+is an ideal killed by each seed row. Conversely, the vectors
+vanishing on the reverse reach constitute such an invariant
+subspace. Consequently the dimension of the dual hull is the
+number of reverse-reachable stages, exactly dual to the forward
+count.
+
+For an actual stump space \(W_k\), the reverse reach is always
+the set of output-visible stages, independently of \(k\).
+Every stump row annihilates the invisible ideal, and even the
+empty stump already contains the ordinary output row.
+In particular, a separated tableau with no invisible stages
+has full dual hull at **every** grade, including grade zero;
+zero individual output weights do not matter.
+
+Let \(S\) be the forward reach of \(F_j\) and \(T\) the reverse
+reach of \(W_k\), where the stage signatures separate at
+grade at most \(d\). The two invariant hulls are orthogonal
+if and only if \(S\cap T=\varnothing\). By the paid saturation
+result, if there is a path through a stage in the intersection,
+the two rank gains remain strictly unsaturated:
+\[
+  |S|>\dim F_j+n,\qquad |T|>\dim W_k+n,
+  \qquad j+nd+k+1\le p.
+\]
+Here \(d>0\) and \(d+1\le p\), as before. This is a necessary
+condition on the two chronological support sets simultaneously,
+without assuming either hull is full.
+
+The [dual graph theorem](lean/RKCert/ReviewedNative/DualGraphHull.lean)
+reuses the same visibility predicate and the existing invisible
+ideal and coordinate-dual equivalence. The previous full-support
+dual hull proof was shortened by working on its coannihilator
+instead of reconstructing every row explicitly, and its separate
+theorem names and signatures remain unchanged. The
+[audit](lean/AuditDualGraphHull.lean) checks 11 new entry points.
+No unrestricted finite stage bounds have changed.

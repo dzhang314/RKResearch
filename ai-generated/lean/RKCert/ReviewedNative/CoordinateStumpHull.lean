@@ -56,6 +56,31 @@ def multiplierStabilizer (H : Submodule K (B→ₗ[K] K)) : Subalgebra K B where
 
 variable {ι : Type*} [Fintype ι]
 
+/-- A separating weight family supplies every coordinate multiplier on
+any bounded dual hull, independently of the support of the seed. -/
+theorem boundedStumpHull_mul_mem (A : Matrix ι ι K) (d : ℕ)
+    (W : Submodule K ((ι→K)→ₗ[K] K))
+    (hsep : ∀ i j : ι, i≠j → ∃ t : FiniteRootedTree,
+      t.order.val≤d+1 ∧ Φ t A i≠Φ t A j)
+    (z : ι→K) {f : (ι→K)→ₗ[K] K}
+    (hf : f∈operatorHull (boundedStumpOperators (Graded.mat A) d) W) :
+    (LinearMap.mulLeft K z).dualMap f∈operatorHull (boundedStumpOperators (Graded.mat A) d) W := by
+  let G := boundedStumpOperators (Graded.mat A) d
+  let H := operatorHull G W
+  let S := multiplierStabilizer H
+  have hS : S=⊤ := by
+    apply SplitCoordinateAlgebra.eq_top_of_separates
+    intro i j hij
+    obtain ⟨t,ht,hne⟩ := hsep i j hij
+    refine ⟨⟨Φ t A,?_⟩,hne⟩
+    intro f hf
+    have hE : (LinearMap.mulLeft K (Φ t A)).dualMap∈G := by
+      right
+      exact ⟨t,ht,by rw [algebraWeight_matrix]⟩
+    exact operatorHull_invariant G W hE hf
+  have hz : z∈S := by rw [hS]; trivial
+  exact hz f hf
+
 /-- A dual invariant hull containing a jointly full-support row family and all
 multiplication operators of a separating family is the entire dual.
 No distinct-abscissa or cyclicity assumption is necessary. -/
@@ -70,52 +95,23 @@ theorem stumpHull_top_of_separating_weights_and_support
   let G := boundedStumpOperators D d
   let W := stumpSpace D (Graded.row b) k
   let H := operatorHull G W
-  let S := multiplierStabilizer H
-  have hS : S=⊤ := by
-    apply SplitCoordinateAlgebra.eq_top_of_separates
-    intro i j hij
-    obtain ⟨t,ht,hne⟩ := hsep i j hij
-    have hmem : Φ t A∈S := by
-      change ∀ f∈H,(LinearMap.mulLeft K (Φ t A)).dualMap f∈H
-      intro f hf
-      have hE : (LinearMap.mulLeft K (Φ t A)).dualMap∈G := by
-        right
-        exact ⟨t,ht,by rw [algebraWeight_matrix]⟩
-      exact operatorHull_invariant G W hE hf
-    exact ⟨⟨Φ t A,hmem⟩,hne⟩
-  choose g hg hne using hb
-  have hgH (i : ι) : g i∈H := le_operatorHull G W (hg i)
-  have he (i : ι) (x : ι→K) :
-      (Pi.single i 1 : ι→K)*x=x i • (Pi.single i 1 : ι→K) := by
-    funext j
-    by_cases hj : j=i <;> simp [hj]
-  have hproj (i : ι) :
-      (LinearMap.mulLeft K (Pi.single i 1 : ι→K)).dualMap (g i)∈H := by
-    have hi : (Pi.single i 1 : ι→K)∈S := by rw [hS]; trivial
-    exact hi (g i) (hgH i)
-  apply top_unique
-  intro f _
-  let v : ι→K := fun i=>f (Pi.single i 1)/(g i (Pi.single i 1))
-  have hsum : (∑ i, v i • (LinearMap.mulLeft K (Pi.single i 1 : ι→K)).dualMap (g i))∈H :=
-    H.sum_mem (fun i _=>H.smul_mem _ (hproj i))
-  have heq : (∑ i, v i • (LinearMap.mulLeft K (Pi.single i 1 : ι→K)).dualMap (g i))=f := by
-    apply LinearMap.ext
-    intro x
-    have hx : x=∑ i, x i • (Pi.single i 1 : ι→K) := by
+  have hbot : H.dualCoannihilator=⊥ := by
+    apply le_antisymm _ bot_le
+    intro v hv
+    change v=0
+    funext i
+    obtain ⟨g,hg,hne⟩ := hb i
+    have hproj := boundedStumpHull_mul_mem A d W hsep (Pi.single i 1)
+      (le_operatorHull G W hg)
+    have h := (Submodule.mem_dualCoannihilator v).mp hv _ hproj
+    have he : (Pi.single i 1 : ι→K)*v=v i • (Pi.single i 1 : ι→K) := by
       funext j
-      rw [Finset.sum_apply,Finset.sum_eq_single j]
-      · simp
-      · intro i _ hij
-        simp [hij.symm]
-      · simp
-    conv_rhs=>rw [hx,map_sum]
-    simp only [LinearMap.sum_apply,LinearMap.smul_apply,LinearMap.dualMap_apply,
-      LinearMap.mulLeft_apply,he,map_smul,smul_eq_mul]
-    apply Finset.sum_congr rfl
-    intro i _
-    dsimp [v]
-    field_simp [hne i]
-  rwa [heq] at hsum
+      by_cases hj : j=i <;> simp [hj]
+    change g ((Pi.single i 1 : ι→K)*v)=0 at h
+    rw [he,map_smul,smul_eq_mul] at h
+    exact (mul_eq_zero.mp h).resolve_right hne
+  change H=⊤
+  rw [←Subspace.dualCoannihilator_dualAnnihilator_eq (W:=H),hbot,Submodule.dualAnnihilator_bot]
 
 /-- With no zero output weights the support hypothesis is automatic. -/
 theorem stumpHull_top_of_separating_weights

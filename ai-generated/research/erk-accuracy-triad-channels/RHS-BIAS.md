@@ -174,3 +174,133 @@ with common diagonal \(1/3\), \(a_{21}=1/3\) and
 \(\mathbf b^\top=(1/2,1/2)\) satisfies \(c_2=2a_{22}\) and has order
 two, but on the same variable-damping example its tracking error
 is \(-77/555\) and its homogeneous gain \(707/2960\).
+
+## Global stiff-family order reduction of a published high-WSO method
+
+Consider the fourth-order, six-stage method of weak stage order three
+in [Biswas et al., Appendix A.1](https://arxiv.org/pdf/2310.02817#page=21).
+For \(h=1/N\), apply it on \([0,1]\) to
+\[
+ y'=t+\frac{z(t)}h(y-t^2/2),\qquad y(0)=0.
+\tag{1}
+\]
+The exact solution is always \(t^2/2\). The following three choices
+of scaled damping exhibit different endpoint behavior:
+\[
+\begin{array}{c|c}
+z(t)&y_N-1/2\\ \hline
+-1&0\ \text{exactly}\\
+-(1+t)/2& (61/2160)h^3+o(h^3)\\
+-1+(1-t)^2/2& (62167/1069200)h^4+o(h^4)
+\end{array}
+\tag{2}
+\]
+All three have a uniformly contractive homogeneous numerical step
+for sufficiently small \(h\). The affine and quadratic profiles
+take values in the same interval \([-1,-1/2]\), but in the second
+one the slope at the final time vanishes. These are convergence
+statements about *families* whose stiffness increases as \(1/h\),
+not about a fixed ODE, and do not contradict the constant-operator
+weak stage order theory. No additional intrinsic score is proposed.
+
+### Proof
+
+Let \(D\) be diagonal with entries \(z(t_n+hc_i)\), and let
+\[
+ \mathbf q\coloneqq A\mathbf c-\mathbf c^{\odot2}/2.
+\tag{3}
+\]
+Subtract the exact quadratic at each of the stages. If
+\(e_n=y_n-t_n^2/2\), the vector of stage errors is
+\((I-AD)^{-1}(e_n\mathbf1+h^2\mathbf q)\).
+The forcing quadrature is exact, so
+\[
+ e_{n+1}=G(D)e_n+h^2 F(D),\qquad
+ F(D)\coloneqq \mathbf b^T\!D(I-AD)^{-1}\mathbf q,\quad
+ G(D)\coloneqq 1+\mathbf b^T\!D(I-AD)^{-1}\mathbf1.
+\tag{4}
+\]
+The inverse is a finite polynomial because the method is explicit.
+The rational tableau satisfies all eight classical order conditions
+through four; furthermore \(\mathbf b^T\!A^j\mathbf q=0\) for
+\(0\le j\le5\), thus \(F(zI)=0\) identically.
+Its stability polynomial is the degree-four exponential truncation
+\(R(z)=G(zI)\), with \(3/8\le R(z)\le233/384\) on
+\([-1,-1/2]\). Uniform continuity gives the asserted contraction for
+smooth profiles as \(D-z(t_n)I=O(h)\).
+
+Differentiating \(F\) with respect to the sampled diagonal gives
+\[
+ L_k(z)\coloneqq
+ \mathbf b^T\!(I-zA)^{-1}C^k(I-zA)^{-1}\mathbf q .
+\tag{5}
+\]
+In particular, \(L_0=0\), and the exact coefficients of the next
+two polynomials are
+\[
+\begin{aligned}
+ L_1(z)&= z/40-31z^2/4320+z^3/320,\\
+ L_2(z)&=15677z/498960-18397z^2/2993760+67z^3/24640 .
+\end{aligned}
+\]
+They can be computed by expanding the two finite inverses:
+the coefficient of \(z^\ell\) is
+\(\sum_{i+j=\ell}\mathbf b^T\! A^i C^k A^j\mathbf q\).
+The inserted clock matrix is precisely what is absent from the
+constant-operator cancellation.
+
+For a smooth \(z\) taking values in the interval above,
+\(D=z(t_n)I+h z'(t_n)C+O(h^2)\).
+Consequently
+\[
+ h^{-3}e_N\longrightarrow
+ \frac{z'(1)L_1(z(1))}{1-R(z(1))}.
+\tag{6}
+\]
+Indeed, unroll (4) as a sum of forcing terms times subsequent
+gains. For each fixed number of steps back from the end, the
+scaled forcing tends to \(z'(1)L_1(z(1))\) and all subsequent
+gains tend to \(R(z(1))\). The uniform geometric contraction
+and bounded scaled forcing justify passing the limit through
+the sum. This immediately yields the affine coefficient in (2);
+constant damping gives zero in every step without a limiting
+argument.
+
+For the profile flat at the endpoint, write \(t_n=1-kh\),
+where \(k=1,2,\ldots,N\). Then
+\[
+ D=-I+\tfrac12 h^2(kI-C)^2 .
+\]
+For fixed \(k\), differentiating the finite polynomial at \(-I\)
+and using \(L_0=0\) shows
+\[
+ h^{-2}F(D)\longrightarrow
+ -k L_1(-1)+\tfrac12 L_2(-1).
+\]
+The scaled forcing is bounded by a constant times \(k+1\)
+uniformly in \(N\): expand around \(z(t_n)I\), where \(F=0\),
+and use \(\|D-z(t_n)I\|=O(h^2(k+1))\).
+Thus the same geometric argument, now dominated by a summable
+polynomial times a geometric sequence, gives
+\[
+ \lim_{h\to0}h^{-4} e_N
+ =-\frac{L_1(-1)}{(1-R(-1))^2}
+   +\frac{L_2(-1)}{2(1-R(-1))}
+ =\frac{62167}{1069200}.
+\tag{7}
+\]
+
+The [independent exact replay](wso-variable-damping.py) transcribes
+the published rational tableau, verifies its eight ordinary order
+conditions and all constant-operator defect cancellations through
+weak stage order three, then checks direct RK stages against (4)
+at \(N=2,4,8,16\) for each of the three profiles. At \(N=8192\),
+the floating-point recurrence gives scaled endpoint errors
+0.0282398161 and 0.0581434713, respectively, versus the limits
+0.0282407407 and 0.0581434718. The homogeneous gains are below one
+in every replay. This is a written asymptotic proof and an exact
+rational regression, not a Lean certificate. Note that the flat
+profile has third-order error at the midpoint: applying (6) with
+final time \(1/2\) gives \(e_{N/2}/h^3\to18619/732330\) for even
+\(N\). The same replay verifies this limit. An endpoint-only
+score may therefore conceal the order reduction.

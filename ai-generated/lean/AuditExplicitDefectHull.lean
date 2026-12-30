@@ -9,3 +9,10 @@ public import RKCert.ReviewedNative.ExplicitDefectHull
 #print axioms RKResearch.Certified.FilteredStump.explicit_defect_hull_not_orthogonal
 #print axioms RKResearch.Certified.FilteredStump.explicit_effective_paired_rank_budget
 #print axioms RKResearch.Certified.FilteredStump.explicit_effective_seed_rank_stage_floor
+#print axioms RKResearch.Certified.FilteredStump.strict_transport_mem
+#print axioms RKResearch.Certified.FilteredStump.lower_clock_mem_of_two_monomial_defects
+#print axioms RKResearch.Certified.FilteredStump.monomial_defect_mem_of_clock_mem
+#print axioms RKResearch.Certified.FilteredStump.lower_monomial_pair_hull_eq_clock_hull
+#print axioms RKResearch.Certified.FilteredStump.clock_hull_not_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.lower_defect_hull_not_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.lower_effective_paired_rank_budget

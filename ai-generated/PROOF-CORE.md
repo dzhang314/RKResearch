@@ -1436,11 +1436,46 @@ width five (150 comparisons); 21 of these tableaux had repeated
 clocks. This is a structural identity, so the replay does not
 require the sampled tableaux to have positive classical order.
 
-For lower-triangular nonexplicit methods the same argument suggests
-a diagonal-resonance criterion: \(I-aDA\) is invertible when no
-nonzero clock equals \(aA_{ii}\). Its restriction to a common invariant
-subspace is also invertible in finite dimension. Thus a hidden
-monomial defect would require a nonzero clock of the form
-\((n+1)A_{ii}\). This extension is written only; the current
-Lean certificate is for strict triangularity.
-No unrestricted finite stage minima change.
+### Two monomial defects suffice for all lower triangular tableaux
+
+The implicit diagonal does not prevent the same conclusion if
+two different monomial defects are available. Let \(H\) be invariant
+under \(A,C\), with \(A\) lower triangular, and suppose
+\(\mathbf q_n,\mathbf q_m\in H\), where \(n,m\ge1\) differ as
+scalars in the coefficient field. Define \(D_k\) to be diagonal
+with entries \(c_i^{-k}\) at nonzero clocks and zero elsewhere, and
+set \(T_k=D_k A C^{k-1}\). These operators preserve \(H\), and
+\[
+ (k+1)T_k\mathbf c-\mathbf c=D_k\mathbf q_k\in H
+ \qquad(k=n,m).
+\]
+Their diagonal entries agree, independently of \(k\): they are
+\(A_{ii}/c_i\) where \(c_i\ne0\), and zero elsewhere. Consequently
+\[
+ N=\frac{(n+1)(m+1)}{m-n}(T_n-T_m)
+\]
+is strictly lower triangular and preserves \(H\). Eliminating the
+two transport residuals gives \(N\mathbf c-\mathbf c\in H\).
+The same nilpotent transport lemma as before yields
+\(\mathbf c\in H\). The converse is unchanged: a common invariant
+space containing \(\mathbf c\) contains every \(\mathbf q_k\).
+
+Thus the invariant hull of any such pair of defects is exactly
+the abscissa hull, for **ERK, DIRK and SDIRK**, including repeated
+clocks and zero or nonunit output weights. In particular
+\(n=1,m=2\) works in every field, and the effective-pairing rank
+budget now applies unconditionally to every lower triangular
+order-\(p\) tableau for defect grade \(j\ge3\). The grade-two
+explicit result remains stronger for ERK. This distinction is
+necessary in general: for \(A=\left(\begin{smallmatrix}0&0\\1&1\end{smallmatrix}\right)\),
+\(\mathbf c=(0,2)^\top\) but \(\mathbf q_1=0\).
+Over the rationals the output row \((3/4,1/4)\) even gives order two.
+
+The shared [Lean certificate](lean/RKCert/ReviewedNative/ExplicitDefectHull.lean)
+uses the same nilpotent transport, clock-multiplier and visibility
+lemmas for both results. Independent exact rational checks reproduce
+540 pair-hull equalities on 90 integer ERK/DIRK/SDIRK tableaux,
+73 with repeated clocks and 67 with zero clocks. Another 2,500 pair
+comparisons over the fields of cardinalities 2, 3, 5 and 7 pass,
+excluding pairs with equal degrees modulo the characteristic. No
+unrestricted finite stage minima change.

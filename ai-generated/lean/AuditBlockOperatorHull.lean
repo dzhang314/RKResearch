@@ -1,0 +1,26 @@
+module
+public import RKCert.ReviewedNative.BlockOperatorHull
+
+#print axioms RKResearch.Certified.FilteredStump.weightAlgebra
+#print axioms RKResearch.Certified.FilteredStump.weightBlock_eq_iff
+#print axioms RKResearch.Certified.FilteredStump.blockMask
+#print axioms RKResearch.Certified.FilteredStump.blockMask_mem
+#print axioms RKResearch.Certified.FilteredStump.weightAlgebra_le_forwardStabilizer
+#print axioms RKResearch.Certified.FilteredStump.weightAlgebra_le_dualStabilizer
+#print axioms RKResearch.Certified.FilteredStump.blockMask_mul_mem
+#print axioms RKResearch.Certified.FilteredStump.blockMask_dual_mem
+#print axioms RKResearch.Certified.FilteredStump.weightAlgebra_decomposition
+#print axioms RKResearch.Certified.FilteredStump.blockOperators
+#print axioms RKResearch.Certified.FilteredStump.defectHull_eq_blockHull
+#print axioms RKResearch.Certified.FilteredStump.stumpHull_eq_blockHull
+#print axioms RKResearch.Certified.FilteredStump.sum_blockMask_mul
+#print axioms RKResearch.Certified.FilteredStump.mem_defectHull_iff_blocks
+#print axioms RKResearch.Certified.FilteredStump.mat_invariant_iff_block_transfers
+#print axioms RKResearch.Certified.FilteredStump.blockSlice
+#print axioms RKResearch.Certified.FilteredStump.blockSlice_mem
+#print axioms RKResearch.Certified.FilteredStump.blockSliceEquiv
+#print axioms RKResearch.Certified.FilteredStump.blockSlice_finrank_sum
+#print axioms RKResearch.Certified.FilteredStump.defectHull_finrank_sum
+#print axioms RKResearch.Certified.FilteredStump.dualCoannihilator_blockMask_mem
+#print axioms RKResearch.Certified.FilteredStump.stumpHull_finrank_add_blockCoannihilator
+#print axioms RKResearch.Certified.FilteredStump.defectHull_le_of_block_transfers

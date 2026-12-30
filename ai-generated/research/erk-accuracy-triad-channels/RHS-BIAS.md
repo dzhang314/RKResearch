@@ -304,3 +304,114 @@ profile has third-order error at the midpoint: applying (6) with
 final time \(1/2\) gives \(e_{N/2}/h^3\to18619/732330\) for even
 \(N\). The same replay verifies this limit. An endpoint-only
 score may therefore conceal the order reduction.
+
+### The full published panel and a cancellation control at fixed stability polynomial
+
+The first variation in (5) is nonzero for every one of the seven
+high-WSO methods in the paper, on every positive-degree monomial defect covered by
+their weak stage order. For quadratic tracking specifically, the
+affine scaled damping of (2) gives the following signed endpoint
+coefficients of \(h^3\). The exact polynomial and limiting coefficient
+are computed from the rational tableaux, not fitted from a convergence
+plot.
+
+| Stages, classical order, WSO | Coefficient of \(h^3\) |
+|:---|---:|
+| (3,2,2) | −0.125000 |
+| (4,3,2) | 0.012500 |
+| (5,3,3) | −0.084943 |
+| (6,4,3) | 0.028241 |
+| (7,4,4) | 0.028840 |
+| (8,5,4) | −0.005229 |
+| (9,5,5) | −0.005482 |
+
+Both published fifth-order methods consequently lose two orders on
+this family, even though their homogeneous stability polynomials are
+identical, \(R(z)=\sum_{k=0}^5z^k/k!\). However, this particular
+mechanism can be cancelled without changing that polynomial.
+
+In fact, parallel composition of the last two methods, sharing their
+common initial stage, permits a 16-stage method with output equal
+to \(\frac{65}{3}\) times the eight-stage output minus
+\(\frac{62}{3}\) times the nine-stage output. These coefficients sum
+to one. The ordinary order conditions, constant-operator weak-stage
+conditions and stability polynomial are linear in the output row
+on the concatenated tableau. Hence the composite has classical
+order exactly five, weak stage order at least four, and the same
+stability polynomial. Exact replay verifies all rooted-tree order
+conditions through five. Its first-variation polynomial is identically
+zero because the two parent polynomials are
+\[
+ L_{1,8}(z)=\frac{31}{4680}z^2,\qquad
+ L_{1,9}(z)=\frac{1}{144}z^2,
+ \qquad
+ \frac{65}{3}L_{1,8}-\frac{62}{3}L_{1,9}=0.
+\]
+This is an explicit counterexample to a universal claim that high-WSO
+methods must lose order on affine scaled damping for quadratic
+tracking. It is not an all-ODE order guarantee.
+
+To compute the next coefficient, expand (4) for \(D=zI+wC\).
+Writing \(U=(I-zA)^{-1}\), the coefficient of \(w^2\) in
+\(F(D)\) is
+\[
+ M(z)\coloneqq \mathbf b^T\!U C U A C U\mathbf q .
+\]
+Because both the constant term and the first variation vanish, the
+same contraction argument as in (6), with \(w=-h/2\), gives
+\[
+ \lim_{h\to0}\frac{y_N-1/2}{h^4}
+ =\frac{M(-1)}{4(1-R(-1))}
+ =\frac{5}{15504}.
+\]
+The exact polynomial replay evaluates the cancellation symbolically
+before converting to floating point; at \(N=8192\) the scaled
+error is 0.000322498776 versus the predicted 0.000322497420.
+
+The price of this cancellation is large output coefficients. The
+output-weight 1-norms are approximately 58, 204, and 5481 for the
+eight-stage parent, nine-stage parent and composite. In ordinary
+direct computation this matters. The following absolute endpoint
+errors are for the same scalar equation, with the same step size.
+The reference is the exact-coefficient transfer recurrence; the
+other columns use binary32 or binary64 operations, including format
+conversion of the tableau, serial sums of increments, and a single
+addition to the state per step.
+
+| Method | Steps | Reference | Binary32 | Binary64 |
+|---|---:|---:|---:|---:|
+| 8-stage | 16 | 1.29e−6 | 1.19e−6 | 1.29e−6 |
+| 9-stage | 16 | 1.36e−6 | 1.79e−7 | 1.36e−6 |
+| 16-stage composite | 16 | 4.93e−9 | 5.88e−5 | 4.93e−9 |
+| 8-stage | 256 | 3.12e−10 | 3.28e−7 | 3.12e−10 |
+| 9-stage | 256 | 3.27e−10 | 5.25e−6 | 3.27e−10 |
+| 16-stage composite | 256 | 7.51e−14 | 9.02e−5 | 8.39e−14 |
+| 16-stage composite | 1024 | 2.93e−16 | 1.56e−4 | 1.27e−13 |
+
+An exact rational replay of the independently rounded coefficients
+separates coefficient conversion from subsequent arithmetic. For the
+composite at 16 steps in binary32, the conversion error is about
+\(1.55\times10^{-5}\); the remaining arithmetic error has magnitude
+about \(7.43\times10^{-5}\). Both greatly exceed the ideal truncation
+error of \(4.93\times10^{-9}\).
+
+This is an intentionally ill-conditioned control, not a recommended
+new scheme. It separates three distinct questions: absolute
+stability (identical), exact weak-stage-order response to varying
+damping (improved), and finite-precision behavior (often much worse).
+The selected algebraic response should remain a contextual diagnostic,
+not a mandatory new score for general RK tableaux.
+
+Reproduce with [wso-jet-panel.py](wso-jet-panel.py) and the
+[normalized exact coefficient data](wso-panel.json). The seven source
+tables are from the authors' [ERK_Coefficients.md](https://github.com/abhibsws/High_WSO_ERK_Methods/blob/main/ERK_Coefficients.md),
+SHA-256 of the downloaded source
+`03dc6d9b5f65ec5a49221c9e4d524952462052f9641aad9ec086c3a99315b00d`.
+Only numerical tableau entries were normalized into JSON. The replay
+verifies every advertised ordinary order and weak-stage-order
+condition, every constant and first-order coefficient of the affine
+transfer, the composite's cancellation and second coefficient, and
+direct rational stages against the transfer for 4 and 8 steps.
+All eight methods have the stated limits and remain contractive in
+the convergence test. This is a written argument and exact replay,
+not a Lean certificate.

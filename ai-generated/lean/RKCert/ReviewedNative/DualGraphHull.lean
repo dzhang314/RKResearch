@@ -216,6 +216,90 @@ theorem paired_reach_rank_obstructions
     rw [stumpOperatorHull_finrank_eq_card A d _ hsep]
     exact h
 
+/-- Dual effective rank against a coordinate-supported column space is
+rank after restricting row functionals to those coordinates. -/
+theorem effectiveRank_dual_supportedOn (W : Submodule K ((ι→K)→ₗ[K] K)) (S : Set ι) :
+    effectiveRank W (supportedOn (K:=K) S).dualAnnihilator=
+      finrank K (W.map (extendByZero (K:=K) S).dualMap) := by
+  have hR : (extendByZero (K:=K) S).range=supportedOn (K:=K) S := by
+    ext v
+    constructor
+    · rintro ⟨w,rfl⟩ i hi
+      change (if h : i∈S then w ⟨i,h⟩ else 0)=0
+      simp [hi]
+    · intro hv
+      refine ⟨fun i=>v i.val,?_⟩
+      funext i
+      change (if h : i∈S then v i else 0)=v i
+      by_cases hi : i∈S
+      · simp [hi]
+      · simp [hi,(mem_supportedOn.mp hv) i hi]
+  have hk : (extendByZero (K:=K) S).dualMap.ker=(supportedOn (K:=K) S).dualAnnihilator := by
+    ext f
+    rw [LinearMap.mem_ker,Submodule.mem_dualAnnihilator,←hR]
+    constructor
+    · intro h _ hv
+      obtain ⟨w,rfl⟩ := hv
+      exact congrArg (fun g : (S→K)→ₗ[K] K=>g w) h
+    · intro h
+      apply LinearMap.ext
+      intro v
+      exact h _ ⟨v,rfl⟩
+  rw [←hk,effectiveRank_eq_finrank_map]
+
+/-- Only stages on both the forward and reverse reach sets can pay
+the interaction rank budget. This is stronger than counting the two
+reach sets separately, and only seed ranks visible to the other hull
+are charged. -/
+theorem paired_reach_intersection_rank_budget
+    {A : Matrix ι ι K} {b : ι→K} {p j k d n m : ℕ}
+    (ho : HasOrder p A b) (hd : 0<d) (hp' : d+1≤p)
+    (hpay : j+n*d+k+m*d+1≤p)
+    (hsep : ∀ i l : ι, i≠l → ∃ t : FiniteRootedTree,
+      t.order.val≤d+1 ∧ Φ t A i≠Φ t A l)
+    (hpath : ∃ i,forwardReach A (Graded.zeroSpace A j) i ∧
+        reverseReach A (stumpSpace (Graded.mat A) (Graded.row b) k) i) :
+    let U := Graded.zeroSpace A j
+    let W := stumpSpace (Graded.mat A) (Graded.row b) k
+    effectiveRank U (supportedOn {i | ¬reverseReach A W i})+
+      effectiveRank W (supportedOn (K:=K) {i | forwardReach A U i}).dualAnnihilator+n+m≤
+      Nat.card {i // forwardReach A U i ∧ reverseReach A W i} := by
+  let U := Graded.zeroSpace A j
+  let W := stumpSpace (Graded.mat A) (Graded.row b) k
+  have hn : ¬(operatorHull (boundedDefectOperators A d) U ≤
+      (operatorHull (boundedStumpOperators (Graded.mat A) d) W).dualCoannihilator) := by
+    intro h
+    obtain ⟨i,hf,hr⟩ := hpath
+    exact (paired_hull_orthogonal_iff_disjoint_reach A d U W hsep).mp h i hf hr
+  have h := tableau_effective_paired_rank_budget ho hd hp' hpay hn
+  dsimp only at h ⊢
+  rw [defectOperatorHull_eq_supportedOn A d U hsep,
+    stumpOperatorHull_coannihilator_eq_supportedOn A d W hsep] at h
+  exact h.trans_eq (effectiveRank_supportedOn_inter {i | forwardReach A U i}
+    {i | reverseReach A W i})
+
+/-- The observable seed terms in the intersection bound can be
+calculated by literal coordinate restriction of the original seeds. -/
+theorem paired_reach_intersection_restriction_budget
+    {A : Matrix ι ι K} {b : ι→K} {p j k d n m : ℕ}
+    (ho : HasOrder p A b) (hd : 0<d) (hp' : d+1≤p)
+    (hpay : j+n*d+k+m*d+1≤p)
+    (hsep : ∀ i l : ι, i≠l → ∃ t : FiniteRootedTree,
+      t.order.val≤d+1 ∧ Φ t A i≠Φ t A l)
+    (hpath : ∃ i,forwardReach A (Graded.zeroSpace A j) i ∧
+        reverseReach A (stumpSpace (Graded.mat A) (Graded.row b) k) i) :
+    let U := Graded.zeroSpace A j
+    let W := stumpSpace (Graded.mat A) (Graded.row b) k
+    let S : Set ι := {i | forwardReach A U i}
+    let T : Set ι := {i | reverseReach A W i}
+    finrank K (U.map (SplitCoordinateAlgebra.restrictCoordinates (K:=K) T).toLinearMap)+
+      finrank K (W.map (extendByZero (K:=K) S).dualMap)+n+m≤
+      Nat.card {i // i∈S ∧ i∈T} := by
+  have h := paired_reach_intersection_rank_budget ho hd hp' hpay hsep hpath
+  dsimp only at h ⊢
+  rw [←effectiveRank_supportedOn_compl,←effectiveRank_dual_supportedOn]
+  exact h
+
 /-- Every actual stump functional vanishes on the invisible ideal:
 this removes a need to recompute its support for each stencil. -/
 theorem stumpSpace_le_invisible_annihilator (A : Matrix ι ι K) (b : ι→K) (k : ℕ) :

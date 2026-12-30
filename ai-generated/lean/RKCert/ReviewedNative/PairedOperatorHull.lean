@@ -1,6 +1,7 @@
 module
 public import RKCert.ReviewedNative.CoordinateStumpHull
 public import RKCert.ReviewedNative.GradedProducts
+public import RKCert.PairingFiltration
 
 @[expose] public section
 namespace RKResearch.Certified.FilteredStump
@@ -160,6 +161,56 @@ theorem tableau_paired_hulls_orthogonal
     intro v hv
     exact (Submodule.mem_dualCoannihilator _).mpr (fun f hf=>
       (Submodule.mem_dualCoannihilator v).mp (ho' hv) f (h hf))
+
+/-- Count only the interacting part of the two hulls. The two seed
+ranks are measured modulo the opposing annihilator, so inactive or
+unobservable components cannot enlarge the right-hand side. -/
+theorem tableau_effective_paired_rank_budget
+    {A : Matrix ι ι K} {b : ι→K} {p j k d n m : ℕ}
+    (ho : HasOrder p A b) (hd : 0<d) (hp' : d+1≤p)
+    (hpay : j+n*d+k+m*d+1≤p)
+    (hne : ¬ operatorHull (boundedDefectOperators A d) (Graded.zeroSpace A j) ≤
+      (operatorHull (boundedStumpOperators (Graded.mat A) d)
+        (stumpSpace (Graded.mat A) (Graded.row b) k)).dualCoannihilator) :
+    let H := operatorHull (boundedDefectOperators A d) (Graded.zeroSpace A j)
+    let J := operatorHull (boundedStumpOperators (Graded.mat A) d)
+      (stumpSpace (Graded.mat A) (Graded.row b) k)
+    effectiveRank (Graded.zeroSpace A j) J.dualCoannihilator+
+      effectiveRank (stumpSpace (Graded.mat A) (Graded.row b) k) H.dualAnnihilator+n+m≤
+      effectiveRank H J.dualCoannihilator := by
+  let G := boundedDefectOperators A d
+  let D := boundedStumpOperators (Graded.mat A) d
+  let U := Graded.zeroSpace A j
+  let W := stumpSpace (Graded.mat A) (Graded.row b) k
+  have hf := wordSpace_le_paid G (Graded.zeroSpace A)
+    (fun _ _ h=>Graded.zeroSpace_mono A h) j d n (by
+      intro l hl E hE
+      rw [Nat.add_mul,one_mul,←Nat.add_assoc]
+      apply boundedDefectOperators_step ho hd _ hp' hE
+      have hmul := Nat.mul_le_mul_right d (Nat.le_of_lt hl)
+      omega)
+  have hw := wordSpace_le_paid D (stumpSpace (Graded.mat A) (Graded.row b))
+    (fun _ _ h=>stumpSpace_mono _ _ h) k d m (by
+      intro l hl E hE
+      rw [Nat.add_mul,one_mul,←Nat.add_assoc]
+      exact boundedStumpOperators_step _ _ d hd _ E hE)
+  have hb := homogeneousDefects_le_coannihilator (Graded.mat A) (Graded.row b)
+      (p:=p) (j:=j+n*d) (k:=k+m*d) (by
+        intro t ht; rw [algebraWeight_matrix,Graded.row_apply]; exact ho t ht) (by omega)
+  rw [homogeneousDefects_matrix_eq] at hb
+  have horth : wordSpace G U n≤(wordSpace D W m).dualCoannihilator := by
+    intro v hv
+    apply (Submodule.mem_dualCoannihilator _).mpr
+    intro f hf'
+    exact (Submodule.mem_dualCoannihilator _).mp (hb (hf hv)) f (hw hf')
+  have hD : D=(fun E : Module.End K (ι→K)=>E.dualMap) '' G :=
+    boundedStumpOperators_eq_dual_image A d
+  change ¬ operatorHull G U≤(operatorHull D W).dualCoannihilator at hne
+  change effectiveRank U (operatorHull D W).dualCoannihilator+
+    effectiveRank W (operatorHull G U).dualAnnihilator+n+m≤
+    effectiveRank (operatorHull G U) (operatorHull D W).dualCoannihilator
+  rw [hD] at horth hne ⊢
+  exact effectiveRank_paired_words G U W n m horth hne
 
 /-- In a fully observable tableau, every nonzero defect must still have room
 to grow after the paid budget is exhausted. This constrains the rank of the

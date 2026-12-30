@@ -44,6 +44,55 @@ theorem finrank_supportedOn (S : Set ι) :
       map_smul' := by intro r x; rfl }
   rw [e.finrank_eq,Module.finrank_fintype_fun_eq_card]
 
+theorem restrictCoordinates_ker_supportedOn (T : Set ι) :
+    (SplitCoordinateAlgebra.restrictCoordinates (K:=K) T).toLinearMap.ker=
+      supportedOn (K:=K) Tᶜ := by
+  ext v
+  rw [LinearMap.mem_ker,mem_supportedOn]
+  constructor
+  · intro h i hi
+    have ht : i∈T := by simpa using hi
+    exact congrFun h ⟨i,ht⟩
+  · intro h
+    funext i
+    exact h i.val (by simpa using i.property)
+
+/-- Effective column rank against a coordinate-supported dual space is
+ordinary coordinate restriction rank. -/
+theorem effectiveRank_supportedOn_compl (U : Submodule K (ι→K)) (T : Set ι) :
+    effectiveRank U (supportedOn (K:=K) Tᶜ)=
+      finrank K (U.map (SplitCoordinateAlgebra.restrictCoordinates (K:=K) T).toLinearMap) := by
+  rw [←restrictCoordinates_ker_supportedOn T,effectiveRank_eq_finrank_map]
+
+/-- Restricting a coordinate-supported subspace to T retains precisely
+the coordinates lying in both supports. -/
+theorem effectiveRank_supportedOn_inter (S T : Set ι) :
+    effectiveRank (supportedOn (K:=K) S) (supportedOn (K:=K) Tᶜ)=
+      Nat.card {i : ι // i∈S ∧ i∈T} := by
+  let R := (SplitCoordinateAlgebra.restrictCoordinates (K:=K) T).toLinearMap
+  rw [effectiveRank_supportedOn_compl]
+  have hm : (supportedOn (K:=K) S).map R=supportedOn {i : T | i.val∈S} := by
+    ext v
+    constructor
+    · rintro ⟨w,hw,rfl⟩ i hi
+      exact (mem_supportedOn.mp hw) i.val hi
+    · intro hv
+      let w : ι→K := fun i=>if ht : i∈T then v ⟨i,ht⟩ else 0
+      refine ⟨w,?_,?_⟩
+      · intro i hi
+        by_cases ht : i∈T
+        · simp [w,ht,(mem_supportedOn.mp hv) ⟨i,ht⟩ hi]
+        · simp [w,ht]
+      · funext i
+        change (if ht : i.val∈T then v ⟨i.val,ht⟩ else 0)=v i
+        simp [i.property]
+  rw [hm,finrank_supportedOn,←Nat.card_eq_fintype_card]
+  apply Nat.card_congr
+  exact { toFun := fun i=>⟨i.val.val,⟨i.property,i.val.property⟩⟩
+          invFun := fun i=>⟨⟨i.val,i.property.2⟩,i.property.1⟩
+          left_inv := fun _=>rfl
+          right_inv := fun _=>rfl }
+
 /-- Multipliers preserving a forward subspace form a unital algebra.
 This is the column-side version of the dual multiplier stabilizer. -/
 def forwardMultiplierStabilizer (H : Submodule K (ι→K)) : Subalgebra K (ι→K) where

@@ -1,0 +1,19 @@
+module
+public import RKCert.ReviewedNative.DualGraphHull
+
+#print axioms RKCert.LinearFiltration.effectiveRank
+#print axioms RKCert.LinearFiltration.effectiveRank_eq_zero_iff
+#print axioms RKCert.LinearFiltration.effectiveRank_eq_finrank_sub
+#print axioms RKCert.LinearFiltration.effectiveRank_eq_finrank_map
+#print axioms RKCert.LinearFiltration.operatorHull_sup_invariant
+#print axioms RKCert.LinearFiltration.effectiveRank_word_growth
+#print axioms RKCert.LinearFiltration.effectiveRank_pairing_symm
+#print axioms RKCert.LinearFiltration.effectiveRank_orthogonal_add_le
+#print axioms RKCert.LinearFiltration.effectiveRank_paired_words
+#print axioms RKResearch.Certified.FilteredStump.tableau_effective_paired_rank_budget
+#print axioms RKResearch.Certified.FilteredStump.restrictCoordinates_ker_supportedOn
+#print axioms RKResearch.Certified.FilteredStump.effectiveRank_supportedOn_compl
+#print axioms RKResearch.Certified.FilteredStump.effectiveRank_supportedOn_inter
+#print axioms RKResearch.Certified.FilteredStump.effectiveRank_dual_supportedOn
+#print axioms RKResearch.Certified.FilteredStump.paired_reach_intersection_rank_budget
+#print axioms RKResearch.Certified.FilteredStump.paired_reach_intersection_restriction_budget

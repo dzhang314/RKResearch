@@ -1309,7 +1309,7 @@ formalize the exact multiplier hull, its dimension, the graded cost,
 and the resulting local rank bound over any field. No unrestricted
 finite stage endpoints change.
 
-### Removing both pairing radicals before counting (written argument)
+### Removing both pairing radicals before counting
 
 A further consequence of the common operator-hull theory is best
 stated on the part of the two hulls that actually pairs. Let \(U=F_j\)
@@ -1353,6 +1353,31 @@ reach count, must therefore be at least \(u+w+n+m\). For repeated
 signatures the quotient formulation retains cancellations, and
 the pairing rank decomposes by the common blocks.
 
-This is an all-field written result; the quotient transport and
-the strengthened paired rank bound have not yet been separately
-Lean-certified. The direct finite-stage bounds table is unchanged.
+The bound is already sharp in elementary examples. For classical
+RK4 and the 3/8 rule, take the grade-two defect seed spanned by
+\(2A\mathbf c-\mathbf c^{\odot2}\), the ordinary output row as
+grade-zero stump seed, and stride one. Exact rational arithmetic
+gives forward hull rank three, dual hull rank four, and interaction
+rank three for both tableaux. Each observable seed rank is one.
+Order four permits one paid operation, so the bound requires
+exactly three interacting dimensions. This checks sharpness for
+both a repeated-clock tableau and a distinct-clock tableau.
+
+The formal proof needs no quotient operator construction. For
+subspaces \(L,B\), the dimension of the image of \(L\) in the
+quotient by \(B\) equals \(\dim(L+B)-\dim B\). One applies the
+existing word-growth lemma to the increasing spaces obtained by
+adjoining the invariant radical \(B\) to each bounded-word space,
+then subtracts its fixed dimension. The orthogonality inequality
+follows from the dimension formula for sums and intersections and
+the rank formula for a dual annihilator. These operations avoid
+division by a tableau entry or any coordinate separation assumption.
+
+The [generic PairingFiltration theorem](lean/RKCert/PairingFiltration.lean)
+and its [RK application](lean/RKCert/ReviewedNative/PairedOperatorHull.lean)
+are now Lean-certified, as is the exact
+[graph intersection specialization](lean/RKCert/ReviewedNative/DualGraphHull.lean).
+The seed ranks in the graph specialization are the ranks of literal
+coordinate restrictions, or of the duals of extension by zero. The
+[audit](lean/AuditPairingFiltration.lean) checks 16 new entry points.
+The direct finite-stage bounds table is unchanged.

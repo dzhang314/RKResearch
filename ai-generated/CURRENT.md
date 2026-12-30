@@ -4,6 +4,8 @@
 
 **Shared proof tools.** The [Lean signed-cofactor lemmas](lean/RKCert/ReviewedNative/SignedCofactorMoments.lean) detect vanishing moments without dividing by clock differences. The [affine ERK test](research/erk-classical-four-to-five/SUFFIX-OBSTRUCTIONS.md#an-affine-test-for-three-added-rows-at-an-aliased-head) reduces three-row completion of a full-rank aliased head to signed three-node quadrature. The [last-zero kernel equivalence](lean/RKCert/ReviewedNative/Chronological/TriangularKernelSupport.lean) compiles on Lean 4.34.1 and 4.36.0; standalone kernel replay reached the memory limit. Separate exclusions cover [one real width-20 terminal-one \(C(2)\) DIRK14 rank tuple](research/DIRK-LINEAR-WORD-BOUND.md#excluding-the-second-18-stage-prefix-rank-tuple) and [the five-clock adjacent terminal double](research/erk6-homogeneous-adjacent-terminal-double/README.md) for six-stage scalar homogeneous ERK6 over characteristic-zero fields.
 
+**Two-sided defect/stump propagation (December 30).** The [paired operator-hull theorem](lean/RKCert/ReviewedNative/PairedOperatorHull.lean) applies the same generic rank-growth argument to columns and dual rows, with a joint grade budget. Saturation on either side implies orthogonality of the entire invariant hulls, without paying for saturation on both sides. For fully observable explicit tableaux the origin-coordinate restriction yields a conditional lower bound from the seed defect rank. [AuditPairedOperatorHull](lean/AuditPairedOperatorHull.lean) checks 18 new proof entry points. No unrestricted finite bounds change.
+
 ## December 27–29: sharp ERK/DIRK asymptotics and general proof core
 
 Moenius's [December 27 preprint](https://doi.org/10.5281/zenodo.25683014)

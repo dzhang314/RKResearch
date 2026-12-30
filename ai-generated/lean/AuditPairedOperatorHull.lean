@@ -1,0 +1,21 @@
+module
+public import RKCert.ReviewedNative.PairedOperatorHull
+
+#print axioms RKCert.LinearFiltration.wordSpace_mono
+#print axioms RKCert.LinearFiltration.wordSpace_zero
+#print axioms RKCert.LinearFiltration.wordSpace_le_hull
+#print axioms RKCert.LinearFiltration.wordSpace_step
+#print axioms RKCert.LinearFiltration.wordSpace_eq_hull
+#print axioms RKCert.LinearFiltration.wordSpace_le_paid
+#print axioms RKCert.LinearFiltration.rank_growth_paid
+#print axioms RKCert.LinearFiltration.hull_le_paid
+#print axioms RKResearch.Certified.FilteredStump.boundedDefectOperators_step
+#print axioms RKResearch.Certified.FilteredStump.tableau_paired_hull_rank_budget
+#print axioms RKResearch.Certified.FilteredStump.tableau_defect_hull_le_coannihilator
+#print axioms RKResearch.Certified.FilteredStump.boundedStumpOperators_eq_dual_image
+#print axioms RKResearch.Certified.FilteredStump.paired_hulls_of_forward_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.paired_hulls_of_dual_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.tableau_paired_hulls_orthogonal
+#print axioms RKResearch.Certified.FilteredStump.defect_hull_rank_obstruction_of_observable
+#print axioms RKResearch.Certified.FilteredStump.explicit_forward_rank_obstruction
+#print axioms RKResearch.Certified.FilteredStump.explicit_forward_rank_obstruction_distinct_clocks

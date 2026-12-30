@@ -79,8 +79,8 @@ At p=5 the thirteen-condition list is **inclusion-minimal over
 the reals**: deleting any individual condition permits a genuine
 five-stage explicit tableau satisfying the other twelve (and output
 normalization). Thirteen exact rational interval-contraction
-certificates establish existence; this sharpness assertion is
-written and exactly replayed, not yet Lean-certified.
+certificates establish existence. The [complete Lean kernel certificate](lean/RKCert/NearOrder/ThirteenFixedCertificates.lean)
+now proves all thirteen deletion cases, using only standard Lean axioms.
 No numerical ordinary-order minimum changes.
 
 ## December 29: finite-algebra tree–stump realization

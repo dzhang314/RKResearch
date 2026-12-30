@@ -182,8 +182,7 @@ Reproduce with:
 python3 -B verify_minimality.py | diff -u minimality.expected.txt -
 ```
 
-The inclusion-minimality result is presently a written proof with
-exact arithmetic replay, not a Lean-certified existence theorem.
+The inclusion-minimality result is now also Lean-certified (see below).
 It does not assert that every proof of the order-five barrier needs
 thirteen tree conditions, or that each deletion is realizable for
 every higher order.
@@ -207,8 +206,8 @@ semantics-preserving. The
 [tableau bridge](../../lean/RKCert/NearOrder/ThirteenBallModel.lean)
 proves that a root of an actual twelve-tree residual system produces
 the corresponding real explicit tableau with normalized output.
-It remains to reduce the thirteen concrete rational certificate
-checks in the Lean kernel; the external exact replay is unchanged.
+The thirteen concrete checks are discharged below; the external exact replay
+is retained as an independent verification.
 
 ### Fixed-point integer engine
 
@@ -235,6 +234,20 @@ rounded from the exact inverse Jacobians to eight decimal digits.
 Its conditional realization theorem links the two executable
 Boolean checks to each omitted-tree theorem. The
 [fixed-ball audit](../../lean/AuditFixedBallContraction.lean) checks
-the reusable soundness chain. The concrete Boolean checks still need
-complete kernel replay; the exact external certificates remain the
-verified inclusion-minimality result.
+the reusable soundness chain.
+
+### Complete kernel certificates
+
+[ThirteenFixedCertificates](../../lean/RKCert/NearOrder/ThirteenFixedCertificates.lean)
+proves all 26 Boolean checks by kernel reduction and concludes
+`thirteen_inclusion_minimal` for every index. The result is an existential
+statement over the real numbers, not a numerical residual assertion.
+The existing thirteen-tree lower theorem implies that the omitted condition
+must fail. The only axioms printed for the existence theorem are
+`propext`, `Classical.choice`, and `Quot.sound`. No native compiler trust
+or floating-point evaluation is required. The module imports the
+implementation bodies of the core array and vector operations to permit
+kernel reduction in module-style Lean. The exact external certificates
+remain available for independent reproduction. The source, including its
+axiom audit, passes Lean/Mathlib 4.34.1, 4.36.0, and 4.37.1 (about
+10–12 minutes per pin).

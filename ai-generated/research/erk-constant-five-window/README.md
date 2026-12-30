@@ -187,3 +187,25 @@ exact arithmetic replay, not a Lean-certified existence theorem.
 It does not assert that every proof of the order-five barrier needs
 thirteen tree conditions, or that each deletion is realizable for
 every higher order.
+
+### Reusable Lean certificate infrastructure
+
+The Lean formalization now has a separate generic
+[rational-ball secant calculus](../../lean/RKCert/ReviewedNative/RationalBallSecant.lean)
+and [root existence theorem](../../lean/RKCert/ReviewedNative/RationalBallContraction.lean).
+A rational ball stores a center and radius; interval multiplication
+uses the error bound from expanding the product about both centers.
+Instead of differentiating, the formal proof uses the exact two-point
+identity
+`f(x)g(x)-f(y)g(y)=f(x)(g(x)-g(y))+(f(x)-f(y))g(y)`.
+Its recursively enclosed divided differences yield a maximum-norm
+Lipschitz bound. A rational preconditioner with a checked left inverse,
+the center correction bound and the row-sum slope bounds then give
+a root by Banach contraction. No calculus theorem is needed.
+Syntactic zero elimination and rational constant folding are proved
+semantics-preserving. The
+[tableau bridge](../../lean/RKCert/NearOrder/ThirteenBallModel.lean)
+proves that a root of an actual twelve-tree residual system produces
+the corresponding real explicit tableau with normalized output.
+It remains to reduce the thirteen concrete rational certificate
+checks in the Lean kernel; the external exact replay is unchanged.

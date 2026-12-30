@@ -1,0 +1,25 @@
+module
+public import RKCert.ReviewedNative.FilteredStumpRank
+
+#print axioms RKResearch.Certified.FilteredStump.read_mem_stumpSpace
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_mono
+#print axioms RKResearch.Certified.FilteredStump.dual_stumpSpace
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_strict_of_cyclic
+#print axioms RKResearch.Certified.FilteredStump.stumpSpace_rank_growth_cyclic
+#print axioms RKResearch.Certified.FilteredStump.forestFactorial_plug_cross
+#print axioms RKResearch.Certified.FilteredStump.factorial_plug_cross
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_le_coannihilator
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_rank_bound
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_zero_of_cyclic_rank
+#print axioms RKResearch.Certified.FilteredStump.cyclic_rank_budget_of_defect
+#print axioms RKResearch.Certified.FilteredStump.dual_pow_pair
+#print axioms RKResearch.Certified.FilteredStump.dual_cyclic_of_top_chain
+#print axioms RKResearch.Certified.FilteredStump.homogeneousDefects_matrix_eq
+#print axioms RKResearch.Certified.FilteredStump.tableau_homogeneousDefects_rank_bound
+#print axioms RKResearch.Certified.FilteredStump.tableau_homogeneousDefects_zero_of_top_chain
+#print axioms RKResearch.Certified.FilteredStump.tableau_monomial_defects_zero_of_top_chain_rank
+#print axioms RKResearch.Certified.FilteredStump.c2_mem_homogeneousDefects
+#print axioms RKResearch.Certified.FilteredStump.tableau_C2_of_top_chain_rank
+#print axioms RKResearch.Certified.FilteredStump.c2_nonzero_of_first_subdiagonal
+#print axioms RKResearch.Certified.FilteredStump.explicit_stump_rank_obstruction
+#print axioms RKResearch.Certified.FilteredStump.explicit_stump_rank_obstruction_fullChain

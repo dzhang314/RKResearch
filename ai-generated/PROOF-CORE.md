@@ -800,3 +800,72 @@ exception and a nonnilpotent product of the other diagonals. The
 single-sided bound gives 46; four complementary pairs raise it to 51
 under the same hypotheses. Those diagonals need not be units.
 Both Lean 4.34.1 and 4.36.0 passed.
+
+## 3. A dual rank budget for all stumps and all homogeneous defects
+
+The [filtered stump rank theorem](lean/RKCert/ReviewedNative/FilteredStumpRank.lean)
+is the dual of the [cyclic tree-column growth theorem](lean/RKCert/NearOrder/AutomaticD.lean).
+It uses the same native normalized defect space as the graded-column
+arguments. Let \(F_j\) be the span of all differences of normalized Butcher weight
+vectors of equal order at most \(j+1\); normalization here uses the forest
+factorial \(t!/|t|\). For tableaux satisfying the relevant order conditions
+this defines the same space as normalization by \(t!\), since \(|t|\) is a unit.
+Let \(W_k\) be the span in the dual stage space of all stump functionals
+whose insertion adds at most \(k\) vertices.
+
+**Theorem.** Over any field, if the tableau has order at least \(p\) and
+\(j+k+1\le p\), then
+\[
+    \dim F_j+\dim W_k\le s.
+\]
+No triangularity, positivity, distinct abscissae, or nonzero output
+weights are required. If the output row is cyclic under right
+multiplication by \(A\) and \(F_j\ne0\), then the stronger inequality is
+\[
+    \dim F_j+\dim W_k+(p-j-1-k)\le s.
+\]
+In particular, \(\dim W_k+p-j-1-k\ge s\) forces \(F_j=0\).
+Consequently it forces all simplifying conditions \(C(1),\dots,C(j)\).
+
+**Proof.** For a stump \(S\), equal-order trees \(t,u\) have the same
+factorial ratio after insertion:
+\[
+   (S[t])!\,(u!/|u|)=(S[u])!\,\(t!/|t|\).
+\]
+This follows by induction on the extension and rooted-sum operations:
+an extension multiplies the forest factorial by the order of the
+inserted tree, and a rooted sum multiplies both forest factorials by
+the same fixed forest factorial. Paying the stump cost makes both
+inserted trees order at most \(p\). Their order conditions therefore
+force the stump functional to annihilate the normalized difference.
+By linearity \(F_j\subseteq W_k^\perp\), proving the first inequality.
+
+For the second, \(W_k\subseteq W_{k+1}\) and extending at the input gives
+\(W_k A\subseteq W_{k+1}\). If consecutive spaces are equal, the common
+space is invariant under right multiplication by \(A\). It contains
+the output row, hence all its iterates; cyclicity forces it to be the
+entire dual stage space. Thus the dimension grows by at least one
+per unit of additional cost until full. At cost \(p-j-1\), the first
+inequality and \(F_j\ne0\) rule out full dimension. Counting every
+successive increase proves the second inequality. The zero-defect
+conclusion includes all monomial stage defects via the existing
+[graded defect lemmas](lean/RKCert/ReviewedNative/GradedDefects.lean).
+
+**Explicit application.** For an explicit \(s\)-stage tableau with
+nonzero full-chain elementary weight, nilpotency and the nonzero top
+chain imply cyclicity of the output. The reversed-chain pairing is
+triangular with the same nonzero full-chain weight along its diagonal.
+The first subdiagonal is nonzero by chronological support. Hence
+\(2A\mathbf c-\mathbf c^{\odot2}\ne0\) at stage two, and
+\[
+      \dim W_k\le s-p+k+2\qquad(k+3\le p).
+\]
+For example, with \(s=p\) the space of stumps of cost at most two
+must have dimension at most four (when \(p\ge5\)). This is a
+general criterion, not a proof that a fifth independent row is
+entailed by every such tableau. It does not change an unrestricted
+finite stage interval.
+
+The [audit](lean/AuditFilteredStumpRank.lean) verifies the abstract
+pairing, rank budget, cyclic growth, all monomial stage defects, and
+the explicit full-chain application on Lean 4.34.1, 4.36.0 and 4.37.1.

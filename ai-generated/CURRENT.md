@@ -78,6 +78,16 @@ the uniform sufficient condition is normalized tall-s weight ≥ 15/16.
 The seven-stage exact-six positive residual gap itself remains written.
 No classical stage minima change.
 
+The [dual stump rank theorem](PROOF-CORE.md#3-a-dual-rank-budget-for-all-stumps-and-all-homogeneous-defects)
+now complements this with a joint inequality for the span of all paid
+stump functionals and all normalized same-order stage defects. With
+cyclic output, sufficiently large stump rank forces every homogeneous
+defect through the paid grade to vanish, including all corresponding
+C(q) conditions. For explicit full-chain order-p tableaux it gives the
+unconditional-in-that-class bound dim W_k ≤ s−p+k+2 for k+3 ≤ p.
+This uses the existing native graded-defect spaces and chronological
+support lemmas. No unrestricted finite bounds change.
+
 ## December 30: sparse Lean-certified realization of an unattained infimum
 
 The [five-stage rational limit family](research/erk-five-stage-nonattainment/README.md)

@@ -415,3 +415,153 @@ direct rational stages against the transfer for 4 and 8 steps.
 All eight methods have the stated limits and remain contractive in
 the convergence test. This is a written argument and exact replay,
 not a Lean certificate.
+
+### A bounded-coefficient construction for exact polynomial-damping tracking
+
+The extreme signed mixture above is unnecessary if more stages are
+acceptable. Extending the truncated-polynomial parallel Picard
+construction of [Biswas et al., Theorem 3.1](https://arxiv.org/pdf/2310.02817#page=9)
+gives the following general result.
+
+**Theorem.** Let \(p\ge2\) and \(r\ge0\). There is an explicit
+Runge–Kutta method of classical order exactly \(p\), with
+\[
+ s=1+(p-1)(p+r)
+\tag{8}
+\]
+stages, that exactly tracks every polynomial trajectory \(g(t)\)
+of degree at most \(p\) on
+\[
+ y'=g'(t)+\lambda(t)(y-g(t)),\qquad y(t_0)=g(t_0),
+\tag{9}
+\]
+for every polynomial damping \(\lambda\) of degree at most \(r\).
+There is no bound on the amplitude of \(\lambda\) and no step-size
+restriction for this exact-arithmetic assertion. The stability
+polynomial is the exponential truncation through degree \(p\).
+The construction uses rational coefficients; more generally it
+works over a commutative unital ring with \(p!\) invertible and
+\(p+r+1\) nodes (including zero) having pairwise unit differences.
+
+**Construction.** Choose \(p+r+1\) distinct clocks including zero
+and identify vectors on those clocks with polynomials of degree
+at most \(p+r\), by interpolation. Define the truncated primitive
+\[
+ \mathcal I_p\left(\sum_{k=0}^{p+r}a_k X^k\right)
+ \coloneqq\sum_{k=0}^{p-1}\frac{a_kX^{k+1}}{k+1}.
+\tag{10}
+\]
+Let \(B\) be its matrix on clock-value vectors and
+\(\mathbf w^T\) the row obtained by evaluating this primitive at
+one. Starting with the common explicit stage at zero, use
+\(p-1\) Picard layers. The first layer is the forward Euler
+predictor at every clock. Each subsequent layer uses \(B\) applied
+to the previous layer's slopes. The output uses \(\mathbf w^T\)
+on the last layer. Every zero-clock stage is the original initial
+stage, because the primitive vanishes at zero. Merging them gives
+(8). This recovers the constant-damping high-WSO construction when
+\(r=0\), with the additional zero-clock consolidation.
+
+Induction on rooted trees verifies order. The first layer gives
+the correct monomial Butcher weight vectors through order two.
+Each application of \(B\) integrates the lower-degree child
+monomials exactly, so one more layer increases the guaranteed
+order of those vectors by one. On the final layer,
+\[
+ \boldsymbol\Phi_t(A)=\frac{|t|}{t!}\mathbf c^{\odot(|t|-1)}
+ \qquad (|t|\le p),
+\]
+where the vector on the right is restricted to that layer.
+The output row integrates each such monomial exactly on
+\([0,1]\), proving the classical order conditions. The explicit
+stage dependency graph has longest path length at most \(p-1\).
+Thus the stability polynomial has degree at most \(p\), and the
+order conditions identify it as the degree-\(p\) exponential
+truncation, establishing exact classical order.
+
+**Exact tracking.** Normalize a step to the clock variable \(X\).
+The sampled scaled damping \(h\lambda(t_n+hX)\) is a polynomial
+of degree at most \(r\). With exact data at the start, the
+first-layer stage error is the difference between the Euler
+predictor and \(g(t_n+hX)\); as a polynomial it is divisible by
+\(X^2\) and has degree at most \(p\).
+On each later layer the stage error is precisely
+\(\mathcal I_p\) applied to the product of the scaled damping
+and the previous layer's error: the exact derivative of the
+trajectory is integrated exactly. If the previous error is
+divisible by \(X^k\) and has degree at most \(p\), the product
+has degree at most \(p+r\), so interpolation introduces no aliasing,
+and the primitive produces an error divisible by \(X^{k+1}\)
+of degree at most \(p\). After the \(p-2\) remaining layers,
+the error is a multiple of \(X^p\). Multiplying once more by
+the damping and applying the output row gives zero, because
+\(\mathcal I_p\) discards every monomial of degree at least
+\(p\). The exact derivative contribution to the output is the
+correct trajectory increment. Hence the new endpoint is exactly
+\(g(t_n+h)\), completing the induction over steps.
+
+The construction also explains a uniform-stiffness convergence
+guarantee for nonpolynomial data. For smooth real \(g,z\), put
+\(\lambda(t)=z(t)/h\) and assume that the scaled damping remains
+in a compact interval where \(|R(z)|<1\). On each step Taylor
+expansion of \(g\) through degree \(p\) and \(z\) through
+degree \(r\) gives the exactly tracked polynomial terms.
+The trajectory remainder contributes \(O(h^{p+1})\);
+the damping remainder contributes \(O(h^{r+1})\) multiplied by
+the \(O(h^2)\) stage errors of the polynomial trajectory.
+All stage maps are finite polynomials in the bounded damping
+samples, so these estimates are uniform. The homogeneous
+amplification converges uniformly to \(R(z)\) and is contractive
+for sufficiently small steps. Summing its geometric error
+recurrence gives global error
+\(O(h^{\min(p+1,r+3)})\). If \(z\) is itself polynomial of
+degree at most \(r\), the second remainder is identically
+zero and the guarantee becomes \(O(h^{p+1})\).
+This is a uniform-stiffness family result, not a general fixed
+ODE or nonlinear stiff order statement.
+
+**Exact and numerical tests.** For \(p=5,r=1\), use the seven
+nodes \(-3/2,-1,-1/2,0,1/2,1,3/2\). The resulting 25-stage
+method has output-weight 1-norm \(341/270\approx1.263\),
+maximum row 1-norm 14.959375 and maximum stage coefficient
+4.825. All its fifth-order conditions pass exact replay; it
+has the same stability polynomial as the two published
+fifth-order methods and the 16-stage mixture. It tracks the
+affine damping quadratic exactly, not merely to fourth order.
+At 16, 64, 256 and 1024 dyadic steps, the computed binary32
+and binary64 endpoints were exactly 1/2. For a non-dyadic
+255-step calculation, binary32 endpoint error was
+\(5.96\times10^{-8}\), versus \(9.54\times10^{-7}\) and
+\(2.32\times10^{-6}\) for the two published parents.
+The clocks extend outside \([0,1]\); therefore the RHS must be
+defined on the enlarged clock interval. Restricting the same
+construction to the equally spaced unit grid incurs output
+1-norm \(22207/15\), so node placement matters.
+
+For a nonpolynomial target \(g(t)=e^t\), with
+\(z(t)=-(1+t)/2\), 60-digit direct-stage computations give:
+
+| Steps | 8-stage published | 9-stage published | 25-stage Picard |
+|---:|---:|---:|---:|
+| 16 | 2.95e−6 | 3.13e−6 | 3.37e−10 |
+| 64 | 5.21e−8 | 5.47e−8 | 8.56e−14 |
+| 256 | 8.39e−10 | 8.80e−10 | 2.11e−17 |
+| Observed final order | 2.986 | 2.986 | 5.995 |
+
+With quadratic scaled damping \(z(t)=-(1+t^2)/2\), the
+\(r=1\) method's exact quadratic-tracking errors display
+fourth-order convergence, while the \(r=2\) method already
+tracks exactly, as predicted.
+
+The [self-contained replay](polynomial-damping-picard.py)
+checks 612 rooted-tree order conditions and 168 exact
+variable-damping/trajectory pairs for \(2\le p\le7\),
+\(0\le r\le3\), along with the finite-precision and
+multiprecision comparisons above. This is a written
+construction and exact rational verification, not yet a
+Lean formalization or a claim of optimal stage count.
+It offers a controllable accuracy mechanism with moderate
+coefficient magnitudes, unlike the signed mixture, at the
+price of extra stages. The polynomial-damping extension of
+the published Picard construction is not asserted as a
+literature novelty.

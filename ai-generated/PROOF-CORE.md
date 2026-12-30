@@ -1090,3 +1090,82 @@ The descendants are stages 2–6, but only stages 2–4 are also visible.
 The eight order-four conditions and both graph closures were separately
 replayed in exact rational arithmetic. The example attains exactly
 \(p-1=3\) visible descendants, despite having six physical stages.
+
+### Localizing the pairing before taking ranks
+
+Global stage signatures need not all be distinct. Even a single
+coordinate block can be isolated if the order pays for its indicator.
+
+For \(\mathbf v\in F_j\), \(\ell\in W_k\), and \(\mathbf w\in E_d\), the
+graded product rule gives
+\[
+                       \ell(\mathbf w\odot\mathbf v)=0
+                       \qquad (j+k+d+1\le p).
+\]
+The vector \(\mathbf w\) can be any linear combination of weight vectors,
+including a product of paid multipliers. Products cost the sum of
+the grades of the factors.
+
+For a set of stages \(S\), suppose its indicator \(1_S\) belongs
+to \(E_d\). Write \(F_j|_S\) for the restrictions of the defect
+vectors to \(S\), and \(W_k|_S\) for the restrictions of the
+functionals to vectors supported on \(S\). They annihilate one
+another because extending a restricted vector by zero is exactly
+multiplication by \(1_S\). Hence
+\[
+                 \dim(F_j|_S)+\dim(W_k|_S)\le |S|,
+                 \qquad j+k+d+1\le p.
+\]
+Rank excess on one block is impossible even if there is unused
+dimension on other blocks.
+
+One way to pay for the indicator is to find factors \(\mathbf w_l\in E_{d_l}\)
+each constant and nonzero on \(S\), such that every coordinate outside
+\(S\) is a zero of at least one factor. Dividing each factor by its
+value on the block and multiplying gives the indicator at grade
+\(\sum_l d_l\). A factor may eliminate many outsiders simultaneously.
+For instance, if the tableau has \(m\) distinct clocks, the indicator
+of any one clock costs at most \(m-1\), by the usual interpolation
+product. For every clock block the preceding local rank inequality
+therefore holds provided \(j+k+m\le p\), irrespective of that
+block's multiplicity. The factor formulation also permits general
+low-order tree signatures and mixtures of clock and nonclock factors.
+
+**Only overlap needs to be separated.** For a particular defect
+vector and stump functional, write
+\begin{equation}
+                   S\coloneqq\{i:v_i\ell(\mathbf e_i)\ne0\}.
+\end{equation}
+It suffices to isolate a target coordinate in \(S\) from the
+other members of \(S\); nothing is required of the other stages.
+If each competitor can be separated from the target by one weight
+vector of grade at most \(d\), at most \((|S|-1)d\) grades
+suffice to form a multiplier that is nonzero at the target and zero
+on all competitors. The pairing identity would then force the
+target coefficient to vanish. Thus whenever such a target exists,
+\[
+                        p<j+k+(|S|-1)d+1.
+\]
+More generally the sum of the grades of *any* family of factors
+eliminating the competitors replaces \((|S|-1)d\). This allows
+one to choose inexpensive separators, and not pay for irrelevant stage
+coordinates or every pair of stages.
+
+In the clock case \(d=1\), a single target with a unique clock
+*within the overlap* implies \(|S|\ge p-j-k+1\), even if that
+clock is repeated elsewhere. In particular, for an explicit method
+of order \(p\ge2\), if every nonzero component of the \(C(2)\)
+defect has a nonzero output weight and the clocks on its support
+are distinct, then the defect itself is nonzero on at least
+\(p-1\) stages. As before, the defect cannot vanish everywhere
+for an explicit method. This conclusion counts the nonzero
+defects themselves, not merely their descendants. It is sharp
+for the three-eighths rule at order four: the three nonzero
+components \(-1/9,2/9,-1/3\) all have nonzero output weights.
+
+The [paid-coordinate pairing theorem](lean/RKCert/ReviewedNative/PaidCoordinatePairing.lean)
+is based on the existing graded product rule, stump annihilator, and
+coordinate restriction/extension. Its [audit](lean/AuditPaidCoordinatePairing.lean)
+checks 12 proof entry points. The results are valid over any
+field admitting the indicated order; they do not assert new
+unrestricted finite stage minima.

@@ -1,0 +1,15 @@
+module
+public import RKCert.ReviewedNative.PaidCoordinatePairing
+
+#print axioms RKResearch.Certified.FilteredStump.treeSpace_finset_prod
+#print axioms RKResearch.Certified.FilteredStump.paid_multiplier_pairing_zero
+#print axioms RKResearch.Certified.FilteredStump.paid_mask_rank_bound
+#print axioms RKResearch.Certified.FilteredStump.coordinateMask_mem_treeSpace_of_factors
+#print axioms RKResearch.Certified.FilteredStump.paid_overlap_coordinate_zero
+#print axioms RKResearch.Certified.FilteredStump.paid_overlap_factors_zero
+#print axioms RKResearch.Certified.FilteredStump.clockMask_mem_treeSpace
+#print axioms RKResearch.Certified.FilteredStump.clock_block_rank_bound
+#print axioms RKResearch.Certified.FilteredStump.pairingSupport_cost_obstruction
+#print axioms RKResearch.Certified.FilteredStump.pairingSupport_distinct_clock_bound
+#print axioms RKResearch.Certified.FilteredStump.mem_pairingSupport_row
+#print axioms RKResearch.Certified.FilteredStump.explicit_c2_support_bound

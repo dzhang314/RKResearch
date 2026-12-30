@@ -63,6 +63,21 @@ order eight](research/square-zero-finite-lift/README.md) are
 replayed corrections and next-order unimodular defects use only paid
 denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), and a signed two-copy repair gives an improved 7–8 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
 
+## December 30: automatic simplifying assumptions from cyclicity
+
+The [general rank trigger](research/erk-near-order-seven-exact-six-global-gap/LEAN.md)
+uses a nonzero full-chain elementary weight to make the leading chain
+columns a basis. Graded tree-weight spaces therefore grow by at least
+one dimension per grade until full. Over any field an order-p tableau with cyclic constant vector
+(including the explicit full-chain case) automatically satisfies D(q) if the dimension of its weight-vector space through
+order n plus p−q−n is at least its stage count. This generalizes the
+earlier written D(1) rank argument. The full six-column pairing proof
+of automatic D(1) for s-stage exact-order-(s−1) ERK (s ≥ 6) is
+formalized with a square-root-free threshold for all ordered fields;
+the uniform sufficient condition is normalized tall-s weight ≥ 15/16.
+The seven-stage exact-six positive residual gap itself remains written.
+No classical stage minima change.
+
 ## December 30: sparse Lean-certified realization of an unattained infimum
 
 The [five-stage rational limit family](research/erk-five-stage-nonattainment/README.md)

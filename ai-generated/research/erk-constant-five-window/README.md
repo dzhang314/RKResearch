@@ -209,3 +209,32 @@ proves that a root of an actual twelve-tree residual system produces
 the corresponding real explicit tableau with normalized output.
 It remains to reduce the thirteen concrete rational certificate
 checks in the Lean kernel; the external exact replay is unchanged.
+
+### Fixed-point integer engine
+
+The optimized [fixed-ball engine](../../lean/RKCert/ReviewedNative/FixedBallSecant.lean)
+rounds each product outward at scale 10^40 using integer operations
+in the inner loop. Its rounded multiplication is proved equal to
+rounding the exact rational-ball product. Eager vectors hold the
+secant bounds. The [cached Newton table](../../lean/RKCert/ReviewedNative/FixedBallTable.lean)
+computes the residual jets once and combines them with the
+preconditioner, with a theorem that the cached result agrees with
+the expression-by-expression calculation.
+
+The [preconditioner theorem](../../lean/RKCert/ReviewedNative/FixedBallPreconditioner.lean)
+eliminates the need to store or check an explicit inverse. The
+contraction estimate also bounds the exact secant matrix at the
+center, so the product QJ is injective (a kernel vector would violate
+the strict contraction). This square product is surjective, hence Q
+is surjective and therefore injective. Thus a fixed point already
+implies that the original residuals vanish.
+
+[ThirteenFixedData](../../lean/RKCert/NearOrder/ThirteenFixedData.lean)
+contains the rational centers, frozen coordinates and preconditioners
+rounded from the exact inverse Jacobians to eight decimal digits.
+Its conditional realization theorem links the two executable
+Boolean checks to each omitted-tree theorem. The
+[fixed-ball audit](../../lean/AuditFixedBallContraction.lean) checks
+the reusable soundness chain. The concrete Boolean checks still need
+complete kernel replay; the exact external certificates remain the
+verified inclusion-minimality result.

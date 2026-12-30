@@ -90,11 +90,14 @@ theorem eval_lipschitz (g : Fin n→Expr n) (box : Fin n→Ball) (q : ℚ)
 
 /-- Rational secant certificates produce genuine fixed points in the
 closed max-norm box, by the Banach fixed-point theorem. -/
-theorem exists_fixedPoint_of_ball (g : Fin n→Expr n) (c : Fin n→ℚ) (r q d : ℚ)
+theorem exists_fixedPoint_of_lip (g : Fin n→Expr n) (c : Fin n→ℚ) (r q d : ℚ)
     (hr : 0≤r) (hq : 0≤q) (hq1 : q<1) (hd : 0≤d)
     (hbudget : d+q*r≤r)
     (hcenter : ∀ i, |eval c (g i)-c i|≤d)
-    (hb : ∀ i, (∑ j, ((jet (uniformBox c r) (g i)).slope j).mag)≤q) :
+    (hLip' : ∀ x y : Fin n→ℝ,
+      (∀ i,(uniformBox c r i).Contains (x i)) →
+      (∀ i,(uniformBox c r i).Contains (y i)) →
+      dist (evalMap g x) (evalMap g y)≤(q:ℝ)*dist x y) :
     ∃ x : Fin n→ℝ, (∀ i,(uniformBox c r i).Contains (x i)) ∧ evalMap g x=x := by
   let cR : Fin n→ℝ := fun i=>(c i:ℝ)
   let s := Metric.closedBall cR (r:ℝ)
@@ -110,7 +113,7 @@ theorem exists_fixedPoint_of_ball (g : Fin n→Expr n) (c : Fin n→ℚ) (r q d 
     exact_mod_cast hcenter i
   have hLip (x y : Fin n→ℝ) (hx : x∈s) (hy : y∈s) :
       dist (evalMap g x) (evalMap g y)≤(q:ℝ)*dist x y :=
-    eval_lipschitz g (uniformBox c r) q hq hb x y
+    hLip' x y
       ((inUniformBox_iff c r hr x).mpr hx) ((inUniformBox_iff c r hr y).mpr hy)
   have hmaps : MapsTo (evalMap g) s s := by
     intro x hx
@@ -129,9 +132,33 @@ theorem exists_fixedPoint_of_ball (g : Fin n→Expr n) (c : Fin n→ℚ) (r q d 
   obtain ⟨x,hx,hfix,-⟩ := hcontract.exists_fixedPoint' Metric.isClosed_closedBall.isComplete hmaps hc (by simp)
   exact ⟨x,(inUniformBox_iff c r hr x).mpr hx,hfix⟩
 
+theorem exists_fixedPoint_of_ball (g : Fin n→Expr n) (c : Fin n→ℚ) (r q d : ℚ)
+    (hr : 0≤r) (hq : 0≤q) (hq1 : q<1) (hd : 0≤d)
+    (hbudget : d+q*r≤r)
+    (hcenter : ∀ i, |eval c (g i)-c i|≤d)
+    (hb : ∀ i, (∑ j, ((jet (uniformBox c r) (g i)).slope j).mag)≤q) :
+    ∃ x : Fin n→ℝ, (∀ i,(uniformBox c r i).Contains (x i)) ∧ evalMap g x=x :=
+  exists_fixedPoint_of_lip g c r q d hr hq hq1 hd hbudget hcenter
+    (eval_lipschitz g (uniformBox c r) q hq hb)
+
 /-- The actual residuals vanish if the rational Newton preconditioner
 has a left inverse. The preconditioner need not equal the true inverse
 of the centre Jacobian. -/
+theorem newton_fixed_is_root (F : Fin n→Expr n)
+    (Q P : Matrix (Fin n) (Fin n) ℚ) (hinv : P*Q=1)
+    (x : Fin n→ℝ) (h : evalMap (newton F Q) x=x) : evalMap F x=0 := by
+  rw [eval_newton] at h
+  have hz : (Q.map (fun q=>(q:ℝ)))*ᵥ(evalMap F x)=0 := sub_eq_self.mp h
+  have hi : (P.map (fun q=>(q:ℝ)))*(Q.map (fun q=>(q:ℝ)))=1 := by
+    have hh := congrArg (fun M : Matrix (Fin n) (Fin n) ℚ=>M.map (Rat.castHom ℝ)) hinv
+    rw [Matrix.map_mul,Matrix.map_one _ (map_zero _) (map_one _)] at hh
+    exact hh
+  calc
+    evalMap F x= (1:Matrix (Fin n) (Fin n) ℝ)*ᵥ(evalMap F x) := by simp
+    _ = (P.map (fun q=>(q:ℝ)))*ᵥ((Q.map (fun q=>(q:ℝ)))*ᵥ(evalMap F x)) := by
+      rw [Matrix.mulVec_mulVec,hi]
+    _=0 := by rw [hz,Matrix.mulVec_zero]
+
 theorem exists_root_of_ball (F : Fin n→Expr n) (Q P : Matrix (Fin n) (Fin n) ℚ)
     (hinv : P*Q=1) (c : Fin n→ℚ) (r q d : ℚ)
     (hr : 0≤r) (hq : 0≤q) (hq1 : q<1) (hd : 0≤d)
@@ -140,17 +167,6 @@ theorem exists_root_of_ball (F : Fin n→Expr n) (Q P : Matrix (Fin n) (Fin n) �
     (hb : ∀ i, (∑ j, ((jet (uniformBox c r) (newton F Q i)).slope j).mag)≤q) :
     ∃ x : Fin n→ℝ, (∀ i,(uniformBox c r i).Contains (x i)) ∧ evalMap F x=0 := by
   obtain ⟨x,hx,h⟩ := exists_fixedPoint_of_ball (newton F Q) c r q d hr hq hq1 hd hbudget hcenter hb
-  rw [eval_newton] at h
-  have hz : (Q.map (fun q=>(q:ℝ)))*ᵥ(evalMap F x)=0 := sub_eq_self.mp h
-  have hi : (P.map (fun q=>(q:ℝ)))*(Q.map (fun q=>(q:ℝ)))=1 := by
-    have hh := congrArg (fun M : Matrix (Fin n) (Fin n) ℚ=>M.map (Rat.castHom ℝ)) hinv
-    rw [Matrix.map_mul,Matrix.map_one _ (map_zero _) (map_one _)] at hh
-    exact hh
-  refine ⟨x,hx,?_⟩
-  calc
-    evalMap F x= (1:Matrix (Fin n) (Fin n) ℝ)*ᵥ(evalMap F x) := by simp
-    _ = (P.map (fun q=>(q:ℝ)))*ᵥ((Q.map (fun q=>(q:ℝ)))*ᵥ(evalMap F x)) := by
-      rw [Matrix.mulVec_mulVec,hi]
-    _=0 := by rw [hz,Matrix.mulVec_zero]
+  exact ⟨x,hx,newton_fixed_is_root F Q P hinv x h⟩
 
 end RKResearch.Certified.RationalBallSecant

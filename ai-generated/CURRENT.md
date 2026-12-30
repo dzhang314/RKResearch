@@ -140,6 +140,15 @@ minimum stage counts below.
   is Lean-certified; the sharper truncated-polynomial formula and
   special cases in those packets are written and exactly replayed.
 
+- [Global ideal-class obstruction at cutoff three](research/rk-universal-nonprincipal-width/README.md):
+  over ℤ[√−5] the exact universal width is five, whereas every
+  maximal localization has width four. The determinant ideal of
+  feasible output rows is the Boolean-defect ideal; four generating
+  stage rows would make it principal. The concrete nonprincipality,
+  all local bounds, localization of the defect ideal, and the
+  principal two-defect construction are Lean-certified. The general
+  Dedekind-domain 3/4/5 classification is a written consequence of
+  a two-clock Chinese-remainder argument (not yet formalized).
 - [Local and semilocal width](research/rk-universal-local-ring-width/DIRECT-RESIDUE.md):
   the [full theorem](research/rk-universal-local-ring-width/LEAN.md)
   is Lean-certified: the sharp universal width over a semilocal ring

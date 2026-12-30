@@ -1,0 +1,2 @@
+1875 exact target reconstructions at three prescribed diagonals
+local generator identity and coprimality check passed

@@ -25,11 +25,19 @@ assert Q(w[4][0],e[1])==-Q(1,36)
 assert [Q(coeff(p,0),d[0])for p in M[3]]==[1,-Q(15,4),Q(15,4),0,0]
 assert [coeff(p,0)for p in M[3]]==[coeff(p,0)for p in M[4]]
 assert [Q(coeff(v,1)-coeff(u,1),d[0])for u,v in zip(M[3],M[4])]==[Q(33,4),-Q(135,4),Q(55,2),-1,0]
+# The first capped path has a finite limit: its last edge vanishes.
+assert coeff(M[4][3],0)==0
+# The other two capped paths have leading poles differing by the first clock.
+assert abs(Q(w[3][0],e[1])*Q(M[3][2][0],d[0])*Q(M[2][1][0],d[0]))==Q(1,32)
+assert abs(Q(M[1][0][0],d[0]))<1
 count=0
 for k in range(4,41):
  x=Q(1,2**k)
  A,b=construct((2-x)/5)
  assert [[val(p,x)/val(d,x)for p in row]for row in M]==A
  assert [val(p,x)/val(e,x)for p in w]==b
+ W=max(Q(1),abs(b[4]*A[4][3]*A[3][2]*A[2][1]),
+       abs(b[3]*A[3][2]*A[2][1]),abs(b[3]*A[3][2]*A[2][1]*A[1][0]))
+ assert x*W>=Q(1,67440)
  count+=1
-print(f"{count} exact dyadic tableaux agree with the Lean polynomial data; confluent coefficient limits verified.")
+print(f"{count} exact dyadic tableaux agree with the Lean polynomial data; confluent coefficient and three-path amplification limits verified.")

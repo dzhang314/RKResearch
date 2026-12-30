@@ -63,7 +63,7 @@ order eight](research/square-zero-finite-lift/README.md) are
 replayed corrections and next-order unimodular defects use only paid
 denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), and a signed two-copy repair gives an improved 7–8 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
 
-## December 30: unattained zero principal-error infimum in five stages
+## December 30: sparse Lean-certified realization of an unattained infimum
 
 The [five-stage rational limit family](research/erk-five-stage-nonattainment/README.md)
 has exact order four and only two nonzero fifth-order elementary
@@ -78,6 +78,17 @@ Jacobian-vector product, not an ordinary RK tableau. A targeted
 864-solve one-step experiment illustrates the truncation-error
 plateau and growing arithmetic amplification. This is a rigorous
 obstruction to optimizing principal error alone without conditioning.
+The zero-infimum phenomenon and the stronger sharp real maximum-coefficient
+cap rate (asymptotic constant 0.006650462258944176, exponent −2)
+were already established in the earlier [written proof](research/erk-near-order-five-exact-four-sharp-constant/README.md);
+the new family is a sparse, rational, bounded-stage-matrix Lean realization,
+not a new global cap theorem. A [short quantitative proof](research/erk-five-stage-nonattainment/README.md#5-quantitative-obstruction-using-only-three-output-paths)
+now needs only four exact lower-grade moments and six approximate grade-five
+moments: the relative residual times the maximum of one and three specified
+absolute output-path products is at least 1/67440 over any ordered field.
+It extends the earlier written path-sum obstruction for this class, with
+a much smaller set of paths and a sharp exponent (not sharp constant).
+
 
 ## December 30: exact graded Hilbert principal-error norm
 

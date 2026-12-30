@@ -1,6 +1,6 @@
 # Zero unattained infimum for five-stage fourth-order ERK principal error
 
-The [fifteen-condition family](../erk-five-fifteen-conditions/README.md) gives an exact nonattainment result and a concrete trade-off between truncation error and numerical conditioning.
+The [fifteen-condition family](../erk-five-fifteen-conditions/README.md) gives a particularly sparse, rational and Lean-certified realization of the previously established nonattainment phenomenon, and a concrete trade-off between truncation error and numerical conditioning. The earlier [sharp coefficient-cap theorem](../erk-near-order-five-exact-four-sharp-constant/README.md) gives the much stronger global rate for the maximum coefficient magnitude: the minimum relative fifth-order residual at cap \(R\) is asymptotic to \(0.006650462258944176\ldots/R^2\). The present family does not optimize that cap. Its stage matrix stays bounded and its principal defect is supported on only two trees.
 
 **Theorem.** Over the real numbers, the infimum of the norm of the fifth-order principal-error coefficient vector over five-stage explicit RK methods of exact order four is zero, for every norm on that vector space. It is never attained. In fact the conclusion holds when the tableaux are required to be rational. Along every sequence approaching this infimum, the maximum absolute tableau coefficient tends to infinity.
 
@@ -121,3 +121,112 @@ The experiment is not evidence that this family is a good practical high-order m
 Run python3 -B experiment.py to regenerate experiment.json, which records the median errors and the distance to (8) at all tested parameters. The rational tableaus use the shared constructor from the preceding fifteen-condition family. No numerical optimization is used for the existence theorem.
 
 The seven audited declarations pass Lean 4.34.1, 4.36.0, and 4.37.1 using standard foundational axioms only. The independent check_data.py compares 37 exact dyadic tableaux against the Lean polynomial numerator data, and verifies the confluent coefficients by exact rational arithmetic on their constant and first-order terms.
+
+## 5. Quantitative obstruction using only three output paths
+
+The earlier [all-order path-sum theorem](../erk-near-order-absolute-output-path/README.md) establishes the sharp exponent for ordinary \(p\)-stage near-order-\(p\) tableaux. At order five with exact lower conditions, the following considerably shorter argument shows that just **three** ordinary dependency-path products suffice. It does not require a bound on the individual coefficients or abscissae.
+
+**Theorem.** Let a five-stage explicit tableau over an ordered field satisfy the order-four conditions. Let \(\delta\) denote the largest factorial-cleared fifth-order residual, and let
+\[
+ W\coloneqq\max(1,|b_5a_{54}a_{43}a_{32}|,
+   |b_4a_{43}a_{32}|,|b_4a_{43}a_{32}a_{21}|).
+ \tag{9}
+\]
+Then
+\[
+ \boxed{\delta W\ge\frac1{67440}.}
+ \tag{10}
+\]
+The constant is conservative, not optimal. In particular, the same bound holds for the maximum over all absolute output-path products, and for the sum of those products, with a floor of one. The exponent one is sharp even in the fifteen-condition family above: there \(\delta=\epsilon\) and \(\epsilon W\to1/32\).
+
+**Proof.** We use only four exact moments below order five:
+\[
+ \mathbf b^T\mathbf d=\tfrac16,\quad
+ \mathbf b^T\!A\mathbf d=\tfrac1{24},\quad
+ \mathbf b^T\!AC\mathbf c=\tfrac1{12},\quad
+ \mathbf b^T\!C\mathbf d=\tfrac18,
+\]
+where \(\mathbf d\coloneqq A\mathbf c\). The six fifth-order moments
+\[
+\begin{aligned}
+\chi&\coloneqq\mathbf b^T\!A^2\mathbf d,&
+m&\coloneqq\mathbf b^T\!A^2 C\mathbf c,&
+S&\coloneqq\mathbf b^T\!AC^2\mathbf c,\\
+T&\coloneqq\mathbf b^T\!AC\mathbf d,&
+Q&\coloneqq\mathbf b^T\!CAC\mathbf c,&
+J&\coloneqq\mathbf b^T\!CA\mathbf d
+\end{aligned}
+\tag{11}
+\]
+differ from their targets \(1/120,1/60,1/20,1/40,1/15,1/30\) by at most \(\delta\) times their respective targets. We can assume \(\delta\le1/2\), so \(\chi\ge1/240\).
+
+We first construct a vector vanishing at stages one through three. Set
+\[
+\begin{gathered}
+ u\coloneqq c_2,\quad k\coloneqq c_4,\quad w\coloneqq c_5,\quad
+ a\coloneqq\frac{m-u/24}{\chi},\\
+ \mathbf P\coloneqq(C-uI)\mathbf c-a\mathbf d,\qquad
+ U\coloneqq24\mathbf b^T\!A\mathbf P=2-4u-a .
+\end{gathered}
+\tag{12}
+\]
+Its first two entries vanish by explicitness. The definition of \(a\) gives \(\mathbf b^T\!A^2\mathbf P=0\). Because \(\chi=b_5a_{54}a_{43}a_{32}u\ne0\), the only possible term in this elementary weight is \(b_5a_{54}a_{43}P_3\), and its coefficient is nonzero. Hence \(P_3=0\).
+
+The point of this vanishing is that it makes three identities depend on single terminal coordinates or paths. They are
+\[
+\begin{aligned}
+ (1-k)U&=24[1/12-S-2m-a(1/24-T-2\chi)],\\
+ wU&=24(Q-u/8-aJ),\\
+ J-w/24&=(k-w)b_4a_{43}a_{32}u .
+\end{aligned}
+\tag{13}
+\]
+The first follows by applying \(\mathbf b^T\![A(I-C)-2A^2]\) to \(\mathbf P\); the second by applying \(24\mathbf b^T\!CA\) to it, since \(A\mathbf P\) is supported only at stage five. The third follows because \(A\mathbf d\) is supported at stages four and five, with fourth entry \(a_{43}a_{32}u\). In the first two identities no division by a clock difference is involved.
+
+Put \(\eta\coloneqq\delta(1+|u|)\). Subtract the target moments from their actual values. The definition of \(a\) first gives
+\[
+\begin{aligned}
+ |a-(2-5u)|\,\chi
+ &\le\delta/60+(2+5|u|)\delta/120,\\
+ |a-(2-5u)|&\le10\eta,\qquad |a|\le10(1+|u|).
+\end{aligned}
+\tag{14}
+\]
+The first two identities of (13) then give
+\[
+ |U-u|\le10\eta,\quad |(1-k)U|\le12\eta,\quad
+ |wU-u|\le18\eta.
+\tag{15}
+\]
+For the second estimate the two parenthesized moment defects have bounds \(\delta/12,\delta/24\); for the third subtract \(u\) from the second identity of (13) and use (14).
+
+The final estimate uses the fact that \(1/30-1/24=-1/120\). From (15), \(|U|\le6(1+|u|)\), and
+\[
+\begin{aligned}
+ |(k-w)U|&\le40\eta,\\
+ |(J-w/24)U+u/120|
+ &\le |(J-1/30)U|+|U-u|/30+|wU-u|/24
+ \le2\eta .
+\end{aligned}
+\tag{16}
+\]
+By (9), both \(|b_4a_{43}a_{32}|\) and \(|b_4a_{43}a_{32}u|\) are at most \(W\). The third identity of (13) therefore implies
+\[
+ |(J-w/24)U|\le40\eta W\min(1,|u|)\le80\delta W|u|.
+\tag{17}
+\]
+Also \(W|u|\ge\chi\ge1/240\) and \(W\ge1\), hence \(\eta\le241\delta W|u|\). Combining (16) and (17) yields
+\[
+ |u|/120\le2\eta+80\delta W|u|\le562\delta W|u|.
+\]
+Cancel the positive \(|u|\) to obtain (10). \(\square\)
+
+This proof uses the same stage-support idea as the exact barrier, but retains the residuals instead of making them zero. Its final conclusion is about the sensitivity of the direct tableau, not about a universal floating-point error guarantee. For fixed bounded stage coefficients, (10) yields a reciprocal lower bound on the largest relevant output weight. It cannot prohibit a smaller error at the same maximum coefficient cap if some stage coefficients also diverge, as in the earlier sharp quadratic-cap theorem.
+
+[QuantitativeFive.lean](../../lean/RKCert/ReviewedNative/QuantitativeFive.lean)
+proves the three-path inequality from the four literal lower-order
+moments and six literal approximate fifth-order moments, including the
+strict-triangular support identities. All three public proof entry points
+were checked on Lean 4.34.1, 4.36.0, and 4.37.1, with only standard
+Lean axioms. The expanded exact replay in `check_data.py` verifies the
+three-path limit and inequality for the existing 37 dyadic examples.

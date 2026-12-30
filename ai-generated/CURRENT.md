@@ -63,6 +63,22 @@ order eight](research/square-zero-finite-lift/README.md) are
 replayed corrections and next-order unimodular defects use only paid
 denominators. Through order five the same minima hold for **arbitrary independently prescribed nilpotent diagonal entries**, with no nilpotence-index cutoff, by a split-surjective paid derivative and nilpotent-ideal lifting. At order six, repairing only the first diagonal gives a paid exact method with \(r+6\) stages for \(3\le r\le17\) and \(\gamma^r=0\), and a signed two-copy repair gives an improved 7–8 interval for prescribed cube-zero diagonals. These finite-domain results are not yet Lean formalized and do not change the unit-diagonal or real strict-SDIRK bounds.
 
+## December 30: unattained zero principal-error infimum in five stages
+
+The [five-stage rational limit family](research/erk-five-stage-nonattainment/README.md)
+has exact order four and only two nonzero fifth-order elementary
+defects, \(\epsilon/120,-\epsilon/120\). Consequently every norm of the
+principal-error vector has infimum zero over five-stage order-four
+ERK tableaux, never attained by the order-five stage barrier.
+The symbolic polynomial check and arbitrary-tolerance theorem work
+over every ordered field, including the rationals. The output weights
+diverge as \(\pm1/(36\epsilon)\), while two stage rows coalesce; the
+limit is a fifth-order method using four field evaluations and one
+Jacobian-vector product, not an ordinary RK tableau. A targeted
+864-solve one-step experiment illustrates the truncation-error
+plateau and growing arithmetic amplification. This is a rigorous
+obstruction to optimizing principal error alone without conditioning.
+
 ## December 30: exact graded Hilbert principal-error norm
 
 The [graded Hilbert-tensor norm](research/erk-accuracy-graded-hilbert/README.md)

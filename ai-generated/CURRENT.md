@@ -98,6 +98,17 @@ five-stage explicit tableau satisfying the other twelve (and output
 normalization). Thirteen exact rational interval-contraction
 certificates establish existence. The [complete Lean kernel certificate](lean/RKCert/NearOrder/ThirteenFixedCertificates.lean)
 now proves all thirteen deletion cases, using only standard Lean axioms.
+A [fifteen-condition rational family](research/erk-five-fifteen-conditions/README.md)
+now satisfies every classical condition through order five except the
+tall tree and the tree of factorial 30. Under \(B(5),D(1)\) and
+stage-order two and three defects supported on zero-output stages, the
+other fifteen follow over arbitrary commutative rings, and the two
+residuals are linearly linked. The explicit five-stage rational
+example and its denominator-cleared ring transfer pass all three Lean
+pins; the general rational family is written and exactly replayed.
+This gives a useful counterexample for subsets omitting both exceptional
+trees, not a global cardinality-minimality result.
+
 No numerical ordinary-order minimum changes.
 
 ## December 29: finite-algebra tree–stump realization

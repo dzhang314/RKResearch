@@ -2,9 +2,15 @@ module
 public import RKCert.ReviewedNative.BlockOperatorHull
 
 #print axioms RKResearch.Certified.FilteredStump.weightAlgebra
+#print axioms RKResearch.Certified.FilteredStump.weightAlgebra_finrank
+#print axioms RKResearch.Certified.FilteredStump.treeSpace_le_weightAlgebra
+#print axioms RKResearch.Certified.FilteredStump.multiplierHull_eq_weightAlgebra
+#print axioms RKResearch.Certified.FilteredStump.weightAlgebra_le_treeSpace_paid
 #print axioms RKResearch.Certified.FilteredStump.weightBlock_eq_iff
 #print axioms RKResearch.Certified.FilteredStump.blockMask
 #print axioms RKResearch.Certified.FilteredStump.blockMask_mem
+#print axioms RKResearch.Certified.FilteredStump.blockMask_mem_treeSpace_paid
+#print axioms RKResearch.Certified.FilteredStump.paid_block_rank_bound
 #print axioms RKResearch.Certified.FilteredStump.weightAlgebra_le_forwardStabilizer
 #print axioms RKResearch.Certified.FilteredStump.weightAlgebra_le_dualStabilizer
 #print axioms RKResearch.Certified.FilteredStump.blockMask_mul_mem

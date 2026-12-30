@@ -1270,3 +1270,89 @@ theorems. No unrestricted finite stage bounds change.
 
 The [audit](lean/AuditBlockOperatorHull.lean) exposes the block
 decomposition, exact two-sided hull reduction, and transfer criterion.
+
+### Paying for all block projections by the missing rank
+
+The previous block reduction is ungraded. Its projections also have
+a simultaneous graded cost that can be much smaller than multiplying
+a distinct separator for each competing block. Let \(E_j\) be the
+span of Butcher weight vectors through grade \(j\) (tree order at
+most \(j+1\)), and let \(m_d\) be the number of distinct signatures
+through grade \(d\). For \(j\le d\), every block mask at grade \(d\)
+belongs to
+\[
+ E_{,j+d(m_d-\dim E_j)}.
+\]
+Indeed, the multiplier-only invariant hull of \(E_j\) under the
+grade-\(d\) tree multipliers is precisely their generated unital
+algebra. The inclusion in the algebra follows because \(j\le d\);
+the reverse inclusion follows because the invariant hull contains
+the constant vector. By split-coordinate algebra, this hull has
+dimension \(m_d\). The already established paid word-growth theorem
+places the entire hull in the asserted grade after at most
+\(m_d-\dim E_j\) multiplication steps, each of cost \(d\).
+Consequently the existing local defect/stump rank bound applies
+to **every** block with this common cost, without requiring a factor
+for each other stage or any generic linear combination of clocks.
+
+For example, classical RK4 has the repeated abscissa \(1/2\). Its
+four weight columns through grade two, \(\mathbf1,\mathbf c,
+\mathbf c^{\odot2},A\mathbf c\), have determinant \(-1/16\).
+Thus \(m_2=\dim E_2=4\), and all individual stage indicators have
+grade at most two. Directly separating each stage from the other
+three using a weight of grade two would cost up to six. This is
+an illustration of the algebraic saving, not an improved RK4
+stage-count bound.
+
+The six additional entry points in [BlockOperatorHull](lean/RKCert/ReviewedNative/BlockOperatorHull.lean)
+formalize the exact multiplier hull, its dimension, the graded cost,
+and the resulting local rank bound over any field. No unrestricted
+finite stage endpoints change.
+
+### Removing both pairing radicals before counting (written argument)
+
+A further consequence of the common operator-hull theory is best
+stated on the part of the two hulls that actually pairs. Let \(U=F_j\)
+and \(W=W_k\) be a defect seed and a stump seed. Let \(H\) be the
+invariant column hull of \(U\) under the operators of stride \(d\),
+and \(J\) the invariant row hull of \(W\) under their dual operators.
+Their restricted evaluation pairing can be degenerate. Quotient
+both slots by its radicals:
+\[
+ H'=H/(H\cap J^\perp),\qquad
+ J'=J/(J\cap H^\perp).
+\]
+The induced pairing is nondegenerate, and both quotient dimensions
+equal its rank \(r\). Let \(u,w\) be the dimensions of the images
+of the two seeds in these quotients. If \(r>0\), both \(u,w\)
+are positive since their invariant hulls are the respective
+quotients. For \(d>0\), \(d+1\le p\), and
+\(j+nd+k+md+1\le p\), the bound is
+\[
+ r\ \ge\ u+w+n+m.
+\]
+
+Proof: The radicals are invariant because every generating operator
+on one side is adjoint to a generator on the other. The induced
+operator hulls of the seed images are therefore all of \(H'\) and
+\(J'\). The original bounded-word rank theorem gives ranks at least
+\(\min(r,u+n)\) and \(\min(r,w+m)\) for their images of words
+of lengths at most \(n\) and \(m\), respectively. They are orthogonal
+by the same paid tree-stump pairing as before. Nondegeneracy bounds
+the sum of their ranks by \(r\). Since both ranks are positive, neither
+minimum can equal \(r\); the displayed lower bound follows.
+This proof uses no additional grade budget for either quotient.
+
+Under full low-order signature separation, the graph theorems
+identify \(H\) and \(J\) with coordinate support spaces on their
+forward and reverse reach sets, respectively. In this case \(r\)
+is exactly the number of stages in their intersection, and \(u,w\)
+are the seed ranks restricted to that intersection. The number
+of stages on a defect-to-stump path, rather than either individual
+reach count, must therefore be at least \(u+w+n+m\). For repeated
+signatures the quotient formulation retains cancellations, and
+the pairing rank decomposes by the common blocks.
+
+This is an all-field written result; the quotient transport and
+the strengthened paired rank bound have not yet been separately
+Lean-certified. The direct finite-stage bounds table is unchanged.

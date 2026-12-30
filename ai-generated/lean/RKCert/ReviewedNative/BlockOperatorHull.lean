@@ -1,5 +1,6 @@
 module
 public import RKCert.ReviewedNative.DualGraphHull
+public import RKCert.ReviewedNative.PaidCoordinatePairing
 public import Mathlib.RingTheory.Adjoin.Basic
 
 @[expose] public section
@@ -18,6 +19,65 @@ abbrev weightBlock (A : Matrix ι ι K) (d : ℕ) := Blocks (weightAlgebra A d)
 
 instance (A : Matrix ι ι K) (d : ℕ) : Fintype (weightBlock A d) :=
   Fintype.ofFinite _
+
+/-- Dimension of the generated multiplier algebra, with one degree
+of freedom for each indistinguishable block. -/
+theorem weightAlgebra_finrank (A : Matrix ι ι K) (d : ℕ) :
+    finrank K (weightAlgebra A d).toSubmodule=Fintype.card (weightBlock A d) := by
+  rw [Subalgebra.finrank_toSubmodule, (splitEquiv (weightAlgebra A d)).toLinearEquiv.finrank_eq,
+    Module.finrank_fintype_fun_eq_card]
+
+theorem treeSpace_le_weightAlgebra (A : Matrix ι ι K) {j d : ℕ} (hj : j≤d) :
+    Graded.treeSpace A j≤(weightAlgebra A d).toSubmodule := by
+  apply Submodule.span_le.mpr
+  rintro _ ⟨t,ht,rfl⟩
+  exact Algebra.subset_adjoin ⟨t,by omega,rfl⟩
+
+/-- The multiplier-only invariant closure of a low-grade column span
+is precisely the generated coordinate algebra. No stage operator is
+needed to saturate it. -/
+theorem multiplierHull_eq_weightAlgebra (A : Matrix ι ι K) {j d : ℕ} (hj : j≤d) :
+    operatorHull {E : Module.End K (ι→K) | ∃ t : FiniteRootedTree,
+      t.order.val≤d+1 ∧ E=LinearMap.mulLeft K (Φ t A)} (Graded.treeSpace A j) =
+        (weightAlgebra A d).toSubmodule := by
+  let G : Set (Module.End K (ι→K)) := {E | ∃ t : FiniteRootedTree,
+    t.order.val≤d+1 ∧ E=LinearMap.mulLeft K (Φ t A)}
+  let U := Graded.treeSpace A j
+  let H := operatorHull G U
+  apply le_antisymm
+  · apply operatorHull_le_of_invariant G (treeSpace_le_weightAlgebra A hj)
+    rintro _ ⟨t,ht,rfl⟩ v hv
+    exact (weightAlgebra A d).mul_mem (Algebra.subset_adjoin ⟨t,ht,rfl⟩) hv
+  · have hs : weightAlgebra A d≤forwardMultiplierStabilizer H := by
+      apply Algebra.adjoin_le
+      rintro _ ⟨t,ht,rfl⟩ v hv
+      exact operatorHull_invariant G U (E:=LinearMap.mulLeft K (Φ t A)) ⟨t,ht,rfl⟩ hv
+    intro z hz
+    have h1 : (1:ι→K)∈H := le_operatorHull G U
+      (Graded.Φ_mem_treeSpace A .leaf (by change 1≤j+1; omega))
+    have h := hs hz 1 h1
+    simpa only [mul_one] using h
+
+/-- A whole multiplier algebra, and hence every block mask, is paid for
+once the stride budget covers its missing dimension. Starting with
+all columns already known at grade j can save many interpolation factors. -/
+theorem weightAlgebra_le_treeSpace_paid (A : Matrix ι ι K) {j d n : ℕ}
+    (hj : j≤d) (hr : Fintype.card (weightBlock A d)≤finrank K (Graded.treeSpace A j)+n) :
+    (weightAlgebra A d).toSubmodule≤Graded.treeSpace A (j+n*d) := by
+  let G : Set (Module.End K (ι→K)) := {E | ∃ t : FiniteRootedTree,
+    t.order.val≤d+1 ∧ E=LinearMap.mulLeft K (Φ t A)}
+  have he : operatorHull G (Graded.treeSpace A j)=(weightAlgebra A d).toSubmodule :=
+    multiplierHull_eq_weightAlgebra A hj
+  rw [←he]
+  apply hull_le_paid G (Graded.treeSpace A) (fun _ _ h=>Graded.treeSpace_mono A h) j d n
+  · intro m _ E hE v hv
+    rcases hE with ⟨t,ht,rfl⟩
+    rw [Nat.add_mul,one_mul,←Nat.add_assoc]
+    change Φ t A*v∈Graded.treeSpace A (j+m*d+d)
+    rw [mul_comm (Φ t A) v]
+    exact Graded.treeSpace_mul hv (Graded.Φ_mem_treeSpace A t ht)
+  · rw [he,weightAlgebra_finrank]
+    exact hr
 
 /-- Two blocks coincide exactly when the generating tree signatures agree,
 not merely when some larger multiplier algebra happens to agree. -/
@@ -50,6 +110,34 @@ theorem blockMask_mem (A : Matrix ι ι K) (d : ℕ) (q : weightBlock A d) :
     funext i
     simpa [blockMask,Pi.single_apply] using congrFun hu (blockOf (weightAlgebra A d) i)
   exact he ▸ u.property
+
+/-- Interpolation cost of all block indicators simultaneously, bounded
+by the rank already present in the weight span rather than the number
+of pairwise separators. -/
+theorem blockMask_mem_treeSpace_paid (A : Matrix ι ι K) {j d : ℕ} (hj : j≤d)
+    (q : weightBlock A d) :
+    blockMask A d q∈Graded.treeSpace A
+      (j+(Fintype.card (weightBlock A d)-finrank K (Graded.treeSpace A j))*d) :=
+  weightAlgebra_le_treeSpace_paid A hj (by omega) (blockMask_mem A d q)
+
+/-- Consequently the local defect/stump rank bound needs only the
+missing-multiplier-rank budget, not one factor per competing stage. -/
+theorem paid_block_rank_bound
+    {A : Matrix ι ι K} {b : ι→K} {p f k j d : ℕ}
+    (ho : HasOrder p A b) (hj : j≤d)
+    (hpay : f+k+j+(Fintype.card (weightBlock A d)-finrank K (Graded.treeSpace A j))*d+1≤p)
+    (q : weightBlock A d) :
+    let S : Set ι := {i | blockOf (weightAlgebra A d) i=q}
+    finrank K ((Graded.zeroSpace A f).map (restrictCoordinates (K:=K) S).toLinearMap) +
+      finrank K ((stumpSpace (Graded.mat A) (Graded.row b) k).map
+        (extendByZero (K:=K) S).dualMap) ≤ Fintype.card S := by
+  have he : coordinateMask (K:=K) {i | blockOf (weightAlgebra A d) i=q}=blockMask A d q := by
+    funext i
+    by_cases hi : blockOf (weightAlgebra A d) i=q <;> simp [coordinateMask,blockMask,hi]
+  dsimp only
+  have h := paid_mask_rank_bound ho (j:=f) (k:=k) (d:=j+(Fintype.card (weightBlock A d)-finrank K (Graded.treeSpace A j))*d)
+    (by omega) {i | blockOf (weightAlgebra A d) i=q} (he.symm ▸ blockMask_mem_treeSpace_paid A hj q)
+  simpa only [←Nat.card_eq_fintype_card] using h
 
 theorem weightAlgebra_le_forwardStabilizer (A : Matrix ι ι K) (d : ℕ)
     (U : Submodule K (ι→K)) :

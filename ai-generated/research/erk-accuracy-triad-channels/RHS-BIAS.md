@@ -580,8 +580,8 @@ degree bounds over every characteristic-zero field. The theorem
 `sampledPrimitive_eval` identifies the actual block and output
 coefficients as evaluations of the integrated cardinal polynomials;
 `primitiveRow_zero` and `primitiveRow_sum` prove zero origin rows
-and the clock row sums. The ordinary rooted-tree order and merged
-stage count arguments above remain written proofs with exact
-arithmetic replay, rather than part of this Lean certificate.
+and the clock row sums. The companion [PolynomialTrackingOrder module](../../lean/RKCert/ReviewedNative/PolynomialTrackingOrder.lean) verifies ordinary rooted-tree order and the shared-origin stage count. It proves the monomial identities for the cardinal rows, uses the existing height-unroll theorem, and contracts all literal zero rows using the existing causal-stage quotient. The resulting tableau, indexed chronologically by a finite ordinal, has exactly order p with 1+(p−1)m stages for m+1 distinct nodes including zero and p≤m+1. Taking m=p+r gives the stated count. The algebraic nodal tracking recurrence is certified separately; its identification with the actual folded scalar stage equations is still a written argument.
 The [audit](../../lean/AuditPolynomialTracking.lean) checks the
 19 principal statements on Lean 4.34.1, 4.36.0 and 4.37.1.
+
+The [order audit](../../lean/AuditPolynomialTrackingOrder.lean) checks 12 additional statements, including the exact failure of the next tall condition, on the same three Lean versions.

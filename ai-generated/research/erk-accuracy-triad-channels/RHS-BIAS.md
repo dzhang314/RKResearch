@@ -797,9 +797,19 @@ all-order terminal quadrature is now formalized in
 [PolynomialTrackingTerminalRealNodes](../../lean/RKCert/ReviewedNative/PolynomialTrackingTerminalRealNodes.lean).
 The formal proof uses finite sign brackets around the simple nonzero
 limiting roots, transported by continuity of the residual coefficients.
-The remaining separate step is the uniform actual-stage embedding
-of the compressed terminal grid; the algebraic-number and real-closed-field
-transfer arguments above are not yet formalized.
+The uniform actual-stage embedding is supplied by
+[PolynomialTrackingTerminalGrid](../../lean/RKCert/ReviewedNative/PolynomialTrackingTerminalGrid.lean)
+and [PolynomialTrackingCompressedGrid](../../lean/RKCert/ReviewedNative/PolynomialTrackingCompressedGrid.lean).
+The first enumerates the distinct active terminal nodes first on the full donor grid,
+with the origin distinguished and all extra donor weights zero. The second
+retains the complete earlier layers and exactly M−floor(p/2) final nonzero-clock
+slots, preserving the actual coupled stage equations and ordinary order exactly p.
+The theorem `exists_compressed_real_tracking_all` gives a single tableau
+for the scalar and every coordinate-indexed vector tracking problem. All seven
+new audit entries and the eleven entries of the concrete 23-stage certificate
+pass Lean 4.34.1, 4.36.0 and 4.37.1. The latter now uses the shared
+embedding and moment theorem, eliminating 104 lines of specialized proof.
+The algebraic-number and real-closed-field transfer arguments above are not yet formalized.
 
 **Lower bounds on the number of nonzero terminal nodes.** Let n
 be the number of distinct nonzero nodes with associated weights.

@@ -1,0 +1,10 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingCompressedGrid
+open RKResearch.Certified.PolynomialTracking
+#print axioms compressedIndex_card
+#print axioms compressedKeep_range
+#print axioms compressedWeight_support
+#print axioms exists_compressedEmbedding
+#print axioms primitiveOutput_moment_general
+#print axioms exists_compressed_real_tracking_all
+#print axioms exists_compressed_real_tracking

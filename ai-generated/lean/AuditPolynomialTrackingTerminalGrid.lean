@@ -1,0 +1,5 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingTerminalGrid
+open RKResearch.Certified.PolynomialTracking
+#print axioms exists_extended_grid
+#print axioms exists_terminal_grid

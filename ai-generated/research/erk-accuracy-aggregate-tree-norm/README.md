@@ -156,3 +156,133 @@ including the direct grade-ten audit. This is an illustrative
 timing rather than a hardware-independent performance claim.
 The [exact squared values](replay.json) are stored as fractions.
 No Lean formalization or new stage-count bound is claimed.
+
+## Restriction to polynomial state degree
+
+The same computation gives exact squared norms on the tree
+classes visible to an entire class of differential equations.
+For autonomous polynomial vector fields of degree at most
+\(d\), omit any tree with more than \(d\) children at any vertex.
+For \(\dot{\mathbf y}=P(t,\mathbf y)\), polynomial of degree at
+most \(d\) in the state but with arbitrary smooth time
+coefficients, instead count only **nonleaf** children.
+In the autonomized field \((1,P)\), every elementary differential
+of order greater than one has zero time component, so any vertex
+with more than \(d\) nonleaf children vanishes identically.
+Both masks are recursively imposed at every vertex.
+
+These are sharp universal support statements, not claims that
+every permitted tree is nonzero on a particular vector field.
+For an allowed nonautonomous tree, give each internal vertex
+\(v\) its own state coordinate, let \(\ell_v\) count its leaf
+children, and set the corresponding component of \(P\) to
+\(t^{\ell_v}\prod_{u}y_u\), where \(u\) ranges over its nonleaf
+children. At \((0,\mathbf0)\), the elementary differential of
+the target tree has a nonzero root component, whereas a different
+tree has zero there. Indeed the leaf differential is purely the
+time direction, and differentiation at each vertex requires
+exactly its prescribed set of internal-child coordinates and
+time arguments. Induction establishes the assertion from
+the terminal internal vertices. In the autonomous case, give
+*all* vertices their own coordinates, put the component at a
+leaf equal to 1, and use the product of all children's state
+coordinates at every other vertex. The same derivative argument
+works. The nonautonomous one-vertex tree is isolated separately
+by a constant nonzero field at grade one. Thus no additional
+tree can be omitted uniformly from either mask.
+
+To apply (4) with a cap, introduce a second formal variable
+\(x\) and replace each factor by
+\[
+H(q_u z^{|u|}x^{a(u)}),
+\]
+where \(a(u)=1\) for all branches in the autonomous case, and
+\(a(u)=1\) only for nonleaf branches in the nonautonomous case.
+Include only already admitted branches, and compute the series
+modulo \(x^{d+1}\). The coefficient of
+\(x^jz^{n-1}\) records forests with exactly \(j\) charged branches
+at the new root. Summing over \(j\le d\) gives the masked Gram
+matrix. In (5), the divisor \(d'\) and multiplicity
+\(k=\ell/d'\) contribute in degree \(ka(u)\) of \(x\).
+The \(k=1\) contribution still uses the matrix product
+\(\ell BG_\ell B^{\mathsf T}\), placed at degree
+\(a(u)\) (which depends only on \(\ell\)).
+Thus the explicit enumeration cutoff does not increase.
+Storage grows by a factor \(d+1\); the simple convolution
+in the replay costs at most a factor \((d+1)^2\).
+
+The difference of consecutive cumulative squared norms gives the
+exclusive polynomial-degree contribution. The nonautonomous cap
+zero corresponds to bushy trees (including the singleton).
+Cap one contains tall, palm and caterpillar trees in addition.
+Their exclusive scores can be recovered by subtracting the
+bushy, tall and palm contributions; palm trees have a unary
+stem terminating in a bush. This is a classification, not a
+universal best-score prescription.
+
+At grade 21, the quadratic autonomous mask contains 1,563,372
+trees, while the state-quadratic nonautonomous mask contains
+23,282,901, versus 35,221,832 unrestricted. These are exact
+counts (Euler's unscaled squared residual norm), computed
+without grade-21 enumeration.
+
+### Why even the correct tree class cannot replace signed errors
+
+Consider the same constant nilpotent matrix for both problems,
+with zero initial data on the unit interval:
+\[
+\dot y_3=t^2,\qquad
+\dot y_2=y_3+\beta t^3,\qquad
+\dot y_1=y_2.
+\]
+The exact solution is
+\((t^5(1/60+\beta/20),t^4(1/12+\beta/4),t^3/3)\).
+Classical RK4 and the 3/8 rule have identical stability
+polynomials; here their only endpoint error is in the first
+coordinate. By integrating the polynomial forcing along the
+nilpotent chain, the only two grade-five local error
+coefficients are
+\[
+\mathbf b^{\mathsf T}\!A^2C^2\mathbf1-1/60,
+\qquad
+\mathbf b^{\mathsf T}\!AC^3\mathbf1-1/20.
+\]
+They equal \((1/240,-1/120)\) for classical RK4 and
+\((-1/360,-1/270)\) for 3/8. Translating the time origin
+changes only lower-order terms, which are exact by order four.
+For a step of size \(h\), the local first-coordinate error
+is \(h^5\) times the linear combination of these two
+coefficients with weights 1 and \(\beta\). Since the homogeneous step does not alter an error
+confined to the first coordinate, these defects add through
+\(N=1/h\) steps. The signed endpoint errors are therefore
+\[
+h^4(1/240-\beta/120),\qquad
+h^4(-1/360-\beta/270).
+\]
+
+At \(\beta=1/2\), classical RK4 is exact and 3/8 errs by
+\(-h^4/216\). At \(\beta=-3/4\), 3/8 is exact and RK4 errs
+by \(+h^4/96\). Both grade-five trees are in the exclusive
+palm class. Their squared unscaled norms are \(13/144\)
+for classical RK4 and \(97/2916\) for 3/8; the latter is
+smaller. They also share a common conversion factor of 120
+from unscaled to conventional coefficients, so even the
+correct class-restricted conventional norm prefers 3/8 in
+both cases. Only the signed contraction distinguishes the
+two forcing mixes. No stiffness, arithmetic noise or change
+of spectrum enters the example.
+
+The [mask replay](masks.py) checks both normalizations in 480 grade-by-grade comparisons against
+independent direct summation and reproduces the 24 exact
+rational affine integrations. These are diagnostic controls,
+not additional independent benchmark model counts or claims
+that a masked score improves universal prediction.
+
+The shared `class_energies` function computes those exclusive
+squared norms using the same aggregation, including the
+bushy, tall, palm, caterpillar and successive degree classes.
+For RK4 and 3/8, both normalizations and the six classes
+through cubic agree in 240 further exact grade-by-grade
+comparisons against an independent direct tree classifier.
+The complete [mask replay results](masks-replay.json) retain
+the cumulative masked energies and signed affine endpoint errors.

@@ -56,35 +56,78 @@ def augmented(A):
     B[-1,-1]=Q(1)
     return B
 
-def aggregate(A,b,N,scaled):
+def admitted(t,cap,nonautonomous=False):
+    return (cap is None or
+            (sum(bool(u) if nonautonomous else 1 for u in t)<=cap
+             and all(admitted(u,cap,nonautonomous) for u in t)))
+
+def aggregate(A,b,N,scaled,cap=None,nonautonomous=False):
+    """cap=None: unrestricted; otherwise cap all/nonleaf children per vertex."""
     B=augmented(A);s=len(b)+1
+    budget=cap if cap is not None else 0
+    def charge(n):return int(cap is not None and (not nonautonomous or n!=1))
     def zero():return np.full((s,s),Q(0),dtype=object)
+    def zeros():return [zero() for _ in range(budget+1)]
     lam=log_coefficients(N-1,scaled)
-    extra=[zero() for m in range(N)]
+    extra=[zeros() for m in range(N)]
     count=0
     for d in range(1,(N-1)//2+1):
         for a in level_sequences(d):
-            v,_=tree_features(B,shape(a),scaled)
+            t=shape(a)
+            if not admitted(t,cap,nonautonomous):continue
+            v,_=tree_features(B,t,scaled)
             q=B@v;pair=np.outer(q,q);power=pair
             for k in range(2,(N-1)//d+1):
+                j=k*charge(d)
+                if j>budget:break
                 power=power*pair
-                extra[d*k]+=d*lam[k]*power
+                extra[d*k][j]+=d*lam[k]*power
             count+=1
-    forest=[np.full((s,s),Q(1),dtype=object)]
-    logs=[zero()];norms=[]
+    forest=[zeros()]
+    forest[0][0]=np.full((s,s),Q(1),dtype=object)
+    logs=[zeros()];norms=[]
     w=np.array(list(map(Q,b))+[Q(-1)],dtype=object)
     for n in range(1,N+1):
         scale=np.full(s,Q(1),dtype=object)
         if scaled:scale[-1]=Q(1,n)
-        else:scale[:-1]=Q(n)
-        gram=forest[n-1]*np.outer(scale,scale)
+        else:scale[:-1]*=n
+        gram=sum(forest[n-1],zero())*np.outer(scale,scale)
         energy=w@gram@w
         assert energy>=0
         norms.append(energy)
         if n==N:break
-        logs.append(n*(B@gram@B.T)+extra[n])
-        forest.append(sum((logs[l]*forest[n-l] for l in range(1,n+1)),zero())/n)
+        L=extra[n];j=charge(n)
+        if j<=budget:L[j]+=n*(B@gram@B.T)
+        logs.append(L)
+        row=zeros()
+        for l in range(1,n+1):
+            for a in range(budget+1):
+                for c in range(budget+1-a):
+                    row[a+c]+=logs[l][a]*forest[n-l][c]
+        forest.append([f/n for f in row])
     return norms,count
+
+def class_energies(A,b,N,scaled,max_degree):
+    """Exclusive user tree classes; lists of squared norms, grades 1..N."""
+    assert max_degree>=1
+    B=augmented(A);w=np.array(list(map(Q,b))+[Q(-1)],dtype=object)
+    def sq(t):return (w@tree_features(B,t,scaled)[0])**2
+    def extend(t,k):
+        for _ in range(k):t=(t,)
+        return t
+    bushy=[sq(((),)*(n-1)) for n in range(1,N+1)]
+    tall=[sq(extend((),n-1)) if n>=3 else Q(0) for n in range(1,N+1)]
+    palm=[sum(sq(extend(((),)*r,n-1-r)) for r in range(2,n-1))
+          for n in range(1,N+1)]
+    cumulative=aggregate(A,b,N,scaled,1,True)[0]
+    caterpillar=[c-a-b-p for c,a,b,p in zip(cumulative,bushy,tall,palm)]
+    assert all(x>=0 for x in caterpillar)
+    result={"bushy":bushy,"tall":tall,"palm":palm,"caterpillar":caterpillar}
+    for degree in range(2,max_degree+1):
+        total=aggregate(A,b,N,scaled,degree,True)[0]
+        result[str(degree)]=[a-b for a,b in zip(total,cumulative)]
+        cumulative=total
+    return result
 
 @lru_cache(None)
 def direct_shapes(n):
@@ -99,10 +142,10 @@ def direct_shapes(n):
             for more in rec(rem-d,j):yield (t,)+more
     return tuple(tuple(sorted(t)) for t in rec(n-1,0))
 
-def direct(A,b,N,scaled):
+def direct(A,b,N,scaled,cap=None,nonautonomous=False):
     B=augmented(A)
     w=np.array(list(map(Q,b))+[Q(-1)],dtype=object)
-    return [sum((w@tree_features(B,t,scaled)[0])**2 for t in direct_shapes(n)) for n in range(1,N+1)]
+    return [sum((w@tree_features(B,t,scaled)[0])**2 for t in direct_shapes(n) if admitted(t,cap,nonautonomous)) for n in range(1,N+1)]
 
 def test():
     from time import perf_counter

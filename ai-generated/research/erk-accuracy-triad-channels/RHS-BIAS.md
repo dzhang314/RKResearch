@@ -811,6 +811,21 @@ pass Lean 4.34.1, 4.36.0 and 4.37.1. The latter now uses the shared
 embedding and moment theorem, eliminating 104 lines of specialized proof.
 The algebraic-number and real-closed-field transfer arguments above are not yet formalized.
 
+**Why full donor layers cannot be compressed independently.**
+Over any characteristic-zero field, suppose values of every polynomial of
+degree at most M on a set S determine its truncated primitive at a set T
+of more than p distinct targets, with p≥2. Then S must have at least M+1
+nodes. Otherwise the nodal polynomial Q of S has degree at most M, and
+its zero samples imply that its primitive vanishes on T. That primitive
+has degree at most p and so is identically zero. Its first two
+coefficients imply that Q has zero constant and linear coefficients,
+contradicting the simplicity of its roots. This proves a sharp limitation
+on exact polynomial transfer, not on arbitrary RK tableaux: an
+improvement of the earlier layers must use restricted stage data or change
+the architecture, not just omit donor clocks while demanding the same full
+transfer. The [shared lower bound](../../lean/RKCert/ReviewedNative/PolynomialTrackingDonorLower.lean)
+and its linear-map corollary pass all three Lean pins.
+
 **Lower bounds on the number of nonzero terminal nodes.** Let n
 be the number of distinct nonzero nodes with associated weights.
 For p≥2, the first moment is nonzero. The r+1 consecutive moments

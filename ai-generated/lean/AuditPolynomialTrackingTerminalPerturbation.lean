@@ -1,0 +1,12 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingTerminalPerturbation
+open RKResearch.Certified.PolynomialTracking
+open RKResearch.Certified.Graded.HankelPaidMonicBasis
+#print axioms monicResidual_spec
+#print axioms monicResidual_orthogonal
+#print axioms exists_monic_residual
+#print axioms terminalWeight_zero
+#print axioms terminalWeight_moment_continuous
+#print axioms terminalResidual_spec
+#print axioms terminalResidual_local
+#print axioms terminalResidual_zero_roots

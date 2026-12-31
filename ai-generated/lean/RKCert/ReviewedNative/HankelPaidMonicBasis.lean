@@ -159,15 +159,12 @@ theorem det_ne_zero_of_square_pos [LinearOrder K] [IsStrictOrderedRing K]
   have zero := orthogonal_of_monomials J Q d ort Q qd
   exact (ne_of_gt (pos Q hQ qd)) (by simpa only [pow_two] using zero)
 
-/-- Solve only the paid ordinary leading block, with a prescribed monic
-term X^r. At r=0 this is its empty-system interpretation. -/
-theorem exists_monic_residual (J : K[X] →ₗ[K] K) {r : ℕ}
-    (h : (hankel J r).det ≠ 0) :
-    ∃ B : K[X], B.Monic ∧ B.natDegree=r ∧
-      ∀ k<r, J (X^k*B)=0 := by
-  have unit : IsUnit (hankel J r) := (Matrix.isUnit_iff_isUnit_det _).mpr h.isUnit
-  obtain ⟨a,ha⟩ :=
-    (Matrix.mulVec_surjective_iff_isUnit.mpr unit) (fun i : Fin r => -J (X^(i.val+r)))
+/-- A monic degree-r polynomial with the specified lower coefficients. -/
+def monicResidual {r : ℕ} (a : Fin r → K) : K[X] :=
+  X^r + ∑ j : Fin r, C (a j)*X^j.val
+
+theorem monicResidual_spec {r : ℕ} (a : Fin r → K) :
+    (monicResidual a).Monic ∧ (monicResidual a).natDegree=r := by
   let low : K[X] := ∑ j : Fin r, C (a j)*X^j.val
   have mem : low ∈ degreeLT K r := by
     apply (degreeLT K r).sum_mem
@@ -177,7 +174,15 @@ theorem exists_monic_residual (J : K[X] →ₗ[K] K) {r : ℕ}
   have xm : ((X:K[X])^r).degree = (r : WithBot ℕ) := degree_X_pow r
   have bd : ((X:K[X])^r+low).degree=(r : WithBot ℕ) :=
     (degree_add_eq_left_of_degree_lt (lt_of_lt_of_eq ldeg xm.symm)).trans xm
-  refine ⟨X^r+low,monic_X_pow_add ldeg,natDegree_eq_of_degree_eq_some bd,?_⟩
+  exact ⟨monic_X_pow_add ldeg,natDegree_eq_of_degree_eq_some bd⟩
+
+/-- The finite linear solve is exactly equivalent to monomial
+orthogonality of the corresponding monic residual polynomial. -/
+theorem monicResidual_orthogonal (J : K[X] →ₗ[K] K) {r : ℕ}
+    (a : Fin r → K)
+    (ha : hankel J r *ᵥ a = fun i : Fin r => -J (X^(i.val+r))) :
+    ∀ k<r, J (X^k*monicResidual a)=0 := by
+  let low : K[X] := ∑ j : Fin r, C (a j)*X^j.val
   intro k hk
   let i : Fin r := ⟨k,hk⟩
   have e : (∑ j : Fin r, J (X^k*(C (a j)*X^j.val))) = (hankel J r *ᵥ a) i := by
@@ -190,10 +195,24 @@ theorem exists_monic_residual (J : K[X] →ₗ[K] K) {r : ℕ}
     rw [form,← Polynomial.smul_eq_C_mul,map_smul,smul_eq_mul,hankel_apply]
     change a j * J (X^(k+j.val)) = J (X^(k+j.val))*a j
     exact mul_comm _ _
+  change J (X^k*(X^r+low))=0
   rw [mul_add,map_add,show X^k*low = ∑ j : Fin r, (X:K[X])^k*(C (a j)*X^j.val) by
     simp only [low,Finset.mul_sum],map_sum,e,congrFun ha i,← pow_add]
   change J (X^(k+r)) + -J (X^(k+r))=0
   exact add_neg_cancel _
+
+
+/-- Solve only the paid ordinary leading block, with a prescribed monic
+term X^r. At r=0 this is its empty-system interpretation. -/
+theorem exists_monic_residual (J : K[X] →ₗ[K] K) {r : ℕ}
+    (h : (hankel J r).det ≠ 0) :
+    ∃ B : K[X], B.Monic ∧ B.natDegree=r ∧
+      ∀ k<r, J (X^k*B)=0 := by
+  have unit : IsUnit (hankel J r) := (Matrix.isUnit_iff_isUnit_det _).mpr h.isUnit
+  obtain ⟨a,ha⟩ :=
+    (Matrix.mulVec_surjective_iff_isUnit.mpr unit) (fun i : Fin r => -J (X^(i.val+r)))
+  exact ⟨monicResidual a,(monicResidual_spec a).1,(monicResidual_spec a).2,
+    monicResidual_orthogonal J a ha⟩
 
 end
 end RKResearch.Certified.Graded.HankelPaidMonicBasis

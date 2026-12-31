@@ -1,0 +1,5 @@
+module
+public import RKCert.ReviewedNative.SimpleRealRootPersistence
+open RKCert.ReviewedNative.SimpleRealRootPersistence
+#print axioms simple_root_bracket
+#print axioms preserve_brackets

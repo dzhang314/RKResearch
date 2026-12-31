@@ -1,0 +1,8 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingSeries
+open RKResearch.Certified.PolynomialTracking
+#print axioms primitiveRow_monomial_zero
+#print axioms normTree_product
+#print axioms primitiveMatrix_normTree_shape
+#print axioms replace_output_zero_grades
+#print axioms compressed_tracking_zero_grades

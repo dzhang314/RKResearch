@@ -1,6 +1,7 @@
 module
 public import RKCert.ReviewedNative.PolynomialTrackingVectorStep
 public import RKCert.ReviewedNative.PolynomialTrackingTerminalGrid
+public import RKCert.ReviewedNative.PolynomialTrackingSeries
 @[expose] public section
 namespace RKResearch.Certified.PolynomialTracking
 open RKResearch FiniteRootedTree Polynomial RKResearch.FiniteSeries
@@ -125,36 +126,19 @@ theorem primitiveOutput_moment_general (p d m : ℕ) (c : Fin m→ℝ)
     apply (eq_div_iff hne).mpr
     linarith
   · rw [ite_eq_right hdp]
-    have he := sampledPrimitive_eval p c (fun j=>c j^d) 1
-    have hh := sampledPrimitive_exact p c hc ((X:ℝ[X])^d)
-      (lt_of_le_of_lt (natDegree_X_pow_le d) (by simpa using hd))
-    simp only [eval_pow,eval_X] at hh
-    change (sampledPrimitive p c (fun j=>c j^d)).eval 1 = _ at he
-    rw [hh] at he
-    have hz : integrate p ((X:ℝ[X])^d)=0 := by
-      ext n
-      cases n with
-      | zero => simp
-      | succ n =>
-        rw [coeff_integrate_succ]
-        by_cases h : n<p
-        · rw [ite_eq_left h]
-          have hne : n≠d := by omega
-          simp [coeff_X_pow,hne]
-        · simp [h]
-    rw [hz,eval_zero] at he
-    exact he.symm
+    exact primitiveRow_monomial_zero p d c hc (by omega) hd 1
 
 /-- Uniform compressed real tracking tableau, with ordinary order exactly
 p. The same tableau tracks scalar polynomial damping and every vector
 residual satisfying the vanishing filtration, independently of the state space. -/
-theorem exists_compressed_real_tracking_all (p M : ℕ)
+theorem exists_compressed_real_tracking_full_series (p M : ℕ)
     (hp : 3≤p) (hM : p≤M) :
     ∃ (A : Matrix (Fin (1+(p-2)*M+(M-p/2))) (Fin (1+(p-2)*M+(M-p/2))) ℝ)
       (b : Fin (1+(p-2)*M+(M-p/2))→ℝ),
       (∀ i j,i≤j→A i j=0) ∧ HasOrder p A b ∧ ¬ HasOrder (p+1) A b ∧
       TracksPolynomials p (M-p) A b ∧
-      ∀ ν : Type u, Vector.TracksVector (ν:=ν) p M A b := by
+      (∀ ν : Type u, Vector.TracksVector (ν:=ν) p M A b) ∧
+      (∀ t : FiniteRootedTree, p < (t.order:ℕ) → (t.order:ℕ)≤M+1 → b ⬝ᵥ Φ t A=0) := by
   obtain ⟨c,b,hc,h0,hz,hmom⟩ := exists_terminal_grid p M hp hM
   have hb : SameMoments c b (primitiveOutput p c) M := by
     intro d hd
@@ -166,8 +150,24 @@ theorem exists_compressed_real_tracking_all (p M : ℕ)
   have H := compressed_tracking_tableau p (M-p) (by omega) c hc h0 (by omega) b hb' e he hr hzero
   have hh : p-1-1=p-2 := by omega
   rw [←hh]
-  exact ⟨_,_,H.1,H.2.1,H.2.2.1,H.2.2.2,fun ν =>
-    (Vector.compressed_vector_tracking (ν:=ν) p M (by omega) hM c hc h0 le_rfl b hb e he hr hzero).2.2.2⟩
+  refine ⟨_,_,H.1,H.2.1,H.2.2.1,H.2.2.2,?_,?_⟩
+  · intro ν
+    exact (Vector.compressed_vector_tracking (ν:=ν) p M (by omega) hM c hc h0 le_rfl b hb e he hr hzero).2.2.2
+  · intro t ht ht'
+    exact compressed_tracking_zero_grades p M c hc h0 le_rfl b hb e hr hzero t ht ht'
+
+/-- Uniform compressed real tracking tableau, with ordinary order exactly
+p. The same tableau tracks scalar polynomial damping and every vector
+residual satisfying the vanishing filtration, independently of the state space. -/
+theorem exists_compressed_real_tracking_all (p M : ℕ)
+    (hp : 3≤p) (hM : p≤M) :
+    ∃ (A : Matrix (Fin (1+(p-2)*M+(M-p/2))) (Fin (1+(p-2)*M+(M-p/2))) ℝ)
+      (b : Fin (1+(p-2)*M+(M-p/2))→ℝ),
+      (∀ i j,i≤j→A i j=0) ∧ HasOrder p A b ∧ ¬ HasOrder (p+1) A b ∧
+      TracksPolynomials p (M-p) A b ∧
+      ∀ ν : Type u, Vector.TracksVector (ν:=ν) p M A b := by
+  obtain ⟨A,b,hA,ho,hn,hs,hv,_⟩ := exists_compressed_real_tracking_full_series p M hp hM
+  exact ⟨A,b,hA,ho,hn,hs,hv⟩
 
 /-- Specialization to an arbitrary coordinate type. -/
 theorem exists_compressed_real_tracking (ν : Type*) (p M : ℕ)

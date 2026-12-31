@@ -811,6 +811,43 @@ pass Lean 4.34.1, 4.36.0 and 4.37.1. The latter now uses the shared
 embedding and moment theorem, eliminating 104 lines of specialized proof.
 The algebraic-number and real-closed-field transfer arguments above are not yet formalized.
 
+**A stronger B-series identity.** Set M=p+r (or the general
+interpolation budget). These tableaux reproduce every rooted-tree
+condition through order p, and every elementary weight of order
+p+1 through M+1 is identically zero. This holds for every donor grid
+and every terminal replacement reproducing the required moments.
+Indeed, induction on the rooted tree shows that the factorial-normalized
+weight vector of the primitive block is either zero or the monomial
+of degree |t|−1 in the clocks, as long as |t|≤M+1.
+Integrating a child of order at most p produces its exact next monomial;
+integrating a larger child produces zero. Rooted sums multiply the
+normalized columns. The terminal weights annihilate the monomial of
+degree |t|−1≥p, and height unrolling, origin merging and principal
+restriction do not change this conclusion.
+
+Thus the method's B-series through order M+1 is exactly the order-p
+Taylor polynomial of the true solution: unlike matching just the
+linear stability polynomial, this matches *all* nonlinear coefficients
+to that truncated series. Every signed relative residual of the next
+grade is −1, so the principal relative maximum is exactly 1 and its
+Euclidean norm is the square root of the number of order-(p+1) trees.
+These principal norms are independent of the node selection even when the
+tableaux have very different numerical conditioning. Finite-step
+truncation differences cannot appear before order M+2; arithmetic and
+coefficient-rounding effects may differ at much lower grades.
+The same exact identity holds for the compressed real tableau, and
+its algebraic transport is valid over characteristic-zero fields.
+
+An independent [integer replay](picard-series-check.py) evaluates the
+actual full explicit matrices of 15 rational configurations (p=2,…,6,
+r=0,1,2) on every tree through M+1: 1,323 exact identities pass. The
+following grade has 627 nonzero elementary weights in total, so
+zero-extension beyond the proven cutoff is not automatic. These are
+constructed controls, not new independent application samples.
+The formalization is in
+[PolynomialTrackingSeries](../../lean/RKCert/ReviewedNative/PolynomialTrackingSeries.lean)
+and `exists_compressed_real_tracking_full_series`.
+
 **Why full donor layers cannot be compressed independently.**
 Over any characteristic-zero field, suppose values of every polynomial of
 degree at most M on a set S determine its truncated primitive at a set T

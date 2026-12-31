@@ -212,6 +212,21 @@ theorem folded_primitive_not_next (p : ℕ) (hp : 1≤p) (c : Fin (m+1) → K)
   rw [unroll_elementary,ite_eq_right (by rw [treeHeight_tallTree]; simp; omega),mul_zero] at hf
   exact zero_ne_one hf
 
+omit [CharZero K] in
+/-- Pure chronological structure survives the contraction because every
+redirect moves to the same or an earlier layer. -/
+theorem folded_primitive_strict {L m : ℕ} (p : ℕ) (c : Fin (m+1) → K)
+    (i j : TrackingStage L m) (hij : i.1≤j.1) :
+    foldedMatrix (@redirect L m) keep (unroll (primitiveMatrix p c) L) i j=0 := by
+  unfold foldedMatrix
+  apply Finset.sum_eq_zero
+  intro k hk
+  have he := (Finset.mem_filter.mp hk).2
+  have hk' := redirect_early k
+  rw [he] at hk'
+  apply sampledLayers_block_strict
+  exact hij.trans hk'
+
 /-- The shared-origin tableau has the claimed stage count, with a
 chronological Fin indexing and strict triangularity. -/
 theorem exists_tracking_order (p : ℕ) (hp : 1≤p) (c : Fin (m+1) → K)
@@ -221,15 +236,8 @@ theorem exists_tracking_order (p : ℕ) (hp : 1≤p) (c : Fin (m+1) → K)
   let L := p-1
   let B := foldedMatrix (@redirect L m) keep (unroll (primitiveMatrix p c) L)
   let w := foldedWeights (@redirect L m) (unrollOutput (primitiveOutput p c) L)
-  have hB (i j : TrackingStage L m) (hij : i.1≤j.1) : B i j=0 := by
-    unfold B foldedMatrix
-    apply Finset.sum_eq_zero
-    intro k hk
-    have he := (Finset.mem_filter.mp hk).2
-    have hk' := redirect_early k
-    rw [he] at hk'
-    apply sampledLayers_block_strict
-    exact hij.trans hk'
+  have hB (i j : TrackingStage L m) (hij : i.1≤j.1) : B i j=0 :=
+    folded_primitive_strict p c i j hij
   have hcard := trackingStage_card L m
   change ∃ (A : Matrix (Fin (1+L*m)) (Fin (1+L*m)) K) (b : Fin (1+L*m) → K),
     (∀ i j,i≤j → A i j=0) ∧ HasOrder p A b ∧ ¬ HasOrder (p+1) A b

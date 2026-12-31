@@ -1035,3 +1035,127 @@ monomials, degree bounds, and the exact sampled endpoint theorem
 for polynomial residuals and matrix polynomials. The
 [vector audit](../../lean/AuditPolynomialTrackingVector.lean)
 checks 14 principal statements. The [literal vector stage certificate](../../lean/RKCert/ReviewedNative/PolynomialTrackingVectorStep.lean) additionally verifies the actual coupled stage equations and their uniqueness, arbitrary stage folds and input-closed restrictions, exact ordinary order and the compressed terminal functional. The same tableau works for all trajectory and residual coefficients satisfying the degree and vanishing-filtration requirements. In particular, exists_vector_tracking gives 1+(p−1)M stages with M=dp+r for degree-d polynomial residuals and M=p+r for arbitrary matrix polynomials. The [23-stage instance](../../lean/RKCert/ReviewedNative/PolynomialTracking23.lean) now proves both the scalar and vector guarantees for the identical tableau. All audited statements pass Lean 4.34.1, 4.36.0 and 4.37.1.
+
+### Same B-series, arbitrarily different coefficient sensitivity
+
+The uniform accuracy invariants above do not control even the
+condition number of the consistency equation. Fix any rational
+donor grid of size \(M+1\) containing zero, and replace each node
+\(x_i\) by \(\alpha x_i\), where \(\alpha>0\). Keep \(p,M\) fixed
+and use the uncompressed construction (so the stage count is
+constant). Every member of this family has the same stability
+polynomial and the same B-series through order \(M+1\).
+
+Indeed, write \(V_{ik}=x_i^k\), with columns \(k=0,\ldots,M\), and
+let \(P\) be the truncated integration matrix
+\(P_{k+1,k}=1/(k+1)\) for \(k<p\), zero elsewhere. If
+\(D=\operatorname{diag}(1,\alpha,\ldots,\alpha^M)\), the new
+Vandermonde matrix is \(VD\). Thus the stage integration matrix
+is
+\[
+VDPD^{-1}V^{-1}=\alpha VPV^{-1}.
+\]
+The Euler predictor likewise scales by \(\alpha\); folding the
+origin introduces no new coefficients. The whole strict
+lower-triangular tableau matrix is therefore \(A_\alpha=\alpha A_1\).
+By contrast, the output functional integrates over the *fixed*
+unit interval. Its weights, before folding, are
+\[
+\mathbf b_\alpha^{\mathsf T}
+=\sum_{k=0}^{p-1}\frac{\alpha^{-k}}{k+1}
+\mathbf e_{k+1}^{\mathsf T}V^{-1}.
+\]
+These weights occupy distinct output columns after folding.
+Since \(V^{-1}\) is invertible, its \(p\)-th row is nonzero.
+Consequently
+\[
+\lim_{\alpha\downarrow0}
+\alpha^{p-1}\|\mathbf b_\alpha\|_1
+=\frac1p\|\mathbf e_p^{\mathsf T}V^{-1}\|_1>0,
+\qquad
+\|A_\alpha\|_\infty=\alpha\|A_1\|_\infty.
+\]
+The independent componentwise relative perturbation model
+\(|\Delta b_i|\le u|b_i|\) has exactly
+\[
+\sup_{|\Delta b_i|\le u|b_i|}
+|\boldsymbol\Delta\mathbf b^{\mathsf T}\mathbf1|
+=u\|\mathbf b\|_1.
+\]
+The upper bound is the triangle inequality; equality is obtained
+by taking every perturbation positive at its allowed magnitude.
+This is also the exact normalized one-step output sensitivity
+on the constant scalar field \(y'=1\), with the stage evaluations
+held exact. It says nothing about a particular nearest-even
+storage error attaining its worst case. Thus one can make
+the stage-matrix norm tend to zero while consistency sensitivity
+tends to infinity, at fixed width and with identical B-series
+through the certified grades. An accuracy score depending only
+on those grades or on the stability polynomial cannot distinguish
+this family. The same applies to a score increasing solely with
+the stage-matrix norm.
+
+**Controlled numerical comparison.** The reproducible
+[equal-series experiment](equal-series-roundoff.py) constructs
+five 25-stage, order-five tableaux with seven rational donors:
+centered half-integers, centered integers, a uniform unit-interval
+grid, the first grid scaled by 1/16, and six nodes clustered
+near 1 together with 0. It checks 425 elementary weights exactly
+(all trees through order seven for each tableau) and 54 exact
+matrix-rescaling identities for orders 2–7. The five tableaux
+are not independent method pedigrees, and their grade-eight
+weights need not agree.
+
+We compare 240 executions on eight illustrative rational ODE
+forms (decay, oscillator, logistic, predator-prey, forced linear,
+damped oscillator, Brusselator, Riccati), at 16 and 64 steps
+over the unit interval and binary significand precisions
+11, 24 and 53, with nearest-even rounding and unbounded
+exponents. For each, the mathematical paths on intended and
+exactly rounded stored coefficients were independently advanced
+at 224 and 272 bits. Successful reference endpoints differed by at
+most 9.23e-56 in infinity norm; this is a numerical check, not an
+interval enclosure. All paths start from the same exact dyadic
+initial data. Stage clocks are exact row sums rounded once to
+working precision. The direct sequential Butcher implementation
+rounds ordinary operations at that precision. No true-solution
+oracle is needed: coefficient error is stored minus intended,
+arithmetic error is native minus stored, and combined error is
+native minus intended. These do not include truncation error.
+A nonfinite value or a state exceeding 2^100 stops execution;
+this is a failure guard, not an estimate of error magnitude.
+
+| Donor grid | Output L1 | Max absolute row sum | Median combined endpoint error (53 bits) |
+|---|---:|---:|---:|
+| Centered | 1.263 | 14.96 | 1.30e-16 |
+| Integer | 1.312 | 29.92 | 1.05e-16 |
+| Unit interval | 1480.47 | 1480.47 | 1.43e-14 |
+| Near origin | 231986.30 | 0.935 | 1.19e-12 |
+| Clustered | 5948086.71 | 14229847.72 | 8.49e-6 |
+
+At 24 bits the near-origin median is 7.49e-4 versus 5.46e-8 for
+the centered grid; all sixteen clustered runs trigger the
+failure guard. At 11 bits five near-origin and sixteen clustered
+runs trigger the guard. At 53 bits all finish. The near-origin
+grid has the smallest stage-matrix norm and a median error
+roughly 9,100 times the centered grid's, exactly the kind of
+counterexample suggested by the scaling proof.
+
+Within each matched ODE/step-count group, the median Spearman
+rank correlation of output L1 with combined error at
+11/24/53 bits is 0.800/0.974/0.937; the corresponding
+stage-matrix row-norm correlations are -0.316/-0.200/0.359.
+These ranks exclude failures (not assign them finite errors)
+and involve only four or five grids per comparison; ties or
+fewer than three successful grids are treated as in the script.
+Output L2, absolute stored weight displacement, and consistency
+leakage yield essentially the same ordering here, so this
+controlled experiment cannot select among those scores. The
+full [per-run results](equal-series-roundoff.json) preserve
+the separate signed-path channel *magnitudes* and failure flags
+(null when unavailable). The deliberately bad grids isolate a
+mechanism; this is not a general performance ranking or new
+ODE census. Both the exact sensitivity theorem and the
+experiment support retaining output-weight cancellation as an
+additional tableau characteristic, distinct from principal error
+and absolute stability.

@@ -725,20 +725,33 @@ largest moment index for μ is 2d−1<p). Hence the system has an
 invertible matrix for sufficiently large T, and its solution
 converges coefficientwise to a monic polynomial P.
 
-If p is odd, every limiting equation is the usual orthogonality
-for \(x\,dx\). Its d roots are simple and lie in (0,1).
-If p=2d is even, only the last limiting equation differs from
-ordinary orthogonality, because its leading monomial has degree
-2d=p and is discarded. Writing \(O_j\) for the monic orthogonal
-polynomials for \(x\,dx\), the first d−1 equations imply
+The limiting polynomial P is orthogonal to all polynomials of
+degree below d for the truncated functional
+\(J(F)=\mu(XF)\). On squares of nonzero polynomials of degree below d,
+this functional is strictly positive, because their products with X
+have degree at most 2d−1<p. This positivity alone forces P to have
+d distinct real roots. Indeed, if a repeated real root or a nonreal
+conjugate pair occurred, we could factor
 \[
-P=O_d+\alpha O_{d-1}.
+P=((X-a)^2+b)S,\qquad b\ge0,\qquad \deg S=d-2.
 \]
-The interlacing of consecutive orthogonal polynomials gives d
-distinct real roots of this combination: at the d−1 roots
-of \(O_{d-1}\) the signs agree with \(O_d\), and alternate,
-including one crossing in each exterior interval. The root
-zero cannot occur. If \(P(X)=XR(X)\), then R is the monic
+Orthogonality against S would yield
+\[
+0=J(PS)=J(((X-a)S)^2)+bJ(S^2)>0.
+\]
+This contradicts positivity on squares. In particular, the highest
+moment of J need not be positive or even resemble ordinary
+integration. Interlacing is unnecessary here. The factor obstruction
+and real-root theorem are formalized in
+[PositiveMomentQuadratic](../../lean/RKCert/ReviewedNative/PositiveMomentQuadratic.lean)
+and [PositiveMomentRealRoots](../../lean/RKCert/ReviewedNative/PositiveMomentRealRoots.lean).
+
+If p is odd, all the limiting orthogonality equations are the usual
+ones for \(x\,dx\). A root at zero would give P=XS, and then
+\(J(PS)=\int_0^1 x^2S(x)^2\,dx>0\), impossible.
+For even p=2d, only the final equation differs from ordinary
+orthogonality. The root zero cannot occur in this case either.
+If \(P(X)=XR(X)\), then R is the monic
 degree-(d−1) orthogonal polynomial for \(x^2\,dx\).
 The last truncated equation would give
 \[

@@ -693,3 +693,98 @@ and compares direct 60-digit and binary32/64 calculations.
 The compressed construction and its scoped optimality proof are
 written and exactly checked; the Lean certificate currently
 covers the uncompressed construction.
+
+## Noncommuting matrix damping and polynomial nonlinear residuals
+
+An isospectral accuracy control separates the spectrum from the
+effect of time-dependent eigendirections. With \(h=1/N\) and
+\(\mathbf g(t)=(0,t^2/2)^\mathsf T\), consider
+\[
+\mathbf y'=\mathbf g'(t)+h^{-1}Z(t)(\mathbf y-\mathbf g(t)),\qquad
+Z(t)=\begin{pmatrix}-1&t/2\\0&-1/2\end{pmatrix}.
+\]
+Compare with the frozen matrix \(Z(1)\). The two systems have
+identical eigenvalues at every time; the symmetric parts have
+Euclidean logarithmic norm at most −1/4 on the integration
+interval. Nevertheless the six-stage fourth-order high-WSO
+method of Appendix A.1 in [Biswas et al.](https://arxiv.org/pdf/2310.02817)
+tracks the frozen control exactly while its varying-case
+endpoint error is
+\[
+-\frac{23}{864}h^3\left(1-(3/8)^N\right)
+\begin{pmatrix}1\\0\end{pmatrix}.
+\]
+The diagonal factors of the numerical homogeneous step are
+\(3/8\) and \(233/384\). Its off-diagonal entry is
+\((89/384)t+(517/3840)h\), so the infinity norm is at most
+\(949/1280<1\) for \(0\le t,h\le1\). Consequently the loss
+of accuracy is not a homogeneous numerical instability.
+
+For the proof, put \(S(z)=(I-zA)^{-1}\) and
+\(\mathbf q=A\mathbf c-\mathbf c^{\odot2}/2\).
+The second component's quadratic stage defect is
+\(h^2S(-1/2)\mathbf q\); weak stage order makes its output
+zero. In the first component the constant-in-step part of
+the off-diagonal coupling cancels by
+\(\mathbf b^\mathsf T S(-1)S(-1/2)\mathbf q=0\).
+The variation contributes
+\[
+\frac{h^3}{2}\mathbf b^\mathsf T S(-1)CS(-1/2)\mathbf q
+=-\frac{115}{6912}h^3.
+\]
+Summing the scalar recurrence with amplification \(3/8\)
+gives the displayed endpoint. All identities and actual stages
+are replayed over the rationals, including homogeneous transfer
+columns at nine (t,h) pairs. This is a scaled-stiff family, not
+a claim about fixed-ODE convergence. It is an accuracy control,
+not a proposed additional intrinsic stability measure.
+
+**Vector and nonlinear tracking theorem.** The previous construction
+works with any finite number of state components, without assuming
+the matrix polynomial commutes at different times. In fact consider
+a polynomial residual in the error
+\[
+\mathbf F'(X)+P(X,\mathbf Y-\mathbf F(X)),\qquad
+P(X,\mathbf e)=\sum_{1\le |\alpha|\le d}
+                   \mathbf a_\alpha(X)\mathbf e^\alpha,
+\]
+where the target has degree at most p and every coefficient
+polynomial has degree at most r. Choose \(dp+r+1\) distinct
+interpolation nodes including 0. The same integrated cardinal
+construction has exactly ordinary order p and
+\[
+1+(p-1)(dp+r)
+\]
+stages. All integrations and interpolations act componentwise.
+The Euler predictor leaves an error divisible by X², and the
+truncated integral of the target derivative is exactly its
+increment. Every residual monomial has at least one error
+factor, so an error divisible by X^k produces a residual
+divisible by X^k. Its degree is at most dp+r, and the truncated
+primitive raises the vanishing degree by one. Induction gives
+the same exact endpoint as in the scalar case. The coefficient
+polynomials can have arbitrary amplitude. For d=1 this is
+the arbitrary matrix-polynomial theorem at the original stage
+count; compression of the terminal rule is unchanged if its
+moment budget covers dp+r. No product of matrix coefficients
+is interchanged.
+
+The [replay](picard-vector-tracking.py) checks five rational
+meshes for the isospectral pair, 32 matrix-polynomial endpoints
+on each of the rational 25-stage and quadratic-field 23-stage
+tableaux (including the transposed systems), 12 endpoints for a
+dense noncommuting three-component quadratic matrix polynomial,
+and nine nonlinear two-state endpoints for a 28-stage
+fourth-order construction with d=2,r=1. These are genuine
+cross-component and nonlinear residuals, not only scalar
+parameter variants.
+
+The [PolynomialTrackingVector module](../../lean/RKCert/ReviewedNative/PolynomialTrackingVector.lean)
+formalizes the coordinatewise polynomial recurrence, preservation
+of the vanishing-order filtration for arbitrary positive-degree
+monomials, degree bounds, and the exact sampled endpoint theorem
+for polynomial residuals and matrix polynomials. The
+[vector audit](../../lean/AuditPolynomialTrackingVector.lean)
+checks 14 principal statements. The literal vector tableau
+stage-equation bridge (the scalar bridge already exists)
+remains a written argument, validated here by exact stage replay.

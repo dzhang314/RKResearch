@@ -97,57 +97,58 @@ def scores(entry):
     return (sum(abs(val(x))for x in b),max(sum(abs(val(x))for x in row)for row in A),
         max(abs(val(t))for t in c))
 
-print("nodal polynomial",Q.as_expr(),"discriminant",disc)
-print("terminal nodes",list(map(val,nodes)),"weights",list(map(val,out)))
-for h in (F(1,2),F(3,5),F(2,3),F(3,4),F(4,5),F(1)):
-    e=construct([R(j*S.Rational(h)) for j in range(-3,4)]);print("spacing",h,scores(e))
-entry=construct(nodes+[R(S.Rational(-13,8)),R(S.Rational(3,2))])
-print("selected shared donor grid",scores(entry), "max coefficient", max(abs(val(z))for row in entry[0]for z in row))
-print("tree conditions",verify(entry),"exact tracking cases",15)
-# Terminal four-node rules cannot include zero: the unique nodal
-# polynomial satisfying the three orthogonality equations has nonreal roots.
-Q4=x**4+S.Rational(4,11)*x**3+(S.Rational(57,2)*S.Rational(4,11)-6)*x**2+(S.Rational(36,5)-S.Rational(147,5)*S.Rational(4,11))*x
-assert all(sum(S.Poly(Q4,x).nth(i)*mu(i+j)for i in range(5))==0 for j in range(3))
-assert S.Matrix([[mu(i+j)for i in range(1,4)]for j in range(3)]).det()!=0
-assert S.Poly(Q4,x).count_roots(-S.oo,S.oo)<4
-H=S.Matrix([[mu(i+j)for j in range(4)]for i in range(4)])
-assert H.det()!=0
-print("four-node Hankel determinant",H.det(),"origin-constrained polynomial",Q4)
-# Replay smooth stiff family at 60 digits, and binary32/64 quadratic tracking.
-baseline=picard.construct(5,1,[F(i,2)for i in range(-3,4)])
-mp.mp.dps=60
-def to_mp(z):return mp.mpf(str(K.to_sympy(z).evalf(70)))
-def to_mp_q(z):return mp.mpf(z.numerator)/z.denominator
-def run(e,N,conv):
-    A,b,c=e; h=mp.mpf(1)/N;y=mp.mpf(1)
-    aa=[[(j,conv(z))for j,z in enumerate(row)if z]for row in A]
-    bb=list(map(conv,b));cc=list(map(conv,c))
-    for n in range(N):
-        t=n*h;Kval=[]
-        for ci,row in zip(cc,aa):
-            ti=t+h*ci;exact=mp.exp(ti);Y=y+sum(w*Kval[j]for j,w in row)
-            Kval.append(h*exact-(1+ti)/2*(Y-exact))
-        y+=dot(bb,Kval)
-    return abs(y-mp.e)
-def float_run(e,N,dtype,conv):
-    A,b,c=e;a=np.array([[conv(z)for z in row]for row in A],dtype=dtype)
-    b=np.array([conv(z)for z in b],dtype=dtype);c=np.array([conv(z)for z in c],dtype=dtype)
-    h=dtype(1/N);y=dtype(0);one=dtype(1);half=dtype(.5)
-    for n in range(N):
-        t=dtype(n)*h;v=[]
-        for i,row in enumerate(a):
-            ti=t+h*c[i];inc=dtype(0)
-            for j,z in enumerate(v):inc+=row[j]*z
-            v.append(h*ti-(one+ti)*half*(y+inc-ti*ti*half))
-        inc=dtype(0)
-        for w,z in zip(b,v):inc+=w*z
-        y+=inc
-    return abs(float(y)-.5)
-for name,e,conv,convf in [("23-stage",entry,to_mp,val),("25-stage",baseline,to_mp_q,float)]:
-    last=None
-    for N in (16,64,256):
-        err=run(e,N,conv)
-        print(name,"exp",N,mp.nstr(err,12),"-" if last is None else float(mp.log(last/err,4)))
-        last=err
-    for N in (63,255,1024):
-        print(name,"quadratic",N,float_run(e,N,np.float32,convf),float_run(e,N,np.float64,convf))
+if __name__ == "__main__":
+    print("nodal polynomial",Q.as_expr(),"discriminant",disc)
+    print("terminal nodes",list(map(val,nodes)),"weights",list(map(val,out)))
+    for h in (F(1,2),F(3,5),F(2,3),F(3,4),F(4,5),F(1)):
+        e=construct([R(j*S.Rational(h)) for j in range(-3,4)]);print("spacing",h,scores(e))
+    entry=construct(nodes+[R(S.Rational(-13,8)),R(S.Rational(3,2))])
+    print("selected shared donor grid",scores(entry), "max coefficient", max(abs(val(z))for row in entry[0]for z in row))
+    print("tree conditions",verify(entry),"exact tracking cases",15)
+    # Terminal four-node rules cannot include zero: the unique nodal
+    # polynomial satisfying the three orthogonality equations has nonreal roots.
+    Q4=x**4+S.Rational(4,11)*x**3+(S.Rational(57,2)*S.Rational(4,11)-6)*x**2+(S.Rational(36,5)-S.Rational(147,5)*S.Rational(4,11))*x
+    assert all(sum(S.Poly(Q4,x).nth(i)*mu(i+j)for i in range(5))==0 for j in range(3))
+    assert S.Matrix([[mu(i+j)for i in range(1,4)]for j in range(3)]).det()!=0
+    assert S.Poly(Q4,x).count_roots(-S.oo,S.oo)<4
+    H=S.Matrix([[mu(i+j)for j in range(4)]for i in range(4)])
+    assert H.det()!=0
+    print("four-node Hankel determinant",H.det(),"origin-constrained polynomial",Q4)
+    # Replay smooth stiff family at 60 digits, and binary32/64 quadratic tracking.
+    baseline=picard.construct(5,1,[F(i,2)for i in range(-3,4)])
+    mp.mp.dps=60
+    def to_mp(z):return mp.mpf(str(K.to_sympy(z).evalf(70)))
+    def to_mp_q(z):return mp.mpf(z.numerator)/z.denominator
+    def run(e,N,conv):
+        A,b,c=e; h=mp.mpf(1)/N;y=mp.mpf(1)
+        aa=[[(j,conv(z))for j,z in enumerate(row)if z]for row in A]
+        bb=list(map(conv,b));cc=list(map(conv,c))
+        for n in range(N):
+            t=n*h;Kval=[]
+            for ci,row in zip(cc,aa):
+                ti=t+h*ci;exact=mp.exp(ti);Y=y+sum(w*Kval[j]for j,w in row)
+                Kval.append(h*exact-(1+ti)/2*(Y-exact))
+            y+=dot(bb,Kval)
+        return abs(y-mp.e)
+    def float_run(e,N,dtype,conv):
+        A,b,c=e;a=np.array([[conv(z)for z in row]for row in A],dtype=dtype)
+        b=np.array([conv(z)for z in b],dtype=dtype);c=np.array([conv(z)for z in c],dtype=dtype)
+        h=dtype(1/N);y=dtype(0);one=dtype(1);half=dtype(.5)
+        for n in range(N):
+            t=dtype(n)*h;v=[]
+            for i,row in enumerate(a):
+                ti=t+h*c[i];inc=dtype(0)
+                for j,z in enumerate(v):inc+=row[j]*z
+                v.append(h*ti-(one+ti)*half*(y+inc-ti*ti*half))
+            inc=dtype(0)
+            for w,z in zip(b,v):inc+=w*z
+            y+=inc
+        return abs(float(y)-.5)
+    for name,e,conv,convf in [("23-stage",entry,to_mp,val),("25-stage",baseline,to_mp_q,float)]:
+        last=None
+        for N in (16,64,256):
+            err=run(e,N,conv)
+            print(name,"exp",N,mp.nstr(err,12),"-" if last is None else float(mp.log(last/err,4)))
+            last=err
+        for N in (63,255,1024):
+            print(name,"quadratic",N,float_run(e,N,np.float32,convf),float_run(e,N,np.float64,convf))

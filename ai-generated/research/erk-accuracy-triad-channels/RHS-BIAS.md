@@ -587,3 +587,109 @@ The [audit](../../lean/AuditPolynomialTracking.lean) checks the
 The [order audit](../../lean/AuditPolynomialTrackingOrder.lean) checks 12 additional statements, including the exact failure of the next tall condition, on the same three Lean versions.
 
 The [step audit](../../lean/AuditPolynomialTrackingStep.lean) checks 12 further statements, including the single unified existence theorem, on Lean 4.34.1, 4.36.0 and 4.37.1. The asymptotic smooth-family estimate and finite-precision empirical results remain outside this algebraic Lean certificate.
+
+## Terminal quadrature compression: a 23-stage fifth-order method
+
+The full interpolation block is not required at the final output: it
+is sufficient to reproduce one scalar functional. Write
+\(\mu_j=1/(j+1)\) for \(j<p\), and \(\mu_j=0\) for \(p\le j\le p+r\).
+A rule on distinct final clocks \(x_i\) with weights \(w_i\) satisfying
+\[
+\sum_i w_i x_i^j=\mu_j,\qquad 0\le j\le p+r,
+\]
+can replace the last full grid in the Picard method. To see this,
+keep the first \(p-2\) layers unchanged. In the final layer evaluate
+the same integrated interpolation polynomial at the new clocks.
+The state values there are exactly the corresponding Picard
+polynomial values, since the preceding layer reconstructs the
+right-hand side polynomial. The final right-hand side again has
+degree at most \(p+r\); thus the new output rule gives exactly its
+truncated integral at 1. The same induction on rooted trees gives
+the exact normalized clock monomials through order \(p\), and the
+new output rule integrates each one correctly. The depth stays
+\(p-1\), so the stability polynomial is still \(P_p\).
+If the final rule has \(k\) nonzero clocks, the number of stages is
+\[
+s=1+(p-2)(p+r)+k.
+\]
+The zero clock is shared with the initial stage. This proof gives
+a general method for compressing the last layer, not a minimum
+stage theorem for all tracking tableaux.
+
+**Exact example, p=5 and r=1.** Let
+\[
+ Q(X)=X(X+4/3)(X+2/3)
+      \left(X^2-\frac{27552}{10621}X+
+                       \frac{15312}{10621}\right).
+\]
+The two quadratic roots are approximately 0.80646729 and
+1.78763873. The discriminant is \(108597696/112805641>0\);
+the five nodes are distinct. For the functional defined by
+the moments above, direct rational arithmetic gives
+\(\mu(Q)=\mu(XQ)=0\). The integral of the degree-four
+Lagrange interpolant therefore gives exact moments through
+degree six: polynomial division by Q leaves a remainder of
+degree at most four, and the quotient has degree at most one.
+The weights are approximately
+\((0.522164,0.017315,-0.107999,0.576067,-0.007547)\)
+at the ordered list \((0,-4/3,-2/3,0.806467,1.787639)\).
+Use those same five clocks, together with \(-13/8,3/2\), in
+each of the first three layers. Only the five contributing
+clocks are needed in the last layer. This is a real quadratic
+field tableau of exactly order five.
+
+| Measure | Original 25 stages | Compressed 23 stages |
+|---|---:|---:|
+| Output weight 1-norm | 1.2630 | 1.2311 |
+| Largest stage-row 1-norm | 14.9594 | 9.0961 |
+| Largest absolute stage coefficient | 4.8250 | 2.9240 |
+| Largest absolute clock | 1.5000 | 1.7876 |
+| 60-digit exp-target error, 256 steps | 2.1109e−17 | 2.1115e−17 |
+
+The extra exterior-clock reach is a tradeoff, not a guarantee of
+improved floating-point error on every problem. On the affine damping
+quadratic control the two methods have the same binary32 endpoint
+error at 63 and 255 steps (one binary32 ulp at 1/2), and both are
+exact at 1024 dyadic steps. The smooth affine-damping exponential
+control retains almost exactly sixth-order endpoint convergence.
+
+**Optimality within the full-block reconstruction architecture.**
+The moment matrix \((\mu_{i+j})_{0\le i,j\le3}\) has determinant
+\(-619/288000\). Every quadrature on at most three sites has
+rank at most three, so it cannot reproduce these moments. If a
+four-site rule includes zero, its monic nodal polynomial must
+be
+\[
+X^4+\frac4{11}X^3+\frac{48}{11}X^2-\frac{192}{55}X.
+\]
+Indeed, orthogonality against 1, X, X² and the zero constant
+term determine these four coefficients uniquely. The cubic
+factor is strictly increasing on the real line (its derivative
+has negative discriminant and positive leading coefficient);
+it cannot have three distinct real roots. Thus at least four
+nonzero final clocks are needed.
+
+Moreover, if a full-block primitive is required to reproduce
+**every** polynomial of degree at most \(p+r\) at at least \(p-1\)
+distinct nonzero receiving clocks, it needs at least \(p+r\)
+nonzero donor clocks. Otherwise adjoin the free zero clock and
+let Q be the product of the distinct nodal factors. Its degree
+is at most \(p+r\), and Q vanishes at every donor. Any linear
+reconstruction must therefore give zero at every receiving
+clock for Q. Its truncated primitive is a polynomial of degree
+at most p, with a double zero at 0 (since Q(0)=0) and at least
+p−1 other distinct zeros. It must vanish identically. Its
+coefficient formula then forces X^p to divide Q, impossible
+for p≥2 because Q has a simple zero at 0. Applying this argument
+backwards from the four final nonzero clocks proves the 23-stage
+lower bound *within this architecture*, which also requires the
+terminal moment reproduction above. This is not a lower bound
+for arbitrary polynomial-tracking ERK methods.
+
+The [exact replay](picard-output-compression.py) uses the quadratic
+coefficient field, checks all 17 rooted-tree conditions, the
+next tall failure and 15 independent trajectory/damping pairs,
+and compares direct 60-digit and binary32/64 calculations.
+The compressed construction and its scoped optimality proof are
+written and exactly checked; the Lean certificate currently
+covers the uncompressed construction.

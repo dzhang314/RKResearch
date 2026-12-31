@@ -65,23 +65,24 @@ theorem marked_nodal_annihilation {ι η : Type*} {s : Finset ι} {t : Finset η
   rw [factor,mul_assoc]
   exact signed_nodal_annihilation law cost Q degQ
 
-/-- Nodal orthogonality through degree n−1 gives degree 2n−1 exactness on
-the same n nodes. The quotient is killed by orthogonality, and only the
-remainder uses interpolation. -/
-theorem gaussian_exact_of_annihilates {ι : Type*} [DecidableEq ι]
+/-- At an arbitrary cutoff D, nodal orthogonality through degree D−n gives
+exactness on the same n nodes. The quotient is killed by orthogonality,
+and only the remainder uses interpolation. -/
+theorem exact_of_nodal_annihilation {ι : Type*} [DecidableEq ι]
     (J : K[X] →ₗ[K] K) (t : Finset ι) (v : ι → K)
     (nodes : Set.InjOn v t)
-    (annihilate : ∀ Q : K[X], Q.natDegree ≤ t.card-1 →
+    (D : ℕ)
+    (annihilate : ∀ Q : K[X], Q.natDegree ≤ D-t.card →
       J (Lagrange.nodal t v*Q) = 0) :
-    ExactRule J t v (cardinalMass J t v) (2*t.card-1) := by
+    ExactRule J t v (cardinalMass J t v) D := by
   intro P pd
   let M : K[X] := Lagrange.nodal t v
   let Q := P /ₘ M
   let L := P %ₘ M
   have monic : M.Monic := Lagrange.nodal_monic (s := t) (v := v)
   have md : M.natDegree = t.card := Lagrange.natDegree_nodal
-  have qd : Q.natDegree ≤ t.card-1 := by
-    change (P /ₘ M).natDegree ≤ t.card-1
+  have qd : Q.natDegree ≤ D-t.card := by
+    change (P /ₘ M).natDegree ≤ D-t.card
     rw [natDegree_divByMonic P monic,md]
     omega
   have ld : L.degree < (t.card : WithBot ℕ) := by
@@ -103,6 +104,46 @@ theorem gaussian_exact_of_annihilates {ι : Type*} [DecidableEq ι]
   intro i hi
   rw [← Polynomial.smul_eq_C_mul,map_smul,smul_eq_mul,eval_eq i hi]
   exact mul_comm _ _
+
+/-- The Gaussian cutoff is the special case D = 2n−1. -/
+theorem gaussian_exact_of_annihilates {ι : Type*} [DecidableEq ι]
+    (J : K[X] →ₗ[K] K) (t : Finset ι) (v : ι → K)
+    (nodes : Set.InjOn v t)
+    (annihilate : ∀ Q : K[X], Q.natDegree ≤ t.card-1 →
+      J (Lagrange.nodal t v*Q) = 0) :
+    ExactRule J t v (cardinalMass J t v) (2*t.card-1) := by
+  apply exact_of_nodal_annihilation J t v nodes
+  intro Q hQ
+  exact annihilate Q (by omega)
+
+/-- For a cutoff at least the nodal degree, the orthogonality conditions
+are not just sufficient but necessary for an exact cardinal rule. -/
+theorem exact_iff_nodal_annihilation {ι : Type*} [DecidableEq ι]
+    (J : K[X] →ₗ[K] K) (t : Finset ι) (v : ι → K) (D : ℕ)
+    (nodes : Set.InjOn v t) (hD : t.card ≤ D) :
+    ExactRule J t v (cardinalMass J t v) D ↔
+      ∀ Q : K[X], Q.natDegree ≤ D-t.card →
+        J (Lagrange.nodal t v*Q) = 0 := by
+  constructor
+  · intro law Q hQ
+    exact signed_nodal_annihilation law (by omega) Q hQ
+  · exact exact_of_nodal_annihilation J t v nodes D
+
+/-- At any cutoff, checking only the monomial annihilator equations
+suffices; the cardinal masses then reproduce the entire functional. -/
+theorem exact_of_nodal_monomials {ι : Type*} [DecidableEq ι]
+    (J : K[X] →ₗ[K] K) (t : Finset ι) (v : ι → K) (D : ℕ)
+    (nodes : Set.InjOn v t)
+    (annihilate : ∀ j ≤ D-t.card, J (Lagrange.nodal t v*X^j) = 0) :
+    ExactRule J t v (cardinalMass J t v) D := by
+  apply exact_of_nodal_annihilation J t v nodes D
+  intro Q hQ
+  rw [Q.as_sum_range_C_mul_X_pow,Finset.mul_sum,map_sum]
+  apply Finset.sum_eq_zero
+  intro j hj
+  have hj' : j ≤ D-t.card := (Nat.le_of_lt_succ (Finset.mem_range.mp hj)).trans hQ
+  rw [←mul_assoc,mul_comm (Lagrange.nodal t v) (C (Q.coeff j)),mul_assoc,
+    ←Polynomial.smul_eq_C_mul,map_smul,annihilate j hj',smul_zero]
 
 /-- Signed exactness with a marked factor gives an exact augmented rule.
 The increase in degree equals the increase in the number of marks when

@@ -767,7 +767,15 @@ real closed field. Complete the terminal grid to M+1 distinct
 donor nodes in the earlier layers. Its zero node is shared.
 The proof is written; the generic compression/actual-stage
 transport theorem in PolynomialTrackingOutput and its vector
-extension are Lean-certified.
+extension are Lean-certified. The last division-and-interpolation
+step is also covered by the shared
+[finite nodal exactness theorem](../../lean/RKCert/ReviewedNative/FiniteGaussianNodalLift.lean):
+for any field and cutoff D at least the nodal degree n, cardinal
+quadrature is exact through D if and only if the nodal polynomial
+annihilates monomials of degrees 0 through D−n. The existing
+Gaussian cutoff 2n−1 is now a corollary of the same theorem.
+The existence of the required real split nodal polynomial
+remains a separate, written argument.
 
 **Lower bounds on the number of nonzero terminal nodes.** Let n
 be the number of distinct nonzero nodes with associated weights.

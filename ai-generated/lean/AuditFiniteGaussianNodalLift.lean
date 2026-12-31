@@ -1,0 +1,9 @@
+module
+public import RKCert.ReviewedNative.FiniteGaussianNodalLift
+open RKCert.ReviewedNative.FiniteGaussianNodalLift
+#print axioms exact_of_nodal_annihilation
+#print axioms exact_iff_nodal_annihilation
+#print axioms exact_of_nodal_monomials
+#print axioms gaussian_exact_of_annihilates
+#print axioms gaussian_exact_of_signed_marks
+#print axioms gaussian_exact_of_two_marks

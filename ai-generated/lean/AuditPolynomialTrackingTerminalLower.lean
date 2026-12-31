@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingTerminalLower
+open RKResearch.Certified.PolynomialTracking
+#print axioms terminal_nonzero_nodes_lower

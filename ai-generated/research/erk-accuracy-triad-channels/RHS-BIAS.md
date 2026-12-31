@@ -692,6 +692,117 @@ next tall failure and 15 independent trajectory/damping pairs,
 and compares direct 60-digit and binary32/64 calculations.
 The [generic compression certificate](../../lean/RKCert/ReviewedNative/PolynomialTrackingOutput.lean) and the [literal 23-stage real instance](../../lean/RKCert/ReviewedNative/PolynomialTracking23.lean) are verified on Lean 4.34.1, 4.36.0 and 4.37.1. They prove exact order five, failure of order six and the full scalar stage equations with exact polynomial tracking. The scoped optimality proof remains a written exact-arithmetic argument.
 
+## Uniform real terminal quadrature compression
+
+For every integer \(p\ge3\) and \(r\ge0\), the truncated
+integration functional through degree \(M=p+r\) has a rule with
+the origin and at most \(r+\lceil p/2\rceil\) other distinct real
+nodes, with algebraic real coefficients. Thus the full-block Picard
+construction has a real order-p tableau with the exact polynomial
+tracking property and
+\[
+s\le 1+(p-2)(p+r)+r+\lceil p/2\rceil
+   =1+(p-1)(p+r)-\lfloor p/2\rfloor.
+\]
+The same statement holds over any real closed field. For p=2
+the original uncompressed construction is retained. This is an
+upper bound specifically for the tracking property, not an
+improvement of ordinary ERK minimum stage counts.
+
+**Proof.** Put \(d=\lfloor p/2\rfloor\), \(e=M-2d\), and for
+positive T set
+\[
+W_T(X)=X\prod_{j=1}^{e}\left(1+\frac{X}{jT}\right).
+\]
+Find a monic polynomial \(P_T\) of degree d with
+\(\mu(X^j W_T P_T)=0\) for \(0\le j<d\).
+Here μ denotes the truncated integral functional, with moments
+1/(i+1) for i<p and zero above. These are d linear equations
+for the d lower coefficients. As T tends to infinity, their
+matrix tends to the positive definite Gram matrix for
+\(1,X,\ldots,X^{d-1}\) and the measure \(x\,dx\) on [0,1] (its
+largest moment index for μ is 2d−1<p). Hence the system has an
+invertible matrix for sufficiently large T, and its solution
+converges coefficientwise to a monic polynomial P.
+
+If p is odd, every limiting equation is the usual orthogonality
+for \(x\,dx\). Its d roots are simple and lie in (0,1).
+If p=2d is even, only the last limiting equation differs from
+ordinary orthogonality, because its leading monomial has degree
+2d=p and is discarded. Writing \(O_j\) for the monic orthogonal
+polynomials for \(x\,dx\), the first d−1 equations imply
+\[
+P=O_d+\alpha O_{d-1}.
+\]
+The interlacing of consecutive orthogonal polynomials gives d
+distinct real roots of this combination: at the d−1 roots
+of \(O_{d-1}\) the signs agree with \(O_d\), and alternate,
+including one crossing in each exterior interval. The root
+zero cannot occur. If \(P(X)=XR(X)\), then R is the monic
+degree-(d−1) orthogonal polynomial for \(x^2\,dx\).
+The last truncated equation would give
+\[
+\int_0^1 x^{d+1}R(x)\,dx=\frac1{2d+1}.
+\]
+The left side equals \(\int_0^1 x^2 R(x)^2\,dx\) by orthogonality.
+This is strictly less than the squared norm of the monic
+polynomial \(x^{d-1}\), namely 1/(2d+1), since d≥2 and
+\(x^{d-1}\) is not orthogonal to 1. Contradiction.
+
+In either case, isolate the d simple nonzero roots in disjoint
+bounded intervals not containing zero. The signs at their
+endpoints persist for sufficiently large T, yielding d distinct
+nonzero real roots of \(P_T\); the exterior roots −jT are outside
+these intervals. Hence \(Q=W_T P_T\) has exactly
+\(1+e+d=1+r+\lceil p/2\rceil\) distinct real roots. Polynomial
+division by Q of any polynomial through degree M leaves a
+remainder of degree <deg Q and quotient of degree at most d−1.
+The chosen orthogonality kills that quotient times Q.
+Lagrange integration on the roots therefore reproduces all
+required moments. Choose rational T sufficiently large to
+make all coefficients and nodes algebraic. The existence of
+distinct roots and all moment equations is a first-order
+statement over the rational field, so it transfers to any
+real closed field. Complete the terminal grid to M+1 distinct
+donor nodes in the earlier layers. Its zero node is shared.
+The proof is written; the generic compression/actual-stage
+transport theorem in PolynomialTrackingOutput and its vector
+extension are Lean-certified.
+
+**Lower bounds on the number of nonzero terminal nodes.** Let n
+be the number of distinct nonzero nodes with associated weights.
+For p≥2, the first moment is nonzero. The r+1 consecutive moments
+p through p+r vanish. If n≤r+1, the first n of these equations
+form a transposed Vandermonde system in the weights multiplied by
+the pth powers of the clocks. Distinct nonzero clocks give an
+invertible matrix and all those weights vanish, a contradiction.
+Consequently n≥r+2 over every characteristic-zero field; this
+argument is [Lean-certified](../../lean/RKCert/ReviewedNative/PolynomialTrackingTerminalLower.lean).
+A further lower bound is the rank of any shifted moment matrix
+\((\mu_{i+j+1})_{0\le i,j<h}\) for 2h−1≤M, which factors
+through the nonzero nodes. For r=0 and p even this matrix with
+h=⌈p/2⌉ is positive definite. For r=0 and p odd its top-left
+(h−1)-square block is positive definite and its last diagonal
+entry is zero with nonzero off-diagonal column, so it is
+invertible by the Schur complement. The same last argument
+applies to r=1 with p even. In these cases the terminal-node
+upper bound is optimal at every p≥3; this does not assert
+optimal total stage count.
+
+The [exact replay](picard-terminal-quadrature.py) solves the
+rational orthogonality equations and checks real squarefree
+roots using Sturm counts, including distinctness from all
+exterior roots and zero. It succeeds for all 126 pairs
+3≤p≤20, 0≤r≤6. For odd p with r=1, the only possible smaller
+rule has a monic nodal polynomial determined by the square
+shifted-moment system; exact root counts exclude it for p=3,5,
+…,19 (for p=3 the Vandermonde bound already suffices). Together
+the 36 terminal minima for p=3,…,20 and r=0,1 match the construction.
+The all-order real existence argument and these finite rank/root
+checks are not yet Lean-formalized. Sufficient exterior scales
+in the replay can be large; the theorem is an exact algebraic
+existence result, not a conditioning or practical efficiency claim.
+
 ## Noncommuting matrix damping and polynomial nonlinear residuals
 
 An isospectral accuracy control separates the spectrum from the

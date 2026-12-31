@@ -1,0 +1,4 @@
+module
+public import RKCert.ReviewedNative.ContinuousMomentSolve
+open RKCert.ReviewedNative.ContinuousMomentSolve
+#print axioms continuous_solve

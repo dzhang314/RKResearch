@@ -10,3 +10,5 @@ open RKResearch.Certified.PolynomialTracking
 #print axioms tracking23Keep_range
 #print axioms tracking23Weight_support
 #print axioms exists_tracking23
+#print axioms exists_tracking23Embedding
+#print axioms exists_tracking23_both

@@ -783,6 +783,4 @@ of the vanishing-order filtration for arbitrary positive-degree
 monomials, degree bounds, and the exact sampled endpoint theorem
 for polynomial residuals and matrix polynomials. The
 [vector audit](../../lean/AuditPolynomialTrackingVector.lean)
-checks 14 principal statements. The literal vector tableau
-stage-equation bridge (the scalar bridge already exists)
-remains a written argument, validated here by exact stage replay.
+checks 14 principal statements. The [literal vector stage certificate](../../lean/RKCert/ReviewedNative/PolynomialTrackingVectorStep.lean) additionally verifies the actual coupled stage equations and their uniqueness, arbitrary stage folds and input-closed restrictions, exact ordinary order and the compressed terminal functional. The same tableau works for all trajectory and residual coefficients satisfying the degree and vanishing-filtration requirements. In particular, exists_vector_tracking gives 1+(p−1)M stages with M=dp+r for degree-d polynomial residuals and M=p+r for arbitrary matrix polynomials. The [23-stage instance](../../lean/RKCert/ReviewedNative/PolynomialTracking23.lean) now proves both the scalar and vector guarantees for the identical tableau. All audited statements pass Lean 4.34.1, 4.36.0 and 4.37.1.

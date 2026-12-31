@@ -1,5 +1,5 @@
 module
-public import RKCert.ReviewedNative.PolynomialTrackingOutput
+public import RKCert.ReviewedNative.PolynomialTrackingVectorStep
 public import Mathlib.Analysis.Real.Sqrt
 
 @[expose] public section
@@ -145,12 +145,13 @@ theorem tracking23Weight_support (i : TrackingStage 4 6)
       simp [unrollOutput,hj4,hh,tracking23Weights]
   · simp [unrollOutput,hj4]
 
-/-- A literal 23-stage fifth-order real ERK tableau tracks every
-degree-five polynomial trajectory under arbitrary affine damping. -/
-theorem exists_tracking23 :
-    ∃ (A : Matrix (Fin 23) (Fin 23) ℝ) (b : Fin 23→ℝ),
-      (∀ i j,i≤j→A i j=0) ∧ HasOrder 5 A b ∧ ¬ HasOrder 6 A b ∧
-      TracksPolynomials 5 1 A b := by
+/-- A single chronological enumeration serves both scalar and vector
+tracking certificates. -/
+theorem exists_tracking23Embedding :
+    ∃ g : Fin 23 ↪ TrackingStage 4 6,
+      (∀ i j : Fin 23,i≤j→(g i).1≤(g j).1) ∧
+      (∀ j : TrackingStage 4 6,j.1.val<4→j∈Set.range g) ∧
+      (∀ j∉Set.range g,foldedWeights (@redirect 4 6) (unrollOutput tracking23Weights 4) j=0) := by
   have hcard : Fintype.card Tracking23Index=23 := by
     rw [Fintype.card_sigma]
     simp [Fin.sum_univ_succ]
@@ -166,11 +167,32 @@ theorem exists_tracking23 :
     constructor
     · rintro ⟨j,rfl⟩; exact ⟨f j,rfl⟩
     · rintro ⟨j,rfl⟩; exact ⟨f.symm j,by simp [g]⟩
+  exact ⟨g,hm,fun j hj=>by rw [hr]; exact tracking23Keep_range j (Or.inl hj),
+    fun j hj=>tracking23Weight_support j (by rwa [hr] at hj)⟩
+
+/-- A literal 23-stage fifth-order real ERK tableau tracks every
+degree-five polynomial trajectory under arbitrary affine damping. -/
+theorem exists_tracking23 :
+    ∃ (A : Matrix (Fin 23) (Fin 23) ℝ) (b : Fin 23→ℝ),
+      (∀ i j,i≤j→A i j=0) ∧ HasOrder 5 A b ∧ ¬ HasOrder 6 A b ∧
+      TracksPolynomials 5 1 A b := by
+  obtain ⟨g,hm,he,hz⟩ := exists_tracking23Embedding
   have H := compressed_tracking_tableau 5 1 (by decide) tracking23Nodes
-    tracking23Nodes_injective (by rfl) (by decide) tracking23Weights tracking23_moments g hm
-    (fun j hj=>by rw [hr]; exact tracking23Keep_range j (Or.inl hj))
-    (fun j hj=>tracking23Weight_support j (by rwa [hr] at hj))
+    tracking23Nodes_injective (by rfl) (by decide) tracking23Weights tracking23_moments g hm he hz
   exact ⟨_,_,H⟩
+
+/-- The identical 23-stage tableau works for every vector coordinate type
+and affine matrix damping (and the scalar specialization). -/
+theorem exists_tracking23_both (ν : Type*) :
+    ∃ (A : Matrix (Fin 23) (Fin 23) ℝ) (b : Fin 23→ℝ),
+      (∀ i j,i≤j→A i j=0) ∧ HasOrder 5 A b ∧ ¬ HasOrder 6 A b ∧
+      TracksPolynomials 5 1 A b ∧ Vector.TracksVector (ν:=ν) 5 6 A b := by
+  obtain ⟨g,hm,he,hz⟩ := exists_tracking23Embedding
+  have H := compressed_tracking_tableau 5 1 (by decide) tracking23Nodes
+    tracking23Nodes_injective (by rfl) (by decide) tracking23Weights tracking23_moments g hm he hz
+  have V := Vector.compressed_vector_tracking (ν:=ν) 5 6 (by decide) (by decide) tracking23Nodes
+    tracking23Nodes_injective (by rfl) (by decide) tracking23Weights tracking23_moments g hm he hz
+  exact ⟨_,_,H.1,H.2.1,H.2.2.1,H.2.2.2,V.2.2.2⟩
 
 end
 end RKResearch.Certified.PolynomialTracking

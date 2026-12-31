@@ -1,0 +1,153 @@
+"""Exact tree-residual L2 squared via multiset logarithmic derivatives.
+Rational coefficients; only enumerate trees through floor((N-1)/2).
+"""
+from collections import Counter
+from fractions import Fraction as Q
+from math import factorial,prod
+from pathlib import Path
+from functools import lru_cache
+import numpy as np
+
+def level_sequences(n):
+    # Beyer-Hedetniemi tall-first traversal, one mutable length-n array.
+    a=list(range(n))
+    while True:
+        yield a
+        p=n-1
+        while p>0 and a[p]==1:p-=1
+        if p==0:return
+        q=p-1
+        while a[q]!=a[p]-1:q-=1
+        for i in range(p,n):a[i]=a[i-(p-q)]
+
+def shape(a):
+    def visit(i):
+        start=i;i+=1;children=[]
+        while i<len(a) and a[i]>a[start]:
+            assert a[i]==a[start]+1
+            t,i=visit(i);children.append(t)
+        return tuple(sorted(children)),i
+    t,i=visit(0);assert i==len(a);return t
+
+def tree_features(B,t,scaled):
+    v=np.full(B.shape[0],Q(1),dtype=object);n=1
+    for u in t:
+        w,d=tree_features(B,u,scaled)
+        v*=B@w;n+=d
+    if scaled: # conventional coefficient, including exact-flow coordinate
+        v/=prod(factorial(m) for m in Counter(t).values())
+        v[-1]/=n
+    else: # factorial-relative weight
+        v[:-1]*=n
+    return v,n
+
+def log_coefficients(N,scaled):
+    # lambda[k] is [z^k] z H'(z)/H(z).
+    H=[Q(1,factorial(k)**2) if scaled else Q(1) for k in range(N+1)]
+    lam=[Q(0)]
+    for k in range(1,N+1):
+        lam.append(k*H[k]-sum(lam[j]*H[k-j] for j in range(1,k)))
+    return lam
+
+def augmented(A):
+    s=len(A);B=np.full((s+1,s+1),Q(0),dtype=object)
+    for i,row in enumerate(A):
+        for j,x in enumerate(row):B[i,j]=Q(x)
+    B[-1,-1]=Q(1)
+    return B
+
+def aggregate(A,b,N,scaled):
+    B=augmented(A);s=len(b)+1
+    def zero():return np.full((s,s),Q(0),dtype=object)
+    lam=log_coefficients(N-1,scaled)
+    extra=[zero() for m in range(N)]
+    count=0
+    for d in range(1,(N-1)//2+1):
+        for a in level_sequences(d):
+            v,_=tree_features(B,shape(a),scaled)
+            q=B@v;pair=np.outer(q,q);power=pair
+            for k in range(2,(N-1)//d+1):
+                power=power*pair
+                extra[d*k]+=d*lam[k]*power
+            count+=1
+    forest=[np.full((s,s),Q(1),dtype=object)]
+    logs=[zero()];norms=[]
+    w=np.array(list(map(Q,b))+[Q(-1)],dtype=object)
+    for n in range(1,N+1):
+        scale=np.full(s,Q(1),dtype=object)
+        if scaled:scale[-1]=Q(1,n)
+        else:scale[:-1]=Q(n)
+        gram=forest[n-1]*np.outer(scale,scale)
+        energy=w@gram@w
+        assert energy>=0
+        norms.append(energy)
+        if n==N:break
+        logs.append(n*(B@gram@B.T)+extra[n])
+        forest.append(sum((logs[l]*forest[n-l] for l in range(1,n+1)),zero())/n)
+    return norms,count
+
+@lru_cache(None)
+def direct_shapes(n):
+    """Independent recursive multiset enumeration (small audit grades only)."""
+    if n==1:return ((),)
+    children=[(d,t) for d in range(1,n) for t in direct_shapes(d)]
+    def rec(rem,lo):
+        if rem==0:yield ()
+        for j in range(lo,len(children)):
+            d,t=children[j]
+            if d>rem:break
+            for more in rec(rem-d,j):yield (t,)+more
+    return tuple(tuple(sorted(t)) for t in rec(n-1,0))
+
+def direct(A,b,N,scaled):
+    B=augmented(A)
+    w=np.array(list(map(Q,b))+[Q(-1)],dtype=object)
+    return [sum((w@tree_features(B,t,scaled)[0])**2 for t in direct_shapes(n)) for n in range(1,N+1)]
+
+def test():
+    from time import perf_counter
+    import json
+    methods={
+      "Euler": ([[0]],[1],1),
+      "RK4": ([[0],[Q(1,2),0],[0,Q(1,2),0],[0,0,1,0]],[Q(1,6),Q(1,3),Q(1,3),Q(1,6)],4),
+      "3/8": ([[0],[Q(1,3),0],[Q(-1,3),1,0],[1,-1,1,0]],[Q(1,8),Q(3,8),Q(3,8),Q(1,8)],4),
+      "non-order-control": ([[0],[Q(-3,7),0],[Q(5,3),Q(-2,5),0]],[Q(-2,3),Q(11,7),Q(2,21)],0)
+    }
+    # Exact rational published outputs from an existing archived data source.
+    archive=Path(__file__).parent.parent/"erk-accuracy-external-exact-high-orders"/"external-tables.json"
+    for name,v in json.loads(archive.read_text()).items():
+        if v["squares"]:continue
+        methods[name]=([[Q(x[0]) for x in row] for row in v["A"]],
+                       [Q(x[0]) for x in v["b"]],v["order"])
+    counts=[1,1,2,4,9,20,48,115,286,719,1842,4766]
+    for n in range(1,13):
+        q=[shape(a) for a in level_sequences(n)]
+        assert len(q)==counts[n-1] and set(q)==set(direct_shapes(n))
+    # Independent unweighted Pólya count, also Euler's unscaled
+    # squared residual norm at every grade greater than one.
+    counts=[0,1]
+    for n in range(2,22):
+        f=sum(sum(d*counts[d] for d in range(1,k+1) if k%d==0)*counts[n-k]
+              for k in range(1,n))
+        assert f%(n-1)==0
+        counts.append(f//(n-1))
+    assert counts[-1]==35221832
+    result={}
+    for name,(A,b,p) in methods.items():
+        print(name,flush=True);result[name]={}
+        for scaled in (False,True):
+            start=perf_counter()
+            cap=21 if name in ("RK4","Euler","Shanks8") else max(10,p+2)
+            energy,small=aggregate(A,b,cap,scaled)
+            ncheck=min(10,cap)
+            assert energy[:ncheck]==direct(A,b,ncheck,scaled)
+            if name=="Euler" and not scaled:assert energy==[0]+counts[2:]
+            assert all(x==0 for x in energy[:p])
+            if p:assert energy[p]>0
+            print(scaled,cap,small,"seconds",perf_counter()-start,flush=True)
+            result[name]["conventional" if scaled else "relative"]={"N":cap,"enumerated_small_trees":small,"direct_exact_check_through":ncheck,"squared_norms":[str(x) for x in energy]}
+    Path(__file__).with_name("replay.json").write_text(json.dumps(result,indent=2)+"\n")
+
+if __name__=="__main__":
+    from pathlib import Path
+    test()

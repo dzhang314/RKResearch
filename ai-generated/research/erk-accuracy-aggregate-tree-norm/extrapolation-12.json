@@ -1,0 +1,12 @@
+{
+  "p": 12,
+  "stages": 67,
+  "relative": {
+    "enumerated_small_trees": 37,
+    "principal_squared": "82684817386757732042179783/58767758365811539968000000"
+  },
+  "conventional": {
+    "enumerated_small_trees": 37,
+    "principal_squared": "19929186156722663287601/78469908477690329412367011545088000000000"
+  }
+}

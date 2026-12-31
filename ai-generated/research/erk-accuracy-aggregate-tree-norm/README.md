@@ -126,9 +126,8 @@ of grades 1–10 in the repeated-branch pass. In contrast to
 explicitly enumerating grade 21, it stores a polynomial number
 of aggregate entries, and the exponential part of its work
 has essentially half the grade in its exponent. This does
-not imply that checking every order condition, computing
-an infinity norm, or optimizing over a tableau variety has
-become equally cheap.
+not recover each individual residual, compute an infinity norm,
+or solve the optimization problem over a tableau variety.
 
 ## Exact replay
 
@@ -286,3 +285,110 @@ through cubic agree in 240 further exact grade-by-grade
 comparisons against an independent direct tree classifier.
 The complete [mask replay results](masks-replay.json) retain
 the cumulative masked energies and signed affine endpoint errors.
+
+## Integer-only recurrence for rational tableaux
+
+The rational implementation uses a stronger exact normalization:
+all matrix recurrences are over integers, with rational division
+only when reporting the squared norm. Let \(D\) be a positive
+common denominator of all entries of \(A,\mathbf b\), let
+\(\widehat B=DB\), and use \(D\mathbf w\) as the integral output
+vector. In the unscaled case replace \(\mathbf v_t\) by
+\(D^{n-1}\mathbf v_t\). In the conventional case replace it by
+\(D^{n-1}n!\mathbf v_t\).
+
+To see that both are integral, observe that at a root with
+children of sizes \(d_u\) and multiplicities \(r_u\), the
+conventional normalization brings in the integer
+\[
+\frac{(n-1)!}{\prod_u(d_u!)^{r_u}\prod_u r_u!}.
+\tag{6}
+\]
+It counts partitions of the \(n-1\) distinct nonroot labels
+into unordered blocks of the indicated sizes and branch
+types (blocks of different types are distinguished).
+The other root factor is the same diagonal
+\(\operatorname{diag}(nI_s,1)\) as in the unscaled case.
+The scaled leaf is still the all-ones vector.
+
+For each coordinate pair, let
+\(\widehat F_m=D^{2m}F_m\) and
+\(\widehat L_m=D^{2m}L_m\) in the unscaled case.
+In the conventional case multiply both additionally by
+\((m!)^2\). The new Gram matrix is obtained from
+\(\widehat F_{n-1}\) by the two copies of the common
+root diagonal. The denominator-free form of the forest
+recursion is then
+\[
+m\widehat F_m=\sum_{\ell=1}^m
+\binom m\ell^{2\epsilon}
+\widehat F_{m-\ell}\widehat L_\ell,
+\tag{7}
+\]
+where \(\epsilon=0\) for unscaled and 1 for conventional.
+Division by \(m\) is exact in the integers by the forest
+partition interpretation. It is also checked by the replay.
+
+For a repeated branch of size \(d\) and multiplicity \(k\)
+in the conventional case, the integral log coefficient is
+\[
+d\big((k!)^2\lambda_k\big)
+\left(\frac{(dk)!}{(d!)^k k!}\right)^2.
+\tag{8}
+\]
+Both factors in parentheses are integers: one follows from
+the recurrence for \(xH'/H\) after multiplying by \((k!)^2\),
+the other is the number of partitions into \(k\) blocks
+of size \(d\). The corresponding outer product is formed
+from the integral stage features. For unscaled weights the
+repeated-branch coefficient is simply \(d\).
+These formulas are valid with the state-degree masks unchanged.
+
+Finally, the squared norm is the integral Gram contraction
+against \(D\mathbf w\), divided by \(D^{2n}\) in the
+unscaled case and by \(D^{2n}(n!)^2\) in the conventional
+case. Sparse row products avoid spending arithmetic operations
+on zero entries of the tableau.
+
+**Order verification.** Although this does not recover every
+individual residual, it *does* verify every order condition
+simultaneously over the rationals or reals: an exact squared
+norm of zero is equivalent to every residual in that grade
+being zero. This is a consequence of positivity, not valid
+over arbitrary fields where nonzero squares can sum to zero.
+Thus the algorithm is useful not only for principal error
+calculation but also for certifying order with exact arithmetic.
+For order verification alone, the repository already contains a
+stronger formally verified approach: [CoordinateRootedTreeGram](../../lean/RKCert/ReviewedNative/CoordinateRootedTreeGram.lean)
+uses the binary-attachment presentation of rooted trees with
+positive multiplicities, integer-coordinate squares, and a
+polynomial-size covariance recurrence. It does not assign
+each unlabeled tree weight one in the two accuracy norms here.
+The multiset recurrence is needed for those exact norms, not
+for a new faster order-only checker. A Lean proof of the
+unlabeled aggregate recurrence remains outstanding; an exact
+numerical replay is not a Lean certificate.
+
+The integer-path refactoring preserves the preceding two replay
+files byte-for-byte (all 280 unmasked, 480 masked and 240
+exclusive comparisons). For an actual high-order control,
+[extrapolation.py](extrapolation.py) combines Euler trajectories
+with \(k=1,\ldots,p\) substeps, using their Lagrange weights
+\(k^{p-1}/\prod_{j\ne k}(k-j)\), and merges all first stages.
+These are genuine order-\(p\) tableaux of width
+\(1+p(p-1)/2\); they are not proposed as optimal or well-conditioned.
+At p=12 and p=16, the 67- and 121-stage tableaux have exact zero
+squared errors through their nominal orders and positive
+principal squared errors for both normalizations. Their
+repeated-branch passes visit only 37 and 200 trees.
+The [p=12](extrapolation-12.json) and [p=16](extrapolation-16.json)
+results record exact fractions. No new stage-count upper bound
+is claimed.
+The same verification succeeds for the 191-stage order-20
+Euler-extrapolation tableau: the [exact principal squared norms](extrapolation-20.json)
+are nonzero in grade 21 and both entire preceding grade
+sequences vanish. The full computation takes roughly 78 and
+76 seconds for the unscaled and conventional normalizations,
+respectively, on the test machine. This directly tests the
+35,221,832-tree principal grade on an actual order-20 method,
+rather than on a low-order tableau evaluated at high grade.

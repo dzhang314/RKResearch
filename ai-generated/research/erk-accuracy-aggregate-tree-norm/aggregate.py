@@ -3,7 +3,7 @@ Rational coefficients; only enumerate trees through floor((N-1)/2).
 """
 from collections import Counter
 from fractions import Fraction as Q
-from math import factorial,prod
+from math import factorial,prod,comb,lcm
 from pathlib import Path
 from functools import lru_cache
 import numpy as np
@@ -62,49 +62,74 @@ def admitted(t,cap,nonautonomous=False):
              and all(admitted(u,cap,nonautonomous) for u in t)))
 
 def aggregate(A,b,N,scaled,cap=None,nonautonomous=False):
-    """cap=None: unrestricted; otherwise cap all/nonleaf children per vertex."""
-    B=augmented(A);s=len(b)+1
-    budget=cap if cap is not None else 0
+    """Exact integral recurrence; cap=None unrestricted, else state degree."""
+    A=[[Q(x) for x in row] for row in A];b=list(map(Q,b))
+    D=lcm(*(x.denominator for row in A for x in row),*(x.denominator for x in b))
+    s=len(b)+1;budget=cap if cap is not None else 0
+    rows=[[(j,int(D*x)) for j,x in enumerate(row) if x] for row in A]+[[(s-1,D)]]
+    w=np.array([int(D*x) for x in b]+[-D],dtype=object)
     def charge(n):return int(cap is not None and (not nonautonomous or n!=1))
-    def zero():return np.full((s,s),Q(0),dtype=object)
+    def zero():return np.zeros((s,s),dtype=object)
     def zeros():return [zero() for _ in range(budget+1)]
+    def left(M):
+        # Works for vectors and matrices; avoid dense products with zeros.
+        if M.ndim==1:
+            return np.array([sum(a*int(M[j]) for j,a in row) for row in rows],dtype=object)
+        return np.array([sum((M[j]*a for j,a in row),np.zeros(M.shape[1],dtype=object))
+                         for row in rows],dtype=object)
+    fact=[factorial(k) for k in range(N+1)]
+    def features(t):
+        v=np.ones(s,dtype=object);n=1;den=1
+        for u in t:
+            z,d=features(u);v*=left(z);n+=d;den*=fact[d]
+        if scaled:
+            den*=prod(fact[r] for r in Counter(t).values())
+            m,r=divmod(fact[n-1],den);assert not r
+            v*=m
+        v[:-1]*=n
+        return v,n
+    # Integer-scaled kernel coefficients.
     lam=log_coefficients(N-1,scaled)
-    extra=[zeros() for m in range(N)]
-    count=0
+    if scaled:lam=[x*fact[k]**2 for k,x in enumerate(lam)]
+    assert all(x.denominator==1 for x in lam)
+    lam=list(map(int,lam))
+    extra=[zeros() for _ in range(N)];count=0
     for d in range(1,(N-1)//2+1):
         for a in level_sequences(d):
             t=shape(a)
             if not admitted(t,cap,nonautonomous):continue
-            v,_=tree_features(B,t,scaled)
-            q=B@v;pair=np.outer(q,q);power=pair
+            v,_=features(t)
+            q=left(v);pair=np.outer(q,q);power=pair
             for k in range(2,(N-1)//d+1):
                 j=k*charge(d)
                 if j>budget:break
                 power=power*pair
-                extra[d*k][j]+=d*lam[k]*power
+                m=1
+                if scaled:
+                    m,r=divmod(fact[d*k],fact[d]**k*fact[k]);assert not r
+                extra[d*k][j]+=power*(d*lam[k]*m*m)
             count+=1
     forest=[zeros()]
-    forest[0][0]=np.full((s,s),Q(1),dtype=object)
+    forest[0][0]=np.ones((s,s),dtype=object)
     logs=[zeros()];norms=[]
-    w=np.array(list(map(Q,b))+[Q(-1)],dtype=object)
     for n in range(1,N+1):
-        scale=np.full(s,Q(1),dtype=object)
-        if scaled:scale[-1]=Q(1,n)
-        else:scale[:-1]*=n
+        scale=np.array([n]*(s-1)+[1],dtype=object)
         gram=sum(forest[n-1],zero())*np.outer(scale,scale)
         energy=w@gram@w
         assert energy>=0
-        norms.append(energy)
+        norms.append(Q(energy,D**(2*n)*(fact[n]**2 if scaled else 1)))
         if n==N:break
         L=extra[n];j=charge(n)
-        if j<=budget:L[j]+=n*(B@gram@B.T)
+        if j<=budget:L[j]+=n*left(left(gram).T).T
         logs.append(L)
         row=zeros()
         for l in range(1,n+1):
+            factor=comb(n,l)**2 if scaled else 1
             for a in range(budget+1):
                 for c in range(budget+1-a):
-                    row[a+c]+=logs[l][a]*forest[n-l][c]
-        forest.append([f/n for f in row])
+                    row[a+c]+=factor*logs[l][a]*forest[n-l][c]
+        assert all(not np.any(f%n) for f in row)
+        forest.append([f//n for f in row])
     return norms,count
 
 def class_energies(A,b,N,scaled,max_degree):

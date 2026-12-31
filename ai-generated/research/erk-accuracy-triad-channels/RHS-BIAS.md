@@ -690,9 +690,7 @@ The [exact replay](picard-output-compression.py) uses the quadratic
 coefficient field, checks all 17 rooted-tree conditions, the
 next tall failure and 15 independent trajectory/damping pairs,
 and compares direct 60-digit and binary32/64 calculations.
-The compressed construction and its scoped optimality proof are
-written and exactly checked; the Lean certificate currently
-covers the uncompressed construction.
+The [generic compression certificate](../../lean/RKCert/ReviewedNative/PolynomialTrackingOutput.lean) and the [literal 23-stage real instance](../../lean/RKCert/ReviewedNative/PolynomialTracking23.lean) are verified on Lean 4.34.1, 4.36.0 and 4.37.1. They prove exact order five, failure of order six and the full scalar stage equations with exact polynomial tracking. The scoped optimality proof remains a written exact-arithmetic argument.
 
 ## Noncommuting matrix damping and polynomial nonlinear residuals
 

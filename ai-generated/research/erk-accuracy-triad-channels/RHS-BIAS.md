@@ -833,8 +833,7 @@ a contradiction. The argument uses ordered-field structure,
 not real completeness, nor positivity of the quadrature weights.
 Together with the ordinary Vandermonde bound, it matches the
 upper bound for p=3 to 6 and arbitrary r≥0 over real closed
-fields. This stronger lower is written; Lean verification remains
-pending.
+fields. This [stronger lower](../../lean/RKCert/ReviewedNative/PolynomialTrackingTerminalCubic.lean), including the Newton identities and terminal moment bridge, is verified in Lean 4.37.1. Compatibility rechecks on older versions are pending.
 
 The [exact replay](picard-terminal-quadrature.py) solves the
 rational orthogonality equations and checks real squarefree

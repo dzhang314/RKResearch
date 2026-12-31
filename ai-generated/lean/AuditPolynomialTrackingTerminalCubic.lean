@@ -1,0 +1,10 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingTerminalCubic
+open RKResearch.Certified.PolynomialTracking
+#print axioms cubic_powerSum_bound
+#print axioms cubic_coeff_obstruction
+#print axioms reciprocal_newton123
+#print axioms reciprocal_no_cubic
+#print axioms reciprocal_terminal_equations
+#print axioms terminal_exclude_boundary
+#print axioms terminal_cubic_lower

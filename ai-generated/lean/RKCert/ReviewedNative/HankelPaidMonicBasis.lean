@@ -93,6 +93,70 @@ theorem rank_pairGram_of_monic_degrees {n : ℕ} (J : K[X] →ₗ[K] K)
   rw [both,Matrix.rank_mul_eq_left_of_det_ne_zero U _ nd,
     Matrix.rank_mul_eq_right_of_det_ne_zero Uᵀ _ ndt]
 
+/-- Monomial tests determine all tests below the same degree cutoff.
+This is a linearity fact, not a positivity assumption. -/
+theorem orthogonal_of_monomials (J : K[X] →ₗ[K] K) (P : K[X]) (d : ℕ)
+    (h : ∀ k<d, J (X^k*P)=0) :
+    ∀ Q : K[X], Q.natDegree<d → J (P*Q)=0 := by
+  intro Q hQ
+  rw [mul_comm P Q,coeff_expansion hQ,Finset.sum_mul,map_sum]
+  apply Finset.sum_eq_zero
+  intro j _
+  rw [mul_assoc,← Polynomial.smul_eq_C_mul,map_smul,h _ j.isLt,smul_zero]
+
+/-- Strict positivity on squares of degree below d makes the leading
+Hankel matrix nonsingular, independently of all subsequent moments. -/
+theorem det_ne_zero_of_square_pos [LinearOrder K] [IsStrictOrderedRing K]
+    (J : K[X] →ₗ[K] K) (d : ℕ)
+    (pos : ∀ Q : K[X], Q ≠ 0 → Q.natDegree<d → 0 < J (Q^2)) :
+    (hankel J d).det ≠ 0 := by
+  apply IsUnit.ne_zero
+  apply (Matrix.isUnit_iff_isUnit_det _).mp
+  apply Matrix.mulVec_injective_iff_isUnit.mp
+  intro a b hab
+  let u := a-b
+  have hu : hankel J d *ᵥ u=0 := by
+    rw [show u=a-b from rfl,Matrix.mulVec_sub,hab,sub_self]
+  by_contra hne
+  let Q : K[X] := ∑ j : Fin d, C (u j)*X^j.val
+  have qmem : Q ∈ degreeLT K d := by
+    apply (degreeLT K d).sum_mem
+    intro j _
+    simpa only [C_mul_X_pow_eq_monomial] using monomial_coe_mem_degreeLT j (u j)
+  have hq (j : Fin d) : Q.coeff j.val = u j := by
+    change (∑ i : Fin d, C (u i)*X^i.val).coeff j.val = u j
+    rw [Polynomial.finsetSum_coeff,Finset.sum_eq_single j]
+    · simp [coeff_C_mul_X_pow]
+    · intro i _ hij
+      simp [coeff_C_mul_X_pow,show j.val ≠ i.val from fun h=>hij (Fin.ext h.symm)]
+    · simp
+  have hQ : Q ≠ 0 := by
+    intro h
+    apply hne
+    funext j
+    have hh := hq j
+    rw [h,coeff_zero] at hh
+    exact sub_eq_zero.mp hh.symm
+  have qd : Q.natDegree<d := by
+    have hd := mem_degreeLT.mp qmem
+    rw [degree_eq_natDegree hQ] at hd
+    exact_mod_cast hd
+  have ort (k : ℕ) (hk : k<d) : J (X^k*Q)=0 := by
+    let i : Fin d := ⟨k,hk⟩
+    have e : (∑ j : Fin d, J (X^k*(C (u j)*X^j.val))) = (hankel J d *ᵥ u) i := by
+      rw [Matrix.mulVec,dotProduct]
+      apply Finset.sum_congr rfl
+      intro j _
+      have form : (X:K[X])^k*(C (u j)*X^j.val)=C (u j)*X^(k+j.val) := by
+        rw [pow_add]; ac_rfl
+      rw [form,←Polynomial.smul_eq_C_mul,map_smul,smul_eq_mul,hankel_apply]
+      change u j * J (X^(k+j.val))=J (X^(k+j.val))*u j
+      exact mul_comm _ _
+    rw [show X^k*Q=∑ j : Fin d,(X:K[X])^k*(C (u j)*X^j.val) by simp [Q,Finset.mul_sum],map_sum,e,congrFun hu i]
+    rfl
+  have zero := orthogonal_of_monomials J Q d ort Q qd
+  exact (ne_of_gt (pos Q hQ qd)) (by simpa only [pow_two] using zero)
+
 /-- Solve only the paid ordinary leading block, with a prescribed monic
 term X^r. At r=0 this is its empty-system interpretation. -/
 theorem exists_monic_residual (J : K[X] →ₗ[K] K) {r : ℕ}

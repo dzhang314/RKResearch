@@ -724,6 +724,10 @@ matrix tends to the positive definite Gram matrix for
 largest moment index for μ is 2d−1<p). Hence the system has an
 invertible matrix for sufficiently large T, and its solution
 converges coefficientwise to a monic polynomial P.
+The limiting Gram positivity, nonsingularity, and monic-polynomial
+existence are formalized algebraically (using the existing unit-beta
+square mass and Hankel residual solver) in
+[PolynomialTrackingTerminalGram](../../lean/RKCert/ReviewedNative/PolynomialTrackingTerminalGram.lean).
 
 The limiting polynomial P is orthogonal to all polynomials of
 degree below d for the truncated functional

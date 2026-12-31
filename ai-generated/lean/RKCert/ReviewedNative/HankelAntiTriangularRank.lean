@@ -49,7 +49,10 @@ theorem rank_fromBlocks_zero_cross {ι κ : Type*} [Fintype ι] [Fintype κ]
       LinearEquiv.range, Submodule.map_top]
     change (A.mulVecLin.prodMap B.mulVecLin).range = _
     exact LinearMap.range_prodMap _ _
-  change finrank K M.range = finrank K A.mulVecLin.range + finrank K B.mulVecLin.range
+  first
+  | change finrank K M.range = finrank K A.mulVecLin.range + finrank K B.mulVecLin.range
+  | simp only [← Matrix.finrank_range_mulVecLin]
+    change finrank K M.range = finrank K A.mulVecLin.range + finrank K B.mulVecLin.range
   rw [← e.finrank_map_eq M.range, ran,
     (Submodule.prodEquiv A.mulVecLin.range B.mulVecLin.range).finrank_eq, Module.finrank_prod]
 

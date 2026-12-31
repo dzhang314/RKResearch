@@ -493,3 +493,77 @@ census entries. They reinforce the exact Palm cancellation
 counterexample: global minimization of a mathematically natural
 unsigned norm is not the same as minimizing application error.
 The [records](output-probe.json) retain individual errors.
+
+## Exact cancellation-constrained Pareto frontier
+
+The preceding 13-stage order-four example admits an exact full
+two-objective frontier. Minimize the squared principal norm and
+the output L1 norm together, using the same fixed stage matrix.
+For either normalization, divide the squared principal norm by
+the best parent's squared norm (a positive scale that does not
+change the Pareto set). For each \(\lambda\ge0\) solve
+\[
+\min_{\mathbf b\text{ of order }4}
+\tfrac12\,\mathbf w^{\mathsf T}G_5\mathbf w+
+\lambda\|\mathbf b\|_1.
+\tag{12}
+\]
+The Gram is understood to have the above positive scale.
+In this example \(N^{\mathsf T}HN\) is positive definite,
+so every penalized optimum is unique.
+
+On a face with a fixed set of zero coefficients and fixed signs
+of the others, the stationarity equations are linear in the
+output coordinates, the multipliers on the zero coefficients,
+and \(\lambda\). Thus the optimum is affine in \(\lambda\)
+until a sign or subgradient inequality becomes tight. At a
+zero coefficient the subgradient contribution must lie in
+\([-\lambda,\lambda]\); at nonzero coefficients it is
+\(\lambda\operatorname{sign}(b_i)\). These conditions suffice
+for global optimality by convexity. The replay projects the
+small rational multiplier polyhedron onto the parameter by
+Fourier–Motzkin elimination, allowing dependent zero-coordinate
+constraints. Floating-point optimization only proposes faces;
+all accepted intervals have rational certificates. The affine
+stationarity and sign inequalities checked at the endpoints
+therefore establish optimality everywhere on each interval.
+
+The [full certificate](pareto-output.json) has 20 intervals for
+unscaled and 16 for conventional normalization, covering the
+entire nonnegative parameter ray. The final interval in each
+case is constant with nonnegative output weights and L1 norm 1.
+The Pareto frontier is obtained from these affine outputs:
+L1 is affine within each face and squared truncation error
+quadratic. Convexity gives all nondominated points by supporting
+weighted sums, including the nonnegative endpoint. Reproduce
+the search with `python pareto_output.py`, or check the stored
+exact certificates without any floating-point face search
+using `python pareto_output.py --verify`.
+
+| Output L1 budget | Unscaled squared norm / best parent | Conventional |
+|---:|---:|---:|
+| 1 | 0.978206 | 0.936256 |
+| 2 | 0.964059 | 0.878126 |
+| 4 | 0.959717 | 0.876161 |
+| Unconstrained | 0.955194 | 0.875295 |
+
+With budget 4, about 90% of the potential unscaled *squared*
+norm reduction and 99% of the conventional reduction survive,
+without increasing the output L1 norm to 127 or 78. This is
+a fixed-matrix optimization statement, not a global frontier
+over all stage matrices or a guarantee on ODE error.
+
+The [precision probe](pareto_probe.py) compares four budgets
+on eight exact-flow examples at a single dyadic step size,
+with dyadic initial states and nearest-even stored rational
+coefficients. It separates coefficient-only, arithmetic-only
+and combined error relative to a 256-bit reference execution.
+At 24-bit significand precision, median combined deviation
+for the unscaled optimum is 1.30e-7 unconstrained versus
+2.31e-9 at budget 4; the conventional figures are 7.91e-8
+versus 4.70e-9. These 192 one-step comparisons are deliberately
+small controlled probes, not universal rankings or additional
+ODE census credit. See [exact budget points and numerical
+records](pareto-probe.json). Both the analytic frontier and
+precision data favor controlling cancellation separately,
+rather than optimizing a single principal norm in isolation.

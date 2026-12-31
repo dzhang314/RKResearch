@@ -789,6 +789,53 @@ applies to r=1 with p even. In these cases the terminal-node
 upper bound is optimal at every p≥3; this does not assert
 optimal total stage count.
 
+**A stronger bound over ordered fields.** For p≥5 the number n
+of nonzero terminal nodes is at least r+3, so the construction
+is optimal for all r at p=3,4,5,6.
+
+Indeed, suppose n=r+2, the boundary case of the Vandermonde bound.
+The nodal polynomial including the origin is proportional to
+\(XR(X)\), where normalize
+\[
+R(X)=\prod_{i=1}^{n}(1-y_iX)
+    =1-aX-bX^2-cX^3+\cdots,
+\qquad y_i=1/x_i.
+\]
+The moments imply \(\mu(X^{j+1}R)=0\) for every j from 0 to
+p−3, since the degree is at most M. The last three such equations
+are triangular and give
+\[
+a=\frac{p}{p-1},\qquad
+b=\frac{p}{(p-2)(p-1)^2},\qquad
+c=\frac{p(p^2-p+2)}{(p-3)(p-2)(p-1)^3}.
+\]
+All three are positive and \(ac>b^2\), by direct comparison.
+(The identity remains valid when n<3 by taking missing
+coefficients to be zero, which is already a contradiction.)
+Newton's identities give
+\[
+S_2\coloneqq\sum_i y_i^2=a^2+2b,\qquad
+S_3\coloneqq\sum_i y_i^3=a^3+3ab+3c.
+\]
+But
+\[
+S_3>S_2(a+b/a),\qquad (a+b/a)^2\ge S_2.
+\]
+The first inequality follows from \(ac>b^2\): the right hand
+side of the first inequality is \(a^3+3ab+2b^2/a\).
+Consequently \(S_3^2>S_2^3\). For actual real reciprocals,
+Cauchy–Schwarz and the nonnegative cross terms in \(S_2^2\)
+give
+\[
+S_3^2\le S_2\sum_i y_i^4\le S_2^3,
+\]
+a contradiction. The argument uses ordered-field structure,
+not real completeness, nor positivity of the quadrature weights.
+Together with the ordinary Vandermonde bound, it matches the
+upper bound for p=3 to 6 and arbitrary r≥0 over real closed
+fields. This stronger lower is written; Lean verification remains
+pending.
+
 The [exact replay](picard-terminal-quadrature.py) solves the
 rational orthogonality equations and checks real squarefree
 roots using Sturm counts, including distinctness from all

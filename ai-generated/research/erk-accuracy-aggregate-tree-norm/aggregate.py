@@ -61,7 +61,7 @@ def admitted(t,cap,nonautonomous=False):
             (sum(bool(u) if nonautonomous else 1 for u in t)<=cap
              and all(admitted(u,cap,nonautonomous) for u in t)))
 
-def aggregate(A,b,N,scaled,cap=None,nonautonomous=False):
+def aggregate(A,b,N,scaled,cap=None,nonautonomous=False,grams=None):
     """Exact integral recurrence; cap=None unrestricted, else state degree."""
     A=[[Q(x) for x in row] for row in A];b=list(map(Q,b))
     D=lcm(*(x.denominator for row in A for x in row),*(x.denominator for x in b))
@@ -118,6 +118,8 @@ def aggregate(A,b,N,scaled,cap=None,nonautonomous=False):
         energy=w@gram@w
         assert energy>=0
         norms.append(Q(energy,D**(2*n)*(fact[n]**2 if scaled else 1)))
+        if grams is not None:
+            grams[n]=(gram,D**(2*(n-1))*(fact[n]**2 if scaled else 1))
         if n==N:break
         L=extra[n];j=charge(n)
         if j<=budget:L[j]+=n*left(left(gram).T).T

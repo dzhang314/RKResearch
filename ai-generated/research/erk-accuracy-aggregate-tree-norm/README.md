@@ -392,3 +392,104 @@ sequences vanish. The full computation takes roughly 78 and
 respectively, on the test machine. This directly tests the
 35,221,832-tree principal grade on an actual order-20 method,
 rather than on a low-order tableau evaluated at high grade.
+
+## Globally optimal output weights for a fixed stage matrix
+
+The aggregate matrices are useful beyond evaluating individual
+tableaux. Fix \(A\) and allow the output vector \(\mathbf b\)
+to vary while requiring order \(p\). Let \(G_n\) be the
+augmented Gram matrix in (2), and use the unscaled or
+conventional normalization. For any positive numbers
+\(a_1,\ldots,a_p\), put
+\[
+P\coloneqq\sum_{n=1}^p a_nG_n.
+\tag{9}
+\]
+Because these are sums of outer products, the order conditions
+are equivalent to
+\[
+P\begin{pmatrix}\mathbf b\\-1\end{pmatrix}=0.
+\tag{10}
+\]
+This equivalence holds over the reals; rational input permits
+exact rational linear algebra. It follows directly by evaluating
+the quadratic form of (9), which is a sum of nonnegative squares.
+The positive factors \(a_n\) can be the integral normalizations
+above, so no large rational matrix need be formed.
+
+If the system is consistent, write its solutions as
+\(\mathbf b=\mathbf b_0+N\mathbf z\), where the columns of \(N\)
+form a basis of its homogeneous solution space. Partition
+\[
+G_{p+1}=\begin{pmatrix}H&\mathbf v\\
+\mathbf v^{\mathsf T}&c\end{pmatrix}.
+\]
+The globally minimizing squared principal norm over these
+weights is the solution of the elementary linear system
+\[
+N^{\mathsf T}HN\mathbf z
+=N^{\mathsf T}(\mathbf v-H\mathbf b_0).
+\tag{11}
+\]
+Indeed the quadratic objective is convex, being a sum of
+squares. Equivalently (11) is the normal equation for the
+least-squares problem on the principal residual vector.
+It is always consistent, even if the minimizer is not
+unique. Every solution minimizes the objective globally;
+there is no nonlinear optimization or branch and bound.
+For rational \(A\) a rational minimizer exists.
+Among nonunique minimizers the implementation optionally
+chooses the unique one of smallest Euclidean output norm
+by a second exact least-squares calculation on the nullspace.
+This tie-breaker is not asserted to optimize roundoff.
+
+The [optimizer](optimize_output.py) exposes the shared integral
+Gram recurrence, uses a fraction-free integer nullspace and
+solves (11) exactly. It also compares the unrestricted output
+with the best affine blend of parent output vectors, using the
+same formula on their affine span. Independent stage blocks
+are merged at the shared origin. The input stage matrix
+is held fixed throughout: this is not global optimization
+over the full RK method variety.
+
+| Fixed matrix | Stages | Feasible output dimension | Optimal L2 / best parent, unscaled | Conventional |
+|---|---:|---:|---:|---:|
+| RK4 and 3/8 | 7 | 1 | 0.9893 | 0.9820 |
+| Three published order-six parents | 22 | 5 | 0.4966 | 0.7084 |
+| Four order-four parents | 13 | 5 | 0.9773 | 0.9356 |
+| Shanks order-eight | 12 | 0 | 1 | 1 |
+
+The order-six case has a three-dimensional flat minimizer
+surface for either normalization, and the minimum is already
+attained by affine blending. The four-parent order-four case
+has a unique minimizer, and unrestricted output improves
+on the best blend, but at substantial cost: its output L1
+norm is about 127.3 (unscaled optimum) or 77.8 (conventional),
+versus 1 for each parent. This cautions against minimizing
+a single error norm, particularly without a cancellation
+constraint. The optional order-12 Euler-extrapolation
+replay (`python optimize_output.py --extrap12`) has no
+output freedom at all, by the unscaled order Gram.
+Its [kernel result](output-unique-p12.json) applies to both
+normalizations because the order equations are identical.
+
+All displayed optimizers through order eight were checked by
+independent direct principal-tree summation, and satisfy the
+lower-order conditions by the exact kernel criterion.
+The [exact optimizer records](output-optimization.json)
+preserve the rational weights and squared norms.
+
+A small [exact-flow one-step probe](output_probe.py) uses eight
+analytic controls and two dyadic step sizes at 90 decimal
+digits, holding the combined stages fixed. The order-six
+unscaled optimum beats the best parent on 4 of 16 comparisons
+(and loses 12); the conventional optimum wins 5 and loses 11.
+The four-parent order-four optima win none, tie six and lose ten.
+The RK4/3/8 blends win none either. The unchanged Shanks
+output ties every comparison. These are local truncation
+comparisons against the *best* parent on each problem, not
+equal-RHS-cost comparisons or additional independent ODE
+census entries. They reinforce the exact Palm cancellation
+counterexample: global minimization of a mathematically natural
+unsigned norm is not the same as minimizing application error.
+The [records](output-probe.json) retain individual errors.

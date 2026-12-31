@@ -81,4 +81,84 @@ theorem preserve_brackets {ι : Type*} [Finite ι] {Y : Type*} [TopologicalSpace
   · intro i
     exact ⟨(hf i).1,(hf i).2,fun h=>nozero i (h ▸ (hf i).1)⟩
 
+private theorem finite_positive_lower {ι : Type*} [Finite ι] (f : ι→ℝ)
+    (hf : ∀ i,0<f i) : ∃ ε>0,∀ i,ε≤f i := by
+  classical
+  letI := Fintype.ofFinite ι
+  let s : Finset ℝ := insert 1 (Finset.univ.image f)
+  have hs : s.Nonempty := ⟨1,Finset.mem_insert_self _ _⟩
+  have hpos (z : ℝ) (hz : z∈s) : 0<z := by
+    rcases Finset.mem_insert.mp hz with h | h
+    · rw [h]; norm_num
+    · obtain ⟨i,_,rfl⟩ := Finset.mem_image.mp h
+      exact hf i
+  refine ⟨s.min' hs,hpos _ (Finset.min'_mem _ _),?_⟩
+  intro i
+  exact Finset.min'_le _ _ (Finset.mem_insert_of_mem (Finset.mem_image.mpr ⟨i,Finset.mem_univ _,rfl⟩))
+
+/-- All simple nonzero roots in an injective finite family admit
+pairwise disjoint brackets which avoid zero. -/
+theorem finite_simple_brackets {ι : Type*} [Finite ι] (P : ℝ[X])
+    (hp : P≠0) (hn : P.roots.Nodup) (r : ι→ℝ)
+    (hi : Function.Injective r) (hr : ∀ i,P.IsRoot (r i))
+    (h0 : ∀ i,r i≠0) :
+    ∃ ε>0, (∀ i,P.eval (r i-ε)*P.eval (r i+ε)<0) ∧
+      (∀ i, (0:ℝ)∉Ioo (r i-ε) (r i+ε)) ∧
+      (∀ i j,i≠j→Disjoint (Ioo (r i-ε) (r i+ε)) (Ioo (r j-ε) (r j+ε))) := by
+  classical
+  choose δ hδ hs using fun i => simple_root_bracket P hp hn (r i) (hr i)
+  obtain ⟨a,ha,ha'⟩ := finite_positive_lower δ hδ
+  obtain ⟨b,hb,hb'⟩ := finite_positive_lower (fun i => |r i|) (fun i=>abs_pos.mpr (h0 i))
+  let dist : ι×ι→ℝ := fun ij => if ij.1=ij.2 then 1 else |r ij.1-r ij.2|
+  have hdist (ij : ι×ι) : 0<dist ij := by
+    unfold dist
+    split
+    · norm_num
+    · exact abs_pos.mpr (sub_ne_zero.mpr (fun h=> ‹ij.1≠ij.2› (hi h)))
+  obtain ⟨c,hc,hc'⟩ := finite_positive_lower dist hdist
+  let ε := min a (min b c)/3
+  have he : 0<ε := div_pos (lt_min ha (lt_min hb hc)) (by norm_num)
+  have hεa : ε<a := by
+    dsimp [ε]; linarith [min_le_left a (min b c)]
+  have hεb : ε<b := by
+    dsimp [ε]; linarith [(min_le_right a (min b c)).trans (min_le_left b c)]
+  have hεc : 2*ε<c := by
+    dsimp [ε]; linarith [(min_le_right a (min b c)).trans (min_le_right b c)]
+  refine ⟨ε,he,?_,?_,?_⟩
+  · intro i
+    have hh := hεa.trans_le (ha' i)
+    exact hs i _ _ (by linarith) (by linarith) (by linarith) (by linarith)
+  · intro i h
+    have hh := hεb.trans_le (hb' i)
+    have hz := h.1
+    have hz' := h.2
+    rcases le_or_gt 0 (r i) with h | h
+    · rw [abs_of_nonneg h] at hh; linarith
+    · rw [abs_of_neg h] at hh; linarith
+  · intro i j hij
+    apply Set.disjoint_left.mpr
+    intro z hzi hzj
+    have hh := hc' (i,j)
+    simp [dist,hij] at hh
+    have ha1 := hzi.1
+    have ha2 := hzi.2
+    have hb1 := hzj.1
+    have hb2 := hzj.2
+    rcases le_or_gt 0 (r i-r j) with h | h
+    · rw [abs_of_nonneg h] at hh; linarith
+    · rw [abs_of_neg h] at hh; linarith
+
+/-- All roots of a finite simple nonzero real family survive perturbation
+inside fixed bounded intervals. -/
+theorem preserve_simple_roots {ι : Type*} [Finite ι] {Y : Type*} [TopologicalSpace Y]
+    (P : Y→ℝ[X]) (y : Y) (r : ι→ℝ)
+    (hp : P y≠0) (hn : (P y).roots.Nodup)
+    (hi : Function.Injective r) (hr : ∀ i,(P y).IsRoot (r i)) (h0 : ∀ i,r i≠0)
+    (hc : ∀ x : ℝ,ContinuousAt (fun t => (P t).eval x) y) :
+    ∃ ε>0, ∀ᶠ t in 𝓝 y, ∃ f : ι→ℝ, Function.Injective f ∧
+      ∀ i, f i∈Ioo (r i-ε) (r i+ε) ∧ (P t).IsRoot (f i) ∧ f i≠0 := by
+  obtain ⟨ε,hε,hs,hz,hd⟩ := finite_simple_brackets (P y) hp hn r hi hr h0
+  exact ⟨ε,hε,preserve_brackets P y (fun i=>r i-ε) (fun i=>r i+ε)
+    (fun i=>by linarith) hs (fun i=>hc _) (fun i=>hc _) hd hz⟩
+
 end RKCert.ReviewedNative.SimpleRealRootPersistence

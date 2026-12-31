@@ -53,6 +53,29 @@ theorem signed_nodal_annihilation {ι : Type*} {s : Finset ι} {f : ι → K}
   intro i hi
   simp only [eval_mul,Lagrange.eval_nodal_at_node hi,zero_mul,mul_zero]
 
+/-- A monic degree-n polynomial vanishing at n distinct nodes is
+their nodal polynomial. -/
+theorem monic_eq_nodal {ι : Type*} [DecidableEq ι]
+    (s : Finset ι) (v : ι→K) (nodes : Set.InjOn v s) (P : K[X])
+    (hm : P.Monic) (hd : P.natDegree=s.card)
+    (hz : ∀ i∈s, P.eval (v i)=0) :
+    P = Lagrange.nodal s v := by
+  classical
+  let N := Lagrange.nodal s v
+  have nm : N.Monic := Lagrange.nodal_monic
+  have nd : N.natDegree=s.card := Lagrange.natDegree_nodal
+  by_contra hn
+  have hne : P-N≠0 := sub_ne_zero.mpr hn
+  have hdeg : (P-N).degree<P.degree :=
+    degree_sub_lt_left (by rw [degree_eq_natDegree hm.ne_zero,degree_eq_natDegree nm.ne_zero,hd,nd])
+      hm.ne_zero (by rw [hm.leadingCoeff,nm.leadingCoeff])
+  rw [degree_eq_natDegree hne,degree_eq_natDegree hm.ne_zero,hd] at hdeg
+  have hdeg' : (P-N).natDegree<s.card := by exact_mod_cast hdeg
+  have vinj : Function.Injective (fun i : s => v i.val) := fun i j h=>Subtype.ext (nodes i.property j.property h)
+  have hz' (i : s) : (P-N).eval (v i.val)=0 := by
+    rw [eval_sub,hz _ i.property,show N.eval (v i.val)=0 from Lagrange.eval_nodal_at_node i.property,sub_zero]
+  exact hne (eq_zero_of_natDegree_lt_card_of_eval_eq_zero _ vinj hz' (by simpa using hdeg'))
+
 /-- If a marked nodal polynomial factors into the inserted weight and the
 signed support polynomial, the same paid tests give its orthogonality. -/
 theorem marked_nodal_annihilation {ι η : Type*} {s : Finset ι} {t : Finset η}

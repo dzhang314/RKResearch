@@ -1,0 +1,11 @@
+module
+public import RKCert.ReviewedNative.PolynomialTrackingTerminalRealNodes
+open RKCert.ReviewedNative.FiniteGaussianNodalLift
+open RKCert.ReviewedNative.SimpleRealRootPersistence
+open RKResearch.Certified.PolynomialTracking
+#print axioms monic_eq_nodal
+#print axioms finite_simple_brackets
+#print axioms preserve_simple_roots
+#print axioms exists_terminal_real_nodes
+#print axioms terminalWeight_factor
+#print axioms exists_terminal_quadrature

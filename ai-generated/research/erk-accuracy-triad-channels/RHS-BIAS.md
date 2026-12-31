@@ -792,8 +792,14 @@ for any field and cutoff D at least the nodal degree n, cardinal
 quadrature is exact through D if and only if the nodal polynomial
 annihilates monomials of degrees 0 through D−n. The existing
 Gaussian cutoff 2n−1 is now a corollary of the same theorem.
-The existence of the required real split nodal polynomial
-remains a separate, written argument.
+The existence of the required real split nodal polynomial and
+all-order terminal quadrature is now formalized in
+[PolynomialTrackingTerminalRealNodes](../../lean/RKCert/ReviewedNative/PolynomialTrackingTerminalRealNodes.lean).
+The formal proof uses finite sign brackets around the simple nonzero
+limiting roots, transported by continuity of the residual coefficients.
+The remaining separate step is the uniform actual-stage embedding
+of the compressed terminal grid; the algebraic-number and real-closed-field
+transfer arguments above are not yet formalized.
 
 **Lower bounds on the number of nonzero terminal nodes.** Let n
 be the number of distinct nonzero nodes with associated weights.

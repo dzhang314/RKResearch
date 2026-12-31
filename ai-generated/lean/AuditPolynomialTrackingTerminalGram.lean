@@ -9,6 +9,9 @@ open RKResearch.Certified.Graded.HankelPaidMonicBasis
 #print axioms truncMass_eq_mass
 #print axioms truncMass_eq_mass_sub_top
 #print axioms terminal_limit_no_zero_odd
+#print axioms mass_eq_top_of_trunc_zero
+#print axioms terminal_limit_no_zero_even
+#print axioms exists_terminal_limit_nonzero_real
 #print axioms terminal_gram_square_pos
 #print axioms exists_terminal_limit
 #print axioms exists_terminal_limit_real

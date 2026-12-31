@@ -764,7 +764,8 @@ The last truncated equation would give
 The left side equals \(\int_0^1 x^2 R(x)^2\,dx\) by orthogonality.
 This is strictly less than the squared norm of the monic
 polynomial \(x^{d-1}\), namely 1/(2d+1), since d≥2 and
-\(x^{d-1}\) is not orthogonal to 1. Contradiction.
+\(x^{d-1}\) is not orthogonal to 1. Contradiction. Both the odd and even nonzero-root arguments are
+formalized in PolynomialTrackingTerminalGram, without analytic integration.
 
 In either case, isolate the d simple nonzero roots in disjoint
 bounded intervals not containing zero. The signs at their

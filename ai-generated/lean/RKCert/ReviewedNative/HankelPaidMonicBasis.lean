@@ -82,7 +82,9 @@ theorem rank_pairGram_of_monic_degrees {n : ℕ} (J : K[X] →ₗ[K] K)
     change (P i).coeff i.val≠0
     rw [← degree i,coeff_natDegree,(monic i).leadingCoeff]
     exact one_ne_zero
-  have nd : U.det ≠ 0 := (Matrix.IsUpperTriangular.det_ne_zero_iff tri).2 diag
+  have nd : U.det ≠ 0 := by
+    rw [Matrix.det_of_isUpperTriangular tri]
+    exact Finset.prod_ne_zero_iff.mpr (fun i _ => diag i)
   have ndt : Uᵀ.det ≠ 0 := by simpa only [Matrix.det_transpose] using nd
   have left : pairGram J P (purePowers n) = Uᵀ * hankel J n := by
     have h := congrArg Matrix.transpose (pairGram_mul_columns J (purePowers n) P cap)
@@ -163,10 +165,9 @@ theorem exists_monic_residual (J : K[X] →ₗ[K] K) {r : ℕ}
     (h : (hankel J r).det ≠ 0) :
     ∃ B : K[X], B.Monic ∧ B.natDegree=r ∧
       ∀ k<r, J (X^k*B)=0 := by
-  have rank : (hankel J r).rank = Fintype.card (Fin r) :=
-    Matrix.rank_of_det_ne_zero h
+  have unit : IsUnit (hankel J r) := (Matrix.isUnit_iff_isUnit_det _).mpr h.isUnit
   obtain ⟨a,ha⟩ :=
-    ((Matrix.mulVec_surjective_iff_rank_eq_card (M := hankel J r)).mpr rank) (fun i : Fin r => -J (X^(i.val+r)))
+    (Matrix.mulVec_surjective_iff_isUnit.mpr unit) (fun i : Fin r => -J (X^(i.val+r)))
   let low : K[X] := ∑ j : Fin r, C (a j)*X^j.val
   have mem : low ∈ degreeLT K r := by
     apply (degreeLT K r).sum_mem

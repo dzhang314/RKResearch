@@ -38,7 +38,9 @@ theorem det_ne_zero_of_first_antidiagonal {n : ℕ} (M : Matrix (Fin n) (Fin n) 
     rw [Fin.val_rev]
     have hi := i.isLt
     omega
-  have det : N.det ≠ 0 := (Matrix.IsLowerTriangular.det_ne_zero_iff tri).mpr diag
+  have det : N.det ≠ 0 := by
+    rw [Matrix.det_of_isLowerTriangular N tri]
+    exact Finset.prod_ne_zero_iff.mpr (fun i _ => diag i)
   intro bad
   apply det
   change (M.submatrix id Fin.revPerm).det = 0

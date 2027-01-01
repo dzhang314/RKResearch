@@ -109,6 +109,9 @@ grid. It also does not establish a bound for arbitrary ERK methods,
 or for extrapolation with a different sharing architecture.
 
 The generic polynomial dual certificate and shared-stage gap
-inequality are Lean-certified. The Chebyshev argument and asymptotic
-conclusion are written mathematical proofs, with exact rational
+inequality are Lean-certified. The interval and growth bounds for the
+Chebyshev polynomials, together with the generic masked certificate,
+are also Lean-certified in `ExtrapolationChebyshev.lean` over ordered
+fields. The specialization to integer grids and asymptotic conclusion
+are written mathematical proofs, with exact rational
 certificate checks in `midpoint_cancellation_lower.py`.

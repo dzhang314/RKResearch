@@ -7,7 +7,7 @@ def _primitive(v):
     return [a // content for a in v] if content > 1 else v
 
 
-def _rational_rows(vectors):
+def _rational_rows(vectors, keep_witnesses=False):
     """Reduce integer vectors over Q, discarding common factors."""
     def clear(v, w, j):
         # Both pivots are nonzero. Preserve the rational span of v and w.
@@ -27,11 +27,15 @@ def _rational_rows(vectors):
             if w[j]:
                 basis[i] = clear(w, v, j)
         basis[j] = v
+        return True
 
     basis = {}
-    for v in vectors:
-        insert(basis, v)
-    return list(basis.values())
+    witnesses = []
+    for item in vectors:
+        v = item[0] if keep_witnesses else item
+        if insert(basis, v) and keep_witnesses:
+            witnesses.append(item)
+    return witnesses if keep_witnesses else list(basis.values())
 
 
 def _integer_rows(vectors, width, modulus=0):
@@ -61,19 +65,37 @@ def _integer_rows(vectors, width, modulus=0):
     return [v for v in pivots if v is not None]
 
 
-def _graded_bases(order, matrix, denominator, reduce_rows, normalize=lambda v:v):
-    """The common bilinear recurrence, over the chosen coefficient ring."""
+def _graded_bases(order, matrix, denominator, reduce_rows, normalize=lambda v:v,
+                  keep_witnesses=False, counts=None):
+    """The common bilinear recurrence, over the chosen coefficient ring.
+
+    In witness mode the original vector and its tree are retained together.
+    Elimination still uses primitive rational rows, but the recurrence uses
+    the selected actual vectors, not the elimination rows.
+    """
+    def tag(row, tree):
+        return (row, tree) if keep_witnesses else row
+
+    def unpack(item):
+        return item if keep_witnesses else (item, None)
+
     def products(n):
         if n == 1:
-            yield [1]*(len(matrix)+1)
+            yield tag([1]*(len(matrix)+1), ())
         for a in range(1, n):
-            for u in rooted[a]:
-                for w in branches[n-a]:
-                    yield [x*y for x,y in zip(u, w, strict=True)]
+            for left in rooted[a]:
+                u, t = unpack(left)
+                for right in branches[n-a]:
+                    w, child = unpack(right)
+                    if counts is not None:
+                        counts[n] += 1
+                    yield tag([x*y for x,y in zip(u, w, strict=True)],
+                              t+(child,) if keep_witnesses else None)
 
-    def branch(v, n):
+    def branch(item, n):
+        v, t = unpack(item)
         top = [n*sum(a*v[j] for j,a in row) for row in matrix]
-        return normalize(top + [denominator*v[-1]])
+        return tag(normalize(top + [denominator*v[-1]]), t)
 
     rooted, branches = [[]], [[]]
     for n in range(1, order+1):
@@ -82,6 +104,35 @@ def _graded_bases(order, matrix, denominator, reduce_rows, normalize=lambda v:v)
         rooted.append(basis)
         # The image of a generating set generates the image module.
         branches.append([branch(v,n) for v in basis])
+
+
+def tree_witness_bases(order, matrix, denominator, counts=None):
+    """Exact Q grade bases, selecting actual normalized Butcher-tree rows.
+
+    The sparse matrix rows contain (column, integer numerator) pairs
+    for A with common denominator D.
+    An item is (row, tree), with row exactly
+    D^(n-1) * (forestFactorial(tree)*Phi_tree(A), 1).
+    Each tree is a tuple of child trees in the attachment order.
+    """
+    if order < 1 or denominator <= 0:
+        raise ValueError("require positive order and denominator")
+    return _graded_bases(order, matrix, denominator,
+                         lambda rows: _rational_rows(rows, True),
+                         keep_witnesses=True, counts=counts)
+
+
+def constraint_basis(order, matrix, denominator, counts=None):
+    """At most s+1 actual tree equations determine all order-p outputs.
+
+    Each selected row is (D^(n-1)*treeFactorial(t)*Phi_t(A), D^(n-1)).
+    The equation on the physical weights is row[:-1] @ b = row[-1].
+    """
+    def rows():
+        for n, basis in tree_witness_bases(order, matrix, denominator, counts):
+            for v, t in basis:
+                yield ([n*x for x in v[:-1]]+[v[-1]], t)
+    return _rational_rows(rows(), True)
 
 
 def _defect(n, weights, denominator, v):

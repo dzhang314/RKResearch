@@ -642,3 +642,28 @@ finite branch set to the recursive unlabeled rooted-tree Gram matrices,
 including the normalization-specific integer scaling and the executable
 Python implementation, is still established by the written argument
 and exact arithmetic checks above, not by Lean.
+
+### Fixed-stage feasibility via the shared witness basis
+
+The output optimizer now uses the existing
+[division-free augmented-span recurrence](../erk-signed-reverse/AUGMENTED-SPANS.md)
+instead of recovering lower-order feasibility from the sum of Gram
+matrices. The recurrence retains original rooted trees alongside their
+vectors and reduces the resulting equations across all grades. At most
+\(s+1\) actual tree equations determine the output-weight affine space
+for a given stage matrix; an inconsistent system has a witness linear
+combination of these equations. The optimization still uses the
+principal Gram matrix, which retains the multiset magnitudes necessary
+for the Euclidean objective. No assumption that the stage matrix itself
+is known independently of the existence problem is removed.
+
+The four previous optimization cases in both normalizations reproduce
+the same JSON output byte-for-byte. The independent
+`python span_probe.py` replay checks complete direct row spaces, an
+inconsistent order-two control, and the signed reverse 26-stage
+order-twelve construction. The latter needs 1,024 candidate products
+through order twelve (1,572 through order thirteen), with 26 actual
+tree equations in the combined order-twelve basis. Every retained
+feature was independently evaluated. The grade-thirteen tall tree
+has relative defect -3550. This is a compact feasibility certificate,
+not a new stage-count bound or principal-norm algorithm.

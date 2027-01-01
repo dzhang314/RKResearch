@@ -7,6 +7,11 @@ import sympy as S
 from sympy.polys.matrices import DomainMatrix
 import json
 from time import perf_counter
+import sys
+# Share the existing division-free graded span recurrence; do not
+# enumerate trees or recover feasibility from a squared Gram matrix.
+sys.path.insert(0,str(Path(__file__).resolve().parent.parent/"erk-signed-reverse"))
+from augmented_span import constraint_basis
 
 def combine(methods):
     """Independent blocks with the first stage merged; return each old output."""
@@ -49,26 +54,34 @@ def quadratic_optimum(G,b0,N):
         out=out-T*choose_solution(T.T*T,T.T*out)
     return out,len(flat)
 
+def fixed_output_constraints(A,p):
+    """Actual-tree basis of the affine order equations over Q."""
+    D=lcm(*(Q(x).denominator for row in A for x in row))
+    M=[[(j,int(D*Q(x))) for j,x in enumerate(row) if x] for row in A]
+    rows=constraint_basis(p,M,D)
+    # Primitive integer rows avoid giant but irrelevant common factors.
+    raw=[v for v,_ in rows]
+    P=S.Matrix([[x//abs(gcd(*v)) for x in v] for v in raw])
+    return P,[t for _,t in rows]
+
 def optimize(A,parents,p,scaled):
-    s=len(A);grams={}
-    aggregate(A,[0]*s,p+1,scaled,grams=grams)
-    # Every lower-grade Gram has nonnegative quadratic form.
-    # Positive rescaling of each grade preserves the joint kernel.
-    P=matrix(sum((grams[n][0] for n in range(1,p+1)),np.zeros((s+1,s+1),dtype=object)))
-    G=matrix(grams[p+1][0])
-    denominator=grams[p+1][1]
-    # Fraction-free integer nullspace of the full augmented Gram.
-    P=P.applyfunc(int)
-    for i in range(P.rows):
-        g=abs(reduce(gcd,(int(x) for x in P.row(i)),0))
-        if g>1:P[i,:]=P.row(i)/g
+    s=len(A)
+    P,_=fixed_output_constraints(A,p)
+    # Check feasibility before computing the expensive principal Gram.
+    # The last coordinate is the order target, not a squared norm.
     kernel=DomainMatrix.from_Matrix(P).nullspace().to_Matrix()
     vectors=[kernel.row(i).T for i in range(kernel.rows)]
-    k=next(i for i,v in enumerate(vectors) if v[-1]!=0)
+    k=next((i for i,v in enumerate(vectors) if v[-1]!=0),None)
+    if k is None:
+        raise ValueError("no order-p output exists on this stage matrix")
     b0=-vectors[k][:s,0]/vectors[k][-1]
     basis=[v[:s,0]+v[-1]*b0 for i,v in enumerate(vectors) if i!=k]
     N=S.Matrix.hstack(*basis) if basis else S.zeros(s,0)
-    assert P[:,:s]*b0==P[:,s] and P[:,:s]*N==S.zeros(s+1,N.cols)
+    assert P[:,:s]*b0==P[:,s] and P[:,:s]*N==S.zeros(P.rows,N.cols)
+    grams={}
+    aggregate(A,[0]*s,p+1,scaled,grams=grams)
+    G=matrix(grams[p+1][0])
+    denominator=grams[p+1][1]
     full,flat=quadratic_optimum(G,b0,N)
     old=[rational_vec(b) for b in parents]
     assert all(P[:,:s]*b==P[:,s] for b in old+[full])

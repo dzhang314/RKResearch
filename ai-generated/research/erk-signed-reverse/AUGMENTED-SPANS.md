@@ -455,3 +455,29 @@ Smith reduction of the resulting integer system uses only
 invertible row and column operations over every target ring.
 Its diagonal equations test divisibility in the target ring,
 where a rank test over a field would lose that information.
+
+## Retaining actual rooted trees as witnesses
+
+The same recurrence now optionally retains the original tree and its
+integer vector at each successful rational basis insertion
+(`tree_witness_bases`). Internally the elimination rows are still
+primitive integer combinations; the next grade uses the selected
+original vectors. Bilinearity ensures that these generate exactly the
+same rational spaces as the echelon rows. This is not a second order
+verifier or a different normalization.
+
+For each selected tree of grade \(n\), multiply its stage coordinates
+by \(n\), leaving the final coordinate unchanged. A further exact
+basis reduction across all grades through \(p\) gives at most \(s+1\)
+actual tree equations that determine the affine space of admissible
+output weights on the **fixed** stage matrix. If the equations are
+inconsistent, a linear combination of these rows cancels the stage
+coordinates but not the last coordinate. The basis depends on the
+stage matrix; it does not solve for the matrix itself. The same rational
+certificates transfer to ordered fields (indeed any characteristic-zero
+field), while the existing integer module and localization arguments
+remain unchanged. The common recurrence and closure implication are
+already formalized in
+[RootedTreeAugmentedSpan](../../lean/RKCert/ReviewedNative/RootedTreeAugmentedSpan.lean).
+Selection of literal witnesses and the joint rank reduction here are
+exact arithmetic, not new Lean theorems.

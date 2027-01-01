@@ -1,0 +1,10 @@
+module
+import RKCert.ReviewedNative.ReducedTreeTailRigidity
+open RKResearch.Certified.ReducedTreeTailRigidity
+#print axioms positive_moment_block_reduced
+#print axioms reduced_iff_positive_moment_block
+#print axioms moment_comparison
+#print axioms finite_rooted_power_test
+#print axioms tail_rigidity_reduced
+#print axioms one_stage_weight
+#print axioms reduced_iff_tail_rigidity

@@ -217,3 +217,6 @@ truncation direction; output cancellation and work remain distinct.
 
 For an all-order construction with bounded or vanishing output cancellation,
 see [rounded reciprocal grids](BOUNDED-MIDPOINT-GRIDS.md).
+
+For a higher-grade extension of the scalar profile law, see
+[higher error profiles](MIDPOINT-HIGHER-ERROR.md).

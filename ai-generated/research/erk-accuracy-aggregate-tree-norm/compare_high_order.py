@@ -19,7 +19,7 @@ def midpoint_extrapolation(p,js=None):
     ks=[2*j for j in js]
     for k in ks:
         x=Q(1,k*k)
-        w=prod(-Q(1,j*j)/(x-Q(1,j*j)) for j in ks if j!=k)
+        w=Q(prod(-Q(1,j*j)/(x-Q(1,j*j)) for j in ks if j!=k))
         start=len(b)
         prev=[Q(0)]*start
         cur=prev.copy();cur[0]=Q(1,k)

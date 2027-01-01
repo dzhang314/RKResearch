@@ -91,4 +91,24 @@ theorem exists_tableau (hm : 0<m) (j : Fin m→ℕ) (hj : ∀ i,0<j i)
   obtain ⟨w,hw⟩:=moment_weights (K:=K) _ (grid_injective (K:=K) j hi)
   exact ⟨A j,b j w,explicit j,hasOrder hm j w hj hw⟩
 
+/-- The common scalar profile extends through order 2m+2.
+At the next two grades only one additional invariant, the sum of
+the inverse-square nodes, enters. -/
+theorem next_error (hm : 0<m) (t : FiniteRootedTree) (ht : (t.order:ℕ)≤2*m+4) :
+    ∃ u v : K, ((t.order:ℕ)≤2*m+2 → v=0) ∧
+      ((t.order:ℕ)≤2*m → u=0) ∧
+      ∀ (j : Fin m→ℕ) (w : Fin m→K), (∀ i,0<j i) →
+      (∀ k<m, ∑ i, w i*(((2*j i:ℕ):K)⁻¹^2)^k=if k=0 then 1 else 0) →
+      (t.factorial:K)*(b j w ⬝ᵥ Φ t (A j))-1 =
+        -(∏ i,-(((2*j i:ℕ):K)⁻¹^2))*
+          (u+v*∑ i,(((2*j i:ℕ):K)⁻¹^2)) := by
+  obtain ⟨P,hP,h0,hval⟩ := MidpointInverseSquare.tableau_profile (K:=K) t
+  refine ⟨P.coeff m,P.coeff (m+1),fun h=>coeff_eq_zero_of_natDegree_lt (by omega),
+    fun h=>coeff_eq_zero_of_natDegree_lt (by omega),?_⟩
+  intro j w hj hw
+  rw [elementary]
+  simp_rw [fun i=>hval (j i) (hj i)]
+  rw [← h0]
+  exact ExtrapolationPrincipalMoment.polynomial_error_next m hm _ _ P (by omega) hw
+
 end RKResearch.Certified.MidpointExtrapolationTableau

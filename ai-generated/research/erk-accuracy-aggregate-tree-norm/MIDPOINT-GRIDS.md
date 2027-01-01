@@ -113,9 +113,15 @@ desired opposite parity. The anchored-lift theorem additionally
 fixes either the value at zero or the value at one (the latter
 equals \(f(0)/2\)); for even output parity it assumes \(f(0)=0\).
 These are precisely the two anchors in (1), with \(f=2V_t\).
-This proves the polynomial lifting and anchoring step; the
-tree-recursive induction and actual tableau endpoint bridge above
-are not yet Lean-formalized.
+The subsequent module `RKCert/ReviewedNative/MidpointTreeProfile.lean`
+absorbs the forest factorial into the weight vector and the tree
+factorial into its primitive, so that every top coefficient is one.
+It proves the two parity-subsequence polynomial profiles inductively
+for every `RKResearch.FiniteRootedTree`, and the degree, parity,
+leading coefficient, and zero constant of the smoothed endpoint
+numerator. These statements are verified on Lean 4.34.1, 4.36.0,
+and 4.37.1. The bridge from the literal RK matrix to these recursive
+sequences and the inverse-square substitution remain to be formalized.
 
 ## Exact output cancellation frontier
 

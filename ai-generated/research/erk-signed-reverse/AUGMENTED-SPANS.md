@@ -481,3 +481,36 @@ already formalized in
 [RootedTreeAugmentedSpan](../../lean/RKCert/ReviewedNative/RootedTreeAugmentedSpan.lean).
 Selection of literal witnesses and the joint rank reduction here are
 exact arithmetic, not new Lean theorems.
+
+### A general fixed-stage alternative in Lean
+
+The [fixed-stage feasibility module](../../lean/RKCert/ReviewedNative/FixedStageFeasibility.lean)
+extends the existing augmented-span core. For any fixed matrix \(A\)
+and order \(p\), form the span of the augmented vectors
+\[
+  (t!\boldsymbol\Phi_t(A),1),\qquad |t|\le p.
+\]
+An order-p output exists if and only if this span does not contain
+\((\mathbf0,1)\). The forward implication is valid over every
+nonzero commutative ring. Over a field, the converse follows by
+separating that vector from the span using a linear functional;
+normalizing its last coordinate then produces the output vector.
+The use of the factorial-scaled row needs no invertibility assumption.
+
+A basis chosen from the augmented vectors has at most \(s+1\)
+elements. If a feasible output exists, the stage projection is injective
+on the span, so the bound improves to \(s\). Lean therefore proves:
+
+- at most \(s\) actual rooted-tree conditions characterize **every**
+  feasible output on a fixed stage matrix that admits order \(p\);
+- if no such output exists, at most \(s+1\) actual rooted-tree
+  conditions have a linear combination with vanishing stage vector
+  and last coordinate one.
+
+These statements hold over all fields, including positive
+characteristic. The field assumption is used in dual separation and
+basis selection, not in the inconsistent-row obstruction. The
+[ten-entry audit](../../lean/AuditFixedStageFeasibility.lean) checks the
+alternative, the finite witnesses, and the sharper feasible rank.
+The theorem does not choose the stage matrix or solve its nonlinear
+existence problem.

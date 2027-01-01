@@ -150,3 +150,6 @@ are Lean-certified;
 the estimates in this note are a written mathematical argument
 with exact arithmetic checks, not a Lean certification of the
 asymptotic inequalities. No novelty claim is made.
+
+See also [uniform perturbation bounds](MIDPOINT-AMPLIFICATION.md) for
+control of stage-error propagation on these grids.

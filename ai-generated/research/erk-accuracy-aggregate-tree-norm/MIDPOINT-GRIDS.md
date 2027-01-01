@@ -96,6 +96,27 @@ coefficient of \(X^m\) in \(P_t\); its sign, symmetry scaling,
 and tree factorial are unchanged by the grid. This proves the
 whole-profile statement.
 
+## Formalized polynomial step
+
+`RKCert/ReviewedNative/CentralDifference.lean` proves the following
+polynomial lemmas over every characteristic-zero field. For
+\(Dg(X)=g(X+1)-g(X-1)\), the coefficient of degree \(n\) in
+\(D(X^{n+1})\) is \(2(n+1)\), and all higher coefficients vanish.
+Induction on degree therefore gives a lift \(Dg=f\) of degree at most
+\(n+1\) with coefficient \(f_n/(2(n+1))\) at degree \(n+1\).
+If \(f\) has parity \((-1)^n\), the projection
+\[
+ \frac{g(X)+(-1)^{n+1}g(-X)}2
+\]
+preserves both the difference and the top coefficient and gives the
+desired opposite parity. The anchored-lift theorem additionally
+fixes either the value at zero or the value at one (the latter
+equals \(f(0)/2\)); for even output parity it assumes \(f(0)=0\).
+These are precisely the two anchors in (1), with \(f=2V_t\).
+This proves the polynomial lifting and anchoring step; the
+tree-recursive induction and actual tableau endpoint bridge above
+are not yet Lean-formalized.
+
 ## Exact output cancellation frontier
 
 Write \(k_i=2j_i\), with distinct increasing positive integers

@@ -9,11 +9,14 @@ import gzip
 def dump_panel(path,data):
     path.write_bytes(gzip.compress((json.dumps(data,indent=2)+"\n").encode(),mtime=0))
 
-def midpoint_extrapolation(p):
+def midpoint_extrapolation(p,js=None):
     assert p>=2 and p%2==0
     # Even modified-midpoint paths, endpoint smoothing, then
     # polynomial extrapolation in squared reciprocal substep count.
-    A=[[]];b=[Q(0)];ks=list(range(2,p+1,2))
+    A=[[]];b=[Q(0)]
+    js=tuple(range(1,p//2+1)) if js is None else tuple(js)
+    assert len(js)==p//2 and all(j>0 for j in js) and len(set(js))==len(js)
+    ks=[2*j for j in js]
     for k in ks:
         x=Q(1,k*k)
         w=prod(-Q(1,j*j)/(x-Q(1,j*j)) for j in ks if j!=k)

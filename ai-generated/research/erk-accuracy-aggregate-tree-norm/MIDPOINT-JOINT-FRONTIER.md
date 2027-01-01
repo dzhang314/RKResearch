@@ -116,3 +116,6 @@ truncation and cancellation measures give substantively different
 directions of improvement. Neither should replace the other.
 The search does not optimize stability regions, stage count over
 unrestricted RK methods, ODE-specific cost, or implementations.
+
+[Separate storage and arithmetic error channels](MIDPOINT-STORAGE.md)
+are analyzed on the same 900 cases.

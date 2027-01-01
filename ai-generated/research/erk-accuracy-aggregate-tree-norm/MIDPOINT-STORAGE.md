@@ -104,3 +104,6 @@ to all RK constructors, ODE applications or arithmetic implementations.
 The data include the same methods and problems across precisions,
 not 900 independent systems. Reproduction:
 `midpoint_storage_probe.py` and `midpoint_storage_analysis.py`.
+
+[Anchored storage correction](MIDPOINT-ANCHORED.md) removes the first
+residual and tests the remaining error channels on this panel.

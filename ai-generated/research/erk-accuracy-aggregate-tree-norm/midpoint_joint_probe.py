@@ -26,7 +26,7 @@ def prepare(A,b,q,storage):
         bb=[cast(stored(x,q) if storage else x) for x in b]
         return ([[(j,cast(x)) for j,x in row] for row in aa],c,bb)
 
-def solve_prepared(data,sys,T,N,q):
+def solve_prepared(data,sys,T,N,q,anchor=False):
     aa,c,bb=data
     with mp.workprec(q):
         name,y0,f,exact=sys
@@ -36,7 +36,10 @@ def solve_prepared(data,sys,T,N,q):
             for i,row in enumerate(aa):
                 Y=[z+h*sum(a*k[j][d] for j,a in row) for d,z in enumerate(y)]
                 k.append(f((n+c[i])*h,Y))
-            y=[z+h*sum(w*v[d] for w,v in zip(bb,k)) for d,z in enumerate(y)]
+            if anchor:
+                y=[z+h*(k[0][d]+sum(w*(v[d]-k[0][d]) for w,v in zip(bb[1:],k[1:]))) for d,z in enumerate(y)]
+            else:
+                y=[z+h*sum(w*v[d] for w,v in zip(bb,k)) for d,z in enumerate(y)]
         assert all(mp.isfinite(x) for x in y)
         return y
 

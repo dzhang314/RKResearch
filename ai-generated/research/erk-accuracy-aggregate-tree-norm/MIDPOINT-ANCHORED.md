@@ -104,3 +104,7 @@ The experiment extends earlier implementation tests to a
 higher-order and higher-cancellation constructor family. It is
 not a claim of universal arithmetic improvement. Reproduce
 with `midpoint_anchor_probe.py` and `midpoint_anchor_analysis.py`.
+
+The [signed forcing and clock controls](STORAGE-CLOCK-CONTROLS.md)
+give an exact binary24 ranking reversal outside the midpoint family,
+including a case where anchoring worsens storage-only endpoint error.

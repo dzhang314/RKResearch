@@ -14,3 +14,4 @@ open RKResearch.Certified.FixedStageLeastSquares
 #print axioms row_stationarity
 #print axioms treeWeightMap_rows
 #print axioms rk_budget_optimal
+#print axioms rat_rk_budget_optimal

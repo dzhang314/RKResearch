@@ -3,6 +3,7 @@ public import RKResearch.OrderConditions
 public import Mathlib.Algebra.Module.LinearMap.Basic
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.Order.Ring.Abs
+public import Mathlib.Data.Rat.Cast.Order
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
@@ -221,6 +222,42 @@ theorem rk_budget_optimal (A : Matrix ι ι K) (ts : τ → FiniteRootedTree)
     (fun j i => ((us j).factorial : K)*Φ (us j) A i)
     (fun t => treeWeightMap A ts w x t-r t) d (y-x) m hrow hz'
   simpa only [treeWeightMap_rows (b:=y-x),Pi.sub_apply] using hstat
+
+/-- Transfer a finite rational certificate to every ordered field. -/
+theorem rat_rk_budget_optimal
+    (A : Matrix ι ι ℚ) (ts : τ → FiniteRootedTree)
+    (us : κ → FiniteRootedTree) (w r : τ → ℚ) (p : ℕ)
+    (hgrade : ∀ j, (us j).order ≤ p) (x d : ι → ℚ) (m : κ → ℚ) (l : ℚ)
+    (hx : HasOrder p A x) (hl : 0 ≤ l)
+    (hd : ∀ i, -l ≤ d i ∧ d i ≤ l)
+    (hs : ∀ i, d i*x i=l*|x i|)
+    (hrow : ∀ i,
+      (∑ t, (treeWeightMap A ts w x t-r t)*(w t*Φ (ts t) A i))+d i =
+        ∑ j, m j*(((us j).factorial : ℚ)*Φ (us j) A i))
+    {F : Type*} [Field F] [LinearOrder F] [IsStrictOrderedRing F]
+    (y : ι → F) (hy : HasOrder p (A.map (Rat.castHom F)) y)
+    (hbudget : ∑ i, |y i| ≤ ∑ i, |(x i : F)|) :
+    (∑ t, (treeWeightMap (A.map (Rat.castHom F)) ts
+      (fun t => (w t : F)) (fun i => (x i : F)) t-(r t : F))^2) ≤
+    ∑ t, (treeWeightMap (A.map (Rat.castHom F)) ts
+      (fun t => (w t : F)) y t-(r t : F))^2 := by
+  let f := Rat.castHom F
+  apply rk_budget_optimal (A.map f) ts us (f ∘ w) (f ∘ r) p hgrade
+    (f ∘ x) y (f ∘ d) (f ∘ m) (f l) (hx.map f) hy
+  · change 0 ≤ (l : F)
+    exact_mod_cast hl
+  · intro i
+    change -(l : F) ≤ (d i : F) ∧ (d i : F) ≤ (l : F)
+    exact_mod_cast hd i
+  · intro i
+    change (d i : F)*(x i : F)=(l : F)*|(x i : F)|
+    exact_mod_cast hs i
+  · intro i
+    have h := congrArg f (hrow i)
+    simp only [map_add,map_sum,map_sub,map_mul,map_natCast,treeWeightMap_apply,
+      RingHom.map_dotProduct,map_Φ] at h
+    simpa only [Function.comp_apply, treeWeightMap_apply, ← map_Φ f] using h
+  · exact hbudget
 
 end Rows
 

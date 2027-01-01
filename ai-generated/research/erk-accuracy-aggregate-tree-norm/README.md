@@ -667,3 +667,61 @@ tree equations in the combined order-twelve basis. Every retained
 feature was independently evaluated. The grade-thirteen tall tree
 has relative defect -3550. This is a compact feasibility certificate,
 not a new stage-count bound or principal-norm algorithm.
+
+## High-order constructor controls: orders 12, 16 and 20
+
+`compare_high_order.py` adds even modified-midpoint extrapolation
+(endpoint smoothing, polynomial extrapolation in reciprocal squared
+substep counts) and selected signed-reverse existence tableaux to the
+Euler-extrapolation norm controls. The two extrapolation families
+are mathematically distinct; the three orders within each family
+are not independent constructors. All eight norm-panel tableaux
+pass the actual-tree span feasibility checker. Their exact principal
+norms use the multiset recurrence (including 35,221,832 grade-21
+trees without enumerating them). The extreme 70-stage order-20
+signed-reverse example was included only in the guarded matched-work
+experiment, not the exact-norm panel.
+
+| Order | Construction | Stages | Output L1 | Maximum stage row L1 | Relative principal L2 | Conventional principal L2 |
+|---:|---|---:|---:|---:|---:|---:|
+| 12 | Euler extrapolation | 67 | 4.13e5 | 0.917 | 1.186 | 5.04e-10 |
+| 12 | Modified midpoint | 43 | 25.1 | 1 | 0.580 | 9.36e-9 |
+| 12 | Signed reverse | 25 | 56.0 | 8.74e13 | 7.68e27 | 5.56e21 |
+| 16 | Euler extrapolation | 121 | 6.15e7 | 0.938 | 1.212 | 3.45e-14 |
+| 16 | Modified midpoint | 73 | 115 | 1 | 0.653 | 1.34e-11 |
+| 16 | Signed reverse | 45 | 6.02e4 | 1.05e152 | 4.82e290 | 1.22e282 |
+| 20 | Euler extrapolation | 191 | 9.33e9 | 0.95 | 1.231 | 3.51e-18 |
+| 20 | Modified midpoint | 111 | 536 | 1 | 0.731 | 2.05e-14 |
+
+There are 384 one-step probes (eight ODE mechanisms, two step sizes,
+three significand precisions). Reference paths were independently
+recomputed at doubled precision, with discrepancies checked against
+the truncation errors; the extreme signed-reverse order-16 case
+required enhanced precision. Stored coefficients are rounded to
+binary significand precision, with unbounded exponents.
+
+`high_order_matched_work.py` contains a separate 216-solve matched
+evaluation-budget control, running the same eight ODE mechanisms up
+to time 1/8. Each order uses a budget of four Euler-extrapolation
+steps, taking as many whole steps of each other method as fit.
+Native and high-precision paths are stopped when an intermediate stage
+or state exceeds 10^100 in magnitude. This guard is a declared
+experimental stopping rule, not a proof of divergence. Intended
+reference paths were checked at 512 and 1024 bits.
+
+Modified midpoint achieved smaller total error than Euler extrapolation
+in all 72 matched comparisons (24, 53 and 113 significand bits at
+each of the three orders). The binary53 median errors were respectively
+2.11e-13 versus 5.22e-17, 8.84e-11 versus 1.61e-16, and 4.94e-9
+versus 1.80e-15. The conventional principal L2 norm consistently
+ranks Euler ahead of midpoint, whereas the relative L2 norm and
+output L1 favor midpoint. This comparison shows why the conventional
+coefficient magnitude alone should not be used as an overall accuracy
+score. The small signed-reverse stage counts do not imply usable
+numerical methods: at orders 16 and 20 every matched trajectory hit
+the numerical guard at every tested precision.
+
+These are controlled constructor comparisons, not an unbiased
+application census, a universal ranking, or new order barriers.
+The full exact fractions, checked reference gaps and individual
+diagnostics are in the six deterministic gzip JSON outputs.

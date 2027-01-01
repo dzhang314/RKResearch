@@ -1,0 +1,5 @@
+module
+import RKCert.ReviewedNative.ExtrapolationCancellationDual
+open RKResearch.Certified.ExtrapolationCancellationDual
+#print axioms certificate
+#print axioms merge_gap

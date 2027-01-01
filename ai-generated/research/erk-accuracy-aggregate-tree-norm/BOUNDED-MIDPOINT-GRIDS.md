@@ -153,3 +153,7 @@ asymptotic inequalities. No novelty claim is made.
 
 See also [uniform perturbation bounds](MIDPOINT-AMPLIFICATION.md) for
 control of stage-error propagation on these grids.
+
+The complementary [stage-cost lower bound](MIDPOINT-CANCELLATION-LOWER.md)
+shows that this construction has asymptotically optimal stage growth when the
+allowed output cancellation is O(1/log(p)^2) or smaller, within this architecture.

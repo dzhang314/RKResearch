@@ -128,9 +128,17 @@ proves the inverse-square polynomial degree and constant and combines
 them with the moment identity in `grid_error`. This certifies the
 all-order normalized scalar tree-weight product law for arbitrary
 positive even counts and moment-exact combination weights over any
-characteristic-zero field. The separate identification of a single
-merged block tableau with the weighted combination is not needed for
-this scalar identity and is not asserted by these modules.
+characteristic-zero field. The generic `SharedOriginCombination.lean`
+then proves that an arbitrary family of explicit tableaux over a
+commutative semiring can share their zero initial stage without
+changing any elementary weight of the linear combination. Its
+chronologically reindexed matrix has exactly one plus the sum of
+the noninitial stage counts. In `MidpointExtrapolationTableau.lean`
+this gives a literal explicit tableau of width \(1+2\sum_i j_i\) with
+order at least \(2m\) and the grid-independent signed principal
+error product law. Lagrange interpolation establishes existence of
+weights for any distinct positive half-counts over every
+characteristic-zero field.
 
 ## Exact output cancellation frontier
 

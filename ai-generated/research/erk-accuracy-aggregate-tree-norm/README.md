@@ -609,3 +609,36 @@ Both modules pass Lean 4.34.1, 4.36.0 and 4.37.1 with standard
 foundational axioms only. The full 36-interval frontier and
 unlabeled multiset recurrence remain exact-arithmetic results,
 not full Lean certificates.
+
+### Lean forest recurrence
+
+The [forest moment recurrence](../../lean/RKCert/ReviewedNative/ForestMomentRecurrence.lean)
+formalizes the generating-function argument at finite truncation over
+an arbitrary commutative ring. For the Euler derivative
+\(E(f)=Xf'\), a local certificate is the divisibility
+\(X^N\mid E(f)-f\ell\). The product rule adds logarithmic
+derivatives without division; substitution of \(qX^d\) multiplies
+the log derivative by \(d\) and the certified cutoff by \(d\).
+Thus no formal inverse-series library, characteristic-zero assumption,
+or infinite-product construction is needed.
+
+The module proves:
+
+- the exact multiset interpretation of the finite forest product
+  (one multiplicity for each distinct branch);
+- the local coefficient recurrence for the truncated logarithmic
+  series with constant term one, and the global forest convolution;
+- the explicit sparse weighted log coefficient
+  \(\sum_k [n=dk]d\lambda_k q^k\);
+- the half-grade cutoff: for \(0<n<2d\), only \(k=1\)
+  can contribute. Thus higher multiplicities require branch
+  grades at most half the target grade.
+
+These results hold for either branch multiplicity sequence, including
+the geometric and inverse-squared-factorial choices when those
+coefficients exist. The [audit](../../lean/AuditForestMomentRecurrence.lean)
+lists 21 proof entry points. The remaining link from the abstract
+finite branch set to the recursive unlabeled rooted-tree Gram matrices,
+including the normalization-specific integer scaling and the executable
+Python implementation, is still established by the written argument
+and exact arithmetic checks above, not by Lean.

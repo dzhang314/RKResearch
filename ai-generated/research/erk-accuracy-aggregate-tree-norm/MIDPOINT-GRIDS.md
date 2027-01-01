@@ -163,8 +163,8 @@ not squared norms.
 stage cost of order-matched Euler extrapolation and minimizes output
 L1 exactly at each budget. The complete count is 227, 4,945 and
 115,305 grids at orders 12, 16 and 20 respectively. All arithmetic
-is rational, not numerical optimization. There may be other grids
-on the joint norm/cancellation frontier: this is the one-objective
+is rational, not numerical optimization. The complete [joint frontier](MIDPOINT-JOINT-FRONTIER.md) is now also
+available; this earlier search is the one-objective
 minimum cancellation at each stage budget, with the resulting
 principal norm reported without further optimization. The best
 cancellation at the largest budget is:
@@ -184,9 +184,9 @@ tested grids pass the augmented-span order checker.
 The [Lean polynomial moment theorem](../../lean/RKCert/ReviewedNative/ExtrapolationPrincipalMoment.lean)
 proves (3) and the resulting exact error formula for any polynomial
 of degree at most \(m\), over an arbitrary nontrivial commutative
-ring satisfying the assumed moments. The tree-specific parity proof
-of (1)–(2) is written above and independently replayed, not yet
-Lean-formalized.
+ring satisfying the assumed moments. The tree-specific parity proof of (1)–(2) is now Lean-formalized
+in MidpointTreeProfile, MidpointTableauBridge, MidpointInverseSquare,
+and MidpointExtrapolationTableau.
 
 ## Matched-work experiment
 

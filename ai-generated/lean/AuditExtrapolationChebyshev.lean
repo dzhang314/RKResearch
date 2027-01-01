@@ -8,3 +8,7 @@ open RKResearch.Certified.ExtrapolationChebyshev
 #print axioms growth
 
 #print axioms masked_certificate
+
+#print axioms tail_interval
+
+#print axioms inverse_square_tail

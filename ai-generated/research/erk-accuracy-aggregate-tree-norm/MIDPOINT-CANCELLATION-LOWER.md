@@ -112,6 +112,10 @@ The generic polynomial dual certificate and shared-stage gap
 inequality are Lean-certified. The interval and growth bounds for the
 Chebyshev polynomials, together with the generic masked certificate,
 are also Lean-certified in `ExtrapolationChebyshev.lean` over ordered
-fields. The specialization to integer grids and asymptotic conclusion
-are written mathematical proofs, with exact rational
+fields. The full finite inverse-square tail inequality, including the
+shared-stage cancellation correction, is certified by
+`inverse_square_tail` (in the same module). It takes the moment
+identities and a partition into masked and interval nodes as hypotheses.
+The subsequent integer-width and asymptotic conclusions are written
+mathematical proofs, with exact rational
 certificate checks in `midpoint_cancellation_lower.py`.

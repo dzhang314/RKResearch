@@ -567,3 +567,28 @@ ODE census credit. See [exact budget points and numerical
 records](pareto-probe.json). Both the analytic frontier and
 precision data favor controlling cancellation separately,
 rather than optimizing a single principal norm in isolation.
+
+### Lean optimality interface
+
+The [fixed-stage least-squares module](../../lean/RKCert/ReviewedNative/FixedStageLeastSquares.lean)
+formalizes the generic optimality argument without assuming a field:
+the scalar absolute-value supporting-functional inequality, exact
+quadratic difference, penalized gap with its nonnegative squared
+remainder, budget optimality, uniqueness on a residual-injective
+direction, and affine sign certificates on intervals and rays all
+hold over a linearly ordered commutative ring. It also defines the
+linear map of weighted Butcher elementary weights at fixed stage
+matrix and proves that two order-p outputs differ in the kernel
+of all lower-order normalized weight rows. Consequently
+`rk_budget_optimal` accepts a concrete certificate comprising
+lower-order row multipliers, scaled output subgradients and the
+order hypotheses, then proves global error minimality against
+every other order-p output with no larger output L1 norm.
+No enumeration is required by that theorem itself.
+The [audit](../../lean/AuditFixedStageLeastSquares.lean) lists
+13 principal proof entry points. The numerical 36-interval
+certificate data and unlabeled multiset recurrence are still
+independently checked with exact rational arithmetic; they have
+not yet been instantiated as Lean certificates.
+All 13 audited statements pass Lean 4.34.1, 4.36.0 and
+4.37.1 with only standard foundational axioms.

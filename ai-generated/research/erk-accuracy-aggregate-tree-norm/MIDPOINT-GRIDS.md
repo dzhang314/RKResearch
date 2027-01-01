@@ -120,8 +120,17 @@ It proves the two parity-subsequence polynomial profiles inductively
 for every `RKResearch.FiniteRootedTree`, and the degree, parity,
 leading coefficient, and zero constant of the smoothed endpoint
 numerator. These statements are verified on Lean 4.34.1, 4.36.0,
-and 4.37.1. The bridge from the literal RK matrix to these recursive
-sequences and the inverse-square substitution remain to be formalized.
+and 4.37.1. The module `MidpointTableauBridge.lean` constructs the literal
+strictly lower-triangular matrix and the standard smoothed output,
+identifies its normalized tree weights with those sequences, and
+handles the substep scaling. Finally `MidpointInverseSquare.lean`
+proves the inverse-square polynomial degree and constant and combines
+them with the moment identity in `grid_error`. This certifies the
+all-order normalized scalar tree-weight product law for arbitrary
+positive even counts and moment-exact combination weights over any
+characteristic-zero field. The separate identification of a single
+merged block tableau with the weighted combination is not needed for
+this scalar identity and is not asserted by these modules.
 
 ## Exact output cancellation frontier
 

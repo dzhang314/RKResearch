@@ -214,3 +214,6 @@ experiments, not a broad unbiased ODE sample. There is no claim
 that the larger grid is universally preferable or that a stage-count
 bound has improved. The common signed profile identifies a clean
 truncation direction; output cancellation and work remain distinct.
+
+For an all-order construction with bounded or vanishing output cancellation,
+see [rounded reciprocal grids](BOUNDED-MIDPOINT-GRIDS.md).

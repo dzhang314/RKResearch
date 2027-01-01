@@ -33,3 +33,19 @@ Equivalently, over a field the span of all weight vectors of order at least $N$ 
 ## Formal status
 
 The domain argument for a common finite matrix uses the shared polynomial moment recurrence; see the Lean module `TreeTailRigidity` (checked on Lean 4.34.1, 4.36.0 and 4.37.1). The subsequent module `ReducedTreeTailRigidity` formalizes comparison of different stage matrices, the finite rooted-power block test, reduction to prime quotients, and the converse characterization of reduced rings. The converse uses the still simpler one-stage counterexample $A=(a)$, with $a^2=0$ and $a\ne0$, and output weights one and zero. Its nonleaf weights are $a^{|t|-1}$ and zero respectively. Seven new entries passed the Lean 4.36.0 axiom audit; the other two toolchains are pending restoration. The ideal interpretation remains a written argument.
+
+## Sharpness of the finite moment count
+
+The bound of $m$ consecutive powers cannot generally be replaced by $m-1$, even over the rationals. Take distinct nonzero rational numbers $x_1,\ldots,x_m$ and let
+
+$$P(X)\coloneqq\prod_{i=1}^m(X-x_i),\qquad w_i\coloneqq\frac{1}{x_i^2P'(x_i)}.$$
+
+Then $M_2,\ldots,M_m$ all vanish: each is the coefficient of degree $m-1$ in the Lagrange interpolation of the polynomial $X^{k-2}$, of degree at most $m-2$. On the other hand, evaluating the partial fraction decomposition of $1/P(X)$ at zero gives
+
+$$M_1=\sum_i\frac{1}{x_iP'(x_i)}=-\frac{1}{P(0)}\ne0.$$
+
+Equivalently, the Lagrange basis polynomials sum to one, and evaluation at zero gives this same formula without rational-function notation.
+
+Realize these nodes as the order-two weight vector of the diagonal tableau $A=\operatorname{diag}(x_1,\ldots,x_m)$ with output difference $\mathbf w$. The $m-1$ consecutive rooted powers of the order-two tree beginning at exponent two have zero output difference but the original tree does not. For an explicit example add one zero row and put each $x_i$ in the first column of row $i+1$, with zero output difference at the origin. The same moments occur. Thus the correct count is the number of nonzero distinct sampled coordinates, not the number of stages if some coordinates are known to coincide or vanish.
+
+This sharpness example is a written argument, with exact replays in `check_tail_moment_sharpness.py`.

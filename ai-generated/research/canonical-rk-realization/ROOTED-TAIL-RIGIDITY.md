@@ -32,7 +32,7 @@ Equivalently, over a field the span of all weight vectors of order at least $N$ 
 
 ## Formal status
 
-The domain argument for a common finite matrix uses the shared polynomial moment recurrence; see the Lean module `TreeTailRigidity` (checked on Lean 4.34.1, 4.36.0 and 4.37.1). The subsequent module `ReducedTreeTailRigidity` formalizes comparison of different stage matrices, the finite rooted-power block test, reduction to prime quotients, and the converse characterization of reduced rings. The converse uses the still simpler one-stage counterexample $A=(a)$, with $a^2=0$ and $a\ne0$, and output weights one and zero. Its nonleaf weights are $a^{|t|-1}$ and zero respectively. Seven new entries passed the Lean 4.36.0 axiom audit; the other two toolchains are pending restoration. The ideal interpretation remains a written argument.
+The domain argument for a common finite matrix uses the shared polynomial moment recurrence; see the Lean module `TreeTailRigidity` (checked on Lean 4.34.1, 4.36.0 and 4.37.1). The subsequent module `ReducedTreeTailRigidity` formalizes comparison of different stage matrices, the finite rooted-power block test, reduction to prime quotients, and the converse characterization of reduced rings. The converse uses the still simpler one-stage counterexample $A=(a)$, with $a^2=0$ and $a\ne0$, and output weights one and zero. Its nonleaf weights are $a^{|t|-1}$ and zero respectively. All seven new entries passed the axiom audit on Lean 4.34.1, 4.36.0 and 4.37.1. The ideal interpretation remains a written argument.
 
 ## Sharpness of the finite moment count
 

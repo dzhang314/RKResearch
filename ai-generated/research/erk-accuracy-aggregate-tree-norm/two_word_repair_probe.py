@@ -62,23 +62,17 @@ def solve_words(data,low,system,T,N,q,accurate):
 
 def main():
     simple_controls()
-    tables={}
-    for file in FILES:
-        for label,o in json.loads(file.read_text()).items():tables[label]=algebraic_table(o,1024)
-    tables.update({"Euler":euler_extrapolation(12),"midpoint":midpoint_extrapolation(12),
-                   "midpoint-low-B":midpoint_extrapolation(12,(1,2,3,4,6,17))})
-    prior=json.loads(gzip.decompress((HERE/"affine-output-p12.json.gz").read_bytes()))
+    tables=p12_tables()
+    prior=p12_panel_index("affine-output-p12.json.gz")
     rows=[];scores={}
     with mp.workprec(1024):
-        T=mp.mpf(1)/8;W=268
-        systems=test_systems()+extra_systems()
-        systems=[(n,[mp.mpf(1)/4],f,lambda t:[1/(1+3*mp.exp(-t))]) if n=="logistic" else (n,y,f,e) for n,y,f,e in systems]
-        diff=lambda a,b:max(abs(x-y) for x,y in zip(a,b))
+        T=mp.mpf(1)/8;W=WORK
+        systems=p12_systems()
         for label,(A,b) in tables.items():
             N=W//len(b);hi=prepare(A,b,1024,False)
             refs={s[0]:solve_prepared(hi,s,T,N,1024) for s in systems}
-            for q in (24,53,113):
-                a1=[[stored(x,q) for x in row] for row in A];b1=[stored(x,q) for x in b]
+            for q in PRECISIONS:
+                a1,b1=rounded_table(A,b,q)
                 z,ij,cost=repair(a1,b1);H,J=encode(b1,z,q);Z=[h+l for h,l in zip(H,J)]
                 assert sum(bool(x) for x in J)<=2
                 rH=residuals(a1,H);rZ=residuals(a1,Z)
@@ -88,7 +82,7 @@ def main():
                 hiH=prepare(a1,H,1024,False);hiZ=prepare(a1,Z,1024,False)
                 lo=prepare(a1,H,q,False);zeros=[Q(0)]*len(b)
                 for s in systems:
-                    p=next(r for r in prior["rows"] if r["method"]==label and r["q"]==q and r["model"]==s[0])
+                    p=prior[label,q,s[0]]
                     ref=refs[s[0]];truth=s[-1](T)
                     a=solve_prepared(hiH,s,T,N,1024);b_=solve_prepared(hiZ,s,T,N,1024)
                     vals={"recast_storage":diff(ref,a),"split_storage":diff(ref,b_)}

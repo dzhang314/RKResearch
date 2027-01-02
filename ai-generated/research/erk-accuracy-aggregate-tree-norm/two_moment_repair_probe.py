@@ -13,29 +13,23 @@ def repair(A,b):
     return z,(i,j),abs(l)+abs(r)
 
 def main():
-    tables={}
-    for file in FILES:
-        for label,o in json.loads(file.read_text()).items():tables[label]=algebraic_table(o,1024)
-    tables.update({"Euler":euler_extrapolation(12),"midpoint":midpoint_extrapolation(12),
-                   "midpoint-low-B":midpoint_extrapolation(12,(1,2,3,4,6,17))})
-    prior=json.loads(gzip.decompress((HERE/"algebraic-storage-p12.json.gz").read_bytes()))
+    tables=p12_tables()
+    prior=p12_panel_index("algebraic-storage-p12.json.gz")
     rows=[];scores={}
     with mp.workprec(1024):
-        T=mp.mpf(1)/8;W=268
-        systems=test_systems()+extra_systems()
-        systems=[(n,[mp.mpf(1)/4],f,lambda t:[1/(1+3*mp.exp(-t))]) if n=="logistic" else (n,y,f,e) for n,y,f,e in systems]
-        diff=lambda a,b:max(abs(x-y) for x,y in zip(a,b))
+        T=mp.mpf(1)/8;W=WORK
+        systems=p12_systems()
         for label,(A,b) in tables.items():
             N=W//len(b);hi=prepare(A,b,1024,False)
             ref={s[0]:solve_prepared(hi,s,T,N,1024) for s in systems}
-            for q in (24,53,113):
-                a1=[[stored(x,q) for x in row] for row in A];b1=[stored(x,q) for x in b]
+            for q in PRECISIONS:
+                a1,b1=rounded_table(A,b,q)
                 z,indices,cost=repair(a1,b1);res=residuals(a1,z)
                 assert all(x==0 for v in res[:2] for x in v)
                 scores[label+"/"+str(q)]={"indices":indices,"l1_cost":str(cost),"grade3_max":str(max(map(abs,res[2]))),"r0":str(1-sum(b1))}
                 exact=prepare(a1,z,1024,False)
                 for s in systems:
-                    y=ref[s[0]];p=next(r for r in prior["rows"] if r["method"]==label and r["q"]==q and r["model"]==s[0])
+                    y=ref[s[0]];p=prior[label,q,s[0]]
                     result=solve_prepared(exact,s,T,N,1024)
                     rows.append(dict(p,repaired_storage=mp.nstr(diff(y,result),20)))
             print(label,flush=True)

@@ -51,22 +51,35 @@ def residual(A,b):
     return [abs(sum(b)-1),abs(2*sum(w*x for w,x in zip(b,c))-1),
             max(abs(3*sum(w*x*x for w,x in zip(b,c))-1),abs(6*sum(w*x for w,x in zip(b,ac))-1))]
 
-def solve(A,b,start,field,h,steps,bits):
+def stepper(A,b,field,bits):
+    """Direct Butcher increment, with optional exact-dyadic output-dot oracle."""
     with G.context(precision=bits):
         rows=[[(j,F(v)) for j,v in enumerate(r) if v] for r in A]
         out=[(j,F(v)) for j,v in enumerate(b) if v]
         c=[sum((v for j,v in r),F(0)) for r in rows]
-        y=tuple(map(F,start));h=F(h);d=len(y)
-        def comb(r,K):
-            z=[F(0)]*d
-            for j,v in r:z=[a+v*x for a,x in zip(z,K[j])]
-            return [h*x for x in z]
-        for n in range(steps):
+    def step(y,h,n,oracle=False):
+        with G.context(precision=bits):
+            y=tuple(map(F,y));h=F(h);d=len(y)
+            def comb(r,K):
+                z=[F(0)]*d
+                for j,v in r:z=[a+v*x for a,x in zip(z,K[j])]
+                return [h*x for x in z]
             K=[]
             for i,r in enumerate(rows):
                 Y=tuple(a+x for a,x in zip(y,comb(r,K))) if r else y
                 K.append(field((n+c[i])*h,Y))
-            y=tuple(a+x for a,x in zip(y,comb(out,K)))
+            inc=tuple(comb(out,K))
+            if oracle:
+                exact=tuple(h*F(sum(Q(v)*Q(K[j][i]) for j,v in out)) for i in range(d))
+                return inc,exact
+            return inc
+    return step
+
+def solve(A,b,start,field,h,steps,bits):
+    step=stepper(A,b,field,bits)
+    with G.context(precision=bits):
+        y=tuple(map(F,start))
+        for n in range(steps):y=tuple(a+x for a,x in zip(y,step(y,h,n)))
         assert all(G.is_finite(x) for x in y)
         return y
 

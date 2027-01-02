@@ -46,3 +46,44 @@ One must include every path length used by the tree: if \(\mathbf b=(-1,1)\), \(
 
 Exact checks on signed rational and sparse tableaux, including branching and the zero-mass case, are in `check_tall_cancellation.py`. The full quantitative inequality (2) is a written combinatorial proof. The zero-gap implication is also proved directly in Lean in [TallCancellation.lean](../../lean/RKCert/ReviewedNative/TallCancellation.lean): a row where the local length-one gap vanishes is nonnegative; its positive taps reach stages where all local gaps of one smaller depth vanish. Induction on the Butcher product then shows that any replacement of negative entries leaves the relevant weight vector unchanged. The global output-gap hypothesis gives this induction on every output-supported stage. The theorem `clip_preserves_order` states the original denominator-cleared `HasOrder` preservation with matrix powers, while `common_diagonal_positive` and `clip_preserves_zero_entries` handle the triangular classes. The local argument requires only a linear ordered commutative ring, not a field.
 All fourteen named proof entries pass the axiom audit on Lean 4.34.1, 4.36.0 and 4.37.1.
+
+## Lean-certified cumulative bound
+
+A simpler, somewhat weaker quantitative inequality permits a direct
+inductive proof without formalizing index assignments. Put
+\(M\ge\max(1,K)\), let \(n\) be the order and \(h\) the height of the tree,
+and write \(D_h=\sum_{j=0}^h d_j\). Then
+\[
+ |w_t-w_t^+|\le nM^{n-1}D_h.
+\]
+Consequently the denominator-cleared defect of a clipped order-\(p\)
+tableau is at most \(t!\,nM^{n-1}D_h\) for \(|t|\le p\).
+Unlike (2), this bound is proved over any linearly ordered commutative
+ring, without division.
+
+For the direct induction let \(g_k(i)=(|A|^k\mathbf1)_i-
+(A^k\mathbf1)_i\). The elementary inequality
+\[
+ \max(a,0)(y-x)\le |a|y-ax\qquad (|x|\le y)
+\]
+implies \(A_+\mathbf g_k\le\mathbf g_{k+1}\) entrywise, so the
+cumulative local gap through depth \(k\), transported by \(A_+\),
+is bounded by the cumulative gap through depth \(k+1\). The triangle
+inequality gives \(|\boldsymbol\Phi_t(A)_i|\le M^{n-1}\).
+Splitting each product in the Butcher-product recursion into its two
+differences and using the cumulative-gap transport gives
+\[
+ |\boldsymbol\Phi_t(A)_i-\boldsymbol\Phi_t(A_+)_i|
+ \le (n-1)M^{n-1}\sum_{k=0}^h g_k(i).
+\]
+The same scalar inequality for the output coefficients gives the stated
+elementary-weight bound. This proves robust clipping even if the
+absolute tall-tree gaps are nonzero, using only the Butcher-product
+recursion and ordered-ring arithmetic.
+
+See [TallCancellationQuantitative.lean](../../lean/RKCert/ReviewedNative/TallCancellationQuantitative.lean),
+particularly `phi_clip_bound`, `weight_clip_bound`, and
+`order_clip_defect`. The sharper constants in (2) remain a separate
+written proof.
+
+All 23 named proof entries were checked on Lean 4.34.1, 4.36.0 and 4.37.1, with only the standard kernel axioms.

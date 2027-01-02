@@ -88,3 +88,19 @@ remains written.
 All four new Lean entry points pass the axiom audit on Lean 4.34.1,
 4.36.0 and 4.37.1. The finite order/depth budget substitutions pass
 22 exact integer tests in `check_shallow_packing.py`.
+
+## Lean-certified donor moments
+
+The complete algebraic transfer to the individual reachable donor
+rows is now certified. In `ShallowTallPacking.lean`,
+`extend_factorial` gives the common positive extension factor;
+`prefixed_square_zero` uses just the three shallow tree equations;
+and `shallow_live_moment` proves each denominator-cleared moment
+on every positively supported row. Degree zero is the defining
+row sum. In particular, the proof does not assume that the
+absolute tableau satisfies any deeper order conditions.
+
+All ten named entries pass the axiom audit on Lean 4.34.1,
+4.36.0 and 4.37.1. The remaining formal integration is the
+normalization of the donor rule and the existing interval-witness
+packing interface.

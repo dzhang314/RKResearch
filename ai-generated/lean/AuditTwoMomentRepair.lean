@@ -6,3 +6,4 @@ open RKResearch.Certified.TwoMomentRepair
 #print axioms optimal_norm
 #print axioms exists_optimal
 #print axioms affine_repair_identity
+#print axioms two_word_bound

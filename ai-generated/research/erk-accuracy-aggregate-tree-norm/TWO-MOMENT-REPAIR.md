@@ -53,3 +53,5 @@ This is a storage-only diagnostic. The correction may require more coefficient p
 Reproduce with `python two_moment_repair_probe.py`; the complete panel and exact repair costs are in `two-moment-repair-p12.json.gz`.
 
 The [affine residual implementation](AFFINE-OUTPUT.md) avoids explicitly storing the corrected coefficients, but its additional arithmetic does not reliably improve total error.
+
+A [two-word representation](TWO-WORD-REPAIR.md) retains the correction to much higher storage accuracy using at most two extra coefficient words; actual arithmetic comparisons still do not establish a universal benefit.

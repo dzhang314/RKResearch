@@ -123,4 +123,15 @@ theorem affine_repair_identity (c b k : I→K) (L U q₀ q₁ vL vU : K) (h : L<
       rw [hsum]; dsimp [r₀,r₁]; ring
     _ = _ := by rw [hrr,hr,hv]; ring
 
+/-- Abstract nearest-rounding certificate for retaining a repaired
+coefficient in two words. The nearest-representable competitor is
+the original stored coefficient b; the relative error estimates for
+both words are separate hypotheses, allowing any precision format. -/
+theorem two_word_bound (z b H J u : K) (hu : 0≤u)
+    (hnearest : |z-H|≤|z-b|) (hhigh : |z-H|≤u * |z|)
+    (hlow : |z-H-J|≤u * |z-H|) :
+    |z-(H+J)|≤u*min |z-b| (u*|z|) := by
+  rw [show z-(H+J)=z-H-J by ring]
+  exact hlow.trans (mul_le_mul_of_nonneg_left (le_min hnearest hhigh) hu)
+
 end RKResearch.Certified.TwoMomentRepair

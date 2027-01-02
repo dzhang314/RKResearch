@@ -104,3 +104,7 @@ Thus nearly nonnegative output weights force most of the high-clock moment mass 
 These estimates do not address large negative entries in \(A\), out-of-step abscissae, or the number of stages for an arbitrary dense construction.
 
 The polynomial identity and constants are independently checked in exact rational arithmetic by `check_signed_row_sparsity.py`. The full tableau result is a written proof. The three reusable algebraic components (positive squared-defect bound, absolute weighted Young bound, and rational cancellation gap) in [SignedDefectTransfer.lean](../../lean/RKCert/ReviewedNative/SignedDefectTransfer.lean) are checked and axiom-audited on Lean 4.34.1, 4.36.0 and 4.37.1.
+
+The later [three-gap extension](THREE-GAP-SIGNED-SPARSITY.md) removes
+both the nonnegative-stage and in-step-clock hypotheses by measuring
+the first three tall-tree absolute cancellation gaps.

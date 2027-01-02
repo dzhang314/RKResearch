@@ -145,3 +145,12 @@ No field, division, triangularity, or order-condition hypothesis
 is used.
 
 All 14 named proof entries in the sharp module pass on Lean 4.34.1, 4.36.0 and 4.37.1 with only the standard kernel axioms.
+
+The cumulative and sharp certificates now share one tree induction and
+one dot-product perturbation lemma. The former cumulative estimates
+are corollaries of the uniform upper bound on the sharp depth budget;
+their original theorem names, and the sharp module import path, remain
+available. Thus the weaker certificate is no longer maintained as a
+second independent proof.
+
+All 37 pre-existing named proof entries and the new uniform-budget lemma pass the same three Lean pins. The two source modules total 527 lines rather than 547.

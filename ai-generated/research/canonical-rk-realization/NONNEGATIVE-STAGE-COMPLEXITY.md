@@ -38,7 +38,7 @@ field, if \(n\ge512\), every such tableau has at least
 stages. This large-order estimate does not determine low-order minima.
 
 For tableaux with some negative coefficients, see the
-[signed-abscissa extension](FEW-SIGNED-CLOCKS.md).
+[signed-abscissa extension](FEW-SIGNED-CLOCKS.md). The same minimum width applies to tableaux whose paid tall-tree weights have [zero absolute path cancellation](TALL-CANCELLATION.md), even if there are negative entries outside their paid dependency paths.
 
 ### Exact quadrature at reachable stages
 

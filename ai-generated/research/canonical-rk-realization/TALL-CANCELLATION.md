@@ -1,0 +1,47 @@
+# Tall-tree cancellation controls cancellation on all rooted trees
+
+Consider a Runge–Kutta tableau over an ordered field, not necessarily explicit. Absolute values and positive parts of matrices or vectors are taken entrywise. Define the nonnegative tall-tree gaps
+\[
+ d_j\coloneqq |\mathbf b|^T |A|^j\mathbf1-\mathbf b^T A^j\mathbf1
+ \qquad(j\ge0),
+ \qquad K\coloneqq\max_i\sum_j|a_{ij}|.
+\tag{1}
+\]
+A tall-tree gap is twice the total absolute weight of negatively signed stage-index paths of that length.
+
+**Theorem.** For a rooted tree \(t\) of order \(n\), with vertex depths \(h(v)\) measured from its root at depth zero, let \(w_t=\mathbf b^T\boldsymbol\Phi_t(A)\) denote its elementary weight, \(w_t^+\) the weight of the tableau \((A_+,\mathbf b_+)\) obtained by deleting all negative entries, and \(w_t^{\rm abs}\) the weight of \((|A|,|\mathbf b|)\). Then
+\[
+ \boxed{\begin{aligned}
+ |w_t-w_t^+|&\le \tfrac12\sum_{v\in t}K^{n-1-h(v)}d_{h(v)},\\
+ 0\le w_t^{\rm abs}-w_t&\le\sum_{v\in t}K^{n-1-h(v)}d_{h(v)} .
+ \end{aligned}}
+\tag{2}
+\]
+The same proof applies over every ordered field and uses no triangularity, consistency, or order hypotheses. In particular the tallest path suffices to determine how many gaps are needed in the estimate.
+
+**Proof.** Expand the elementary weight as a sum over assignments of stage indices to the vertices:
+\[
+ w_t=\sum_{\ell:V(t)\to\{1,\ldots,s\}}
+         b_{\ell(r)}\prod_{(u,v)\in E(t)}a_{\ell(u),\ell(v)} .
+\tag{3}
+\]
+Here \(r\) is the root and edges are directed from parent to child. Taking absolute values of individual factors gives precisely the expansion of \(w_t^{\rm abs}\).
+
+Deleting negative entries removes exactly those summands having at least one negative factor, with zero summands irrelevant. In each such assignment choose a negative factor at the smallest depth where one occurs (the root factor is \(b_{\ell(r)}\)). The path from the root through that factor has negative product, since its preceding factors are positive. Thus the total magnitude of removed terms is bounded by summing, over vertices \(v\), all assignments whose root-to-\(v\) path product is negative. Repeated counting only increases the bound.
+
+For a fixed assignment along that path, sum the magnitudes of the factors on all remaining edges, working from the leaves towards the path. Each remaining edge contributes a factor at most \(K\); there are \(n-1-h(v)\) such edges. Summing the absolute weights of the negative paths gives \(d_{h(v)}/2\), by expanding (1). This proves the first inequality by the triangle inequality. For the second inequality only negatively signed whole-tree terms contribute to the gap, each with twice its magnitude. These terms are a subset of the removed terms. \(\square\)
+
+## Consequences for stage counts and conditioning
+
+* If \(d_0,\ldots,d_{p-1}=0\), replacing the tableau by its entrywise positive part preserves **every** elementary weight through order \(p\). In fact it suffices to require zero gaps up to the height of any particular tree. This result concerns the stage-index products before cancellation, not the stability polynomial alone.
+* For an order-\(p\) tableau, \(d_j=|\mathbf b|^T|A|^j\mathbf1-1/(j+1)!\) for \(j<p\). Thus zero gaps in all the paid tall-tree conditions suffice for a fully nonnegative tableau with the same elementary weights through order \(p\), via clipping. Conversely fully nonnegative tableaux automatically have zero gaps, so the minimum widths of the two classes agree. In particular an ERK or DIRK tableau of order \(p\) with no such cancellation must obey the [cubic-logarithmic stage lower bound](NONNEGATIVE-STAGE-COMPLEXITY.md). Its zero-cancellation width is \(\Theta(p^3\log p)\), since the fully nonnegative constructions attain that scale. In the strict SDIRK class at order at least two, the common diagonal is automatically positive under the zero-gap hypothesis: $d_0=0$ forces nonnegative output weights, and a negative common diagonal would then give a negative length-one path at every positive output. Thus clipping preserves strictness as well. The positive-diagonal constructions give the upper bound in the strict class.
+* If \(K\le1\), each gap is at most \(D\) through degree \(p-1\), and the tableau satisfies the order conditions through \(p\), then its entrywise positive part satisfies
+\[
+ |t!w_t^+-1|\le \tfrac12|t|\,t!D
+ \quad (|t|\le p).
+\]
+The absolute tableau has the corresponding bound without the factor \(1/2\). In particular, small tall gaps constrain the cancellation of all the branching conditions, albeit not with a uniform-in-order relative constant. This is a deterministic algebraic bound, not a floating-point roundoff model. A small absolute gap need not mean a small factorial-relative tree error at high order.
+
+One must include every path length used by the tree: if \(\mathbf b=(-1,1)\), \(A=\operatorname{diag}(-1,1)\), the gap at length 1 is zero even though the length-zero gap is positive and the three-vertex bush has nonzero cancellation. Likewise \(d_0=0\) alone cannot control negative stage coefficients. The estimates distinguish the output norm \(\|\mathbf b\|_1\) from higher path cancellations.
+
+Exact checks on signed rational and sparse tableaux, including branching and the zero-mass case, are in `check_tall_cancellation.py`. The full theorem is a written combinatorial proof.

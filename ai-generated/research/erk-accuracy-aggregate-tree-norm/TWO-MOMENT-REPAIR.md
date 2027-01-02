@@ -51,3 +51,5 @@ The repair improves on first-stage anchoring in 221 of 225 storage-only comparis
 This is a storage-only diagnostic. The correction may require more coefficient precision than the original storage format, and a finite-precision implementation of the two-moment correction can have arithmetic costs and errors not measured here. In particular these results are not a claim that it is always possible to restore order two within the same binary format, or that the new correction should replace the implementation default. They show that, conditional on exact enforcement of the first two order conditions, storage loss in this controlled panel is predominantly associated with those conditions rather than with higher-order defects.
 
 Reproduce with `python two_moment_repair_probe.py`; the complete panel and exact repair costs are in `two-moment-repair-p12.json.gz`.
+
+The [affine residual implementation](AFFINE-OUTPUT.md) avoids explicitly storing the corrected coefficients, but its additional arithmetic does not reliably improve total error.

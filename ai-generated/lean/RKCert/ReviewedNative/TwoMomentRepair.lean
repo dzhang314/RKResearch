@@ -82,4 +82,45 @@ theorem exists_optimal (c : I→K) (L U r₀ r₁ : K) (h : L<U)
     exact (two_moments L U r₀ r₁ h).2
   · rw [hsum (fun k=>|d k|) (by intro k hk hl; simp [hd0 k hk hl]),hdi,hdj]
 
+omit [IsStrictOrderedRing K] in
+/-- Exact affine residual evaluation of a two-moment corrected output.
+Only the slope of the line through the two chosen stages is divided;
+the original output coefficients themselves need not be replaced. -/
+theorem affine_repair_identity (c b k : I→K) (L U q₀ q₁ vL vU : K) (h : L<U) :
+    q₀*vL+(q₁-L*q₀)*((vU-vL)/(U-L))+
+      ∑ i,b i*((k i-vL)-(c i-L)*((vU-vL)/(U-L))) =
+      (∑ i,b i*k i)+left L U (q₀-∑ i,b i) (q₁-∑ i,c i*b i)*vL+
+        right L U (q₀-∑ i,b i) (q₁-∑ i,c i*b i)*vU := by
+  let slope := (vU-vL)/(U-L)
+  let r₀ := q₀-∑ i,b i
+  let r₁ := q₁-∑ i,c i*b i
+  change q₀*vL+(q₁-L*q₀)*slope+(∑ i,b i*((k i-vL)-(c i-L)*slope)) =
+    (∑ i,b i*k i)+left L U r₀ r₁*vL+right L U r₀ r₁*vU
+  have hsum : (∑ i,b i*((k i-vL)-(c i-L)*slope)) =
+      (∑ i,b i*k i)-(∑ i,b i)*vL-((∑ i,c i*b i)-L*(∑ i,b i))*slope := by
+    simp only [mul_sub,Finset.sum_sub_distrib,← Finset.sum_mul]
+    congr 1
+    simp_rw [← mul_assoc,← Finset.sum_mul]
+    congr 1
+    simp only [mul_sub,Finset.sum_sub_distrib,← Finset.sum_mul]
+    rw [mul_comm (∑ i,b i) L]
+    congr 1
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  have hv : vU=vL+(U-L)*slope := by
+    dsimp [slope]
+    rw [mul_div_cancel₀ _ (sub_ne_zero.mpr h.ne')]
+    ring
+  obtain ⟨ha,hb⟩ := two_moments L U r₀ r₁ h
+  have hr : r₁-L*r₀=(U-L)*right L U r₀ r₁ := by
+    calc
+      _ = (L*left L U r₀ r₁+U*right L U r₀ r₁)-L*(left L U r₀ r₁+right L U r₀ r₁) := by rw [ha,hb]
+      _ = _ := by ring
+  have hrr : r₀*vL=(left L U r₀ r₁+right L U r₀ r₁)*vL := congrArg (fun z=>z*vL) ha.symm
+  calc
+    _ = (∑ i,b i*k i)+r₀*vL+(r₁-L*r₀)*slope := by
+      rw [hsum]; dsimp [r₀,r₁]; ring
+    _ = _ := by rw [hrr,hr,hv]; ring
+
 end RKResearch.Certified.TwoMomentRepair

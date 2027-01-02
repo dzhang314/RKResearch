@@ -154,3 +154,9 @@ available. Thus the weaker certificate is no longer maintained as a
 second independent proof.
 
 All 37 pre-existing named proof entries and the new uniform-budget lemma pass the same three Lean pins. The two source modules total 527 lines rather than 547.
+
+A linear-length prefix of zero tall gaps already forces the same
+cubic-logarithmic width. More generally, see the
+[shallow cancellation packing tradeoff](SHALLOW-CANCELLATION-PACKING.md):
+the lower bound is Ω(p q² log q) when the gaps vanish through length q
+and q is sufficiently large, even if all later gaps are unrestricted.

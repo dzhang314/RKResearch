@@ -44,7 +44,7 @@ The absolute tableau has the corresponding bound without the factor \(1/2\). In 
 
 One must include every path length used by the tree: if \(\mathbf b=(-1,1)\), \(A=\operatorname{diag}(-1,1)\), the gap at length 1 is zero even though the length-zero gap is positive and the three-vertex bush has nonzero cancellation. Likewise \(d_0=0\) alone cannot control negative stage coefficients. The estimates distinguish the output norm \(\|\mathbf b\|_1\) from higher path cancellations.
 
-Exact checks on signed rational and sparse tableaux, including branching and the zero-mass case, are in `check_tall_cancellation.py`. The full quantitative inequality (2) is a written combinatorial proof. The zero-gap implication is also proved directly in Lean in [TallCancellation.lean](../../lean/RKCert/ReviewedNative/TallCancellation.lean): a row where the local length-one gap vanishes is nonnegative; its positive taps reach stages where all local gaps of one smaller depth vanish. Induction on the Butcher product then shows that any replacement of negative entries leaves the relevant weight vector unchanged. The global output-gap hypothesis gives this induction on every output-supported stage. The theorem `clip_preserves_order` states the original denominator-cleared `HasOrder` preservation with matrix powers, while `common_diagonal_positive` and `clip_preserves_zero_entries` handle the triangular classes. The local argument requires only a linear ordered commutative ring, not a field.
+Exact checks on signed rational and sparse tableaux, including branching and the zero-mass case, are in `check_tall_cancellation.py`. The original proof of the full quantitative inequality (2) is a written combinatorial proof; a later Lean certificate for the same sharp bound is given below. The zero-gap implication is also proved directly in Lean in [TallCancellation.lean](../../lean/RKCert/ReviewedNative/TallCancellation.lean): a row where the local length-one gap vanishes is nonnegative; its positive taps reach stages where all local gaps of one smaller depth vanish. Induction on the Butcher product then shows that any replacement of negative entries leaves the relevant weight vector unchanged. The global output-gap hypothesis gives this induction on every output-supported stage. The theorem `clip_preserves_order` states the original denominator-cleared `HasOrder` preservation with matrix powers, while `common_diagonal_positive` and `clip_preserves_zero_entries` handle the triangular classes. The local argument requires only a linear ordered commutative ring, not a field.
 All fourteen named proof entries pass the axiom audit on Lean 4.34.1, 4.36.0 and 4.37.1.
 
 ## Lean-certified cumulative bound
@@ -83,7 +83,65 @@ recursion and ordered-ring arithmetic.
 
 See [TallCancellationQuantitative.lean](../../lean/RKCert/ReviewedNative/TallCancellationQuantitative.lean),
 particularly `phi_clip_bound`, `weight_clip_bound`, and
-`order_clip_defect`. The sharper constants in (2) remain a separate
-written proof.
+`order_clip_defect`. The sharper constants in (2) are formalized separately below.
 
 All 23 named proof entries were checked on Lean 4.34.1, 4.36.0 and 4.37.1, with only the standard kernel axioms.
+
+## Full sharp inequality certified
+
+The cumulative estimate above is not needed for the constants in (2).
+The depth-dependent sum has a direct recursion which avoids indexing
+individual stage assignments and works over a linearly ordered
+commutative ring. Retain the factor 2 on the left of the clipping
+inequality so no division is needed.
+
+For a sequence \(g\) and a rooted tree \(t\), let \(e(t)=|t|-1\).
+The sum over its nonroot vertices, with the depth parameter shifted
+by \(k\), is
+\[
+ B_t(g,k)\coloneqq
+ \sum_{v\ne r} K^{e(t)-h(v)}g(k+h(v)).
+\]
+If \(t\triangleleft u\) is the Butcher product attaching the root of
+\(u\) as a child of the root of \(t\), then
+\[
+ B_{t\triangleleft u}(g,k)
+ =K^{e(u)+1}B_t(g,k)+K^{e(t)}
+ \bigl(K^{e(u)}g(k+1)+B_u(g,k+1)\bigr).
+\]
+The leaf has an empty sum. This recursion is precisely the definition
+of `depthBudget` in Lean. It is a positive linear expression in the
+sequence when \(K\ge0\).
+
+To prove the sharp bound, use the elementary inequalities
+\[
+ \begin{aligned}
+ 2|ab-cd|&\le 2|a-c||b|+|c|\,2|b-d|,\\
+ 2|a-a_+|&=2\bigl||a|-a_+\bigr|=|a|-a.
+ \end{aligned}
+\]
+The first gives a common dot-product perturbation lemma. The second
+handles the signed and absolute tableaux simultaneously in that lemma.
+The local tall-gap transport from the preceding section, applied to
+the positive linear depth-budget recursion, proves
+\[
+ 2|\boldsymbol\Phi_t(X)_i-\boldsymbol\Phi_t(A_+)_i|
+ \le B_t(g_{\cdot}(i),0),\qquad X\in\{A,|A|\}.
+\]
+Here the separate row bound \(|\boldsymbol\Phi_t(X)_i|\le K^{e(t)}\)
+follows by induction. Applying the same dot-product inequality at the
+output adds the root contribution \(K^{e(t)}d_0\) and transports the
+remaining terms to the global gaps \(d_j\). The triangle inequality
+between the signed and absolute weights through the clipped weights
+gives the second estimate of (2). The nonnegativity of the absolute
+gap also follows directly by induction on the Butcher product.
+
+This proves both constants of (2), including the case \(K=0\).
+In [TallCancellationSharp.lean](../../lean/RKCert/ReviewedNative/TallCancellationSharp.lean)
+the entry points are `signed_clip_depth_bound` (twice the absolute
+clipping error) and `weight_abs_gap` (nonnegativity and full sharp
+bound). The right side is `paidBudget`, the sum over all vertices.
+No field, division, triangularity, or order-condition hypothesis
+is used.
+
+All 14 named proof entries in the sharp module pass on Lean 4.34.1, 4.36.0 and 4.37.1 with only the standard kernel axioms.

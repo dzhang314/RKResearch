@@ -4,7 +4,7 @@ The [cubic-log width bound](NONNEGATIVE-STAGE-COMPLEXITY.md) survives a bounded 
 of abscissae carrying negative Runge–Kutta coefficients. If only the output
 weights are signed, the bound applies at order \(p-2e\), where \(e\)
 is the number of such abscissae.
-The restriction concerns **distinct clocks**, not the number or
+For a complementary magnitude bound with bounded nonnegative $A$ and sparse rows, see [quantitative signed row sparsity](QUANTITATIVE-SIGNED-ROW-SPARSITY.md). The restriction here concerns **distinct clocks**, not the number or
 sizes of negative entries. It is a lower bound, not a construction
 of a fast nearly nonnegative method.
 

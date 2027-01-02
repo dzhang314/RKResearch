@@ -143,3 +143,19 @@ controls) are in `check_three_gap_sparsity.py`: 681 sparse-row
 identities and 704 square-gap checks, followed by Euler extrapolation
 moment controls at orders 7, 9, 11 and 13. No numerical optimizer
 is used, and no claim of optimal constants is made.
+
+## Lean certificates for both shallow defect inequalities
+
+[ThreeGapDefect.lean](../../lean/RKCert/ReviewedNative/ThreeGapDefect.lean)
+formalizes (1) and (2) in denominator-cleared form, over a linearly
+ordered commutative ring. The input degree is \(r=n+1\); the vector
+whose components occur in the certificate is \((r+1)\mathbf e_r\).
+The exact tree orders and factorials prove the signed average vanishes
+under the original `HasOrder` predicate, without postulating the
+vanishing square or introducing division. The two entry points are
+`order_square_three_gap` and `order_linear_three_gap`. Both derive
+directly from the shared sharp depth-budget recursion; no copy of
+the cancellation proof is required. The polynomial support and
+monic norm steps in Theorems 1 and 2 remain written proofs.
+
+All 20 named entries were axiom-audited on Lean 4.34.1, 4.36.0 and 4.37.1.
